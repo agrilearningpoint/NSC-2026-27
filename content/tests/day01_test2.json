@@ -1,0 +1,413 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 1,
+  "date": "2026-12-22",
+  "phase": "Phase 1: Core Part I + Part II Syllabus",
+  "test_key": "test2",
+  "title": "Day 01 Part II Aptitude Test — Part II #01: Reasoning — Series & Analogy",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1200,
+  "questions": [
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 21, 43, 66, 90, 115, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 21, 43, 66, 90, 115, ?",
+      "oe": [
+        "146",
+        "143",
+        "138",
+        "141"
+      ],
+      "oh": [
+        "146",
+        "143",
+        "138",
+        "141"
+      ],
+      "a": 3,
+      "ee": "Consecutive differences increase by +1 each step; adding 26 gives 141.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 115 + 26 = 141।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "A can harvest a plot in 12 days and B in 6 days. Together they will finish it in:",
+      "qh": "A एक खेत की कटाई 12 दिन में और B 6 दिन में करता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "oe": [
+        "4 days",
+        "5 days",
+        "3 days",
+        "6 days"
+      ],
+      "oh": [
+        "4 दिन",
+        "5 दिन",
+        "3 दिन",
+        "6 दिन"
+      ],
+      "a": 0,
+      "ee": "Combined rate = 1/12 + 1/6 = 3/12 = 1/4 per day → 4 days.",
+      "eh": "संयुक्त कार्य = 1/12 + 1/6 = 1/4 → 4 दिन।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 15% of 1000 kg of certified seed?",
+      "qh": "1000 किग्रा प्रमाणित बीज का 15% कितना होगा?",
+      "oe": [
+        "165 kg",
+        "150 kg",
+        "140 kg",
+        "175 kg"
+      ],
+      "oh": [
+        "165 किग्रा",
+        "150 किग्रा",
+        "140 किग्रा",
+        "175 किग्रा"
+      ],
+      "a": 1,
+      "ee": "(15/100) × 1000 = 150 kg.",
+      "eh": "(15/100) × 1000 = 150 किग्रा।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "The Central Rice Research Institute (NRRI) is located at:",
+      "qh": "राष्ट्रीय चावल अनुसंधान संस्थान (NRRI) कहाँ स्थित है?",
+      "oe": [
+        "Cuttack, Odisha",
+        "Coimbatore",
+        "Jodhpur",
+        "Shimla"
+      ],
+      "oh": [
+        "कटक, ओडिशा",
+        "कोयंबटूर",
+        "जोधपुर",
+        "शिमला"
+      ],
+      "a": 0,
+      "ee": "ICAR-National Rice Research Institute (NRRI) is located in Cuttack, Odisha.",
+      "eh": "राष्ट्रीय चावल अनुसंधान संस्थान कटक, ओडिशा में स्थित है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 7, 15, 24, 34, 45, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 7, 15, 24, 34, 45, ?",
+      "oe": [
+        "59",
+        "57",
+        "54",
+        "62"
+      ],
+      "oh": [
+        "59",
+        "57",
+        "54",
+        "62"
+      ],
+      "a": 1,
+      "ee": "Consecutive differences increase by +1 each step; adding 12 gives 57.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 45 + 12 = 57।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "If SEED is coded as TFFE, how is CROP coded?",
+      "qh": "यदि SEED को TFFE लिखा जाए, तो CROP को कैसे लिखा जाएगा?",
+      "oe": [
+        "DSPQ",
+        "DSQP",
+        "CSPQ",
+        "DRPQ"
+      ],
+      "oh": [
+        "DSPQ",
+        "DSQP",
+        "CSPQ",
+        "DRPQ"
+      ],
+      "a": 0,
+      "ee": "Each letter shifts +1 forward: C→D, R→S, O→P, P→Q (DSPQ).",
+      "eh": "प्रत्येक अक्षर +1 आगे बढ़ता है: CROP → DSPQ।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which keyboard shortcut is used to 'Undo' the last action in MS Office?",
+      "qh": "MS Office में अंतिम कार्य को 'Undo' करने की शॉर्टकट कुंजी क्या है?",
+      "oe": [
+        "Ctrl + Z",
+        "Ctrl + Y",
+        "Ctrl + X",
+        "Ctrl + C"
+      ],
+      "oh": [
+        "Ctrl + Z",
+        "Ctrl + Y",
+        "Ctrl + X",
+        "Ctrl + C"
+      ],
+      "a": 0,
+      "ee": "Ctrl + Z undoes the last action; Ctrl + Y redoes it.",
+      "eh": "Ctrl + Z से Undo तथा Ctrl + Y से Redo होता है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 5, 11, 18, 26, 35, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 5, 11, 18, 26, 35, ?",
+      "oe": [
+        "50",
+        "47",
+        "42",
+        "45"
+      ],
+      "oh": [
+        "50",
+        "47",
+        "42",
+        "45"
+      ],
+      "a": 3,
+      "ee": "Consecutive differences increase by +1 each step; adding 10 gives 45.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 35 + 10 = 45।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Pointing to a man, Riya said, 'He is the only son of my grandfather's only son.' How is he related to Riya?",
+      "qh": "एक पुरुष की ओर इशारा करते हुए रिया ने कहा, 'वह मेरे दादा के इकलौते पुत्र का इकलौता पुत्र है।' वह रिया का क्या है?",
+      "oe": [
+        "Brother",
+        "Uncle",
+        "Father",
+        "Cousin"
+      ],
+      "oh": [
+        "भाई",
+        "चाचा",
+        "पिता",
+        "चचेरा भाई"
+      ],
+      "a": 0,
+      "ee": "Grandfather's only son is Riya's father; father's only son is Riya's brother.",
+      "eh": "दादा का इकलौता पुत्र रिया का पिता है, और पिता का इकलौता पुत्र रिया का भाई है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 10, 21, 33, 46, 60, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 10, 21, 33, 46, 60, ?",
+      "oe": [
+        "75",
+        "77",
+        "72",
+        "80"
+      ],
+      "oh": [
+        "75",
+        "77",
+        "72",
+        "80"
+      ],
+      "a": 0,
+      "ee": "Consecutive differences increase by +1 each step; adding 15 gives 75.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 60 + 15 = 75।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 18, 37, 57, 78, 100, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 18, 37, 57, 78, 100, ?",
+      "oe": [
+        "123",
+        "125",
+        "120",
+        "128"
+      ],
+      "oh": [
+        "123",
+        "125",
+        "120",
+        "128"
+      ],
+      "a": 0,
+      "ee": "Consecutive differences increase by +1 each step; adding 23 gives 123.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 100 + 23 = 123।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "If the ratio of N:P:K is 4:2:1 in 140 kg fertilizer mix, how much P is present?",
+      "qh": "यदि 140 किग्रा उर्वरक मिश्रण में N:P:K का अनुपात 4:2:1 है, तो P की मात्रा कितनी है?",
+      "oe": [
+        "20 kg",
+        "40 kg",
+        "60 kg",
+        "80 kg"
+      ],
+      "oh": [
+        "20 किग्रा",
+        "40 किग्रा",
+        "60 किग्रा",
+        "80 किग्रा"
+      ],
+      "a": 1,
+      "ee": "Sum of parts = 7; P = (2/7) × 140 = 40 kg.",
+      "eh": "कुल भाग = 7; P = (2/7) × 140 = 40 किग्रा।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "Simple interest on ₹5,000 at 8% per annum for 3 years is:",
+      "qh": "₹5,000 पर 8% वार्षिक दर से 3 वर्षों का साधारण ब्याज कितना होगा?",
+      "oe": [
+        "₹1,000",
+        "₹1,200",
+        "₹1,400",
+        "₹1,500"
+      ],
+      "oh": [
+        "₹1,000",
+        "₹1,200",
+        "₹1,400",
+        "₹1,500"
+      ],
+      "a": 1,
+      "ee": "SI = (5000 × 8 × 3) / 100 = ₹1,200.",
+      "eh": "साधारण ब्याज = (5000 × 8 × 3) / 100 = ₹1,200।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 6, 13, 21, 30, 40, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 6, 13, 21, 30, 40, ?",
+      "oe": [
+        "51",
+        "53",
+        "48",
+        "56"
+      ],
+      "oh": [
+        "51",
+        "53",
+        "48",
+        "56"
+      ],
+      "a": 0,
+      "ee": "Consecutive differences increase by +1 each step; adding 11 gives 51.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 40 + 11 = 51।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 30% of 1150 kg of certified seed?",
+      "qh": "1150 किग्रा प्रमाणित बीज का 30% कितना होगा?",
+      "oe": [
+        "345 kg",
+        "360 kg",
+        "335 kg",
+        "370 kg"
+      ],
+      "oh": [
+        "345 किग्रा",
+        "360 किग्रा",
+        "335 किग्रा",
+        "370 किग्रा"
+      ],
+      "a": 0,
+      "ee": "(30/100) × 1150 = 345 kg.",
+      "eh": "(30/100) × 1150 = 345 किग्रा।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Choose the passive voice of: 'Farmers sow wheat in November.'",
+      "qh": "Passive voice चुनें: 'Farmers sow wheat in November.'",
+      "oe": [
+        "Wheat is sown by farmers in November.",
+        "Wheat was sown by farmers in November.",
+        "Wheat is sowing by farmers.",
+        "Wheat has been sow by farmers."
+      ],
+      "oh": [
+        "Wheat is sown by farmers in November.",
+        "Wheat was sown by farmers in November.",
+        "Wheat is sowing by farmers.",
+        "Wheat has been sow by farmers."
+      ],
+      "a": 0,
+      "ee": "Simple present active converts to 'is/are + V3 (sown)'.",
+      "eh": "Simple Present का Passive 'is + V3 (sown)' होता है।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Select the synonym of 'DORMANT':",
+      "qh": "'DORMANT' का पर्यायवाची शब्द चुनें:",
+      "oe": [
+        "Inactive",
+        "Vigorous",
+        "Rapid",
+        "Fertile"
+      ],
+      "oh": [
+        "Inactive (निष्क्रिय)",
+        "Vigorous",
+        "Rapid",
+        "Fertile"
+      ],
+      "a": 0,
+      "ee": "Dormant means temporarily inactive or resting.",
+      "eh": "Dormant का अर्थ निष्क्रिय या सुषुप्त होता है।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Select the antonym of 'ARID':",
+      "qh": "'ARID' का विलोम शब्द चुनें:",
+      "oe": [
+        "Humid",
+        "Dry",
+        "Barren",
+        "Parched"
+      ],
+      "oh": [
+        "Humid (आर्द्र)",
+        "Dry",
+        "Barren",
+        "Parched"
+      ],
+      "a": 0,
+      "ee": "Arid means extremely dry; its antonym is humid/moist.",
+      "eh": "Arid (शुष्क) का विलोम Humid (आर्द्र) है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 19, 39, 60, 82, 105, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 19, 39, 60, 82, 105, ?",
+      "oe": [
+        "131",
+        "129",
+        "126",
+        "134"
+      ],
+      "oh": [
+        "131",
+        "129",
+        "126",
+        "134"
+      ],
+      "a": 1,
+      "ee": "Consecutive differences increase by +1 each step; adding 24 gives 129.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 105 + 24 = 129।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Seed : Germination :: Bud : ?",
+      "qh": "बीज : अंकुरण :: कली : ?",
+      "oe": [
+        "Flower",
+        "Root",
+        "Soil",
+        "Water"
+      ],
+      "oh": [
+        "फूल",
+        "जड़",
+        "मिट्टी",
+        "पानी"
+      ],
+      "a": 0,
+      "ee": "A seed develops by germination; a bud develops into a flower.",
+      "eh": "बीज से अंकुरण होता है और कली से फूल बनता है।"
+    }
+  ]
+}

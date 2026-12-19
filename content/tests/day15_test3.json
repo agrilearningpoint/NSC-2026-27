@@ -1,0 +1,613 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 15,
+  "date": "2027-01-05",
+  "phase": "Phase 1: Core Part I + Part II Syllabus",
+  "test_key": "test3",
+  "title": "Day 15 Combined Revision Test (20 Part I + 10 Part II)",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1620,
+  "questions": [
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the official tag color prescribed under Indian Seed Certification for Foundation Seed?",
+      "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत आधार बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?",
+      "oe": [
+        "Golden Yellow",
+        "White",
+        "Azure Blue",
+        "Opal Green"
+      ],
+      "oh": [
+        "सुनहरा पीला",
+        "सफेद",
+        "आसमानी नीला",
+        "ओपल हरा"
+      ],
+      "a": 1,
+      "ee": "Progeny of Breeder seed; certified by State Seed Certification Agency (SSCA).",
+      "eh": "आधार बीज का आधिकारिक टैग रंग सफेद होता है।"
+    },
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which plant growth retardant is sprayed on onion before harvest to prevent sprouting in storage?",
+      "qh": "भंडारण में प्याज के अंकुरण को रोकने हेतु कटाई से पूर्व किस वृद्धि अवरोधक का छिड़काव किया जाता है?",
+      "oe": [
+        "Maleic Hydrazide (MH)",
+        "GA3",
+        "NAA",
+        "2,4-D"
+      ],
+      "oh": [
+        "मेलिक हाइड्राजाइड (MH)",
+        "GA3",
+        "NAA",
+        "2,4-D"
+      ],
+      "a": 0,
+      "ee": "Spraying Maleic Hydrazide (2000–2500 ppm) 15 days before harvest prevents onion sprouting.",
+      "eh": "कटाई के 15 दिन पूर्व मेलिक हाइड्राजाइड का छिड़काव भंडारण में प्याज का अंकुरण रोकता है।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Late blight of potato (Irish Famine 1845) is caused by:",
+      "qh": "आलू का पछेती झुलसा (आयरिश अकाल 1845) किस रोगजनक के कारण होता है?",
+      "oe": [
+        "Phytophthora infestans",
+        "Alternaria solani",
+        "Synchytrium endobioticum",
+        "Ralstonia solanacearum"
+      ],
+      "oh": [
+        "फाइटोफ्थोरा इन्फेस्टैंस",
+        "अल्टरनेरिया सोलेनाई",
+        "सिनकाइट्रियम एंडोबायोटिकम",
+        "रैल्स्टोनिया सोलेनेसियरम"
+      ],
+      "a": 0,
+      "ee": "Phytophthora infestans (an oomycete) caused the historic 1845 Irish potato famine.",
+      "eh": "फाइटोफ्थोरा इन्फेस्टैंस ने 1845 का ऐतिहासिक आयरिश आलू अकाल उत्पन्न किया।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Puddling in transplanted rice is performed mainly to:",
+      "qh": "रोपित धान में पडलिंग (कीचड़ करना) मुख्यतः किस उद्देश्य से किया जाता है?",
+      "oe": [
+        "Increase deep percolation",
+        "Reduce percolation losses",
+        "Increase soil aeration",
+        "Promote tap root growth"
+      ],
+      "oh": [
+        "जल रिसाव बढ़ाना",
+        "जल रिसाव हानि घटाना",
+        "मृदा वातन बढ़ाना",
+        "मूसला जड़ बढ़ाना"
+      ],
+      "a": 1,
+      "ee": "Puddling destroys soil aggregates, forming a hardpan that minimizes percolation losses.",
+      "eh": "पडलिंग मृदा कणों को तोड़कर अभेद्य परत बनाती है जिससे पानी का रिसाव कम होता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Pegging (gynophore penetration into soil) is a unique reproductive feature of:",
+      "qh": "पेगिंग (गाइनोफोर का मृदा में प्रवेश) किस फसल की विशिष्ट प्रजनन क्रिया है?",
+      "oe": [
+        "Soybean",
+        "Groundnut",
+        "Sesame",
+        "Sunflower"
+      ],
+      "oh": [
+        "सोयाबीन",
+        "मूँगफली",
+        "तिल",
+        "सूरजमुखी"
+      ],
+      "a": 1,
+      "ee": "In groundnut, fertilized ovary elongates as a peg (gynophore) that enters soil to form pods.",
+      "eh": "मूँगफली में निषेचित अंडाशय पेग बनकर मिट्टी के अंदर प्रवेश करता है और फली बनाता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Which critical growth stage of wheat is most sensitive to irrigation water stress?",
+      "qh": "गेहूँ की कौन सी क्रांतिक अवस्था सिंचाई जल तनाव के प्रति सर्वाधिक संवेदनशील है?",
+      "oe": [
+        "Crown Root Initiation (CRI)",
+        "Late tillering",
+        "Flowering stage",
+        "Dough stage"
+      ],
+      "oh": [
+        "शीर्ष जड़ बनना (CRI)",
+        "देर से कल्ले फूटना",
+        "पुष्पन अवस्था",
+        "दूधिया अवस्था"
+      ],
+      "a": 0,
+      "ee": "CRI stage occurs 21 days after sowing and is the single most critical irrigation stage in wheat.",
+      "eh": "बुवाई के 21 दिन बाद आने वाली CRI अवस्था गेहूँ में सिंचाई की सबसे क्रांतिक अवस्था है।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "What is the edible botanical part of Litchi (Litchi chinensis)?",
+      "qh": "लीची (Litchi chinensis) का खाने योग्य वानस्पतिक भाग कौन सा है?",
+      "oe": [
+        "Fleshy aril",
+        "Mesocarp",
+        "Thalamus",
+        "Endosperm"
+      ],
+      "oh": [
+        "मांसल एरिल (Fleshy aril)",
+        "मध्यफलभित्ति",
+        "पुष्पासन",
+        "भ्रूणपोष"
+      ],
+      "a": 0,
+      "ee": "The juicy translucent edible portion of litchi is the fleshy aril (third integument).",
+      "eh": "लीची का रसीला खाने योग्य भाग मांसल एरिल होता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Brinjal?",
+      "qh": "बैंगन के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "70%",
+        "60%",
+        "65%",
+        "75%"
+      ],
+      "oh": [
+        "70%",
+        "60%",
+        "65%",
+        "75%"
+      ],
+      "a": 0,
+      "ee": "Under IMSCS, certified Brinjal seed requires at least 70% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित बैंगन बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Pea?",
+      "qh": "मटर के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "100 m",
+        "3 m",
+        "50 m",
+        "10 m"
+      ],
+      "oh": [
+        "100 m",
+        "3 m",
+        "50 m",
+        "10 m"
+      ],
+      "a": 3,
+      "ee": "IMSCS prescribes 10 m isolation for Foundation seed and 5 m for Certified seed of Pea.",
+      "eh": "मटर में आधार बीज के लिए 10 m और प्रमाणित बीज के लिए 5 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Wheat?",
+      "qh": "गेहूँ के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "10 m",
+        "3 m",
+        "50 m",
+        "100 m"
+      ],
+      "oh": [
+        "10 m",
+        "3 m",
+        "50 m",
+        "100 m"
+      ],
+      "a": 1,
+      "ee": "IMSCS prescribes 3 m isolation for Foundation seed and 3 m for Certified seed of Wheat.",
+      "eh": "गेहूँ में आधार बीज के लिए 3 m और प्रमाणित बीज के लिए 3 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "The Land Equivalent Ratio (LER) greater than 1.0 in intercropping indicates:",
+      "qh": "अंतरफसली खेती में 1.0 से अधिक भूमि समतुल्य अनुपात (LER) क्या दर्शाता है?",
+      "oe": [
+        "Yield disadvantage",
+        "Yield advantage over sole crop",
+        "Equal yield to monocrop",
+        "Complete crop failure"
+      ],
+      "oh": [
+        "उपज हानि",
+        "एकल फसल से अधिक उपज लाभ",
+        "एकल फसल के बराबर उपज",
+        "फसल विफलता"
+      ],
+      "a": 1,
+      "ee": "LER > 1.0 signifies higher biological efficiency and yield advantage of intercropping.",
+      "eh": "1.0 से अधिक LER अंतरफसली खेती में अधिक जैविक दक्षता व उपज लाभ को दर्शाता है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "The Center of Origin of Cultivated Rice (Oryza sativa) is:",
+      "qh": "कृषि योग्य धान (Oryza sativa) का उत्पत्ति केंद्र कौन सा क्षेत्र है?",
+      "oe": [
+        "South-East Asia (Indo-Burma)",
+        "Central America",
+        "Ethiopia",
+        "Mediterranean"
+      ],
+      "oh": [
+        "दक्षिण-पूर्व एशिया (भारत-बर्मा)",
+        "मध्य अमेरिका",
+        "इथियोपिया",
+        "भूमध्यसागरीय क्षेत्र"
+      ],
+      "a": 0,
+      "ee": "Vavilov identified the Indo-Burma region of South-East Asia as the primary center of rice.",
+      "eh": "वाविलोव के अनुसार धान का प्राथमिक उत्पत्ति केंद्र भारत-बर्मा (दक्षिण-पूर्व एशिया) है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Chickpea (Gram)?",
+      "qh": "चना के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "65%",
+        "60%",
+        "85%",
+        "70%"
+      ],
+      "oh": [
+        "65%",
+        "60%",
+        "85%",
+        "70%"
+      ],
+      "a": 2,
+      "ee": "Under IMSCS, certified Chickpea (Gram) seed requires at least 85% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित चना बीज के लिए न्यूनतम 85% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "The scientific name of the parasitic weed 'Witchweed' attacking sorghum and maize is:",
+      "qh": "ज्वार और मक्का पर आक्रमण करने वाले परजीवी खरपतवार 'विचवीड' का वैज्ञानिक नाम क्या है?",
+      "oe": [
+        "Orobanche",
+        "Striga",
+        "Cuscuta",
+        "Loranthus"
+      ],
+      "oh": [
+        "ओरोबैंकी",
+        "स्ट्राइगा",
+        "कस्कुटा",
+        "लोरैंथस"
+      ],
+      "a": 1,
+      "ee": "Striga is a semi-root parasite of sorghum, maize, pearl millet, and sugarcane.",
+      "eh": "स्ट्राइगा ज्वार, मक्का, बाजरा और गन्ने का अर्ध-जड़ परजीवी खरपतवार है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Onion?",
+      "qh": "प्याज के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "1000 m",
+        "3 m",
+        "10 m",
+        "50 m"
+      ],
+      "oh": [
+        "1000 m",
+        "3 m",
+        "10 m",
+        "50 m"
+      ],
+      "a": 0,
+      "ee": "IMSCS prescribes 1000 m isolation for Foundation seed and 500 m for Certified seed of Onion.",
+      "eh": "प्याज में आधार बीज के लिए 1000 m और प्रमाणित बीज के लिए 500 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "In Cytoplasmic-Genetic Male Sterility (CGMS), which line maintains the male-sterile A-line?",
+      "qh": "कोशिकाद्रव्यी-आनुवंशिक नर बंध्यता (CGMS) में नर बंध्य A-लाइन को कौन सी लाइन बनाए रखती है?",
+      "oe": [
+        "B-line (Maintainer)",
+        "R-line (Restorer)",
+        "C-line",
+        "F2-line"
+      ],
+      "oh": [
+        "B-लाइन (अनुरक्षक)",
+        "R-लाइन (पुनर्स्थापक)",
+        "C-लाइन",
+        "F2-लाइन"
+      ],
+      "a": 0,
+      "ee": "B-line is isogenic to A-line with fertile cytoplasm; R-line restores fertility in F1 hybrid.",
+      "eh": "B-लाइन A-लाइन के समजीनी होती है और नर बंध्यता बनाए रखती है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Maize (Hybrid)?",
+      "qh": "संकर मक्का के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "400 m",
+        "3 m",
+        "10 m",
+        "50 m"
+      ],
+      "oh": [
+        "400 m",
+        "3 m",
+        "10 m",
+        "50 m"
+      ],
+      "a": 0,
+      "ee": "IMSCS prescribes 400 m isolation for Foundation seed and 200 m for Certified seed of Maize (Hybrid).",
+      "eh": "संकर मक्का में आधार बीज के लिए 400 m और प्रमाणित बीज के लिए 200 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "Which fruit crop is classified as a non-climacteric fruit?",
+      "qh": "निम्न में से कौन सा फल नॉन-क्लाइमेक्टेरिक (Non-climacteric) श्रेणी में आता है?",
+      "oe": [
+        "Grape",
+        "Mango",
+        "Banana",
+        "Papaya"
+      ],
+      "oh": [
+        "अंगूर",
+        "आम",
+        "केला",
+        "पपीता"
+      ],
+      "a": 0,
+      "ee": "Grape, citrus, pomegranate, and litchi are non-climacteric and do not ripen after harvest.",
+      "eh": "अंगूर, नींबूवर्गीय और अनार नॉन-क्लाइमेक्टेरिक फल हैं जो टूटने के बाद नहीं पकते।"
+    },
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "Synthesis of glucose from non-carbohydrate precursors (fats/amino acids) is known as:",
+      "qh": "गैर-कार्बोहाइड्रेट स्रोतों (वसा/अमीनो अम्ल) से ग्लूकोज के संश्लेषण को क्या कहते हैं?",
+      "oe": [
+        "Glycolysis",
+        "Gluconeogenesis",
+        "Photorespiration",
+        "Fermentation"
+      ],
+      "oh": [
+        "ग्लाइकोलाइसिस",
+        "ग्लूकोनियोजेनेसिस",
+        "प्रकाश-श्वसन",
+        "किण्वन"
+      ],
+      "a": 1,
+      "ee": "Gluconeogenesis converts fatty acids (via glyoxylate cycle) into sucrose in germinating oilseeds.",
+      "eh": "ग्लूकोनियोजेनेसिस अंकुरित तिलहनी बीजों में वसा को शर्करा में बदलता है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "H-4, the world's first commercial cotton hybrid, was developed in India by:",
+      "qh": "विश्व की प्रथम व्यावसायिक संकर कपास किस्म H-4 भारत में किसके द्वारा विकसित की गई?",
+      "oe": [
+        "Dr. C.T. Patel",
+        "Dr. M.S. Swaminathan",
+        "Dr. B.P. Pal",
+        "Dr. Pushkarnath"
+      ],
+      "oh": [
+        "डॉ. सी.टी. पटेल",
+        "डॉ. एम.एस. स्वामीनाथन",
+        "डॉ. बी.पी. पाल",
+        "डॉ. पुष्करनाथ"
+      ],
+      "a": 0,
+      "ee": "Dr. C.T. Patel developed Hybrid-4 (Gujarat-67 × American Nectariless) in 1970 at Surat.",
+      "eh": "डॉ. सी.टी. पटेल ने 1970 में सूरत में विश्व की प्रथम संकर कपास H-4 विकसित की।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 20% of 550 kg of certified seed?",
+      "qh": "550 किग्रा प्रमाणित बीज का 20% कितना होगा?",
+      "oe": [
+        "110 kg",
+        "125 kg",
+        "100 kg",
+        "135 kg"
+      ],
+      "oh": [
+        "110 किग्रा",
+        "125 किग्रा",
+        "100 किग्रा",
+        "135 किग्रा"
+      ],
+      "a": 0,
+      "ee": "(20/100) × 550 = 110 kg.",
+      "eh": "(20/100) × 550 = 110 किग्रा।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "National Agriculture Market (e-NAM) was launched in April 2016 as a:",
+      "qh": "राष्ट्रीय कृषि बाजार (e-NAM) अप्रैल 2016 में किस रूप में शुरू किया गया?",
+      "oe": [
+        "Pan-India electronic trading portal",
+        "Crop insurance portal",
+        "Seed certification lab",
+        "Weather satellite"
+      ],
+      "oh": [
+        "अखिल भारतीय इलेक्ट्रॉनिक ट्रेडिंग पोर्टल",
+        "फसल बीमा पोर्टल",
+        "बीज प्रयोगशाला",
+        "मौसम उपग्रह"
+      ],
+      "a": 0,
+      "ee": "e-NAM networks existing APMC mandis into a unified national agricultural market.",
+      "eh": "e-NAM देश की APMC मंडियों को एकीकृत ऑनलाइन बाजार से जोड़ता है।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "The Central Rice Research Institute (NRRI) is located at:",
+      "qh": "राष्ट्रीय चावल अनुसंधान संस्थान (NRRI) कहाँ स्थित है?",
+      "oe": [
+        "Cuttack, Odisha",
+        "Coimbatore",
+        "Jodhpur",
+        "Shimla"
+      ],
+      "oh": [
+        "कटक, ओडिशा",
+        "कोयंबटूर",
+        "जोधपुर",
+        "शिमला"
+      ],
+      "a": 0,
+      "ee": "ICAR-National Rice Research Institute (NRRI) is located in Cuttack, Odisha.",
+      "eh": "राष्ट्रीय चावल अनुसंधान संस्थान कटक, ओडिशा में स्थित है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 8, 17, 27, 38, 50, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 8, 17, 27, 38, 50, ?",
+      "oe": [
+        "60",
+        "65",
+        "63",
+        "68"
+      ],
+      "oh": [
+        "60",
+        "65",
+        "63",
+        "68"
+      ],
+      "a": 2,
+      "ee": "Consecutive differences increase by +1 each step; adding 13 gives 63.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 50 + 13 = 63।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 15% of 1000 kg of certified seed?",
+      "qh": "1000 किग्रा प्रमाणित बीज का 15% कितना होगा?",
+      "oe": [
+        "165 kg",
+        "150 kg",
+        "140 kg",
+        "175 kg"
+      ],
+      "oh": [
+        "165 किग्रा",
+        "150 किग्रा",
+        "140 किग्रा",
+        "175 किग्रा"
+      ],
+      "a": 1,
+      "ee": "(15/100) × 1000 = 150 kg.",
+      "eh": "(15/100) × 1000 = 150 किग्रा।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Under Pradhan Mantri Fasal Bima Yojana (PMFBY), the uniform farmer premium for Kharif crops is:",
+      "qh": "प्रधानमंत्री फसल बीमा योजना (PMFBY) में खरीफ फसलों हेतु किसान प्रीमियम दर कितनी है?",
+      "oe": [
+        "2.0%",
+        "1.5%",
+        "5.0%",
+        "3.5%"
+      ],
+      "oh": [
+        "2.0%",
+        "1.5%",
+        "5.0%",
+        "3.5%"
+      ],
+      "a": 0,
+      "ee": "PMFBY caps farmer premium at 2% for Kharif, 1.5% for Rabi, and 5% for commercial/horticultural crops.",
+      "eh": "PMFBY में खरीफ हेतु 2%, रबी हेतु 1.5% और बागवानी फसलों हेतु 5% प्रीमियम है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 12, 25, 39, 54, 70, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 12, 25, 39, 54, 70, ?",
+      "oe": [
+        "84",
+        "89",
+        "87",
+        "92"
+      ],
+      "oh": [
+        "84",
+        "89",
+        "87",
+        "92"
+      ],
+      "a": 2,
+      "ee": "Consecutive differences increase by +1 each step; adding 17 gives 87.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 70 + 17 = 87।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 15% of 500 kg of certified seed?",
+      "qh": "500 किग्रा प्रमाणित बीज का 15% कितना होगा?",
+      "oe": [
+        "100 kg",
+        "90 kg",
+        "65 kg",
+        "75 kg"
+      ],
+      "oh": [
+        "100 किग्रा",
+        "90 किग्रा",
+        "65 किग्रा",
+        "75 किग्रा"
+      ],
+      "a": 3,
+      "ee": "(15/100) × 500 = 75 kg.",
+      "eh": "(15/100) × 500 = 75 किग्रा।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 20% of 800 kg of certified seed?",
+      "qh": "800 किग्रा प्रमाणित बीज का 20% कितना होगा?",
+      "oe": [
+        "175 kg",
+        "160 kg",
+        "150 kg",
+        "185 kg"
+      ],
+      "oh": [
+        "175 किग्रा",
+        "160 किग्रा",
+        "150 किग्रा",
+        "185 किग्रा"
+      ],
+      "a": 1,
+      "ee": "(20/100) × 800 = 160 kg.",
+      "eh": "(20/100) × 800 = 160 किग्रा।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In MS Excel, every formula must begin with which symbol?",
+      "qh": "MS Excel में प्रत्येक फॉर्मूला किस चिह्न से शुरू होना चाहिए?",
+      "oe": [
+        "=",
+        "#",
+        "@",
+        "$"
+      ],
+      "oh": [
+        "=",
+        "#",
+        "@",
+        "$"
+      ],
+      "a": 0,
+      "ee": "All Excel formulas start with the equals sign (=).",
+      "eh": "Excel में सभी फॉर्मूले (=) चिह्न से शुरू होते हैं।"
+    }
+  ]
+}

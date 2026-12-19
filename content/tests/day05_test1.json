@@ -1,0 +1,513 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 5,
+  "date": "2026-12-26",
+  "phase": "Phase 1: Core Part I + Part II Syllabus",
+  "test_key": "test1",
+  "title": "Day 05 Part I Test — Seed Science V: Seed Testing (Purity, Moisture, TZ & GOT)",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1350,
+  "questions": [
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Loose smut of wheat (Ustilago nuda tritici) is classified as:",
+      "qh": "गेहूँ का अनावृत कंडुआ (Loose smut) रोग किस प्रकार का बीजजनित रोग है?",
+      "oe": [
+        "Externally seed-borne",
+        "Internally seed-borne",
+        "Strictly soil-borne",
+        "Insect-transmitted viral"
+      ],
+      "oh": [
+        "बाह्य बीजजनित",
+        "आंतरिक बीजजनित",
+        "पूर्णतः मृदाजनित",
+        "कीट-जनित विषाणु"
+      ],
+      "a": 1,
+      "ee": "Dormant mycelium resides inside the wheat embryo; controlled by Carboxin (Vitavax) or solar heat.",
+      "eh": "इसका कवकजाल बीज के भ्रूण के भीतर रहता है; कारबॉक्सिन (विटावैक्स) से नियंत्रित होता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which machine separates seeds primarily based on differences in specific gravity (density)?",
+      "qh": "कौन सी मशीन मुख्यतः विशिष्ट गुरुत्व (घनत्व) के अंतर के आधार पर बीजों को अलग करती है?",
+      "oe": [
+        "Air-screen cleaner",
+        "Specific gravity separator",
+        "Spiral separator",
+        "Indented cylinder"
+      ],
+      "oh": [
+        "एयर-स्क्रीन क्लीनर",
+        "स्पेसिफिक ग्रेविटी सेपरेटर",
+        "स्पाइरल सेपरेटर",
+        "इंडेंटेड सिलेंडर"
+      ],
+      "a": 1,
+      "ee": "Gravity separator separates same-sized seeds differing in density (e.g., insect-damaged vs filled).",
+      "eh": "स्पेसिफिक ग्रेविटी सेपरेटर समान आकार लेकिन भिन्न घनत्व वाले बीजों को अलग करता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Pearl Millet (Hybrid)?",
+      "qh": "संकर बाजरा के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "60%",
+        "75%",
+        "65%",
+        "70%"
+      ],
+      "oh": [
+        "60%",
+        "75%",
+        "65%",
+        "70%"
+      ],
+      "a": 1,
+      "ee": "Under IMSCS, certified Pearl Millet (Hybrid) seed requires at least 75% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित संकर बाजरा बीज के लिए न्यूनतम 75% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the official tag color prescribed under Indian Seed Certification for Nucleus Seed?",
+      "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत केंद्रक बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?",
+      "oe": [
+        "Golden Yellow",
+        "No Official Tag",
+        "White",
+        "Azure Blue"
+      ],
+      "oh": [
+        "सुनहरा पीला",
+        "कोई आधिकारिक टैग नहीं",
+        "सफेद",
+        "आसमानी नीला"
+      ],
+      "a": 1,
+      "ee": "Initial genetically 100% pure seed maintained directly by the originating breeder.",
+      "eh": "केंद्रक बीज का आधिकारिक टैग रंग कोई आधिकारिक टैग नहीं होता है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Single-cross hybrid maize production was revolutionized by the double-cross method proposed by:",
+      "qh": "मक्का में द्विसंकरण (Double-cross) संकर बीज उत्पादन विधि किसने प्रतिपादित की?",
+      "oe": [
+        "D.F. Jones (1918)",
+        "G.H. Shull (1908)",
+        "R.A. Fisher (1925)",
+        "H. Nilsson-Ehle"
+      ],
+      "oh": [
+        "डी.एफ. जोन्स (1918)",
+        "जी.एच. शल (1908)",
+        "आर.ए. फिशर (1925)",
+        "एच. निल्सन-एहले"
+      ],
+      "a": 0,
+      "ee": "D.F. Jones (1918) proposed double cross (A×B) × (C×D) to make hybrid maize seed economical.",
+      "eh": "डी.एफ. जोन्स (1918) ने संकर मक्का बीज उत्पादन को किफायती बनाने हेतु डबल क्रॉस विधि दी।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which seed vigour test exposes seeds to 40–45°C and ~100% RH for 48–72 hours?",
+      "qh": "कौन सा बीज ओज परीक्षण बीजों को 48–72 घंटे तक 40–45°C और ~100% आर्द्रता में रखता है?",
+      "oe": [
+        "Cold test",
+        "Accelerated ageing test",
+        "Brick gravel test",
+        "Electrical conductivity test"
+      ],
+      "oh": [
+        "कोल्ड टेस्ट",
+        "त्वरित जरावस्था परीक्षण",
+        "ब्रिक ग्रेवल टेस्ट",
+        "विद्युत चालकता परीक्षण"
+      ],
+      "a": 1,
+      "ee": "Accelerated Ageing (AA) test predicts relative storability and carryover potential of seed lots.",
+      "eh": "त्वरित जरावस्था (AA) परीक्षण बीज लॉट की सापेक्ष भंडारण क्षमता का पूर्वानुमान लगाता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Okra (Bhindi)?",
+      "qh": "भिंडी के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "60%",
+        "65%",
+        "70%",
+        "75%"
+      ],
+      "oh": [
+        "60%",
+        "65%",
+        "70%",
+        "75%"
+      ],
+      "a": 1,
+      "ee": "Under IMSCS, certified Okra (Bhindi) seed requires at least 65% germination and 99% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित भिंडी बीज के लिए न्यूनतम 65% अंकुरण और 99% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "NABARD (National Bank for Agriculture and Rural Development) was established on:",
+      "qh": "नाबार्ड (NABARD) की स्थापना किस तिथि को हुई थी?",
+      "oe": [
+        "12 July 1982",
+        "1 April 1975",
+        "2 October 1975",
+        "15 August 1980"
+      ],
+      "oh": [
+        "12 जुलाई 1982",
+        "1 अप्रैल 1975",
+        "2 अक्टूबर 1975",
+        "15 अगस्त 1980"
+      ],
+      "a": 0,
+      "ee": "NABARD was established on 12 July 1982 on the recommendation of the B. Sivaraman Committee.",
+      "eh": "बी. शिवरामन समिति की सिफारिश पर 12 जुलाई 1982 को नाबार्ड की स्थापना हुई।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "Which soil order covers the largest geographical area in India?",
+      "qh": "भारत के सर्वाधिक भौगोलिक क्षेत्रफल पर कौन सा मृदा वर्ग (Soil Order) फैला है?",
+      "oe": [
+        "Vertisols",
+        "Inceptisols",
+        "Aridisols",
+        "Oxisols"
+      ],
+      "oh": [
+        "वर्टिसोल्स",
+        "इन्सेप्टिसोल्स",
+        "एरिडिसोल्स",
+        "ऑक्सिसोल्स"
+      ],
+      "a": 1,
+      "ee": "Inceptisols (~39.7% of India's area) dominate the fertile Indo-Gangetic alluvial plains.",
+      "eh": "इन्सेप्टिसोल्स (लगभग 39.7%) भारत के सर्वाधिक क्षेत्रफल पर विस्तृत हैं।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Bordeaux mixture, the first commercial fungicide, was discovered by Millardet (1885) using:",
+      "qh": "प्रथम व्यावसायिक कवकनाशी बोर्डो मिश्रण की खोज मिलार्डेट (1885) ने किनसे की थी?",
+      "oe": [
+        "Copper sulphate + Lime + Water",
+        "Sulphur + Lime + Water",
+        "Zinc sulphate + Urea",
+        "Mercury + Talc"
+      ],
+      "oh": [
+        "कॉपर सल्फेट + चूना + पानी",
+        "सल्फर + चूना + पानी",
+        "जिंक सल्फेट + यूरिया",
+        "पारा + टैल्क"
+      ],
+      "a": 0,
+      "ee": "Bordeaux mixture (CuSO4 : CaO : Water) was discovered against downy mildew of grape.",
+      "eh": "बोर्डो मिश्रण (नीला थोथा + चूना + पानी) अंगूर के मृदुरोमिल आसिता रोग हेतु खोजा गया।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Charcoal rot of sorghum, maize, and soybean is caused by:",
+      "qh": "ज्वार, मक्का और सोयाबीन का चारकोल रॉट (Charcoal rot) रोग किसके कारण होता है?",
+      "oe": [
+        "Macrophomina phaseolina",
+        "Puccinia graminis",
+        "Ustilago tritici",
+        "Sclerospora graminicola"
+      ],
+      "oh": [
+        "मैक्रोफोमिना फेजियोलिना",
+        "पक्सीनिया ग्रैमिनिस",
+        "अस्टिलागो ट्रिटिसाई",
+        "स्क्लेरोस्पोरा ग्रैमिनिकोला"
+      ],
+      "a": 0,
+      "ee": "Macrophomina phaseolina thrives under hot, dry post-flowering stress causing stalk lodging.",
+      "eh": "मैक्रोफोमिना फेजियोलिना गर्म व शुष्क तनाव में तने को सड़ाकर फसल गिरा देता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the official tag color prescribed under Indian Seed Certification for Registered Seed?",
+      "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत पंजीकृत बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?",
+      "oe": [
+        "White",
+        "Golden Yellow",
+        "Purple",
+        "Azure Blue"
+      ],
+      "oh": [
+        "सफेद",
+        "सुनहरा पीला",
+        "बैंगनी",
+        "आसमानी नीला"
+      ],
+      "a": 2,
+      "ee": "Intermediate class between Foundation and Certified seed (generally omitted in India).",
+      "eh": "पंजीकृत बीज का आधिकारिक टैग रंग बैंगनी होता है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "In Cytoplasmic-Genetic Male Sterility (CGMS), which line maintains the male-sterile A-line?",
+      "qh": "कोशिकाद्रव्यी-आनुवंशिक नर बंध्यता (CGMS) में नर बंध्य A-लाइन को कौन सी लाइन बनाए रखती है?",
+      "oe": [
+        "B-line (Maintainer)",
+        "R-line (Restorer)",
+        "C-line",
+        "F2-line"
+      ],
+      "oh": [
+        "B-लाइन (अनुरक्षक)",
+        "R-लाइन (पुनर्स्थापक)",
+        "C-लाइन",
+        "F2-लाइन"
+      ],
+      "a": 0,
+      "ee": "B-line is isogenic to A-line with fertile cytoplasm; R-line restores fertility in F1 hybrid.",
+      "eh": "B-लाइन A-लाइन के समजीनी होती है और नर बंध्यता बनाए रखती है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Cotton (Variety)?",
+      "qh": "कपास (किस्म) के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "75%",
+        "60%",
+        "70%",
+        "65%"
+      ],
+      "oh": [
+        "75%",
+        "60%",
+        "70%",
+        "65%"
+      ],
+      "a": 3,
+      "ee": "Under IMSCS, certified Cotton (Variety) seed requires at least 65% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित कपास (किस्म) बीज के लिए न्यूनतम 65% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Berseem?",
+      "qh": "बरसीम के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "50 m",
+        "3 m",
+        "10 m",
+        "400 m"
+      ],
+      "oh": [
+        "50 m",
+        "3 m",
+        "10 m",
+        "400 m"
+      ],
+      "a": 3,
+      "ee": "IMSCS prescribes 400 m isolation for Foundation seed and 100 m for Certified seed of Berseem.",
+      "eh": "बरसीम में आधार बीज के लिए 400 m और प्रमाणित बीज के लिए 100 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which plant hormone is known as the 'Stress Hormone' because it triggers stomatal closure?",
+      "qh": "रंध्र बंद करने के कारण किस पादप हार्मोन को 'तनाव हार्मोन' (Stress Hormone) कहा जाता है?",
+      "oe": [
+        "Auxin",
+        "Gibberellin",
+        "Abscisic Acid (ABA)",
+        "Cytokinin"
+      ],
+      "oh": [
+        "ऑक्सिन",
+        "जिबरेलिन",
+        "एब्सिसिक अम्ल (ABA)",
+        "साइटोकाइनिन"
+      ],
+      "a": 2,
+      "ee": "ABA accumulates rapidly during drought to close stomata and induce seed dormancy.",
+      "eh": "सूखे की स्थिति में ABA तेजी से संचित होकर रंध्र बंद करता है और जल हानि रोकता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Sorghum (Hybrid)?",
+      "qh": "संकर ज्वार के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "3 m",
+        "300 m",
+        "10 m",
+        "50 m"
+      ],
+      "oh": [
+        "3 m",
+        "300 m",
+        "10 m",
+        "50 m"
+      ],
+      "a": 1,
+      "ee": "IMSCS prescribes 300 m isolation for Foundation seed and 200 m for Certified seed of Sorghum (Hybrid).",
+      "eh": "संकर ज्वार में आधार बीज के लिए 300 m और प्रमाणित बीज के लिए 200 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Entomology",
+      "qe": "Trichogramma chilonis is a widely used biological egg parasitoid against:",
+      "qh": "ट्राइकोग्रामा काइलोनिस किस कीट के विरुद्ध सर्वाधिक प्रयुक्त जैविक अंडा परजीवी है?",
+      "oe": [
+        "Lepidopteran borers & bollworms",
+        "Sucking aphids & whiteflies",
+        "Termites & white grubs",
+        "Storage weevils"
+      ],
+      "oh": [
+        "लेपिडोप्टेरा छेदक व बॉलवर्म",
+        "रस चूसने वाले माहू व सफेद मक्खी",
+        "दीमक व सफेद गिडार",
+        "भंडारण घुन"
+      ],
+      "a": 0,
+      "ee": "Trichogramma parasitizes eggs of sugarcane borers, cotton bollworms, and rice leaf folder.",
+      "eh": "ट्राइकोग्रामा गन्ना छेदक व कपास बॉलवर्म के अंडों को नष्ट करने वाला जैविक मित्र कीट है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Pea?",
+      "qh": "मटर के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "100 m",
+        "3 m",
+        "50 m",
+        "10 m"
+      ],
+      "oh": [
+        "100 m",
+        "3 m",
+        "50 m",
+        "10 m"
+      ],
+      "a": 3,
+      "ee": "IMSCS prescribes 10 m isolation for Foundation seed and 5 m for Certified seed of Pea.",
+      "eh": "मटर में आधार बीज के लिए 10 m और प्रमाणित बीज के लिए 5 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Paddy (Rice)?",
+      "qh": "धान (चावल) के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "50 m",
+        "10 m",
+        "3 m",
+        "100 m"
+      ],
+      "oh": [
+        "50 m",
+        "10 m",
+        "3 m",
+        "100 m"
+      ],
+      "a": 2,
+      "ee": "IMSCS prescribes 3 m isolation for Foundation seed and 3 m for Certified seed of Paddy (Rice).",
+      "eh": "धान (चावल) में आधार बीज के लिए 3 m और प्रमाणित बीज के लिए 3 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "Whiptail disorder in cauliflower is caused by the deficiency of:",
+      "qh": "फूलगोभी में व्हिपटेल (Whiptail) विकार किस तत्व की कमी से होता है?",
+      "oe": [
+        "Boron",
+        "Molybdenum",
+        "Copper",
+        "Sulphur"
+      ],
+      "oh": [
+        "बोरॉन",
+        "मोलिब्डेनम",
+        "ताँबा",
+        "सल्फर"
+      ],
+      "a": 1,
+      "ee": "Molybdenum deficiency (especially in acidic soils) causes narrow strap-like cauliflower leaves.",
+      "eh": "अम्लीय मृदा में मोलिब्डेनम की कमी से फूलगोभी में व्हिपटेल विकार होता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Soybean?",
+      "qh": "सोयाबीन के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "10 m",
+        "3 m",
+        "50 m",
+        "100 m"
+      ],
+      "oh": [
+        "10 m",
+        "3 m",
+        "50 m",
+        "100 m"
+      ],
+      "a": 1,
+      "ee": "IMSCS prescribes 3 m isolation for Foundation seed and 3 m for Certified seed of Soybean.",
+      "eh": "सोयाबीन में आधार बीज के लिए 3 m और प्रमाणित बीज के लिए 3 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Carrot?",
+      "qh": "गाजर के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "1000 m",
+        "3 m",
+        "10 m",
+        "50 m"
+      ],
+      "oh": [
+        "1000 m",
+        "3 m",
+        "10 m",
+        "50 m"
+      ],
+      "a": 0,
+      "ee": "IMSCS prescribes 1000 m isolation for Foundation seed and 800 m for Certified seed of Carrot.",
+      "eh": "गाजर में आधार बीज के लिए 1000 m और प्रमाणित बीज के लिए 800 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Pearl Millet (Hybrid)?",
+      "qh": "संकर बाजरा के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "10 m",
+        "3 m",
+        "1000 m",
+        "50 m"
+      ],
+      "oh": [
+        "10 m",
+        "3 m",
+        "1000 m",
+        "50 m"
+      ],
+      "a": 2,
+      "ee": "IMSCS prescribes 1000 m isolation for Foundation seed and 200 m for Certified seed of Pearl Millet (Hybrid).",
+      "eh": "संकर बाजरा में आधार बीज के लिए 1000 m और प्रमाणित बीज के लिए 200 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Protection of Plant Varieties and Farmers' Rights (PPV&FR) Act was enacted in:",
+      "qh": "पौध किस्म और कृषक अधिकार संरक्षण (PPV&FR) अधिनियम किस वर्ष पारित हुआ?",
+      "oe": [
+        "1995",
+        "2001",
+        "2004",
+        "2008"
+      ],
+      "oh": [
+        "1995",
+        "2001",
+        "2004",
+        "2008"
+      ],
+      "a": 1,
+      "ee": "PPV&FR Act was enacted in 2001 to protect breeders' and farmers' rights over plant varieties.",
+      "eh": "PPV&FR अधिनियम वर्ष 2001 में पौध किस्मों और किसानों के अधिकारों की सुरक्षा हेतु पारित हुआ।"
+    }
+  ]
+}

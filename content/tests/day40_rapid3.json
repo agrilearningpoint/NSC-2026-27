@@ -1,0 +1,613 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 40,
+  "date": "2027-01-30",
+  "phase": "Phase 2: NSC PYQ (2018-2025) & Seed-Tech Sprint",
+  "test_key": "rapid3",
+  "title": "NSC High-Yield Rapid Live Quiz 10C (30 Qs)",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1500,
+  "questions": [
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which seed vigour test exposes seeds to 40–45°C and ~100% RH for 48–72 hours?",
+      "qh": "कौन सा बीज ओज परीक्षण बीजों को 48–72 घंटे तक 40–45°C और ~100% आर्द्रता में रखता है?",
+      "oe": [
+        "Cold test",
+        "Accelerated ageing test",
+        "Brick gravel test",
+        "Electrical conductivity test"
+      ],
+      "oh": [
+        "कोल्ड टेस्ट",
+        "त्वरित जरावस्था परीक्षण",
+        "ब्रिक ग्रेवल टेस्ट",
+        "विद्युत चालकता परीक्षण"
+      ],
+      "a": 1,
+      "ee": "Accelerated Ageing (AA) test predicts relative storability and carryover potential of seed lots.",
+      "eh": "त्वरित जरावस्था (AA) परीक्षण बीज लॉट की सापेक्ष भंडारण क्षमता का पूर्वानुमान लगाता है।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "What is the nitrogen content (%) present in commercial granular Urea fertilizer?",
+      "qh": "व्यावसायिक दानेदार यूरिया उर्वरक में नाइट्रोजन की मात्रा (%) कितनी होती है?",
+      "oe": [
+        "20.6%",
+        "33.5%",
+        "46.0%",
+        "82.0%"
+      ],
+      "oh": [
+        "20.6%",
+        "33.5%",
+        "46.0%",
+        "82.0%"
+      ],
+      "a": 2,
+      "ee": "Urea [CO(NH2)2] contains 46% N in amide form and is the most widely used N fertilizer in India.",
+      "eh": "यूरिया में एमाइड रूप में 46% नाइट्रोजन होता है।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "Pungency in onion bulbs is due to the presence of which sulphur compound?",
+      "qh": "प्याज के कंदों में तीखापन किस गंधक यौगिक की उपस्थिति के कारण होता है?",
+      "oe": [
+        "Allyl propyl disulphide",
+        "Capsaicin",
+        "Lycopene",
+        "Solanin"
+      ],
+      "oh": [
+        "एलिल प्रोपाइल डाईसल्फाइड",
+        "कैप्सैसिन",
+        "लाइकोपीन",
+        "सोलेनिन"
+      ],
+      "a": 0,
+      "ee": "Allyl propyl disulphide causes pungency in onion; diallyl disulphide in garlic.",
+      "eh": "प्याज में तीखापन एलिल प्रोपाइल डाईसल्फाइड के कारण होता है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Backcross breeding is most effective for transferring which type of trait?",
+      "qh": "बैकक्रॉस प्रजनन किस प्रकार के लक्षण के स्थानांतरण हेतु सर्वाधिक प्रभावी है?",
+      "oe": [
+        "Polygenic yield traits",
+        "Oligogenic disease resistance",
+        "Cytoplasmic drought tolerance",
+        "Complex quality traits"
+      ],
+      "oh": [
+        "बहुजीनी उपज लक्षण",
+        "एकल/अल्पजीनी रोग प्रतिरोधकता",
+        "कोशिकाद्रव्यी सूखा सहनशीलता",
+        "जटिल गुणवत्ता लक्षण"
+      ],
+      "a": 1,
+      "ee": "Backcrossing cleanly transfers 1–2 major genes (like rust resistance) into an elite cultivar.",
+      "eh": "बैकक्रॉसिंग से रोग प्रतिरोधकता जैसे एकल या अल्पजीनी लक्षण श्रेष्ठ किस्म में डाले जाते हैं।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Maize (Hybrid)?",
+      "qh": "संकर मक्का के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "400 m",
+        "3 m",
+        "10 m",
+        "50 m"
+      ],
+      "oh": [
+        "400 m",
+        "3 m",
+        "10 m",
+        "50 m"
+      ],
+      "a": 0,
+      "ee": "IMSCS prescribes 400 m isolation for Foundation seed and 200 m for Certified seed of Maize (Hybrid).",
+      "eh": "संकर मक्का में आधार बीज के लिए 400 m और प्रमाणित बीज के लिए 200 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Okra (Bhindi)?",
+      "qh": "भिंडी के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "60%",
+        "65%",
+        "70%",
+        "75%"
+      ],
+      "oh": [
+        "60%",
+        "65%",
+        "70%",
+        "75%"
+      ],
+      "a": 1,
+      "ee": "Under IMSCS, certified Okra (Bhindi) seed requires at least 65% germination and 99% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित भिंडी बीज के लिए न्यूनतम 65% अंकुरण और 99% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the official tag color prescribed under Indian Seed Certification for Foundation Seed?",
+      "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत आधार बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?",
+      "oe": [
+        "Golden Yellow",
+        "White",
+        "Azure Blue",
+        "Opal Green"
+      ],
+      "oh": [
+        "सुनहरा पीला",
+        "सफेद",
+        "आसमानी नीला",
+        "ओपल हरा"
+      ],
+      "a": 1,
+      "ee": "Progeny of Breeder seed; certified by State Seed Certification Agency (SSCA).",
+      "eh": "आधार बीज का आधिकारिक टैग रंग सफेद होता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Cabbage?",
+      "qh": "पत्तागोभी के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "60%",
+        "70%",
+        "65%",
+        "75%"
+      ],
+      "oh": [
+        "60%",
+        "70%",
+        "65%",
+        "75%"
+      ],
+      "a": 1,
+      "ee": "Under IMSCS, certified Cabbage seed requires at least 70% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित पत्तागोभी बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Jute?",
+      "qh": "जूट के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "10 m",
+        "3 m",
+        "50 m",
+        "100 m"
+      ],
+      "oh": [
+        "10 m",
+        "3 m",
+        "50 m",
+        "100 m"
+      ],
+      "a": 2,
+      "ee": "IMSCS prescribes 50 m isolation for Foundation seed and 30 m for Certified seed of Jute.",
+      "eh": "जूट में आधार बीज के लिए 50 m और प्रमाणित बीज के लिए 30 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Pearl Millet (Hybrid)?",
+      "qh": "संकर बाजरा के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "10 m",
+        "3 m",
+        "1000 m",
+        "50 m"
+      ],
+      "oh": [
+        "10 m",
+        "3 m",
+        "1000 m",
+        "50 m"
+      ],
+      "a": 2,
+      "ee": "IMSCS prescribes 1000 m isolation for Foundation seed and 200 m for Certified seed of Pearl Millet (Hybrid).",
+      "eh": "संकर बाजरा में आधार बीज के लिए 1000 m और प्रमाणित बीज के लिए 200 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "The phenomenon where an F1 hybrid outperforms both of its parents is termed:",
+      "qh": "वह घटना जिसमें F1 संकर अपने दोनों जनकों से श्रेष्ठ प्रदर्शन करता है, कहलाती है:",
+      "oe": [
+        "Inbreeding depression",
+        "Heterosis",
+        "Epistasis",
+        "Pleiotropy"
+      ],
+      "oh": [
+        "अंतःप्रजनन अवसाद",
+        "संकर ओज (Heterosis)",
+        "प्रबलता",
+        "बहुप्रभाविता"
+      ],
+      "a": 1,
+      "ee": "Coined by G.H. Shull (1914); superiority over better parent is heterobeltiosis.",
+      "eh": "जी.एच. शल (1914) ने संकर ओज (Heterosis) शब्द दिया।"
+    },
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "Synthesis of glucose from non-carbohydrate precursors (fats/amino acids) is known as:",
+      "qh": "गैर-कार्बोहाइड्रेट स्रोतों (वसा/अमीनो अम्ल) से ग्लूकोज के संश्लेषण को क्या कहते हैं?",
+      "oe": [
+        "Glycolysis",
+        "Gluconeogenesis",
+        "Photorespiration",
+        "Fermentation"
+      ],
+      "oh": [
+        "ग्लाइकोलाइसिस",
+        "ग्लूकोनियोजेनेसिस",
+        "प्रकाश-श्वसन",
+        "किण्वन"
+      ],
+      "a": 1,
+      "ee": "Gluconeogenesis converts fatty acids (via glyoxylate cycle) into sucrose in germinating oilseeds.",
+      "eh": "ग्लूकोनियोजेनेसिस अंकुरित तिलहनी बीजों में वसा को शर्करा में बदलता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which monocot crop is a notable exception exhibiting epigeal germination?",
+      "qh": "कौन सी एकबीजपत्री फसल अपवाद स्वरूप भूम्युपरिक (Epigeal) अंकुरण दर्शाती है?",
+      "oe": [
+        "Maize",
+        "Wheat",
+        "Onion",
+        "Sorghum"
+      ],
+      "oh": [
+        "मक्का",
+        "गेहूँ",
+        "प्याज",
+        "ज्वार"
+      ],
+      "a": 2,
+      "ee": "Unlike most monocots (hypogeal), onion shows epigeal germination with a looped cotyledon.",
+      "eh": "अधिकांश एकबीजपत्री फसलों के विपरीत प्याज में भूम्युपरिक (Epigeal) अंकुरण होता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Which anti-transpirant acts as a stomata-closing chemical in dryland agriculture?",
+      "qh": "शुष्क भूमि कृषि में कौन सा वाष्पोत्सर्जन-रोधी रंध्र बंद करने (stomata-closing) का कार्य करता है?",
+      "oe": [
+        "Kaolin",
+        "Phenyl Mercuric Acetate (PMA)",
+        "Mobileaf",
+        "Silicon emulsion"
+      ],
+      "oh": [
+        "काओलिन",
+        "फिनाइल मरक्यूरिक एसीटेट (PMA)",
+        "मोबीलीफ",
+        "सिलिकॉन इमल्शन"
+      ],
+      "a": 1,
+      "ee": "PMA and ABA close stomata; Kaolin is a reflectant; Mobileaf is a film-forming antitranspirant.",
+      "eh": "PMA और ABA रंध्र बंद करते हैं, जबकि काओलिन परावर्तक वाष्पोत्सर्जन-रोधी है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Jute?",
+      "qh": "जूट के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "60%",
+        "80%",
+        "65%",
+        "70%"
+      ],
+      "oh": [
+        "60%",
+        "80%",
+        "65%",
+        "70%"
+      ],
+      "a": 1,
+      "ee": "Under IMSCS, certified Jute seed requires at least 80% germination and 97% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित जूट बीज के लिए न्यूनतम 80% अंकुरण और 97% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Puddling in transplanted rice is performed mainly to:",
+      "qh": "रोपित धान में पडलिंग (कीचड़ करना) मुख्यतः किस उद्देश्य से किया जाता है?",
+      "oe": [
+        "Increase deep percolation",
+        "Reduce percolation losses",
+        "Increase soil aeration",
+        "Promote tap root growth"
+      ],
+      "oh": [
+        "जल रिसाव बढ़ाना",
+        "जल रिसाव हानि घटाना",
+        "मृदा वातन बढ़ाना",
+        "मूसला जड़ बढ़ाना"
+      ],
+      "a": 1,
+      "ee": "Puddling destroys soil aggregates, forming a hardpan that minimizes percolation losses.",
+      "eh": "पडलिंग मृदा कणों को तोड़कर अभेद्य परत बनाती है जिससे पानी का रिसाव कम होता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Zero tillage in India was popularized primarily in which cropping system?",
+      "qh": "भारत में शून्य जुताई (Zero Tillage) मुख्यतः किस फसल प्रणाली में लोकप्रिय हुई?",
+      "oe": [
+        "Rice–Wheat",
+        "Cotton–Wheat",
+        "Maize–Potato",
+        "Sugarcane–Ratoon"
+      ],
+      "oh": [
+        "धान–गेहूँ",
+        "कपास–गेहूँ",
+        "मक्का–आलू",
+        "गन्ना–पेड़ी"
+      ],
+      "a": 0,
+      "ee": "Zero-till wheat after rice saves time, fuel, and suppresses Phalaris minor in Indo-Gangetic Plains.",
+      "eh": "धान के बाद शून्य जुताई गेहूँ से समय, ईंधन बचता है और गेहूँसा खरपतवार कम होता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Wheat?",
+      "qh": "गेहूँ के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "10 m",
+        "3 m",
+        "50 m",
+        "100 m"
+      ],
+      "oh": [
+        "10 m",
+        "3 m",
+        "50 m",
+        "100 m"
+      ],
+      "a": 1,
+      "ee": "IMSCS prescribes 3 m isolation for Foundation seed and 3 m for Certified seed of Wheat.",
+      "eh": "गेहूँ में आधार बीज के लिए 3 m और प्रमाणित बीज के लिए 3 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "The Seed Control Order declaring seed as an essential commodity was issued in:",
+      "qh": "बीज को आवश्यक वस्तु घोषित करने वाला बीज नियंत्रण आदेश किस वर्ष जारी किया गया?",
+      "oe": [
+        "1966",
+        "1974",
+        "1983",
+        "2001"
+      ],
+      "oh": [
+        "1966",
+        "1974",
+        "1983",
+        "2001"
+      ],
+      "a": 2,
+      "ee": "Seed Control Order 1983 was issued under the Essential Commodities Act 1955.",
+      "eh": "बीज नियंत्रण आदेश 1983, आवश्यक वस्तु अधिनियम 1955 के अंतर्गत जारी किया गया था।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Sorghum (Hybrid)?",
+      "qh": "संकर ज्वार के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "3 m",
+        "300 m",
+        "10 m",
+        "50 m"
+      ],
+      "oh": [
+        "3 m",
+        "300 m",
+        "10 m",
+        "50 m"
+      ],
+      "a": 1,
+      "ee": "IMSCS prescribes 300 m isolation for Foundation seed and 200 m for Certified seed of Sorghum (Hybrid).",
+      "eh": "संकर ज्वार में आधार बीज के लिए 300 m और प्रमाणित बीज के लिए 200 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Tomato?",
+      "qh": "टमाटर के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "65%",
+        "60%",
+        "70%",
+        "75%"
+      ],
+      "oh": [
+        "65%",
+        "60%",
+        "70%",
+        "75%"
+      ],
+      "a": 2,
+      "ee": "Under IMSCS, certified Tomato seed requires at least 70% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित टमाटर बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "A seed bag bought for ₹800 is sold for ₹960. What is the profit percentage?",
+      "qh": "₹800 में खरीदा गया बीज का बैग ₹960 में बेचा गया। लाभ प्रतिशत क्या है?",
+      "oe": [
+        "15%",
+        "20%",
+        "25%",
+        "18%"
+      ],
+      "oh": [
+        "15%",
+        "20%",
+        "25%",
+        "18%"
+      ],
+      "a": 1,
+      "ee": "Profit = 160; Profit % = (160 / 800) × 100 = 20%.",
+      "eh": "लाभ = 160; लाभ % = (160/800)×100 = 20%।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which shortcut key is used to save a document in MS Word?",
+      "qh": "MS Word में दस्तावेज़ सेव करने की शॉर्टकट कुंजी क्या है?",
+      "oe": [
+        "Ctrl + S",
+        "Ctrl + P",
+        "Ctrl + V",
+        "Ctrl + Z"
+      ],
+      "oh": [
+        "Ctrl + S",
+        "Ctrl + P",
+        "Ctrl + V",
+        "Ctrl + Z"
+      ],
+      "a": 0,
+      "ee": "Ctrl + S saves the active file; Ctrl + P prints; Ctrl + Z undoes.",
+      "eh": "Ctrl + S से फाइल सेव होती है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 10% of 950 kg of certified seed?",
+      "qh": "950 किग्रा प्रमाणित बीज का 10% कितना होगा?",
+      "oe": [
+        "95 kg",
+        "110 kg",
+        "85 kg",
+        "120 kg"
+      ],
+      "oh": [
+        "95 किग्रा",
+        "110 किग्रा",
+        "85 किग्रा",
+        "120 किग्रा"
+      ],
+      "a": 0,
+      "ee": "(10/100) × 950 = 95 kg.",
+      "eh": "(10/100) × 950 = 95 किग्रा।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Which digital portal tracks seed traceability from Breeder to Certified seed in India?",
+      "qh": "भारत में प्रजनक से प्रमाणित बीज तक ट्रेसेबिलिटी हेतु कौन सा डिजिटल पोर्टल है?",
+      "oe": [
+        "SATHI Portal",
+        "e-NAM Portal",
+        "PM-KUSUM",
+        "BHIM Portal"
+      ],
+      "oh": [
+        "साथी (SATHI) पोर्टल",
+        "ई-नाम पोर्टल",
+        "पीएम-कुसुम",
+        "भीम पोर्टल"
+      ],
+      "a": 0,
+      "ee": "SATHI (Seed Traceability, Authentication and Holistic Inventory) ensures QR-verified seed quality.",
+      "eh": "SATHI पोर्टल क्यूआर कोड द्वारा बीज की शुद्धता और ट्रेसेबिलिटी सुनिश्चित करता है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 30% of 650 kg of certified seed?",
+      "qh": "650 किग्रा प्रमाणित बीज का 30% कितना होगा?",
+      "oe": [
+        "185 kg",
+        "210 kg",
+        "195 kg",
+        "220 kg"
+      ],
+      "oh": [
+        "185 किग्रा",
+        "210 किग्रा",
+        "195 किग्रा",
+        "220 किग्रा"
+      ],
+      "a": 2,
+      "ee": "(30/100) × 650 = 195 kg.",
+      "eh": "(30/100) × 650 = 195 किग्रा।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 20% of 800 kg of certified seed?",
+      "qh": "800 किग्रा प्रमाणित बीज का 20% कितना होगा?",
+      "oe": [
+        "175 kg",
+        "160 kg",
+        "150 kg",
+        "185 kg"
+      ],
+      "oh": [
+        "175 किग्रा",
+        "160 किग्रा",
+        "150 किग्रा",
+        "185 किग्रा"
+      ],
+      "a": 1,
+      "ee": "(20/100) × 800 = 160 kg.",
+      "eh": "(20/100) × 800 = 160 किग्रा।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In MS Excel, every formula must begin with which symbol?",
+      "qh": "MS Excel में प्रत्येक फॉर्मूला किस चिह्न से शुरू होना चाहिए?",
+      "oe": [
+        "=",
+        "#",
+        "@",
+        "$"
+      ],
+      "oh": [
+        "=",
+        "#",
+        "@",
+        "$"
+      ],
+      "a": 0,
+      "ee": "All Excel formulas start with the equals sign (=).",
+      "eh": "Excel में सभी फॉर्मूले (=) चिह्न से शुरू होते हैं।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Under PM-KISAN scheme, eligible farmer families receive annual direct income support of:",
+      "qh": "पीएम-किसान योजना के अंतर्गत पात्र किसान परिवारों को प्रति वर्ष कितनी सहायता राशि मिलती है?",
+      "oe": [
+        "₹6,000 in 3 installments",
+        "₹10,000 in 2 installments",
+        "₹4,000 in 4 installments",
+        "₹12,000 in 1 installment"
+      ],
+      "oh": [
+        "₹6,000 (3 किस्तों में)",
+        "₹10,000 (2 किस्तों में)",
+        "₹4,000 (4 किस्तों में)",
+        "₹12,000 (1 किस्त में)"
+      ],
+      "a": 0,
+      "ee": "PM-KISAN provides ₹6,000/year in three equal installments of ₹2,000 via DBT.",
+      "eh": "पीएम-किसान में ₹2,000 की तीन किस्तों में प्रति वर्ष ₹6,000 सीधे खाते में मिलते हैं।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Operation Flood (White Revolution) in India was led by:",
+      "qh": "भारत में ऑपरेशन फ्लड (श्वेत क्रांति) का नेतृत्व किसने किया?",
+      "oe": [
+        "Dr. Verghese Kurien",
+        "Dr. M.S. Swaminathan",
+        "Dr. Hiralal Chaudhuri",
+        "Sam Pitroda"
+      ],
+      "oh": [
+        "डॉ. वर्गीज कुरियन",
+        "डॉ. एम.एस. स्वामीनाथन",
+        "डॉ. हीरालाल चौधरी",
+        "सैम पित्रोदा"
+      ],
+      "a": 0,
+      "ee": "Dr. Verghese Kurien made India the world's largest milk producer.",
+      "eh": "डॉ. वर्गीज कुरियन को भारत में श्वेत क्रांति का जनक कहा जाता है।"
+    }
+  ]
+}

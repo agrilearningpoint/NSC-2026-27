@@ -1,0 +1,1413 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 48,
+  "date": "2027-02-07",
+  "phase": "Phase 3: Sectional Speed Drills (70+30 Split)",
+  "test_key": "sec1",
+  "title": "Part I Timed Sectional Drill #08 (70 Qs · 60 Min)",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 3600,
+  "questions": [
+    {
+      "sec": "Part I · Entomology",
+      "qe": "Pulse beetle (Callosobruchus chinensis) is the most destructive storage pest of:",
+      "qh": "पल्स बीटल (Callosobruchus chinensis) किसका सर्वाधिक विनाशकारी भंडारण कीट है?",
+      "oe": [
+        "Stored pulses (gram, mung, arhar)",
+        "Stored wheat flour",
+        "Stored potato tubers",
+        "Cotton lint"
+      ],
+      "oh": [
+        "भंडारित दलहन (चना, मूँग, अरहर)",
+        "भंडारित गेहूँ का आटा",
+        "भंडारित आलू कंद",
+        "कपास रेशा"
+      ],
+      "a": 0,
+      "ee": "Bruchids lay white eggs glued to pulse seed coats and larvae bore inside cotyledons.",
+      "eh": "पल्स बीटल दलहनी बीजों की सतह पर सफेद अंडे देता है और लार्वा दाने को खोखला कर देता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Puddling in transplanted rice is performed mainly to:",
+      "qh": "रोपित धान में पडलिंग (कीचड़ करना) मुख्यतः किस उद्देश्य से किया जाता है?",
+      "oe": [
+        "Increase deep percolation",
+        "Reduce percolation losses",
+        "Increase soil aeration",
+        "Promote tap root growth"
+      ],
+      "oh": [
+        "जल रिसाव बढ़ाना",
+        "जल रिसाव हानि घटाना",
+        "मृदा वातन बढ़ाना",
+        "मूसला जड़ बढ़ाना"
+      ],
+      "a": 1,
+      "ee": "Puddling destroys soil aggregates, forming a hardpan that minimizes percolation losses.",
+      "eh": "पडलिंग मृदा कणों को तोड़कर अभेद्य परत बनाती है जिससे पानी का रिसाव कम होता है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "The Center of Origin of Cultivated Rice (Oryza sativa) is:",
+      "qh": "कृषि योग्य धान (Oryza sativa) का उत्पत्ति केंद्र कौन सा क्षेत्र है?",
+      "oe": [
+        "South-East Asia (Indo-Burma)",
+        "Central America",
+        "Ethiopia",
+        "Mediterranean"
+      ],
+      "oh": [
+        "दक्षिण-पूर्व एशिया (भारत-बर्मा)",
+        "मध्य अमेरिका",
+        "इथियोपिया",
+        "भूमध्यसागरीय क्षेत्र"
+      ],
+      "a": 0,
+      "ee": "Vavilov identified the Indo-Burma region of South-East Asia as the primary center of rice.",
+      "eh": "वाविलोव के अनुसार धान का प्राथमिक उत्पत्ति केंद्र भारत-बर्मा (दक्षिण-पूर्व एशिया) है।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "Red colour in ripe tomato fruit is attributed to which carotenoid pigment?",
+      "qh": "पके टमाटर के लाल रंग के लिए कौन सा कैरोटीनॉयड वर्णक उत्तरदायी है?",
+      "oe": [
+        "Lycopene",
+        "Anthocyanin",
+        "Beta-carotene",
+        "Xanthophyll"
+      ],
+      "oh": [
+        "लाइकोपीन",
+        "एंथोसाइनिन",
+        "बीटा-कैरोटीन",
+        "जैंथोफिल"
+      ],
+      "a": 0,
+      "ee": "Lycopene synthesis peaks at 21–24°C and stops above 30°C.",
+      "eh": "टमाटर का लाल रंग लाइकोपीन वर्णक के कारण होता है जो 21–24°C पर सर्वाधिक बनता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Brinjal?",
+      "qh": "बैंगन के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "3 m",
+        "200 m",
+        "10 m",
+        "50 m"
+      ],
+      "oh": [
+        "3 m",
+        "200 m",
+        "10 m",
+        "50 m"
+      ],
+      "a": 1,
+      "ee": "IMSCS prescribes 200 m isolation for Foundation seed and 100 m for Certified seed of Brinjal.",
+      "eh": "बैंगन में आधार बीज के लिए 200 m और प्रमाणित बीज के लिए 100 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Pure-line selection is the standard breeding method primarily applied to:",
+      "qh": "शुद्ध वंशक्रम चयन (Pure-line selection) मुख्यतः किन फसलों में प्रयुक्त होता है?",
+      "oe": [
+        "Self-pollinated crops",
+        "Cross-pollinated crops",
+        "Clonally propagated trees",
+        "Apomictic grasses"
+      ],
+      "oh": [
+        "स्व-परागित फसलें",
+        "पर-परागित फसलें",
+        "वानस्पतिक प्रवर्धित वृक्ष",
+        "असंगजनित घास"
+      ],
+      "a": 0,
+      "ee": "Proposed by Johannsen (1903) in Princess bean; yields genetically uniform homozygous varieties.",
+      "eh": "जोहान्सन (1903) द्वारा प्रतिपादित यह विधि स्व-परागित फसलों हेतु मानक है।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "Black cotton soils (Vertisols) swell when wet and crack deeply when dry due to:",
+      "qh": "काली कपास मिट्टी (वर्टिसोल) गीली होने पर फूलती है और सूखने पर दरारें पड़ती हैं, जिसका कारण है:",
+      "oe": [
+        "Kaolinite clay",
+        "Montmorillonite clay",
+        "Illite clay",
+        "Chlorite clay"
+      ],
+      "oh": [
+        "काओलिनाइट क्ले",
+        "मॉन्टमोरिलोनाइट क्ले",
+        "इलाइट क्ले",
+        "क्लोराइट क्ले"
+      ],
+      "a": 1,
+      "ee": "2:1 expanding-type Montmorillonite clay gives Vertisols high CEC and self-mulching cracks.",
+      "eh": "2:1 विस्तारशील मॉन्टमोरिलोनाइट क्ले के कारण काली मिट्टी में गहरी दरारें पड़ती हैं।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Groundnut?",
+      "qh": "मूँगफली के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "60%",
+        "70%",
+        "65%",
+        "75%"
+      ],
+      "oh": [
+        "60%",
+        "70%",
+        "65%",
+        "75%"
+      ],
+      "a": 1,
+      "ee": "Under IMSCS, certified Groundnut seed requires at least 70% germination and 96% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित मूँगफली बीज के लिए न्यूनतम 70% अंकुरण और 96% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "The dwarfing gene responsible for the Green Revolution in Mexican wheat varieties is:",
+      "qh": "मैक्सिकन गेहूँ किस्मों में हरित क्रांति के लिए उत्तरदायी बौनापन जीन कौन सा है?",
+      "oe": [
+        "Dee-geo-woo-gen",
+        "Norin-10",
+        "Opaque-2",
+        "Tift-23A"
+      ],
+      "oh": [
+        "डी-जियो-वू-जेन",
+        "नोरिन-10",
+        "ओपेक-2",
+        "टिफ्ट-23ए"
+      ],
+      "a": 1,
+      "ee": "Norin-10 (Rht1/Rht2) was utilized by Dr. Norman Borlaug to breed semi-dwarf wheat.",
+      "eh": "डॉ. नॉर्मन बोरलॉग ने अर्ध-बौने गेहूँ के विकास हेतु नोरिन-10 जीन का उपयोग किया।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Carrot?",
+      "qh": "गाजर के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "75%",
+        "65%",
+        "70%",
+        "60%"
+      ],
+      "oh": [
+        "75%",
+        "65%",
+        "70%",
+        "60%"
+      ],
+      "a": 3,
+      "ee": "Under IMSCS, certified Carrot seed requires at least 60% germination and 95% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित गाजर बीज के लिए न्यूनतम 60% अंकुरण और 95% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which PGR is commercially used as a rooting hormone in hardwood stem cuttings?",
+      "qh": "कठोर तना कलमों में जड़ें निकालने हेतु कौन सा PGR व्यावसायिक रूप से प्रयुक्त होता है?",
+      "oe": [
+        "IBA (Indole Butyric Acid)",
+        "ABA",
+        "Ethylene",
+        "Cycocel"
+      ],
+      "oh": [
+        "IBA (इंडोल ब्यूटिरिक अम्ल)",
+        "ABA",
+        "एथिलीन",
+        "साइकोसेल"
+      ],
+      "a": 0,
+      "ee": "IBA is the most effective auxin for inducing adventitious roots in stem cuttings.",
+      "eh": "IBA तना कलमों में अपस्थानिक जड़ें विकसित करने हेतु सर्वश्रेष्ठ ऑक्सिन है।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "Which biofertilizer is a free-living aerobic nitrogen fixer used in cereals and vegetables?",
+      "qh": "अनाज व सब्जियों में प्रयुक्त मुक्त-जीवी वायवीय नाइट्रोजन स्थिरीकरण जैव-उर्वरक कौन सा है?",
+      "oe": [
+        "Rhizobium",
+        "Azotobacter",
+        "Frankia",
+        "Azolla"
+      ],
+      "oh": [
+        "राइजोबियम",
+        "एजोटोबैक्टर",
+        "फ्रैंकिया",
+        "अजोला"
+      ],
+      "a": 1,
+      "ee": "Azotobacter fixes atmospheric N non-symbiotically in non-legume crops.",
+      "eh": "एजोटोबैक्टर गैर-दलहनी फसलों में स्वतंत्र रूप से नाइट्रोजन स्थिरीकरण करता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the standard validity period of a certified seed lot tag from the date of test?",
+      "qh": "परीक्षण की तिथि से प्रमाणित बीज लॉट टैग की मानक वैधता अवधि कितनी होती है?",
+      "oe": [
+        "3 months",
+        "6 months",
+        "9 months",
+        "18 months"
+      ],
+      "oh": [
+        "3 माह",
+        "6 माह",
+        "9 माह",
+        "18 माह"
+      ],
+      "a": 2,
+      "ee": "Initial certification validity is 9 months, extendable by 6 months after re-testing.",
+      "eh": "प्रारंभिक प्रमाणन वैधता 9 माह होती है जिसे पुनः परीक्षण पर 6 माह बढ़ाया जा सकता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Sunflower (Hybrid)?",
+      "qh": "संकर सूरजमुखी के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "600 m",
+        "3 m",
+        "10 m",
+        "50 m"
+      ],
+      "oh": [
+        "600 m",
+        "3 m",
+        "10 m",
+        "50 m"
+      ],
+      "a": 0,
+      "ee": "IMSCS prescribes 600 m isolation for Foundation seed and 400 m for Certified seed of Sunflower (Hybrid).",
+      "eh": "संकर सूरजमुखी में आधार बीज के लिए 600 m और प्रमाणित बीज के लिए 400 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Berseem?",
+      "qh": "बरसीम के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "65%",
+        "60%",
+        "80%",
+        "70%"
+      ],
+      "oh": [
+        "65%",
+        "60%",
+        "80%",
+        "70%"
+      ],
+      "a": 2,
+      "ee": "Under IMSCS, certified Berseem seed requires at least 80% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित बरसीम बीज के लिए न्यूनतम 80% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Paddy (Rice)?",
+      "qh": "धान (चावल) के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "50 m",
+        "10 m",
+        "3 m",
+        "100 m"
+      ],
+      "oh": [
+        "50 m",
+        "10 m",
+        "3 m",
+        "100 m"
+      ],
+      "a": 2,
+      "ee": "IMSCS prescribes 3 m isolation for Foundation seed and 3 m for Certified seed of Paddy (Rice).",
+      "eh": "धान (चावल) में आधार बीज के लिए 3 m और प्रमाणित बीज के लिए 3 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "What is the N and P2O5 percentage in Di-Ammonium Phosphate (DAP)?",
+      "qh": "डाई-अमोनियम फॉस्फेट (DAP) में नाइट्रोजन और P2O5 की मात्रा कितनी होती है?",
+      "oe": [
+        "18% N and 46% P2O5",
+        "20% N and 20% P2O5",
+        "12% N and 32% P2O5",
+        "46% N and 18% P2O5"
+      ],
+      "oh": [
+        "18% N और 46% P2O5",
+        "20% N और 20% P2O5",
+        "12% N और 32% P2O5",
+        "46% N और 18% P2O5"
+      ],
+      "a": 0,
+      "ee": "DAP contains 18% ammoniacal N and 46% P2O5 (total 64% plant nutrients).",
+      "eh": "DAP में 18% नाइट्रोजन तथा 46% फॉस्फोरस (P2O5) होता है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "What is the phenotypic F2 ratio for a classic Mendelian dihybrid cross?",
+      "qh": "क्लासिक मेंडेलियन द्विसंकर क्रॉस का F2 दृश्यरूप (phenotypic) अनुपात क्या है?",
+      "oe": [
+        "3:1",
+        "1:2:1",
+        "9:3:3:1",
+        "9:7"
+      ],
+      "oh": [
+        "3:1",
+        "1:2:1",
+        "9:3:3:1",
+        "9:7"
+      ],
+      "a": 2,
+      "ee": "Independent assortment of two traits yields 9:3:3:1 phenotypic ratio in F2.",
+      "eh": "दो लक्षणों के स्वतंत्र अपव्यूहन से F2 में 9:3:3:1 अनुपात प्राप्त होता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Which herbicide is a non-selective, systemic, foliage-applied weed killer?",
+      "qh": "कौन सा शाकनाशी गैर-चयनात्मक, सर्वांगी (systemic) और पत्तियों पर प्रयुक्त होता है?",
+      "oe": [
+        "Glyphosate",
+        "Paraquat",
+        "Atrazine",
+        "2,4-D"
+      ],
+      "oh": [
+        "ग्लाइफोसेट",
+        "पैराक्वाट",
+        "एट्राजीन",
+        "2,4-D"
+      ],
+      "a": 0,
+      "ee": "Glyphosate inhibits EPSPS enzyme systemically; Paraquat is a non-selective contact herbicide.",
+      "eh": "ग्लाइफोसेट सर्वांगी गैर-चयनात्मक शाकनाशी है जबकि पैराक्वाट संपर्क शाकनाशी है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "In Cytoplasmic-Genetic Male Sterility (CGMS), which line maintains the male-sterile A-line?",
+      "qh": "कोशिकाद्रव्यी-आनुवंशिक नर बंध्यता (CGMS) में नर बंध्य A-लाइन को कौन सी लाइन बनाए रखती है?",
+      "oe": [
+        "B-line (Maintainer)",
+        "R-line (Restorer)",
+        "C-line",
+        "F2-line"
+      ],
+      "oh": [
+        "B-लाइन (अनुरक्षक)",
+        "R-लाइन (पुनर्स्थापक)",
+        "C-लाइन",
+        "F2-लाइन"
+      ],
+      "a": 0,
+      "ee": "B-line is isogenic to A-line with fertile cytoplasm; R-line restores fertility in F1 hybrid.",
+      "eh": "B-लाइन A-लाइन के समजीनी होती है और नर बंध्यता बनाए रखती है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Wheat?",
+      "qh": "गेहूँ के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "10 m",
+        "3 m",
+        "50 m",
+        "100 m"
+      ],
+      "oh": [
+        "10 m",
+        "3 m",
+        "50 m",
+        "100 m"
+      ],
+      "a": 1,
+      "ee": "IMSCS prescribes 3 m isolation for Foundation seed and 3 m for Certified seed of Wheat.",
+      "eh": "गेहूँ में आधार बीज के लिए 3 m और प्रमाणित बीज के लिए 3 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "The phenomenon of flowering induction by prolonged exposure to low temperature is:",
+      "qh": "लंबे समय तक कम तापमान के प्रभाव से पुष्पन प्रेरित होने की प्रक्रिया क्या कहलाती है?",
+      "oe": [
+        "Photoperiodism",
+        "Vernalization",
+        "Etiolation",
+        "Abscission"
+      ],
+      "oh": [
+        "दीप्तिकालिता",
+        "वसंतीकरण (Vernalization)",
+        "पांडुरता",
+        "विलगन"
+      ],
+      "a": 1,
+      "ee": "Vernalization (chilling treatment) accelerates flowering in winter wheat, cabbage, and beet.",
+      "eh": "वसंतीकरण (शीत उपचार) शीतकालीन गेहूँ, पत्तागोभी आदि में पुष्पन को प्रेरित करता है।"
+    },
+    {
+      "sec": "Part I · Entomology",
+      "qe": "Which fumigant tablet (releasing phosphine gas) is standard for commercial seed godown fumigation?",
+      "qh": "व्यावसायिक बीज गोदामों में धूम्रीकरण हेतु फॉस्फीन गैस छोड़ने वाली कौन सी गोली प्रयुक्त होती है?",
+      "oe": [
+        "Aluminium phosphide",
+        "Malathion dust",
+        "Chlorpyrifos",
+        "Imidacloprid"
+      ],
+      "oh": [
+        "एल्युमिनियम फॉस्फाइड",
+        "मैलाथियान चूर्ण",
+        "क्लोरपायरीफॉस",
+        "इमिडाक्लोप्रिड"
+      ],
+      "a": 0,
+      "ee": "Aluminium phosphide (3 g tablet per tonne) releases PH3 gas without impairing seed germination.",
+      "eh": "एल्युमिनियम फॉस्फाइड (3 ग्राम/टन) अंकुरण को नुकसान पहुँचाए बिना भंडारण कीट नष्ट करता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Cotton (Hybrid)?",
+      "qh": "संकर कपास के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "3 m",
+        "50 m",
+        "10 m",
+        "100 m"
+      ],
+      "oh": [
+        "3 m",
+        "50 m",
+        "10 m",
+        "100 m"
+      ],
+      "a": 1,
+      "ee": "IMSCS prescribes 50 m isolation for Foundation seed and 30 m for Certified seed of Cotton (Hybrid).",
+      "eh": "संकर कपास में आधार बीज के लिए 50 m और प्रमाणित बीज के लिए 30 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "The first man-made cereal crop developed by crossing Wheat and Rye is:",
+      "qh": "गेहूँ और राई के संकरण से विकसित प्रथम मानव-निर्मित अनाज फसल कौन सी है?",
+      "oe": [
+        "Triticale",
+        "Raphanobrassica",
+        "Pomato",
+        "Bollgard"
+      ],
+      "oh": [
+        "ट्रिटिकेल",
+        "रैफेनोब्रेसिका",
+        "पोमैटो",
+        "बोलगार्ड"
+      ],
+      "a": 0,
+      "ee": "Triticale (Triticum × Secale) was first synthesized by Rimpau (1890).",
+      "eh": "ट्रिटिकेल (गेहूँ × राई) प्रथम मानव-निर्मित अनाज फसल है।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "The Law of Diminishing Marginal Returns operates primarily in which zone of production function?",
+      "qh": "ह्रासमान सीमांत प्रतिफल का नियम उत्पादन फलन के किस क्षेत्र (Zone) में कार्य करता है?",
+      "oe": [
+        "Zone II (Rational Zone)",
+        "Zone I only",
+        "Zone III only",
+        "Outside production curve"
+      ],
+      "oh": [
+        "क्षेत्र II (तर्कसंगत क्षेत्र)",
+        "केवल क्षेत्र I",
+        "केवल क्षेत्र III",
+        "उत्पादन वक्र के बाहर"
+      ],
+      "a": 0,
+      "ee": "Zone II (where MPP > 0 and MPP < APP) is the rational economic decision zone for farmers.",
+      "eh": "क्षेत्र II किसानों के लिए सर्वाधिक लाभकारी और तर्कसंगत उत्पादन क्षेत्र है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Which anti-transpirant acts as a stomata-closing chemical in dryland agriculture?",
+      "qh": "शुष्क भूमि कृषि में कौन सा वाष्पोत्सर्जन-रोधी रंध्र बंद करने (stomata-closing) का कार्य करता है?",
+      "oe": [
+        "Kaolin",
+        "Phenyl Mercuric Acetate (PMA)",
+        "Mobileaf",
+        "Silicon emulsion"
+      ],
+      "oh": [
+        "काओलिन",
+        "फिनाइल मरक्यूरिक एसीटेट (PMA)",
+        "मोबीलीफ",
+        "सिलिकॉन इमल्शन"
+      ],
+      "a": 1,
+      "ee": "PMA and ABA close stomata; Kaolin is a reflectant; Mobileaf is a film-forming antitranspirant.",
+      "eh": "PMA और ABA रंध्र बंद करते हैं, जबकि काओलिन परावर्तक वाष्पोत्सर्जन-रोधी है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "In a seed lot with 96% physical purity and 85% germination, what is the Real Value (%)?",
+      "qh": "यदि किसी बीज लॉट की भौतिक शुद्धता 96% और अंकुरण 85% है, तो उसका वास्तविक मान (Real Value %) क्या होगा?",
+      "oe": [
+        "79.4%",
+        "81.6%",
+        "84.2%",
+        "90.5%"
+      ],
+      "oh": [
+        "79.4%",
+        "81.6%",
+        "84.2%",
+        "90.5%"
+      ],
+      "a": 1,
+      "ee": "Real Value = (Purity % × Germination %) / 100 = (96 × 85) / 100 = 81.6%.",
+      "eh": "वास्तविक मान = (शुद्धता % × अंकुरण %) / 100 = (96 × 85) / 100 = 81.6%।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Cauliflower?",
+      "qh": "फूलगोभी के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "65%",
+        "60%",
+        "70%",
+        "75%"
+      ],
+      "oh": [
+        "65%",
+        "60%",
+        "70%",
+        "75%"
+      ],
+      "a": 0,
+      "ee": "Under IMSCS, certified Cauliflower seed requires at least 65% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित फूलगोभी बीज के लिए न्यूनतम 65% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Onion?",
+      "qh": "प्याज के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "75%",
+        "60%",
+        "65%",
+        "70%"
+      ],
+      "oh": [
+        "75%",
+        "60%",
+        "65%",
+        "70%"
+      ],
+      "a": 3,
+      "ee": "Under IMSCS, certified Onion seed requires at least 70% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित प्याज बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Castor?",
+      "qh": "अरंडी के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "70%",
+        "60%",
+        "65%",
+        "75%"
+      ],
+      "oh": [
+        "70%",
+        "60%",
+        "65%",
+        "75%"
+      ],
+      "a": 0,
+      "ee": "Under IMSCS, certified Castor seed requires at least 70% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित अरंडी बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Karnal bunt of wheat, affecting export seed quality, is caused by:",
+      "qh": "गेहूँ का करनाल बंट रोग (जो निर्यात बीज गुणवत्ता प्रभावित करता है) किसके कारण होता है?",
+      "oe": [
+        "Neovossia indica",
+        "Puccinia striiformis",
+        "Bipolaris sorokiniana",
+        "Erysiphe graminis"
+      ],
+      "oh": [
+        "नियोवोसिया इंडिका",
+        "पक्सीनिया स्ट्राइफॉर्मिस",
+        "बाइपोलैरिस सोरोकिनियाना",
+        "एरीसिफी ग्रैमिनिस"
+      ],
+      "a": 0,
+      "ee": "Neovossia (Tilletia) indica gives a fishy trimethylamine odour to infected wheat grains.",
+      "eh": "नियोवोसिया इंडिका संक्रमित दानों में मछली जैसी (ट्राइमेथिलएमीन) गंध पैदा करता है।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Black scurf disease of potato tubers is caused by which fungal pathogen?",
+      "qh": "आलू कंदों का ब्लैक स्कर्फ (Black scurf) रोग किस कवक रोगजनक के कारण होता है?",
+      "oe": [
+        "Rhizoctonia solani",
+        "Phytophthora infestans",
+        "Alternaria solani",
+        "Fusarium oxysporum"
+      ],
+      "oh": [
+        "राइजोक्टोनिया सोलेनाई",
+        "फाइटोफ्थोरा इन्फेस्टैंस",
+        "अल्टरनेरिया सोलेनाई",
+        "फ्यूजेरियम ऑक्सीस्पोरम"
+      ],
+      "a": 0,
+      "ee": "Rhizoctonia solani forms hard black sclerotia ('dirt that won't wash off') on potato skin.",
+      "eh": "राइजोक्टोनिया सोलेनाई आलू की सतह पर काले स्क्लेरोशिया बनाता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Maize (OPV)?",
+      "qh": "मक्का (ओपीवी) के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "65%",
+        "60%",
+        "90%",
+        "70%"
+      ],
+      "oh": [
+        "65%",
+        "60%",
+        "90%",
+        "70%"
+      ],
+      "a": 2,
+      "ee": "Under IMSCS, certified Maize (OPV) seed requires at least 90% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित मक्का (ओपीवी) बीज के लिए न्यूनतम 90% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Backcross breeding is most effective for transferring which type of trait?",
+      "qh": "बैकक्रॉस प्रजनन किस प्रकार के लक्षण के स्थानांतरण हेतु सर्वाधिक प्रभावी है?",
+      "oe": [
+        "Polygenic yield traits",
+        "Oligogenic disease resistance",
+        "Cytoplasmic drought tolerance",
+        "Complex quality traits"
+      ],
+      "oh": [
+        "बहुजीनी उपज लक्षण",
+        "एकल/अल्पजीनी रोग प्रतिरोधकता",
+        "कोशिकाद्रव्यी सूखा सहनशीलता",
+        "जटिल गुणवत्ता लक्षण"
+      ],
+      "a": 1,
+      "ee": "Backcrossing cleanly transfers 1–2 major genes (like rust resistance) into an elite cultivar.",
+      "eh": "बैकक्रॉसिंग से रोग प्रतिरोधकता जैसे एकल या अल्पजीनी लक्षण श्रेष्ठ किस्म में डाले जाते हैं।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which machine separates seeds primarily based on differences in specific gravity (density)?",
+      "qh": "कौन सी मशीन मुख्यतः विशिष्ट गुरुत्व (घनत्व) के अंतर के आधार पर बीजों को अलग करती है?",
+      "oe": [
+        "Air-screen cleaner",
+        "Specific gravity separator",
+        "Spiral separator",
+        "Indented cylinder"
+      ],
+      "oh": [
+        "एयर-स्क्रीन क्लीनर",
+        "स्पेसिफिक ग्रेविटी सेपरेटर",
+        "स्पाइरल सेपरेटर",
+        "इंडेंटेड सिलेंडर"
+      ],
+      "a": 1,
+      "ee": "Gravity separator separates same-sized seeds differing in density (e.g., insect-damaged vs filled).",
+      "eh": "स्पेसिफिक ग्रेविटी सेपरेटर समान आकार लेकिन भिन्न घनत्व वाले बीजों को अलग करता है।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Loose smut of wheat (Ustilago nuda tritici) is classified as:",
+      "qh": "गेहूँ का अनावृत कंडुआ (Loose smut) रोग किस प्रकार का बीजजनित रोग है?",
+      "oe": [
+        "Externally seed-borne",
+        "Internally seed-borne",
+        "Strictly soil-borne",
+        "Insect-transmitted viral"
+      ],
+      "oh": [
+        "बाह्य बीजजनित",
+        "आंतरिक बीजजनित",
+        "पूर्णतः मृदाजनित",
+        "कीट-जनित विषाणु"
+      ],
+      "a": 1,
+      "ee": "Dormant mycelium resides inside the wheat embryo; controlled by Carboxin (Vitavax) or solar heat.",
+      "eh": "इसका कवकजाल बीज के भ्रूण के भीतर रहता है; कारबॉक्सिन (विटावैक्स) से नियंत्रित होता है।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Charcoal rot of sorghum, maize, and soybean is caused by:",
+      "qh": "ज्वार, मक्का और सोयाबीन का चारकोल रॉट (Charcoal rot) रोग किसके कारण होता है?",
+      "oe": [
+        "Macrophomina phaseolina",
+        "Puccinia graminis",
+        "Ustilago tritici",
+        "Sclerospora graminicola"
+      ],
+      "oh": [
+        "मैक्रोफोमिना फेजियोलिना",
+        "पक्सीनिया ग्रैमिनिस",
+        "अस्टिलागो ट्रिटिसाई",
+        "स्क्लेरोस्पोरा ग्रैमिनिकोला"
+      ],
+      "a": 0,
+      "ee": "Macrophomina phaseolina thrives under hot, dry post-flowering stress causing stalk lodging.",
+      "eh": "मैक्रोफोमिना फेजियोलिना गर्म व शुष्क तनाव में तने को सड़ाकर फसल गिरा देता है।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "True Potato Seed (TPS) technology in India was pioneered by:",
+      "qh": "भारत में ट्रू पोटैटो सीड (TPS) तकनीक के जनक कौन माने जाते हैं?",
+      "oe": [
+        "Dr. S. Ramanujan",
+        "Dr. M.S. Swaminathan",
+        "Dr. K.L. Chadha",
+        "Dr. G.S. Khush"
+      ],
+      "oh": [
+        "डॉ. एस. रामानुजन",
+        "डॉ. एम.एस. स्वामीनाथन",
+        "डॉ. के.एल. चड्ढा",
+        "डॉ. जी.एस. खुश"
+      ],
+      "a": 0,
+      "ee": "Dr. S. Ramanujan (first CPRI Director) pioneered TPS; 100–150 g TPS replaces 2.5 t tubers/ha.",
+      "eh": "डॉ. एस. रामानुजन ने TPS तकनीक विकसित की; 100–150 ग्राम TPS एक हेक्टेयर के लिए पर्याप्त है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Soybean?",
+      "qh": "सोयाबीन के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "10 m",
+        "3 m",
+        "50 m",
+        "100 m"
+      ],
+      "oh": [
+        "10 m",
+        "3 m",
+        "50 m",
+        "100 m"
+      ],
+      "a": 1,
+      "ee": "IMSCS prescribes 3 m isolation for Foundation seed and 3 m for Certified seed of Soybean.",
+      "eh": "सोयाबीन में आधार बीज के लिए 3 m और प्रमाणित बीज के लिए 3 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Pigeonpea (Arhar)?",
+      "qh": "अरहर के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "70%",
+        "60%",
+        "65%",
+        "75%"
+      ],
+      "oh": [
+        "70%",
+        "60%",
+        "65%",
+        "75%"
+      ],
+      "a": 3,
+      "ee": "Under IMSCS, certified Pigeonpea (Arhar) seed requires at least 75% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित अरहर बीज के लिए न्यूनतम 75% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Sorghum (Hybrid)?",
+      "qh": "संकर ज्वार के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "3 m",
+        "300 m",
+        "10 m",
+        "50 m"
+      ],
+      "oh": [
+        "3 m",
+        "300 m",
+        "10 m",
+        "50 m"
+      ],
+      "a": 1,
+      "ee": "IMSCS prescribes 300 m isolation for Foundation seed and 200 m for Certified seed of Sorghum (Hybrid).",
+      "eh": "संकर ज्वार में आधार बीज के लिए 300 m और प्रमाणित बीज के लिए 200 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "High electrical conductivity (EC) of seed leachate in soybean indicates:",
+      "qh": "सोयाबीन के बीज स्राव (leachate) में उच्च विद्युत चालकता (EC) क्या दर्शाती है?",
+      "oe": [
+        "High seed vigour",
+        "Low seed vigour",
+        "High genetic purity",
+        "Physical dormancy"
+      ],
+      "oh": [
+        "उच्च बीज ओज",
+        "निम्न बीज ओज",
+        "उच्च आनुवंशिक शुद्धता",
+        "भौतिक सुषुप्तावस्था"
+      ],
+      "a": 1,
+      "ee": "Aged seeds with damaged cell membranes leak electrolytes, resulting in high EC and low vigour.",
+      "eh": "क्षतिग्रस्त झिल्ली वाले पुराने बीज अधिक आयन छोड़ते हैं जिससे उच्च EC और निम्न ओज दिखता है।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Minimum Support Price (MSP) for major crops in India is recommended by:",
+      "qh": "भारत में प्रमुख फसलों के लिए न्यूनतम समर्थन मूल्य (MSP) की सिफारिश कौन करता है?",
+      "oe": [
+        "CACP",
+        "NABARD",
+        "FCI",
+        "NITI Aayog"
+      ],
+      "oh": [
+        "CACP",
+        "नाबार्ड",
+        "FCI",
+        "नीति आयोग"
+      ],
+      "a": 0,
+      "ee": "Commission for Agricultural Costs and Prices (CACP) recommends MSP; CCEA approves it.",
+      "eh": "कृषि लागत एवं मूल्य आयोग (CACP) MSP की सिफारिश करता है।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "Which soil order covers the largest geographical area in India?",
+      "qh": "भारत के सर्वाधिक भौगोलिक क्षेत्रफल पर कौन सा मृदा वर्ग (Soil Order) फैला है?",
+      "oe": [
+        "Vertisols",
+        "Inceptisols",
+        "Aridisols",
+        "Oxisols"
+      ],
+      "oh": [
+        "वर्टिसोल्स",
+        "इन्सेप्टिसोल्स",
+        "एरिडिसोल्स",
+        "ऑक्सिसोल्स"
+      ],
+      "a": 1,
+      "ee": "Inceptisols (~39.7% of India's area) dominate the fertile Indo-Gangetic alluvial plains.",
+      "eh": "इन्सेप्टिसोल्स (लगभग 39.7%) भारत के सर्वाधिक क्षेत्रफल पर विस्तृत हैं।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Okra (Bhindi)?",
+      "qh": "भिंडी के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "10 m",
+        "3 m",
+        "400 m",
+        "50 m"
+      ],
+      "oh": [
+        "10 m",
+        "3 m",
+        "400 m",
+        "50 m"
+      ],
+      "a": 2,
+      "ee": "IMSCS prescribes 400 m isolation for Foundation seed and 200 m for Certified seed of Okra (Bhindi).",
+      "eh": "भिंडी में आधार बीज के लिए 400 m और प्रमाणित बीज के लिए 200 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Okra (Bhindi)?",
+      "qh": "भिंडी के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "60%",
+        "65%",
+        "70%",
+        "75%"
+      ],
+      "oh": [
+        "60%",
+        "65%",
+        "70%",
+        "75%"
+      ],
+      "a": 1,
+      "ee": "Under IMSCS, certified Okra (Bhindi) seed requires at least 65% germination and 99% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित भिंडी बीज के लिए न्यूनतम 65% अंकुरण और 99% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Entomology",
+      "qe": "Khapra beetle (Trogoderma granarium) damages stored grains strictly in which life stage?",
+      "qh": "खपरा बीटल (Trogoderma granarium) अपने किस जीवन चरण में भंडारित अनाज को नुकसान पहुँचाता है?",
+      "oe": [
+        "Grub (Larval) stage only",
+        "Adult beetle only",
+        "Pupal stage",
+        "Egg stage"
+      ],
+      "oh": [
+        "केवल लार्वा (ग्रब) अवस्था",
+        "केवल वयस्क भृंग",
+        "प्यूपा अवस्था",
+        "अंडा अवस्था"
+      ],
+      "a": 0,
+      "ee": "Only the hairy grubs of Trogoderma granarium feed on grain embryos; adults do not feed.",
+      "eh": "खपरा बीटल के केवल रोयेदार लार्वा ही अनाज के भ्रूण को खाते हैं, वयस्क नहीं खाते।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Maize (Hybrid)?",
+      "qh": "संकर मक्का के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "70%",
+        "60%",
+        "65%",
+        "90%"
+      ],
+      "oh": [
+        "70%",
+        "60%",
+        "65%",
+        "90%"
+      ],
+      "a": 3,
+      "ee": "Under IMSCS, certified Maize (Hybrid) seed requires at least 90% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित संकर मक्का बीज के लिए न्यूनतम 90% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Mustard / Rapeseed?",
+      "qh": "सरसों / राई के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "50 m",
+        "3 m",
+        "10 m",
+        "100 m"
+      ],
+      "oh": [
+        "50 m",
+        "3 m",
+        "10 m",
+        "100 m"
+      ],
+      "a": 3,
+      "ee": "IMSCS prescribes 100 m isolation for Foundation seed and 50 m for Certified seed of Mustard / Rapeseed.",
+      "eh": "सरसों / राई में आधार बीज के लिए 100 m और प्रमाणित बीज के लिए 50 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Which oilseed crop is known as the 'Queen of Oilseeds' due to high oil stability?",
+      "qh": "उच्च तेल स्थिरता के कारण किस तिलहनी फसल को 'तिलहनों की रानी' कहा जाता है?",
+      "oe": [
+        "Groundnut",
+        "Sesame",
+        "Mustard",
+        "Sunflower"
+      ],
+      "oh": [
+        "मूँगफली",
+        "तिल",
+        "सरसों",
+        "सूरजमुखी"
+      ],
+      "a": 1,
+      "ee": "Sesame (Sesamum indicum) contains sesamol antioxidant giving exceptional shelf stability.",
+      "eh": "तिल में सेसामॉल एंटीऑक्सीडेंट होता है जिससे इसके तेल की गुणवत्ता लंबे समय तक बनी रहती है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "National Seeds Corporation (NSC) was established in which year?",
+      "qh": "राष्ट्रीय बीज निगम (NSC) की स्थापना किस वर्ष हुई थी?",
+      "oe": [
+        "1961",
+        "1963",
+        "1966",
+        "1969"
+      ],
+      "oh": [
+        "1961",
+        "1963",
+        "1966",
+        "1969"
+      ],
+      "a": 1,
+      "ee": "National Seeds Corporation (NSC) was established on 7 March 1963 under the Ministry of Agriculture.",
+      "eh": "राष्ट्रीय बीज निगम (NSC) की स्थापना 7 मार्च 1963 को कृषि मंत्रालय के अंतर्गत हुई थी।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Single-cross hybrid maize production was revolutionized by the double-cross method proposed by:",
+      "qh": "मक्का में द्विसंकरण (Double-cross) संकर बीज उत्पादन विधि किसने प्रतिपादित की?",
+      "oe": [
+        "D.F. Jones (1918)",
+        "G.H. Shull (1908)",
+        "R.A. Fisher (1925)",
+        "H. Nilsson-Ehle"
+      ],
+      "oh": [
+        "डी.एफ. जोन्स (1918)",
+        "जी.एच. शल (1908)",
+        "आर.ए. फिशर (1925)",
+        "एच. निल्सन-एहले"
+      ],
+      "a": 0,
+      "ee": "D.F. Jones (1918) proposed double cross (A×B) × (C×D) to make hybrid maize seed economical.",
+      "eh": "डी.एफ. जोन्स (1918) ने संकर मक्का बीज उत्पादन को किफायती बनाने हेतु डबल क्रॉस विधि दी।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "Available soil water for plant uptake lies between which two moisture constants?",
+      "qh": "पौधों के लिए उपलब्ध मृदा जल किन दो नमी स्थिरांकों के बीच स्थित होता है?",
+      "oe": [
+        "Saturation and Field Capacity",
+        "Field Capacity and Permanent Wilting Point",
+        "PWP and Hygroscopic Coefficient",
+        "Oven dry and Saturation"
+      ],
+      "oh": [
+        "संतृप्ति और क्षेत्र क्षमता",
+        "क्षेत्र क्षमता और स्थायी म्लानि बिंदु",
+        "स्थायी म्लानि बिंदु और आर्द्रताग्राही गुणांक",
+        "ओवन शुष्क और संतृप्ति"
+      ],
+      "a": 1,
+      "ee": "Available water is held between Field Capacity (−0.33 bar) and PWP (−15 bar).",
+      "eh": "उपलब्ध जल क्षेत्र क्षमता (−0.33 बार) और स्थायी म्लानि बिंदु (−15 बार) के बीच रहता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "According to Harrington's Thumb Rule, seed storage life doubles for every temperature drop of:",
+      "qh": "हैरिंगटन के नियम के अनुसार, तापमान में कितनी कमी करने पर बीज का भंडारण जीवन दोगुना हो जाता है?",
+      "oe": [
+        "2°C",
+        "5°C",
+        "10°C",
+        "15°C"
+      ],
+      "oh": [
+        "2°C",
+        "5°C",
+        "10°C",
+        "15°C"
+      ],
+      "a": 1,
+      "ee": "Every 5°C drop (0–50°C) or 1% moisture drop (5–14%) doubles seed longevity.",
+      "eh": "प्रत्येक 5°C तापमान कमी या 1% नमी कमी से बीज का भंडारण जीवन दोगुना हो जाता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the official tag color prescribed under Indian Seed Certification for Truthfully Labeled (TL) Seed?",
+      "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत सत्य लेबल वाला बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?",
+      "oe": [
+        "Opal Green",
+        "Golden Yellow",
+        "White",
+        "Azure Blue"
+      ],
+      "oh": [
+        "ओपल हरा",
+        "सुनहरा पीला",
+        "सफेद",
+        "आसमानी नीला"
+      ],
+      "a": 0,
+      "ee": "Voluntary quality label; producer guarantees purity and germination standards.",
+      "eh": "सत्य लेबल वाला बीज का आधिकारिक टैग रंग ओपल हरा होता है।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "Veneer grafting is the commercial propagation method widely used in:",
+      "qh": "वीनियर ग्राफ्टिंग किस फल वृक्ष के व्यावसायिक प्रवर्धन की प्रमुख विधि है?",
+      "oe": [
+        "Mango",
+        "Banana",
+        "Pineapple",
+        "Strawberry"
+      ],
+      "oh": [
+        "आम",
+        "केला",
+        "अनानास",
+        "स्ट्रॉबेरी"
+      ],
+      "a": 0,
+      "ee": "Veneer and softwood grafting are standard commercial propagation methods in mango.",
+      "eh": "आम के व्यावसायिक प्रवर्धन हेतु वीनियर व सॉफ्टवुड ग्राफ्टिंग प्रमुख विधियाँ हैं।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Mustard / Rapeseed?",
+      "qh": "सरसों / राई के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "65%",
+        "60%",
+        "85%",
+        "70%"
+      ],
+      "oh": [
+        "65%",
+        "60%",
+        "85%",
+        "70%"
+      ],
+      "a": 2,
+      "ee": "Under IMSCS, certified Mustard / Rapeseed seed requires at least 85% germination and 97% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित सरसों / राई बीज के लिए न्यूनतम 85% अंकुरण और 97% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Maize (OPV)?",
+      "qh": "मक्का (ओपीवी) के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "50 m",
+        "3 m",
+        "10 m",
+        "400 m"
+      ],
+      "oh": [
+        "50 m",
+        "3 m",
+        "10 m",
+        "400 m"
+      ],
+      "a": 3,
+      "ee": "IMSCS prescribes 400 m isolation for Foundation seed and 200 m for Certified seed of Maize (OPV).",
+      "eh": "मक्का (ओपीवी) में आधार बीज के लिए 400 m और प्रमाणित बीज के लिए 200 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which plant growth retardant is sprayed on onion before harvest to prevent sprouting in storage?",
+      "qh": "भंडारण में प्याज के अंकुरण को रोकने हेतु कटाई से पूर्व किस वृद्धि अवरोधक का छिड़काव किया जाता है?",
+      "oe": [
+        "Maleic Hydrazide (MH)",
+        "GA3",
+        "NAA",
+        "2,4-D"
+      ],
+      "oh": [
+        "मेलिक हाइड्राजाइड (MH)",
+        "GA3",
+        "NAA",
+        "2,4-D"
+      ],
+      "a": 0,
+      "ee": "Spraying Maleic Hydrazide (2000–2500 ppm) 15 days before harvest prevents onion sprouting.",
+      "eh": "कटाई के 15 दिन पूर्व मेलिक हाइड्राजाइड का छिड़काव भंडारण में प्याज का अंकुरण रोकता है।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "The average particle density of normal mineral agricultural soil is:",
+      "qh": "सामान्य खनिज कृषि मृदा का औसत कण घनत्व (Particle Density) कितना होता है?",
+      "oe": [
+        "1.33 g/cm³",
+        "2.65 g/cm³",
+        "3.45 g/cm³",
+        "1.95 g/cm³"
+      ],
+      "oh": [
+        "1.33 g/cm³",
+        "2.65 g/cm³",
+        "3.45 g/cm³",
+        "1.95 g/cm³"
+      ],
+      "a": 1,
+      "ee": "Particle density averages 2.65 g/cm³ (quartz density), while bulk density averages 1.33 g/cm³.",
+      "eh": "मृदा का औसत कण घनत्व 2.65 g/cm³ तथा स्थूल घनत्व 1.33 g/cm³ होता है।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "The Training and Visit (T&V) agricultural extension system was introduced in India by:",
+      "qh": "भारत में प्रशिक्षण एवं भ्रमण (T&V) कृषि प्रसार प्रणाली किसके द्वारा शुरू की गई?",
+      "oe": [
+        "Daniel Benor (1974)",
+        "Albert Mayer (1948)",
+        "S.K. Dey (1952)",
+        "F.L. Brayne (1920)"
+      ],
+      "oh": [
+        "डेनियल बेनोर (1974)",
+        "अल्बर्ट मेयर (1948)",
+        "एस.के. डे (1952)",
+        "एफ.एल. ब्रेन (1920)"
+      ],
+      "a": 0,
+      "ee": "Daniel Benor introduced the World Bank-assisted T&V system in Rajasthan & MP in 1974.",
+      "eh": "डेनियल बेनोर ने 1974 में विश्व बैंक की सहायता से T&V प्रसार प्रणाली शुरू की।"
+    },
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which gaseous plant growth regulator promotes fruit ripening and femaleness in cucurbits?",
+      "qh": "कौन सा गैसीय पादप वृद्धि नियामक फल पकाने और कद्दूवर्गीय फसलों में मादा पुष्प बढ़ाता है?",
+      "oe": [
+        "Ethylene",
+        "Kinetin",
+        "IBA",
+        "Maleic hydrazide"
+      ],
+      "oh": [
+        "एथिलीन",
+        "काइनेटिन",
+        "IBA",
+        "मेलिक हाइड्राजाइड"
+      ],
+      "a": 0,
+      "ee": "Ethylene (commercial form: Ethephon/Ethrel) ripens climacteric fruits and breaks groundnut dormancy.",
+      "eh": "एथिलीन (एथ्रेल) फलों को पकाने और मूँगफली की सुषुप्तावस्था तोड़ने में प्रयुक्त होता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "The Land Equivalent Ratio (LER) greater than 1.0 in intercropping indicates:",
+      "qh": "अंतरफसली खेती में 1.0 से अधिक भूमि समतुल्य अनुपात (LER) क्या दर्शाता है?",
+      "oe": [
+        "Yield disadvantage",
+        "Yield advantage over sole crop",
+        "Equal yield to monocrop",
+        "Complete crop failure"
+      ],
+      "oh": [
+        "उपज हानि",
+        "एकल फसल से अधिक उपज लाभ",
+        "एकल फसल के बराबर उपज",
+        "फसल विफलता"
+      ],
+      "a": 1,
+      "ee": "LER > 1.0 signifies higher biological efficiency and yield advantage of intercropping.",
+      "eh": "1.0 से अधिक LER अंतरफसली खेती में अधिक जैविक दक्षता व उपज लाभ को दर्शाता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which hormone synthesized by the cereal embryo stimulates alpha-amylase in the aleurone layer?",
+      "qh": "अनाज के भ्रूण द्वारा निर्मित कौन सा हार्मोन एल्यूरॉन परत में अल्फा-एमाइलेज को प्रेरित करता है?",
+      "oe": [
+        "Abscisic acid (ABA)",
+        "Gibberellic acid (GA3)",
+        "Auxin (IAA)",
+        "Cytokinin"
+      ],
+      "oh": [
+        "एब्सिसिक अम्ल (ABA)",
+        "जिबरेलिक अम्ल (GA3)",
+        "ऑक्सिन (IAA)",
+        "साइटोकाइनिन"
+      ],
+      "a": 1,
+      "ee": "GA3 diffuses from embryo to aleurone layer to induce de novo alpha-amylase synthesis.",
+      "eh": "GA3 भ्रूण से एल्यूरॉन परत तक पहुँचकर अल्फा-एमाइलेज के संश्लेषण को प्रेरित करता है।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "A saline soil is characterized by ECe > 4 dS/m, ESP < 15%, and pH:",
+      "qh": "लवणीय मृदा की विशेषता ECe > 4 dS/m, ESP < 15% और pH कितना होता है?",
+      "oe": [
+        "Less than 8.5",
+        "More than 8.5",
+        "Exactly 10.0",
+        "Below 4.5"
+      ],
+      "oh": [
+        "8.5 से कम",
+        "8.5 से अधिक",
+        "ठीक 10.0",
+        "4.5 से कम"
+      ],
+      "a": 0,
+      "ee": "Saline soils (White alkali) have ECe > 4 dS/m, ESP < 15%, and pH < 8.5.",
+      "eh": "लवणीय मृदा में ECe > 4 dS/m, ESP < 15% तथा pH 8.5 से कम होता है।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "Whiptail disorder in cauliflower is caused by the deficiency of:",
+      "qh": "फूलगोभी में व्हिपटेल (Whiptail) विकार किस तत्व की कमी से होता है?",
+      "oe": [
+        "Boron",
+        "Molybdenum",
+        "Copper",
+        "Sulphur"
+      ],
+      "oh": [
+        "बोरॉन",
+        "मोलिब्डेनम",
+        "ताँबा",
+        "सल्फर"
+      ],
+      "a": 1,
+      "ee": "Molybdenum deficiency (especially in acidic soils) causes narrow strap-like cauliflower leaves.",
+      "eh": "अम्लीय मृदा में मोलिब्डेनम की कमी से फूलगोभी में व्हिपटेल विकार होता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Cabbage?",
+      "qh": "पत्तागोभी के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "60%",
+        "70%",
+        "65%",
+        "75%"
+      ],
+      "oh": [
+        "60%",
+        "70%",
+        "65%",
+        "75%"
+      ],
+      "a": 1,
+      "ee": "Under IMSCS, certified Cabbage seed requires at least 70% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित पत्तागोभी बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Entomology",
+      "qe": "Economic Threshold Level (ETL) in Integrated Pest Management (IPM) is defined as:",
+      "qh": "एकीकृत कीट प्रबंधन (IPM) में आर्थिक दहलीज स्तर (ETL) किसे कहते हैं?",
+      "oe": [
+        "Pest density where control measures must start",
+        "Pest density causing zero yield loss",
+        "Total eradication of all insects",
+        "Post-harvest damage threshold"
+      ],
+      "oh": [
+        "वह कीट घनत्व जहाँ नियंत्रण उपाय शुरू करने चाहिए",
+        "शून्य उपज हानि वाला स्तर",
+        "सभी कीटों का पूर्ण उन्मूलन",
+        "कटाई-उपरांत क्षति स्तर"
+      ],
+      "a": 0,
+      "ee": "Control action is triggered at ETL to prevent pest population from reaching Economic Injury Level (EIL).",
+      "eh": "कीट संख्या को आर्थिक क्षति स्तर (EIL) तक पहुँचने से रोकने हेतु ETL पर नियंत्रण किया जाता है।"
+    },
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "Kranz leaf anatomy and absence of photorespiration are hallmarks of:",
+      "qh": "क्रांज (Kranz) पत्ती संरचना और प्रकाश-श्वसन का अभाव किसकी विशेषता है?",
+      "oe": [
+        "C3 plants (Wheat, Rice)",
+        "C4 plants (Maize, Sugarcane)",
+        "CAM plants (Pineapple)",
+        "Bryophytes"
+      ],
+      "oh": [
+        "C3 पौधे (गेहूँ, धान)",
+        "C4 पौधे (मक्का, गन्ना)",
+        "CAM पौधे (अनानास)",
+        "ब्रायोफाइट्स"
+      ],
+      "a": 1,
+      "ee": "C4 crops (maize, sorghum, sugarcane, bajra) use PEP carboxylase and Kranz bundle-sheath cells.",
+      "eh": "C4 फसलों (मक्का, ज्वार, गन्ना) में क्रांज संरचना के कारण प्रकाश-श्वसन नहीं होता।"
+    }
+  ]
+}

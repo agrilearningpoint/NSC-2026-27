@@ -1,0 +1,613 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 31,
+  "date": "2027-01-21",
+  "phase": "Phase 2: NSC PYQ (2018-2025) & Seed-Tech Sprint",
+  "test_key": "rapid3",
+  "title": "NSC High-Yield Rapid Live Quiz 1C (30 Qs)",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1500,
+  "questions": [
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Cabbage?",
+      "qh": "पत्तागोभी के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "60%",
+        "70%",
+        "65%",
+        "75%"
+      ],
+      "oh": [
+        "60%",
+        "70%",
+        "65%",
+        "75%"
+      ],
+      "a": 1,
+      "ee": "Under IMSCS, certified Cabbage seed requires at least 70% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित पत्तागोभी बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Entomology",
+      "qe": "Trichogramma chilonis is a widely used biological egg parasitoid against:",
+      "qh": "ट्राइकोग्रामा काइलोनिस किस कीट के विरुद्ध सर्वाधिक प्रयुक्त जैविक अंडा परजीवी है?",
+      "oe": [
+        "Lepidopteran borers & bollworms",
+        "Sucking aphids & whiteflies",
+        "Termites & white grubs",
+        "Storage weevils"
+      ],
+      "oh": [
+        "लेपिडोप्टेरा छेदक व बॉलवर्म",
+        "रस चूसने वाले माहू व सफेद मक्खी",
+        "दीमक व सफेद गिडार",
+        "भंडारण घुन"
+      ],
+      "a": 0,
+      "ee": "Trichogramma parasitizes eggs of sugarcane borers, cotton bollworms, and rice leaf folder.",
+      "eh": "ट्राइकोग्रामा गन्ना छेदक व कपास बॉलवर्म के अंडों को नष्ट करने वाला जैविक मित्र कीट है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Brinjal?",
+      "qh": "बैंगन के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "3 m",
+        "200 m",
+        "10 m",
+        "50 m"
+      ],
+      "oh": [
+        "3 m",
+        "200 m",
+        "10 m",
+        "50 m"
+      ],
+      "a": 1,
+      "ee": "IMSCS prescribes 200 m isolation for Foundation seed and 100 m for Certified seed of Brinjal.",
+      "eh": "बैंगन में आधार बीज के लिए 200 m और प्रमाणित बीज के लिए 100 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the official tag color prescribed under Indian Seed Certification for Foundation Seed?",
+      "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत आधार बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?",
+      "oe": [
+        "Golden Yellow",
+        "White",
+        "Azure Blue",
+        "Opal Green"
+      ],
+      "oh": [
+        "सुनहरा पीला",
+        "सफेद",
+        "आसमानी नीला",
+        "ओपल हरा"
+      ],
+      "a": 1,
+      "ee": "Progeny of Breeder seed; certified by State Seed Certification Agency (SSCA).",
+      "eh": "आधार बीज का आधिकारिक टैग रंग सफेद होता है।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "Which soil amendment is most commonly used to reclaim sodic (alkali) soils?",
+      "qh": "क्षारीय (सोडिक) मृदा के सुधार हेतु सर्वाधिक प्रयुक्त मृदा सुधारक कौन सा है?",
+      "oe": [
+        "Agricultural lime",
+        "Gypsum (CaSO4·2H2O)",
+        "Rock phosphate",
+        "Dolomite"
+      ],
+      "oh": [
+        "कृषि चूना",
+        "जिप्सम (CaSO4·2H2O)",
+        "रॉक फॉस्फेट",
+        "डोलोमाइट"
+      ],
+      "a": 1,
+      "ee": "Gypsum supplies soluble Ca2+ to replace excess exchangeable Na+ on soil clay colloids.",
+      "eh": "जिप्सम घुलनशील कैल्शियम प्रदान कर मृदा से अतिरिक्त सोडियम को विस्थापित करता है।"
+    },
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which plant hormone is known as the 'Stress Hormone' because it triggers stomatal closure?",
+      "qh": "रंध्र बंद करने के कारण किस पादप हार्मोन को 'तनाव हार्मोन' (Stress Hormone) कहा जाता है?",
+      "oe": [
+        "Auxin",
+        "Gibberellin",
+        "Abscisic Acid (ABA)",
+        "Cytokinin"
+      ],
+      "oh": [
+        "ऑक्सिन",
+        "जिबरेलिन",
+        "एब्सिसिक अम्ल (ABA)",
+        "साइटोकाइनिन"
+      ],
+      "a": 2,
+      "ee": "ABA accumulates rapidly during drought to close stomata and induce seed dormancy.",
+      "eh": "सूखे की स्थिति में ABA तेजी से संचित होकर रंध्र बंद करता है और जल हानि रोकता है।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "Black cotton soils (Vertisols) swell when wet and crack deeply when dry due to:",
+      "qh": "काली कपास मिट्टी (वर्टिसोल) गीली होने पर फूलती है और सूखने पर दरारें पड़ती हैं, जिसका कारण है:",
+      "oe": [
+        "Kaolinite clay",
+        "Montmorillonite clay",
+        "Illite clay",
+        "Chlorite clay"
+      ],
+      "oh": [
+        "काओलिनाइट क्ले",
+        "मॉन्टमोरिलोनाइट क्ले",
+        "इलाइट क्ले",
+        "क्लोराइट क्ले"
+      ],
+      "a": 1,
+      "ee": "2:1 expanding-type Montmorillonite clay gives Vertisols high CEC and self-mulching cracks.",
+      "eh": "2:1 विस्तारशील मॉन्टमोरिलोनाइट क्ले के कारण काली मिट्टी में गहरी दरारें पड़ती हैं।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Cotton (Hybrid)?",
+      "qh": "संकर कपास के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "3 m",
+        "50 m",
+        "10 m",
+        "100 m"
+      ],
+      "oh": [
+        "3 m",
+        "50 m",
+        "10 m",
+        "100 m"
+      ],
+      "a": 1,
+      "ee": "IMSCS prescribes 50 m isolation for Foundation seed and 30 m for Certified seed of Cotton (Hybrid).",
+      "eh": "संकर कपास में आधार बीज के लिए 50 m और प्रमाणित बीज के लिए 30 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Jute?",
+      "qh": "जूट के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "10 m",
+        "3 m",
+        "50 m",
+        "100 m"
+      ],
+      "oh": [
+        "10 m",
+        "3 m",
+        "50 m",
+        "100 m"
+      ],
+      "a": 2,
+      "ee": "IMSCS prescribes 50 m isolation for Foundation seed and 30 m for Certified seed of Jute.",
+      "eh": "जूट में आधार बीज के लिए 50 m और प्रमाणित बीज के लिए 30 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the official tag color prescribed under Indian Seed Certification for Registered Seed?",
+      "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत पंजीकृत बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?",
+      "oe": [
+        "White",
+        "Golden Yellow",
+        "Purple",
+        "Azure Blue"
+      ],
+      "oh": [
+        "सफेद",
+        "सुनहरा पीला",
+        "बैंगनी",
+        "आसमानी नीला"
+      ],
+      "a": 2,
+      "ee": "Intermediate class between Foundation and Certified seed (generally omitted in India).",
+      "eh": "पंजीकृत बीज का आधिकारिक टैग रंग बैंगनी होता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Chickpea (Gram)?",
+      "qh": "चना के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "100 m",
+        "3 m",
+        "50 m",
+        "10 m"
+      ],
+      "oh": [
+        "100 m",
+        "3 m",
+        "50 m",
+        "10 m"
+      ],
+      "a": 3,
+      "ee": "IMSCS prescribes 10 m isolation for Foundation seed and 5 m for Certified seed of Chickpea (Gram).",
+      "eh": "चना में आधार बीज के लिए 10 m और प्रमाणित बीज के लिए 5 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Castor?",
+      "qh": "अरंडी के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "3 m",
+        "600 m",
+        "10 m",
+        "50 m"
+      ],
+      "oh": [
+        "3 m",
+        "600 m",
+        "10 m",
+        "50 m"
+      ],
+      "a": 1,
+      "ee": "IMSCS prescribes 600 m isolation for Foundation seed and 300 m for Certified seed of Castor.",
+      "eh": "अरंडी में आधार बीज के लिए 600 m और प्रमाणित बीज के लिए 300 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "The Land Equivalent Ratio (LER) greater than 1.0 in intercropping indicates:",
+      "qh": "अंतरफसली खेती में 1.0 से अधिक भूमि समतुल्य अनुपात (LER) क्या दर्शाता है?",
+      "oe": [
+        "Yield disadvantage",
+        "Yield advantage over sole crop",
+        "Equal yield to monocrop",
+        "Complete crop failure"
+      ],
+      "oh": [
+        "उपज हानि",
+        "एकल फसल से अधिक उपज लाभ",
+        "एकल फसल के बराबर उपज",
+        "फसल विफलता"
+      ],
+      "a": 1,
+      "ee": "LER > 1.0 signifies higher biological efficiency and yield advantage of intercropping.",
+      "eh": "1.0 से अधिक LER अंतरफसली खेती में अधिक जैविक दक्षता व उपज लाभ को दर्शाता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Cauliflower?",
+      "qh": "फूलगोभी के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "65%",
+        "60%",
+        "70%",
+        "75%"
+      ],
+      "oh": [
+        "65%",
+        "60%",
+        "70%",
+        "75%"
+      ],
+      "a": 0,
+      "ee": "Under IMSCS, certified Cauliflower seed requires at least 65% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित फूलगोभी बीज के लिए न्यूनतम 65% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Chilli?",
+      "qh": "मिर्च के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "10 m",
+        "3 m",
+        "400 m",
+        "50 m"
+      ],
+      "oh": [
+        "10 m",
+        "3 m",
+        "400 m",
+        "50 m"
+      ],
+      "a": 2,
+      "ee": "IMSCS prescribes 400 m isolation for Foundation seed and 200 m for Certified seed of Chilli.",
+      "eh": "मिर्च में आधार बीज के लिए 400 m और प्रमाणित बीज के लिए 200 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Mustard / Rapeseed?",
+      "qh": "सरसों / राई के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "65%",
+        "60%",
+        "85%",
+        "70%"
+      ],
+      "oh": [
+        "65%",
+        "60%",
+        "85%",
+        "70%"
+      ],
+      "a": 2,
+      "ee": "Under IMSCS, certified Mustard / Rapeseed seed requires at least 85% germination and 97% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित सरसों / राई बीज के लिए न्यूनतम 85% अंकुरण और 97% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Sunflower (Hybrid)?",
+      "qh": "संकर सूरजमुखी के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "75%",
+        "60%",
+        "65%",
+        "70%"
+      ],
+      "oh": [
+        "75%",
+        "60%",
+        "65%",
+        "70%"
+      ],
+      "a": 3,
+      "ee": "Under IMSCS, certified Sunflower (Hybrid) seed requires at least 70% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित संकर सूरजमुखी बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "Which fruit is the richest natural source of Vitamin C (ascorbic acid) after Barbados cherry?",
+      "qh": "बारबाडोस चेरी के बाद कौन सा फल विटामिन C का सर्वाधिक समृद्ध प्राकृतिक स्रोत है?",
+      "oe": [
+        "Aonla (Indian gooseberry)",
+        "Mango",
+        "Banana",
+        "Papaya"
+      ],
+      "oh": [
+        "आँवला",
+        "आम",
+        "केला",
+        "पपीता"
+      ],
+      "a": 0,
+      "ee": "Aonla contains ~600 mg Vitamin C per 100 g edible pulp.",
+      "eh": "आँवले के 100 ग्राम गूदे में लगभग 600 मिग्रा विटामिन C पाया जाता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "In a seed lot with 96% physical purity and 85% germination, what is the Real Value (%)?",
+      "qh": "यदि किसी बीज लॉट की भौतिक शुद्धता 96% और अंकुरण 85% है, तो उसका वास्तविक मान (Real Value %) क्या होगा?",
+      "oe": [
+        "79.4%",
+        "81.6%",
+        "84.2%",
+        "90.5%"
+      ],
+      "oh": [
+        "79.4%",
+        "81.6%",
+        "84.2%",
+        "90.5%"
+      ],
+      "a": 1,
+      "ee": "Real Value = (Purity % × Germination %) / 100 = (96 × 85) / 100 = 81.6%.",
+      "eh": "वास्तविक मान = (शुद्धता % × अंकुरण %) / 100 = (96 × 85) / 100 = 81.6%।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "If a farmer grows Rice (Kharif) and Wheat (Rabi) on the same 2 ha field, what is the Cropping Intensity?",
+      "qh": "यदि किसान 2 हेक्टेयर खेत में खरीफ में धान और रबी में गेहूँ उगाता है, तो फसल सघनता कितनी होगी?",
+      "oe": [
+        "100%",
+        "150%",
+        "200%",
+        "300%"
+      ],
+      "oh": [
+        "100%",
+        "150%",
+        "200%",
+        "300%"
+      ],
+      "a": 2,
+      "ee": "Cropping Intensity = (Gross Cropped Area / Net Sown Area) × 100 = (4 / 2) × 100 = 200%.",
+      "eh": "फसल सघनता = (सकल बोया क्षेत्र / शुद्ध बोया क्षेत्र) × 100 = (4/2) × 100 = 200%।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which machine separates seeds primarily based on differences in specific gravity (density)?",
+      "qh": "कौन सी मशीन मुख्यतः विशिष्ट गुरुत्व (घनत्व) के अंतर के आधार पर बीजों को अलग करती है?",
+      "oe": [
+        "Air-screen cleaner",
+        "Specific gravity separator",
+        "Spiral separator",
+        "Indented cylinder"
+      ],
+      "oh": [
+        "एयर-स्क्रीन क्लीनर",
+        "स्पेसिफिक ग्रेविटी सेपरेटर",
+        "स्पाइरल सेपरेटर",
+        "इंडेंटेड सिलेंडर"
+      ],
+      "a": 1,
+      "ee": "Gravity separator separates same-sized seeds differing in density (e.g., insect-damaged vs filled).",
+      "eh": "स्पेसिफिक ग्रेविटी सेपरेटर समान आकार लेकिन भिन्न घनत्व वाले बीजों को अलग करता है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "The average yield of 5 plots is 40 quintals. If one plot yielding 48 q is replaced by 38 q, the new average is:",
+      "qh": "5 खेतों की औसत उपज 40 क्विंटल है। यदि 48 क्विंटल वाले खेत की जगह 38 क्विंटल हो, तो नया औसत होगा:",
+      "oe": [
+        "38 q",
+        "39 q",
+        "41 q",
+        "37 q"
+      ],
+      "oh": [
+        "38 क्विंटल",
+        "39 क्विंटल",
+        "41 क्विंटल",
+        "37 क्विंटल"
+      ],
+      "a": 0,
+      "ee": "Total drops by 10 q across 5 plots → average drops by 2 q to 38 q.",
+      "eh": "कुल योग 10 कम हुआ, अतः औसत 2 कम होकर 38 क्विंटल।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Fill in the blank: The farmer is proficient ___ modern seed technology.",
+      "qh": "रिक्त स्थान भरें: The farmer is proficient ___ modern seed technology.",
+      "oe": [
+        "in",
+        "at",
+        "on",
+        "to"
+      ],
+      "oh": [
+        "in",
+        "at",
+        "on",
+        "to"
+      ],
+      "a": 0,
+      "ee": "The adjective 'proficient' takes the preposition 'in'.",
+      "eh": "'Proficient' के साथ 'in' प्रीपोजिशन आता है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 10% of 450 kg of certified seed?",
+      "qh": "450 किग्रा प्रमाणित बीज का 10% कितना होगा?",
+      "oe": [
+        "35 kg",
+        "60 kg",
+        "45 kg",
+        "70 kg"
+      ],
+      "oh": [
+        "35 किग्रा",
+        "60 किग्रा",
+        "45 किग्रा",
+        "70 किग्रा"
+      ],
+      "a": 2,
+      "ee": "(10/100) × 450 = 45 kg.",
+      "eh": "(10/100) × 450 = 45 किग्रा।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Under Pradhan Mantri Fasal Bima Yojana (PMFBY), the uniform farmer premium for Kharif crops is:",
+      "qh": "प्रधानमंत्री फसल बीमा योजना (PMFBY) में खरीफ फसलों हेतु किसान प्रीमियम दर कितनी है?",
+      "oe": [
+        "2.0%",
+        "1.5%",
+        "5.0%",
+        "3.5%"
+      ],
+      "oh": [
+        "2.0%",
+        "1.5%",
+        "5.0%",
+        "3.5%"
+      ],
+      "a": 0,
+      "ee": "PMFBY caps farmer premium at 2% for Kharif, 1.5% for Rabi, and 5% for commercial/horticultural crops.",
+      "eh": "PMFBY में खरीफ हेतु 2%, रबी हेतु 1.5% और बागवानी फसलों हेतु 5% प्रीमियम है।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Under PM-KISAN scheme, eligible farmer families receive annual direct income support of:",
+      "qh": "पीएम-किसान योजना के अंतर्गत पात्र किसान परिवारों को प्रति वर्ष कितनी सहायता राशि मिलती है?",
+      "oe": [
+        "₹6,000 in 3 installments",
+        "₹10,000 in 2 installments",
+        "₹4,000 in 4 installments",
+        "₹12,000 in 1 installment"
+      ],
+      "oh": [
+        "₹6,000 (3 किस्तों में)",
+        "₹10,000 (2 किस्तों में)",
+        "₹4,000 (4 किस्तों में)",
+        "₹12,000 (1 किस्त में)"
+      ],
+      "a": 0,
+      "ee": "PM-KISAN provides ₹6,000/year in three equal installments of ₹2,000 via DBT.",
+      "eh": "पीएम-किसान में ₹2,000 की तीन किस्तों में प्रति वर्ष ₹6,000 सीधे खाते में मिलते हैं।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 6, 13, 21, 30, 40, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 6, 13, 21, 30, 40, ?",
+      "oe": [
+        "51",
+        "53",
+        "48",
+        "56"
+      ],
+      "oh": [
+        "51",
+        "53",
+        "48",
+        "56"
+      ],
+      "a": 0,
+      "ee": "Consecutive differences increase by +1 each step; adding 11 gives 51.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 40 + 11 = 51।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 8, 17, 27, 38, 50, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 8, 17, 27, 38, 50, ?",
+      "oe": [
+        "60",
+        "65",
+        "63",
+        "68"
+      ],
+      "oh": [
+        "60",
+        "65",
+        "63",
+        "68"
+      ],
+      "a": 2,
+      "ee": "Consecutive differences increase by +1 each step; adding 13 gives 63.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 50 + 13 = 63।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "What is the default file extension of modern MS Word documents?",
+      "qh": "आधुनिक MS Word दस्तावेज़ों का डिफ़ॉल्ट फाइल एक्सटेंशन क्या है?",
+      "oe": [
+        ".docx",
+        ".xlsx",
+        ".pptx",
+        ".pdf"
+      ],
+      "oh": [
+        ".docx",
+        ".xlsx",
+        ".pptx",
+        ".pdf"
+      ],
+      "a": 0,
+      "ee": ".docx is Word, .xlsx is Excel, and .pptx is PowerPoint.",
+      "eh": "MS Word का डिफ़ॉल्ट एक्सटेंशन .docx है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In MS Excel, the intersection of a row and a column is called a:",
+      "qh": "MS Excel में एक पंक्ति (row) और एक स्तंभ (column) के प्रतिच्छेदन को क्या कहते हैं?",
+      "oe": [
+        "Cell",
+        "Sheet",
+        "Formula",
+        "Ribbon"
+      ],
+      "oh": [
+        "सेल (Cell)",
+        "शीट",
+        "फॉर्मूला",
+        "रिबन"
+      ],
+      "a": 0,
+      "ee": "Each cell has a unique address like A1 or C5.",
+      "eh": "पंक्ति और स्तंभ का मिलन बिंदु सेल (Cell) कहलाता है।"
+    }
+  ]
+}

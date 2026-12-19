@@ -1,0 +1,513 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 30,
+  "date": "2027-01-20",
+  "phase": "Phase 1: Core Part I + Part II Syllabus",
+  "test_key": "test1",
+  "title": "Day 30 Part I Test — Agri Engineering: Farm Power, Machinery & Post-Harvest Tech",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1350,
+  "questions": [
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the official tag color prescribed under Indian Seed Certification for Certified Seed?",
+      "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत प्रमाणित बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?",
+      "oe": [
+        "Opal Green",
+        "Golden Yellow",
+        "White",
+        "Azure Blue"
+      ],
+      "oh": [
+        "ओपल हरा",
+        "सुनहरा पीला",
+        "सफेद",
+        "आसमानी नीला"
+      ],
+      "a": 3,
+      "ee": "Commercial seed distributed to farmers; progeny of Foundation seed.",
+      "eh": "प्रमाणित बीज का आधिकारिक टैग रंग आसमानी नीला होता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "In a seed lot with 96% physical purity and 85% germination, what is the Real Value (%)?",
+      "qh": "यदि किसी बीज लॉट की भौतिक शुद्धता 96% और अंकुरण 85% है, तो उसका वास्तविक मान (Real Value %) क्या होगा?",
+      "oe": [
+        "79.4%",
+        "81.6%",
+        "84.2%",
+        "90.5%"
+      ],
+      "oh": [
+        "79.4%",
+        "81.6%",
+        "84.2%",
+        "90.5%"
+      ],
+      "a": 1,
+      "ee": "Real Value = (Purity % × Germination %) / 100 = (96 × 85) / 100 = 81.6%.",
+      "eh": "वास्तविक मान = (शुद्धता % × अंकुरण %) / 100 = (96 × 85) / 100 = 81.6%।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Pigeonpea (Arhar)?",
+      "qh": "अरहर के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "70%",
+        "60%",
+        "65%",
+        "75%"
+      ],
+      "oh": [
+        "70%",
+        "60%",
+        "65%",
+        "75%"
+      ],
+      "a": 3,
+      "ee": "Under IMSCS, certified Pigeonpea (Arhar) seed requires at least 75% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित अरहर बीज के लिए न्यूनतम 75% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Pearl Millet (Hybrid)?",
+      "qh": "संकर बाजरा के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "60%",
+        "75%",
+        "65%",
+        "70%"
+      ],
+      "oh": [
+        "60%",
+        "75%",
+        "65%",
+        "70%"
+      ],
+      "a": 1,
+      "ee": "Under IMSCS, certified Pearl Millet (Hybrid) seed requires at least 75% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित संकर बाजरा बीज के लिए न्यूनतम 75% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "Pungency in onion bulbs is due to the presence of which sulphur compound?",
+      "qh": "प्याज के कंदों में तीखापन किस गंधक यौगिक की उपस्थिति के कारण होता है?",
+      "oe": [
+        "Allyl propyl disulphide",
+        "Capsaicin",
+        "Lycopene",
+        "Solanin"
+      ],
+      "oh": [
+        "एलिल प्रोपाइल डाईसल्फाइड",
+        "कैप्सैसिन",
+        "लाइकोपीन",
+        "सोलेनिन"
+      ],
+      "a": 0,
+      "ee": "Allyl propyl disulphide causes pungency in onion; diallyl disulphide in garlic.",
+      "eh": "प्याज में तीखापन एलिल प्रोपाइल डाईसल्फाइड के कारण होता है।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "NABARD (National Bank for Agriculture and Rural Development) was established on:",
+      "qh": "नाबार्ड (NABARD) की स्थापना किस तिथि को हुई थी?",
+      "oe": [
+        "12 July 1982",
+        "1 April 1975",
+        "2 October 1975",
+        "15 August 1980"
+      ],
+      "oh": [
+        "12 जुलाई 1982",
+        "1 अप्रैल 1975",
+        "2 अक्टूबर 1975",
+        "15 अगस्त 1980"
+      ],
+      "a": 0,
+      "ee": "NABARD was established on 12 July 1982 on the recommendation of the B. Sivaraman Committee.",
+      "eh": "बी. शिवरामन समिति की सिफारिश पर 12 जुलाई 1982 को नाबार्ड की स्थापना हुई।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Which instrument is used to measure the draft (pulling force) of tillage implements?",
+      "qh": "जुताई यंत्रों का खिंचाव बल (Draft) मापने के लिए किस उपकरण का उपयोग होता है?",
+      "oe": [
+        "Dynamometer",
+        "Tensiometer",
+        "Anemometer",
+        "Hygrometer"
+      ],
+      "oh": [
+        "डायनेमोमीटर",
+        "टेंसियोमीटर",
+        "एनीमोमीटर",
+        "हाइग्रोमीटर"
+      ],
+      "a": 0,
+      "ee": "Hydraulic or spring dynamometer measures horizontal draft force of farm implements.",
+      "eh": "डायनेमोमीटर कृषि यंत्रों के खिंचाव बल (Draft) को मापता है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Backcross breeding is most effective for transferring which type of trait?",
+      "qh": "बैकक्रॉस प्रजनन किस प्रकार के लक्षण के स्थानांतरण हेतु सर्वाधिक प्रभावी है?",
+      "oe": [
+        "Polygenic yield traits",
+        "Oligogenic disease resistance",
+        "Cytoplasmic drought tolerance",
+        "Complex quality traits"
+      ],
+      "oh": [
+        "बहुजीनी उपज लक्षण",
+        "एकल/अल्पजीनी रोग प्रतिरोधकता",
+        "कोशिकाद्रव्यी सूखा सहनशीलता",
+        "जटिल गुणवत्ता लक्षण"
+      ],
+      "a": 1,
+      "ee": "Backcrossing cleanly transfers 1–2 major genes (like rust resistance) into an elite cultivar.",
+      "eh": "बैकक्रॉसिंग से रोग प्रतिरोधकता जैसे एकल या अल्पजीनी लक्षण श्रेष्ठ किस्म में डाले जाते हैं।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Chilli?",
+      "qh": "मिर्च के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "10 m",
+        "3 m",
+        "400 m",
+        "50 m"
+      ],
+      "oh": [
+        "10 m",
+        "3 m",
+        "400 m",
+        "50 m"
+      ],
+      "a": 2,
+      "ee": "IMSCS prescribes 400 m isolation for Foundation seed and 200 m for Certified seed of Chilli.",
+      "eh": "मिर्च में आधार बीज के लिए 400 m और प्रमाणित बीज के लिए 200 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Which primary tillage implement cuts, lifts, and completely inverts the furrow slice?",
+      "qh": "कौन सा प्राथमिक जुताई यंत्र मिट्टी को काटकर, उठाकर पूरी तरह पलट देता है?",
+      "oe": [
+        "Mould board plough",
+        "Cultivator",
+        "Disc harrow",
+        "Seed drill"
+      ],
+      "oh": [
+        "मोल्ड बोर्ड हल",
+        "कल्टीवेटर",
+        "डिस्क हैरो",
+        "सीड ड्रिल"
+      ],
+      "a": 0,
+      "ee": "Mould board plough achieves complete soil inversion and residue burial.",
+      "eh": "मोल्ड बोर्ड हल मिट्टी की परत को काटकर पूरी तरह पलट देता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "The scientific name of the parasitic weed 'Witchweed' attacking sorghum and maize is:",
+      "qh": "ज्वार और मक्का पर आक्रमण करने वाले परजीवी खरपतवार 'विचवीड' का वैज्ञानिक नाम क्या है?",
+      "oe": [
+        "Orobanche",
+        "Striga",
+        "Cuscuta",
+        "Loranthus"
+      ],
+      "oh": [
+        "ओरोबैंकी",
+        "स्ट्राइगा",
+        "कस्कुटा",
+        "लोरैंथस"
+      ],
+      "a": 1,
+      "ee": "Striga is a semi-root parasite of sorghum, maize, pearl millet, and sugarcane.",
+      "eh": "स्ट्राइगा ज्वार, मक्का, बाजरा और गन्ने का अर्ध-जड़ परजीवी खरपतवार है।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "The Training and Visit (T&V) agricultural extension system was introduced in India by:",
+      "qh": "भारत में प्रशिक्षण एवं भ्रमण (T&V) कृषि प्रसार प्रणाली किसके द्वारा शुरू की गई?",
+      "oe": [
+        "Daniel Benor (1974)",
+        "Albert Mayer (1948)",
+        "S.K. Dey (1952)",
+        "F.L. Brayne (1920)"
+      ],
+      "oh": [
+        "डेनियल बेनोर (1974)",
+        "अल्बर्ट मेयर (1948)",
+        "एस.के. डे (1952)",
+        "एफ.एल. ब्रेन (1920)"
+      ],
+      "a": 0,
+      "ee": "Daniel Benor introduced the World Bank-assisted T&V system in Rajasthan & MP in 1974.",
+      "eh": "डेनियल बेनोर ने 1974 में विश्व बैंक की सहायता से T&V प्रसार प्रणाली शुरू की।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Loose smut of wheat (Ustilago nuda tritici) is classified as:",
+      "qh": "गेहूँ का अनावृत कंडुआ (Loose smut) रोग किस प्रकार का बीजजनित रोग है?",
+      "oe": [
+        "Externally seed-borne",
+        "Internally seed-borne",
+        "Strictly soil-borne",
+        "Insect-transmitted viral"
+      ],
+      "oh": [
+        "बाह्य बीजजनित",
+        "आंतरिक बीजजनित",
+        "पूर्णतः मृदाजनित",
+        "कीट-जनित विषाणु"
+      ],
+      "a": 1,
+      "ee": "Dormant mycelium resides inside the wheat embryo; controlled by Carboxin (Vitavax) or solar heat.",
+      "eh": "इसका कवकजाल बीज के भ्रूण के भीतर रहता है; कारबॉक्सिन (विटावैक्स) से नियंत्रित होता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Which critical growth stage of wheat is most sensitive to irrigation water stress?",
+      "qh": "गेहूँ की कौन सी क्रांतिक अवस्था सिंचाई जल तनाव के प्रति सर्वाधिक संवेदनशील है?",
+      "oe": [
+        "Crown Root Initiation (CRI)",
+        "Late tillering",
+        "Flowering stage",
+        "Dough stage"
+      ],
+      "oh": [
+        "शीर्ष जड़ बनना (CRI)",
+        "देर से कल्ले फूटना",
+        "पुष्पन अवस्था",
+        "दूधिया अवस्था"
+      ],
+      "a": 0,
+      "ee": "CRI stage occurs 21 days after sowing and is the single most critical irrigation stage in wheat.",
+      "eh": "बुवाई के 21 दिन बाद आने वाली CRI अवस्था गेहूँ में सिंचाई की सबसे क्रांतिक अवस्था है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Pigeonpea (Arhar)?",
+      "qh": "अरहर के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "250 m",
+        "3 m",
+        "10 m",
+        "50 m"
+      ],
+      "oh": [
+        "250 m",
+        "3 m",
+        "10 m",
+        "50 m"
+      ],
+      "a": 0,
+      "ee": "IMSCS prescribes 250 m isolation for Foundation seed and 100 m for Certified seed of Pigeonpea (Arhar).",
+      "eh": "अरहर में आधार बीज के लिए 250 m और प्रमाणित बीज के लिए 100 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Tomato?",
+      "qh": "टमाटर के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "100 m",
+        "3 m",
+        "10 m",
+        "50 m"
+      ],
+      "oh": [
+        "100 m",
+        "3 m",
+        "10 m",
+        "50 m"
+      ],
+      "a": 3,
+      "ee": "IMSCS prescribes 50 m isolation for Foundation seed and 25 m for Certified seed of Tomato.",
+      "eh": "टमाटर में आधार बीज के लिए 50 m और प्रमाणित बीज के लिए 25 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "The Law of Diminishing Marginal Returns operates primarily in which zone of production function?",
+      "qh": "ह्रासमान सीमांत प्रतिफल का नियम उत्पादन फलन के किस क्षेत्र (Zone) में कार्य करता है?",
+      "oe": [
+        "Zone II (Rational Zone)",
+        "Zone I only",
+        "Zone III only",
+        "Outside production curve"
+      ],
+      "oh": [
+        "क्षेत्र II (तर्कसंगत क्षेत्र)",
+        "केवल क्षेत्र I",
+        "केवल क्षेत्र III",
+        "उत्पादन वक्र के बाहर"
+      ],
+      "a": 0,
+      "ee": "Zone II (where MPP > 0 and MPP < APP) is the rational economic decision zone for farmers.",
+      "eh": "क्षेत्र II किसानों के लिए सर्वाधिक लाभकारी और तर्कसंगत उत्पादन क्षेत्र है।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Minimum Support Price (MSP) for major crops in India is recommended by:",
+      "qh": "भारत में प्रमुख फसलों के लिए न्यूनतम समर्थन मूल्य (MSP) की सिफारिश कौन करता है?",
+      "oe": [
+        "CACP",
+        "NABARD",
+        "FCI",
+        "NITI Aayog"
+      ],
+      "oh": [
+        "CACP",
+        "नाबार्ड",
+        "FCI",
+        "नीति आयोग"
+      ],
+      "a": 0,
+      "ee": "Commission for Agricultural Costs and Prices (CACP) recommends MSP; CCEA approves it.",
+      "eh": "कृषि लागत एवं मूल्य आयोग (CACP) MSP की सिफारिश करता है।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "Red colour in ripe tomato fruit is attributed to which carotenoid pigment?",
+      "qh": "पके टमाटर के लाल रंग के लिए कौन सा कैरोटीनॉयड वर्णक उत्तरदायी है?",
+      "oe": [
+        "Lycopene",
+        "Anthocyanin",
+        "Beta-carotene",
+        "Xanthophyll"
+      ],
+      "oh": [
+        "लाइकोपीन",
+        "एंथोसाइनिन",
+        "बीटा-कैरोटीन",
+        "जैंथोफिल"
+      ],
+      "a": 0,
+      "ee": "Lycopene synthesis peaks at 21–24°C and stops above 30°C.",
+      "eh": "टमाटर का लाल रंग लाइकोपीन वर्णक के कारण होता है जो 21–24°C पर सर्वाधिक बनता है।"
+    },
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "The phenomenon of flowering induction by prolonged exposure to low temperature is:",
+      "qh": "लंबे समय तक कम तापमान के प्रभाव से पुष्पन प्रेरित होने की प्रक्रिया क्या कहलाती है?",
+      "oe": [
+        "Photoperiodism",
+        "Vernalization",
+        "Etiolation",
+        "Abscission"
+      ],
+      "oh": [
+        "दीप्तिकालिता",
+        "वसंतीकरण (Vernalization)",
+        "पांडुरता",
+        "विलगन"
+      ],
+      "a": 1,
+      "ee": "Vernalization (chilling treatment) accelerates flowering in winter wheat, cabbage, and beet.",
+      "eh": "वसंतीकरण (शीत उपचार) शीतकालीन गेहूँ, पत्तागोभी आदि में पुष्पन को प्रेरित करता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Pegging (gynophore penetration into soil) is a unique reproductive feature of:",
+      "qh": "पेगिंग (गाइनोफोर का मृदा में प्रवेश) किस फसल की विशिष्ट प्रजनन क्रिया है?",
+      "oe": [
+        "Soybean",
+        "Groundnut",
+        "Sesame",
+        "Sunflower"
+      ],
+      "oh": [
+        "सोयाबीन",
+        "मूँगफली",
+        "तिल",
+        "सूरजमुखी"
+      ],
+      "a": 1,
+      "ee": "In groundnut, fertilized ovary elongates as a peg (gynophore) that enters soil to form pods.",
+      "eh": "मूँगफली में निषेचित अंडाशय पेग बनकर मिट्टी के अंदर प्रवेश करता है और फली बनाता है।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "The standard Power Take-Off (PTO) shaft speed of an agricultural tractor is:",
+      "qh": "कृषि ट्रैक्टर के मानक पावर टेक-ऑफ (PTO) शाफ्ट की गति कितनी होती है?",
+      "oe": [
+        "540 rpm",
+        "1200 rpm",
+        "2400 rpm",
+        "180 rpm"
+      ],
+      "oh": [
+        "540 rpm",
+        "1200 rpm",
+        "2400 rpm",
+        "180 rpm"
+      ],
+      "a": 0,
+      "ee": "Standard agricultural tractor PTO operates at 540 rpm (or 1000 rpm on heavy tractors).",
+      "eh": "मानक कृषि ट्रैक्टर PTO 540 rpm पर संचालित होता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Groundnut?",
+      "qh": "मूँगफली के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "50 m",
+        "10 m",
+        "3 m",
+        "100 m"
+      ],
+      "oh": [
+        "50 m",
+        "10 m",
+        "3 m",
+        "100 m"
+      ],
+      "a": 2,
+      "ee": "IMSCS prescribes 3 m isolation for Foundation seed and 3 m for Certified seed of Groundnut.",
+      "eh": "मूँगफली में आधार बीज के लिए 3 m और प्रमाणित बीज के लिए 3 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Puddling in transplanted rice is performed mainly to:",
+      "qh": "रोपित धान में पडलिंग (कीचड़ करना) मुख्यतः किस उद्देश्य से किया जाता है?",
+      "oe": [
+        "Increase deep percolation",
+        "Reduce percolation losses",
+        "Increase soil aeration",
+        "Promote tap root growth"
+      ],
+      "oh": [
+        "जल रिसाव बढ़ाना",
+        "जल रिसाव हानि घटाना",
+        "मृदा वातन बढ़ाना",
+        "मूसला जड़ बढ़ाना"
+      ],
+      "a": 1,
+      "ee": "Puddling destroys soil aggregates, forming a hardpan that minimizes percolation losses.",
+      "eh": "पडलिंग मृदा कणों को तोड़कर अभेद्य परत बनाती है जिससे पानी का रिसाव कम होता है।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Krishi Vigyan Kendra (KVK) — the first one in India — was established in 1974 at:",
+      "qh": "भारत का प्रथम कृषि विज्ञान केंद्र (KVK) वर्ष 1974 में कहाँ स्थापित किया गया था?",
+      "oe": [
+        "Puducherry",
+        "Pantnagar",
+        "Ludhiana",
+        "Karnal"
+      ],
+      "oh": [
+        "पुडुचेरी",
+        "पंतनगर",
+        "लुधियाना",
+        "करनाल"
+      ],
+      "a": 0,
+      "ee": "First KVK was set up in 1974 at Puducherry under TNAU based on Mohan Singh Mehta Committee.",
+      "eh": "मोहन सिंह मेहता समिति की सिफारिश पर प्रथम KVK 1974 में पुडुचेरी में स्थापित हुआ।"
+    }
+  ]
+}

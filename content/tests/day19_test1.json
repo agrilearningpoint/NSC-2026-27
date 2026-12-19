@@ -1,0 +1,513 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 19,
+  "date": "2027-01-09",
+  "phase": "Phase 1: Core Part I + Part II Syllabus",
+  "test_key": "test1",
+  "title": "Day 19 Part I Test — GPB III: Heterosis, Male Sterility & Hybrid Maintenance",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1350,
+  "questions": [
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "H-4, the world's first commercial cotton hybrid, was developed in India by:",
+      "qh": "विश्व की प्रथम व्यावसायिक संकर कपास किस्म H-4 भारत में किसके द्वारा विकसित की गई?",
+      "oe": [
+        "Dr. C.T. Patel",
+        "Dr. M.S. Swaminathan",
+        "Dr. B.P. Pal",
+        "Dr. Pushkarnath"
+      ],
+      "oh": [
+        "डॉ. सी.टी. पटेल",
+        "डॉ. एम.एस. स्वामीनाथन",
+        "डॉ. बी.पी. पाल",
+        "डॉ. पुष्करनाथ"
+      ],
+      "a": 0,
+      "ee": "Dr. C.T. Patel developed Hybrid-4 (Gujarat-67 × American Nectariless) in 1970 at Surat.",
+      "eh": "डॉ. सी.टी. पटेल ने 1970 में सूरत में विश्व की प्रथम संकर कपास H-4 विकसित की।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Single-cross hybrid maize production was revolutionized by the double-cross method proposed by:",
+      "qh": "मक्का में द्विसंकरण (Double-cross) संकर बीज उत्पादन विधि किसने प्रतिपादित की?",
+      "oe": [
+        "D.F. Jones (1918)",
+        "G.H. Shull (1908)",
+        "R.A. Fisher (1925)",
+        "H. Nilsson-Ehle"
+      ],
+      "oh": [
+        "डी.एफ. जोन्स (1918)",
+        "जी.एच. शल (1908)",
+        "आर.ए. फिशर (1925)",
+        "एच. निल्सन-एहले"
+      ],
+      "a": 0,
+      "ee": "D.F. Jones (1918) proposed double cross (A×B) × (C×D) to make hybrid maize seed economical.",
+      "eh": "डी.एफ. जोन्स (1918) ने संकर मक्का बीज उत्पादन को किफायती बनाने हेतु डबल क्रॉस विधि दी।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which monocot crop is a notable exception exhibiting epigeal germination?",
+      "qh": "कौन सी एकबीजपत्री फसल अपवाद स्वरूप भूम्युपरिक (Epigeal) अंकुरण दर्शाती है?",
+      "oe": [
+        "Maize",
+        "Wheat",
+        "Onion",
+        "Sorghum"
+      ],
+      "oh": [
+        "मक्का",
+        "गेहूँ",
+        "प्याज",
+        "ज्वार"
+      ],
+      "a": 2,
+      "ee": "Unlike most monocots (hypogeal), onion shows epigeal germination with a looped cotyledon.",
+      "eh": "अधिकांश एकबीजपत्री फसलों के विपरीत प्याज में भूम्युपरिक (Epigeal) अंकुरण होता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Okra (Bhindi)?",
+      "qh": "भिंडी के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "60%",
+        "65%",
+        "70%",
+        "75%"
+      ],
+      "oh": [
+        "60%",
+        "65%",
+        "70%",
+        "75%"
+      ],
+      "a": 1,
+      "ee": "Under IMSCS, certified Okra (Bhindi) seed requires at least 65% germination and 99% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित भिंडी बीज के लिए न्यूनतम 65% अंकुरण और 99% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Which chemical is widely used in plant breeding to induce artificial polyploidy (chromosome doubling)?",
+      "qh": "पादप प्रजनन में कृत्रिम बहुगुणिता (गुणसूत्र द्विगुणन) प्रेरित करने हेतु कौन सा रसायन प्रयुक्त होता है?",
+      "oe": [
+        "EMS",
+        "Colchicine",
+        "Gibberellin",
+        "Ethidium bromide"
+      ],
+      "oh": [
+        "EMS",
+        "कोल्चिसिन",
+        "जिबरेलिन",
+        "एथीडियम ब्रोमाइड"
+      ],
+      "a": 1,
+      "ee": "Colchicine (from Colchicum autumnale) inhibits spindle fiber formation during metaphase.",
+      "eh": "कोल्चिसिन मेटाफेज में स्पिंडल फाइबर निर्माण रोककर गुणसूत्र संख्या दोगुनी करता है।"
+    },
+    {
+      "sec": "Part I · Entomology",
+      "qe": "Which insect order includes the largest number of agricultural crop pests (beetles & weevils)?",
+      "qh": "किस कीट गण (Order) में सर्वाधिक संख्या में कृषि कीट (भृंग व घुन) शामिल हैं?",
+      "oe": [
+        "Coleoptera",
+        "Hemiptera",
+        "Diptera",
+        "Orthoptera"
+      ],
+      "oh": [
+        "कोलियोप्टेरा",
+        "हेमिप्टेरा",
+        "डिप्टेरा",
+        "ऑर्थोप्टेरा"
+      ],
+      "a": 0,
+      "ee": "Coleoptera is the largest insect order (~40% of all insects), characterized by hard elytra.",
+      "eh": "कोलियोप्टेरा सबसे बड़ा कीट गण है जिसमें कठोर अग्रपंख (एलाइट्रा) होते हैं।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "Which fruit crop is classified as a non-climacteric fruit?",
+      "qh": "निम्न में से कौन सा फल नॉन-क्लाइमेक्टेरिक (Non-climacteric) श्रेणी में आता है?",
+      "oe": [
+        "Grape",
+        "Mango",
+        "Banana",
+        "Papaya"
+      ],
+      "oh": [
+        "अंगूर",
+        "आम",
+        "केला",
+        "पपीता"
+      ],
+      "a": 0,
+      "ee": "Grape, citrus, pomegranate, and litchi are non-climacteric and do not ripen after harvest.",
+      "eh": "अंगूर, नींबूवर्गीय और अनार नॉन-क्लाइमेक्टेरिक फल हैं जो टूटने के बाद नहीं पकते।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Brinjal?",
+      "qh": "बैंगन के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "70%",
+        "60%",
+        "65%",
+        "75%"
+      ],
+      "oh": [
+        "70%",
+        "60%",
+        "65%",
+        "75%"
+      ],
+      "a": 0,
+      "ee": "Under IMSCS, certified Brinjal seed requires at least 70% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित बैंगन बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "The Seed Control Order declaring seed as an essential commodity was issued in:",
+      "qh": "बीज को आवश्यक वस्तु घोषित करने वाला बीज नियंत्रण आदेश किस वर्ष जारी किया गया?",
+      "oe": [
+        "1966",
+        "1974",
+        "1983",
+        "2001"
+      ],
+      "oh": [
+        "1966",
+        "1974",
+        "1983",
+        "2001"
+      ],
+      "a": 2,
+      "ee": "Seed Control Order 1983 was issued under the Essential Commodities Act 1955.",
+      "eh": "बीज नियंत्रण आदेश 1983, आवश्यक वस्तु अधिनियम 1955 के अंतर्गत जारी किया गया था।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "The first man-made cereal crop developed by crossing Wheat and Rye is:",
+      "qh": "गेहूँ और राई के संकरण से विकसित प्रथम मानव-निर्मित अनाज फसल कौन सी है?",
+      "oe": [
+        "Triticale",
+        "Raphanobrassica",
+        "Pomato",
+        "Bollgard"
+      ],
+      "oh": [
+        "ट्रिटिकेल",
+        "रैफेनोब्रेसिका",
+        "पोमैटो",
+        "बोलगार्ड"
+      ],
+      "a": 0,
+      "ee": "Triticale (Triticum × Secale) was first synthesized by Rimpau (1890).",
+      "eh": "ट्रिटिकेल (गेहूँ × राई) प्रथम मानव-निर्मित अनाज फसल है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Backcross breeding is most effective for transferring which type of trait?",
+      "qh": "बैकक्रॉस प्रजनन किस प्रकार के लक्षण के स्थानांतरण हेतु सर्वाधिक प्रभावी है?",
+      "oe": [
+        "Polygenic yield traits",
+        "Oligogenic disease resistance",
+        "Cytoplasmic drought tolerance",
+        "Complex quality traits"
+      ],
+      "oh": [
+        "बहुजीनी उपज लक्षण",
+        "एकल/अल्पजीनी रोग प्रतिरोधकता",
+        "कोशिकाद्रव्यी सूखा सहनशीलता",
+        "जटिल गुणवत्ता लक्षण"
+      ],
+      "a": 1,
+      "ee": "Backcrossing cleanly transfers 1–2 major genes (like rust resistance) into an elite cultivar.",
+      "eh": "बैकक्रॉसिंग से रोग प्रतिरोधकता जैसे एकल या अल्पजीनी लक्षण श्रेष्ठ किस्म में डाले जाते हैं।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "In Cytoplasmic-Genetic Male Sterility (CGMS), which line maintains the male-sterile A-line?",
+      "qh": "कोशिकाद्रव्यी-आनुवंशिक नर बंध्यता (CGMS) में नर बंध्य A-लाइन को कौन सी लाइन बनाए रखती है?",
+      "oe": [
+        "B-line (Maintainer)",
+        "R-line (Restorer)",
+        "C-line",
+        "F2-line"
+      ],
+      "oh": [
+        "B-लाइन (अनुरक्षक)",
+        "R-लाइन (पुनर्स्थापक)",
+        "C-लाइन",
+        "F2-लाइन"
+      ],
+      "a": 0,
+      "ee": "B-line is isogenic to A-line with fertile cytoplasm; R-line restores fertility in F1 hybrid.",
+      "eh": "B-लाइन A-लाइन के समजीनी होती है और नर बंध्यता बनाए रखती है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "The scientific name of the parasitic weed 'Witchweed' attacking sorghum and maize is:",
+      "qh": "ज्वार और मक्का पर आक्रमण करने वाले परजीवी खरपतवार 'विचवीड' का वैज्ञानिक नाम क्या है?",
+      "oe": [
+        "Orobanche",
+        "Striga",
+        "Cuscuta",
+        "Loranthus"
+      ],
+      "oh": [
+        "ओरोबैंकी",
+        "स्ट्राइगा",
+        "कस्कुटा",
+        "लोरैंथस"
+      ],
+      "a": 1,
+      "ee": "Striga is a semi-root parasite of sorghum, maize, pearl millet, and sugarcane.",
+      "eh": "स्ट्राइगा ज्वार, मक्का, बाजरा और गन्ने का अर्ध-जड़ परजीवी खरपतवार है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Onion?",
+      "qh": "प्याज के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "1000 m",
+        "3 m",
+        "10 m",
+        "50 m"
+      ],
+      "oh": [
+        "1000 m",
+        "3 m",
+        "10 m",
+        "50 m"
+      ],
+      "a": 0,
+      "ee": "IMSCS prescribes 1000 m isolation for Foundation seed and 500 m for Certified seed of Onion.",
+      "eh": "प्याज में आधार बीज के लिए 1000 m और प्रमाणित बीज के लिए 500 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Pure-line selection is the standard breeding method primarily applied to:",
+      "qh": "शुद्ध वंशक्रम चयन (Pure-line selection) मुख्यतः किन फसलों में प्रयुक्त होता है?",
+      "oe": [
+        "Self-pollinated crops",
+        "Cross-pollinated crops",
+        "Clonally propagated trees",
+        "Apomictic grasses"
+      ],
+      "oh": [
+        "स्व-परागित फसलें",
+        "पर-परागित फसलें",
+        "वानस्पतिक प्रवर्धित वृक्ष",
+        "असंगजनित घास"
+      ],
+      "a": 0,
+      "ee": "Proposed by Johannsen (1903) in Princess bean; yields genetically uniform homozygous varieties.",
+      "eh": "जोहान्सन (1903) द्वारा प्रतिपादित यह विधि स्व-परागित फसलों हेतु मानक है।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "Blossom-end rot (BER) of tomato is a physiological disorder caused by deficiency of:",
+      "qh": "टमाटर का ब्लॉसम-एंड रॉट (BER) किस पोषक तत्व की कमी से होने वाला कायिक विकार है?",
+      "oe": [
+        "Calcium (Ca)",
+        "Boron (B)",
+        "Potassium (K)",
+        "Zinc (Zn)"
+      ],
+      "oh": [
+        "कैल्शियम (Ca)",
+        "बोरॉन (B)",
+        "पोटेशियम (K)",
+        "जस्ता (Zn)"
+      ],
+      "a": 0,
+      "ee": "Irregular moisture and localized Ca deficiency cause dark sunken lesions at tomato blossom end.",
+      "eh": "कैल्शियम की कमी और अनियमित सिंचाई से टमाटर में ब्लॉसम-एंड रॉट होता है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "The phenomenon where an F1 hybrid outperforms both of its parents is termed:",
+      "qh": "वह घटना जिसमें F1 संकर अपने दोनों जनकों से श्रेष्ठ प्रदर्शन करता है, कहलाती है:",
+      "oe": [
+        "Inbreeding depression",
+        "Heterosis",
+        "Epistasis",
+        "Pleiotropy"
+      ],
+      "oh": [
+        "अंतःप्रजनन अवसाद",
+        "संकर ओज (Heterosis)",
+        "प्रबलता",
+        "बहुप्रभाविता"
+      ],
+      "a": 1,
+      "ee": "Coined by G.H. Shull (1914); superiority over better parent is heterobeltiosis.",
+      "eh": "जी.एच. शल (1914) ने संकर ओज (Heterosis) शब्द दिया।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "The Law of Diminishing Marginal Returns operates primarily in which zone of production function?",
+      "qh": "ह्रासमान सीमांत प्रतिफल का नियम उत्पादन फलन के किस क्षेत्र (Zone) में कार्य करता है?",
+      "oe": [
+        "Zone II (Rational Zone)",
+        "Zone I only",
+        "Zone III only",
+        "Outside production curve"
+      ],
+      "oh": [
+        "क्षेत्र II (तर्कसंगत क्षेत्र)",
+        "केवल क्षेत्र I",
+        "केवल क्षेत्र III",
+        "उत्पादन वक्र के बाहर"
+      ],
+      "a": 0,
+      "ee": "Zone II (where MPP > 0 and MPP < APP) is the rational economic decision zone for farmers.",
+      "eh": "क्षेत्र II किसानों के लिए सर्वाधिक लाभकारी और तर्कसंगत उत्पादन क्षेत्र है।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "A saline soil is characterized by ECe > 4 dS/m, ESP < 15%, and pH:",
+      "qh": "लवणीय मृदा की विशेषता ECe > 4 dS/m, ESP < 15% और pH कितना होता है?",
+      "oe": [
+        "Less than 8.5",
+        "More than 8.5",
+        "Exactly 10.0",
+        "Below 4.5"
+      ],
+      "oh": [
+        "8.5 से कम",
+        "8.5 से अधिक",
+        "ठीक 10.0",
+        "4.5 से कम"
+      ],
+      "a": 0,
+      "ee": "Saline soils (White alkali) have ECe > 4 dS/m, ESP < 15%, and pH < 8.5.",
+      "eh": "लवणीय मृदा में ECe > 4 dS/m, ESP < 15% तथा pH 8.5 से कम होता है।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "Which biofertilizer is a free-living aerobic nitrogen fixer used in cereals and vegetables?",
+      "qh": "अनाज व सब्जियों में प्रयुक्त मुक्त-जीवी वायवीय नाइट्रोजन स्थिरीकरण जैव-उर्वरक कौन सा है?",
+      "oe": [
+        "Rhizobium",
+        "Azotobacter",
+        "Frankia",
+        "Azolla"
+      ],
+      "oh": [
+        "राइजोबियम",
+        "एजोटोबैक्टर",
+        "फ्रैंकिया",
+        "अजोला"
+      ],
+      "a": 1,
+      "ee": "Azotobacter fixes atmospheric N non-symbiotically in non-legume crops.",
+      "eh": "एजोटोबैक्टर गैर-दलहनी फसलों में स्वतंत्र रूप से नाइट्रोजन स्थिरीकरण करता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "The System of Rice Intensification (SRI) was first developed in which country?",
+      "qh": "धान सघनीकरण प्रणाली (SRI) का विकास सर्वप्रथम किस देश में हुआ था?",
+      "oe": [
+        "Philippines",
+        "Madagascar",
+        "Japan",
+        "India"
+      ],
+      "oh": [
+        "फिलीपींस",
+        "मेडागास्कर",
+        "जापान",
+        "भारत"
+      ],
+      "a": 1,
+      "ee": "SRI was developed in Madagascar in the 1980s by Fr. Henri de Laulanie.",
+      "eh": "SRI का विकास 1980 के दशक में मेडागास्कर में फादर हेनरी डी लौलानी द्वारा किया गया।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "Which soil order covers the largest geographical area in India?",
+      "qh": "भारत के सर्वाधिक भौगोलिक क्षेत्रफल पर कौन सा मृदा वर्ग (Soil Order) फैला है?",
+      "oe": [
+        "Vertisols",
+        "Inceptisols",
+        "Aridisols",
+        "Oxisols"
+      ],
+      "oh": [
+        "वर्टिसोल्स",
+        "इन्सेप्टिसोल्स",
+        "एरिडिसोल्स",
+        "ऑक्सिसोल्स"
+      ],
+      "a": 1,
+      "ee": "Inceptisols (~39.7% of India's area) dominate the fertile Indo-Gangetic alluvial plains.",
+      "eh": "इन्सेप्टिसोल्स (लगभग 39.7%) भारत के सर्वाधिक क्षेत्रफल पर विस्तृत हैं।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "What is the phenotypic F2 ratio for a classic Mendelian dihybrid cross?",
+      "qh": "क्लासिक मेंडेलियन द्विसंकर क्रॉस का F2 दृश्यरूप (phenotypic) अनुपात क्या है?",
+      "oe": [
+        "3:1",
+        "1:2:1",
+        "9:3:3:1",
+        "9:7"
+      ],
+      "oh": [
+        "3:1",
+        "1:2:1",
+        "9:3:3:1",
+        "9:7"
+      ],
+      "a": 2,
+      "ee": "Independent assortment of two traits yields 9:3:3:1 phenotypic ratio in F2.",
+      "eh": "दो लक्षणों के स्वतंत्र अपव्यूहन से F2 में 9:3:3:1 अनुपात प्राप्त होता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which seed vigour test exposes seeds to 40–45°C and ~100% RH for 48–72 hours?",
+      "qh": "कौन सा बीज ओज परीक्षण बीजों को 48–72 घंटे तक 40–45°C और ~100% आर्द्रता में रखता है?",
+      "oe": [
+        "Cold test",
+        "Accelerated ageing test",
+        "Brick gravel test",
+        "Electrical conductivity test"
+      ],
+      "oh": [
+        "कोल्ड टेस्ट",
+        "त्वरित जरावस्था परीक्षण",
+        "ब्रिक ग्रेवल टेस्ट",
+        "विद्युत चालकता परीक्षण"
+      ],
+      "a": 1,
+      "ee": "Accelerated Ageing (AA) test predicts relative storability and carryover potential of seed lots.",
+      "eh": "त्वरित जरावस्था (AA) परीक्षण बीज लॉट की सापेक्ष भंडारण क्षमता का पूर्वानुमान लगाता है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "The Center of Origin of Cultivated Rice (Oryza sativa) is:",
+      "qh": "कृषि योग्य धान (Oryza sativa) का उत्पत्ति केंद्र कौन सा क्षेत्र है?",
+      "oe": [
+        "South-East Asia (Indo-Burma)",
+        "Central America",
+        "Ethiopia",
+        "Mediterranean"
+      ],
+      "oh": [
+        "दक्षिण-पूर्व एशिया (भारत-बर्मा)",
+        "मध्य अमेरिका",
+        "इथियोपिया",
+        "भूमध्यसागरीय क्षेत्र"
+      ],
+      "a": 0,
+      "ee": "Vavilov identified the Indo-Burma region of South-East Asia as the primary center of rice.",
+      "eh": "वाविलोव के अनुसार धान का प्राथमिक उत्पत्ति केंद्र भारत-बर्मा (दक्षिण-पूर्व एशिया) है।"
+    }
+  ]
+}

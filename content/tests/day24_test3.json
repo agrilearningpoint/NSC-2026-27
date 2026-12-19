@@ -1,0 +1,613 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 24,
+  "date": "2027-01-14",
+  "phase": "Phase 1: Core Part I + Part II Syllabus",
+  "test_key": "test3",
+  "title": "Day 24 Combined Revision Test (20 Part I + 10 Part II)",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1620,
+  "questions": [
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which seed storage category includes mango, litchi, jackfruit, rubber, and tea?",
+      "qh": "आम, लीची, कटहल, रबर और चाय के बीज किस भंडारण वर्ग में आते हैं?",
+      "oe": [
+        "Orthodox seeds",
+        "Recalcitrant seeds",
+        "Intermediate seeds",
+        "Macrobiotic seeds"
+      ],
+      "oh": [
+        "ऑर्थोडॉक्स बीज",
+        "रिकैल्सिट्रेंट बीज",
+        "मध्यवर्ती बीज",
+        "दीर्घजीवी बीज"
+      ],
+      "a": 1,
+      "ee": "Recalcitrant seeds are desiccation-sensitive and lose viability if dried below 20–35% moisture.",
+      "eh": "रिकैल्सिट्रेंट बीज सूखने के प्रति संवेदनशील होते हैं और 20–35% से कम नमी पर नष्ट हो जाते हैं।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "How many pure seeds form the standard ISTA working sample for a germination test?",
+      "qh": "अंकुरण परीक्षण के लिए ISTA द्वारा निर्धारित मानक कार्यकारी नमूने में कितने शुद्ध बीज होते हैं?",
+      "oe": [
+        "100 seeds",
+        "200 seeds",
+        "400 seeds",
+        "1,000 seeds"
+      ],
+      "oh": [
+        "100 बीज",
+        "200 बीज",
+        "400 बीज",
+        "1,000 बीज"
+      ],
+      "a": 2,
+      "ee": "ISTA requires 400 pure seeds planted in 4 replicates of 100 seeds each.",
+      "eh": "ISTA मानक के अनुसार 100-100 बीजों की 4 पुनरावृत्तियों में कुल 400 शुद्ध बीज लिए जाते हैं।"
+    },
+    {
+      "sec": "Part I · Entomology",
+      "qe": "Economic Threshold Level (ETL) in Integrated Pest Management (IPM) is defined as:",
+      "qh": "एकीकृत कीट प्रबंधन (IPM) में आर्थिक दहलीज स्तर (ETL) किसे कहते हैं?",
+      "oe": [
+        "Pest density where control measures must start",
+        "Pest density causing zero yield loss",
+        "Total eradication of all insects",
+        "Post-harvest damage threshold"
+      ],
+      "oh": [
+        "वह कीट घनत्व जहाँ नियंत्रण उपाय शुरू करने चाहिए",
+        "शून्य उपज हानि वाला स्तर",
+        "सभी कीटों का पूर्ण उन्मूलन",
+        "कटाई-उपरांत क्षति स्तर"
+      ],
+      "a": 0,
+      "ee": "Control action is triggered at ETL to prevent pest population from reaching Economic Injury Level (EIL).",
+      "eh": "कीट संख्या को आर्थिक क्षति स्तर (EIL) तक पहुँचने से रोकने हेतु ETL पर नियंत्रण किया जाता है।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Bordeaux mixture, the first commercial fungicide, was discovered by Millardet (1885) using:",
+      "qh": "प्रथम व्यावसायिक कवकनाशी बोर्डो मिश्रण की खोज मिलार्डेट (1885) ने किनसे की थी?",
+      "oe": [
+        "Copper sulphate + Lime + Water",
+        "Sulphur + Lime + Water",
+        "Zinc sulphate + Urea",
+        "Mercury + Talc"
+      ],
+      "oh": [
+        "कॉपर सल्फेट + चूना + पानी",
+        "सल्फर + चूना + पानी",
+        "जिंक सल्फेट + यूरिया",
+        "पारा + टैल्क"
+      ],
+      "a": 0,
+      "ee": "Bordeaux mixture (CuSO4 : CaO : Water) was discovered against downy mildew of grape.",
+      "eh": "बोर्डो मिश्रण (नीला थोथा + चूना + पानी) अंगूर के मृदुरोमिल आसिता रोग हेतु खोजा गया।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "The Seeds Act in India was enacted in 1966 and came into force nationwide on:",
+      "qh": "भारत में बीज अधिनियम 1966 पारित हुआ और देशभर में कब लागू हुआ?",
+      "oe": [
+        "2 October 1969",
+        "29 December 1966",
+        "15 August 1968",
+        "1 January 1970"
+      ],
+      "oh": [
+        "2 अक्टूबर 1969",
+        "29 दिसंबर 1966",
+        "15 अगस्त 1968",
+        "1 जनवरी 1970"
+      ],
+      "a": 0,
+      "ee": "The Seeds Act was passed on 29 Dec 1966, Seeds Rules framed in 1968, and enforced from 2 Oct 1969.",
+      "eh": "बीज अधिनियम 29 दिसंबर 1966 को पारित हुआ और 2 अक्टूबर 1969 से पूरे देश में लागू हुआ।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Bacterial Leaf Blight (BLB) of rice showing 'kresek' symptom is caused by:",
+      "qh": "धान का जीवाणु पत्ती झुलसा (BLB) जिसमें 'क्रेसेक' लक्षण दिखता है, किसके कारण होता है?",
+      "oe": [
+        "Xanthomonas oryzae pv. oryzae",
+        "Magnaporthe oryzae",
+        "Pseudomonas syringae",
+        "Erwinia carotovora"
+      ],
+      "oh": [
+        "जैंथोमोनास ओराइजी",
+        "मैग्नापोर्थे ओराइजी",
+        "स्यूडोमोनास सिरिंजी",
+        "इरविनिया कैरोटोवोरा"
+      ],
+      "a": 0,
+      "ee": "Xanthomonas oryzae pv. oryzae causes bacterial ooze and seedling wilting (kresek).",
+      "eh": "जैंथोमोनास ओराइजी जीवाणु धान में क्रेसेक और पत्ती झुलसा लक्षण पैदा करता है।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "What is the nitrogen content (%) present in commercial granular Urea fertilizer?",
+      "qh": "व्यावसायिक दानेदार यूरिया उर्वरक में नाइट्रोजन की मात्रा (%) कितनी होती है?",
+      "oe": [
+        "20.6%",
+        "33.5%",
+        "46.0%",
+        "82.0%"
+      ],
+      "oh": [
+        "20.6%",
+        "33.5%",
+        "46.0%",
+        "82.0%"
+      ],
+      "a": 2,
+      "ee": "Urea [CO(NH2)2] contains 46% N in amide form and is the most widely used N fertilizer in India.",
+      "eh": "यूरिया में एमाइड रूप में 46% नाइट्रोजन होता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the official tag color prescribed under Indian Seed Certification for Certified Seed?",
+      "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत प्रमाणित बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?",
+      "oe": [
+        "Opal Green",
+        "Golden Yellow",
+        "White",
+        "Azure Blue"
+      ],
+      "oh": [
+        "ओपल हरा",
+        "सुनहरा पीला",
+        "सफेद",
+        "आसमानी नीला"
+      ],
+      "a": 3,
+      "ee": "Commercial seed distributed to farmers; progeny of Foundation seed.",
+      "eh": "प्रमाणित बीज का आधिकारिक टैग रंग आसमानी नीला होता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Which crop is famous as the 'Camel Crop' due to its exceptional drought tolerance?",
+      "qh": "असाधारण सूखा सहनशीलता के कारण किस फसल को 'ऊँट फसल' (Camel Crop) कहा जाता है?",
+      "oe": [
+        "Pearl millet",
+        "Sorghum",
+        "Finger millet",
+        "Castor"
+      ],
+      "oh": [
+        "बाजरा",
+        "ज्वार",
+        "रागी",
+        "अरंडी"
+      ],
+      "a": 1,
+      "ee": "Sorghum (Sorghum bicolor) withstands prolonged drought via leaf rolling and waxy cuticle.",
+      "eh": "ज्वार (Sorghum) पत्तियों के मुड़ने व मोमी परत के कारण अत्यधिक सूखा सहन कर लेता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Cabbage?",
+      "qh": "पत्तागोभी के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "60%",
+        "70%",
+        "65%",
+        "75%"
+      ],
+      "oh": [
+        "60%",
+        "70%",
+        "65%",
+        "75%"
+      ],
+      "a": 1,
+      "ee": "Under IMSCS, certified Cabbage seed requires at least 70% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित पत्तागोभी बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Cotton (Hybrid)?",
+      "qh": "संकर कपास के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "3 m",
+        "50 m",
+        "10 m",
+        "100 m"
+      ],
+      "oh": [
+        "3 m",
+        "50 m",
+        "10 m",
+        "100 m"
+      ],
+      "a": 1,
+      "ee": "IMSCS prescribes 50 m isolation for Foundation seed and 30 m for Certified seed of Cotton (Hybrid).",
+      "eh": "संकर कपास में आधार बीज के लिए 50 m और प्रमाणित बीज के लिए 30 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "In Cytoplasmic-Genetic Male Sterility (CGMS), which line maintains the male-sterile A-line?",
+      "qh": "कोशिकाद्रव्यी-आनुवंशिक नर बंध्यता (CGMS) में नर बंध्य A-लाइन को कौन सी लाइन बनाए रखती है?",
+      "oe": [
+        "B-line (Maintainer)",
+        "R-line (Restorer)",
+        "C-line",
+        "F2-line"
+      ],
+      "oh": [
+        "B-लाइन (अनुरक्षक)",
+        "R-लाइन (पुनर्स्थापक)",
+        "C-लाइन",
+        "F2-लाइन"
+      ],
+      "a": 0,
+      "ee": "B-line is isogenic to A-line with fertile cytoplasm; R-line restores fertility in F1 hybrid.",
+      "eh": "B-लाइन A-लाइन के समजीनी होती है और नर बंध्यता बनाए रखती है।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "NABARD (National Bank for Agriculture and Rural Development) was established on:",
+      "qh": "नाबार्ड (NABARD) की स्थापना किस तिथि को हुई थी?",
+      "oe": [
+        "12 July 1982",
+        "1 April 1975",
+        "2 October 1975",
+        "15 August 1980"
+      ],
+      "oh": [
+        "12 जुलाई 1982",
+        "1 अप्रैल 1975",
+        "2 अक्टूबर 1975",
+        "15 अगस्त 1980"
+      ],
+      "a": 0,
+      "ee": "NABARD was established on 12 July 1982 on the recommendation of the B. Sivaraman Committee.",
+      "eh": "बी. शिवरामन समिति की सिफारिश पर 12 जुलाई 1982 को नाबार्ड की स्थापना हुई।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which monocot crop is a notable exception exhibiting epigeal germination?",
+      "qh": "कौन सी एकबीजपत्री फसल अपवाद स्वरूप भूम्युपरिक (Epigeal) अंकुरण दर्शाती है?",
+      "oe": [
+        "Maize",
+        "Wheat",
+        "Onion",
+        "Sorghum"
+      ],
+      "oh": [
+        "मक्का",
+        "गेहूँ",
+        "प्याज",
+        "ज्वार"
+      ],
+      "a": 2,
+      "ee": "Unlike most monocots (hypogeal), onion shows epigeal germination with a looped cotyledon.",
+      "eh": "अधिकांश एकबीजपत्री फसलों के विपरीत प्याज में भूम्युपरिक (Epigeal) अंकुरण होता है।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Which instrument is used to measure the draft (pulling force) of tillage implements?",
+      "qh": "जुताई यंत्रों का खिंचाव बल (Draft) मापने के लिए किस उपकरण का उपयोग होता है?",
+      "oe": [
+        "Dynamometer",
+        "Tensiometer",
+        "Anemometer",
+        "Hygrometer"
+      ],
+      "oh": [
+        "डायनेमोमीटर",
+        "टेंसियोमीटर",
+        "एनीमोमीटर",
+        "हाइग्रोमीटर"
+      ],
+      "a": 0,
+      "ee": "Hydraulic or spring dynamometer measures horizontal draft force of farm implements.",
+      "eh": "डायनेमोमीटर कृषि यंत्रों के खिंचाव बल (Draft) को मापता है।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "Red colour in ripe tomato fruit is attributed to which carotenoid pigment?",
+      "qh": "पके टमाटर के लाल रंग के लिए कौन सा कैरोटीनॉयड वर्णक उत्तरदायी है?",
+      "oe": [
+        "Lycopene",
+        "Anthocyanin",
+        "Beta-carotene",
+        "Xanthophyll"
+      ],
+      "oh": [
+        "लाइकोपीन",
+        "एंथोसाइनिन",
+        "बीटा-कैरोटीन",
+        "जैंथोफिल"
+      ],
+      "a": 0,
+      "ee": "Lycopene synthesis peaks at 21–24°C and stops above 30°C.",
+      "eh": "टमाटर का लाल रंग लाइकोपीन वर्णक के कारण होता है जो 21–24°C पर सर्वाधिक बनता है।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Loose smut of wheat (Ustilago nuda tritici) is classified as:",
+      "qh": "गेहूँ का अनावृत कंडुआ (Loose smut) रोग किस प्रकार का बीजजनित रोग है?",
+      "oe": [
+        "Externally seed-borne",
+        "Internally seed-borne",
+        "Strictly soil-borne",
+        "Insect-transmitted viral"
+      ],
+      "oh": [
+        "बाह्य बीजजनित",
+        "आंतरिक बीजजनित",
+        "पूर्णतः मृदाजनित",
+        "कीट-जनित विषाणु"
+      ],
+      "a": 1,
+      "ee": "Dormant mycelium resides inside the wheat embryo; controlled by Carboxin (Vitavax) or solar heat.",
+      "eh": "इसका कवकजाल बीज के भ्रूण के भीतर रहता है; कारबॉक्सिन (विटावैक्स) से नियंत्रित होता है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "What is the phenotypic F2 ratio for a classic Mendelian dihybrid cross?",
+      "qh": "क्लासिक मेंडेलियन द्विसंकर क्रॉस का F2 दृश्यरूप (phenotypic) अनुपात क्या है?",
+      "oe": [
+        "3:1",
+        "1:2:1",
+        "9:3:3:1",
+        "9:7"
+      ],
+      "oh": [
+        "3:1",
+        "1:2:1",
+        "9:3:3:1",
+        "9:7"
+      ],
+      "a": 2,
+      "ee": "Independent assortment of two traits yields 9:3:3:1 phenotypic ratio in F2.",
+      "eh": "दो लक्षणों के स्वतंत्र अपव्यूहन से F2 में 9:3:3:1 अनुपात प्राप्त होता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Brinjal?",
+      "qh": "बैंगन के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "3 m",
+        "200 m",
+        "10 m",
+        "50 m"
+      ],
+      "oh": [
+        "3 m",
+        "200 m",
+        "10 m",
+        "50 m"
+      ],
+      "a": 1,
+      "ee": "IMSCS prescribes 200 m isolation for Foundation seed and 100 m for Certified seed of Brinjal.",
+      "eh": "बैंगन में आधार बीज के लिए 200 m और प्रमाणित बीज के लिए 100 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Minimum Support Price (MSP) for major crops in India is recommended by:",
+      "qh": "भारत में प्रमुख फसलों के लिए न्यूनतम समर्थन मूल्य (MSP) की सिफारिश कौन करता है?",
+      "oe": [
+        "CACP",
+        "NABARD",
+        "FCI",
+        "NITI Aayog"
+      ],
+      "oh": [
+        "CACP",
+        "नाबार्ड",
+        "FCI",
+        "नीति आयोग"
+      ],
+      "a": 0,
+      "ee": "Commission for Agricultural Costs and Prices (CACP) recommends MSP; CCEA approves it.",
+      "eh": "कृषि लागत एवं मूल्य आयोग (CACP) MSP की सिफारिश करता है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which keyboard shortcut is used to 'Undo' the last action in MS Office?",
+      "qh": "MS Office में अंतिम कार्य को 'Undo' करने की शॉर्टकट कुंजी क्या है?",
+      "oe": [
+        "Ctrl + Z",
+        "Ctrl + Y",
+        "Ctrl + X",
+        "Ctrl + C"
+      ],
+      "oh": [
+        "Ctrl + Z",
+        "Ctrl + Y",
+        "Ctrl + X",
+        "Ctrl + C"
+      ],
+      "a": 0,
+      "ee": "Ctrl + Z undoes the last action; Ctrl + Y redoes it.",
+      "eh": "Ctrl + Z से Undo तथा Ctrl + Y से Redo होता है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 3, 7, 12, 18, 25, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 3, 7, 12, 18, 25, ?",
+      "oe": [
+        "35",
+        "33",
+        "30",
+        "38"
+      ],
+      "oh": [
+        "35",
+        "33",
+        "30",
+        "38"
+      ],
+      "a": 1,
+      "ee": "Consecutive differences increase by +1 each step; adding 8 gives 33.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 25 + 8 = 33।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Choose the correctly spelled word:",
+      "qh": "सही वर्तनी वाला शब्द चुनें:",
+      "oe": [
+        "Germination",
+        "Germinetion",
+        "Jermination",
+        "Germinasion"
+      ],
+      "oh": [
+        "Germination",
+        "Germinetion",
+        "Jermination",
+        "Germinasion"
+      ],
+      "a": 0,
+      "ee": "'Germination' is the correct spelling.",
+      "eh": "'Germination' सही वर्तनी है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 15, 31, 48, 66, 85, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 15, 31, 48, 66, 85, ?",
+      "oe": [
+        "107",
+        "105",
+        "102",
+        "110"
+      ],
+      "oh": [
+        "107",
+        "105",
+        "102",
+        "110"
+      ],
+      "a": 1,
+      "ee": "Consecutive differences increase by +1 each step; adding 20 gives 105.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 85 + 20 = 105।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Who is revered as the 'Father of the Green Revolution in India'?",
+      "qh": "भारत में 'हरित क्रांति के जनक' किसे कहा जाता है?",
+      "oe": [
+        "Dr. M.S. Swaminathan",
+        "Dr. Verghese Kurien",
+        "Dr. B.P. Pal",
+        "Dr. Norman Borlaug"
+      ],
+      "oh": [
+        "डॉ. एम.एस. स्वामीनाथन",
+        "डॉ. वर्गीज कुरियन",
+        "डॉ. बी.पी. पाल",
+        "डॉ. नॉर्मन बोरलॉग"
+      ],
+      "a": 0,
+      "ee": "Dr. M.S. Swaminathan (Bharat Ratna) spearheaded India's Green Revolution.",
+      "eh": "भारत रत्न डॉ. एम.एस. स्वामीनाथन भारत में हरित क्रांति के जनक हैं।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "If the ratio of N:P:K is 4:2:1 in 140 kg fertilizer mix, how much P is present?",
+      "qh": "यदि 140 किग्रा उर्वरक मिश्रण में N:P:K का अनुपात 4:2:1 है, तो P की मात्रा कितनी है?",
+      "oe": [
+        "20 kg",
+        "40 kg",
+        "60 kg",
+        "80 kg"
+      ],
+      "oh": [
+        "20 किग्रा",
+        "40 किग्रा",
+        "60 किग्रा",
+        "80 किग्रा"
+      ],
+      "a": 1,
+      "ee": "Sum of parts = 7; P = (2/7) × 140 = 40 kg.",
+      "eh": "कुल भाग = 7; P = (2/7) × 140 = 40 किग्रा।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 4, 9, 15, 22, 30, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 4, 9, 15, 22, 30, ?",
+      "oe": [
+        "36",
+        "41",
+        "39",
+        "44"
+      ],
+      "oh": [
+        "36",
+        "41",
+        "39",
+        "44"
+      ],
+      "a": 2,
+      "ee": "Consecutive differences increase by +1 each step; adding 9 gives 39.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 30 + 9 = 39।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 20% of 300 kg of certified seed?",
+      "qh": "300 किग्रा प्रमाणित बीज का 20% कितना होगा?",
+      "oe": [
+        "85 kg",
+        "75 kg",
+        "50 kg",
+        "60 kg"
+      ],
+      "oh": [
+        "85 किग्रा",
+        "75 किग्रा",
+        "50 किग्रा",
+        "60 किग्रा"
+      ],
+      "a": 3,
+      "ee": "(20/100) × 300 = 60 kg.",
+      "eh": "(20/100) × 300 = 60 किग्रा।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Fill in the blank: Good quality seeds are essential ___ higher crop yield.",
+      "qh": "रिक्त स्थान भरें: Good quality seeds are essential ___ higher crop yield.",
+      "oe": [
+        "for",
+        "by",
+        "from",
+        "into"
+      ],
+      "oh": [
+        "for",
+        "by",
+        "from",
+        "into"
+      ],
+      "a": 0,
+      "ee": "'Essential for' expresses necessity for an outcome.",
+      "eh": "'Essential' के साथ 'for' का प्रयोग होता है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 30% of 900 kg of certified seed?",
+      "qh": "900 किग्रा प्रमाणित बीज का 30% कितना होगा?",
+      "oe": [
+        "295 kg",
+        "285 kg",
+        "260 kg",
+        "270 kg"
+      ],
+      "oh": [
+        "295 किग्रा",
+        "285 किग्रा",
+        "260 किग्रा",
+        "270 किग्रा"
+      ],
+      "a": 3,
+      "ee": "(30/100) × 900 = 270 kg.",
+      "eh": "(30/100) × 900 = 270 किग्रा।"
+    }
+  ]
+}

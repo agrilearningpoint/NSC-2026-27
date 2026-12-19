@@ -1,0 +1,413 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 7,
+  "date": "2026-12-28",
+  "phase": "Phase 1: Core Part I + Part II Syllabus",
+  "test_key": "test2",
+  "title": "Day 07 Part II Aptitude Test — Part II #07: Quant — Ratio, Proportion & Ages",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1200,
+  "questions": [
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 25% of 1100 kg of certified seed?",
+      "qh": "1100 किग्रा प्रमाणित बीज का 25% कितना होगा?",
+      "oe": [
+        "300 kg",
+        "290 kg",
+        "265 kg",
+        "275 kg"
+      ],
+      "oh": [
+        "300 किग्रा",
+        "290 किग्रा",
+        "265 किग्रा",
+        "275 किग्रा"
+      ],
+      "a": 3,
+      "ee": "(25/100) × 1100 = 275 kg.",
+      "eh": "(25/100) × 1100 = 275 किग्रा।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Identify the grammatically correct sentence:",
+      "qh": "व्याकरण की दृष्टि से शुद्ध वाक्य चुनें:",
+      "oe": [
+        "Neither of the seeds has germinated.",
+        "Neither of the seeds have germinated.",
+        "Neither of the seed are germinated.",
+        "Neither seeds were germinate."
+      ],
+      "oh": [
+        "Neither of the seeds has germinated.",
+        "Neither of the seeds have germinated.",
+        "Neither of the seed are germinated.",
+        "Neither seeds were germinate."
+      ],
+      "a": 0,
+      "ee": "'Neither of + plural noun' takes a singular verb ('has').",
+      "eh": "'Neither of' के साथ एकवचन क्रिया ('has') प्रयुक्त होती है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 15% of 250 kg of certified seed?",
+      "qh": "250 किग्रा प्रमाणित बीज का 15% कितना होगा?",
+      "oe": [
+        "27 kg",
+        "52 kg",
+        "37 kg",
+        "62 kg"
+      ],
+      "oh": [
+        "27 किग्रा",
+        "52 किग्रा",
+        "37 किग्रा",
+        "62 किग्रा"
+      ],
+      "a": 2,
+      "ee": "(15/100) × 250 = 37 kg.",
+      "eh": "(15/100) × 250 = 37 किग्रा।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "A farmer walks 4 km North, then turns right and walks 3 km East. How far is he from the starting point?",
+      "qh": "एक किसान 4 किमी उत्तर चलता है, फिर दाएँ मुड़कर 3 किमी पूर्व चलता है। वह प्रारंभिक बिंदु से कितनी दूर है?",
+      "oe": [
+        "5 km",
+        "7 km",
+        "6 km",
+        "4.5 km"
+      ],
+      "oh": [
+        "5 किमी",
+        "7 किमी",
+        "6 किमी",
+        "4.5 किमी"
+      ],
+      "a": 0,
+      "ee": "By Pythagoras theorem: sqrt(4² + 3²) = sqrt(25) = 5 km.",
+      "eh": "पाइथागोरस प्रमेय से √(4² + 3²) = 5 किमी।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Which digital portal tracks seed traceability from Breeder to Certified seed in India?",
+      "qh": "भारत में प्रजनक से प्रमाणित बीज तक ट्रेसेबिलिटी हेतु कौन सा डिजिटल पोर्टल है?",
+      "oe": [
+        "SATHI Portal",
+        "e-NAM Portal",
+        "PM-KUSUM",
+        "BHIM Portal"
+      ],
+      "oh": [
+        "साथी (SATHI) पोर्टल",
+        "ई-नाम पोर्टल",
+        "पीएम-कुसुम",
+        "भीम पोर्टल"
+      ],
+      "a": 0,
+      "ee": "SATHI (Seed Traceability, Authentication and Holistic Inventory) ensures QR-verified seed quality.",
+      "eh": "SATHI पोर्टल क्यूआर कोड द्वारा बीज की शुद्धता और ट्रेसेबिलिटी सुनिश्चित करता है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 6, 13, 21, 30, 40, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 6, 13, 21, 30, 40, ?",
+      "oe": [
+        "51",
+        "53",
+        "48",
+        "56"
+      ],
+      "oh": [
+        "51",
+        "53",
+        "48",
+        "56"
+      ],
+      "a": 0,
+      "ee": "Consecutive differences increase by +1 each step; adding 11 gives 51.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 40 + 11 = 51।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 15% of 500 kg of certified seed?",
+      "qh": "500 किग्रा प्रमाणित बीज का 15% कितना होगा?",
+      "oe": [
+        "100 kg",
+        "90 kg",
+        "65 kg",
+        "75 kg"
+      ],
+      "oh": [
+        "100 किग्रा",
+        "90 किग्रा",
+        "65 किग्रा",
+        "75 किग्रा"
+      ],
+      "a": 3,
+      "ee": "(15/100) × 500 = 75 kg.",
+      "eh": "(15/100) × 500 = 75 किग्रा।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Kisan Credit Card (KCC) scheme was introduced in 1998 based on the committee of:",
+      "qh": "किसान क्रेडिट कार्ड (KCC) योजना 1998 में किस समिति की सिफारिश पर शुरू हुई?",
+      "oe": [
+        "R.V. Gupta Committee",
+        "Swaminathan Committee",
+        "Ashok Dalwai Committee",
+        "Shanta Kumar Committee"
+      ],
+      "oh": [
+        "आर.वी. गुप्ता समिति",
+        "स्वामीनाथन समिति",
+        "अशोक दलवई समिति",
+        "शांता कुमार समिति"
+      ],
+      "a": 0,
+      "ee": "KCC was introduced in August 1998 by NABARD on R.V. Gupta Committee recommendations.",
+      "eh": "आर.वी. गुप्ता समिति की सिफारिश पर अगस्त 1998 में KCC योजना प्रारंभ हुई।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 20% of 300 kg of certified seed?",
+      "qh": "300 किग्रा प्रमाणित बीज का 20% कितना होगा?",
+      "oe": [
+        "85 kg",
+        "75 kg",
+        "50 kg",
+        "60 kg"
+      ],
+      "oh": [
+        "85 किग्रा",
+        "75 किग्रा",
+        "50 किग्रा",
+        "60 किग्रा"
+      ],
+      "a": 3,
+      "ee": "(20/100) × 300 = 60 kg.",
+      "eh": "(20/100) × 300 = 60 किग्रा।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Select the antonym of 'ARID':",
+      "qh": "'ARID' का विलोम शब्द चुनें:",
+      "oe": [
+        "Humid",
+        "Dry",
+        "Barren",
+        "Parched"
+      ],
+      "oh": [
+        "Humid (आर्द्र)",
+        "Dry",
+        "Barren",
+        "Parched"
+      ],
+      "a": 0,
+      "ee": "Arid means extremely dry; its antonym is humid/moist.",
+      "eh": "Arid (शुष्क) का विलोम Humid (आर्द्र) है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Pointing to a man, Riya said, 'He is the only son of my grandfather's only son.' How is he related to Riya?",
+      "qh": "एक पुरुष की ओर इशारा करते हुए रिया ने कहा, 'वह मेरे दादा के इकलौते पुत्र का इकलौता पुत्र है।' वह रिया का क्या है?",
+      "oe": [
+        "Brother",
+        "Uncle",
+        "Father",
+        "Cousin"
+      ],
+      "oh": [
+        "भाई",
+        "चाचा",
+        "पिता",
+        "चचेरा भाई"
+      ],
+      "a": 0,
+      "ee": "Grandfather's only son is Riya's father; father's only son is Riya's brother.",
+      "eh": "दादा का इकलौता पुत्र रिया का पिता है, और पिता का इकलौता पुत्र रिया का भाई है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 20% of 1050 kg of certified seed?",
+      "qh": "1050 किग्रा प्रमाणित बीज का 20% कितना होगा?",
+      "oe": [
+        "200 kg",
+        "225 kg",
+        "210 kg",
+        "235 kg"
+      ],
+      "oh": [
+        "200 किग्रा",
+        "225 किग्रा",
+        "210 किग्रा",
+        "235 किग्रा"
+      ],
+      "a": 2,
+      "ee": "(20/100) × 1050 = 210 kg.",
+      "eh": "(20/100) × 1050 = 210 किग्रा।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "What is the default file extension of modern MS Word documents?",
+      "qh": "आधुनिक MS Word दस्तावेज़ों का डिफ़ॉल्ट फाइल एक्सटेंशन क्या है?",
+      "oe": [
+        ".docx",
+        ".xlsx",
+        ".pptx",
+        ".pdf"
+      ],
+      "oh": [
+        ".docx",
+        ".xlsx",
+        ".pptx",
+        ".pdf"
+      ],
+      "a": 0,
+      "ee": ".docx is Word, .xlsx is Excel, and .pptx is PowerPoint.",
+      "eh": "MS Word का डिफ़ॉल्ट एक्सटेंशन .docx है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 30% of 900 kg of certified seed?",
+      "qh": "900 किग्रा प्रमाणित बीज का 30% कितना होगा?",
+      "oe": [
+        "295 kg",
+        "285 kg",
+        "260 kg",
+        "270 kg"
+      ],
+      "oh": [
+        "295 किग्रा",
+        "285 किग्रा",
+        "260 किग्रा",
+        "270 किग्रा"
+      ],
+      "a": 3,
+      "ee": "(30/100) × 900 = 270 kg.",
+      "eh": "(30/100) × 900 = 270 किग्रा।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "The average yield of 5 plots is 40 quintals. If one plot yielding 48 q is replaced by 38 q, the new average is:",
+      "qh": "5 खेतों की औसत उपज 40 क्विंटल है। यदि 48 क्विंटल वाले खेत की जगह 38 क्विंटल हो, तो नया औसत होगा:",
+      "oe": [
+        "38 q",
+        "39 q",
+        "41 q",
+        "37 q"
+      ],
+      "oh": [
+        "38 क्विंटल",
+        "39 क्विंटल",
+        "41 क्विंटल",
+        "37 क्विंटल"
+      ],
+      "a": 0,
+      "ee": "Total drops by 10 q across 5 plots → average drops by 2 q to 38 q.",
+      "eh": "कुल योग 10 कम हुआ, अतः औसत 2 कम होकर 38 क्विंटल।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which shortcut key is used to save a document in MS Word?",
+      "qh": "MS Word में दस्तावेज़ सेव करने की शॉर्टकट कुंजी क्या है?",
+      "oe": [
+        "Ctrl + S",
+        "Ctrl + P",
+        "Ctrl + V",
+        "Ctrl + Z"
+      ],
+      "oh": [
+        "Ctrl + S",
+        "Ctrl + P",
+        "Ctrl + V",
+        "Ctrl + Z"
+      ],
+      "a": 0,
+      "ee": "Ctrl + S saves the active file; Ctrl + P prints; Ctrl + Z undoes.",
+      "eh": "Ctrl + S से फाइल सेव होती है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 25% of 600 kg of certified seed?",
+      "qh": "600 किग्रा प्रमाणित बीज का 25% कितना होगा?",
+      "oe": [
+        "165 kg",
+        "150 kg",
+        "140 kg",
+        "175 kg"
+      ],
+      "oh": [
+        "165 किग्रा",
+        "150 किग्रा",
+        "140 किग्रा",
+        "175 किग्रा"
+      ],
+      "a": 1,
+      "ee": "(25/100) × 600 = 150 kg.",
+      "eh": "(25/100) × 600 = 150 किग्रा।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 15% of 1000 kg of certified seed?",
+      "qh": "1000 किग्रा प्रमाणित बीज का 15% कितना होगा?",
+      "oe": [
+        "165 kg",
+        "150 kg",
+        "140 kg",
+        "175 kg"
+      ],
+      "oh": [
+        "165 किग्रा",
+        "150 किग्रा",
+        "140 किग्रा",
+        "175 किग्रा"
+      ],
+      "a": 1,
+      "ee": "(15/100) × 1000 = 150 kg.",
+      "eh": "(15/100) × 1000 = 150 किग्रा।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "What does the idiom 'Once in a blue moon' mean?",
+      "qh": "मुहावरे 'Once in a blue moon' का क्या अर्थ है?",
+      "oe": [
+        "Very rarely",
+        "Every month",
+        "Very quickly",
+        "In bright sunlight"
+      ],
+      "oh": [
+        "बहुत कम / दुर्लभ",
+        "हर महीने",
+        "बहुत तेजी से",
+        "तेज धूप में"
+      ],
+      "a": 0,
+      "ee": "'Once in a blue moon' means an event that happens very rarely.",
+      "eh": "इसका अर्थ अत्यंत दुर्लभ घटना होता है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 30% of 400 kg of certified seed?",
+      "qh": "400 किग्रा प्रमाणित बीज का 30% कितना होगा?",
+      "oe": [
+        "135 kg",
+        "120 kg",
+        "110 kg",
+        "145 kg"
+      ],
+      "oh": [
+        "135 किग्रा",
+        "120 किग्रा",
+        "110 किग्रा",
+        "145 किग्रा"
+      ],
+      "a": 1,
+      "ee": "(30/100) × 400 = 120 kg.",
+      "eh": "(30/100) × 400 = 120 किग्रा।"
+    }
+  ]
+}

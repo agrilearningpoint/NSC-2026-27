@@ -1,0 +1,513 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 10,
+  "date": "2026-12-31",
+  "phase": "Phase 1: Core Part I + Part II Syllabus",
+  "test_key": "test1",
+  "title": "Day 10 Part I Test — Agronomy IV: Rabi Cereals & Pulses (Wheat, Barley, Gram, Pea)",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1350,
+  "questions": [
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the official tag color prescribed under Indian Seed Certification for Certified Seed?",
+      "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत प्रमाणित बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?",
+      "oe": [
+        "Opal Green",
+        "Golden Yellow",
+        "White",
+        "Azure Blue"
+      ],
+      "oh": [
+        "ओपल हरा",
+        "सुनहरा पीला",
+        "सफेद",
+        "आसमानी नीला"
+      ],
+      "a": 3,
+      "ee": "Commercial seed distributed to farmers; progeny of Foundation seed.",
+      "eh": "प्रमाणित बीज का आधिकारिक टैग रंग आसमानी नीला होता है।"
+    },
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which gaseous plant growth regulator promotes fruit ripening and femaleness in cucurbits?",
+      "qh": "कौन सा गैसीय पादप वृद्धि नियामक फल पकाने और कद्दूवर्गीय फसलों में मादा पुष्प बढ़ाता है?",
+      "oe": [
+        "Ethylene",
+        "Kinetin",
+        "IBA",
+        "Maleic hydrazide"
+      ],
+      "oh": [
+        "एथिलीन",
+        "काइनेटिन",
+        "IBA",
+        "मेलिक हाइड्राजाइड"
+      ],
+      "a": 0,
+      "ee": "Ethylene (commercial form: Ethephon/Ethrel) ripens climacteric fruits and breaks groundnut dormancy.",
+      "eh": "एथिलीन (एथ्रेल) फलों को पकाने और मूँगफली की सुषुप्तावस्था तोड़ने में प्रयुक्त होता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Retting is an essential microbial post-harvest process associated with:",
+      "qh": "रेटिंग (सड़ाना) एक आवश्यक सूक्ष्मजीवी फसल-उपरांत प्रक्रिया है जो किससे संबंधित है?",
+      "oe": [
+        "Cotton",
+        "Jute",
+        "Sugarcane",
+        "Tobacco"
+      ],
+      "oh": [
+        "कपास",
+        "जूट",
+        "गन्ना",
+        "तंबाकू"
+      ],
+      "a": 1,
+      "ee": "Retting uses anaerobic bacteria to separate bast fibre cleanly from jute woody stems.",
+      "eh": "रेटिंग में सूक्ष्मजीवों द्वारा जूट के तने से रेशे को अलग किया जाता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Which oilseed crop is known as the 'Queen of Oilseeds' due to high oil stability?",
+      "qh": "उच्च तेल स्थिरता के कारण किस तिलहनी फसल को 'तिलहनों की रानी' कहा जाता है?",
+      "oe": [
+        "Groundnut",
+        "Sesame",
+        "Mustard",
+        "Sunflower"
+      ],
+      "oh": [
+        "मूँगफली",
+        "तिल",
+        "सरसों",
+        "सूरजमुखी"
+      ],
+      "a": 1,
+      "ee": "Sesame (Sesamum indicum) contains sesamol antioxidant giving exceptional shelf stability.",
+      "eh": "तिल में सेसामॉल एंटीऑक्सीडेंट होता है जिससे इसके तेल की गुणवत्ता लंबे समय तक बनी रहती है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Okra (Bhindi)?",
+      "qh": "भिंडी के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "10 m",
+        "3 m",
+        "400 m",
+        "50 m"
+      ],
+      "oh": [
+        "10 m",
+        "3 m",
+        "400 m",
+        "50 m"
+      ],
+      "a": 2,
+      "ee": "IMSCS prescribes 400 m isolation for Foundation seed and 200 m for Certified seed of Okra (Bhindi).",
+      "eh": "भिंडी में आधार बीज के लिए 400 m और प्रमाणित बीज के लिए 200 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Which herbicide is a non-selective, systemic, foliage-applied weed killer?",
+      "qh": "कौन सा शाकनाशी गैर-चयनात्मक, सर्वांगी (systemic) और पत्तियों पर प्रयुक्त होता है?",
+      "oe": [
+        "Glyphosate",
+        "Paraquat",
+        "Atrazine",
+        "2,4-D"
+      ],
+      "oh": [
+        "ग्लाइफोसेट",
+        "पैराक्वाट",
+        "एट्राजीन",
+        "2,4-D"
+      ],
+      "a": 0,
+      "ee": "Glyphosate inhibits EPSPS enzyme systemically; Paraquat is a non-selective contact herbicide.",
+      "eh": "ग्लाइफोसेट सर्वांगी गैर-चयनात्मक शाकनाशी है जबकि पैराक्वाट संपर्क शाकनाशी है।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "The Training and Visit (T&V) agricultural extension system was introduced in India by:",
+      "qh": "भारत में प्रशिक्षण एवं भ्रमण (T&V) कृषि प्रसार प्रणाली किसके द्वारा शुरू की गई?",
+      "oe": [
+        "Daniel Benor (1974)",
+        "Albert Mayer (1948)",
+        "S.K. Dey (1952)",
+        "F.L. Brayne (1920)"
+      ],
+      "oh": [
+        "डेनियल बेनोर (1974)",
+        "अल्बर्ट मेयर (1948)",
+        "एस.के. डे (1952)",
+        "एफ.एल. ब्रेन (1920)"
+      ],
+      "a": 0,
+      "ee": "Daniel Benor introduced the World Bank-assisted T&V system in Rajasthan & MP in 1974.",
+      "eh": "डेनियल बेनोर ने 1974 में विश्व बैंक की सहायता से T&V प्रसार प्रणाली शुरू की।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "The System of Rice Intensification (SRI) was first developed in which country?",
+      "qh": "धान सघनीकरण प्रणाली (SRI) का विकास सर्वप्रथम किस देश में हुआ था?",
+      "oe": [
+        "Philippines",
+        "Madagascar",
+        "Japan",
+        "India"
+      ],
+      "oh": [
+        "फिलीपींस",
+        "मेडागास्कर",
+        "जापान",
+        "भारत"
+      ],
+      "a": 1,
+      "ee": "SRI was developed in Madagascar in the 1980s by Fr. Henri de Laulanie.",
+      "eh": "SRI का विकास 1980 के दशक में मेडागास्कर में फादर हेनरी डी लौलानी द्वारा किया गया।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Cotton (Hybrid)?",
+      "qh": "संकर कपास के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "3 m",
+        "50 m",
+        "10 m",
+        "100 m"
+      ],
+      "oh": [
+        "3 m",
+        "50 m",
+        "10 m",
+        "100 m"
+      ],
+      "a": 1,
+      "ee": "IMSCS prescribes 50 m isolation for Foundation seed and 30 m for Certified seed of Cotton (Hybrid).",
+      "eh": "संकर कपास में आधार बीज के लिए 50 m और प्रमाणित बीज के लिए 30 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Zero tillage in India was popularized primarily in which cropping system?",
+      "qh": "भारत में शून्य जुताई (Zero Tillage) मुख्यतः किस फसल प्रणाली में लोकप्रिय हुई?",
+      "oe": [
+        "Rice–Wheat",
+        "Cotton–Wheat",
+        "Maize–Potato",
+        "Sugarcane–Ratoon"
+      ],
+      "oh": [
+        "धान–गेहूँ",
+        "कपास–गेहूँ",
+        "मक्का–आलू",
+        "गन्ना–पेड़ी"
+      ],
+      "a": 0,
+      "ee": "Zero-till wheat after rice saves time, fuel, and suppresses Phalaris minor in Indo-Gangetic Plains.",
+      "eh": "धान के बाद शून्य जुताई गेहूँ से समय, ईंधन बचता है और गेहूँसा खरपतवार कम होता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Cauliflower?",
+      "qh": "फूलगोभी के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "3 m",
+        "1600 m",
+        "10 m",
+        "50 m"
+      ],
+      "oh": [
+        "3 m",
+        "1600 m",
+        "10 m",
+        "50 m"
+      ],
+      "a": 1,
+      "ee": "IMSCS prescribes 1600 m isolation for Foundation seed and 1000 m for Certified seed of Cauliflower.",
+      "eh": "फूलगोभी में आधार बीज के लिए 1600 m और प्रमाणित बीज के लिए 1000 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Which crop is famous as the 'Camel Crop' due to its exceptional drought tolerance?",
+      "qh": "असाधारण सूखा सहनशीलता के कारण किस फसल को 'ऊँट फसल' (Camel Crop) कहा जाता है?",
+      "oe": [
+        "Pearl millet",
+        "Sorghum",
+        "Finger millet",
+        "Castor"
+      ],
+      "oh": [
+        "बाजरा",
+        "ज्वार",
+        "रागी",
+        "अरंडी"
+      ],
+      "a": 1,
+      "ee": "Sorghum (Sorghum bicolor) withstands prolonged drought via leaf rolling and waxy cuticle.",
+      "eh": "ज्वार (Sorghum) पत्तियों के मुड़ने व मोमी परत के कारण अत्यधिक सूखा सहन कर लेता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "The dwarfing gene used to develop semi-dwarf high-yielding rice varieties like IR-8 is:",
+      "qh": "IR-8 जैसी अर्ध-बौनी अधिक उपज वाली धान किस्मों में कौन सा बौनापन जीन प्रयुक्त हुआ?",
+      "oe": [
+        "Norin-10",
+        "Dee-geo-woo-gen",
+        "Kafir-60",
+        "Rht-3"
+      ],
+      "oh": [
+        "नोरिन-10",
+        "डी-जियो-वू-जेन",
+        "काफिर-60",
+        "Rht-3"
+      ],
+      "a": 1,
+      "ee": "Dee-geo-woo-gen (sd1 gene) was crossed with Peta to produce miracle rice IR-8.",
+      "eh": "डी-जियो-वू-जेन (sd1 जीन) और पेटा के संकरण से चमत्कारी धान IR-8 विकसित किया गया।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Which chemical is widely used in plant breeding to induce artificial polyploidy (chromosome doubling)?",
+      "qh": "पादप प्रजनन में कृत्रिम बहुगुणिता (गुणसूत्र द्विगुणन) प्रेरित करने हेतु कौन सा रसायन प्रयुक्त होता है?",
+      "oe": [
+        "EMS",
+        "Colchicine",
+        "Gibberellin",
+        "Ethidium bromide"
+      ],
+      "oh": [
+        "EMS",
+        "कोल्चिसिन",
+        "जिबरेलिन",
+        "एथीडियम ब्रोमाइड"
+      ],
+      "a": 1,
+      "ee": "Colchicine (from Colchicum autumnale) inhibits spindle fiber formation during metaphase.",
+      "eh": "कोल्चिसिन मेटाफेज में स्पिंडल फाइबर निर्माण रोककर गुणसूत्र संख्या दोगुनी करता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Pegging (gynophore penetration into soil) is a unique reproductive feature of:",
+      "qh": "पेगिंग (गाइनोफोर का मृदा में प्रवेश) किस फसल की विशिष्ट प्रजनन क्रिया है?",
+      "oe": [
+        "Soybean",
+        "Groundnut",
+        "Sesame",
+        "Sunflower"
+      ],
+      "oh": [
+        "सोयाबीन",
+        "मूँगफली",
+        "तिल",
+        "सूरजमुखी"
+      ],
+      "a": 1,
+      "ee": "In groundnut, fertilized ovary elongates as a peg (gynophore) that enters soil to form pods.",
+      "eh": "मूँगफली में निषेचित अंडाशय पेग बनकर मिट्टी के अंदर प्रवेश करता है और फली बनाता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Which crop requires 'Earthing Up' to prevent tuber greening (solanin formation)?",
+      "qh": "कंदों को हरा होने (सोलेनिन बनने) से बचाने हेतु किस फसल में मिट्टी चढ़ाना आवश्यक है?",
+      "oe": [
+        "Onion",
+        "Potato",
+        "Carrot",
+        "Radish"
+      ],
+      "oh": [
+        "प्याज",
+        "आलू",
+        "गाजर",
+        "मूली"
+      ],
+      "a": 1,
+      "ee": "Exposed potato tubers turn green due to toxic glycoalkaloid solanin; earthing up prevents it.",
+      "eh": "धूप के संपर्क में आने से आलू में विषाक्त सोलेनिन बनता है जिसे मिट्टी चढ़ाकर रोका जाता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Maize (Hybrid)?",
+      "qh": "संकर मक्का के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "70%",
+        "60%",
+        "65%",
+        "90%"
+      ],
+      "oh": [
+        "70%",
+        "60%",
+        "65%",
+        "90%"
+      ],
+      "a": 3,
+      "ee": "Under IMSCS, certified Maize (Hybrid) seed requires at least 90% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित संकर मक्का बीज के लिए न्यूनतम 90% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "Which fruit is the richest natural source of Vitamin C (ascorbic acid) after Barbados cherry?",
+      "qh": "बारबाडोस चेरी के बाद कौन सा फल विटामिन C का सर्वाधिक समृद्ध प्राकृतिक स्रोत है?",
+      "oe": [
+        "Aonla (Indian gooseberry)",
+        "Mango",
+        "Banana",
+        "Papaya"
+      ],
+      "oh": [
+        "आँवला",
+        "आम",
+        "केला",
+        "पपीता"
+      ],
+      "a": 0,
+      "ee": "Aonla contains ~600 mg Vitamin C per 100 g edible pulp.",
+      "eh": "आँवले के 100 ग्राम गूदे में लगभग 600 मिग्रा विटामिन C पाया जाता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Drip irrigation achieves maximum water-use efficiency of approximately:",
+      "qh": "टपक (ड्रिप) सिंचाई से लगभग कितनी अधिकतम जल उपयोग दक्षता प्राप्त होती है?",
+      "oe": [
+        "40–50%",
+        "60–65%",
+        "85–95%",
+        "30–35%"
+      ],
+      "oh": [
+        "40–50%",
+        "60–65%",
+        "85–95%",
+        "30–35%"
+      ],
+      "a": 2,
+      "ee": "Drip irrigation delivers water directly to the root zone at 85–95% application efficiency.",
+      "eh": "ड्रिप सिंचाई सीधे जड़ क्षेत्र में जल देकर 85–95% जल उपयोग दक्षता प्रदान करती है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Which anti-transpirant acts as a stomata-closing chemical in dryland agriculture?",
+      "qh": "शुष्क भूमि कृषि में कौन सा वाष्पोत्सर्जन-रोधी रंध्र बंद करने (stomata-closing) का कार्य करता है?",
+      "oe": [
+        "Kaolin",
+        "Phenyl Mercuric Acetate (PMA)",
+        "Mobileaf",
+        "Silicon emulsion"
+      ],
+      "oh": [
+        "काओलिन",
+        "फिनाइल मरक्यूरिक एसीटेट (PMA)",
+        "मोबीलीफ",
+        "सिलिकॉन इमल्शन"
+      ],
+      "a": 1,
+      "ee": "PMA and ABA close stomata; Kaolin is a reflectant; Mobileaf is a film-forming antitranspirant.",
+      "eh": "PMA और ABA रंध्र बंद करते हैं, जबकि काओलिन परावर्तक वाष्पोत्सर्जन-रोधी है।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "What is the edible botanical part of Litchi (Litchi chinensis)?",
+      "qh": "लीची (Litchi chinensis) का खाने योग्य वानस्पतिक भाग कौन सा है?",
+      "oe": [
+        "Fleshy aril",
+        "Mesocarp",
+        "Thalamus",
+        "Endosperm"
+      ],
+      "oh": [
+        "मांसल एरिल (Fleshy aril)",
+        "मध्यफलभित्ति",
+        "पुष्पासन",
+        "भ्रूणपोष"
+      ],
+      "a": 0,
+      "ee": "The juicy translucent edible portion of litchi is the fleshy aril (third integument).",
+      "eh": "लीची का रसीला खाने योग्य भाग मांसल एरिल होता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "The optimum depth of sowing for dwarf Mexican wheat varieties is:",
+      "qh": "बौनी मैक्सिकन गेहूँ किस्मों की बुवाई की उपयुक्त गहराई कितनी होती है?",
+      "oe": [
+        "2–3 cm",
+        "4–5 cm",
+        "8–10 cm",
+        "12–15 cm"
+      ],
+      "oh": [
+        "2–3 सेमी",
+        "4–5 सेमी",
+        "8–10 सेमी",
+        "12–15 सेमी"
+      ],
+      "a": 1,
+      "ee": "Dwarf wheat has a short coleoptile (~5 cm), so sowing deeper than 5 cm reduces emergence.",
+      "eh": "बौने गेहूँ का कोलियोप्टाइल छोटा होता है, अतः 4–5 सेमी गहराई पर बुवाई सर्वोत्तम है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "The scientific name of the parasitic weed 'Witchweed' attacking sorghum and maize is:",
+      "qh": "ज्वार और मक्का पर आक्रमण करने वाले परजीवी खरपतवार 'विचवीड' का वैज्ञानिक नाम क्या है?",
+      "oe": [
+        "Orobanche",
+        "Striga",
+        "Cuscuta",
+        "Loranthus"
+      ],
+      "oh": [
+        "ओरोबैंकी",
+        "स्ट्राइगा",
+        "कस्कुटा",
+        "लोरैंथस"
+      ],
+      "a": 1,
+      "ee": "Striga is a semi-root parasite of sorghum, maize, pearl millet, and sugarcane.",
+      "eh": "स्ट्राइगा ज्वार, मक्का, बाजरा और गन्ने का अर्ध-जड़ परजीवी खरपतवार है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Puddling in transplanted rice is performed mainly to:",
+      "qh": "रोपित धान में पडलिंग (कीचड़ करना) मुख्यतः किस उद्देश्य से किया जाता है?",
+      "oe": [
+        "Increase deep percolation",
+        "Reduce percolation losses",
+        "Increase soil aeration",
+        "Promote tap root growth"
+      ],
+      "oh": [
+        "जल रिसाव बढ़ाना",
+        "जल रिसाव हानि घटाना",
+        "मृदा वातन बढ़ाना",
+        "मूसला जड़ बढ़ाना"
+      ],
+      "a": 1,
+      "ee": "Puddling destroys soil aggregates, forming a hardpan that minimizes percolation losses.",
+      "eh": "पडलिंग मृदा कणों को तोड़कर अभेद्य परत बनाती है जिससे पानी का रिसाव कम होता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "The dwarfing gene responsible for the Green Revolution in Mexican wheat varieties is:",
+      "qh": "मैक्सिकन गेहूँ किस्मों में हरित क्रांति के लिए उत्तरदायी बौनापन जीन कौन सा है?",
+      "oe": [
+        "Dee-geo-woo-gen",
+        "Norin-10",
+        "Opaque-2",
+        "Tift-23A"
+      ],
+      "oh": [
+        "डी-जियो-वू-जेन",
+        "नोरिन-10",
+        "ओपेक-2",
+        "टिफ्ट-23ए"
+      ],
+      "a": 1,
+      "ee": "Norin-10 (Rht1/Rht2) was utilized by Dr. Norman Borlaug to breed semi-dwarf wheat.",
+      "eh": "डॉ. नॉर्मन बोरलॉग ने अर्ध-बौने गेहूँ के विकास हेतु नोरिन-10 जीन का उपयोग किया।"
+    }
+  ]
+}

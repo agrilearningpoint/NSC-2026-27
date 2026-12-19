@@ -1,0 +1,613 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 37,
+  "date": "2027-01-27",
+  "phase": "Phase 2: NSC PYQ (2018-2025) & Seed-Tech Sprint",
+  "test_key": "rapid3",
+  "title": "NSC High-Yield Rapid Live Quiz 7C (30 Qs)",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1500,
+  "questions": [
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Chilli?",
+      "qh": "मिर्च के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "65%",
+        "60%",
+        "70%",
+        "75%"
+      ],
+      "oh": [
+        "65%",
+        "60%",
+        "70%",
+        "75%"
+      ],
+      "a": 1,
+      "ee": "Under IMSCS, certified Chilli seed requires at least 60% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित मिर्च बीज के लिए न्यूनतम 60% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the official tag color prescribed under Indian Seed Certification for Truthfully Labeled (TL) Seed?",
+      "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत सत्य लेबल वाला बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?",
+      "oe": [
+        "Opal Green",
+        "Golden Yellow",
+        "White",
+        "Azure Blue"
+      ],
+      "oh": [
+        "ओपल हरा",
+        "सुनहरा पीला",
+        "सफेद",
+        "आसमानी नीला"
+      ],
+      "a": 0,
+      "ee": "Voluntary quality label; producer guarantees purity and germination standards.",
+      "eh": "सत्य लेबल वाला बीज का आधिकारिक टैग रंग ओपल हरा होता है।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "True Potato Seed (TPS) technology in India was pioneered by:",
+      "qh": "भारत में ट्रू पोटैटो सीड (TPS) तकनीक के जनक कौन माने जाते हैं?",
+      "oe": [
+        "Dr. S. Ramanujan",
+        "Dr. M.S. Swaminathan",
+        "Dr. K.L. Chadha",
+        "Dr. G.S. Khush"
+      ],
+      "oh": [
+        "डॉ. एस. रामानुजन",
+        "डॉ. एम.एस. स्वामीनाथन",
+        "डॉ. के.एल. चड्ढा",
+        "डॉ. जी.एस. खुश"
+      ],
+      "a": 0,
+      "ee": "Dr. S. Ramanujan (first CPRI Director) pioneered TPS; 100–150 g TPS replaces 2.5 t tubers/ha.",
+      "eh": "डॉ. एस. रामानुजन ने TPS तकनीक विकसित की; 100–150 ग्राम TPS एक हेक्टेयर के लिए पर्याप्त है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Cotton (Hybrid)?",
+      "qh": "संकर कपास के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "75%",
+        "60%",
+        "65%",
+        "70%"
+      ],
+      "oh": [
+        "75%",
+        "60%",
+        "65%",
+        "70%"
+      ],
+      "a": 0,
+      "ee": "Under IMSCS, certified Cotton (Hybrid) seed requires at least 75% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित संकर कपास बीज के लिए न्यूनतम 75% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Which instrument is used to measure the draft (pulling force) of tillage implements?",
+      "qh": "जुताई यंत्रों का खिंचाव बल (Draft) मापने के लिए किस उपकरण का उपयोग होता है?",
+      "oe": [
+        "Dynamometer",
+        "Tensiometer",
+        "Anemometer",
+        "Hygrometer"
+      ],
+      "oh": [
+        "डायनेमोमीटर",
+        "टेंसियोमीटर",
+        "एनीमोमीटर",
+        "हाइग्रोमीटर"
+      ],
+      "a": 0,
+      "ee": "Hydraulic or spring dynamometer measures horizontal draft force of farm implements.",
+      "eh": "डायनेमोमीटर कृषि यंत्रों के खिंचाव बल (Draft) को मापता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "If a farmer grows Rice (Kharif) and Wheat (Rabi) on the same 2 ha field, what is the Cropping Intensity?",
+      "qh": "यदि किसान 2 हेक्टेयर खेत में खरीफ में धान और रबी में गेहूँ उगाता है, तो फसल सघनता कितनी होगी?",
+      "oe": [
+        "100%",
+        "150%",
+        "200%",
+        "300%"
+      ],
+      "oh": [
+        "100%",
+        "150%",
+        "200%",
+        "300%"
+      ],
+      "a": 2,
+      "ee": "Cropping Intensity = (Gross Cropped Area / Net Sown Area) × 100 = (4 / 2) × 100 = 200%.",
+      "eh": "फसल सघनता = (सकल बोया क्षेत्र / शुद्ध बोया क्षेत्र) × 100 = (4/2) × 100 = 200%।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "The average particle density of normal mineral agricultural soil is:",
+      "qh": "सामान्य खनिज कृषि मृदा का औसत कण घनत्व (Particle Density) कितना होता है?",
+      "oe": [
+        "1.33 g/cm³",
+        "2.65 g/cm³",
+        "3.45 g/cm³",
+        "1.95 g/cm³"
+      ],
+      "oh": [
+        "1.33 g/cm³",
+        "2.65 g/cm³",
+        "3.45 g/cm³",
+        "1.95 g/cm³"
+      ],
+      "a": 1,
+      "ee": "Particle density averages 2.65 g/cm³ (quartz density), while bulk density averages 1.33 g/cm³.",
+      "eh": "मृदा का औसत कण घनत्व 2.65 g/cm³ तथा स्थूल घनत्व 1.33 g/cm³ होता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Groundnut?",
+      "qh": "मूँगफली के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "50 m",
+        "10 m",
+        "3 m",
+        "100 m"
+      ],
+      "oh": [
+        "50 m",
+        "10 m",
+        "3 m",
+        "100 m"
+      ],
+      "a": 2,
+      "ee": "IMSCS prescribes 3 m isolation for Foundation seed and 3 m for Certified seed of Groundnut.",
+      "eh": "मूँगफली में आधार बीज के लिए 3 m और प्रमाणित बीज के लिए 3 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "The System of Rice Intensification (SRI) was first developed in which country?",
+      "qh": "धान सघनीकरण प्रणाली (SRI) का विकास सर्वप्रथम किस देश में हुआ था?",
+      "oe": [
+        "Philippines",
+        "Madagascar",
+        "Japan",
+        "India"
+      ],
+      "oh": [
+        "फिलीपींस",
+        "मेडागास्कर",
+        "जापान",
+        "भारत"
+      ],
+      "a": 1,
+      "ee": "SRI was developed in Madagascar in the 1980s by Fr. Henri de Laulanie.",
+      "eh": "SRI का विकास 1980 के दशक में मेडागास्कर में फादर हेनरी डी लौलानी द्वारा किया गया।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Zero tillage in India was popularized primarily in which cropping system?",
+      "qh": "भारत में शून्य जुताई (Zero Tillage) मुख्यतः किस फसल प्रणाली में लोकप्रिय हुई?",
+      "oe": [
+        "Rice–Wheat",
+        "Cotton–Wheat",
+        "Maize–Potato",
+        "Sugarcane–Ratoon"
+      ],
+      "oh": [
+        "धान–गेहूँ",
+        "कपास–गेहूँ",
+        "मक्का–आलू",
+        "गन्ना–पेड़ी"
+      ],
+      "a": 0,
+      "ee": "Zero-till wheat after rice saves time, fuel, and suppresses Phalaris minor in Indo-Gangetic Plains.",
+      "eh": "धान के बाद शून्य जुताई गेहूँ से समय, ईंधन बचता है और गेहूँसा खरपतवार कम होता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "In the Topographical Tetrazolium (TZ) test, viable embryo cells stain red due to which enzyme?",
+      "qh": "टेट्राजोलियम (TZ) परीक्षण में जीवित भ्रूण कोशिकाएं किस एंजाइम के कारण लाल रंग की होती हैं?",
+      "oe": [
+        "Catalase",
+        "Dehydrogenase",
+        "Peroxidase",
+        "Nitrate reductase"
+      ],
+      "oh": [
+        "कैटालेज",
+        "डिहाइड्रोजनेज",
+        "परॉक्सीडेज",
+        "नाइट्रेट रिडक्टेज"
+      ],
+      "a": 1,
+      "ee": "Respiratory dehydrogenase reduces colourless TTC (2,3,5-triphenyl tetrazolium chloride) into red formazan.",
+      "eh": "श्वसन डिहाइड्रोजनेज एंजाइम रंगहीन TTC को लाल रंग के फॉर्मैजान में परिवर्तित करता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Mustard / Rapeseed?",
+      "qh": "सरसों / राई के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "50 m",
+        "3 m",
+        "10 m",
+        "100 m"
+      ],
+      "oh": [
+        "50 m",
+        "3 m",
+        "10 m",
+        "100 m"
+      ],
+      "a": 3,
+      "ee": "IMSCS prescribes 100 m isolation for Foundation seed and 50 m for Certified seed of Mustard / Rapeseed.",
+      "eh": "सरसों / राई में आधार बीज के लिए 100 m और प्रमाणित बीज के लिए 50 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Bordeaux mixture, the first commercial fungicide, was discovered by Millardet (1885) using:",
+      "qh": "प्रथम व्यावसायिक कवकनाशी बोर्डो मिश्रण की खोज मिलार्डेट (1885) ने किनसे की थी?",
+      "oe": [
+        "Copper sulphate + Lime + Water",
+        "Sulphur + Lime + Water",
+        "Zinc sulphate + Urea",
+        "Mercury + Talc"
+      ],
+      "oh": [
+        "कॉपर सल्फेट + चूना + पानी",
+        "सल्फर + चूना + पानी",
+        "जिंक सल्फेट + यूरिया",
+        "पारा + टैल्क"
+      ],
+      "a": 0,
+      "ee": "Bordeaux mixture (CuSO4 : CaO : Water) was discovered against downy mildew of grape.",
+      "eh": "बोर्डो मिश्रण (नीला थोथा + चूना + पानी) अंगूर के मृदुरोमिल आसिता रोग हेतु खोजा गया।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Late blight of potato (Irish Famine 1845) is caused by:",
+      "qh": "आलू का पछेती झुलसा (आयरिश अकाल 1845) किस रोगजनक के कारण होता है?",
+      "oe": [
+        "Phytophthora infestans",
+        "Alternaria solani",
+        "Synchytrium endobioticum",
+        "Ralstonia solanacearum"
+      ],
+      "oh": [
+        "फाइटोफ्थोरा इन्फेस्टैंस",
+        "अल्टरनेरिया सोलेनाई",
+        "सिनकाइट्रियम एंडोबायोटिकम",
+        "रैल्स्टोनिया सोलेनेसियरम"
+      ],
+      "a": 0,
+      "ee": "Phytophthora infestans (an oomycete) caused the historic 1845 Irish potato famine.",
+      "eh": "फाइटोफ्थोरा इन्फेस्टैंस ने 1845 का ऐतिहासिक आयरिश आलू अकाल उत्पन्न किया।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Carrot?",
+      "qh": "गाजर के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "1000 m",
+        "3 m",
+        "10 m",
+        "50 m"
+      ],
+      "oh": [
+        "1000 m",
+        "3 m",
+        "10 m",
+        "50 m"
+      ],
+      "a": 0,
+      "ee": "IMSCS prescribes 1000 m isolation for Foundation seed and 800 m for Certified seed of Carrot.",
+      "eh": "गाजर में आधार बीज के लिए 1000 m और प्रमाणित बीज के लिए 800 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "In Cytoplasmic-Genetic Male Sterility (CGMS), which line maintains the male-sterile A-line?",
+      "qh": "कोशिकाद्रव्यी-आनुवंशिक नर बंध्यता (CGMS) में नर बंध्य A-लाइन को कौन सी लाइन बनाए रखती है?",
+      "oe": [
+        "B-line (Maintainer)",
+        "R-line (Restorer)",
+        "C-line",
+        "F2-line"
+      ],
+      "oh": [
+        "B-लाइन (अनुरक्षक)",
+        "R-लाइन (पुनर्स्थापक)",
+        "C-लाइन",
+        "F2-लाइन"
+      ],
+      "a": 0,
+      "ee": "B-line is isogenic to A-line with fertile cytoplasm; R-line restores fertility in F1 hybrid.",
+      "eh": "B-लाइन A-लाइन के समजीनी होती है और नर बंध्यता बनाए रखती है।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "What is the nitrogen content (%) present in commercial granular Urea fertilizer?",
+      "qh": "व्यावसायिक दानेदार यूरिया उर्वरक में नाइट्रोजन की मात्रा (%) कितनी होती है?",
+      "oe": [
+        "20.6%",
+        "33.5%",
+        "46.0%",
+        "82.0%"
+      ],
+      "oh": [
+        "20.6%",
+        "33.5%",
+        "46.0%",
+        "82.0%"
+      ],
+      "a": 2,
+      "ee": "Urea [CO(NH2)2] contains 46% N in amide form and is the most widely used N fertilizer in India.",
+      "eh": "यूरिया में एमाइड रूप में 46% नाइट्रोजन होता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "The Seed Control Order declaring seed as an essential commodity was issued in:",
+      "qh": "बीज को आवश्यक वस्तु घोषित करने वाला बीज नियंत्रण आदेश किस वर्ष जारी किया गया?",
+      "oe": [
+        "1966",
+        "1974",
+        "1983",
+        "2001"
+      ],
+      "oh": [
+        "1966",
+        "1974",
+        "1983",
+        "2001"
+      ],
+      "a": 2,
+      "ee": "Seed Control Order 1983 was issued under the Essential Commodities Act 1955.",
+      "eh": "बीज नियंत्रण आदेश 1983, आवश्यक वस्तु अधिनियम 1955 के अंतर्गत जारी किया गया था।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "The Center of Origin of Cultivated Rice (Oryza sativa) is:",
+      "qh": "कृषि योग्य धान (Oryza sativa) का उत्पत्ति केंद्र कौन सा क्षेत्र है?",
+      "oe": [
+        "South-East Asia (Indo-Burma)",
+        "Central America",
+        "Ethiopia",
+        "Mediterranean"
+      ],
+      "oh": [
+        "दक्षिण-पूर्व एशिया (भारत-बर्मा)",
+        "मध्य अमेरिका",
+        "इथियोपिया",
+        "भूमध्यसागरीय क्षेत्र"
+      ],
+      "a": 0,
+      "ee": "Vavilov identified the Indo-Burma region of South-East Asia as the primary center of rice.",
+      "eh": "वाविलोव के अनुसार धान का प्राथमिक उत्पत्ति केंद्र भारत-बर्मा (दक्षिण-पूर्व एशिया) है।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "Available soil water for plant uptake lies between which two moisture constants?",
+      "qh": "पौधों के लिए उपलब्ध मृदा जल किन दो नमी स्थिरांकों के बीच स्थित होता है?",
+      "oe": [
+        "Saturation and Field Capacity",
+        "Field Capacity and Permanent Wilting Point",
+        "PWP and Hygroscopic Coefficient",
+        "Oven dry and Saturation"
+      ],
+      "oh": [
+        "संतृप्ति और क्षेत्र क्षमता",
+        "क्षेत्र क्षमता और स्थायी म्लानि बिंदु",
+        "स्थायी म्लानि बिंदु और आर्द्रताग्राही गुणांक",
+        "ओवन शुष्क और संतृप्ति"
+      ],
+      "a": 1,
+      "ee": "Available water is held between Field Capacity (−0.33 bar) and PWP (−15 bar).",
+      "eh": "उपलब्ध जल क्षेत्र क्षमता (−0.33 बार) और स्थायी म्लानि बिंदु (−15 बार) के बीच रहता है।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "Which fruit is the richest natural source of Vitamin C (ascorbic acid) after Barbados cherry?",
+      "qh": "बारबाडोस चेरी के बाद कौन सा फल विटामिन C का सर्वाधिक समृद्ध प्राकृतिक स्रोत है?",
+      "oe": [
+        "Aonla (Indian gooseberry)",
+        "Mango",
+        "Banana",
+        "Papaya"
+      ],
+      "oh": [
+        "आँवला",
+        "आम",
+        "केला",
+        "पपीता"
+      ],
+      "a": 0,
+      "ee": "Aonla contains ~600 mg Vitamin C per 100 g edible pulp.",
+      "eh": "आँवले के 100 ग्राम गूदे में लगभग 600 मिग्रा विटामिन C पाया जाता है।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Kisan Credit Card (KCC) scheme was introduced in 1998 based on the committee of:",
+      "qh": "किसान क्रेडिट कार्ड (KCC) योजना 1998 में किस समिति की सिफारिश पर शुरू हुई?",
+      "oe": [
+        "R.V. Gupta Committee",
+        "Swaminathan Committee",
+        "Ashok Dalwai Committee",
+        "Shanta Kumar Committee"
+      ],
+      "oh": [
+        "आर.वी. गुप्ता समिति",
+        "स्वामीनाथन समिति",
+        "अशोक दलवई समिति",
+        "शांता कुमार समिति"
+      ],
+      "a": 0,
+      "ee": "KCC was introduced in August 1998 by NABARD on R.V. Gupta Committee recommendations.",
+      "eh": "आर.वी. गुप्ता समिति की सिफारिश पर अगस्त 1998 में KCC योजना प्रारंभ हुई।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 30% of 650 kg of certified seed?",
+      "qh": "650 किग्रा प्रमाणित बीज का 30% कितना होगा?",
+      "oe": [
+        "185 kg",
+        "210 kg",
+        "195 kg",
+        "220 kg"
+      ],
+      "oh": [
+        "185 किग्रा",
+        "210 किग्रा",
+        "195 किग्रा",
+        "220 किग्रा"
+      ],
+      "a": 2,
+      "ee": "(30/100) × 650 = 195 kg.",
+      "eh": "(30/100) × 650 = 195 किग्रा।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 3, 7, 12, 18, 25, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 3, 7, 12, 18, 25, ?",
+      "oe": [
+        "35",
+        "33",
+        "30",
+        "38"
+      ],
+      "oh": [
+        "35",
+        "33",
+        "30",
+        "38"
+      ],
+      "a": 1,
+      "ee": "Consecutive differences increase by +1 each step; adding 8 gives 33.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 25 + 8 = 33।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "A farmer walks 4 km North, then turns right and walks 3 km East. How far is he from the starting point?",
+      "qh": "एक किसान 4 किमी उत्तर चलता है, फिर दाएँ मुड़कर 3 किमी पूर्व चलता है। वह प्रारंभिक बिंदु से कितनी दूर है?",
+      "oe": [
+        "5 km",
+        "7 km",
+        "6 km",
+        "4.5 km"
+      ],
+      "oh": [
+        "5 किमी",
+        "7 किमी",
+        "6 किमी",
+        "4.5 किमी"
+      ],
+      "a": 0,
+      "ee": "By Pythagoras theorem: sqrt(4² + 3²) = sqrt(25) = 5 km.",
+      "eh": "पाइथागोरस प्रमेय से √(4² + 3²) = 5 किमी।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which keyboard shortcut is used to 'Undo' the last action in MS Office?",
+      "qh": "MS Office में अंतिम कार्य को 'Undo' करने की शॉर्टकट कुंजी क्या है?",
+      "oe": [
+        "Ctrl + Z",
+        "Ctrl + Y",
+        "Ctrl + X",
+        "Ctrl + C"
+      ],
+      "oh": [
+        "Ctrl + Z",
+        "Ctrl + Y",
+        "Ctrl + X",
+        "Ctrl + C"
+      ],
+      "a": 0,
+      "ee": "Ctrl + Z undoes the last action; Ctrl + Y redoes it.",
+      "eh": "Ctrl + Z से Undo तथा Ctrl + Y से Redo होता है।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Select the synonym of 'DORMANT':",
+      "qh": "'DORMANT' का पर्यायवाची शब्द चुनें:",
+      "oe": [
+        "Inactive",
+        "Vigorous",
+        "Rapid",
+        "Fertile"
+      ],
+      "oh": [
+        "Inactive (निष्क्रिय)",
+        "Vigorous",
+        "Rapid",
+        "Fertile"
+      ],
+      "a": 0,
+      "ee": "Dormant means temporarily inactive or resting.",
+      "eh": "Dormant का अर्थ निष्क्रिय या सुषुप्त होता है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Pointing to a man, Riya said, 'He is the only son of my grandfather's only son.' How is he related to Riya?",
+      "qh": "एक पुरुष की ओर इशारा करते हुए रिया ने कहा, 'वह मेरे दादा के इकलौते पुत्र का इकलौता पुत्र है।' वह रिया का क्या है?",
+      "oe": [
+        "Brother",
+        "Uncle",
+        "Father",
+        "Cousin"
+      ],
+      "oh": [
+        "भाई",
+        "चाचा",
+        "पिता",
+        "चचेरा भाई"
+      ],
+      "a": 0,
+      "ee": "Grandfather's only son is Riya's father; father's only son is Riya's brother.",
+      "eh": "दादा का इकलौता पुत्र रिया का पिता है, और पिता का इकलौता पुत्र रिया का भाई है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 9, 19, 30, 42, 55, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 9, 19, 30, 42, 55, ?",
+      "oe": [
+        "74",
+        "71",
+        "66",
+        "69"
+      ],
+      "oh": [
+        "74",
+        "71",
+        "66",
+        "69"
+      ],
+      "a": 3,
+      "ee": "Consecutive differences increase by +1 each step; adding 14 gives 69.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 55 + 14 = 69।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 21, 43, 66, 90, 115, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 21, 43, 66, 90, 115, ?",
+      "oe": [
+        "146",
+        "143",
+        "138",
+        "141"
+      ],
+      "oh": [
+        "146",
+        "143",
+        "138",
+        "141"
+      ],
+      "a": 3,
+      "ee": "Consecutive differences increase by +1 each step; adding 26 gives 141.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 115 + 26 = 141।"
+    }
+  ]
+}

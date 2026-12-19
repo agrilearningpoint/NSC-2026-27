@@ -1,0 +1,413 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 6,
+  "date": "2026-12-27",
+  "phase": "Phase 1: Core Part I + Part II Syllabus",
+  "test_key": "test2",
+  "title": "Day 06 Part II Aptitude Test — Part II #06: Reasoning — Blood Relations & Coding",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1200,
+  "questions": [
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 19, 39, 60, 82, 105, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 19, 39, 60, 82, 105, ?",
+      "oe": [
+        "131",
+        "129",
+        "126",
+        "134"
+      ],
+      "oh": [
+        "131",
+        "129",
+        "126",
+        "134"
+      ],
+      "a": 1,
+      "ee": "Consecutive differences increase by +1 each step; adding 24 gives 129.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 105 + 24 = 129।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Seed : Germination :: Bud : ?",
+      "qh": "बीज : अंकुरण :: कली : ?",
+      "oe": [
+        "Flower",
+        "Root",
+        "Soil",
+        "Water"
+      ],
+      "oh": [
+        "फूल",
+        "जड़",
+        "मिट्टी",
+        "पानी"
+      ],
+      "a": 0,
+      "ee": "A seed develops by germination; a bud develops into a flower.",
+      "eh": "बीज से अंकुरण होता है और कली से फूल बनता है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "A farmer walks 4 km North, then turns right and walks 3 km East. How far is he from the starting point?",
+      "qh": "एक किसान 4 किमी उत्तर चलता है, फिर दाएँ मुड़कर 3 किमी पूर्व चलता है। वह प्रारंभिक बिंदु से कितनी दूर है?",
+      "oe": [
+        "5 km",
+        "7 km",
+        "6 km",
+        "4.5 km"
+      ],
+      "oh": [
+        "5 किमी",
+        "7 किमी",
+        "6 किमी",
+        "4.5 किमी"
+      ],
+      "a": 0,
+      "ee": "By Pythagoras theorem: sqrt(4² + 3²) = sqrt(25) = 5 km.",
+      "eh": "पाइथागोरस प्रमेय से √(4² + 3²) = 5 किमी।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 25% of 600 kg of certified seed?",
+      "qh": "600 किग्रा प्रमाणित बीज का 25% कितना होगा?",
+      "oe": [
+        "165 kg",
+        "150 kg",
+        "140 kg",
+        "175 kg"
+      ],
+      "oh": [
+        "165 किग्रा",
+        "150 किग्रा",
+        "140 किग्रा",
+        "175 किग्रा"
+      ],
+      "a": 1,
+      "ee": "(25/100) × 600 = 150 kg.",
+      "eh": "(25/100) × 600 = 150 किग्रा।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Pointing to a man, Riya said, 'He is the only son of my grandfather's only son.' How is he related to Riya?",
+      "qh": "एक पुरुष की ओर इशारा करते हुए रिया ने कहा, 'वह मेरे दादा के इकलौते पुत्र का इकलौता पुत्र है।' वह रिया का क्या है?",
+      "oe": [
+        "Brother",
+        "Uncle",
+        "Father",
+        "Cousin"
+      ],
+      "oh": [
+        "भाई",
+        "चाचा",
+        "पिता",
+        "चचेरा भाई"
+      ],
+      "a": 0,
+      "ee": "Grandfather's only son is Riya's father; father's only son is Riya's brother.",
+      "eh": "दादा का इकलौता पुत्र रिया का पिता है, और पिता का इकलौता पुत्र रिया का भाई है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "The average yield of 5 plots is 40 quintals. If one plot yielding 48 q is replaced by 38 q, the new average is:",
+      "qh": "5 खेतों की औसत उपज 40 क्विंटल है। यदि 48 क्विंटल वाले खेत की जगह 38 क्विंटल हो, तो नया औसत होगा:",
+      "oe": [
+        "38 q",
+        "39 q",
+        "41 q",
+        "37 q"
+      ],
+      "oh": [
+        "38 क्विंटल",
+        "39 क्विंटल",
+        "41 क्विंटल",
+        "37 क्विंटल"
+      ],
+      "a": 0,
+      "ee": "Total drops by 10 q across 5 plots → average drops by 2 q to 38 q.",
+      "eh": "कुल योग 10 कम हुआ, अतः औसत 2 कम होकर 38 क्विंटल।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Soil Health Card (SHC) scheme was launched in 2015 from which state?",
+      "qh": "मृदा स्वास्थ्य कार्ड (SHC) योजना 2015 में किस राज्य से शुरू की गई थी?",
+      "oe": [
+        "Rajasthan (Suratgarh)",
+        "Gujarat",
+        "Punjab",
+        "Madhya Pradesh"
+      ],
+      "oh": [
+        "राजस्थान (सूरतगढ़)",
+        "गुजरात",
+        "पंजाब",
+        "मध्य प्रदेश"
+      ],
+      "a": 0,
+      "ee": "Launched on 19 Feb 2015 at Suratgarh, Rajasthan; evaluates 12 soil parameters.",
+      "eh": "19 फरवरी 2015 को सूरतगढ़ (राजस्थान) से शुरू हुई; यह 12 मृदा मानकों की जाँच करती है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 4, 9, 15, 22, 30, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 4, 9, 15, 22, 30, ?",
+      "oe": [
+        "36",
+        "41",
+        "39",
+        "44"
+      ],
+      "oh": [
+        "36",
+        "41",
+        "39",
+        "44"
+      ],
+      "a": 2,
+      "ee": "Consecutive differences increase by +1 each step; adding 9 gives 39.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 30 + 9 = 39।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 10, 21, 33, 46, 60, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 10, 21, 33, 46, 60, ?",
+      "oe": [
+        "75",
+        "77",
+        "72",
+        "80"
+      ],
+      "oh": [
+        "75",
+        "77",
+        "72",
+        "80"
+      ],
+      "a": 0,
+      "ee": "Consecutive differences increase by +1 each step; adding 15 gives 75.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 60 + 15 = 75।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 30% of 400 kg of certified seed?",
+      "qh": "400 किग्रा प्रमाणित बीज का 30% कितना होगा?",
+      "oe": [
+        "135 kg",
+        "120 kg",
+        "110 kg",
+        "145 kg"
+      ],
+      "oh": [
+        "135 किग्रा",
+        "120 किग्रा",
+        "110 किग्रा",
+        "145 किग्रा"
+      ],
+      "a": 1,
+      "ee": "(30/100) × 400 = 120 kg.",
+      "eh": "(30/100) × 400 = 120 किग्रा।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Who is revered as the 'Father of the Green Revolution in India'?",
+      "qh": "भारत में 'हरित क्रांति के जनक' किसे कहा जाता है?",
+      "oe": [
+        "Dr. M.S. Swaminathan",
+        "Dr. Verghese Kurien",
+        "Dr. B.P. Pal",
+        "Dr. Norman Borlaug"
+      ],
+      "oh": [
+        "डॉ. एम.एस. स्वामीनाथन",
+        "डॉ. वर्गीज कुरियन",
+        "डॉ. बी.पी. पाल",
+        "डॉ. नॉर्मन बोरलॉग"
+      ],
+      "a": 0,
+      "ee": "Dr. M.S. Swaminathan (Bharat Ratna) spearheaded India's Green Revolution.",
+      "eh": "भारत रत्न डॉ. एम.एस. स्वामीनाथन भारत में हरित क्रांति के जनक हैं।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 25% of 850 kg of certified seed?",
+      "qh": "850 किग्रा प्रमाणित बीज का 25% कितना होगा?",
+      "oe": [
+        "202 kg",
+        "227 kg",
+        "212 kg",
+        "237 kg"
+      ],
+      "oh": [
+        "202 किग्रा",
+        "227 किग्रा",
+        "212 किग्रा",
+        "237 किग्रा"
+      ],
+      "a": 2,
+      "ee": "(25/100) × 850 = 212 kg.",
+      "eh": "(25/100) × 850 = 212 किग्रा।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which keyboard shortcut is used to 'Undo' the last action in MS Office?",
+      "qh": "MS Office में अंतिम कार्य को 'Undo' करने की शॉर्टकट कुंजी क्या है?",
+      "oe": [
+        "Ctrl + Z",
+        "Ctrl + Y",
+        "Ctrl + X",
+        "Ctrl + C"
+      ],
+      "oh": [
+        "Ctrl + Z",
+        "Ctrl + Y",
+        "Ctrl + X",
+        "Ctrl + C"
+      ],
+      "a": 0,
+      "ee": "Ctrl + Z undoes the last action; Ctrl + Y redoes it.",
+      "eh": "Ctrl + Z से Undo तथा Ctrl + Y से Redo होता है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which function key starts a Slide Show from the beginning in MS PowerPoint?",
+      "qh": "MS PowerPoint में शुरुआत से स्लाइड शो चलाने हेतु कौन सी फंक्शन कुंजी है?",
+      "oe": [
+        "F2",
+        "F5",
+        "F7",
+        "F12"
+      ],
+      "oh": [
+        "F2",
+        "F5",
+        "F7",
+        "F12"
+      ],
+      "a": 1,
+      "ee": "F5 starts from slide 1; Shift+F5 starts from current slide.",
+      "eh": "F5 से पहली स्लाइड से स्लाइड शो शुरू होता है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 22, 45, 69, 94, 120, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 22, 45, 69, 94, 120, ?",
+      "oe": [
+        "147",
+        "149",
+        "144",
+        "152"
+      ],
+      "oh": [
+        "147",
+        "149",
+        "144",
+        "152"
+      ],
+      "a": 0,
+      "ee": "Consecutive differences increase by +1 each step; adding 27 gives 147.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 120 + 27 = 147।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 7, 15, 24, 34, 45, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 7, 15, 24, 34, 45, ?",
+      "oe": [
+        "59",
+        "57",
+        "54",
+        "62"
+      ],
+      "oh": [
+        "59",
+        "57",
+        "54",
+        "62"
+      ],
+      "a": 1,
+      "ee": "Consecutive differences increase by +1 each step; adding 12 gives 57.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 45 + 12 = 57।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "A can harvest a plot in 12 days and B in 6 days. Together they will finish it in:",
+      "qh": "A एक खेत की कटाई 12 दिन में और B 6 दिन में करता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "oe": [
+        "4 days",
+        "5 days",
+        "3 days",
+        "6 days"
+      ],
+      "oh": [
+        "4 दिन",
+        "5 दिन",
+        "3 दिन",
+        "6 दिन"
+      ],
+      "a": 0,
+      "ee": "Combined rate = 1/12 + 1/6 = 3/12 = 1/4 per day → 4 days.",
+      "eh": "संयुक्त कार्य = 1/12 + 1/6 = 1/4 → 4 दिन।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 20, 41, 63, 86, 110, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 20, 41, 63, 86, 110, ?",
+      "oe": [
+        "132",
+        "137",
+        "135",
+        "140"
+      ],
+      "oh": [
+        "132",
+        "137",
+        "135",
+        "140"
+      ],
+      "a": 2,
+      "ee": "Consecutive differences increase by +1 each step; adding 25 gives 135.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 110 + 25 = 135।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In MS Excel, the intersection of a row and a column is called a:",
+      "qh": "MS Excel में एक पंक्ति (row) और एक स्तंभ (column) के प्रतिच्छेदन को क्या कहते हैं?",
+      "oe": [
+        "Cell",
+        "Sheet",
+        "Formula",
+        "Ribbon"
+      ],
+      "oh": [
+        "सेल (Cell)",
+        "शीट",
+        "फॉर्मूला",
+        "रिबन"
+      ],
+      "a": 0,
+      "ee": "Each cell has a unique address like A1 or C5.",
+      "eh": "पंक्ति और स्तंभ का मिलन बिंदु सेल (Cell) कहलाता है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 14, 29, 45, 62, 80, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 14, 29, 45, 62, 80, ?",
+      "oe": [
+        "99",
+        "101",
+        "96",
+        "104"
+      ],
+      "oh": [
+        "99",
+        "101",
+        "96",
+        "104"
+      ],
+      "a": 0,
+      "ee": "Consecutive differences increase by +1 each step; adding 19 gives 99.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 80 + 19 = 99।"
+    }
+  ]
+}

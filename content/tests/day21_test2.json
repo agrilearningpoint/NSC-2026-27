@@ -1,0 +1,413 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 21,
+  "date": "2027-01-11",
+  "phase": "Phase 1: Core Part I + Part II Syllabus",
+  "test_key": "test2",
+  "title": "Day 21 Part II Aptitude Test — Part II #21: Reasoning + Quant Speed Drill",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1200,
+  "questions": [
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "What is the default file extension of modern MS Word documents?",
+      "qh": "आधुनिक MS Word दस्तावेज़ों का डिफ़ॉल्ट फाइल एक्सटेंशन क्या है?",
+      "oe": [
+        ".docx",
+        ".xlsx",
+        ".pptx",
+        ".pdf"
+      ],
+      "oh": [
+        ".docx",
+        ".xlsx",
+        ".pptx",
+        ".pdf"
+      ],
+      "a": 0,
+      "ee": ".docx is Word, .xlsx is Excel, and .pptx is PowerPoint.",
+      "eh": "MS Word का डिफ़ॉल्ट एक्सटेंशन .docx है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 4, 9, 15, 22, 30, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 4, 9, 15, 22, 30, ?",
+      "oe": [
+        "36",
+        "41",
+        "39",
+        "44"
+      ],
+      "oh": [
+        "36",
+        "41",
+        "39",
+        "44"
+      ],
+      "a": 2,
+      "ee": "Consecutive differences increase by +1 each step; adding 9 gives 39.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 30 + 9 = 39।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "If SEED is coded as TFFE, how is CROP coded?",
+      "qh": "यदि SEED को TFFE लिखा जाए, तो CROP को कैसे लिखा जाएगा?",
+      "oe": [
+        "DSPQ",
+        "DSQP",
+        "CSPQ",
+        "DRPQ"
+      ],
+      "oh": [
+        "DSPQ",
+        "DSQP",
+        "CSPQ",
+        "DRPQ"
+      ],
+      "a": 0,
+      "ee": "Each letter shifts +1 forward: C→D, R→S, O→P, P→Q (DSPQ).",
+      "eh": "प्रत्येक अक्षर +1 आगे बढ़ता है: CROP → DSPQ।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 20% of 1050 kg of certified seed?",
+      "qh": "1050 किग्रा प्रमाणित बीज का 20% कितना होगा?",
+      "oe": [
+        "200 kg",
+        "225 kg",
+        "210 kg",
+        "235 kg"
+      ],
+      "oh": [
+        "200 किग्रा",
+        "225 किग्रा",
+        "210 किग्रा",
+        "235 किग्रा"
+      ],
+      "a": 2,
+      "ee": "(20/100) × 1050 = 210 kg.",
+      "eh": "(20/100) × 1050 = 210 किग्रा।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 10% of 450 kg of certified seed?",
+      "qh": "450 किग्रा प्रमाणित बीज का 10% कितना होगा?",
+      "oe": [
+        "35 kg",
+        "60 kg",
+        "45 kg",
+        "70 kg"
+      ],
+      "oh": [
+        "35 किग्रा",
+        "60 किग्रा",
+        "45 किग्रा",
+        "70 किग्रा"
+      ],
+      "a": 2,
+      "ee": "(10/100) × 450 = 45 kg.",
+      "eh": "(10/100) × 450 = 45 किग्रा।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 17, 35, 54, 74, 95, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 17, 35, 54, 74, 95, ?",
+      "oe": [
+        "122",
+        "119",
+        "114",
+        "117"
+      ],
+      "oh": [
+        "122",
+        "119",
+        "114",
+        "117"
+      ],
+      "a": 3,
+      "ee": "Consecutive differences increase by +1 each step; adding 22 gives 117.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 95 + 22 = 117।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "National Agriculture Market (e-NAM) was launched in April 2016 as a:",
+      "qh": "राष्ट्रीय कृषि बाजार (e-NAM) अप्रैल 2016 में किस रूप में शुरू किया गया?",
+      "oe": [
+        "Pan-India electronic trading portal",
+        "Crop insurance portal",
+        "Seed certification lab",
+        "Weather satellite"
+      ],
+      "oh": [
+        "अखिल भारतीय इलेक्ट्रॉनिक ट्रेडिंग पोर्टल",
+        "फसल बीमा पोर्टल",
+        "बीज प्रयोगशाला",
+        "मौसम उपग्रह"
+      ],
+      "a": 0,
+      "ee": "e-NAM networks existing APMC mandis into a unified national agricultural market.",
+      "eh": "e-NAM देश की APMC मंडियों को एकीकृत ऑनलाइन बाजार से जोड़ता है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 11, 23, 36, 50, 65, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 11, 23, 36, 50, 65, ?",
+      "oe": [
+        "83",
+        "81",
+        "78",
+        "86"
+      ],
+      "oh": [
+        "83",
+        "81",
+        "78",
+        "86"
+      ],
+      "a": 1,
+      "ee": "Consecutive differences increase by +1 each step; adding 16 gives 81.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 65 + 16 = 81।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Which Article of the Indian Constitution deals with the Finance Commission?",
+      "qh": "भारतीय संविधान का कौन सा अनुच्छेद वित्त आयोग से संबंधित है?",
+      "oe": [
+        "Article 280",
+        "Article 324",
+        "Article 110",
+        "Article 356"
+      ],
+      "oh": [
+        "अनुच्छेद 280",
+        "अनुच्छेद 324",
+        "अनुच्छेद 110",
+        "अनुच्छेद 356"
+      ],
+      "a": 0,
+      "ee": "Article 280 provides for the Finance Commission constituted every 5 years.",
+      "eh": "अनुच्छेद 280 के अंतर्गत राष्ट्रपति द्वारा वित्त आयोग का गठन किया जाता है।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "What does the idiom 'Once in a blue moon' mean?",
+      "qh": "मुहावरे 'Once in a blue moon' का क्या अर्थ है?",
+      "oe": [
+        "Very rarely",
+        "Every month",
+        "Very quickly",
+        "In bright sunlight"
+      ],
+      "oh": [
+        "बहुत कम / दुर्लभ",
+        "हर महीने",
+        "बहुत तेजी से",
+        "तेज धूप में"
+      ],
+      "a": 0,
+      "ee": "'Once in a blue moon' means an event that happens very rarely.",
+      "eh": "इसका अर्थ अत्यंत दुर्लभ घटना होता है।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Which state is the largest producer of Wheat in India?",
+      "qh": "भारत में गेहूँ का सर्वाधिक उत्पादन करने वाला राज्य कौन सा है?",
+      "oe": [
+        "Uttar Pradesh",
+        "Punjab",
+        "Haryana",
+        "Bihar"
+      ],
+      "oh": [
+        "उत्तर प्रदेश",
+        "पंजाब",
+        "हरियाणा",
+        "बिहार"
+      ],
+      "a": 0,
+      "ee": "Uttar Pradesh leads India in total wheat production; Punjab leads in productivity (yield/ha).",
+      "eh": "उत्तर प्रदेश कुल गेहूँ उत्पादन में प्रथम है जबकि पंजाब उत्पादकता में प्रथम है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Seed : Germination :: Bud : ?",
+      "qh": "बीज : अंकुरण :: कली : ?",
+      "oe": [
+        "Flower",
+        "Root",
+        "Soil",
+        "Water"
+      ],
+      "oh": [
+        "फूल",
+        "जड़",
+        "मिट्टी",
+        "पानी"
+      ],
+      "a": 0,
+      "ee": "A seed develops by germination; a bud develops into a flower.",
+      "eh": "बीज से अंकुरण होता है और कली से फूल बनता है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 6, 13, 21, 30, 40, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 6, 13, 21, 30, 40, ?",
+      "oe": [
+        "51",
+        "53",
+        "48",
+        "56"
+      ],
+      "oh": [
+        "51",
+        "53",
+        "48",
+        "56"
+      ],
+      "a": 0,
+      "ee": "Consecutive differences increase by +1 each step; adding 11 gives 51.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 40 + 11 = 51।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Pointing to a man, Riya said, 'He is the only son of my grandfather's only son.' How is he related to Riya?",
+      "qh": "एक पुरुष की ओर इशारा करते हुए रिया ने कहा, 'वह मेरे दादा के इकलौते पुत्र का इकलौता पुत्र है।' वह रिया का क्या है?",
+      "oe": [
+        "Brother",
+        "Uncle",
+        "Father",
+        "Cousin"
+      ],
+      "oh": [
+        "भाई",
+        "चाचा",
+        "पिता",
+        "चचेरा भाई"
+      ],
+      "a": 0,
+      "ee": "Grandfather's only son is Riya's father; father's only son is Riya's brother.",
+      "eh": "दादा का इकलौता पुत्र रिया का पिता है, और पिता का इकलौता पुत्र रिया का भाई है।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Fill in the blank: The farmer is proficient ___ modern seed technology.",
+      "qh": "रिक्त स्थान भरें: The farmer is proficient ___ modern seed technology.",
+      "oe": [
+        "in",
+        "at",
+        "on",
+        "to"
+      ],
+      "oh": [
+        "in",
+        "at",
+        "on",
+        "to"
+      ],
+      "a": 0,
+      "ee": "The adjective 'proficient' takes the preposition 'in'.",
+      "eh": "'Proficient' के साथ 'in' प्रीपोजिशन आता है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 3, 7, 12, 18, 25, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 3, 7, 12, 18, 25, ?",
+      "oe": [
+        "35",
+        "33",
+        "30",
+        "38"
+      ],
+      "oh": [
+        "35",
+        "33",
+        "30",
+        "38"
+      ],
+      "a": 1,
+      "ee": "Consecutive differences increase by +1 each step; adding 8 gives 33.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 25 + 8 = 33।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which function key starts a Slide Show from the beginning in MS PowerPoint?",
+      "qh": "MS PowerPoint में शुरुआत से स्लाइड शो चलाने हेतु कौन सी फंक्शन कुंजी है?",
+      "oe": [
+        "F2",
+        "F5",
+        "F7",
+        "F12"
+      ],
+      "oh": [
+        "F2",
+        "F5",
+        "F7",
+        "F12"
+      ],
+      "a": 1,
+      "ee": "F5 starts from slide 1; Shift+F5 starts from current slide.",
+      "eh": "F5 से पहली स्लाइड से स्लाइड शो शुरू होता है।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Who is revered as the 'Father of the Green Revolution in India'?",
+      "qh": "भारत में 'हरित क्रांति के जनक' किसे कहा जाता है?",
+      "oe": [
+        "Dr. M.S. Swaminathan",
+        "Dr. Verghese Kurien",
+        "Dr. B.P. Pal",
+        "Dr. Norman Borlaug"
+      ],
+      "oh": [
+        "डॉ. एम.एस. स्वामीनाथन",
+        "डॉ. वर्गीज कुरियन",
+        "डॉ. बी.पी. पाल",
+        "डॉ. नॉर्मन बोरलॉग"
+      ],
+      "a": 0,
+      "ee": "Dr. M.S. Swaminathan (Bharat Ratna) spearheaded India's Green Revolution.",
+      "eh": "भारत रत्न डॉ. एम.एस. स्वामीनाथन भारत में हरित क्रांति के जनक हैं।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 20, 41, 63, 86, 110, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 20, 41, 63, 86, 110, ?",
+      "oe": [
+        "132",
+        "137",
+        "135",
+        "140"
+      ],
+      "oh": [
+        "132",
+        "137",
+        "135",
+        "140"
+      ],
+      "a": 2,
+      "ee": "Consecutive differences increase by +1 each step; adding 25 gives 135.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 110 + 25 = 135।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 5, 11, 18, 26, 35, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 5, 11, 18, 26, 35, ?",
+      "oe": [
+        "50",
+        "47",
+        "42",
+        "45"
+      ],
+      "oh": [
+        "50",
+        "47",
+        "42",
+        "45"
+      ],
+      "a": 3,
+      "ee": "Consecutive differences increase by +1 each step; adding 10 gives 45.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 35 + 10 = 45।"
+    }
+  ]
+}

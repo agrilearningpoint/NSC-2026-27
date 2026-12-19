@@ -1,0 +1,613 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 47,
+  "date": "2027-02-06",
+  "phase": "Phase 3: Sectional Speed Drills (70+30 Split)",
+  "test_key": "sec3",
+  "title": "Part II Timed Sectional Drill #07 (30 Qs · 30 Min)",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1800,
+  "questions": [
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 3, 7, 12, 18, 25, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 3, 7, 12, 18, 25, ?",
+      "oe": [
+        "35",
+        "33",
+        "30",
+        "38"
+      ],
+      "oh": [
+        "35",
+        "33",
+        "30",
+        "38"
+      ],
+      "a": 1,
+      "ee": "Consecutive differences increase by +1 each step; adding 8 gives 33.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 25 + 8 = 33।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 7, 15, 24, 34, 45, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 7, 15, 24, 34, 45, ?",
+      "oe": [
+        "59",
+        "57",
+        "54",
+        "62"
+      ],
+      "oh": [
+        "59",
+        "57",
+        "54",
+        "62"
+      ],
+      "a": 1,
+      "ee": "Consecutive differences increase by +1 each step; adding 12 gives 57.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 45 + 12 = 57।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 17, 35, 54, 74, 95, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 17, 35, 54, 74, 95, ?",
+      "oe": [
+        "122",
+        "119",
+        "114",
+        "117"
+      ],
+      "oh": [
+        "122",
+        "119",
+        "114",
+        "117"
+      ],
+      "a": 3,
+      "ee": "Consecutive differences increase by +1 each step; adding 22 gives 117.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 95 + 22 = 117।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 12, 25, 39, 54, 70, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 12, 25, 39, 54, 70, ?",
+      "oe": [
+        "84",
+        "89",
+        "87",
+        "92"
+      ],
+      "oh": [
+        "84",
+        "89",
+        "87",
+        "92"
+      ],
+      "a": 2,
+      "ee": "Consecutive differences increase by +1 each step; adding 17 gives 87.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 70 + 17 = 87।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Pointing to a man, Riya said, 'He is the only son of my grandfather's only son.' How is he related to Riya?",
+      "qh": "एक पुरुष की ओर इशारा करते हुए रिया ने कहा, 'वह मेरे दादा के इकलौते पुत्र का इकलौता पुत्र है।' वह रिया का क्या है?",
+      "oe": [
+        "Brother",
+        "Uncle",
+        "Father",
+        "Cousin"
+      ],
+      "oh": [
+        "भाई",
+        "चाचा",
+        "पिता",
+        "चचेरा भाई"
+      ],
+      "a": 0,
+      "ee": "Grandfather's only son is Riya's father; father's only son is Riya's brother.",
+      "eh": "दादा का इकलौता पुत्र रिया का पिता है, और पिता का इकलौता पुत्र रिया का भाई है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 25% of 850 kg of certified seed?",
+      "qh": "850 किग्रा प्रमाणित बीज का 25% कितना होगा?",
+      "oe": [
+        "202 kg",
+        "227 kg",
+        "212 kg",
+        "237 kg"
+      ],
+      "oh": [
+        "202 किग्रा",
+        "227 किग्रा",
+        "212 किग्रा",
+        "237 किग्रा"
+      ],
+      "a": 2,
+      "ee": "(25/100) × 850 = 212 kg.",
+      "eh": "(25/100) × 850 = 212 किग्रा।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 30% of 1150 kg of certified seed?",
+      "qh": "1150 किग्रा प्रमाणित बीज का 30% कितना होगा?",
+      "oe": [
+        "345 kg",
+        "360 kg",
+        "335 kg",
+        "370 kg"
+      ],
+      "oh": [
+        "345 किग्रा",
+        "360 किग्रा",
+        "335 किग्रा",
+        "370 किग्रा"
+      ],
+      "a": 0,
+      "ee": "(30/100) × 1150 = 345 kg.",
+      "eh": "(30/100) × 1150 = 345 किग्रा।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 15% of 1000 kg of certified seed?",
+      "qh": "1000 किग्रा प्रमाणित बीज का 15% कितना होगा?",
+      "oe": [
+        "165 kg",
+        "150 kg",
+        "140 kg",
+        "175 kg"
+      ],
+      "oh": [
+        "165 किग्रा",
+        "150 किग्रा",
+        "140 किग्रा",
+        "175 किग्रा"
+      ],
+      "a": 1,
+      "ee": "(15/100) × 1000 = 150 kg.",
+      "eh": "(15/100) × 1000 = 150 किग्रा।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "A can harvest a plot in 12 days and B in 6 days. Together they will finish it in:",
+      "qh": "A एक खेत की कटाई 12 दिन में और B 6 दिन में करता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "oe": [
+        "4 days",
+        "5 days",
+        "3 days",
+        "6 days"
+      ],
+      "oh": [
+        "4 दिन",
+        "5 दिन",
+        "3 दिन",
+        "6 दिन"
+      ],
+      "a": 0,
+      "ee": "Combined rate = 1/12 + 1/6 = 3/12 = 1/4 per day → 4 days.",
+      "eh": "संयुक्त कार्य = 1/12 + 1/6 = 1/4 → 4 दिन।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 15% of 750 kg of certified seed?",
+      "qh": "750 किग्रा प्रमाणित बीज का 15% कितना होगा?",
+      "oe": [
+        "112 kg",
+        "127 kg",
+        "102 kg",
+        "137 kg"
+      ],
+      "oh": [
+        "112 किग्रा",
+        "127 किग्रा",
+        "102 किग्रा",
+        "137 किग्रा"
+      ],
+      "a": 0,
+      "ee": "(15/100) × 750 = 112 kg.",
+      "eh": "(15/100) × 750 = 112 किग्रा।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In MS Excel, every formula must begin with which symbol?",
+      "qh": "MS Excel में प्रत्येक फॉर्मूला किस चिह्न से शुरू होना चाहिए?",
+      "oe": [
+        "=",
+        "#",
+        "@",
+        "$"
+      ],
+      "oh": [
+        "=",
+        "#",
+        "@",
+        "$"
+      ],
+      "a": 0,
+      "ee": "All Excel formulas start with the equals sign (=).",
+      "eh": "Excel में सभी फॉर्मूले (=) चिह्न से शुरू होते हैं।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which shortcut key is used to save a document in MS Word?",
+      "qh": "MS Word में दस्तावेज़ सेव करने की शॉर्टकट कुंजी क्या है?",
+      "oe": [
+        "Ctrl + S",
+        "Ctrl + P",
+        "Ctrl + V",
+        "Ctrl + Z"
+      ],
+      "oh": [
+        "Ctrl + S",
+        "Ctrl + P",
+        "Ctrl + V",
+        "Ctrl + Z"
+      ],
+      "a": 0,
+      "ee": "Ctrl + S saves the active file; Ctrl + P prints; Ctrl + Z undoes.",
+      "eh": "Ctrl + S से फाइल सेव होती है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which keyboard shortcut is used to 'Undo' the last action in MS Office?",
+      "qh": "MS Office में अंतिम कार्य को 'Undo' करने की शॉर्टकट कुंजी क्या है?",
+      "oe": [
+        "Ctrl + Z",
+        "Ctrl + Y",
+        "Ctrl + X",
+        "Ctrl + C"
+      ],
+      "oh": [
+        "Ctrl + Z",
+        "Ctrl + Y",
+        "Ctrl + X",
+        "Ctrl + C"
+      ],
+      "a": 0,
+      "ee": "Ctrl + Z undoes the last action; Ctrl + Y redoes it.",
+      "eh": "Ctrl + Z से Undo तथा Ctrl + Y से Redo होता है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "What is the default file extension of modern MS Word documents?",
+      "qh": "आधुनिक MS Word दस्तावेज़ों का डिफ़ॉल्ट फाइल एक्सटेंशन क्या है?",
+      "oe": [
+        ".docx",
+        ".xlsx",
+        ".pptx",
+        ".pdf"
+      ],
+      "oh": [
+        ".docx",
+        ".xlsx",
+        ".pptx",
+        ".pdf"
+      ],
+      "a": 0,
+      "ee": ".docx is Word, .xlsx is Excel, and .pptx is PowerPoint.",
+      "eh": "MS Word का डिफ़ॉल्ट एक्सटेंशन .docx है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which shortcut aligns selected text to 'Justify' in MS Word?",
+      "qh": "MS Word में चयनित टेक्स्ट को 'Justify' करने की शॉर्टकट कुंजी क्या है?",
+      "oe": [
+        "Ctrl + J",
+        "Ctrl + E",
+        "Ctrl + L",
+        "Ctrl + R"
+      ],
+      "oh": [
+        "Ctrl + J",
+        "Ctrl + E",
+        "Ctrl + L",
+        "Ctrl + R"
+      ],
+      "a": 0,
+      "ee": "Ctrl+J Justify, Ctrl+E Center, Ctrl+L Left, Ctrl+R Right.",
+      "eh": "Ctrl + J से टेक्स्ट दोनों किनारों पर बराबर (Justify) होता है।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Fill in the blank: Good quality seeds are essential ___ higher crop yield.",
+      "qh": "रिक्त स्थान भरें: Good quality seeds are essential ___ higher crop yield.",
+      "oe": [
+        "for",
+        "by",
+        "from",
+        "into"
+      ],
+      "oh": [
+        "for",
+        "by",
+        "from",
+        "into"
+      ],
+      "a": 0,
+      "ee": "'Essential for' expresses necessity for an outcome.",
+      "eh": "'Essential' के साथ 'for' का प्रयोग होता है।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Select the antonym of 'ARID':",
+      "qh": "'ARID' का विलोम शब्द चुनें:",
+      "oe": [
+        "Humid",
+        "Dry",
+        "Barren",
+        "Parched"
+      ],
+      "oh": [
+        "Humid (आर्द्र)",
+        "Dry",
+        "Barren",
+        "Parched"
+      ],
+      "a": 0,
+      "ee": "Arid means extremely dry; its antonym is humid/moist.",
+      "eh": "Arid (शुष्क) का विलोम Humid (आर्द्र) है।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Fill in the blank: The farmer is proficient ___ modern seed technology.",
+      "qh": "रिक्त स्थान भरें: The farmer is proficient ___ modern seed technology.",
+      "oe": [
+        "in",
+        "at",
+        "on",
+        "to"
+      ],
+      "oh": [
+        "in",
+        "at",
+        "on",
+        "to"
+      ],
+      "a": 0,
+      "ee": "The adjective 'proficient' takes the preposition 'in'.",
+      "eh": "'Proficient' के साथ 'in' प्रीपोजिशन आता है।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "What does the idiom 'Once in a blue moon' mean?",
+      "qh": "मुहावरे 'Once in a blue moon' का क्या अर्थ है?",
+      "oe": [
+        "Very rarely",
+        "Every month",
+        "Very quickly",
+        "In bright sunlight"
+      ],
+      "oh": [
+        "बहुत कम / दुर्लभ",
+        "हर महीने",
+        "बहुत तेजी से",
+        "तेज धूप में"
+      ],
+      "a": 0,
+      "ee": "'Once in a blue moon' means an event that happens very rarely.",
+      "eh": "इसका अर्थ अत्यंत दुर्लभ घटना होता है।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Identify the grammatically correct sentence:",
+      "qh": "व्याकरण की दृष्टि से शुद्ध वाक्य चुनें:",
+      "oe": [
+        "Neither of the seeds has germinated.",
+        "Neither of the seeds have germinated.",
+        "Neither of the seed are germinated.",
+        "Neither seeds were germinate."
+      ],
+      "oh": [
+        "Neither of the seeds has germinated.",
+        "Neither of the seeds have germinated.",
+        "Neither of the seed are germinated.",
+        "Neither seeds were germinate."
+      ],
+      "a": 0,
+      "ee": "'Neither of + plural noun' takes a singular verb ('has').",
+      "eh": "'Neither of' के साथ एकवचन क्रिया ('has') प्रयुक्त होती है।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Where is the headquarters of ICAR (Indian Council of Agricultural Research) located?",
+      "qh": "भारतीय कृषि अनुसंधान परिषद (ICAR) का मुख्यालय कहाँ स्थित है?",
+      "oe": [
+        "New Delhi",
+        "Hyderabad",
+        "Bengaluru",
+        "Karnal"
+      ],
+      "oh": [
+        "नई दिल्ली",
+        "हैदराबाद",
+        "बेंगलुरु",
+        "करनाल"
+      ],
+      "a": 0,
+      "ee": "ICAR (established 16 July 1929) is headquartered at Krishi Bhavan, New Delhi.",
+      "eh": "ICAR (स्थापना 16 जुलाई 1929) का मुख्यालय नई दिल्ली में है।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Which Article of the Indian Constitution deals with the Finance Commission?",
+      "qh": "भारतीय संविधान का कौन सा अनुच्छेद वित्त आयोग से संबंधित है?",
+      "oe": [
+        "Article 280",
+        "Article 324",
+        "Article 110",
+        "Article 356"
+      ],
+      "oh": [
+        "अनुच्छेद 280",
+        "अनुच्छेद 324",
+        "अनुच्छेद 110",
+        "अनुच्छेद 356"
+      ],
+      "a": 0,
+      "ee": "Article 280 provides for the Finance Commission constituted every 5 years.",
+      "eh": "अनुच्छेद 280 के अंतर्गत राष्ट्रपति द्वारा वित्त आयोग का गठन किया जाता है।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Operation Flood (White Revolution) in India was led by:",
+      "qh": "भारत में ऑपरेशन फ्लड (श्वेत क्रांति) का नेतृत्व किसने किया?",
+      "oe": [
+        "Dr. Verghese Kurien",
+        "Dr. M.S. Swaminathan",
+        "Dr. Hiralal Chaudhuri",
+        "Sam Pitroda"
+      ],
+      "oh": [
+        "डॉ. वर्गीज कुरियन",
+        "डॉ. एम.एस. स्वामीनाथन",
+        "डॉ. हीरालाल चौधरी",
+        "सैम पित्रोदा"
+      ],
+      "a": 0,
+      "ee": "Dr. Verghese Kurien made India the world's largest milk producer.",
+      "eh": "डॉ. वर्गीज कुरियन को भारत में श्वेत क्रांति का जनक कहा जाता है।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Who is revered as the 'Father of the Green Revolution in India'?",
+      "qh": "भारत में 'हरित क्रांति के जनक' किसे कहा जाता है?",
+      "oe": [
+        "Dr. M.S. Swaminathan",
+        "Dr. Verghese Kurien",
+        "Dr. B.P. Pal",
+        "Dr. Norman Borlaug"
+      ],
+      "oh": [
+        "डॉ. एम.एस. स्वामीनाथन",
+        "डॉ. वर्गीज कुरियन",
+        "डॉ. बी.पी. पाल",
+        "डॉ. नॉर्मन बोरलॉग"
+      ],
+      "a": 0,
+      "ee": "Dr. M.S. Swaminathan (Bharat Ratna) spearheaded India's Green Revolution.",
+      "eh": "भारत रत्न डॉ. एम.एस. स्वामीनाथन भारत में हरित क्रांति के जनक हैं।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "The Central Rice Research Institute (NRRI) is located at:",
+      "qh": "राष्ट्रीय चावल अनुसंधान संस्थान (NRRI) कहाँ स्थित है?",
+      "oe": [
+        "Cuttack, Odisha",
+        "Coimbatore",
+        "Jodhpur",
+        "Shimla"
+      ],
+      "oh": [
+        "कटक, ओडिशा",
+        "कोयंबटूर",
+        "जोधपुर",
+        "शिमला"
+      ],
+      "a": 0,
+      "ee": "ICAR-National Rice Research Institute (NRRI) is located in Cuttack, Odisha.",
+      "eh": "राष्ट्रीय चावल अनुसंधान संस्थान कटक, ओडिशा में स्थित है।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "National Agriculture Market (e-NAM) was launched in April 2016 as a:",
+      "qh": "राष्ट्रीय कृषि बाजार (e-NAM) अप्रैल 2016 में किस रूप में शुरू किया गया?",
+      "oe": [
+        "Pan-India electronic trading portal",
+        "Crop insurance portal",
+        "Seed certification lab",
+        "Weather satellite"
+      ],
+      "oh": [
+        "अखिल भारतीय इलेक्ट्रॉनिक ट्रेडिंग पोर्टल",
+        "फसल बीमा पोर्टल",
+        "बीज प्रयोगशाला",
+        "मौसम उपग्रह"
+      ],
+      "a": 0,
+      "ee": "e-NAM networks existing APMC mandis into a unified national agricultural market.",
+      "eh": "e-NAM देश की APMC मंडियों को एकीकृत ऑनलाइन बाजार से जोड़ता है।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Kisan Credit Card (KCC) scheme was introduced in 1998 based on the committee of:",
+      "qh": "किसान क्रेडिट कार्ड (KCC) योजना 1998 में किस समिति की सिफारिश पर शुरू हुई?",
+      "oe": [
+        "R.V. Gupta Committee",
+        "Swaminathan Committee",
+        "Ashok Dalwai Committee",
+        "Shanta Kumar Committee"
+      ],
+      "oh": [
+        "आर.वी. गुप्ता समिति",
+        "स्वामीनाथन समिति",
+        "अशोक दलवई समिति",
+        "शांता कुमार समिति"
+      ],
+      "a": 0,
+      "ee": "KCC was introduced in August 1998 by NABARD on R.V. Gupta Committee recommendations.",
+      "eh": "आर.वी. गुप्ता समिति की सिफारिश पर अगस्त 1998 में KCC योजना प्रारंभ हुई।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "PM-KUSUM scheme focuses primarily on promoting which technology in agriculture?",
+      "qh": "पीएम-कुसुम योजना कृषि में मुख्यतः किस तकनीक को बढ़ावा देती है?",
+      "oe": [
+        "Solar irrigation pumps",
+        "Drone spraying",
+        "Cold chain warehouses",
+        "Organic certification"
+      ],
+      "oh": [
+        "सौर सिंचाई पंप",
+        "ड्रोन छिड़काव",
+        "कोल्ड स्टोरेज",
+        "जैविक प्रमाणीकरण"
+      ],
+      "a": 0,
+      "ee": "PM-KUSUM promotes standalone solar pumps and solarization of grid-connected agriculture feeders.",
+      "eh": "पीएम-कुसुम किसानों को सौर ऊर्जा सिंचाई पंप उपलब्ध कराने की योजना है।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Under Pradhan Mantri Fasal Bima Yojana (PMFBY), the uniform farmer premium for Kharif crops is:",
+      "qh": "प्रधानमंत्री फसल बीमा योजना (PMFBY) में खरीफ फसलों हेतु किसान प्रीमियम दर कितनी है?",
+      "oe": [
+        "2.0%",
+        "1.5%",
+        "5.0%",
+        "3.5%"
+      ],
+      "oh": [
+        "2.0%",
+        "1.5%",
+        "5.0%",
+        "3.5%"
+      ],
+      "a": 0,
+      "ee": "PMFBY caps farmer premium at 2% for Kharif, 1.5% for Rabi, and 5% for commercial/horticultural crops.",
+      "eh": "PMFBY में खरीफ हेतु 2%, रबी हेतु 1.5% और बागवानी फसलों हेतु 5% प्रीमियम है।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "The International Year of Millets (Shree Anna) was celebrated globally in:",
+      "qh": "अंतर्राष्ट्रीय मोटा अनाज वर्ष (श्री अन्न) विश्व स्तर पर किस वर्ष मनाया गया?",
+      "oe": [
+        "2023",
+        "2021",
+        "2025",
+        "2020"
+      ],
+      "oh": [
+        "2023",
+        "2021",
+        "2025",
+        "2020"
+      ],
+      "a": 0,
+      "ee": "UN declared 2023 as the International Year of Millets on India's proposal.",
+      "eh": "भारत के प्रस्ताव पर संयुक्त राष्ट्र ने 2023 को अंतर्राष्ट्रीय मिलेट वर्ष घोषित किया।"
+    }
+  ]
+}

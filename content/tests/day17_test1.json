@@ -1,0 +1,513 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 17,
+  "date": "2027-01-07",
+  "phase": "Phase 1: Core Part I + Part II Syllabus",
+  "test_key": "test1",
+  "title": "Day 17 Part I Test — GPB I: Cell Biology, Mendelian Genetics & Linkage",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1350,
+  "questions": [
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "Which biofertilizer is a free-living aerobic nitrogen fixer used in cereals and vegetables?",
+      "qh": "अनाज व सब्जियों में प्रयुक्त मुक्त-जीवी वायवीय नाइट्रोजन स्थिरीकरण जैव-उर्वरक कौन सा है?",
+      "oe": [
+        "Rhizobium",
+        "Azotobacter",
+        "Frankia",
+        "Azolla"
+      ],
+      "oh": [
+        "राइजोबियम",
+        "एजोटोबैक्टर",
+        "फ्रैंकिया",
+        "अजोला"
+      ],
+      "a": 1,
+      "ee": "Azotobacter fixes atmospheric N non-symbiotically in non-legume crops.",
+      "eh": "एजोटोबैक्टर गैर-दलहनी फसलों में स्वतंत्र रूप से नाइट्रोजन स्थिरीकरण करता है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Backcross breeding is most effective for transferring which type of trait?",
+      "qh": "बैकक्रॉस प्रजनन किस प्रकार के लक्षण के स्थानांतरण हेतु सर्वाधिक प्रभावी है?",
+      "oe": [
+        "Polygenic yield traits",
+        "Oligogenic disease resistance",
+        "Cytoplasmic drought tolerance",
+        "Complex quality traits"
+      ],
+      "oh": [
+        "बहुजीनी उपज लक्षण",
+        "एकल/अल्पजीनी रोग प्रतिरोधकता",
+        "कोशिकाद्रव्यी सूखा सहनशीलता",
+        "जटिल गुणवत्ता लक्षण"
+      ],
+      "a": 1,
+      "ee": "Backcrossing cleanly transfers 1–2 major genes (like rust resistance) into an elite cultivar.",
+      "eh": "बैकक्रॉसिंग से रोग प्रतिरोधकता जैसे एकल या अल्पजीनी लक्षण श्रेष्ठ किस्म में डाले जाते हैं।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Which chemical is widely used in plant breeding to induce artificial polyploidy (chromosome doubling)?",
+      "qh": "पादप प्रजनन में कृत्रिम बहुगुणिता (गुणसूत्र द्विगुणन) प्रेरित करने हेतु कौन सा रसायन प्रयुक्त होता है?",
+      "oe": [
+        "EMS",
+        "Colchicine",
+        "Gibberellin",
+        "Ethidium bromide"
+      ],
+      "oh": [
+        "EMS",
+        "कोल्चिसिन",
+        "जिबरेलिन",
+        "एथीडियम ब्रोमाइड"
+      ],
+      "a": 1,
+      "ee": "Colchicine (from Colchicum autumnale) inhibits spindle fiber formation during metaphase.",
+      "eh": "कोल्चिसिन मेटाफेज में स्पिंडल फाइबर निर्माण रोककर गुणसूत्र संख्या दोगुनी करता है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "H-4, the world's first commercial cotton hybrid, was developed in India by:",
+      "qh": "विश्व की प्रथम व्यावसायिक संकर कपास किस्म H-4 भारत में किसके द्वारा विकसित की गई?",
+      "oe": [
+        "Dr. C.T. Patel",
+        "Dr. M.S. Swaminathan",
+        "Dr. B.P. Pal",
+        "Dr. Pushkarnath"
+      ],
+      "oh": [
+        "डॉ. सी.टी. पटेल",
+        "डॉ. एम.एस. स्वामीनाथन",
+        "डॉ. बी.पी. पाल",
+        "डॉ. पुष्करनाथ"
+      ],
+      "a": 0,
+      "ee": "Dr. C.T. Patel developed Hybrid-4 (Gujarat-67 × American Nectariless) in 1970 at Surat.",
+      "eh": "डॉ. सी.टी. पटेल ने 1970 में सूरत में विश्व की प्रथम संकर कपास H-4 विकसित की।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "What is the phenotypic F2 ratio for a classic Mendelian dihybrid cross?",
+      "qh": "क्लासिक मेंडेलियन द्विसंकर क्रॉस का F2 दृश्यरूप (phenotypic) अनुपात क्या है?",
+      "oe": [
+        "3:1",
+        "1:2:1",
+        "9:3:3:1",
+        "9:7"
+      ],
+      "oh": [
+        "3:1",
+        "1:2:1",
+        "9:3:3:1",
+        "9:7"
+      ],
+      "a": 2,
+      "ee": "Independent assortment of two traits yields 9:3:3:1 phenotypic ratio in F2.",
+      "eh": "दो लक्षणों के स्वतंत्र अपव्यूहन से F2 में 9:3:3:1 अनुपात प्राप्त होता है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "The first man-made cereal crop developed by crossing Wheat and Rye is:",
+      "qh": "गेहूँ और राई के संकरण से विकसित प्रथम मानव-निर्मित अनाज फसल कौन सी है?",
+      "oe": [
+        "Triticale",
+        "Raphanobrassica",
+        "Pomato",
+        "Bollgard"
+      ],
+      "oh": [
+        "ट्रिटिकेल",
+        "रैफेनोब्रेसिका",
+        "पोमैटो",
+        "बोलगार्ड"
+      ],
+      "a": 0,
+      "ee": "Triticale (Triticum × Secale) was first synthesized by Rimpau (1890).",
+      "eh": "ट्रिटिकेल (गेहूँ × राई) प्रथम मानव-निर्मित अनाज फसल है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "The International Seed Testing Association (ISTA) headquarters is located in:",
+      "qh": "अंतर्राष्ट्रीय बीज परीक्षण संघ (ISTA) का मुख्यालय कहाँ स्थित है?",
+      "oe": [
+        "Rome, Italy",
+        "Bassersdorf, Switzerland",
+        "Geneva, Switzerland",
+        "Paris, France"
+      ],
+      "oh": [
+        "रोम, इटली",
+        "बासेर्सडोर्फ, स्विट्जरलैंड",
+        "जिनेवा, स्विट्जरलैंड",
+        "पेरिस, फ्रांस"
+      ],
+      "a": 1,
+      "ee": "ISTA (founded 1924) has its secretariat at Bassersdorf (Zurich), Switzerland.",
+      "eh": "ISTA (स्थापना 1924) का मुख्यालय बासेर्सडोर्फ (ज्यूरिख), स्विट्जरलैंड में है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "The phenomenon where an F1 hybrid outperforms both of its parents is termed:",
+      "qh": "वह घटना जिसमें F1 संकर अपने दोनों जनकों से श्रेष्ठ प्रदर्शन करता है, कहलाती है:",
+      "oe": [
+        "Inbreeding depression",
+        "Heterosis",
+        "Epistasis",
+        "Pleiotropy"
+      ],
+      "oh": [
+        "अंतःप्रजनन अवसाद",
+        "संकर ओज (Heterosis)",
+        "प्रबलता",
+        "बहुप्रभाविता"
+      ],
+      "a": 1,
+      "ee": "Coined by G.H. Shull (1914); superiority over better parent is heterobeltiosis.",
+      "eh": "जी.एच. शल (1914) ने संकर ओज (Heterosis) शब्द दिया।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the official tag color prescribed under Indian Seed Certification for Foundation Seed?",
+      "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत आधार बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?",
+      "oe": [
+        "Golden Yellow",
+        "White",
+        "Azure Blue",
+        "Opal Green"
+      ],
+      "oh": [
+        "सुनहरा पीला",
+        "सफेद",
+        "आसमानी नीला",
+        "ओपल हरा"
+      ],
+      "a": 1,
+      "ee": "Progeny of Breeder seed; certified by State Seed Certification Agency (SSCA).",
+      "eh": "आधार बीज का आधिकारिक टैग रंग सफेद होता है।"
+    },
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which enzyme catalyzes the first step of glycolysis (glucose → glucose-6-phosphate) requiring Mg2+?",
+      "qh": "ग्लाइकोलाइसिस के प्रथम चरण (ग्लूकोज → ग्लूकोज-6-फॉस्फेट) को Mg2+ की उपस्थिति में कौन सा एंजाइम उत्प्रेरित करता है?",
+      "oe": [
+        "Hexokinase",
+        "RuBisCO",
+        "PEP carboxylase",
+        "Pyruvate kinase"
+      ],
+      "oh": [
+        "हेक्सोकाइनेज",
+        "रुबिस्को",
+        "PEP कार्बोक्सिलेज",
+        "पाइरुवेट काइनेज"
+      ],
+      "a": 0,
+      "ee": "Hexokinase phosphorylates glucose using ATP with Mg2+ as an essential cofactor.",
+      "eh": "हेक्सोकाइनेज एंजाइम Mg2+ सह-कारक की उपस्थिति में ग्लूकोज का फॉस्फोरीलेशन करता है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "The Center of Origin of Cultivated Rice (Oryza sativa) is:",
+      "qh": "कृषि योग्य धान (Oryza sativa) का उत्पत्ति केंद्र कौन सा क्षेत्र है?",
+      "oe": [
+        "South-East Asia (Indo-Burma)",
+        "Central America",
+        "Ethiopia",
+        "Mediterranean"
+      ],
+      "oh": [
+        "दक्षिण-पूर्व एशिया (भारत-बर्मा)",
+        "मध्य अमेरिका",
+        "इथियोपिया",
+        "भूमध्यसागरीय क्षेत्र"
+      ],
+      "a": 0,
+      "ee": "Vavilov identified the Indo-Burma region of South-East Asia as the primary center of rice.",
+      "eh": "वाविलोव के अनुसार धान का प्राथमिक उत्पत्ति केंद्र भारत-बर्मा (दक्षिण-पूर्व एशिया) है।"
+    },
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which gaseous plant growth regulator promotes fruit ripening and femaleness in cucurbits?",
+      "qh": "कौन सा गैसीय पादप वृद्धि नियामक फल पकाने और कद्दूवर्गीय फसलों में मादा पुष्प बढ़ाता है?",
+      "oe": [
+        "Ethylene",
+        "Kinetin",
+        "IBA",
+        "Maleic hydrazide"
+      ],
+      "oh": [
+        "एथिलीन",
+        "काइनेटिन",
+        "IBA",
+        "मेलिक हाइड्राजाइड"
+      ],
+      "a": 0,
+      "ee": "Ethylene (commercial form: Ethephon/Ethrel) ripens climacteric fruits and breaks groundnut dormancy.",
+      "eh": "एथिलीन (एथ्रेल) फलों को पकाने और मूँगफली की सुषुप्तावस्था तोड़ने में प्रयुक्त होता है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Pure-line selection is the standard breeding method primarily applied to:",
+      "qh": "शुद्ध वंशक्रम चयन (Pure-line selection) मुख्यतः किन फसलों में प्रयुक्त होता है?",
+      "oe": [
+        "Self-pollinated crops",
+        "Cross-pollinated crops",
+        "Clonally propagated trees",
+        "Apomictic grasses"
+      ],
+      "oh": [
+        "स्व-परागित फसलें",
+        "पर-परागित फसलें",
+        "वानस्पतिक प्रवर्धित वृक्ष",
+        "असंगजनित घास"
+      ],
+      "a": 0,
+      "ee": "Proposed by Johannsen (1903) in Princess bean; yields genetically uniform homozygous varieties.",
+      "eh": "जोहान्सन (1903) द्वारा प्रतिपादित यह विधि स्व-परागित फसलों हेतु मानक है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the official tag color prescribed under Indian Seed Certification for Certified Seed?",
+      "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत प्रमाणित बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?",
+      "oe": [
+        "Opal Green",
+        "Golden Yellow",
+        "White",
+        "Azure Blue"
+      ],
+      "oh": [
+        "ओपल हरा",
+        "सुनहरा पीला",
+        "सफेद",
+        "आसमानी नीला"
+      ],
+      "a": 3,
+      "ee": "Commercial seed distributed to farmers; progeny of Foundation seed.",
+      "eh": "प्रमाणित बीज का आधिकारिक टैग रंग आसमानी नीला होता है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Single-cross hybrid maize production was revolutionized by the double-cross method proposed by:",
+      "qh": "मक्का में द्विसंकरण (Double-cross) संकर बीज उत्पादन विधि किसने प्रतिपादित की?",
+      "oe": [
+        "D.F. Jones (1918)",
+        "G.H. Shull (1908)",
+        "R.A. Fisher (1925)",
+        "H. Nilsson-Ehle"
+      ],
+      "oh": [
+        "डी.एफ. जोन्स (1918)",
+        "जी.एच. शल (1908)",
+        "आर.ए. फिशर (1925)",
+        "एच. निल्सन-एहले"
+      ],
+      "a": 0,
+      "ee": "D.F. Jones (1918) proposed double cross (A×B) × (C×D) to make hybrid maize seed economical.",
+      "eh": "डी.एफ. जोन्स (1918) ने संकर मक्का बीज उत्पादन को किफायती बनाने हेतु डबल क्रॉस विधि दी।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Chickpea (Gram)?",
+      "qh": "चना के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "100 m",
+        "3 m",
+        "50 m",
+        "10 m"
+      ],
+      "oh": [
+        "100 m",
+        "3 m",
+        "50 m",
+        "10 m"
+      ],
+      "a": 3,
+      "ee": "IMSCS prescribes 10 m isolation for Foundation seed and 5 m for Certified seed of Chickpea (Gram).",
+      "eh": "चना में आधार बीज के लिए 10 m और प्रमाणित बीज के लिए 5 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "The Great Bengal Famine of 1943 was triggered by which rice disease?",
+      "qh": "1943 का भीषण बंगाल अकाल धान के किस रोग के कारण पड़ा था?",
+      "oe": [
+        "Brown spot (Helminthosporium oryzae)",
+        "Rice blast",
+        "Bacterial leaf blight",
+        "Sheath blight"
+      ],
+      "oh": [
+        "भूरा धब्बा (हेल्मिंथोस्पोरियम ओराइजी)",
+        "धान का झोंका",
+        "जीवाणु पत्ती झुलसा",
+        "शीथ ब्लाइट"
+      ],
+      "a": 0,
+      "ee": "Brown spot caused by Bipolaris (Helminthosporium) oryzae devastated Bengal's 1942–43 rice crop.",
+      "eh": "हेल्मिंथोस्पोरियम ओराइजी द्वारा उत्पन्न भूरा धब्बा रोग 1943 के बंगाल अकाल का कारण बना।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "In Cytoplasmic-Genetic Male Sterility (CGMS), which line maintains the male-sterile A-line?",
+      "qh": "कोशिकाद्रव्यी-आनुवंशिक नर बंध्यता (CGMS) में नर बंध्य A-लाइन को कौन सी लाइन बनाए रखती है?",
+      "oe": [
+        "B-line (Maintainer)",
+        "R-line (Restorer)",
+        "C-line",
+        "F2-line"
+      ],
+      "oh": [
+        "B-लाइन (अनुरक्षक)",
+        "R-लाइन (पुनर्स्थापक)",
+        "C-लाइन",
+        "F2-लाइन"
+      ],
+      "a": 0,
+      "ee": "B-line is isogenic to A-line with fertile cytoplasm; R-line restores fertility in F1 hybrid.",
+      "eh": "B-लाइन A-लाइन के समजीनी होती है और नर बंध्यता बनाए रखती है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Berseem?",
+      "qh": "बरसीम के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "65%",
+        "60%",
+        "80%",
+        "70%"
+      ],
+      "oh": [
+        "65%",
+        "60%",
+        "80%",
+        "70%"
+      ],
+      "a": 2,
+      "ee": "Under IMSCS, certified Berseem seed requires at least 80% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित बरसीम बीज के लिए न्यूनतम 80% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "According to Harrington's Thumb Rule, seed storage life doubles for every temperature drop of:",
+      "qh": "हैरिंगटन के नियम के अनुसार, तापमान में कितनी कमी करने पर बीज का भंडारण जीवन दोगुना हो जाता है?",
+      "oe": [
+        "2°C",
+        "5°C",
+        "10°C",
+        "15°C"
+      ],
+      "oh": [
+        "2°C",
+        "5°C",
+        "10°C",
+        "15°C"
+      ],
+      "a": 1,
+      "ee": "Every 5°C drop (0–50°C) or 1% moisture drop (5–14%) doubles seed longevity.",
+      "eh": "प्रत्येक 5°C तापमान कमी या 1% नमी कमी से बीज का भंडारण जीवन दोगुना हो जाता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Paddy (Rice)?",
+      "qh": "धान (चावल) के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "50 m",
+        "10 m",
+        "3 m",
+        "100 m"
+      ],
+      "oh": [
+        "50 m",
+        "10 m",
+        "3 m",
+        "100 m"
+      ],
+      "a": 2,
+      "ee": "IMSCS prescribes 3 m isolation for Foundation seed and 3 m for Certified seed of Paddy (Rice).",
+      "eh": "धान (चावल) में आधार बीज के लिए 3 m और प्रमाणित बीज के लिए 3 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Which crop is famous as the 'Camel Crop' due to its exceptional drought tolerance?",
+      "qh": "असाधारण सूखा सहनशीलता के कारण किस फसल को 'ऊँट फसल' (Camel Crop) कहा जाता है?",
+      "oe": [
+        "Pearl millet",
+        "Sorghum",
+        "Finger millet",
+        "Castor"
+      ],
+      "oh": [
+        "बाजरा",
+        "ज्वार",
+        "रागी",
+        "अरंडी"
+      ],
+      "a": 1,
+      "ee": "Sorghum (Sorghum bicolor) withstands prolonged drought via leaf rolling and waxy cuticle.",
+      "eh": "ज्वार (Sorghum) पत्तियों के मुड़ने व मोमी परत के कारण अत्यधिक सूखा सहन कर लेता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Sorghum (Hybrid)?",
+      "qh": "संकर ज्वार के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "75%",
+        "60%",
+        "65%",
+        "70%"
+      ],
+      "oh": [
+        "75%",
+        "60%",
+        "65%",
+        "70%"
+      ],
+      "a": 0,
+      "ee": "Under IMSCS, certified Sorghum (Hybrid) seed requires at least 75% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित संकर ज्वार बीज के लिए न्यूनतम 75% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which hormone synthesized by the cereal embryo stimulates alpha-amylase in the aleurone layer?",
+      "qh": "अनाज के भ्रूण द्वारा निर्मित कौन सा हार्मोन एल्यूरॉन परत में अल्फा-एमाइलेज को प्रेरित करता है?",
+      "oe": [
+        "Abscisic acid (ABA)",
+        "Gibberellic acid (GA3)",
+        "Auxin (IAA)",
+        "Cytokinin"
+      ],
+      "oh": [
+        "एब्सिसिक अम्ल (ABA)",
+        "जिबरेलिक अम्ल (GA3)",
+        "ऑक्सिन (IAA)",
+        "साइटोकाइनिन"
+      ],
+      "a": 1,
+      "ee": "GA3 diffuses from embryo to aleurone layer to induce de novo alpha-amylase synthesis.",
+      "eh": "GA3 भ्रूण से एल्यूरॉन परत तक पहुँचकर अल्फा-एमाइलेज के संश्लेषण को प्रेरित करता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Cotton (Hybrid)?",
+      "qh": "संकर कपास के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "75%",
+        "60%",
+        "65%",
+        "70%"
+      ],
+      "oh": [
+        "75%",
+        "60%",
+        "65%",
+        "70%"
+      ],
+      "a": 0,
+      "ee": "Under IMSCS, certified Cotton (Hybrid) seed requires at least 75% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित संकर कपास बीज के लिए न्यूनतम 75% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    }
+  ]
+}

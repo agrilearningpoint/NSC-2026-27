@@ -1,0 +1,513 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 48,
+  "date": "2027-02-07",
+  "phase": "Phase 3: Sectional Speed Drills (70+30 Split)",
+  "test_key": "mix4",
+  "title": "Daily Mixed Challenge #08 (25 Qs)",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1200,
+  "questions": [
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "The Great Bengal Famine of 1943 was triggered by which rice disease?",
+      "qh": "1943 का भीषण बंगाल अकाल धान के किस रोग के कारण पड़ा था?",
+      "oe": [
+        "Brown spot (Helminthosporium oryzae)",
+        "Rice blast",
+        "Bacterial leaf blight",
+        "Sheath blight"
+      ],
+      "oh": [
+        "भूरा धब्बा (हेल्मिंथोस्पोरियम ओराइजी)",
+        "धान का झोंका",
+        "जीवाणु पत्ती झुलसा",
+        "शीथ ब्लाइट"
+      ],
+      "a": 0,
+      "ee": "Brown spot caused by Bipolaris (Helminthosporium) oryzae devastated Bengal's 1942–43 rice crop.",
+      "eh": "हेल्मिंथोस्पोरियम ओराइजी द्वारा उत्पन्न भूरा धब्बा रोग 1943 के बंगाल अकाल का कारण बना।"
+    },
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which plant hormone is known as the 'Stress Hormone' because it triggers stomatal closure?",
+      "qh": "रंध्र बंद करने के कारण किस पादप हार्मोन को 'तनाव हार्मोन' (Stress Hormone) कहा जाता है?",
+      "oe": [
+        "Auxin",
+        "Gibberellin",
+        "Abscisic Acid (ABA)",
+        "Cytokinin"
+      ],
+      "oh": [
+        "ऑक्सिन",
+        "जिबरेलिन",
+        "एब्सिसिक अम्ल (ABA)",
+        "साइटोकाइनिन"
+      ],
+      "a": 2,
+      "ee": "ABA accumulates rapidly during drought to close stomata and induce seed dormancy.",
+      "eh": "सूखे की स्थिति में ABA तेजी से संचित होकर रंध्र बंद करता है और जल हानि रोकता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Cotton (Variety)?",
+      "qh": "कपास (किस्म) के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "50 m",
+        "3 m",
+        "10 m",
+        "100 m"
+      ],
+      "oh": [
+        "50 m",
+        "3 m",
+        "10 m",
+        "100 m"
+      ],
+      "a": 0,
+      "ee": "IMSCS prescribes 50 m isolation for Foundation seed and 30 m for Certified seed of Cotton (Variety).",
+      "eh": "कपास (किस्म) में आधार बीज के लिए 50 m और प्रमाणित बीज के लिए 30 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which seed vigour test exposes seeds to 40–45°C and ~100% RH for 48–72 hours?",
+      "qh": "कौन सा बीज ओज परीक्षण बीजों को 48–72 घंटे तक 40–45°C और ~100% आर्द्रता में रखता है?",
+      "oe": [
+        "Cold test",
+        "Accelerated ageing test",
+        "Brick gravel test",
+        "Electrical conductivity test"
+      ],
+      "oh": [
+        "कोल्ड टेस्ट",
+        "त्वरित जरावस्था परीक्षण",
+        "ब्रिक ग्रेवल टेस्ट",
+        "विद्युत चालकता परीक्षण"
+      ],
+      "a": 1,
+      "ee": "Accelerated Ageing (AA) test predicts relative storability and carryover potential of seed lots.",
+      "eh": "त्वरित जरावस्था (AA) परीक्षण बीज लॉट की सापेक्ष भंडारण क्षमता का पूर्वानुमान लगाता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "The International Seed Testing Association (ISTA) headquarters is located in:",
+      "qh": "अंतर्राष्ट्रीय बीज परीक्षण संघ (ISTA) का मुख्यालय कहाँ स्थित है?",
+      "oe": [
+        "Rome, Italy",
+        "Bassersdorf, Switzerland",
+        "Geneva, Switzerland",
+        "Paris, France"
+      ],
+      "oh": [
+        "रोम, इटली",
+        "बासेर्सडोर्फ, स्विट्जरलैंड",
+        "जिनेवा, स्विट्जरलैंड",
+        "पेरिस, फ्रांस"
+      ],
+      "a": 1,
+      "ee": "ISTA (founded 1924) has its secretariat at Bassersdorf (Zurich), Switzerland.",
+      "eh": "ISTA (स्थापना 1924) का मुख्यालय बासेर्सडोर्फ (ज्यूरिख), स्विट्जरलैंड में है।"
+    },
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "Kranz leaf anatomy and absence of photorespiration are hallmarks of:",
+      "qh": "क्रांज (Kranz) पत्ती संरचना और प्रकाश-श्वसन का अभाव किसकी विशेषता है?",
+      "oe": [
+        "C3 plants (Wheat, Rice)",
+        "C4 plants (Maize, Sugarcane)",
+        "CAM plants (Pineapple)",
+        "Bryophytes"
+      ],
+      "oh": [
+        "C3 पौधे (गेहूँ, धान)",
+        "C4 पौधे (मक्का, गन्ना)",
+        "CAM पौधे (अनानास)",
+        "ब्रायोफाइट्स"
+      ],
+      "a": 1,
+      "ee": "C4 crops (maize, sorghum, sugarcane, bajra) use PEP carboxylase and Kranz bundle-sheath cells.",
+      "eh": "C4 फसलों (मक्का, ज्वार, गन्ना) में क्रांज संरचना के कारण प्रकाश-श्वसन नहीं होता।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Berseem?",
+      "qh": "बरसीम के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "50 m",
+        "3 m",
+        "10 m",
+        "400 m"
+      ],
+      "oh": [
+        "50 m",
+        "3 m",
+        "10 m",
+        "400 m"
+      ],
+      "a": 3,
+      "ee": "IMSCS prescribes 400 m isolation for Foundation seed and 100 m for Certified seed of Berseem.",
+      "eh": "बरसीम में आधार बीज के लिए 400 m और प्रमाणित बीज के लिए 100 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which hormone synthesized by the cereal embryo stimulates alpha-amylase in the aleurone layer?",
+      "qh": "अनाज के भ्रूण द्वारा निर्मित कौन सा हार्मोन एल्यूरॉन परत में अल्फा-एमाइलेज को प्रेरित करता है?",
+      "oe": [
+        "Abscisic acid (ABA)",
+        "Gibberellic acid (GA3)",
+        "Auxin (IAA)",
+        "Cytokinin"
+      ],
+      "oh": [
+        "एब्सिसिक अम्ल (ABA)",
+        "जिबरेलिक अम्ल (GA3)",
+        "ऑक्सिन (IAA)",
+        "साइटोकाइनिन"
+      ],
+      "a": 1,
+      "ee": "GA3 diffuses from embryo to aleurone layer to induce de novo alpha-amylase synthesis.",
+      "eh": "GA3 भ्रूण से एल्यूरॉन परत तक पहुँचकर अल्फा-एमाइलेज के संश्लेषण को प्रेरित करता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "The Land Equivalent Ratio (LER) greater than 1.0 in intercropping indicates:",
+      "qh": "अंतरफसली खेती में 1.0 से अधिक भूमि समतुल्य अनुपात (LER) क्या दर्शाता है?",
+      "oe": [
+        "Yield disadvantage",
+        "Yield advantage over sole crop",
+        "Equal yield to monocrop",
+        "Complete crop failure"
+      ],
+      "oh": [
+        "उपज हानि",
+        "एकल फसल से अधिक उपज लाभ",
+        "एकल फसल के बराबर उपज",
+        "फसल विफलता"
+      ],
+      "a": 1,
+      "ee": "LER > 1.0 signifies higher biological efficiency and yield advantage of intercropping.",
+      "eh": "1.0 से अधिक LER अंतरफसली खेती में अधिक जैविक दक्षता व उपज लाभ को दर्शाता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Cauliflower?",
+      "qh": "फूलगोभी के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "65%",
+        "60%",
+        "70%",
+        "75%"
+      ],
+      "oh": [
+        "65%",
+        "60%",
+        "70%",
+        "75%"
+      ],
+      "a": 0,
+      "ee": "Under IMSCS, certified Cauliflower seed requires at least 65% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित फूलगोभी बीज के लिए न्यूनतम 65% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "If a farmer grows Rice (Kharif) and Wheat (Rabi) on the same 2 ha field, what is the Cropping Intensity?",
+      "qh": "यदि किसान 2 हेक्टेयर खेत में खरीफ में धान और रबी में गेहूँ उगाता है, तो फसल सघनता कितनी होगी?",
+      "oe": [
+        "100%",
+        "150%",
+        "200%",
+        "300%"
+      ],
+      "oh": [
+        "100%",
+        "150%",
+        "200%",
+        "300%"
+      ],
+      "a": 2,
+      "ee": "Cropping Intensity = (Gross Cropped Area / Net Sown Area) × 100 = (4 / 2) × 100 = 200%.",
+      "eh": "फसल सघनता = (सकल बोया क्षेत्र / शुद्ध बोया क्षेत्र) × 100 = (4/2) × 100 = 200%।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "The Seed Control Order declaring seed as an essential commodity was issued in:",
+      "qh": "बीज को आवश्यक वस्तु घोषित करने वाला बीज नियंत्रण आदेश किस वर्ष जारी किया गया?",
+      "oe": [
+        "1966",
+        "1974",
+        "1983",
+        "2001"
+      ],
+      "oh": [
+        "1966",
+        "1974",
+        "1983",
+        "2001"
+      ],
+      "a": 2,
+      "ee": "Seed Control Order 1983 was issued under the Essential Commodities Act 1955.",
+      "eh": "बीज नियंत्रण आदेश 1983, आवश्यक वस्तु अधिनियम 1955 के अंतर्गत जारी किया गया था।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the official tag color prescribed under Indian Seed Certification for Foundation Seed?",
+      "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत आधार बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?",
+      "oe": [
+        "Golden Yellow",
+        "White",
+        "Azure Blue",
+        "Opal Green"
+      ],
+      "oh": [
+        "सुनहरा पीला",
+        "सफेद",
+        "आसमानी नीला",
+        "ओपल हरा"
+      ],
+      "a": 1,
+      "ee": "Progeny of Breeder seed; certified by State Seed Certification Agency (SSCA).",
+      "eh": "आधार बीज का आधिकारिक टैग रंग सफेद होता है।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "Pungency in onion bulbs is due to the presence of which sulphur compound?",
+      "qh": "प्याज के कंदों में तीखापन किस गंधक यौगिक की उपस्थिति के कारण होता है?",
+      "oe": [
+        "Allyl propyl disulphide",
+        "Capsaicin",
+        "Lycopene",
+        "Solanin"
+      ],
+      "oh": [
+        "एलिल प्रोपाइल डाईसल्फाइड",
+        "कैप्सैसिन",
+        "लाइकोपीन",
+        "सोलेनिन"
+      ],
+      "a": 0,
+      "ee": "Allyl propyl disulphide causes pungency in onion; diallyl disulphide in garlic.",
+      "eh": "प्याज में तीखापन एलिल प्रोपाइल डाईसल्फाइड के कारण होता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which seed storage category includes mango, litchi, jackfruit, rubber, and tea?",
+      "qh": "आम, लीची, कटहल, रबर और चाय के बीज किस भंडारण वर्ग में आते हैं?",
+      "oe": [
+        "Orthodox seeds",
+        "Recalcitrant seeds",
+        "Intermediate seeds",
+        "Macrobiotic seeds"
+      ],
+      "oh": [
+        "ऑर्थोडॉक्स बीज",
+        "रिकैल्सिट्रेंट बीज",
+        "मध्यवर्ती बीज",
+        "दीर्घजीवी बीज"
+      ],
+      "a": 1,
+      "ee": "Recalcitrant seeds are desiccation-sensitive and lose viability if dried below 20–35% moisture.",
+      "eh": "रिकैल्सिट्रेंट बीज सूखने के प्रति संवेदनशील होते हैं और 20–35% से कम नमी पर नष्ट हो जाते हैं।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Cotton (Hybrid)?",
+      "qh": "संकर कपास के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "3 m",
+        "50 m",
+        "10 m",
+        "100 m"
+      ],
+      "oh": [
+        "3 m",
+        "50 m",
+        "10 m",
+        "100 m"
+      ],
+      "a": 1,
+      "ee": "IMSCS prescribes 50 m isolation for Foundation seed and 30 m for Certified seed of Cotton (Hybrid).",
+      "eh": "संकर कपास में आधार बीज के लिए 50 m और प्रमाणित बीज के लिए 30 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Zero tillage in India was popularized primarily in which cropping system?",
+      "qh": "भारत में शून्य जुताई (Zero Tillage) मुख्यतः किस फसल प्रणाली में लोकप्रिय हुई?",
+      "oe": [
+        "Rice–Wheat",
+        "Cotton–Wheat",
+        "Maize–Potato",
+        "Sugarcane–Ratoon"
+      ],
+      "oh": [
+        "धान–गेहूँ",
+        "कपास–गेहूँ",
+        "मक्का–आलू",
+        "गन्ना–पेड़ी"
+      ],
+      "a": 0,
+      "ee": "Zero-till wheat after rice saves time, fuel, and suppresses Phalaris minor in Indo-Gangetic Plains.",
+      "eh": "धान के बाद शून्य जुताई गेहूँ से समय, ईंधन बचता है और गेहूँसा खरपतवार कम होता है।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Kisan Credit Card (KCC) scheme was introduced in 1998 based on the committee of:",
+      "qh": "किसान क्रेडिट कार्ड (KCC) योजना 1998 में किस समिति की सिफारिश पर शुरू हुई?",
+      "oe": [
+        "R.V. Gupta Committee",
+        "Swaminathan Committee",
+        "Ashok Dalwai Committee",
+        "Shanta Kumar Committee"
+      ],
+      "oh": [
+        "आर.वी. गुप्ता समिति",
+        "स्वामीनाथन समिति",
+        "अशोक दलवई समिति",
+        "शांता कुमार समिति"
+      ],
+      "a": 0,
+      "ee": "KCC was introduced in August 1998 by NABARD on R.V. Gupta Committee recommendations.",
+      "eh": "आर.वी. गुप्ता समिति की सिफारिश पर अगस्त 1998 में KCC योजना प्रारंभ हुई।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 16, 33, 51, 70, 90, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 16, 33, 51, 70, 90, ?",
+      "oe": [
+        "108",
+        "113",
+        "111",
+        "116"
+      ],
+      "oh": [
+        "108",
+        "113",
+        "111",
+        "116"
+      ],
+      "a": 2,
+      "ee": "Consecutive differences increase by +1 each step; adding 21 gives 111.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 90 + 21 = 111।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Pointing to a man, Riya said, 'He is the only son of my grandfather's only son.' How is he related to Riya?",
+      "qh": "एक पुरुष की ओर इशारा करते हुए रिया ने कहा, 'वह मेरे दादा के इकलौते पुत्र का इकलौता पुत्र है।' वह रिया का क्या है?",
+      "oe": [
+        "Brother",
+        "Uncle",
+        "Father",
+        "Cousin"
+      ],
+      "oh": [
+        "भाई",
+        "चाचा",
+        "पिता",
+        "चचेरा भाई"
+      ],
+      "a": 0,
+      "ee": "Grandfather's only son is Riya's father; father's only son is Riya's brother.",
+      "eh": "दादा का इकलौता पुत्र रिया का पिता है, और पिता का इकलौता पुत्र रिया का भाई है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "A can harvest a plot in 12 days and B in 6 days. Together they will finish it in:",
+      "qh": "A एक खेत की कटाई 12 दिन में और B 6 दिन में करता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "oe": [
+        "4 days",
+        "5 days",
+        "3 days",
+        "6 days"
+      ],
+      "oh": [
+        "4 दिन",
+        "5 दिन",
+        "3 दिन",
+        "6 दिन"
+      ],
+      "a": 0,
+      "ee": "Combined rate = 1/12 + 1/6 = 3/12 = 1/4 per day → 4 days.",
+      "eh": "संयुक्त कार्य = 1/12 + 1/6 = 1/4 → 4 दिन।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Select the synonym of 'DORMANT':",
+      "qh": "'DORMANT' का पर्यायवाची शब्द चुनें:",
+      "oe": [
+        "Inactive",
+        "Vigorous",
+        "Rapid",
+        "Fertile"
+      ],
+      "oh": [
+        "Inactive (निष्क्रिय)",
+        "Vigorous",
+        "Rapid",
+        "Fertile"
+      ],
+      "a": 0,
+      "ee": "Dormant means temporarily inactive or resting.",
+      "eh": "Dormant का अर्थ निष्क्रिय या सुषुप्त होता है।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Identify the grammatically correct sentence:",
+      "qh": "व्याकरण की दृष्टि से शुद्ध वाक्य चुनें:",
+      "oe": [
+        "Neither of the seeds has germinated.",
+        "Neither of the seeds have germinated.",
+        "Neither of the seed are germinated.",
+        "Neither seeds were germinate."
+      ],
+      "oh": [
+        "Neither of the seeds has germinated.",
+        "Neither of the seeds have germinated.",
+        "Neither of the seed are germinated.",
+        "Neither seeds were germinate."
+      ],
+      "a": 0,
+      "ee": "'Neither of + plural noun' takes a singular verb ('has').",
+      "eh": "'Neither of' के साथ एकवचन क्रिया ('has') प्रयुक्त होती है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 13, 27, 42, 58, 75, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 13, 27, 42, 58, 75, ?",
+      "oe": [
+        "98",
+        "95",
+        "90",
+        "93"
+      ],
+      "oh": [
+        "98",
+        "95",
+        "90",
+        "93"
+      ],
+      "a": 3,
+      "ee": "Consecutive differences increase by +1 each step; adding 18 gives 93.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 75 + 18 = 93।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 17, 35, 54, 74, 95, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 17, 35, 54, 74, 95, ?",
+      "oe": [
+        "122",
+        "119",
+        "114",
+        "117"
+      ],
+      "oh": [
+        "122",
+        "119",
+        "114",
+        "117"
+      ],
+      "a": 3,
+      "ee": "Consecutive differences increase by +1 each step; adding 22 gives 117.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 95 + 22 = 117।"
+    }
+  ]
+}

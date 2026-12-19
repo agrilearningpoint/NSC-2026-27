@@ -1,0 +1,613 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 17,
+  "date": "2027-01-07",
+  "phase": "Phase 1: Core Part I + Part II Syllabus",
+  "test_key": "test3",
+  "title": "Day 17 Combined Revision Test (20 Part I + 10 Part II)",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1620,
+  "questions": [
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Soybean?",
+      "qh": "सोयाबीन के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "10 m",
+        "3 m",
+        "50 m",
+        "100 m"
+      ],
+      "oh": [
+        "10 m",
+        "3 m",
+        "50 m",
+        "100 m"
+      ],
+      "a": 1,
+      "ee": "IMSCS prescribes 3 m isolation for Foundation seed and 3 m for Certified seed of Soybean.",
+      "eh": "सोयाबीन में आधार बीज के लिए 3 m और प्रमाणित बीज के लिए 3 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "The scientific name of the parasitic weed 'Witchweed' attacking sorghum and maize is:",
+      "qh": "ज्वार और मक्का पर आक्रमण करने वाले परजीवी खरपतवार 'विचवीड' का वैज्ञानिक नाम क्या है?",
+      "oe": [
+        "Orobanche",
+        "Striga",
+        "Cuscuta",
+        "Loranthus"
+      ],
+      "oh": [
+        "ओरोबैंकी",
+        "स्ट्राइगा",
+        "कस्कुटा",
+        "लोरैंथस"
+      ],
+      "a": 1,
+      "ee": "Striga is a semi-root parasite of sorghum, maize, pearl millet, and sugarcane.",
+      "eh": "स्ट्राइगा ज्वार, मक्का, बाजरा और गन्ने का अर्ध-जड़ परजीवी खरपतवार है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Zero tillage in India was popularized primarily in which cropping system?",
+      "qh": "भारत में शून्य जुताई (Zero Tillage) मुख्यतः किस फसल प्रणाली में लोकप्रिय हुई?",
+      "oe": [
+        "Rice–Wheat",
+        "Cotton–Wheat",
+        "Maize–Potato",
+        "Sugarcane–Ratoon"
+      ],
+      "oh": [
+        "धान–गेहूँ",
+        "कपास–गेहूँ",
+        "मक्का–आलू",
+        "गन्ना–पेड़ी"
+      ],
+      "a": 0,
+      "ee": "Zero-till wheat after rice saves time, fuel, and suppresses Phalaris minor in Indo-Gangetic Plains.",
+      "eh": "धान के बाद शून्य जुताई गेहूँ से समय, ईंधन बचता है और गेहूँसा खरपतवार कम होता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "The Seed Control Order declaring seed as an essential commodity was issued in:",
+      "qh": "बीज को आवश्यक वस्तु घोषित करने वाला बीज नियंत्रण आदेश किस वर्ष जारी किया गया?",
+      "oe": [
+        "1966",
+        "1974",
+        "1983",
+        "2001"
+      ],
+      "oh": [
+        "1966",
+        "1974",
+        "1983",
+        "2001"
+      ],
+      "a": 2,
+      "ee": "Seed Control Order 1983 was issued under the Essential Commodities Act 1955.",
+      "eh": "बीज नियंत्रण आदेश 1983, आवश्यक वस्तु अधिनियम 1955 के अंतर्गत जारी किया गया था।"
+    },
+    {
+      "sec": "Part I · Entomology",
+      "qe": "Pulse beetle (Callosobruchus chinensis) is the most destructive storage pest of:",
+      "qh": "पल्स बीटल (Callosobruchus chinensis) किसका सर्वाधिक विनाशकारी भंडारण कीट है?",
+      "oe": [
+        "Stored pulses (gram, mung, arhar)",
+        "Stored wheat flour",
+        "Stored potato tubers",
+        "Cotton lint"
+      ],
+      "oh": [
+        "भंडारित दलहन (चना, मूँग, अरहर)",
+        "भंडारित गेहूँ का आटा",
+        "भंडारित आलू कंद",
+        "कपास रेशा"
+      ],
+      "a": 0,
+      "ee": "Bruchids lay white eggs glued to pulse seed coats and larvae bore inside cotyledons.",
+      "eh": "पल्स बीटल दलहनी बीजों की सतह पर सफेद अंडे देता है और लार्वा दाने को खोखला कर देता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Which anti-transpirant acts as a stomata-closing chemical in dryland agriculture?",
+      "qh": "शुष्क भूमि कृषि में कौन सा वाष्पोत्सर्जन-रोधी रंध्र बंद करने (stomata-closing) का कार्य करता है?",
+      "oe": [
+        "Kaolin",
+        "Phenyl Mercuric Acetate (PMA)",
+        "Mobileaf",
+        "Silicon emulsion"
+      ],
+      "oh": [
+        "काओलिन",
+        "फिनाइल मरक्यूरिक एसीटेट (PMA)",
+        "मोबीलीफ",
+        "सिलिकॉन इमल्शन"
+      ],
+      "a": 1,
+      "ee": "PMA and ABA close stomata; Kaolin is a reflectant; Mobileaf is a film-forming antitranspirant.",
+      "eh": "PMA और ABA रंध्र बंद करते हैं, जबकि काओलिन परावर्तक वाष्पोत्सर्जन-रोधी है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Okra (Bhindi)?",
+      "qh": "भिंडी के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "10 m",
+        "3 m",
+        "400 m",
+        "50 m"
+      ],
+      "oh": [
+        "10 m",
+        "3 m",
+        "400 m",
+        "50 m"
+      ],
+      "a": 2,
+      "ee": "IMSCS prescribes 400 m isolation for Foundation seed and 200 m for Certified seed of Okra (Bhindi).",
+      "eh": "भिंडी में आधार बीज के लिए 400 m और प्रमाणित बीज के लिए 200 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Entomology",
+      "qe": "Which fumigant tablet (releasing phosphine gas) is standard for commercial seed godown fumigation?",
+      "qh": "व्यावसायिक बीज गोदामों में धूम्रीकरण हेतु फॉस्फीन गैस छोड़ने वाली कौन सी गोली प्रयुक्त होती है?",
+      "oe": [
+        "Aluminium phosphide",
+        "Malathion dust",
+        "Chlorpyrifos",
+        "Imidacloprid"
+      ],
+      "oh": [
+        "एल्युमिनियम फॉस्फाइड",
+        "मैलाथियान चूर्ण",
+        "क्लोरपायरीफॉस",
+        "इमिडाक्लोप्रिड"
+      ],
+      "a": 0,
+      "ee": "Aluminium phosphide (3 g tablet per tonne) releases PH3 gas without impairing seed germination.",
+      "eh": "एल्युमिनियम फॉस्फाइड (3 ग्राम/टन) अंकुरण को नुकसान पहुँचाए बिना भंडारण कीट नष्ट करता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Grow-Out Test (GOT) is conducted by seed testing agencies primarily to verify:",
+      "qh": "बीज परीक्षण एजेंसियों द्वारा ग्रो-आउट टेस्ट (GOT) मुख्यतः किसकी जाँच के लिए किया जाता है?",
+      "oe": [
+        "Physical purity",
+        "Genetic purity",
+        "Moisture content",
+        "Seed vigour"
+      ],
+      "oh": [
+        "भौतिक शुद्धता",
+        "आनुवंशिक शुद्धता",
+        "नमी की मात्रा",
+        "बीज ओज"
+      ],
+      "a": 1,
+      "ee": "GOT confirms genetic purity of hybrid seeds (especially cotton, castor, musk melon, brinjal).",
+      "eh": "GOT संकर बीजों (कपास, अरंडी, बैंगन आदि) की आनुवंशिक शुद्धता की पुष्टि करता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which seed class is known as the 'Mother Seed' because it initiates certified seed multiplication?",
+      "qh": "किस बीज वर्ग को 'मदर सीड' (मातृ बीज) कहा जाता है?",
+      "oe": [
+        "Nucleus seed",
+        "Foundation seed",
+        "Certified seed",
+        "Truthfully labeled seed"
+      ],
+      "oh": [
+        "केंद्रक बीज",
+        "आधार बीज",
+        "प्रमाणित बीज",
+        "सत्य लेबल बीज"
+      ],
+      "a": 1,
+      "ee": "Foundation seed (white tag) is called Mother Seed as it is the direct source for Certified seed.",
+      "eh": "आधार बीज (सफेद टैग) को मातृ बीज कहा जाता है क्योंकि इसी से प्रमाणित बीज बनता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Sorghum (Hybrid)?",
+      "qh": "संकर ज्वार के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "75%",
+        "60%",
+        "65%",
+        "70%"
+      ],
+      "oh": [
+        "75%",
+        "60%",
+        "65%",
+        "70%"
+      ],
+      "a": 0,
+      "ee": "Under IMSCS, certified Sorghum (Hybrid) seed requires at least 75% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित संकर ज्वार बीज के लिए न्यूनतम 75% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Entomology",
+      "qe": "Which insect order includes the largest number of agricultural crop pests (beetles & weevils)?",
+      "qh": "किस कीट गण (Order) में सर्वाधिक संख्या में कृषि कीट (भृंग व घुन) शामिल हैं?",
+      "oe": [
+        "Coleoptera",
+        "Hemiptera",
+        "Diptera",
+        "Orthoptera"
+      ],
+      "oh": [
+        "कोलियोप्टेरा",
+        "हेमिप्टेरा",
+        "डिप्टेरा",
+        "ऑर्थोप्टेरा"
+      ],
+      "a": 0,
+      "ee": "Coleoptera is the largest insect order (~40% of all insects), characterized by hard elytra.",
+      "eh": "कोलियोप्टेरा सबसे बड़ा कीट गण है जिसमें कठोर अग्रपंख (एलाइट्रा) होते हैं।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Bacterial Leaf Blight (BLB) of rice showing 'kresek' symptom is caused by:",
+      "qh": "धान का जीवाणु पत्ती झुलसा (BLB) जिसमें 'क्रेसेक' लक्षण दिखता है, किसके कारण होता है?",
+      "oe": [
+        "Xanthomonas oryzae pv. oryzae",
+        "Magnaporthe oryzae",
+        "Pseudomonas syringae",
+        "Erwinia carotovora"
+      ],
+      "oh": [
+        "जैंथोमोनास ओराइजी",
+        "मैग्नापोर्थे ओराइजी",
+        "स्यूडोमोनास सिरिंजी",
+        "इरविनिया कैरोटोवोरा"
+      ],
+      "a": 0,
+      "ee": "Xanthomonas oryzae pv. oryzae causes bacterial ooze and seedling wilting (kresek).",
+      "eh": "जैंथोमोनास ओराइजी जीवाणु धान में क्रेसेक और पत्ती झुलसा लक्षण पैदा करता है।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "Which fruit crop is classified as a non-climacteric fruit?",
+      "qh": "निम्न में से कौन सा फल नॉन-क्लाइमेक्टेरिक (Non-climacteric) श्रेणी में आता है?",
+      "oe": [
+        "Grape",
+        "Mango",
+        "Banana",
+        "Papaya"
+      ],
+      "oh": [
+        "अंगूर",
+        "आम",
+        "केला",
+        "पपीता"
+      ],
+      "a": 0,
+      "ee": "Grape, citrus, pomegranate, and litchi are non-climacteric and do not ripen after harvest.",
+      "eh": "अंगूर, नींबूवर्गीय और अनार नॉन-क्लाइमेक्टेरिक फल हैं जो टूटने के बाद नहीं पकते।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Retting is an essential microbial post-harvest process associated with:",
+      "qh": "रेटिंग (सड़ाना) एक आवश्यक सूक्ष्मजीवी फसल-उपरांत प्रक्रिया है जो किससे संबंधित है?",
+      "oe": [
+        "Cotton",
+        "Jute",
+        "Sugarcane",
+        "Tobacco"
+      ],
+      "oh": [
+        "कपास",
+        "जूट",
+        "गन्ना",
+        "तंबाकू"
+      ],
+      "a": 1,
+      "ee": "Retting uses anaerobic bacteria to separate bast fibre cleanly from jute woody stems.",
+      "eh": "रेटिंग में सूक्ष्मजीवों द्वारा जूट के तने से रेशे को अलग किया जाता है।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Krishi Vigyan Kendra (KVK) — the first one in India — was established in 1974 at:",
+      "qh": "भारत का प्रथम कृषि विज्ञान केंद्र (KVK) वर्ष 1974 में कहाँ स्थापित किया गया था?",
+      "oe": [
+        "Puducherry",
+        "Pantnagar",
+        "Ludhiana",
+        "Karnal"
+      ],
+      "oh": [
+        "पुडुचेरी",
+        "पंतनगर",
+        "लुधियाना",
+        "करनाल"
+      ],
+      "a": 0,
+      "ee": "First KVK was set up in 1974 at Puducherry under TNAU based on Mohan Singh Mehta Committee.",
+      "eh": "मोहन सिंह मेहता समिति की सिफारिश पर प्रथम KVK 1974 में पुडुचेरी में स्थापित हुआ।"
+    },
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "Synthesis of glucose from non-carbohydrate precursors (fats/amino acids) is known as:",
+      "qh": "गैर-कार्बोहाइड्रेट स्रोतों (वसा/अमीनो अम्ल) से ग्लूकोज के संश्लेषण को क्या कहते हैं?",
+      "oe": [
+        "Glycolysis",
+        "Gluconeogenesis",
+        "Photorespiration",
+        "Fermentation"
+      ],
+      "oh": [
+        "ग्लाइकोलाइसिस",
+        "ग्लूकोनियोजेनेसिस",
+        "प्रकाश-श्वसन",
+        "किण्वन"
+      ],
+      "a": 1,
+      "ee": "Gluconeogenesis converts fatty acids (via glyoxylate cycle) into sucrose in germinating oilseeds.",
+      "eh": "ग्लूकोनियोजेनेसिस अंकुरित तिलहनी बीजों में वसा को शर्करा में बदलता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Which crop is famous as the 'Camel Crop' due to its exceptional drought tolerance?",
+      "qh": "असाधारण सूखा सहनशीलता के कारण किस फसल को 'ऊँट फसल' (Camel Crop) कहा जाता है?",
+      "oe": [
+        "Pearl millet",
+        "Sorghum",
+        "Finger millet",
+        "Castor"
+      ],
+      "oh": [
+        "बाजरा",
+        "ज्वार",
+        "रागी",
+        "अरंडी"
+      ],
+      "a": 1,
+      "ee": "Sorghum (Sorghum bicolor) withstands prolonged drought via leaf rolling and waxy cuticle.",
+      "eh": "ज्वार (Sorghum) पत्तियों के मुड़ने व मोमी परत के कारण अत्यधिक सूखा सहन कर लेता है।"
+    },
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "Kranz leaf anatomy and absence of photorespiration are hallmarks of:",
+      "qh": "क्रांज (Kranz) पत्ती संरचना और प्रकाश-श्वसन का अभाव किसकी विशेषता है?",
+      "oe": [
+        "C3 plants (Wheat, Rice)",
+        "C4 plants (Maize, Sugarcane)",
+        "CAM plants (Pineapple)",
+        "Bryophytes"
+      ],
+      "oh": [
+        "C3 पौधे (गेहूँ, धान)",
+        "C4 पौधे (मक्का, गन्ना)",
+        "CAM पौधे (अनानास)",
+        "ब्रायोफाइट्स"
+      ],
+      "a": 1,
+      "ee": "C4 crops (maize, sorghum, sugarcane, bajra) use PEP carboxylase and Kranz bundle-sheath cells.",
+      "eh": "C4 फसलों (मक्का, ज्वार, गन्ना) में क्रांज संरचना के कारण प्रकाश-श्वसन नहीं होता।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Tomato?",
+      "qh": "टमाटर के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "65%",
+        "60%",
+        "70%",
+        "75%"
+      ],
+      "oh": [
+        "65%",
+        "60%",
+        "70%",
+        "75%"
+      ],
+      "a": 2,
+      "ee": "Under IMSCS, certified Tomato seed requires at least 70% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित टमाटर बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 17, 35, 54, 74, 95, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 17, 35, 54, 74, 95, ?",
+      "oe": [
+        "122",
+        "119",
+        "114",
+        "117"
+      ],
+      "oh": [
+        "122",
+        "119",
+        "114",
+        "117"
+      ],
+      "a": 3,
+      "ee": "Consecutive differences increase by +1 each step; adding 22 gives 117.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 95 + 22 = 117।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "Simple interest on ₹5,000 at 8% per annum for 3 years is:",
+      "qh": "₹5,000 पर 8% वार्षिक दर से 3 वर्षों का साधारण ब्याज कितना होगा?",
+      "oe": [
+        "₹1,000",
+        "₹1,200",
+        "₹1,400",
+        "₹1,500"
+      ],
+      "oh": [
+        "₹1,000",
+        "₹1,200",
+        "₹1,400",
+        "₹1,500"
+      ],
+      "a": 1,
+      "ee": "SI = (5000 × 8 × 3) / 100 = ₹1,200.",
+      "eh": "साधारण ब्याज = (5000 × 8 × 3) / 100 = ₹1,200।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 3, 7, 12, 18, 25, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 3, 7, 12, 18, 25, ?",
+      "oe": [
+        "35",
+        "33",
+        "30",
+        "38"
+      ],
+      "oh": [
+        "35",
+        "33",
+        "30",
+        "38"
+      ],
+      "a": 1,
+      "ee": "Consecutive differences increase by +1 each step; adding 8 gives 33.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 25 + 8 = 33।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Identify the grammatically correct sentence:",
+      "qh": "व्याकरण की दृष्टि से शुद्ध वाक्य चुनें:",
+      "oe": [
+        "Neither of the seeds has germinated.",
+        "Neither of the seeds have germinated.",
+        "Neither of the seed are germinated.",
+        "Neither seeds were germinate."
+      ],
+      "oh": [
+        "Neither of the seeds has germinated.",
+        "Neither of the seeds have germinated.",
+        "Neither of the seed are germinated.",
+        "Neither seeds were germinate."
+      ],
+      "a": 0,
+      "ee": "'Neither of + plural noun' takes a singular verb ('has').",
+      "eh": "'Neither of' के साथ एकवचन क्रिया ('has') प्रयुक्त होती है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 14, 29, 45, 62, 80, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 14, 29, 45, 62, 80, ?",
+      "oe": [
+        "99",
+        "101",
+        "96",
+        "104"
+      ],
+      "oh": [
+        "99",
+        "101",
+        "96",
+        "104"
+      ],
+      "a": 0,
+      "ee": "Consecutive differences increase by +1 each step; adding 19 gives 99.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 80 + 19 = 99।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "A seed bag bought for ₹800 is sold for ₹960. What is the profit percentage?",
+      "qh": "₹800 में खरीदा गया बीज का बैग ₹960 में बेचा गया। लाभ प्रतिशत क्या है?",
+      "oe": [
+        "15%",
+        "20%",
+        "25%",
+        "18%"
+      ],
+      "oh": [
+        "15%",
+        "20%",
+        "25%",
+        "18%"
+      ],
+      "a": 1,
+      "ee": "Profit = 160; Profit % = (160 / 800) × 100 = 20%.",
+      "eh": "लाभ = 160; लाभ % = (160/800)×100 = 20%।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 15, 31, 48, 66, 85, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 15, 31, 48, 66, 85, ?",
+      "oe": [
+        "107",
+        "105",
+        "102",
+        "110"
+      ],
+      "oh": [
+        "107",
+        "105",
+        "102",
+        "110"
+      ],
+      "a": 1,
+      "ee": "Consecutive differences increase by +1 each step; adding 20 gives 105.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 85 + 20 = 105।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 9, 19, 30, 42, 55, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 9, 19, 30, 42, 55, ?",
+      "oe": [
+        "74",
+        "71",
+        "66",
+        "69"
+      ],
+      "oh": [
+        "74",
+        "71",
+        "66",
+        "69"
+      ],
+      "a": 3,
+      "ee": "Consecutive differences increase by +1 each step; adding 14 gives 69.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 55 + 14 = 69।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 15% of 1000 kg of certified seed?",
+      "qh": "1000 किग्रा प्रमाणित बीज का 15% कितना होगा?",
+      "oe": [
+        "165 kg",
+        "150 kg",
+        "140 kg",
+        "175 kg"
+      ],
+      "oh": [
+        "165 किग्रा",
+        "150 किग्रा",
+        "140 किग्रा",
+        "175 किग्रा"
+      ],
+      "a": 1,
+      "ee": "(15/100) × 1000 = 150 kg.",
+      "eh": "(15/100) × 1000 = 150 किग्रा।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 10% of 700 kg of certified seed?",
+      "qh": "700 किग्रा प्रमाणित बीज का 10% कितना होगा?",
+      "oe": [
+        "95 kg",
+        "85 kg",
+        "60 kg",
+        "70 kg"
+      ],
+      "oh": [
+        "95 किग्रा",
+        "85 किग्रा",
+        "60 किग्रा",
+        "70 किग्रा"
+      ],
+      "a": 3,
+      "ee": "(10/100) × 700 = 70 kg.",
+      "eh": "(10/100) × 700 = 70 किग्रा।"
+    }
+  ]
+}

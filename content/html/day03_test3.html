@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Day 03 Combined Revision Test (20 Part I + 10 Part II) · NSC 2026-27 CBT</title>
+<style>
+  :root {
+    --blue: #1D4ED8; --blue-dark: #1E3A8A; --blue-soft: #EFF6FF;
+    --orange: #EA580C; --orange-soft: #FFF7ED;
+    --teal: #0D9488; --teal-soft: #F0FDFA;
+    --purple: #6D28D9; --red: #DC2626; --green: #16A34A;
+    --bg: #F8FAFC; --card: #FFFFFF; --text: #0F172A; --muted: #475569; --border: #CBD5E1;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans Devanagari', sans-serif; background: var(--bg); color: var(--text); }
+  header {
+    background: linear-gradient(135deg, #0F172A 0%, #1E3A8A 65%, #1D4ED8 100%);
+    color: #fff; padding: 12px 16px; border-bottom: 4px solid #F97316;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    position: sticky; top: 0; z-index: 50;
+  }
+  .brand { font-size: 12px; font-weight: 800; letter-spacing: .06em; color: #FDBA74; text-transform: uppercase; }
+  .title { font-size: 16px; font-weight: 800; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .pill { background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.28); padding: 5px 10px; border-radius: 999px; font-size: 13px; font-weight: 700; }
+  .btn { border: none; border-radius: 8px; padding: 8px 13px; font-size: 13px; font-weight: 700; cursor: pointer; transition: .15s; }
+  .btn-lang { background: #F97316; color: #fff; }
+  .btn-submit { background: #10B981; color: #fff; }
+  .btn-nav { background: var(--blue); color: #fff; }
+  .btn-outline { background: #fff; color: var(--blue-dark); border: 1.5px solid var(--blue); }
+  .btn-review { background: var(--purple); color: #fff; }
+  .layout { max-width: 1120px; margin: 16px auto; padding: 0 12px; display: grid; grid-template-columns: 1fr 290px; gap: 16px; }
+  @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; box-shadow: 0 2px 10px rgba(15,23,42,.05); }
+  .q-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1.5px solid #E2E8F0; }
+  .sec-badge { background: var(--blue-soft); color: var(--blue-dark); font-size: 12px; font-weight: 800; padding: 4px 10px; border-radius: 999px; }
+  .mark-badge { background: var(--orange-soft); color: var(--orange); font-size: 12px; font-weight: 800; padding: 4px 10px; border-radius: 999px; }
+  .q-text { font-size: 17px; font-weight: 700; line-height: 1.5; margin-bottom: 14px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px; width: 100%; text-align: left;
+    padding: 11px 13px; margin-bottom: 9px; border: 1.5px solid var(--border); border-radius: 10px;
+    background: #fff; font-size: 15px; line-height: 1.4; cursor: pointer; color: var(--text);
+  }
+  .opt:hover { border-color: var(--blue); background: var(--blue-soft); }
+  .opt.selected { border-color: var(--blue); background: #DBEAFE; font-weight: 700; }
+  .opt.correct { border-color: var(--green); background: #DCFCE7; font-weight: 700; }
+  .opt.wrong { border-color: var(--red); background: #FEE2E2; font-weight: 700; }
+  .opt-key { min-width: 26px; height: 26px; border-radius: 50%; background: #E2E8F0; color: var(--text); display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 13px; flex-shrink: 0; }
+  .opt.selected .opt-key { background: var(--blue); color: #fff; }
+  .exp-box { display: none; margin-top: 12px; padding: 12px 14px; border-radius: 10px; background: var(--teal-soft); border-left: 4px solid var(--teal); font-size: 14.5px; line-height: 1.45; }
+  .nav-bar { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-top: 16px; padding-top: 12px; border-top: 1px solid #E2E8F0; }
+  .palette { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-top: 10px; max-height: 360px; overflow-y: auto; }
+  .p-btn { padding: 7px 0; border-radius: 7px; border: 1px solid var(--border); background: #fff; font-weight: 700; font-size: 12.5px; cursor: pointer; }
+  .p-btn.cur { outline: 2.5px solid var(--orange); }
+  .p-btn.ans { background: var(--teal); color: #fff; border-color: var(--teal); }
+  .p-btn.rev { background: var(--purple); color: #fff; border-color: var(--purple); }
+  .p-btn.ok { background: var(--green); color: #fff; border-color: var(--green); }
+  .p-btn.bad { background: var(--red); color: #fff; border-color: var(--red); }
+  .summary { display: none; margin-bottom: 14px; background: linear-gradient(135deg, #EFF6FF, #F0FDFA); border: 2px solid var(--blue); border-radius: 12px; padding: 16px; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin-top: 10px; }
+  .stat { background: #fff; border: 1px solid var(--border); border-radius: 9px; padding: 10px; text-align: center; }
+  .stat-val { font-size: 20px; font-weight: 800; color: var(--blue-dark); }
+  .stat-lbl { font-size: 12px; color: var(--muted); font-weight: 700; }
+  footer { text-align: center; padding: 16px; font-size: 12.5px; color: var(--muted); font-weight: 600; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <div class="brand">AGRI QUIZ WORLD · NSC 2026–27 TRAINEE AGRICULTURE CBT · DAY 3</div>
+    <div class="title">Day 03 Combined Revision Test (20 Part I + 10 Part II)</div>
+  </div>
+  <div class="controls">
+    <span class="pill" id="timer">⏱ 27:00</span>
+    <span class="pill">+1 / −0.25</span>
+    <button class="btn btn-lang" id="langBtn" onclick="toggleLang()">हिन्दी / EN</button>
+    <button class="btn btn-submit" id="submitBtn" onclick="submitTest()">Submit CBT</button>
+  </div>
+</header>
+
+<div class="layout">
+  <div>
+    <div class="summary" id="summaryBox"></div>
+    <div class="card">
+      <div class="q-meta">
+        <span class="sec-badge" id="qCounter">Question 1 / 30</span>
+        <span class="mark-badge" id="qSection">Phase 1: Core Part I + Part II Syllabus</span>
+      </div>
+      <div class="q-text" id="qText"></div>
+      <div id="optsWrap"></div>
+      <div class="exp-box" id="expBox"></div>
+      <div class="nav-bar">
+        <button class="btn btn-outline" onclick="go(cur - 1)">← Previous</button>
+        <button class="btn btn-outline" onclick="clearAns()">Clear</button>
+        <button class="btn btn-review" onclick="toggleReview()">Mark Review</button>
+        <button class="btn btn-nav" onclick="go(cur + 1)">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div style="font-weight:800;font-size:14px;color:var(--blue-dark);">Question Palette (30 Qs)</div>
+    <div style="font-size:12px;color:var(--muted);margin-top:4px;">Teal: Answered · Purple: Review</div>
+    <div class="palette" id="palette"></div>
+    <button class="btn btn-outline" style="width:100%;margin-top:12px;" onclick="restartTest()">Reset / Retest</button>
+  </div>
+</div>
+
+<footer>NSC 2026–27 Automated CBT Batch · Official +1 / −0.25 Pattern · AGRI QUIZ WORLD · By Satyam Sir &amp; Team</footer>
+
+<script>
+const QS = [{"sec": "Part I · Seed Science", "qe": "Which seed class is known as the 'Mother Seed' because it initiates certified seed multiplication?", "qh": "किस बीज वर्ग को 'मदर सीड' (मातृ बीज) कहा जाता है?", "oe": ["Nucleus seed", "Foundation seed", "Certified seed", "Truthfully labeled seed"], "oh": ["केंद्रक बीज", "आधार बीज", "प्रमाणित बीज", "सत्य लेबल बीज"], "a": 1, "ee": "Foundation seed (white tag) is called Mother Seed as it is the direct source for Certified seed.", "eh": "आधार बीज (सफेद टैग) को मातृ बीज कहा जाता है क्योंकि इसी से प्रमाणित बीज बनता है।"}, {"sec": "Part I · Genetics & Breeding", "qe": "H-4, the world's first commercial cotton hybrid, was developed in India by:", "qh": "विश्व की प्रथम व्यावसायिक संकर कपास किस्म H-4 भारत में किसके द्वारा विकसित की गई?", "oe": ["Dr. C.T. Patel", "Dr. M.S. Swaminathan", "Dr. B.P. Pal", "Dr. Pushkarnath"], "oh": ["डॉ. सी.टी. पटेल", "डॉ. एम.एस. स्वामीनाथन", "डॉ. बी.पी. पाल", "डॉ. पुष्करनाथ"], "a": 0, "ee": "Dr. C.T. Patel developed Hybrid-4 (Gujarat-67 × American Nectariless) in 1970 at Surat.", "eh": "डॉ. सी.टी. पटेल ने 1970 में सूरत में विश्व की प्रथम संकर कपास H-4 विकसित की।"}, {"sec": "Part I · Seed Science", "qe": "What is the IMSCS minimum germination percentage required for certified seed of Cabbage?", "qh": "पत्तागोभी के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?", "oe": ["60%", "70%", "65%", "75%"], "oh": ["60%", "70%", "65%", "75%"], "a": 1, "ee": "Under IMSCS, certified Cabbage seed requires at least 70% germination and 98% physical purity.", "eh": "IMSCS के अनुसार प्रमाणित पत्तागोभी बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"}, {"sec": "Part I · Soil Science", "qe": "The average particle density of normal mineral agricultural soil is:", "qh": "सामान्य खनिज कृषि मृदा का औसत कण घनत्व (Particle Density) कितना होता है?", "oe": ["1.33 g/cm³", "2.65 g/cm³", "3.45 g/cm³", "1.95 g/cm³"], "oh": ["1.33 g/cm³", "2.65 g/cm³", "3.45 g/cm³", "1.95 g/cm³"], "a": 1, "ee": "Particle density averages 2.65 g/cm³ (quartz density), while bulk density averages 1.33 g/cm³.", "eh": "मृदा का औसत कण घनत्व 2.65 g/cm³ तथा स्थूल घनत्व 1.33 g/cm³ होता है।"}, {"sec": "Part I · Seed Science", "qe": "What is the minimum isolation distance for Foundation Seed production of Cotton (Hybrid)?", "qh": "संकर कपास के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?", "oe": ["3 m", "50 m", "10 m", "100 m"], "oh": ["3 m", "50 m", "10 m", "100 m"], "a": 1, "ee": "IMSCS prescribes 50 m isolation for Foundation seed and 30 m for Certified seed of Cotton (Hybrid).", "eh": "संकर कपास में आधार बीज के लिए 50 m और प्रमाणित बीज के लिए 30 m पृथक्करण दूरी निर्धारित है।"}, {"sec": "Part I · Agronomy", "qe": "If a farmer grows Rice (Kharif) and Wheat (Rabi) on the same 2 ha field, what is the Cropping Intensity?", "qh": "यदि किसान 2 हेक्टेयर खेत में खरीफ में धान और रबी में गेहूँ उगाता है, तो फसल सघनता कितनी होगी?", "oe": ["100%", "150%", "200%", "300%"], "oh": ["100%", "150%", "200%", "300%"], "a": 2, "ee": "Cropping Intensity = (Gross Cropped Area / Net Sown Area) × 100 = (4 / 2) × 100 = 200%.", "eh": "फसल सघनता = (सकल बोया क्षेत्र / शुद्ध बोया क्षेत्र) × 100 = (4/2) × 100 = 200%।"}, {"sec": "Part I · Seed Science", "qe": "Which seed storage category includes mango, litchi, jackfruit, rubber, and tea?", "qh": "आम, लीची, कटहल, रबर और चाय के बीज किस भंडारण वर्ग में आते हैं?", "oe": ["Orthodox seeds", "Recalcitrant seeds", "Intermediate seeds", "Macrobiotic seeds"], "oh": ["ऑर्थोडॉक्स बीज", "रिकैल्सिट्रेंट बीज", "मध्यवर्ती बीज", "दीर्घजीवी बीज"], "a": 1, "ee": "Recalcitrant seeds are desiccation-sensitive and lose viability if dried below 20–35% moisture.", "eh": "रिकैल्सिट्रेंट बीज सूखने के प्रति संवेदनशील होते हैं और 20–35% से कम नमी पर नष्ट हो जाते हैं।"}, {"sec": "Part I · Seed Science", "qe": "What is the minimum isolation distance for Foundation Seed production of Berseem?", "qh": "बरसीम के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?", "oe": ["50 m", "3 m", "10 m", "400 m"], "oh": ["50 m", "3 m", "10 m", "400 m"], "a": 3, "ee": "IMSCS prescribes 400 m isolation for Foundation seed and 100 m for Certified seed of Berseem.", "eh": "बरसीम में आधार बीज के लिए 400 m और प्रमाणित बीज के लिए 100 m पृथक्करण दूरी निर्धारित है।"}, {"sec": "Part I · Soil Science", "qe": "A saline soil is characterized by ECe > 4 dS/m, ESP < 15%, and pH:", "qh": "लवणीय मृदा की विशेषता ECe > 4 dS/m, ESP < 15% और pH कितना होता है?", "oe": ["Less than 8.5", "More than 8.5", "Exactly 10.0", "Below 4.5"], "oh": ["8.5 से कम", "8.5 से अधिक", "ठीक 10.0", "4.5 से कम"], "a": 0, "ee": "Saline soils (White alkali) have ECe > 4 dS/m, ESP < 15%, and pH < 8.5.", "eh": "लवणीय मृदा में ECe > 4 dS/m, ESP < 15% तथा pH 8.5 से कम होता है।"}, {"sec": "Part I · Agronomy", "qe": "The dwarfing gene responsible for the Green Revolution in Mexican wheat varieties is:", "qh": "मैक्सिकन गेहूँ किस्मों में हरित क्रांति के लिए उत्तरदायी बौनापन जीन कौन सा है?", "oe": ["Dee-geo-woo-gen", "Norin-10", "Opaque-2", "Tift-23A"], "oh": ["डी-जियो-वू-जेन", "नोरिन-10", "ओपेक-2", "टिफ्ट-23ए"], "a": 1, "ee": "Norin-10 (Rht1/Rht2) was utilized by Dr. Norman Borlaug to breed semi-dwarf wheat.", "eh": "डॉ. नॉर्मन बोरलॉग ने अर्ध-बौने गेहूँ के विकास हेतु नोरिन-10 जीन का उपयोग किया।"}, {"sec": "Part I · Agronomy", "qe": "The Land Equivalent Ratio (LER) greater than 1.0 in intercropping indicates:", "qh": "अंतरफसली खेती में 1.0 से अधिक भूमि समतुल्य अनुपात (LER) क्या दर्शाता है?", "oe": ["Yield disadvantage", "Yield advantage over sole crop", "Equal yield to monocrop", "Complete crop failure"], "oh": ["उपज हानि", "एकल फसल से अधिक उपज लाभ", "एकल फसल के बराबर उपज", "फसल विफलता"], "a": 1, "ee": "LER > 1.0 signifies higher biological efficiency and yield advantage of intercropping.", "eh": "1.0 से अधिक LER अंतरफसली खेती में अधिक जैविक दक्षता व उपज लाभ को दर्शाता है।"}, {"sec": "Part I · Seed Science", "qe": "What is the official tag color prescribed under Indian Seed Certification for Certified Seed?", "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत प्रमाणित बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?", "oe": ["Opal Green", "Golden Yellow", "White", "Azure Blue"], "oh": ["ओपल हरा", "सुनहरा पीला", "सफेद", "आसमानी नीला"], "a": 3, "ee": "Commercial seed distributed to farmers; progeny of Foundation seed.", "eh": "प्रमाणित बीज का आधिकारिक टैग रंग आसमानी नीला होता है।"}, {"sec": "Part I · Seed Science", "qe": "What is the IMSCS minimum germination percentage required for certified seed of Chilli?", "qh": "मिर्च के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?", "oe": ["65%", "60%", "70%", "75%"], "oh": ["65%", "60%", "70%", "75%"], "a": 1, "ee": "Under IMSCS, certified Chilli seed requires at least 60% germination and 98% physical purity.", "eh": "IMSCS के अनुसार प्रमाणित मिर्च बीज के लिए न्यूनतम 60% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"}, {"sec": "Part I · Seed Science", "qe": "Which seed vigour test exposes seeds to 40–45°C and ~100% RH for 48–72 hours?", "qh": "कौन सा बीज ओज परीक्षण बीजों को 48–72 घंटे तक 40–45°C और ~100% आर्द्रता में रखता है?", "oe": ["Cold test", "Accelerated ageing test", "Brick gravel test", "Electrical conductivity test"], "oh": ["कोल्ड टेस्ट", "त्वरित जरावस्था परीक्षण", "ब्रिक ग्रेवल टेस्ट", "विद्युत चालकता परीक्षण"], "a": 1, "ee": "Accelerated Ageing (AA) test predicts relative storability and carryover potential of seed lots.", "eh": "त्वरित जरावस्था (AA) परीक्षण बीज लॉट की सापेक्ष भंडारण क्षमता का पूर्वानुमान लगाता है।"}, {"sec": "Part I · Horticulture", "qe": "Blossom-end rot (BER) of tomato is a physiological disorder caused by deficiency of:", "qh": "टमाटर का ब्लॉसम-एंड रॉट (BER) किस पोषक तत्व की कमी से होने वाला कायिक विकार है?", "oe": ["Calcium (Ca)", "Boron (B)", "Potassium (K)", "Zinc (Zn)"], "oh": ["कैल्शियम (Ca)", "बोरॉन (B)", "पोटेशियम (K)", "जस्ता (Zn)"], "a": 0, "ee": "Irregular moisture and localized Ca deficiency cause dark sunken lesions at tomato blossom end.", "eh": "कैल्शियम की कमी और अनियमित सिंचाई से टमाटर में ब्लॉसम-एंड रॉट होता है।"}, {"sec": "Part I · Agronomy", "qe": "Zero tillage in India was popularized primarily in which cropping system?", "qh": "भारत में शून्य जुताई (Zero Tillage) मुख्यतः किस फसल प्रणाली में लोकप्रिय हुई?", "oe": ["Rice–Wheat", "Cotton–Wheat", "Maize–Potato", "Sugarcane–Ratoon"], "oh": ["धान–गेहूँ", "कपास–गेहूँ", "मक्का–आलू", "गन्ना–पेड़ी"], "a": 0, "ee": "Zero-till wheat after rice saves time, fuel, and suppresses Phalaris minor in Indo-Gangetic Plains.", "eh": "धान के बाद शून्य जुताई गेहूँ से समय, ईंधन बचता है और गेहूँसा खरपतवार कम होता है।"}, {"sec": "Part I · Soil Science", "qe": "Whiptail disorder in cauliflower is caused by the deficiency of:", "qh": "फूलगोभी में व्हिपटेल (Whiptail) विकार किस तत्व की कमी से होता है?", "oe": ["Boron", "Molybdenum", "Copper", "Sulphur"], "oh": ["बोरॉन", "मोलिब्डेनम", "ताँबा", "सल्फर"], "a": 1, "ee": "Molybdenum deficiency (especially in acidic soils) causes narrow strap-like cauliflower leaves.", "eh": "अम्लीय मृदा में मोलिब्डेनम की कमी से फूलगोभी में व्हिपटेल विकार होता है।"}, {"sec": "Part I · Agronomy", "qe": "Which critical growth stage of wheat is most sensitive to irrigation water stress?", "qh": "गेहूँ की कौन सी क्रांतिक अवस्था सिंचाई जल तनाव के प्रति सर्वाधिक संवेदनशील है?", "oe": ["Crown Root Initiation (CRI)", "Late tillering", "Flowering stage", "Dough stage"], "oh": ["शीर्ष जड़ बनना (CRI)", "देर से कल्ले फूटना", "पुष्पन अवस्था", "दूधिया अवस्था"], "a": 0, "ee": "CRI stage occurs 21 days after sowing and is the single most critical irrigation stage in wheat.", "eh": "बुवाई के 21 दिन बाद आने वाली CRI अवस्था गेहूँ में सिंचाई की सबसे क्रांतिक अवस्था है।"}, {"sec": "Part I · Seed Science", "qe": "What is the minimum isolation distance for Foundation Seed production of Sunflower (Hybrid)?", "qh": "संकर सूरजमुखी के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?", "oe": ["600 m", "3 m", "10 m", "50 m"], "oh": ["600 m", "3 m", "10 m", "50 m"], "a": 0, "ee": "IMSCS prescribes 600 m isolation for Foundation seed and 400 m for Certified seed of Sunflower (Hybrid).", "eh": "संकर सूरजमुखी में आधार बीज के लिए 600 m और प्रमाणित बीज के लिए 400 m पृथक्करण दूरी निर्धारित है।"}, {"sec": "Part I · Plant Pathology", "qe": "The Great Bengal Famine of 1943 was triggered by which rice disease?", "qh": "1943 का भीषण बंगाल अकाल धान के किस रोग के कारण पड़ा था?", "oe": ["Brown spot (Helminthosporium oryzae)", "Rice blast", "Bacterial leaf blight", "Sheath blight"], "oh": ["भूरा धब्बा (हेल्मिंथोस्पोरियम ओराइजी)", "धान का झोंका", "जीवाणु पत्ती झुलसा", "शीथ ब्लाइट"], "a": 0, "ee": "Brown spot caused by Bipolaris (Helminthosporium) oryzae devastated Bengal's 1942–43 rice crop.", "eh": "हेल्मिंथोस्पोरियम ओराइजी द्वारा उत्पन्न भूरा धब्बा रोग 1943 के बंगाल अकाल का कारण बना।"}, {"sec": "Part II · Quantitative Aptitude", "qe": "What is 10% of 450 kg of certified seed?", "qh": "450 किग्रा प्रमाणित बीज का 10% कितना होगा?", "oe": ["35 kg", "60 kg", "45 kg", "70 kg"], "oh": ["35 किग्रा", "60 किग्रा", "45 किग्रा", "70 किग्रा"], "a": 2, "ee": "(10/100) × 450 = 45 kg.", "eh": "(10/100) × 450 = 45 किग्रा।"}, {"sec": "Part II · Reasoning", "qe": "Find the next term in the number series: 9, 19, 30, 42, 55, ?", "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 9, 19, 30, 42, 55, ?", "oe": ["74", "71", "66", "69"], "oh": ["74", "71", "66", "69"], "a": 3, "ee": "Consecutive differences increase by +1 each step; adding 14 gives 69.", "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 55 + 14 = 69।"}, {"sec": "Part II · Quantitative Aptitude", "qe": "What is 20% of 800 kg of certified seed?", "qh": "800 किग्रा प्रमाणित बीज का 20% कितना होगा?", "oe": ["175 kg", "160 kg", "150 kg", "185 kg"], "oh": ["175 किग्रा", "160 किग्रा", "150 किग्रा", "185 किग्रा"], "a": 1, "ee": "(20/100) × 800 = 160 kg.", "eh": "(20/100) × 800 = 160 किग्रा।"}, {"sec": "Part II · Reasoning", "qe": "A farmer walks 4 km North, then turns right and walks 3 km East. How far is he from the starting point?", "qh": "एक किसान 4 किमी उत्तर चलता है, फिर दाएँ मुड़कर 3 किमी पूर्व चलता है। वह प्रारंभिक बिंदु से कितनी दूर है?", "oe": ["5 km", "7 km", "6 km", "4.5 km"], "oh": ["5 किमी", "7 किमी", "6 किमी", "4.5 किमी"], "a": 0, "ee": "By Pythagoras theorem: sqrt(4² + 3²) = sqrt(25) = 5 km.", "eh": "पाइथागोरस प्रमेय से √(4² + 3²) = 5 किमी।"}, {"sec": "Part II · Quantitative Aptitude", "qe": "What is 30% of 1150 kg of certified seed?", "qh": "1150 किग्रा प्रमाणित बीज का 30% कितना होगा?", "oe": ["345 kg", "360 kg", "335 kg", "370 kg"], "oh": ["345 किग्रा", "360 किग्रा", "335 किग्रा", "370 किग्रा"], "a": 0, "ee": "(30/100) × 1150 = 345 kg.", "eh": "(30/100) × 1150 = 345 किग्रा।"}, {"sec": "Part II · Reasoning", "qe": "Find the next term in the number series: 5, 11, 18, 26, 35, ?", "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 5, 11, 18, 26, 35, ?", "oe": ["50", "47", "42", "45"], "oh": ["50", "47", "42", "45"], "a": 3, "ee": "Consecutive differences increase by +1 each step; adding 10 gives 45.", "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 35 + 10 = 45।"}, {"sec": "Part II · Agri Current Affairs", "qe": "PM-KUSUM scheme focuses primarily on promoting which technology in agriculture?", "qh": "पीएम-कुसुम योजना कृषि में मुख्यतः किस तकनीक को बढ़ावा देती है?", "oe": ["Solar irrigation pumps", "Drone spraying", "Cold chain warehouses", "Organic certification"], "oh": ["सौर सिंचाई पंप", "ड्रोन छिड़काव", "कोल्ड स्टोरेज", "जैविक प्रमाणीकरण"], "a": 0, "ee": "PM-KUSUM promotes standalone solar pumps and solarization of grid-connected agriculture feeders.", "eh": "पीएम-कुसुम किसानों को सौर ऊर्जा सिंचाई पंप उपलब्ध कराने की योजना है।"}, {"sec": "Part II · Agri Current Affairs", "qe": "Under PM-KISAN scheme, eligible farmer families receive annual direct income support of:", "qh": "पीएम-किसान योजना के अंतर्गत पात्र किसान परिवारों को प्रति वर्ष कितनी सहायता राशि मिलती है?", "oe": ["₹6,000 in 3 installments", "₹10,000 in 2 installments", "₹4,000 in 4 installments", "₹12,000 in 1 installment"], "oh": ["₹6,000 (3 किस्तों में)", "₹10,000 (2 किस्तों में)", "₹4,000 (4 किस्तों में)", "₹12,000 (1 किस्त में)"], "a": 0, "ee": "PM-KISAN provides ₹6,000/year in three equal installments of ₹2,000 via DBT.", "eh": "पीएम-किसान में ₹2,000 की तीन किस्तों में प्रति वर्ष ₹6,000 सीधे खाते में मिलते हैं।"}, {"sec": "Part II · English", "qe": "What does the idiom 'Once in a blue moon' mean?", "qh": "मुहावरे 'Once in a blue moon' का क्या अर्थ है?", "oe": ["Very rarely", "Every month", "Very quickly", "In bright sunlight"], "oh": ["बहुत कम / दुर्लभ", "हर महीने", "बहुत तेजी से", "तेज धूप में"], "a": 0, "ee": "'Once in a blue moon' means an event that happens very rarely.", "eh": "इसका अर्थ अत्यंत दुर्लभ घटना होता है।"}, {"sec": "Part II · Reasoning", "qe": "Find the next term in the number series: 20, 41, 63, 86, 110, ?", "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 20, 41, 63, 86, 110, ?", "oe": ["132", "137", "135", "140"], "oh": ["132", "137", "135", "140"], "a": 2, "ee": "Consecutive differences increase by +1 each step; adding 25 gives 135.", "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 110 + 25 = 135।"}];
+const TOTAL_SECS = 1620;
+let cur = 0, lang = 'en', submitted = false, secsLeft = TOTAL_SECS;
+let answers = new Array(QS.length).fill(null);
+let reviews = new Array(QS.length).fill(false);
+
+const timerEl = document.getElementById('timer');
+let tHandle = setInterval(() => {
+  if (submitted) return;
+  secsLeft = Math.max(0, secsLeft - 1);
+  const m = String(Math.floor(secsLeft / 60)).padStart(2, '0');
+  const s = String(secsLeft % 60).padStart(2, '0');
+  timerEl.textContent = '⏱ ' + m + ':' + s;
+  if (secsLeft === 0) submitTest();
+}, 1000);
+
+function toggleLang() {
+  lang = lang === 'en' ? 'hi' : 'en';
+  document.getElementById('langBtn').textContent = lang === 'en' ? 'हिन्दी में देखें' : 'Switch to English';
+  render();
+}
+
+function selectOpt(idx) {
+  if (submitted) return;
+  answers[cur] = idx;
+  render();
+}
+
+function clearAns() {
+  if (submitted) return;
+  answers[cur] = null;
+  render();
+}
+
+function toggleReview() {
+  if (submitted) return;
+  reviews[cur] = !reviews[cur];
+  render();
+}
+
+function go(idx) {
+  if (idx < 0 || idx >= QS.length) return;
+  cur = idx;
+  render();
+}
+
+function submitTest() {
+  if (submitted) return;
+  submitted = true;
+  let right = 0, wrong = 0, unatt = 0;
+  QS.forEach((q, i) => {
+    if (answers[i] === null) unatt++;
+    else if (answers[i] === q.a) right++;
+    else wrong++;
+  });
+  const score = (right * 1.0 - wrong * 0.25).toFixed(2);
+  const pct = ((score / QS.length) * 100).toFixed(1);
+  const status = parseFloat(pct) >= 35 ? 'QUALIFIED (≥35%)' : 'NEEDS REVISION (<35%)';
+  const sum = document.getElementById('summaryBox');
+  sum.style.display = 'block';
+  sum.innerHTML = `
+    <div style="font-size:17px;font-weight:800;color:var(--blue-dark);">NSC CBT Result · ${status}</div>
+    <div class="stats">
+      <div class="stat"><div class="stat-val">${score} / ${QS.length}</div><div class="stat-lbl">Net Score (+1/−0.25)</div></div>
+      <div class="stat"><div class="stat-val" style="color:var(--green)">${right}</div><div class="stat-lbl">Correct</div></div>
+      <div class="stat"><div class="stat-val" style="color:var(--red)">${wrong}</div><div class="stat-lbl">Wrong (−${(wrong*0.25).toFixed(2)})</div></div>
+      <div class="stat"><div class="stat-val">${unatt}</div><div class="stat-lbl">Skipped</div></div>
+      <div class="stat"><div class="stat-val">${pct}%</div><div class="stat-lbl">Percentage</div></div>
+    </div>`;
+  render();
+}
+
+function restartTest() {
+  submitted = false; secsLeft = TOTAL_SECS; cur = 0;
+  answers.fill(null); reviews.fill(false);
+  document.getElementById('summaryBox').style.display = 'none';
+  render();
+}
+
+function render() {
+  const q = QS[cur];
+  document.getElementById('qCounter').textContent = `Question ${cur + 1} / ${QS.length}`;
+  document.getElementById('qSection').textContent = q.sec || 'NSC 2026-27 CBT';
+  document.getElementById('qText').textContent = (lang === 'hi' && q.qh) ? q.qh : q.qe;
+  const opts = (lang === 'hi' && q.oh && q.oh.length === 4) ? q.oh : q.oe;
+  const wrap = document.getElementById('optsWrap');
+  wrap.innerHTML = '';
+  const keys = ['A', 'B', 'C', 'D'];
+  opts.forEach((txt, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'opt';
+    if (submitted) {
+      if (i === q.a) btn.classList.add('correct');
+      else if (answers[cur] === i) btn.classList.add('wrong');
+    } else if (answers[cur] === i) {
+      btn.classList.add('selected');
+    }
+    btn.onclick = () => selectOpt(i);
+    btn.innerHTML = `<span class="opt-key">${keys[i]}</span><span>${txt}</span>`;
+    wrap.appendChild(btn);
+  });
+  const exp = document.getElementById('expBox');
+  if (submitted) {
+    exp.style.display = 'block';
+    const eTxt = (lang === 'hi' && q.eh) ? q.eh : q.ee;
+    exp.innerHTML = `<strong>Solution (${keys[q.a]}):</strong> ${eTxt}`;
+  } else {
+    exp.style.display = 'none';
+  }
+  const pal = document.getElementById('palette');
+  pal.innerHTML = '';
+  QS.forEach((item, i) => {
+    const b = document.createElement('button');
+    b.className = 'p-btn' + (i === cur ? ' cur' : '');
+    if (submitted) {
+      if (answers[i] === item.a) b.classList.add('ok');
+      else if (answers[i] !== null) b.classList.add('bad');
+    } else {
+      if (reviews[i]) b.classList.add('rev');
+      else if (answers[i] !== null) b.classList.add('ans');
+    }
+    b.textContent = i + 1;
+    b.onclick = () => go(i);
+    pal.appendChild(b);
+  });
+}
+render();
+</script>
+</body>
+</html>

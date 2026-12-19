@@ -1,0 +1,413 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 12,
+  "date": "2027-01-02",
+  "phase": "Phase 1: Core Part I + Part II Syllabus",
+  "test_key": "test2",
+  "title": "Day 12 Part II Aptitude Test — Part II #12: Quant — Time, Work & Boats",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1200,
+  "questions": [
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "If the ratio of N:P:K is 4:2:1 in 140 kg fertilizer mix, how much P is present?",
+      "qh": "यदि 140 किग्रा उर्वरक मिश्रण में N:P:K का अनुपात 4:2:1 है, तो P की मात्रा कितनी है?",
+      "oe": [
+        "20 kg",
+        "40 kg",
+        "60 kg",
+        "80 kg"
+      ],
+      "oh": [
+        "20 किग्रा",
+        "40 किग्रा",
+        "60 किग्रा",
+        "80 किग्रा"
+      ],
+      "a": 1,
+      "ee": "Sum of parts = 7; P = (2/7) × 140 = 40 kg.",
+      "eh": "कुल भाग = 7; P = (2/7) × 140 = 40 किग्रा।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 25% of 1100 kg of certified seed?",
+      "qh": "1100 किग्रा प्रमाणित बीज का 25% कितना होगा?",
+      "oe": [
+        "300 kg",
+        "290 kg",
+        "265 kg",
+        "275 kg"
+      ],
+      "oh": [
+        "300 किग्रा",
+        "290 किग्रा",
+        "265 किग्रा",
+        "275 किग्रा"
+      ],
+      "a": 3,
+      "ee": "(25/100) × 1100 = 275 kg.",
+      "eh": "(25/100) × 1100 = 275 किग्रा।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 14, 29, 45, 62, 80, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 14, 29, 45, 62, 80, ?",
+      "oe": [
+        "99",
+        "101",
+        "96",
+        "104"
+      ],
+      "oh": [
+        "99",
+        "101",
+        "96",
+        "104"
+      ],
+      "a": 0,
+      "ee": "Consecutive differences increase by +1 each step; adding 19 gives 99.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 80 + 19 = 99।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "A farmer walks 4 km North, then turns right and walks 3 km East. How far is he from the starting point?",
+      "qh": "एक किसान 4 किमी उत्तर चलता है, फिर दाएँ मुड़कर 3 किमी पूर्व चलता है। वह प्रारंभिक बिंदु से कितनी दूर है?",
+      "oe": [
+        "5 km",
+        "7 km",
+        "6 km",
+        "4.5 km"
+      ],
+      "oh": [
+        "5 किमी",
+        "7 किमी",
+        "6 किमी",
+        "4.5 किमी"
+      ],
+      "a": 0,
+      "ee": "By Pythagoras theorem: sqrt(4² + 3²) = sqrt(25) = 5 km.",
+      "eh": "पाइथागोरस प्रमेय से √(4² + 3²) = 5 किमी।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 25% of 850 kg of certified seed?",
+      "qh": "850 किग्रा प्रमाणित बीज का 25% कितना होगा?",
+      "oe": [
+        "202 kg",
+        "227 kg",
+        "212 kg",
+        "237 kg"
+      ],
+      "oh": [
+        "202 किग्रा",
+        "227 किग्रा",
+        "212 किग्रा",
+        "237 किग्रा"
+      ],
+      "a": 2,
+      "ee": "(25/100) × 850 = 212 kg.",
+      "eh": "(25/100) × 850 = 212 किग्रा।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 10% of 700 kg of certified seed?",
+      "qh": "700 किग्रा प्रमाणित बीज का 10% कितना होगा?",
+      "oe": [
+        "95 kg",
+        "85 kg",
+        "60 kg",
+        "70 kg"
+      ],
+      "oh": [
+        "95 किग्रा",
+        "85 किग्रा",
+        "60 किग्रा",
+        "70 किग्रा"
+      ],
+      "a": 3,
+      "ee": "(10/100) × 700 = 70 kg.",
+      "eh": "(10/100) × 700 = 70 किग्रा।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 30% of 1150 kg of certified seed?",
+      "qh": "1150 किग्रा प्रमाणित बीज का 30% कितना होगा?",
+      "oe": [
+        "345 kg",
+        "360 kg",
+        "335 kg",
+        "370 kg"
+      ],
+      "oh": [
+        "345 किग्रा",
+        "360 किग्रा",
+        "335 किग्रा",
+        "370 किग्रा"
+      ],
+      "a": 0,
+      "ee": "(30/100) × 1150 = 345 kg.",
+      "eh": "(30/100) × 1150 = 345 किग्रा।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which shortcut checks spelling and grammar in MS Word?",
+      "qh": "MS Word में स्पेलिंग और ग्रामर जाँचने की शॉर्टकट कुंजी कौन सी है?",
+      "oe": [
+        "F5",
+        "F7",
+        "F9",
+        "F11"
+      ],
+      "oh": [
+        "F5",
+        "F7",
+        "F9",
+        "F11"
+      ],
+      "a": 1,
+      "ee": "F7 launches the Spelling & Grammar check tool.",
+      "eh": "F7 स्पेलिंग और ग्रामर चेक खोलती है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 15% of 250 kg of certified seed?",
+      "qh": "250 किग्रा प्रमाणित बीज का 15% कितना होगा?",
+      "oe": [
+        "27 kg",
+        "52 kg",
+        "37 kg",
+        "62 kg"
+      ],
+      "oh": [
+        "27 किग्रा",
+        "52 किग्रा",
+        "37 किग्रा",
+        "62 किग्रा"
+      ],
+      "a": 2,
+      "ee": "(15/100) × 250 = 37 kg.",
+      "eh": "(15/100) × 250 = 37 किग्रा।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 30% of 900 kg of certified seed?",
+      "qh": "900 किग्रा प्रमाणित बीज का 30% कितना होगा?",
+      "oe": [
+        "295 kg",
+        "285 kg",
+        "260 kg",
+        "270 kg"
+      ],
+      "oh": [
+        "295 किग्रा",
+        "285 किग्रा",
+        "260 किग्रा",
+        "270 किग्रा"
+      ],
+      "a": 3,
+      "ee": "(30/100) × 900 = 270 kg.",
+      "eh": "(30/100) × 900 = 270 किग्रा।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 4, 9, 15, 22, 30, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 4, 9, 15, 22, 30, ?",
+      "oe": [
+        "36",
+        "41",
+        "39",
+        "44"
+      ],
+      "oh": [
+        "36",
+        "41",
+        "39",
+        "44"
+      ],
+      "a": 2,
+      "ee": "Consecutive differences increase by +1 each step; adding 9 gives 39.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 30 + 9 = 39।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Operation Flood (White Revolution) in India was led by:",
+      "qh": "भारत में ऑपरेशन फ्लड (श्वेत क्रांति) का नेतृत्व किसने किया?",
+      "oe": [
+        "Dr. Verghese Kurien",
+        "Dr. M.S. Swaminathan",
+        "Dr. Hiralal Chaudhuri",
+        "Sam Pitroda"
+      ],
+      "oh": [
+        "डॉ. वर्गीज कुरियन",
+        "डॉ. एम.एस. स्वामीनाथन",
+        "डॉ. हीरालाल चौधरी",
+        "सैम पित्रोदा"
+      ],
+      "a": 0,
+      "ee": "Dr. Verghese Kurien made India the world's largest milk producer.",
+      "eh": "डॉ. वर्गीज कुरियन को भारत में श्वेत क्रांति का जनक कहा जाता है।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "The headquarters of National Seeds Corporation (NSC) is located in:",
+      "qh": "राष्ट्रीय बीज निगम (NSC) का मुख्यालय कहाँ स्थित है?",
+      "oe": [
+        "New Delhi (Beej Bhavan)",
+        "Mumbai",
+        "Lucknow",
+        "Jaipur"
+      ],
+      "oh": [
+        "नई दिल्ली (बीज भवन)",
+        "मुंबई",
+        "लखनऊ",
+        "जयपुर"
+      ],
+      "a": 0,
+      "ee": "NSC head office is at Beej Bhavan, Pusa Complex, New Delhi.",
+      "eh": "NSC का मुख्यालय बीज भवन, पूसा कॉम्प्लेक्स, नई दिल्ली में स्थित है।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Who is revered as the 'Father of the Green Revolution in India'?",
+      "qh": "भारत में 'हरित क्रांति के जनक' किसे कहा जाता है?",
+      "oe": [
+        "Dr. M.S. Swaminathan",
+        "Dr. Verghese Kurien",
+        "Dr. B.P. Pal",
+        "Dr. Norman Borlaug"
+      ],
+      "oh": [
+        "डॉ. एम.एस. स्वामीनाथन",
+        "डॉ. वर्गीज कुरियन",
+        "डॉ. बी.पी. पाल",
+        "डॉ. नॉर्मन बोरलॉग"
+      ],
+      "a": 0,
+      "ee": "Dr. M.S. Swaminathan (Bharat Ratna) spearheaded India's Green Revolution.",
+      "eh": "भारत रत्न डॉ. एम.एस. स्वामीनाथन भारत में हरित क्रांति के जनक हैं।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "What does the idiom 'Once in a blue moon' mean?",
+      "qh": "मुहावरे 'Once in a blue moon' का क्या अर्थ है?",
+      "oe": [
+        "Very rarely",
+        "Every month",
+        "Very quickly",
+        "In bright sunlight"
+      ],
+      "oh": [
+        "बहुत कम / दुर्लभ",
+        "हर महीने",
+        "बहुत तेजी से",
+        "तेज धूप में"
+      ],
+      "a": 0,
+      "ee": "'Once in a blue moon' means an event that happens very rarely.",
+      "eh": "इसका अर्थ अत्यंत दुर्लभ घटना होता है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "Simple interest on ₹5,000 at 8% per annum for 3 years is:",
+      "qh": "₹5,000 पर 8% वार्षिक दर से 3 वर्षों का साधारण ब्याज कितना होगा?",
+      "oe": [
+        "₹1,000",
+        "₹1,200",
+        "₹1,400",
+        "₹1,500"
+      ],
+      "oh": [
+        "₹1,000",
+        "₹1,200",
+        "₹1,400",
+        "₹1,500"
+      ],
+      "a": 1,
+      "ee": "SI = (5000 × 8 × 3) / 100 = ₹1,200.",
+      "eh": "साधारण ब्याज = (5000 × 8 × 3) / 100 = ₹1,200।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "The average yield of 5 plots is 40 quintals. If one plot yielding 48 q is replaced by 38 q, the new average is:",
+      "qh": "5 खेतों की औसत उपज 40 क्विंटल है। यदि 48 क्विंटल वाले खेत की जगह 38 क्विंटल हो, तो नया औसत होगा:",
+      "oe": [
+        "38 q",
+        "39 q",
+        "41 q",
+        "37 q"
+      ],
+      "oh": [
+        "38 क्विंटल",
+        "39 क्विंटल",
+        "41 क्विंटल",
+        "37 क्विंटल"
+      ],
+      "a": 0,
+      "ee": "Total drops by 10 q across 5 plots → average drops by 2 q to 38 q.",
+      "eh": "कुल योग 10 कम हुआ, अतः औसत 2 कम होकर 38 क्विंटल।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Which digital portal tracks seed traceability from Breeder to Certified seed in India?",
+      "qh": "भारत में प्रजनक से प्रमाणित बीज तक ट्रेसेबिलिटी हेतु कौन सा डिजिटल पोर्टल है?",
+      "oe": [
+        "SATHI Portal",
+        "e-NAM Portal",
+        "PM-KUSUM",
+        "BHIM Portal"
+      ],
+      "oh": [
+        "साथी (SATHI) पोर्टल",
+        "ई-नाम पोर्टल",
+        "पीएम-कुसुम",
+        "भीम पोर्टल"
+      ],
+      "a": 0,
+      "ee": "SATHI (Seed Traceability, Authentication and Holistic Inventory) ensures QR-verified seed quality.",
+      "eh": "SATHI पोर्टल क्यूआर कोड द्वारा बीज की शुद्धता और ट्रेसेबिलिटी सुनिश्चित करता है।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Identify the grammatically correct sentence:",
+      "qh": "व्याकरण की दृष्टि से शुद्ध वाक्य चुनें:",
+      "oe": [
+        "Neither of the seeds has germinated.",
+        "Neither of the seeds have germinated.",
+        "Neither of the seed are germinated.",
+        "Neither seeds were germinate."
+      ],
+      "oh": [
+        "Neither of the seeds has germinated.",
+        "Neither of the seeds have germinated.",
+        "Neither of the seed are germinated.",
+        "Neither seeds were germinate."
+      ],
+      "a": 0,
+      "ee": "'Neither of + plural noun' takes a singular verb ('has').",
+      "eh": "'Neither of' के साथ एकवचन क्रिया ('has') प्रयुक्त होती है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 10% of 450 kg of certified seed?",
+      "qh": "450 किग्रा प्रमाणित बीज का 10% कितना होगा?",
+      "oe": [
+        "35 kg",
+        "60 kg",
+        "45 kg",
+        "70 kg"
+      ],
+      "oh": [
+        "35 किग्रा",
+        "60 किग्रा",
+        "45 किग्रा",
+        "70 किग्रा"
+      ],
+      "a": 2,
+      "ee": "(10/100) × 450 = 45 kg.",
+      "eh": "(10/100) × 450 = 45 किग्रा।"
+    }
+  ]
+}

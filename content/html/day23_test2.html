@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Day 23 Part II Aptitude Test — Part II #23: English + Vocab Speed Drill · NSC 2026-27 CBT</title>
+<style>
+  :root {
+    --blue: #1D4ED8; --blue-dark: #1E3A8A; --blue-soft: #EFF6FF;
+    --orange: #EA580C; --orange-soft: #FFF7ED;
+    --teal: #0D9488; --teal-soft: #F0FDFA;
+    --purple: #6D28D9; --red: #DC2626; --green: #16A34A;
+    --bg: #F8FAFC; --card: #FFFFFF; --text: #0F172A; --muted: #475569; --border: #CBD5E1;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans Devanagari', sans-serif; background: var(--bg); color: var(--text); }
+  header {
+    background: linear-gradient(135deg, #0F172A 0%, #1E3A8A 65%, #1D4ED8 100%);
+    color: #fff; padding: 12px 16px; border-bottom: 4px solid #F97316;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    position: sticky; top: 0; z-index: 50;
+  }
+  .brand { font-size: 12px; font-weight: 800; letter-spacing: .06em; color: #FDBA74; text-transform: uppercase; }
+  .title { font-size: 16px; font-weight: 800; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .pill { background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.28); padding: 5px 10px; border-radius: 999px; font-size: 13px; font-weight: 700; }
+  .btn { border: none; border-radius: 8px; padding: 8px 13px; font-size: 13px; font-weight: 700; cursor: pointer; transition: .15s; }
+  .btn-lang { background: #F97316; color: #fff; }
+  .btn-submit { background: #10B981; color: #fff; }
+  .btn-nav { background: var(--blue); color: #fff; }
+  .btn-outline { background: #fff; color: var(--blue-dark); border: 1.5px solid var(--blue); }
+  .btn-review { background: var(--purple); color: #fff; }
+  .layout { max-width: 1120px; margin: 16px auto; padding: 0 12px; display: grid; grid-template-columns: 1fr 290px; gap: 16px; }
+  @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; box-shadow: 0 2px 10px rgba(15,23,42,.05); }
+  .q-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1.5px solid #E2E8F0; }
+  .sec-badge { background: var(--blue-soft); color: var(--blue-dark); font-size: 12px; font-weight: 800; padding: 4px 10px; border-radius: 999px; }
+  .mark-badge { background: var(--orange-soft); color: var(--orange); font-size: 12px; font-weight: 800; padding: 4px 10px; border-radius: 999px; }
+  .q-text { font-size: 17px; font-weight: 700; line-height: 1.5; margin-bottom: 14px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px; width: 100%; text-align: left;
+    padding: 11px 13px; margin-bottom: 9px; border: 1.5px solid var(--border); border-radius: 10px;
+    background: #fff; font-size: 15px; line-height: 1.4; cursor: pointer; color: var(--text);
+  }
+  .opt:hover { border-color: var(--blue); background: var(--blue-soft); }
+  .opt.selected { border-color: var(--blue); background: #DBEAFE; font-weight: 700; }
+  .opt.correct { border-color: var(--green); background: #DCFCE7; font-weight: 700; }
+  .opt.wrong { border-color: var(--red); background: #FEE2E2; font-weight: 700; }
+  .opt-key { min-width: 26px; height: 26px; border-radius: 50%; background: #E2E8F0; color: var(--text); display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 13px; flex-shrink: 0; }
+  .opt.selected .opt-key { background: var(--blue); color: #fff; }
+  .exp-box { display: none; margin-top: 12px; padding: 12px 14px; border-radius: 10px; background: var(--teal-soft); border-left: 4px solid var(--teal); font-size: 14.5px; line-height: 1.45; }
+  .nav-bar { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-top: 16px; padding-top: 12px; border-top: 1px solid #E2E8F0; }
+  .palette { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-top: 10px; max-height: 360px; overflow-y: auto; }
+  .p-btn { padding: 7px 0; border-radius: 7px; border: 1px solid var(--border); background: #fff; font-weight: 700; font-size: 12.5px; cursor: pointer; }
+  .p-btn.cur { outline: 2.5px solid var(--orange); }
+  .p-btn.ans { background: var(--teal); color: #fff; border-color: var(--teal); }
+  .p-btn.rev { background: var(--purple); color: #fff; border-color: var(--purple); }
+  .p-btn.ok { background: var(--green); color: #fff; border-color: var(--green); }
+  .p-btn.bad { background: var(--red); color: #fff; border-color: var(--red); }
+  .summary { display: none; margin-bottom: 14px; background: linear-gradient(135deg, #EFF6FF, #F0FDFA); border: 2px solid var(--blue); border-radius: 12px; padding: 16px; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin-top: 10px; }
+  .stat { background: #fff; border: 1px solid var(--border); border-radius: 9px; padding: 10px; text-align: center; }
+  .stat-val { font-size: 20px; font-weight: 800; color: var(--blue-dark); }
+  .stat-lbl { font-size: 12px; color: var(--muted); font-weight: 700; }
+  footer { text-align: center; padding: 16px; font-size: 12.5px; color: var(--muted); font-weight: 600; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <div class="brand">AGRI QUIZ WORLD · NSC 2026–27 TRAINEE AGRICULTURE CBT · DAY 23</div>
+    <div class="title">Day 23 Part II Aptitude Test — Part II #23: English + Vocab Speed Drill</div>
+  </div>
+  <div class="controls">
+    <span class="pill" id="timer">⏱ 20:00</span>
+    <span class="pill">+1 / −0.25</span>
+    <button class="btn btn-lang" id="langBtn" onclick="toggleLang()">हिन्दी / EN</button>
+    <button class="btn btn-submit" id="submitBtn" onclick="submitTest()">Submit CBT</button>
+  </div>
+</header>
+
+<div class="layout">
+  <div>
+    <div class="summary" id="summaryBox"></div>
+    <div class="card">
+      <div class="q-meta">
+        <span class="sec-badge" id="qCounter">Question 1 / 20</span>
+        <span class="mark-badge" id="qSection">Phase 1: Core Part I + Part II Syllabus</span>
+      </div>
+      <div class="q-text" id="qText"></div>
+      <div id="optsWrap"></div>
+      <div class="exp-box" id="expBox"></div>
+      <div class="nav-bar">
+        <button class="btn btn-outline" onclick="go(cur - 1)">← Previous</button>
+        <button class="btn btn-outline" onclick="clearAns()">Clear</button>
+        <button class="btn btn-review" onclick="toggleReview()">Mark Review</button>
+        <button class="btn btn-nav" onclick="go(cur + 1)">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div style="font-weight:800;font-size:14px;color:var(--blue-dark);">Question Palette (20 Qs)</div>
+    <div style="font-size:12px;color:var(--muted);margin-top:4px;">Teal: Answered · Purple: Review</div>
+    <div class="palette" id="palette"></div>
+    <button class="btn btn-outline" style="width:100%;margin-top:12px;" onclick="restartTest()">Reset / Retest</button>
+  </div>
+</div>
+
+<footer>NSC 2026–27 Automated CBT Batch · Official +1 / −0.25 Pattern · AGRI QUIZ WORLD · By Satyam Sir &amp; Team</footer>
+
+<script>
+const QS = [{"sec": "Part II · English", "qe": "Identify the grammatically correct sentence:", "qh": "व्याकरण की दृष्टि से शुद्ध वाक्य चुनें:", "oe": ["Neither of the seeds has germinated.", "Neither of the seeds have germinated.", "Neither of the seed are germinated.", "Neither seeds were germinate."], "oh": ["Neither of the seeds has germinated.", "Neither of the seeds have germinated.", "Neither of the seed are germinated.", "Neither seeds were germinate."], "a": 0, "ee": "'Neither of + plural noun' takes a singular verb ('has').", "eh": "'Neither of' के साथ एकवचन क्रिया ('has') प्रयुक्त होती है।"}, {"sec": "Part II · English", "qe": "Select the antonym of 'ARID':", "qh": "'ARID' का विलोम शब्द चुनें:", "oe": ["Humid", "Dry", "Barren", "Parched"], "oh": ["Humid (आर्द्र)", "Dry", "Barren", "Parched"], "a": 0, "ee": "Arid means extremely dry; its antonym is humid/moist.", "eh": "Arid (शुष्क) का विलोम Humid (आर्द्र) है।"}, {"sec": "Part II · Agri Current Affairs", "qe": "Under PM-KISAN scheme, eligible farmer families receive annual direct income support of:", "qh": "पीएम-किसान योजना के अंतर्गत पात्र किसान परिवारों को प्रति वर्ष कितनी सहायता राशि मिलती है?", "oe": ["₹6,000 in 3 installments", "₹10,000 in 2 installments", "₹4,000 in 4 installments", "₹12,000 in 1 installment"], "oh": ["₹6,000 (3 किस्तों में)", "₹10,000 (2 किस्तों में)", "₹4,000 (4 किस्तों में)", "₹12,000 (1 किस्त में)"], "a": 0, "ee": "PM-KISAN provides ₹6,000/year in three equal installments of ₹2,000 via DBT.", "eh": "पीएम-किसान में ₹2,000 की तीन किस्तों में प्रति वर्ष ₹6,000 सीधे खाते में मिलते हैं।"}, {"sec": "Part II · MS Office & Computer", "qe": "In MS Excel, the intersection of a row and a column is called a:", "qh": "MS Excel में एक पंक्ति (row) और एक स्तंभ (column) के प्रतिच्छेदन को क्या कहते हैं?", "oe": ["Cell", "Sheet", "Formula", "Ribbon"], "oh": ["सेल (Cell)", "शीट", "फॉर्मूला", "रिबन"], "a": 0, "ee": "Each cell has a unique address like A1 or C5.", "eh": "पंक्ति और स्तंभ का मिलन बिंदु सेल (Cell) कहलाता है।"}, {"sec": "Part II · English", "qe": "Select the synonym of 'DORMANT':", "qh": "'DORMANT' का पर्यायवाची शब्द चुनें:", "oe": ["Inactive", "Vigorous", "Rapid", "Fertile"], "oh": ["Inactive (निष्क्रिय)", "Vigorous", "Rapid", "Fertile"], "a": 0, "ee": "Dormant means temporarily inactive or resting.", "eh": "Dormant का अर्थ निष्क्रिय या सुषुप्त होता है।"}, {"sec": "Part II · Reasoning", "qe": "Find the next term in the number series: 22, 45, 69, 94, 120, ?", "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 22, 45, 69, 94, 120, ?", "oe": ["147", "149", "144", "152"], "oh": ["147", "149", "144", "152"], "a": 0, "ee": "Consecutive differences increase by +1 each step; adding 27 gives 147.", "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 120 + 27 = 147।"}, {"sec": "Part II · Agri Current Affairs", "qe": "National Agriculture Market (e-NAM) was launched in April 2016 as a:", "qh": "राष्ट्रीय कृषि बाजार (e-NAM) अप्रैल 2016 में किस रूप में शुरू किया गया?", "oe": ["Pan-India electronic trading portal", "Crop insurance portal", "Seed certification lab", "Weather satellite"], "oh": ["अखिल भारतीय इलेक्ट्रॉनिक ट्रेडिंग पोर्टल", "फसल बीमा पोर्टल", "बीज प्रयोगशाला", "मौसम उपग्रह"], "a": 0, "ee": "e-NAM networks existing APMC mandis into a unified national agricultural market.", "eh": "e-NAM देश की APMC मंडियों को एकीकृत ऑनलाइन बाजार से जोड़ता है।"}, {"sec": "Part II · MS Office & Computer", "qe": "Which function key starts a Slide Show from the beginning in MS PowerPoint?", "qh": "MS PowerPoint में शुरुआत से स्लाइड शो चलाने हेतु कौन सी फंक्शन कुंजी है?", "oe": ["F2", "F5", "F7", "F12"], "oh": ["F2", "F5", "F7", "F12"], "a": 1, "ee": "F5 starts from slide 1; Shift+F5 starts from current slide.", "eh": "F5 से पहली स्लाइड से स्लाइड शो शुरू होता है।"}, {"sec": "Part II · English", "qe": "Choose the passive voice of: 'Farmers sow wheat in November.'", "qh": "Passive voice चुनें: 'Farmers sow wheat in November.'", "oe": ["Wheat is sown by farmers in November.", "Wheat was sown by farmers in November.", "Wheat is sowing by farmers.", "Wheat has been sow by farmers."], "oh": ["Wheat is sown by farmers in November.", "Wheat was sown by farmers in November.", "Wheat is sowing by farmers.", "Wheat has been sow by farmers."], "a": 0, "ee": "Simple present active converts to 'is/are + V3 (sown)'.", "eh": "Simple Present का Passive 'is + V3 (sown)' होता है।"}, {"sec": "Part II · Reasoning", "qe": "Seed : Germination :: Bud : ?", "qh": "बीज : अंकुरण :: कली : ?", "oe": ["Flower", "Root", "Soil", "Water"], "oh": ["फूल", "जड़", "मिट्टी", "पानी"], "a": 0, "ee": "A seed develops by germination; a bud develops into a flower.", "eh": "बीज से अंकुरण होता है और कली से फूल बनता है।"}, {"sec": "Part II · English", "qe": "What does the idiom 'Once in a blue moon' mean?", "qh": "मुहावरे 'Once in a blue moon' का क्या अर्थ है?", "oe": ["Very rarely", "Every month", "Very quickly", "In bright sunlight"], "oh": ["बहुत कम / दुर्लभ", "हर महीने", "बहुत तेजी से", "तेज धूप में"], "a": 0, "ee": "'Once in a blue moon' means an event that happens very rarely.", "eh": "इसका अर्थ अत्यंत दुर्लभ घटना होता है।"}, {"sec": "Part II · Static GK", "qe": "Which state is the largest producer of Wheat in India?", "qh": "भारत में गेहूँ का सर्वाधिक उत्पादन करने वाला राज्य कौन सा है?", "oe": ["Uttar Pradesh", "Punjab", "Haryana", "Bihar"], "oh": ["उत्तर प्रदेश", "पंजाब", "हरियाणा", "बिहार"], "a": 0, "ee": "Uttar Pradesh leads India in total wheat production; Punjab leads in productivity (yield/ha).", "eh": "उत्तर प्रदेश कुल गेहूँ उत्पादन में प्रथम है जबकि पंजाब उत्पादकता में प्रथम है।"}, {"sec": "Part II · English", "qe": "Fill in the blank: The farmer is proficient ___ modern seed technology.", "qh": "रिक्त स्थान भरें: The farmer is proficient ___ modern seed technology.", "oe": ["in", "at", "on", "to"], "oh": ["in", "at", "on", "to"], "a": 0, "ee": "The adjective 'proficient' takes the preposition 'in'.", "eh": "'Proficient' के साथ 'in' प्रीपोजिशन आता है।"}, {"sec": "Part II · English", "qe": "Choose the correctly spelled word:", "qh": "सही वर्तनी वाला शब्द चुनें:", "oe": ["Germination", "Germinetion", "Jermination", "Germinasion"], "oh": ["Germination", "Germinetion", "Jermination", "Germinasion"], "a": 0, "ee": "'Germination' is the correct spelling.", "eh": "'Germination' सही वर्तनी है।"}, {"sec": "Part II · Static GK", "qe": "Which Indian river is known as the 'Sorrow of Bihar'?", "qh": "किस भारतीय नदी को 'बिहार का शोक' कहा जाता है?", "oe": ["Kosi", "Damodar", "Ganga", "Son"], "oh": ["कोसी", "दामोदर", "गंगा", "सोन"], "a": 0, "ee": "Kosi river frequently shifts its course causing severe floods in north Bihar.", "eh": "कोसी नदी मार्ग बदलने व बाढ़ के कारण बिहार का शोक कहलाती है।"}, {"sec": "Part II · English", "qe": "Fill in the blank: Good quality seeds are essential ___ higher crop yield.", "qh": "रिक्त स्थान भरें: Good quality seeds are essential ___ higher crop yield.", "oe": ["for", "by", "from", "into"], "oh": ["for", "by", "from", "into"], "a": 0, "ee": "'Essential for' expresses necessity for an outcome.", "eh": "'Essential' के साथ 'for' का प्रयोग होता है।"}, {"sec": "Part II · MS Office & Computer", "qe": "What is the default file extension of modern MS Word documents?", "qh": "आधुनिक MS Word दस्तावेज़ों का डिफ़ॉल्ट फाइल एक्सटेंशन क्या है?", "oe": [".docx", ".xlsx", ".pptx", ".pdf"], "oh": [".docx", ".xlsx", ".pptx", ".pdf"], "a": 0, "ee": ".docx is Word, .xlsx is Excel, and .pptx is PowerPoint.", "eh": "MS Word का डिफ़ॉल्ट एक्सटेंशन .docx है।"}, {"sec": "Part II · Reasoning", "qe": "Find the odd one out: Wheat, Rice, Maize, Mustard.", "qh": "विषम चुनिए: गेहूँ, धान, मक्का, सरसों।", "oe": ["Wheat", "Rice", "Maize", "Mustard"], "oh": ["गेहूँ", "धान", "मक्का", "सरसों"], "a": 3, "ee": "Mustard is an oilseed crop while Wheat, Rice, and Maize are cereal crops.", "eh": "सरसों तिलहनी फसल है जबकि गेहूँ, धान और मक्का अनाज फसलें हैं।"}, {"sec": "Part II · Quantitative Aptitude", "qe": "What is 10% of 950 kg of certified seed?", "qh": "950 किग्रा प्रमाणित बीज का 10% कितना होगा?", "oe": ["95 kg", "110 kg", "85 kg", "120 kg"], "oh": ["95 किग्रा", "110 किग्रा", "85 किग्रा", "120 किग्रा"], "a": 0, "ee": "(10/100) × 950 = 95 kg.", "eh": "(10/100) × 950 = 95 किग्रा।"}, {"sec": "Part II · MS Office & Computer", "qe": "Which keyboard shortcut is used to 'Undo' the last action in MS Office?", "qh": "MS Office में अंतिम कार्य को 'Undo' करने की शॉर्टकट कुंजी क्या है?", "oe": ["Ctrl + Z", "Ctrl + Y", "Ctrl + X", "Ctrl + C"], "oh": ["Ctrl + Z", "Ctrl + Y", "Ctrl + X", "Ctrl + C"], "a": 0, "ee": "Ctrl + Z undoes the last action; Ctrl + Y redoes it.", "eh": "Ctrl + Z से Undo तथा Ctrl + Y से Redo होता है।"}];
+const TOTAL_SECS = 1200;
+let cur = 0, lang = 'en', submitted = false, secsLeft = TOTAL_SECS;
+let answers = new Array(QS.length).fill(null);
+let reviews = new Array(QS.length).fill(false);
+
+const timerEl = document.getElementById('timer');
+let tHandle = setInterval(() => {
+  if (submitted) return;
+  secsLeft = Math.max(0, secsLeft - 1);
+  const m = String(Math.floor(secsLeft / 60)).padStart(2, '0');
+  const s = String(secsLeft % 60).padStart(2, '0');
+  timerEl.textContent = '⏱ ' + m + ':' + s;
+  if (secsLeft === 0) submitTest();
+}, 1000);
+
+function toggleLang() {
+  lang = lang === 'en' ? 'hi' : 'en';
+  document.getElementById('langBtn').textContent = lang === 'en' ? 'हिन्दी में देखें' : 'Switch to English';
+  render();
+}
+
+function selectOpt(idx) {
+  if (submitted) return;
+  answers[cur] = idx;
+  render();
+}
+
+function clearAns() {
+  if (submitted) return;
+  answers[cur] = null;
+  render();
+}
+
+function toggleReview() {
+  if (submitted) return;
+  reviews[cur] = !reviews[cur];
+  render();
+}
+
+function go(idx) {
+  if (idx < 0 || idx >= QS.length) return;
+  cur = idx;
+  render();
+}
+
+function submitTest() {
+  if (submitted) return;
+  submitted = true;
+  let right = 0, wrong = 0, unatt = 0;
+  QS.forEach((q, i) => {
+    if (answers[i] === null) unatt++;
+    else if (answers[i] === q.a) right++;
+    else wrong++;
+  });
+  const score = (right * 1.0 - wrong * 0.25).toFixed(2);
+  const pct = ((score / QS.length) * 100).toFixed(1);
+  const status = parseFloat(pct) >= 35 ? 'QUALIFIED (≥35%)' : 'NEEDS REVISION (<35%)';
+  const sum = document.getElementById('summaryBox');
+  sum.style.display = 'block';
+  sum.innerHTML = `
+    <div style="font-size:17px;font-weight:800;color:var(--blue-dark);">NSC CBT Result · ${status}</div>
+    <div class="stats">
+      <div class="stat"><div class="stat-val">${score} / ${QS.length}</div><div class="stat-lbl">Net Score (+1/−0.25)</div></div>
+      <div class="stat"><div class="stat-val" style="color:var(--green)">${right}</div><div class="stat-lbl">Correct</div></div>
+      <div class="stat"><div class="stat-val" style="color:var(--red)">${wrong}</div><div class="stat-lbl">Wrong (−${(wrong*0.25).toFixed(2)})</div></div>
+      <div class="stat"><div class="stat-val">${unatt}</div><div class="stat-lbl">Skipped</div></div>
+      <div class="stat"><div class="stat-val">${pct}%</div><div class="stat-lbl">Percentage</div></div>
+    </div>`;
+  render();
+}
+
+function restartTest() {
+  submitted = false; secsLeft = TOTAL_SECS; cur = 0;
+  answers.fill(null); reviews.fill(false);
+  document.getElementById('summaryBox').style.display = 'none';
+  render();
+}
+
+function render() {
+  const q = QS[cur];
+  document.getElementById('qCounter').textContent = `Question ${cur + 1} / ${QS.length}`;
+  document.getElementById('qSection').textContent = q.sec || 'NSC 2026-27 CBT';
+  document.getElementById('qText').textContent = (lang === 'hi' && q.qh) ? q.qh : q.qe;
+  const opts = (lang === 'hi' && q.oh && q.oh.length === 4) ? q.oh : q.oe;
+  const wrap = document.getElementById('optsWrap');
+  wrap.innerHTML = '';
+  const keys = ['A', 'B', 'C', 'D'];
+  opts.forEach((txt, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'opt';
+    if (submitted) {
+      if (i === q.a) btn.classList.add('correct');
+      else if (answers[cur] === i) btn.classList.add('wrong');
+    } else if (answers[cur] === i) {
+      btn.classList.add('selected');
+    }
+    btn.onclick = () => selectOpt(i);
+    btn.innerHTML = `<span class="opt-key">${keys[i]}</span><span>${txt}</span>`;
+    wrap.appendChild(btn);
+  });
+  const exp = document.getElementById('expBox');
+  if (submitted) {
+    exp.style.display = 'block';
+    const eTxt = (lang === 'hi' && q.eh) ? q.eh : q.ee;
+    exp.innerHTML = `<strong>Solution (${keys[q.a]}):</strong> ${eTxt}`;
+  } else {
+    exp.style.display = 'none';
+  }
+  const pal = document.getElementById('palette');
+  pal.innerHTML = '';
+  QS.forEach((item, i) => {
+    const b = document.createElement('button');
+    b.className = 'p-btn' + (i === cur ? ' cur' : '');
+    if (submitted) {
+      if (answers[i] === item.a) b.classList.add('ok');
+      else if (answers[i] !== null) b.classList.add('bad');
+    } else {
+      if (reviews[i]) b.classList.add('rev');
+      else if (answers[i] !== null) b.classList.add('ans');
+    }
+    b.textContent = i + 1;
+    b.onclick = () => go(i);
+    pal.appendChild(b);
+  });
+}
+render();
+</script>
+</body>
+</html>

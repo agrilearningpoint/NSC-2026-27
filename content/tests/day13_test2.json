@@ -1,0 +1,413 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 13,
+  "date": "2027-01-03",
+  "phase": "Phase 1: Core Part I + Part II Syllabus",
+  "test_key": "test2",
+  "title": "Day 13 Part II Aptitude Test — Part II #13: MS Office — PowerPoint & Internet",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1200,
+  "questions": [
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which shortcut aligns selected text to 'Justify' in MS Word?",
+      "qh": "MS Word में चयनित टेक्स्ट को 'Justify' करने की शॉर्टकट कुंजी क्या है?",
+      "oe": [
+        "Ctrl + J",
+        "Ctrl + E",
+        "Ctrl + L",
+        "Ctrl + R"
+      ],
+      "oh": [
+        "Ctrl + J",
+        "Ctrl + E",
+        "Ctrl + L",
+        "Ctrl + R"
+      ],
+      "a": 0,
+      "ee": "Ctrl+J Justify, Ctrl+E Center, Ctrl+L Left, Ctrl+R Right.",
+      "eh": "Ctrl + J से टेक्स्ट दोनों किनारों पर बराबर (Justify) होता है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which shortcut key is used to save a document in MS Word?",
+      "qh": "MS Word में दस्तावेज़ सेव करने की शॉर्टकट कुंजी क्या है?",
+      "oe": [
+        "Ctrl + S",
+        "Ctrl + P",
+        "Ctrl + V",
+        "Ctrl + Z"
+      ],
+      "oh": [
+        "Ctrl + S",
+        "Ctrl + P",
+        "Ctrl + V",
+        "Ctrl + Z"
+      ],
+      "a": 0,
+      "ee": "Ctrl + S saves the active file; Ctrl + P prints; Ctrl + Z undoes.",
+      "eh": "Ctrl + S से फाइल सेव होती है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which shortcut checks spelling and grammar in MS Word?",
+      "qh": "MS Word में स्पेलिंग और ग्रामर जाँचने की शॉर्टकट कुंजी कौन सी है?",
+      "oe": [
+        "F5",
+        "F7",
+        "F9",
+        "F11"
+      ],
+      "oh": [
+        "F5",
+        "F7",
+        "F9",
+        "F11"
+      ],
+      "a": 1,
+      "ee": "F7 launches the Spelling & Grammar check tool.",
+      "eh": "F7 स्पेलिंग और ग्रामर चेक खोलती है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In MS Excel, the intersection of a row and a column is called a:",
+      "qh": "MS Excel में एक पंक्ति (row) और एक स्तंभ (column) के प्रतिच्छेदन को क्या कहते हैं?",
+      "oe": [
+        "Cell",
+        "Sheet",
+        "Formula",
+        "Ribbon"
+      ],
+      "oh": [
+        "सेल (Cell)",
+        "शीट",
+        "फॉर्मूला",
+        "रिबन"
+      ],
+      "a": 0,
+      "ee": "Each cell has a unique address like A1 or C5.",
+      "eh": "पंक्ति और स्तंभ का मिलन बिंदु सेल (Cell) कहलाता है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In MS Excel, which function calculates the arithmetic mean of a cell range?",
+      "qh": "MS Excel में सेल रेंज का अंकगणितीय औसत निकालने वाला फंक्शन कौन सा है?",
+      "oe": [
+        "=SUM()",
+        "=AVERAGE()",
+        "=COUNT()",
+        "=MAX()"
+      ],
+      "oh": [
+        "=SUM()",
+        "=AVERAGE()",
+        "=COUNT()",
+        "=MAX()"
+      ],
+      "a": 1,
+      "ee": "=AVERAGE(A1:A10) computes the arithmetic mean.",
+      "eh": "=AVERAGE() चयनित सेल का औसत निकालता है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In MS Excel, every formula must begin with which symbol?",
+      "qh": "MS Excel में प्रत्येक फॉर्मूला किस चिह्न से शुरू होना चाहिए?",
+      "oe": [
+        "=",
+        "#",
+        "@",
+        "$"
+      ],
+      "oh": [
+        "=",
+        "#",
+        "@",
+        "$"
+      ],
+      "a": 0,
+      "ee": "All Excel formulas start with the equals sign (=).",
+      "eh": "Excel में सभी फॉर्मूले (=) चिह्न से शुरू होते हैं।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Who is revered as the 'Father of the Green Revolution in India'?",
+      "qh": "भारत में 'हरित क्रांति के जनक' किसे कहा जाता है?",
+      "oe": [
+        "Dr. M.S. Swaminathan",
+        "Dr. Verghese Kurien",
+        "Dr. B.P. Pal",
+        "Dr. Norman Borlaug"
+      ],
+      "oh": [
+        "डॉ. एम.एस. स्वामीनाथन",
+        "डॉ. वर्गीज कुरियन",
+        "डॉ. बी.पी. पाल",
+        "डॉ. नॉर्मन बोरलॉग"
+      ],
+      "a": 0,
+      "ee": "Dr. M.S. Swaminathan (Bharat Ratna) spearheaded India's Green Revolution.",
+      "eh": "भारत रत्न डॉ. एम.एस. स्वामीनाथन भारत में हरित क्रांति के जनक हैं।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Which Article of the Indian Constitution deals with the Finance Commission?",
+      "qh": "भारतीय संविधान का कौन सा अनुच्छेद वित्त आयोग से संबंधित है?",
+      "oe": [
+        "Article 280",
+        "Article 324",
+        "Article 110",
+        "Article 356"
+      ],
+      "oh": [
+        "अनुच्छेद 280",
+        "अनुच्छेद 324",
+        "अनुच्छेद 110",
+        "अनुच्छेद 356"
+      ],
+      "a": 0,
+      "ee": "Article 280 provides for the Finance Commission constituted every 5 years.",
+      "eh": "अनुच्छेद 280 के अंतर्गत राष्ट्रपति द्वारा वित्त आयोग का गठन किया जाता है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 13, 27, 42, 58, 75, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 13, 27, 42, 58, 75, ?",
+      "oe": [
+        "98",
+        "95",
+        "90",
+        "93"
+      ],
+      "oh": [
+        "98",
+        "95",
+        "90",
+        "93"
+      ],
+      "a": 3,
+      "ee": "Consecutive differences increase by +1 each step; adding 18 gives 93.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 75 + 18 = 93।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Pointing to a man, Riya said, 'He is the only son of my grandfather's only son.' How is he related to Riya?",
+      "qh": "एक पुरुष की ओर इशारा करते हुए रिया ने कहा, 'वह मेरे दादा के इकलौते पुत्र का इकलौता पुत्र है।' वह रिया का क्या है?",
+      "oe": [
+        "Brother",
+        "Uncle",
+        "Father",
+        "Cousin"
+      ],
+      "oh": [
+        "भाई",
+        "चाचा",
+        "पिता",
+        "चचेरा भाई"
+      ],
+      "a": 0,
+      "ee": "Grandfather's only son is Riya's father; father's only son is Riya's brother.",
+      "eh": "दादा का इकलौता पुत्र रिया का पिता है, और पिता का इकलौता पुत्र रिया का भाई है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which function key starts a Slide Show from the beginning in MS PowerPoint?",
+      "qh": "MS PowerPoint में शुरुआत से स्लाइड शो चलाने हेतु कौन सी फंक्शन कुंजी है?",
+      "oe": [
+        "F2",
+        "F5",
+        "F7",
+        "F12"
+      ],
+      "oh": [
+        "F2",
+        "F5",
+        "F7",
+        "F12"
+      ],
+      "a": 1,
+      "ee": "F5 starts from slide 1; Shift+F5 starts from current slide.",
+      "eh": "F5 से पहली स्लाइड से स्लाइड शो शुरू होता है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "What does HTTP stand for in web browsing?",
+      "qh": "वेब ब्राउज़िंग में HTTP का पूर्ण रूप क्या है?",
+      "oe": [
+        "HyperText Transfer Protocol",
+        "High Tech Text Process",
+        "Hyper Transfer Text Path",
+        "Host Terminal Transfer Port"
+      ],
+      "oh": [
+        "हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल",
+        "हाई टेक टेक्स्ट प्रोसेस",
+        "हाइपर ट्रांसफर टेक्स्ट पाथ",
+        "होस्ट टर्मिनल पोर्ट"
+      ],
+      "a": 0,
+      "ee": "HTTP is the foundational protocol for transferring web pages.",
+      "eh": "HTTP का पूर्ण रूप हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 17, 35, 54, 74, 95, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 17, 35, 54, 74, 95, ?",
+      "oe": [
+        "122",
+        "119",
+        "114",
+        "117"
+      ],
+      "oh": [
+        "122",
+        "119",
+        "114",
+        "117"
+      ],
+      "a": 3,
+      "ee": "Consecutive differences increase by +1 each step; adding 22 gives 117.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 95 + 22 = 117।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which keyboard shortcut is used to 'Undo' the last action in MS Office?",
+      "qh": "MS Office में अंतिम कार्य को 'Undo' करने की शॉर्टकट कुंजी क्या है?",
+      "oe": [
+        "Ctrl + Z",
+        "Ctrl + Y",
+        "Ctrl + X",
+        "Ctrl + C"
+      ],
+      "oh": [
+        "Ctrl + Z",
+        "Ctrl + Y",
+        "Ctrl + X",
+        "Ctrl + C"
+      ],
+      "a": 0,
+      "ee": "Ctrl + Z undoes the last action; Ctrl + Y redoes it.",
+      "eh": "Ctrl + Z से Undo तथा Ctrl + Y से Redo होता है।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Under PM-KISAN scheme, eligible farmer families receive annual direct income support of:",
+      "qh": "पीएम-किसान योजना के अंतर्गत पात्र किसान परिवारों को प्रति वर्ष कितनी सहायता राशि मिलती है?",
+      "oe": [
+        "₹6,000 in 3 installments",
+        "₹10,000 in 2 installments",
+        "₹4,000 in 4 installments",
+        "₹12,000 in 1 installment"
+      ],
+      "oh": [
+        "₹6,000 (3 किस्तों में)",
+        "₹10,000 (2 किस्तों में)",
+        "₹4,000 (4 किस्तों में)",
+        "₹12,000 (1 किस्त में)"
+      ],
+      "a": 0,
+      "ee": "PM-KISAN provides ₹6,000/year in three equal installments of ₹2,000 via DBT.",
+      "eh": "पीएम-किसान में ₹2,000 की तीन किस्तों में प्रति वर्ष ₹6,000 सीधे खाते में मिलते हैं।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 15% of 1000 kg of certified seed?",
+      "qh": "1000 किग्रा प्रमाणित बीज का 15% कितना होगा?",
+      "oe": [
+        "165 kg",
+        "150 kg",
+        "140 kg",
+        "175 kg"
+      ],
+      "oh": [
+        "165 किग्रा",
+        "150 किग्रा",
+        "140 किग्रा",
+        "175 किग्रा"
+      ],
+      "a": 1,
+      "ee": "(15/100) × 1000 = 150 kg.",
+      "eh": "(15/100) × 1000 = 150 किग्रा।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Choose the passive voice of: 'Farmers sow wheat in November.'",
+      "qh": "Passive voice चुनें: 'Farmers sow wheat in November.'",
+      "oe": [
+        "Wheat is sown by farmers in November.",
+        "Wheat was sown by farmers in November.",
+        "Wheat is sowing by farmers.",
+        "Wheat has been sow by farmers."
+      ],
+      "oh": [
+        "Wheat is sown by farmers in November.",
+        "Wheat was sown by farmers in November.",
+        "Wheat is sowing by farmers.",
+        "Wheat has been sow by farmers."
+      ],
+      "a": 0,
+      "ee": "Simple present active converts to 'is/are + V3 (sown)'.",
+      "eh": "Simple Present का Passive 'is + V3 (sown)' होता है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 25% of 850 kg of certified seed?",
+      "qh": "850 किग्रा प्रमाणित बीज का 25% कितना होगा?",
+      "oe": [
+        "202 kg",
+        "227 kg",
+        "212 kg",
+        "237 kg"
+      ],
+      "oh": [
+        "202 किग्रा",
+        "227 किग्रा",
+        "212 किग्रा",
+        "237 किग्रा"
+      ],
+      "a": 2,
+      "ee": "(25/100) × 850 = 212 kg.",
+      "eh": "(25/100) × 850 = 212 किग्रा।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "The Central Rice Research Institute (NRRI) is located at:",
+      "qh": "राष्ट्रीय चावल अनुसंधान संस्थान (NRRI) कहाँ स्थित है?",
+      "oe": [
+        "Cuttack, Odisha",
+        "Coimbatore",
+        "Jodhpur",
+        "Shimla"
+      ],
+      "oh": [
+        "कटक, ओडिशा",
+        "कोयंबटूर",
+        "जोधपुर",
+        "शिमला"
+      ],
+      "a": 0,
+      "ee": "ICAR-National Rice Research Institute (NRRI) is located in Cuttack, Odisha.",
+      "eh": "राष्ट्रीय चावल अनुसंधान संस्थान कटक, ओडिशा में स्थित है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "What is the default file extension of modern MS Word documents?",
+      "qh": "आधुनिक MS Word दस्तावेज़ों का डिफ़ॉल्ट फाइल एक्सटेंशन क्या है?",
+      "oe": [
+        ".docx",
+        ".xlsx",
+        ".pptx",
+        ".pdf"
+      ],
+      "oh": [
+        ".docx",
+        ".xlsx",
+        ".pptx",
+        ".pdf"
+      ],
+      "a": 0,
+      "ee": ".docx is Word, .xlsx is Excel, and .pptx is PowerPoint.",
+      "eh": "MS Word का डिफ़ॉल्ट एक्सटेंशन .docx है।"
+    }
+  ]
+}

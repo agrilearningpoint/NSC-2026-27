@@ -1,0 +1,613 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 44,
+  "date": "2027-02-03",
+  "phase": "Phase 3: Sectional Speed Drills (70+30 Split)",
+  "test_key": "sec3",
+  "title": "Part II Timed Sectional Drill #04 (30 Qs · 30 Min)",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1800,
+  "questions": [
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 12, 25, 39, 54, 70, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 12, 25, 39, 54, 70, ?",
+      "oe": [
+        "84",
+        "89",
+        "87",
+        "92"
+      ],
+      "oh": [
+        "84",
+        "89",
+        "87",
+        "92"
+      ],
+      "a": 2,
+      "ee": "Consecutive differences increase by +1 each step; adding 17 gives 87.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 70 + 17 = 87।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 13, 27, 42, 58, 75, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 13, 27, 42, 58, 75, ?",
+      "oe": [
+        "98",
+        "95",
+        "90",
+        "93"
+      ],
+      "oh": [
+        "98",
+        "95",
+        "90",
+        "93"
+      ],
+      "a": 3,
+      "ee": "Consecutive differences increase by +1 each step; adding 18 gives 93.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 75 + 18 = 93।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "A farmer walks 4 km North, then turns right and walks 3 km East. How far is he from the starting point?",
+      "qh": "एक किसान 4 किमी उत्तर चलता है, फिर दाएँ मुड़कर 3 किमी पूर्व चलता है। वह प्रारंभिक बिंदु से कितनी दूर है?",
+      "oe": [
+        "5 km",
+        "7 km",
+        "6 km",
+        "4.5 km"
+      ],
+      "oh": [
+        "5 किमी",
+        "7 किमी",
+        "6 किमी",
+        "4.5 किमी"
+      ],
+      "a": 0,
+      "ee": "By Pythagoras theorem: sqrt(4² + 3²) = sqrt(25) = 5 km.",
+      "eh": "पाइथागोरस प्रमेय से √(4² + 3²) = 5 किमी।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 16, 33, 51, 70, 90, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 16, 33, 51, 70, 90, ?",
+      "oe": [
+        "108",
+        "113",
+        "111",
+        "116"
+      ],
+      "oh": [
+        "108",
+        "113",
+        "111",
+        "116"
+      ],
+      "a": 2,
+      "ee": "Consecutive differences increase by +1 each step; adding 21 gives 111.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 90 + 21 = 111।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 14, 29, 45, 62, 80, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 14, 29, 45, 62, 80, ?",
+      "oe": [
+        "99",
+        "101",
+        "96",
+        "104"
+      ],
+      "oh": [
+        "99",
+        "101",
+        "96",
+        "104"
+      ],
+      "a": 0,
+      "ee": "Consecutive differences increase by +1 each step; adding 19 gives 99.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 80 + 19 = 99।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 10% of 700 kg of certified seed?",
+      "qh": "700 किग्रा प्रमाणित बीज का 10% कितना होगा?",
+      "oe": [
+        "95 kg",
+        "85 kg",
+        "60 kg",
+        "70 kg"
+      ],
+      "oh": [
+        "95 किग्रा",
+        "85 किग्रा",
+        "60 किग्रा",
+        "70 किग्रा"
+      ],
+      "a": 3,
+      "ee": "(10/100) × 700 = 70 kg.",
+      "eh": "(10/100) × 700 = 70 किग्रा।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "A seed bag bought for ₹800 is sold for ₹960. What is the profit percentage?",
+      "qh": "₹800 में खरीदा गया बीज का बैग ₹960 में बेचा गया। लाभ प्रतिशत क्या है?",
+      "oe": [
+        "15%",
+        "20%",
+        "25%",
+        "18%"
+      ],
+      "oh": [
+        "15%",
+        "20%",
+        "25%",
+        "18%"
+      ],
+      "a": 1,
+      "ee": "Profit = 160; Profit % = (160 / 800) × 100 = 20%.",
+      "eh": "लाभ = 160; लाभ % = (160/800)×100 = 20%।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 30% of 1150 kg of certified seed?",
+      "qh": "1150 किग्रा प्रमाणित बीज का 30% कितना होगा?",
+      "oe": [
+        "345 kg",
+        "360 kg",
+        "335 kg",
+        "370 kg"
+      ],
+      "oh": [
+        "345 किग्रा",
+        "360 किग्रा",
+        "335 किग्रा",
+        "370 किग्रा"
+      ],
+      "a": 0,
+      "ee": "(30/100) × 1150 = 345 kg.",
+      "eh": "(30/100) × 1150 = 345 किग्रा।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 25% of 600 kg of certified seed?",
+      "qh": "600 किग्रा प्रमाणित बीज का 25% कितना होगा?",
+      "oe": [
+        "165 kg",
+        "150 kg",
+        "140 kg",
+        "175 kg"
+      ],
+      "oh": [
+        "165 किग्रा",
+        "150 किग्रा",
+        "140 किग्रा",
+        "175 किग्रा"
+      ],
+      "a": 1,
+      "ee": "(25/100) × 600 = 150 kg.",
+      "eh": "(25/100) × 600 = 150 किग्रा।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 10% of 450 kg of certified seed?",
+      "qh": "450 किग्रा प्रमाणित बीज का 10% कितना होगा?",
+      "oe": [
+        "35 kg",
+        "60 kg",
+        "45 kg",
+        "70 kg"
+      ],
+      "oh": [
+        "35 किग्रा",
+        "60 किग्रा",
+        "45 किग्रा",
+        "70 किग्रा"
+      ],
+      "a": 2,
+      "ee": "(10/100) × 450 = 45 kg.",
+      "eh": "(10/100) × 450 = 45 किग्रा।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In MS Excel, the intersection of a row and a column is called a:",
+      "qh": "MS Excel में एक पंक्ति (row) और एक स्तंभ (column) के प्रतिच्छेदन को क्या कहते हैं?",
+      "oe": [
+        "Cell",
+        "Sheet",
+        "Formula",
+        "Ribbon"
+      ],
+      "oh": [
+        "सेल (Cell)",
+        "शीट",
+        "फॉर्मूला",
+        "रिबन"
+      ],
+      "a": 0,
+      "ee": "Each cell has a unique address like A1 or C5.",
+      "eh": "पंक्ति और स्तंभ का मिलन बिंदु सेल (Cell) कहलाता है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In MS Excel, which function calculates the arithmetic mean of a cell range?",
+      "qh": "MS Excel में सेल रेंज का अंकगणितीय औसत निकालने वाला फंक्शन कौन सा है?",
+      "oe": [
+        "=SUM()",
+        "=AVERAGE()",
+        "=COUNT()",
+        "=MAX()"
+      ],
+      "oh": [
+        "=SUM()",
+        "=AVERAGE()",
+        "=COUNT()",
+        "=MAX()"
+      ],
+      "a": 1,
+      "ee": "=AVERAGE(A1:A10) computes the arithmetic mean.",
+      "eh": "=AVERAGE() चयनित सेल का औसत निकालता है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "What does HTTP stand for in web browsing?",
+      "qh": "वेब ब्राउज़िंग में HTTP का पूर्ण रूप क्या है?",
+      "oe": [
+        "HyperText Transfer Protocol",
+        "High Tech Text Process",
+        "Hyper Transfer Text Path",
+        "Host Terminal Transfer Port"
+      ],
+      "oh": [
+        "हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल",
+        "हाई टेक टेक्स्ट प्रोसेस",
+        "हाइपर ट्रांसफर टेक्स्ट पाथ",
+        "होस्ट टर्मिनल पोर्ट"
+      ],
+      "a": 0,
+      "ee": "HTTP is the foundational protocol for transferring web pages.",
+      "eh": "HTTP का पूर्ण रूप हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which function key starts a Slide Show from the beginning in MS PowerPoint?",
+      "qh": "MS PowerPoint में शुरुआत से स्लाइड शो चलाने हेतु कौन सी फंक्शन कुंजी है?",
+      "oe": [
+        "F2",
+        "F5",
+        "F7",
+        "F12"
+      ],
+      "oh": [
+        "F2",
+        "F5",
+        "F7",
+        "F12"
+      ],
+      "a": 1,
+      "ee": "F5 starts from slide 1; Shift+F5 starts from current slide.",
+      "eh": "F5 से पहली स्लाइड से स्लाइड शो शुरू होता है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In MS Excel, every formula must begin with which symbol?",
+      "qh": "MS Excel में प्रत्येक फॉर्मूला किस चिह्न से शुरू होना चाहिए?",
+      "oe": [
+        "=",
+        "#",
+        "@",
+        "$"
+      ],
+      "oh": [
+        "=",
+        "#",
+        "@",
+        "$"
+      ],
+      "a": 0,
+      "ee": "All Excel formulas start with the equals sign (=).",
+      "eh": "Excel में सभी फॉर्मूले (=) चिह्न से शुरू होते हैं।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Fill in the blank: The farmer is proficient ___ modern seed technology.",
+      "qh": "रिक्त स्थान भरें: The farmer is proficient ___ modern seed technology.",
+      "oe": [
+        "in",
+        "at",
+        "on",
+        "to"
+      ],
+      "oh": [
+        "in",
+        "at",
+        "on",
+        "to"
+      ],
+      "a": 0,
+      "ee": "The adjective 'proficient' takes the preposition 'in'.",
+      "eh": "'Proficient' के साथ 'in' प्रीपोजिशन आता है।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Choose the correctly spelled word:",
+      "qh": "सही वर्तनी वाला शब्द चुनें:",
+      "oe": [
+        "Germination",
+        "Germinetion",
+        "Jermination",
+        "Germinasion"
+      ],
+      "oh": [
+        "Germination",
+        "Germinetion",
+        "Jermination",
+        "Germinasion"
+      ],
+      "a": 0,
+      "ee": "'Germination' is the correct spelling.",
+      "eh": "'Germination' सही वर्तनी है।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Select the antonym of 'ARID':",
+      "qh": "'ARID' का विलोम शब्द चुनें:",
+      "oe": [
+        "Humid",
+        "Dry",
+        "Barren",
+        "Parched"
+      ],
+      "oh": [
+        "Humid (आर्द्र)",
+        "Dry",
+        "Barren",
+        "Parched"
+      ],
+      "a": 0,
+      "ee": "Arid means extremely dry; its antonym is humid/moist.",
+      "eh": "Arid (शुष्क) का विलोम Humid (आर्द्र) है।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Select the synonym of 'DORMANT':",
+      "qh": "'DORMANT' का पर्यायवाची शब्द चुनें:",
+      "oe": [
+        "Inactive",
+        "Vigorous",
+        "Rapid",
+        "Fertile"
+      ],
+      "oh": [
+        "Inactive (निष्क्रिय)",
+        "Vigorous",
+        "Rapid",
+        "Fertile"
+      ],
+      "a": 0,
+      "ee": "Dormant means temporarily inactive or resting.",
+      "eh": "Dormant का अर्थ निष्क्रिय या सुषुप्त होता है।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Fill in the blank: Good quality seeds are essential ___ higher crop yield.",
+      "qh": "रिक्त स्थान भरें: Good quality seeds are essential ___ higher crop yield.",
+      "oe": [
+        "for",
+        "by",
+        "from",
+        "into"
+      ],
+      "oh": [
+        "for",
+        "by",
+        "from",
+        "into"
+      ],
+      "a": 0,
+      "ee": "'Essential for' expresses necessity for an outcome.",
+      "eh": "'Essential' के साथ 'for' का प्रयोग होता है।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "The Central Rice Research Institute (NRRI) is located at:",
+      "qh": "राष्ट्रीय चावल अनुसंधान संस्थान (NRRI) कहाँ स्थित है?",
+      "oe": [
+        "Cuttack, Odisha",
+        "Coimbatore",
+        "Jodhpur",
+        "Shimla"
+      ],
+      "oh": [
+        "कटक, ओडिशा",
+        "कोयंबटूर",
+        "जोधपुर",
+        "शिमला"
+      ],
+      "a": 0,
+      "ee": "ICAR-National Rice Research Institute (NRRI) is located in Cuttack, Odisha.",
+      "eh": "राष्ट्रीय चावल अनुसंधान संस्थान कटक, ओडिशा में स्थित है।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Which Indian river is known as the 'Sorrow of Bihar'?",
+      "qh": "किस भारतीय नदी को 'बिहार का शोक' कहा जाता है?",
+      "oe": [
+        "Kosi",
+        "Damodar",
+        "Ganga",
+        "Son"
+      ],
+      "oh": [
+        "कोसी",
+        "दामोदर",
+        "गंगा",
+        "सोन"
+      ],
+      "a": 0,
+      "ee": "Kosi river frequently shifts its course causing severe floods in north Bihar.",
+      "eh": "कोसी नदी मार्ग बदलने व बाढ़ के कारण बिहार का शोक कहलाती है।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "The headquarters of National Seeds Corporation (NSC) is located in:",
+      "qh": "राष्ट्रीय बीज निगम (NSC) का मुख्यालय कहाँ स्थित है?",
+      "oe": [
+        "New Delhi (Beej Bhavan)",
+        "Mumbai",
+        "Lucknow",
+        "Jaipur"
+      ],
+      "oh": [
+        "नई दिल्ली (बीज भवन)",
+        "मुंबई",
+        "लखनऊ",
+        "जयपुर"
+      ],
+      "a": 0,
+      "ee": "NSC head office is at Beej Bhavan, Pusa Complex, New Delhi.",
+      "eh": "NSC का मुख्यालय बीज भवन, पूसा कॉम्प्लेक्स, नई दिल्ली में स्थित है।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Operation Flood (White Revolution) in India was led by:",
+      "qh": "भारत में ऑपरेशन फ्लड (श्वेत क्रांति) का नेतृत्व किसने किया?",
+      "oe": [
+        "Dr. Verghese Kurien",
+        "Dr. M.S. Swaminathan",
+        "Dr. Hiralal Chaudhuri",
+        "Sam Pitroda"
+      ],
+      "oh": [
+        "डॉ. वर्गीज कुरियन",
+        "डॉ. एम.एस. स्वामीनाथन",
+        "डॉ. हीरालाल चौधरी",
+        "सैम पित्रोदा"
+      ],
+      "a": 0,
+      "ee": "Dr. Verghese Kurien made India the world's largest milk producer.",
+      "eh": "डॉ. वर्गीज कुरियन को भारत में श्वेत क्रांति का जनक कहा जाता है।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Which state is the largest producer of Wheat in India?",
+      "qh": "भारत में गेहूँ का सर्वाधिक उत्पादन करने वाला राज्य कौन सा है?",
+      "oe": [
+        "Uttar Pradesh",
+        "Punjab",
+        "Haryana",
+        "Bihar"
+      ],
+      "oh": [
+        "उत्तर प्रदेश",
+        "पंजाब",
+        "हरियाणा",
+        "बिहार"
+      ],
+      "a": 0,
+      "ee": "Uttar Pradesh leads India in total wheat production; Punjab leads in productivity (yield/ha).",
+      "eh": "उत्तर प्रदेश कुल गेहूँ उत्पादन में प्रथम है जबकि पंजाब उत्पादकता में प्रथम है।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Under Pradhan Mantri Fasal Bima Yojana (PMFBY), the uniform farmer premium for Kharif crops is:",
+      "qh": "प्रधानमंत्री फसल बीमा योजना (PMFBY) में खरीफ फसलों हेतु किसान प्रीमियम दर कितनी है?",
+      "oe": [
+        "2.0%",
+        "1.5%",
+        "5.0%",
+        "3.5%"
+      ],
+      "oh": [
+        "2.0%",
+        "1.5%",
+        "5.0%",
+        "3.5%"
+      ],
+      "a": 0,
+      "ee": "PMFBY caps farmer premium at 2% for Kharif, 1.5% for Rabi, and 5% for commercial/horticultural crops.",
+      "eh": "PMFBY में खरीफ हेतु 2%, रबी हेतु 1.5% और बागवानी फसलों हेतु 5% प्रीमियम है।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "The International Year of Millets (Shree Anna) was celebrated globally in:",
+      "qh": "अंतर्राष्ट्रीय मोटा अनाज वर्ष (श्री अन्न) विश्व स्तर पर किस वर्ष मनाया गया?",
+      "oe": [
+        "2023",
+        "2021",
+        "2025",
+        "2020"
+      ],
+      "oh": [
+        "2023",
+        "2021",
+        "2025",
+        "2020"
+      ],
+      "a": 0,
+      "ee": "UN declared 2023 as the International Year of Millets on India's proposal.",
+      "eh": "भारत के प्रस्ताव पर संयुक्त राष्ट्र ने 2023 को अंतर्राष्ट्रीय मिलेट वर्ष घोषित किया।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Soil Health Card (SHC) scheme was launched in 2015 from which state?",
+      "qh": "मृदा स्वास्थ्य कार्ड (SHC) योजना 2015 में किस राज्य से शुरू की गई थी?",
+      "oe": [
+        "Rajasthan (Suratgarh)",
+        "Gujarat",
+        "Punjab",
+        "Madhya Pradesh"
+      ],
+      "oh": [
+        "राजस्थान (सूरतगढ़)",
+        "गुजरात",
+        "पंजाब",
+        "मध्य प्रदेश"
+      ],
+      "a": 0,
+      "ee": "Launched on 19 Feb 2015 at Suratgarh, Rajasthan; evaluates 12 soil parameters.",
+      "eh": "19 फरवरी 2015 को सूरतगढ़ (राजस्थान) से शुरू हुई; यह 12 मृदा मानकों की जाँच करती है।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Which digital portal tracks seed traceability from Breeder to Certified seed in India?",
+      "qh": "भारत में प्रजनक से प्रमाणित बीज तक ट्रेसेबिलिटी हेतु कौन सा डिजिटल पोर्टल है?",
+      "oe": [
+        "SATHI Portal",
+        "e-NAM Portal",
+        "PM-KUSUM",
+        "BHIM Portal"
+      ],
+      "oh": [
+        "साथी (SATHI) पोर्टल",
+        "ई-नाम पोर्टल",
+        "पीएम-कुसुम",
+        "भीम पोर्टल"
+      ],
+      "a": 0,
+      "ee": "SATHI (Seed Traceability, Authentication and Holistic Inventory) ensures QR-verified seed quality.",
+      "eh": "SATHI पोर्टल क्यूआर कोड द्वारा बीज की शुद्धता और ट्रेसेबिलिटी सुनिश्चित करता है।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Kisan Credit Card (KCC) scheme was introduced in 1998 based on the committee of:",
+      "qh": "किसान क्रेडिट कार्ड (KCC) योजना 1998 में किस समिति की सिफारिश पर शुरू हुई?",
+      "oe": [
+        "R.V. Gupta Committee",
+        "Swaminathan Committee",
+        "Ashok Dalwai Committee",
+        "Shanta Kumar Committee"
+      ],
+      "oh": [
+        "आर.वी. गुप्ता समिति",
+        "स्वामीनाथन समिति",
+        "अशोक दलवई समिति",
+        "शांता कुमार समिति"
+      ],
+      "a": 0,
+      "ee": "KCC was introduced in August 1998 by NABARD on R.V. Gupta Committee recommendations.",
+      "eh": "आर.वी. गुप्ता समिति की सिफारिश पर अगस्त 1998 में KCC योजना प्रारंभ हुई।"
+    }
+  ]
+}

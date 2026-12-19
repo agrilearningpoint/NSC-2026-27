@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Day 12 Part I Test — Agronomy VI: Weed Management &amp; Herbicide Classification · NSC 2026-27 CBT</title>
+<style>
+  :root {
+    --blue: #1D4ED8; --blue-dark: #1E3A8A; --blue-soft: #EFF6FF;
+    --orange: #EA580C; --orange-soft: #FFF7ED;
+    --teal: #0D9488; --teal-soft: #F0FDFA;
+    --purple: #6D28D9; --red: #DC2626; --green: #16A34A;
+    --bg: #F8FAFC; --card: #FFFFFF; --text: #0F172A; --muted: #475569; --border: #CBD5E1;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans Devanagari', sans-serif; background: var(--bg); color: var(--text); }
+  header {
+    background: linear-gradient(135deg, #0F172A 0%, #1E3A8A 65%, #1D4ED8 100%);
+    color: #fff; padding: 12px 16px; border-bottom: 4px solid #F97316;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    position: sticky; top: 0; z-index: 50;
+  }
+  .brand { font-size: 12px; font-weight: 800; letter-spacing: .06em; color: #FDBA74; text-transform: uppercase; }
+  .title { font-size: 16px; font-weight: 800; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .pill { background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.28); padding: 5px 10px; border-radius: 999px; font-size: 13px; font-weight: 700; }
+  .btn { border: none; border-radius: 8px; padding: 8px 13px; font-size: 13px; font-weight: 700; cursor: pointer; transition: .15s; }
+  .btn-lang { background: #F97316; color: #fff; }
+  .btn-submit { background: #10B981; color: #fff; }
+  .btn-nav { background: var(--blue); color: #fff; }
+  .btn-outline { background: #fff; color: var(--blue-dark); border: 1.5px solid var(--blue); }
+  .btn-review { background: var(--purple); color: #fff; }
+  .layout { max-width: 1120px; margin: 16px auto; padding: 0 12px; display: grid; grid-template-columns: 1fr 290px; gap: 16px; }
+  @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; box-shadow: 0 2px 10px rgba(15,23,42,.05); }
+  .q-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1.5px solid #E2E8F0; }
+  .sec-badge { background: var(--blue-soft); color: var(--blue-dark); font-size: 12px; font-weight: 800; padding: 4px 10px; border-radius: 999px; }
+  .mark-badge { background: var(--orange-soft); color: var(--orange); font-size: 12px; font-weight: 800; padding: 4px 10px; border-radius: 999px; }
+  .q-text { font-size: 17px; font-weight: 700; line-height: 1.5; margin-bottom: 14px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px; width: 100%; text-align: left;
+    padding: 11px 13px; margin-bottom: 9px; border: 1.5px solid var(--border); border-radius: 10px;
+    background: #fff; font-size: 15px; line-height: 1.4; cursor: pointer; color: var(--text);
+  }
+  .opt:hover { border-color: var(--blue); background: var(--blue-soft); }
+  .opt.selected { border-color: var(--blue); background: #DBEAFE; font-weight: 700; }
+  .opt.correct { border-color: var(--green); background: #DCFCE7; font-weight: 700; }
+  .opt.wrong { border-color: var(--red); background: #FEE2E2; font-weight: 700; }
+  .opt-key { min-width: 26px; height: 26px; border-radius: 50%; background: #E2E8F0; color: var(--text); display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 13px; flex-shrink: 0; }
+  .opt.selected .opt-key { background: var(--blue); color: #fff; }
+  .exp-box { display: none; margin-top: 12px; padding: 12px 14px; border-radius: 10px; background: var(--teal-soft); border-left: 4px solid var(--teal); font-size: 14.5px; line-height: 1.45; }
+  .nav-bar { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-top: 16px; padding-top: 12px; border-top: 1px solid #E2E8F0; }
+  .palette { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-top: 10px; max-height: 360px; overflow-y: auto; }
+  .p-btn { padding: 7px 0; border-radius: 7px; border: 1px solid var(--border); background: #fff; font-weight: 700; font-size: 12.5px; cursor: pointer; }
+  .p-btn.cur { outline: 2.5px solid var(--orange); }
+  .p-btn.ans { background: var(--teal); color: #fff; border-color: var(--teal); }
+  .p-btn.rev { background: var(--purple); color: #fff; border-color: var(--purple); }
+  .p-btn.ok { background: var(--green); color: #fff; border-color: var(--green); }
+  .p-btn.bad { background: var(--red); color: #fff; border-color: var(--red); }
+  .summary { display: none; margin-bottom: 14px; background: linear-gradient(135deg, #EFF6FF, #F0FDFA); border: 2px solid var(--blue); border-radius: 12px; padding: 16px; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin-top: 10px; }
+  .stat { background: #fff; border: 1px solid var(--border); border-radius: 9px; padding: 10px; text-align: center; }
+  .stat-val { font-size: 20px; font-weight: 800; color: var(--blue-dark); }
+  .stat-lbl { font-size: 12px; color: var(--muted); font-weight: 700; }
+  footer { text-align: center; padding: 16px; font-size: 12.5px; color: var(--muted); font-weight: 600; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <div class="brand">AGRI QUIZ WORLD · NSC 2026–27 TRAINEE AGRICULTURE CBT · DAY 12</div>
+    <div class="title">Day 12 Part I Test — Agronomy VI: Weed Management &amp; Herbicide Classification</div>
+  </div>
+  <div class="controls">
+    <span class="pill" id="timer">⏱ 22:00</span>
+    <span class="pill">+1 / −0.25</span>
+    <button class="btn btn-lang" id="langBtn" onclick="toggleLang()">हिन्दी / EN</button>
+    <button class="btn btn-submit" id="submitBtn" onclick="submitTest()">Submit CBT</button>
+  </div>
+</header>
+
+<div class="layout">
+  <div>
+    <div class="summary" id="summaryBox"></div>
+    <div class="card">
+      <div class="q-meta">
+        <span class="sec-badge" id="qCounter">Question 1 / 25</span>
+        <span class="mark-badge" id="qSection">Phase 1: Core Part I + Part II Syllabus</span>
+      </div>
+      <div class="q-text" id="qText"></div>
+      <div id="optsWrap"></div>
+      <div class="exp-box" id="expBox"></div>
+      <div class="nav-bar">
+        <button class="btn btn-outline" onclick="go(cur - 1)">← Previous</button>
+        <button class="btn btn-outline" onclick="clearAns()">Clear</button>
+        <button class="btn btn-review" onclick="toggleReview()">Mark Review</button>
+        <button class="btn btn-nav" onclick="go(cur + 1)">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div style="font-weight:800;font-size:14px;color:var(--blue-dark);">Question Palette (25 Qs)</div>
+    <div style="font-size:12px;color:var(--muted);margin-top:4px;">Teal: Answered · Purple: Review</div>
+    <div class="palette" id="palette"></div>
+    <button class="btn btn-outline" style="width:100%;margin-top:12px;" onclick="restartTest()">Reset / Retest</button>
+  </div>
+</div>
+
+<footer>NSC 2026–27 Automated CBT Batch · Official +1 / −0.25 Pattern · AGRI QUIZ WORLD · By Satyam Sir &amp; Team</footer>
+
+<script>
+const QS = [{"sec": "Part I · Seed Science", "qe": "What is the standard validity period of a certified seed lot tag from the date of test?", "qh": "परीक्षण की तिथि से प्रमाणित बीज लॉट टैग की मानक वैधता अवधि कितनी होती है?", "oe": ["3 months", "6 months", "9 months", "18 months"], "oh": ["3 माह", "6 माह", "9 माह", "18 माह"], "a": 2, "ee": "Initial certification validity is 9 months, extendable by 6 months after re-testing.", "eh": "प्रारंभिक प्रमाणन वैधता 9 माह होती है जिसे पुनः परीक्षण पर 6 माह बढ़ाया जा सकता है।"}, {"sec": "Part I · Genetics & Breeding", "qe": "H-4, the world's first commercial cotton hybrid, was developed in India by:", "qh": "विश्व की प्रथम व्यावसायिक संकर कपास किस्म H-4 भारत में किसके द्वारा विकसित की गई?", "oe": ["Dr. C.T. Patel", "Dr. M.S. Swaminathan", "Dr. B.P. Pal", "Dr. Pushkarnath"], "oh": ["डॉ. सी.टी. पटेल", "डॉ. एम.एस. स्वामीनाथन", "डॉ. बी.पी. पाल", "डॉ. पुष्करनाथ"], "a": 0, "ee": "Dr. C.T. Patel developed Hybrid-4 (Gujarat-67 × American Nectariless) in 1970 at Surat.", "eh": "डॉ. सी.टी. पटेल ने 1970 में सूरत में विश्व की प्रथम संकर कपास H-4 विकसित की।"}, {"sec": "Part I · Agronomy", "qe": "The optimum depth of sowing for dwarf Mexican wheat varieties is:", "qh": "बौनी मैक्सिकन गेहूँ किस्मों की बुवाई की उपयुक्त गहराई कितनी होती है?", "oe": ["2–3 cm", "4–5 cm", "8–10 cm", "12–15 cm"], "oh": ["2–3 सेमी", "4–5 सेमी", "8–10 सेमी", "12–15 सेमी"], "a": 1, "ee": "Dwarf wheat has a short coleoptile (~5 cm), so sowing deeper than 5 cm reduces emergence.", "eh": "बौने गेहूँ का कोलियोप्टाइल छोटा होता है, अतः 4–5 सेमी गहराई पर बुवाई सर्वोत्तम है।"}, {"sec": "Part I · Seed Science", "qe": "Black layer formation at the kernel base is the field indicator of physiological maturity in:", "qh": "दाने के आधार पर काली परत (Black layer) बनना किस फसल में कायिक परिपक्वता का सूचक है?", "oe": ["Wheat and barley", "Maize and sorghum", "Chickpea and lentil", "Mustard and sesame"], "oh": ["गेहूँ और जौ", "मक्का और ज्वार", "चना और मसूर", "सरसों और तिल"], "a": 1, "ee": "Placental black layer formation marks maximum dry weight (PM) in maize and sorghum.", "eh": "मक्का और ज्वार में काली परत बनना अधिकतम शुष्क भार (कायिक परिपक्वता) का स्पष्ट संकेत है।"}, {"sec": "Part I · Agronomy", "qe": "The Land Equivalent Ratio (LER) greater than 1.0 in intercropping indicates:", "qh": "अंतरफसली खेती में 1.0 से अधिक भूमि समतुल्य अनुपात (LER) क्या दर्शाता है?", "oe": ["Yield disadvantage", "Yield advantage over sole crop", "Equal yield to monocrop", "Complete crop failure"], "oh": ["उपज हानि", "एकल फसल से अधिक उपज लाभ", "एकल फसल के बराबर उपज", "फसल विफलता"], "a": 1, "ee": "LER > 1.0 signifies higher biological efficiency and yield advantage of intercropping.", "eh": "1.0 से अधिक LER अंतरफसली खेती में अधिक जैविक दक्षता व उपज लाभ को दर्शाता है।"}, {"sec": "Part I · Seed Science", "qe": "What is the IMSCS minimum germination percentage required for certified seed of Berseem?", "qh": "बरसीम के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?", "oe": ["65%", "60%", "80%", "70%"], "oh": ["65%", "60%", "80%", "70%"], "a": 2, "ee": "Under IMSCS, certified Berseem seed requires at least 80% germination and 98% physical purity.", "eh": "IMSCS के अनुसार प्रमाणित बरसीम बीज के लिए न्यूनतम 80% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"}, {"sec": "Part I · Horticulture", "qe": "What is the edible botanical part of Litchi (Litchi chinensis)?", "qh": "लीची (Litchi chinensis) का खाने योग्य वानस्पतिक भाग कौन सा है?", "oe": ["Fleshy aril", "Mesocarp", "Thalamus", "Endosperm"], "oh": ["मांसल एरिल (Fleshy aril)", "मध्यफलभित्ति", "पुष्पासन", "भ्रूणपोष"], "a": 0, "ee": "The juicy translucent edible portion of litchi is the fleshy aril (third integument).", "eh": "लीची का रसीला खाने योग्य भाग मांसल एरिल होता है।"}, {"sec": "Part I · Agronomy", "qe": "Retting is an essential microbial post-harvest process associated with:", "qh": "रेटिंग (सड़ाना) एक आवश्यक सूक्ष्मजीवी फसल-उपरांत प्रक्रिया है जो किससे संबंधित है?", "oe": ["Cotton", "Jute", "Sugarcane", "Tobacco"], "oh": ["कपास", "जूट", "गन्ना", "तंबाकू"], "a": 1, "ee": "Retting uses anaerobic bacteria to separate bast fibre cleanly from jute woody stems.", "eh": "रेटिंग में सूक्ष्मजीवों द्वारा जूट के तने से रेशे को अलग किया जाता है।"}, {"sec": "Part I · Agronomy", "qe": "Drip irrigation achieves maximum water-use efficiency of approximately:", "qh": "टपक (ड्रिप) सिंचाई से लगभग कितनी अधिकतम जल उपयोग दक्षता प्राप्त होती है?", "oe": ["40–50%", "60–65%", "85–95%", "30–35%"], "oh": ["40–50%", "60–65%", "85–95%", "30–35%"], "a": 2, "ee": "Drip irrigation delivers water directly to the root zone at 85–95% application efficiency.", "eh": "ड्रिप सिंचाई सीधे जड़ क्षेत्र में जल देकर 85–95% जल उपयोग दक्षता प्रदान करती है।"}, {"sec": "Part I · Seed Science", "qe": "What is the official tag color prescribed under Indian Seed Certification for Nucleus Seed?", "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत केंद्रक बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?", "oe": ["Golden Yellow", "No Official Tag", "White", "Azure Blue"], "oh": ["सुनहरा पीला", "कोई आधिकारिक टैग नहीं", "सफेद", "आसमानी नीला"], "a": 1, "ee": "Initial genetically 100% pure seed maintained directly by the originating breeder.", "eh": "केंद्रक बीज का आधिकारिक टैग रंग कोई आधिकारिक टैग नहीं होता है।"}, {"sec": "Part I · Entomology", "qe": "Trichogramma chilonis is a widely used biological egg parasitoid against:", "qh": "ट्राइकोग्रामा काइलोनिस किस कीट के विरुद्ध सर्वाधिक प्रयुक्त जैविक अंडा परजीवी है?", "oe": ["Lepidopteran borers & bollworms", "Sucking aphids & whiteflies", "Termites & white grubs", "Storage weevils"], "oh": ["लेपिडोप्टेरा छेदक व बॉलवर्म", "रस चूसने वाले माहू व सफेद मक्खी", "दीमक व सफेद गिडार", "भंडारण घुन"], "a": 0, "ee": "Trichogramma parasitizes eggs of sugarcane borers, cotton bollworms, and rice leaf folder.", "eh": "ट्राइकोग्रामा गन्ना छेदक व कपास बॉलवर्म के अंडों को नष्ट करने वाला जैविक मित्र कीट है।"}, {"sec": "Part I · Entomology", "qe": "Which stored-grain pest is an internal feeder of whole wheat and rice grains with a prominent snout?", "qh": "कौन सा भंडारण कीट लंबी सूंड के साथ साबुत गेहूँ व चावल के दानों के भीतर भोजन करता है?", "oe": ["Sitophilus oryzae (Rice weevil)", "Tribolium castaneum", "Oryzaephilus surinamensis", "Corcyra cephalonica"], "oh": ["सिटोफिलस ओराइजी (चावल घुन)", "ट्राइबोलियम कैस्टेनियम", "ओराइजेफिलस सुरिनामेंसिस", "कोरसायरा सिफैलोनिका"], "a": 0, "ee": "Rice weevil (Sitophilus oryzae) is a primary internal feeder; Tribolium is a secondary feeder.", "eh": "चावल घुन (सिटोफिलस ओराइजी) प्रमुख आंतरिक भंडारण कीट है।"}, {"sec": "Part I · Agronomy", "qe": "Which anti-transpirant acts as a stomata-closing chemical in dryland agriculture?", "qh": "शुष्क भूमि कृषि में कौन सा वाष्पोत्सर्जन-रोधी रंध्र बंद करने (stomata-closing) का कार्य करता है?", "oe": ["Kaolin", "Phenyl Mercuric Acetate (PMA)", "Mobileaf", "Silicon emulsion"], "oh": ["काओलिन", "फिनाइल मरक्यूरिक एसीटेट (PMA)", "मोबीलीफ", "सिलिकॉन इमल्शन"], "a": 1, "ee": "PMA and ABA close stomata; Kaolin is a reflectant; Mobileaf is a film-forming antitranspirant.", "eh": "PMA और ABA रंध्र बंद करते हैं, जबकि काओलिन परावर्तक वाष्पोत्सर्जन-रोधी है।"}, {"sec": "Part I · Agronomy", "qe": "Puddling in transplanted rice is performed mainly to:", "qh": "रोपित धान में पडलिंग (कीचड़ करना) मुख्यतः किस उद्देश्य से किया जाता है?", "oe": ["Increase deep percolation", "Reduce percolation losses", "Increase soil aeration", "Promote tap root growth"], "oh": ["जल रिसाव बढ़ाना", "जल रिसाव हानि घटाना", "मृदा वातन बढ़ाना", "मूसला जड़ बढ़ाना"], "a": 1, "ee": "Puddling destroys soil aggregates, forming a hardpan that minimizes percolation losses.", "eh": "पडलिंग मृदा कणों को तोड़कर अभेद्य परत बनाती है जिससे पानी का रिसाव कम होता है।"}, {"sec": "Part I · Agronomy", "qe": "The System of Rice Intensification (SRI) was first developed in which country?", "qh": "धान सघनीकरण प्रणाली (SRI) का विकास सर्वप्रथम किस देश में हुआ था?", "oe": ["Philippines", "Madagascar", "Japan", "India"], "oh": ["फिलीपींस", "मेडागास्कर", "जापान", "भारत"], "a": 1, "ee": "SRI was developed in Madagascar in the 1980s by Fr. Henri de Laulanie.", "eh": "SRI का विकास 1980 के दशक में मेडागास्कर में फादर हेनरी डी लौलानी द्वारा किया गया।"}, {"sec": "Part I · Agronomy", "qe": "Zero tillage in India was popularized primarily in which cropping system?", "qh": "भारत में शून्य जुताई (Zero Tillage) मुख्यतः किस फसल प्रणाली में लोकप्रिय हुई?", "oe": ["Rice–Wheat", "Cotton–Wheat", "Maize–Potato", "Sugarcane–Ratoon"], "oh": ["धान–गेहूँ", "कपास–गेहूँ", "मक्का–आलू", "गन्ना–पेड़ी"], "a": 0, "ee": "Zero-till wheat after rice saves time, fuel, and suppresses Phalaris minor in Indo-Gangetic Plains.", "eh": "धान के बाद शून्य जुताई गेहूँ से समय, ईंधन बचता है और गेहूँसा खरपतवार कम होता है।"}, {"sec": "Part I · Agronomy", "qe": "Which herbicide is specifically recommended to control Phalaris minor in wheat?", "qh": "गेहूँ में गेहूँसा (Phalaris minor) के नियंत्रण हेतु कौन सा शाकनाशी अनुशंसित है?", "oe": ["Atrazine", "Sulfosulfuron", "Pendimethalin", "Butachlor"], "oh": ["एट्राजीन", "सल्फोसल्फ्यूरॉन", "पेंडीमेथालिन", "ब्यूटाक्लोर"], "a": 1, "ee": "Sulfosulfuron (25 g a.i./ha) or Clodinafop controls isoproturon-resistant Phalaris minor.", "eh": "सल्फोसल्फ्यूरॉन या क्लोडिनाफॉप गेहूँ में फेलैरिस माइनर के प्रभावी नियंत्रण हेतु उपयोगी है।"}, {"sec": "Part I · Agronomy", "qe": "Which crop requires 'Earthing Up' to prevent tuber greening (solanin formation)?", "qh": "कंदों को हरा होने (सोलेनिन बनने) से बचाने हेतु किस फसल में मिट्टी चढ़ाना आवश्यक है?", "oe": ["Onion", "Potato", "Carrot", "Radish"], "oh": ["प्याज", "आलू", "गाजर", "मूली"], "a": 1, "ee": "Exposed potato tubers turn green due to toxic glycoalkaloid solanin; earthing up prevents it.", "eh": "धूप के संपर्क में आने से आलू में विषाक्त सोलेनिन बनता है जिसे मिट्टी चढ़ाकर रोका जाता है।"}, {"sec": "Part I · Agri Econ / Ext / Engg", "qe": "Minimum Support Price (MSP) for major crops in India is recommended by:", "qh": "भारत में प्रमुख फसलों के लिए न्यूनतम समर्थन मूल्य (MSP) की सिफारिश कौन करता है?", "oe": ["CACP", "NABARD", "FCI", "NITI Aayog"], "oh": ["CACP", "नाबार्ड", "FCI", "नीति आयोग"], "a": 0, "ee": "Commission for Agricultural Costs and Prices (CACP) recommends MSP; CCEA approves it.", "eh": "कृषि लागत एवं मूल्य आयोग (CACP) MSP की सिफारिश करता है।"}, {"sec": "Part I · Agronomy", "qe": "Which oilseed crop is known as the 'Queen of Oilseeds' due to high oil stability?", "qh": "उच्च तेल स्थिरता के कारण किस तिलहनी फसल को 'तिलहनों की रानी' कहा जाता है?", "oe": ["Groundnut", "Sesame", "Mustard", "Sunflower"], "oh": ["मूँगफली", "तिल", "सरसों", "सूरजमुखी"], "a": 1, "ee": "Sesame (Sesamum indicum) contains sesamol antioxidant giving exceptional shelf stability.", "eh": "तिल में सेसामॉल एंटीऑक्सीडेंट होता है जिससे इसके तेल की गुणवत्ता लंबे समय तक बनी रहती है।"}, {"sec": "Part I · Agronomy", "qe": "The scientific name of the parasitic weed 'Witchweed' attacking sorghum and maize is:", "qh": "ज्वार और मक्का पर आक्रमण करने वाले परजीवी खरपतवार 'विचवीड' का वैज्ञानिक नाम क्या है?", "oe": ["Orobanche", "Striga", "Cuscuta", "Loranthus"], "oh": ["ओरोबैंकी", "स्ट्राइगा", "कस्कुटा", "लोरैंथस"], "a": 1, "ee": "Striga is a semi-root parasite of sorghum, maize, pearl millet, and sugarcane.", "eh": "स्ट्राइगा ज्वार, मक्का, बाजरा और गन्ने का अर्ध-जड़ परजीवी खरपतवार है।"}, {"sec": "Part I · Agronomy", "qe": "If a farmer grows Rice (Kharif) and Wheat (Rabi) on the same 2 ha field, what is the Cropping Intensity?", "qh": "यदि किसान 2 हेक्टेयर खेत में खरीफ में धान और रबी में गेहूँ उगाता है, तो फसल सघनता कितनी होगी?", "oe": ["100%", "150%", "200%", "300%"], "oh": ["100%", "150%", "200%", "300%"], "a": 2, "ee": "Cropping Intensity = (Gross Cropped Area / Net Sown Area) × 100 = (4 / 2) × 100 = 200%.", "eh": "फसल सघनता = (सकल बोया क्षेत्र / शुद्ध बोया क्षेत्र) × 100 = (4/2) × 100 = 200%।"}, {"sec": "Part I · Agronomy", "qe": "Which herbicide is a non-selective, systemic, foliage-applied weed killer?", "qh": "कौन सा शाकनाशी गैर-चयनात्मक, सर्वांगी (systemic) और पत्तियों पर प्रयुक्त होता है?", "oe": ["Glyphosate", "Paraquat", "Atrazine", "2,4-D"], "oh": ["ग्लाइफोसेट", "पैराक्वाट", "एट्राजीन", "2,4-D"], "a": 0, "ee": "Glyphosate inhibits EPSPS enzyme systemically; Paraquat is a non-selective contact herbicide.", "eh": "ग्लाइफोसेट सर्वांगी गैर-चयनात्मक शाकनाशी है जबकि पैराक्वाट संपर्क शाकनाशी है।"}, {"sec": "Part I · Agronomy", "qe": "What is the recommended seed rate for normal timely-sown irrigated wheat per hectare?", "qh": "सामान्य समय पर बोए जाने वाले सिंचित गेहूँ की अनुशंसित बीज दर प्रति हेक्टेयर कितनी है?", "oe": ["60 kg/ha", "100 kg/ha", "150 kg/ha", "180 kg/ha"], "oh": ["60 किग्रा/हे.", "100 किग्रा/हे.", "150 किग्रा/हे.", "180 किग्रा/हे."], "a": 1, "ee": "Timely sown irrigated wheat requires 100 kg/ha; late sown or zero-till uses 125 kg/ha.", "eh": "समय पर बोए गए सिंचित गेहूँ के लिए 100 किग्रा/हे. तथा देरी से बुवाई हेतु 125 किग्रा/हे. बीज दर है।"}, {"sec": "Part I · Seed Science", "qe": "The International Seed Testing Association (ISTA) headquarters is located in:", "qh": "अंतर्राष्ट्रीय बीज परीक्षण संघ (ISTA) का मुख्यालय कहाँ स्थित है?", "oe": ["Rome, Italy", "Bassersdorf, Switzerland", "Geneva, Switzerland", "Paris, France"], "oh": ["रोम, इटली", "बासेर्सडोर्फ, स्विट्जरलैंड", "जिनेवा, स्विट्जरलैंड", "पेरिस, फ्रांस"], "a": 1, "ee": "ISTA (founded 1924) has its secretariat at Bassersdorf (Zurich), Switzerland.", "eh": "ISTA (स्थापना 1924) का मुख्यालय बासेर्सडोर्फ (ज्यूरिख), स्विट्जरलैंड में है।"}];
+const TOTAL_SECS = 1350;
+let cur = 0, lang = 'en', submitted = false, secsLeft = TOTAL_SECS;
+let answers = new Array(QS.length).fill(null);
+let reviews = new Array(QS.length).fill(false);
+
+const timerEl = document.getElementById('timer');
+let tHandle = setInterval(() => {
+  if (submitted) return;
+  secsLeft = Math.max(0, secsLeft - 1);
+  const m = String(Math.floor(secsLeft / 60)).padStart(2, '0');
+  const s = String(secsLeft % 60).padStart(2, '0');
+  timerEl.textContent = '⏱ ' + m + ':' + s;
+  if (secsLeft === 0) submitTest();
+}, 1000);
+
+function toggleLang() {
+  lang = lang === 'en' ? 'hi' : 'en';
+  document.getElementById('langBtn').textContent = lang === 'en' ? 'हिन्दी में देखें' : 'Switch to English';
+  render();
+}
+
+function selectOpt(idx) {
+  if (submitted) return;
+  answers[cur] = idx;
+  render();
+}
+
+function clearAns() {
+  if (submitted) return;
+  answers[cur] = null;
+  render();
+}
+
+function toggleReview() {
+  if (submitted) return;
+  reviews[cur] = !reviews[cur];
+  render();
+}
+
+function go(idx) {
+  if (idx < 0 || idx >= QS.length) return;
+  cur = idx;
+  render();
+}
+
+function submitTest() {
+  if (submitted) return;
+  submitted = true;
+  let right = 0, wrong = 0, unatt = 0;
+  QS.forEach((q, i) => {
+    if (answers[i] === null) unatt++;
+    else if (answers[i] === q.a) right++;
+    else wrong++;
+  });
+  const score = (right * 1.0 - wrong * 0.25).toFixed(2);
+  const pct = ((score / QS.length) * 100).toFixed(1);
+  const status = parseFloat(pct) >= 35 ? 'QUALIFIED (≥35%)' : 'NEEDS REVISION (<35%)';
+  const sum = document.getElementById('summaryBox');
+  sum.style.display = 'block';
+  sum.innerHTML = `
+    <div style="font-size:17px;font-weight:800;color:var(--blue-dark);">NSC CBT Result · ${status}</div>
+    <div class="stats">
+      <div class="stat"><div class="stat-val">${score} / ${QS.length}</div><div class="stat-lbl">Net Score (+1/−0.25)</div></div>
+      <div class="stat"><div class="stat-val" style="color:var(--green)">${right}</div><div class="stat-lbl">Correct</div></div>
+      <div class="stat"><div class="stat-val" style="color:var(--red)">${wrong}</div><div class="stat-lbl">Wrong (−${(wrong*0.25).toFixed(2)})</div></div>
+      <div class="stat"><div class="stat-val">${unatt}</div><div class="stat-lbl">Skipped</div></div>
+      <div class="stat"><div class="stat-val">${pct}%</div><div class="stat-lbl">Percentage</div></div>
+    </div>`;
+  render();
+}
+
+function restartTest() {
+  submitted = false; secsLeft = TOTAL_SECS; cur = 0;
+  answers.fill(null); reviews.fill(false);
+  document.getElementById('summaryBox').style.display = 'none';
+  render();
+}
+
+function render() {
+  const q = QS[cur];
+  document.getElementById('qCounter').textContent = `Question ${cur + 1} / ${QS.length}`;
+  document.getElementById('qSection').textContent = q.sec || 'NSC 2026-27 CBT';
+  document.getElementById('qText').textContent = (lang === 'hi' && q.qh) ? q.qh : q.qe;
+  const opts = (lang === 'hi' && q.oh && q.oh.length === 4) ? q.oh : q.oe;
+  const wrap = document.getElementById('optsWrap');
+  wrap.innerHTML = '';
+  const keys = ['A', 'B', 'C', 'D'];
+  opts.forEach((txt, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'opt';
+    if (submitted) {
+      if (i === q.a) btn.classList.add('correct');
+      else if (answers[cur] === i) btn.classList.add('wrong');
+    } else if (answers[cur] === i) {
+      btn.classList.add('selected');
+    }
+    btn.onclick = () => selectOpt(i);
+    btn.innerHTML = `<span class="opt-key">${keys[i]}</span><span>${txt}</span>`;
+    wrap.appendChild(btn);
+  });
+  const exp = document.getElementById('expBox');
+  if (submitted) {
+    exp.style.display = 'block';
+    const eTxt = (lang === 'hi' && q.eh) ? q.eh : q.ee;
+    exp.innerHTML = `<strong>Solution (${keys[q.a]}):</strong> ${eTxt}`;
+  } else {
+    exp.style.display = 'none';
+  }
+  const pal = document.getElementById('palette');
+  pal.innerHTML = '';
+  QS.forEach((item, i) => {
+    const b = document.createElement('button');
+    b.className = 'p-btn' + (i === cur ? ' cur' : '');
+    if (submitted) {
+      if (answers[i] === item.a) b.classList.add('ok');
+      else if (answers[i] !== null) b.classList.add('bad');
+    } else {
+      if (reviews[i]) b.classList.add('rev');
+      else if (answers[i] !== null) b.classList.add('ans');
+    }
+    b.textContent = i + 1;
+    b.onclick = () => go(i);
+    pal.appendChild(b);
+  });
+}
+render();
+</script>
+</body>
+</html>

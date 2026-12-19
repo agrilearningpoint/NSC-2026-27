@@ -1,0 +1,513 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 50,
+  "date": "2027-02-09",
+  "phase": "Phase 3: Sectional Speed Drills (70+30 Split)",
+  "test_key": "mix4",
+  "title": "Daily Mixed Challenge #10 (25 Qs)",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1200,
+  "questions": [
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which plant growth retardant is sprayed on onion before harvest to prevent sprouting in storage?",
+      "qh": "भंडारण में प्याज के अंकुरण को रोकने हेतु कटाई से पूर्व किस वृद्धि अवरोधक का छिड़काव किया जाता है?",
+      "oe": [
+        "Maleic Hydrazide (MH)",
+        "GA3",
+        "NAA",
+        "2,4-D"
+      ],
+      "oh": [
+        "मेलिक हाइड्राजाइड (MH)",
+        "GA3",
+        "NAA",
+        "2,4-D"
+      ],
+      "a": 0,
+      "ee": "Spraying Maleic Hydrazide (2000–2500 ppm) 15 days before harvest prevents onion sprouting.",
+      "eh": "कटाई के 15 दिन पूर्व मेलिक हाइड्राजाइड का छिड़काव भंडारण में प्याज का अंकुरण रोकता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "If a farmer grows Rice (Kharif) and Wheat (Rabi) on the same 2 ha field, what is the Cropping Intensity?",
+      "qh": "यदि किसान 2 हेक्टेयर खेत में खरीफ में धान और रबी में गेहूँ उगाता है, तो फसल सघनता कितनी होगी?",
+      "oe": [
+        "100%",
+        "150%",
+        "200%",
+        "300%"
+      ],
+      "oh": [
+        "100%",
+        "150%",
+        "200%",
+        "300%"
+      ],
+      "a": 2,
+      "ee": "Cropping Intensity = (Gross Cropped Area / Net Sown Area) × 100 = (4 / 2) × 100 = 200%.",
+      "eh": "फसल सघनता = (सकल बोया क्षेत्र / शुद्ध बोया क्षेत्र) × 100 = (4/2) × 100 = 200%।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "Which soil amendment is most commonly used to reclaim sodic (alkali) soils?",
+      "qh": "क्षारीय (सोडिक) मृदा के सुधार हेतु सर्वाधिक प्रयुक्त मृदा सुधारक कौन सा है?",
+      "oe": [
+        "Agricultural lime",
+        "Gypsum (CaSO4·2H2O)",
+        "Rock phosphate",
+        "Dolomite"
+      ],
+      "oh": [
+        "कृषि चूना",
+        "जिप्सम (CaSO4·2H2O)",
+        "रॉक फॉस्फेट",
+        "डोलोमाइट"
+      ],
+      "a": 1,
+      "ee": "Gypsum supplies soluble Ca2+ to replace excess exchangeable Na+ on soil clay colloids.",
+      "eh": "जिप्सम घुलनशील कैल्शियम प्रदान कर मृदा से अतिरिक्त सोडियम को विस्थापित करता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which seed storage category includes mango, litchi, jackfruit, rubber, and tea?",
+      "qh": "आम, लीची, कटहल, रबर और चाय के बीज किस भंडारण वर्ग में आते हैं?",
+      "oe": [
+        "Orthodox seeds",
+        "Recalcitrant seeds",
+        "Intermediate seeds",
+        "Macrobiotic seeds"
+      ],
+      "oh": [
+        "ऑर्थोडॉक्स बीज",
+        "रिकैल्सिट्रेंट बीज",
+        "मध्यवर्ती बीज",
+        "दीर्घजीवी बीज"
+      ],
+      "a": 1,
+      "ee": "Recalcitrant seeds are desiccation-sensitive and lose viability if dried below 20–35% moisture.",
+      "eh": "रिकैल्सिट्रेंट बीज सूखने के प्रति संवेदनशील होते हैं और 20–35% से कम नमी पर नष्ट हो जाते हैं।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Bacterial Leaf Blight (BLB) of rice showing 'kresek' symptom is caused by:",
+      "qh": "धान का जीवाणु पत्ती झुलसा (BLB) जिसमें 'क्रेसेक' लक्षण दिखता है, किसके कारण होता है?",
+      "oe": [
+        "Xanthomonas oryzae pv. oryzae",
+        "Magnaporthe oryzae",
+        "Pseudomonas syringae",
+        "Erwinia carotovora"
+      ],
+      "oh": [
+        "जैंथोमोनास ओराइजी",
+        "मैग्नापोर्थे ओराइजी",
+        "स्यूडोमोनास सिरिंजी",
+        "इरविनिया कैरोटोवोरा"
+      ],
+      "a": 0,
+      "ee": "Xanthomonas oryzae pv. oryzae causes bacterial ooze and seedling wilting (kresek).",
+      "eh": "जैंथोमोनास ओराइजी जीवाणु धान में क्रेसेक और पत्ती झुलसा लक्षण पैदा करता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "How many pure seeds form the standard ISTA working sample for a germination test?",
+      "qh": "अंकुरण परीक्षण के लिए ISTA द्वारा निर्धारित मानक कार्यकारी नमूने में कितने शुद्ध बीज होते हैं?",
+      "oe": [
+        "100 seeds",
+        "200 seeds",
+        "400 seeds",
+        "1,000 seeds"
+      ],
+      "oh": [
+        "100 बीज",
+        "200 बीज",
+        "400 बीज",
+        "1,000 बीज"
+      ],
+      "a": 2,
+      "ee": "ISTA requires 400 pure seeds planted in 4 replicates of 100 seeds each.",
+      "eh": "ISTA मानक के अनुसार 100-100 बीजों की 4 पुनरावृत्तियों में कुल 400 शुद्ध बीज लिए जाते हैं।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Tomato?",
+      "qh": "टमाटर के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "100 m",
+        "3 m",
+        "10 m",
+        "50 m"
+      ],
+      "oh": [
+        "100 m",
+        "3 m",
+        "10 m",
+        "50 m"
+      ],
+      "a": 3,
+      "ee": "IMSCS prescribes 50 m isolation for Foundation seed and 25 m for Certified seed of Tomato.",
+      "eh": "टमाटर में आधार बीज के लिए 50 m और प्रमाणित बीज के लिए 25 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "In Cytoplasmic-Genetic Male Sterility (CGMS), which line maintains the male-sterile A-line?",
+      "qh": "कोशिकाद्रव्यी-आनुवंशिक नर बंध्यता (CGMS) में नर बंध्य A-लाइन को कौन सी लाइन बनाए रखती है?",
+      "oe": [
+        "B-line (Maintainer)",
+        "R-line (Restorer)",
+        "C-line",
+        "F2-line"
+      ],
+      "oh": [
+        "B-लाइन (अनुरक्षक)",
+        "R-लाइन (पुनर्स्थापक)",
+        "C-लाइन",
+        "F2-लाइन"
+      ],
+      "a": 0,
+      "ee": "B-line is isogenic to A-line with fertile cytoplasm; R-line restores fertility in F1 hybrid.",
+      "eh": "B-लाइन A-लाइन के समजीनी होती है और नर बंध्यता बनाए रखती है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Cotton (Variety)?",
+      "qh": "कपास (किस्म) के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "50 m",
+        "3 m",
+        "10 m",
+        "100 m"
+      ],
+      "oh": [
+        "50 m",
+        "3 m",
+        "10 m",
+        "100 m"
+      ],
+      "a": 0,
+      "ee": "IMSCS prescribes 50 m isolation for Foundation seed and 30 m for Certified seed of Cotton (Variety).",
+      "eh": "कपास (किस्म) में आधार बीज के लिए 50 m और प्रमाणित बीज के लिए 30 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "The International Seed Testing Association (ISTA) headquarters is located in:",
+      "qh": "अंतर्राष्ट्रीय बीज परीक्षण संघ (ISTA) का मुख्यालय कहाँ स्थित है?",
+      "oe": [
+        "Rome, Italy",
+        "Bassersdorf, Switzerland",
+        "Geneva, Switzerland",
+        "Paris, France"
+      ],
+      "oh": [
+        "रोम, इटली",
+        "बासेर्सडोर्फ, स्विट्जरलैंड",
+        "जिनेवा, स्विट्जरलैंड",
+        "पेरिस, फ्रांस"
+      ],
+      "a": 1,
+      "ee": "ISTA (founded 1924) has its secretariat at Bassersdorf (Zurich), Switzerland.",
+      "eh": "ISTA (स्थापना 1924) का मुख्यालय बासेर्सडोर्फ (ज्यूरिख), स्विट्जरलैंड में है।"
+    },
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which gaseous plant growth regulator promotes fruit ripening and femaleness in cucurbits?",
+      "qh": "कौन सा गैसीय पादप वृद्धि नियामक फल पकाने और कद्दूवर्गीय फसलों में मादा पुष्प बढ़ाता है?",
+      "oe": [
+        "Ethylene",
+        "Kinetin",
+        "IBA",
+        "Maleic hydrazide"
+      ],
+      "oh": [
+        "एथिलीन",
+        "काइनेटिन",
+        "IBA",
+        "मेलिक हाइड्राजाइड"
+      ],
+      "a": 0,
+      "ee": "Ethylene (commercial form: Ethephon/Ethrel) ripens climacteric fruits and breaks groundnut dormancy.",
+      "eh": "एथिलीन (एथ्रेल) फलों को पकाने और मूँगफली की सुषुप्तावस्था तोड़ने में प्रयुक्त होता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Okra (Bhindi)?",
+      "qh": "भिंडी के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "10 m",
+        "3 m",
+        "400 m",
+        "50 m"
+      ],
+      "oh": [
+        "10 m",
+        "3 m",
+        "400 m",
+        "50 m"
+      ],
+      "a": 2,
+      "ee": "IMSCS prescribes 400 m isolation for Foundation seed and 200 m for Certified seed of Okra (Bhindi).",
+      "eh": "भिंडी में आधार बीज के लिए 400 m और प्रमाणित बीज के लिए 200 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Pearl Millet (Hybrid)?",
+      "qh": "संकर बाजरा के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "60%",
+        "75%",
+        "65%",
+        "70%"
+      ],
+      "oh": [
+        "60%",
+        "75%",
+        "65%",
+        "70%"
+      ],
+      "a": 1,
+      "ee": "Under IMSCS, certified Pearl Millet (Hybrid) seed requires at least 75% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित संकर बाजरा बीज के लिए न्यूनतम 75% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "True Potato Seed (TPS) technology in India was pioneered by:",
+      "qh": "भारत में ट्रू पोटैटो सीड (TPS) तकनीक के जनक कौन माने जाते हैं?",
+      "oe": [
+        "Dr. S. Ramanujan",
+        "Dr. M.S. Swaminathan",
+        "Dr. K.L. Chadha",
+        "Dr. G.S. Khush"
+      ],
+      "oh": [
+        "डॉ. एस. रामानुजन",
+        "डॉ. एम.एस. स्वामीनाथन",
+        "डॉ. के.एल. चड्ढा",
+        "डॉ. जी.एस. खुश"
+      ],
+      "a": 0,
+      "ee": "Dr. S. Ramanujan (first CPRI Director) pioneered TPS; 100–150 g TPS replaces 2.5 t tubers/ha.",
+      "eh": "डॉ. एस. रामानुजन ने TPS तकनीक विकसित की; 100–150 ग्राम TPS एक हेक्टेयर के लिए पर्याप्त है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Onion?",
+      "qh": "प्याज के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "75%",
+        "60%",
+        "65%",
+        "70%"
+      ],
+      "oh": [
+        "75%",
+        "60%",
+        "65%",
+        "70%"
+      ],
+      "a": 3,
+      "ee": "Under IMSCS, certified Onion seed requires at least 70% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित प्याज बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "The Land Equivalent Ratio (LER) greater than 1.0 in intercropping indicates:",
+      "qh": "अंतरफसली खेती में 1.0 से अधिक भूमि समतुल्य अनुपात (LER) क्या दर्शाता है?",
+      "oe": [
+        "Yield disadvantage",
+        "Yield advantage over sole crop",
+        "Equal yield to monocrop",
+        "Complete crop failure"
+      ],
+      "oh": [
+        "उपज हानि",
+        "एकल फसल से अधिक उपज लाभ",
+        "एकल फसल के बराबर उपज",
+        "फसल विफलता"
+      ],
+      "a": 1,
+      "ee": "LER > 1.0 signifies higher biological efficiency and yield advantage of intercropping.",
+      "eh": "1.0 से अधिक LER अंतरफसली खेती में अधिक जैविक दक्षता व उपज लाभ को दर्शाता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Mustard / Rapeseed?",
+      "qh": "सरसों / राई के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "50 m",
+        "3 m",
+        "10 m",
+        "100 m"
+      ],
+      "oh": [
+        "50 m",
+        "3 m",
+        "10 m",
+        "100 m"
+      ],
+      "a": 3,
+      "ee": "IMSCS prescribes 100 m isolation for Foundation seed and 50 m for Certified seed of Mustard / Rapeseed.",
+      "eh": "सरसों / राई में आधार बीज के लिए 100 m और प्रमाणित बीज के लिए 50 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "The average yield of 5 plots is 40 quintals. If one plot yielding 48 q is replaced by 38 q, the new average is:",
+      "qh": "5 खेतों की औसत उपज 40 क्विंटल है। यदि 48 क्विंटल वाले खेत की जगह 38 क्विंटल हो, तो नया औसत होगा:",
+      "oe": [
+        "38 q",
+        "39 q",
+        "41 q",
+        "37 q"
+      ],
+      "oh": [
+        "38 क्विंटल",
+        "39 क्विंटल",
+        "41 क्विंटल",
+        "37 क्विंटल"
+      ],
+      "a": 0,
+      "ee": "Total drops by 10 q across 5 plots → average drops by 2 q to 38 q.",
+      "eh": "कुल योग 10 कम हुआ, अतः औसत 2 कम होकर 38 क्विंटल।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Fill in the blank: Good quality seeds are essential ___ higher crop yield.",
+      "qh": "रिक्त स्थान भरें: Good quality seeds are essential ___ higher crop yield.",
+      "oe": [
+        "for",
+        "by",
+        "from",
+        "into"
+      ],
+      "oh": [
+        "for",
+        "by",
+        "from",
+        "into"
+      ],
+      "a": 0,
+      "ee": "'Essential for' expresses necessity for an outcome.",
+      "eh": "'Essential' के साथ 'for' का प्रयोग होता है।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Where is the headquarters of ICAR (Indian Council of Agricultural Research) located?",
+      "qh": "भारतीय कृषि अनुसंधान परिषद (ICAR) का मुख्यालय कहाँ स्थित है?",
+      "oe": [
+        "New Delhi",
+        "Hyderabad",
+        "Bengaluru",
+        "Karnal"
+      ],
+      "oh": [
+        "नई दिल्ली",
+        "हैदराबाद",
+        "बेंगलुरु",
+        "करनाल"
+      ],
+      "a": 0,
+      "ee": "ICAR (established 16 July 1929) is headquartered at Krishi Bhavan, New Delhi.",
+      "eh": "ICAR (स्थापना 16 जुलाई 1929) का मुख्यालय नई दिल्ली में है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which function key starts a Slide Show from the beginning in MS PowerPoint?",
+      "qh": "MS PowerPoint में शुरुआत से स्लाइड शो चलाने हेतु कौन सी फंक्शन कुंजी है?",
+      "oe": [
+        "F2",
+        "F5",
+        "F7",
+        "F12"
+      ],
+      "oh": [
+        "F2",
+        "F5",
+        "F7",
+        "F12"
+      ],
+      "a": 1,
+      "ee": "F5 starts from slide 1; Shift+F5 starts from current slide.",
+      "eh": "F5 से पहली स्लाइड से स्लाइड शो शुरू होता है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 10% of 1200 kg of certified seed?",
+      "qh": "1200 किग्रा प्रमाणित बीज का 10% कितना होगा?",
+      "oe": [
+        "135 kg",
+        "120 kg",
+        "110 kg",
+        "145 kg"
+      ],
+      "oh": [
+        "135 किग्रा",
+        "120 किग्रा",
+        "110 किग्रा",
+        "145 किग्रा"
+      ],
+      "a": 1,
+      "ee": "(10/100) × 1200 = 120 kg.",
+      "eh": "(10/100) × 1200 = 120 किग्रा।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Fill in the blank: The farmer is proficient ___ modern seed technology.",
+      "qh": "रिक्त स्थान भरें: The farmer is proficient ___ modern seed technology.",
+      "oe": [
+        "in",
+        "at",
+        "on",
+        "to"
+      ],
+      "oh": [
+        "in",
+        "at",
+        "on",
+        "to"
+      ],
+      "a": 0,
+      "ee": "The adjective 'proficient' takes the preposition 'in'.",
+      "eh": "'Proficient' के साथ 'in' प्रीपोजिशन आता है।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "The Central Rice Research Institute (NRRI) is located at:",
+      "qh": "राष्ट्रीय चावल अनुसंधान संस्थान (NRRI) कहाँ स्थित है?",
+      "oe": [
+        "Cuttack, Odisha",
+        "Coimbatore",
+        "Jodhpur",
+        "Shimla"
+      ],
+      "oh": [
+        "कटक, ओडिशा",
+        "कोयंबटूर",
+        "जोधपुर",
+        "शिमला"
+      ],
+      "a": 0,
+      "ee": "ICAR-National Rice Research Institute (NRRI) is located in Cuttack, Odisha.",
+      "eh": "राष्ट्रीय चावल अनुसंधान संस्थान कटक, ओडिशा में स्थित है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "What does HTTP stand for in web browsing?",
+      "qh": "वेब ब्राउज़िंग में HTTP का पूर्ण रूप क्या है?",
+      "oe": [
+        "HyperText Transfer Protocol",
+        "High Tech Text Process",
+        "Hyper Transfer Text Path",
+        "Host Terminal Transfer Port"
+      ],
+      "oh": [
+        "हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल",
+        "हाई टेक टेक्स्ट प्रोसेस",
+        "हाइपर ट्रांसफर टेक्स्ट पाथ",
+        "होस्ट टर्मिनल पोर्ट"
+      ],
+      "a": 0,
+      "ee": "HTTP is the foundational protocol for transferring web pages.",
+      "eh": "HTTP का पूर्ण रूप हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल है।"
+    }
+  ]
+}

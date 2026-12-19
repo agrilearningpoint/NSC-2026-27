@@ -1,0 +1,513 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 41,
+  "date": "2027-01-31",
+  "phase": "Phase 3: Sectional Speed Drills (70+30 Split)",
+  "test_key": "boost2",
+  "title": "Accuracy Booster Live Quiz #01 (25 Qs)",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1200,
+  "questions": [
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "The Training and Visit (T&V) agricultural extension system was introduced in India by:",
+      "qh": "भारत में प्रशिक्षण एवं भ्रमण (T&V) कृषि प्रसार प्रणाली किसके द्वारा शुरू की गई?",
+      "oe": [
+        "Daniel Benor (1974)",
+        "Albert Mayer (1948)",
+        "S.K. Dey (1952)",
+        "F.L. Brayne (1920)"
+      ],
+      "oh": [
+        "डेनियल बेनोर (1974)",
+        "अल्बर्ट मेयर (1948)",
+        "एस.के. डे (1952)",
+        "एफ.एल. ब्रेन (1920)"
+      ],
+      "a": 0,
+      "ee": "Daniel Benor introduced the World Bank-assisted T&V system in Rajasthan & MP in 1974.",
+      "eh": "डेनियल बेनोर ने 1974 में विश्व बैंक की सहायता से T&V प्रसार प्रणाली शुरू की।"
+    },
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which plant hormone is known as the 'Stress Hormone' because it triggers stomatal closure?",
+      "qh": "रंध्र बंद करने के कारण किस पादप हार्मोन को 'तनाव हार्मोन' (Stress Hormone) कहा जाता है?",
+      "oe": [
+        "Auxin",
+        "Gibberellin",
+        "Abscisic Acid (ABA)",
+        "Cytokinin"
+      ],
+      "oh": [
+        "ऑक्सिन",
+        "जिबरेलिन",
+        "एब्सिसिक अम्ल (ABA)",
+        "साइटोकाइनिन"
+      ],
+      "a": 2,
+      "ee": "ABA accumulates rapidly during drought to close stomata and induce seed dormancy.",
+      "eh": "सूखे की स्थिति में ABA तेजी से संचित होकर रंध्र बंद करता है और जल हानि रोकता है।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Charcoal rot of sorghum, maize, and soybean is caused by:",
+      "qh": "ज्वार, मक्का और सोयाबीन का चारकोल रॉट (Charcoal rot) रोग किसके कारण होता है?",
+      "oe": [
+        "Macrophomina phaseolina",
+        "Puccinia graminis",
+        "Ustilago tritici",
+        "Sclerospora graminicola"
+      ],
+      "oh": [
+        "मैक्रोफोमिना फेजियोलिना",
+        "पक्सीनिया ग्रैमिनिस",
+        "अस्टिलागो ट्रिटिसाई",
+        "स्क्लेरोस्पोरा ग्रैमिनिकोला"
+      ],
+      "a": 0,
+      "ee": "Macrophomina phaseolina thrives under hot, dry post-flowering stress causing stalk lodging.",
+      "eh": "मैक्रोफोमिना फेजियोलिना गर्म व शुष्क तनाव में तने को सड़ाकर फसल गिरा देता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "According to Harrington's Thumb Rule, seed storage life doubles for every temperature drop of:",
+      "qh": "हैरिंगटन के नियम के अनुसार, तापमान में कितनी कमी करने पर बीज का भंडारण जीवन दोगुना हो जाता है?",
+      "oe": [
+        "2°C",
+        "5°C",
+        "10°C",
+        "15°C"
+      ],
+      "oh": [
+        "2°C",
+        "5°C",
+        "10°C",
+        "15°C"
+      ],
+      "a": 1,
+      "ee": "Every 5°C drop (0–50°C) or 1% moisture drop (5–14%) doubles seed longevity.",
+      "eh": "प्रत्येक 5°C तापमान कमी या 1% नमी कमी से बीज का भंडारण जीवन दोगुना हो जाता है।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Minimum Support Price (MSP) for major crops in India is recommended by:",
+      "qh": "भारत में प्रमुख फसलों के लिए न्यूनतम समर्थन मूल्य (MSP) की सिफारिश कौन करता है?",
+      "oe": [
+        "CACP",
+        "NABARD",
+        "FCI",
+        "NITI Aayog"
+      ],
+      "oh": [
+        "CACP",
+        "नाबार्ड",
+        "FCI",
+        "नीति आयोग"
+      ],
+      "a": 0,
+      "ee": "Commission for Agricultural Costs and Prices (CACP) recommends MSP; CCEA approves it.",
+      "eh": "कृषि लागत एवं मूल्य आयोग (CACP) MSP की सिफारिश करता है।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "Which nutrient is the central metallic atom inside every chlorophyll molecule?",
+      "qh": "प्रत्येक क्लोरोफिल अणु के केंद्र में कौन सा धात्विक पोषक तत्व स्थित होता है?",
+      "oe": [
+        "Iron (Fe)",
+        "Magnesium (Mg)",
+        "Manganese (Mn)",
+        "Calcium (Ca)"
+      ],
+      "oh": [
+        "लौह (Fe)",
+        "मैग्नीशियम (Mg)",
+        "मैंगनीज (Mn)",
+        "कैल्शियम (Ca)"
+      ],
+      "a": 1,
+      "ee": "Magnesium occupies the center of the porphyrin ring in chlorophyll.",
+      "eh": "मैग्नीशियम क्लोरोफिल के पॉर्फिरिन वलय का केंद्रीय परमाणु है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Maize (Hybrid)?",
+      "qh": "संकर मक्का के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "70%",
+        "60%",
+        "65%",
+        "90%"
+      ],
+      "oh": [
+        "70%",
+        "60%",
+        "65%",
+        "90%"
+      ],
+      "a": 3,
+      "ee": "Under IMSCS, certified Maize (Hybrid) seed requires at least 90% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित संकर मक्का बीज के लिए न्यूनतम 90% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the official tag color prescribed under Indian Seed Certification for Breeder Seed?",
+      "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत प्रजनक बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?",
+      "oe": [
+        "Golden Yellow",
+        "White",
+        "Azure Blue",
+        "Opal Green"
+      ],
+      "oh": [
+        "सुनहरा पीला",
+        "सफेद",
+        "आसमानी नीला",
+        "ओपल हरा"
+      ],
+      "a": 0,
+      "ee": "100% genetic purity; produced by originating plant breeder/ICAR institute.",
+      "eh": "प्रजनक बीज का आधिकारिक टैग रंग सुनहरा पीला होता है।"
+    },
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "The phenomenon of flowering induction by prolonged exposure to low temperature is:",
+      "qh": "लंबे समय तक कम तापमान के प्रभाव से पुष्पन प्रेरित होने की प्रक्रिया क्या कहलाती है?",
+      "oe": [
+        "Photoperiodism",
+        "Vernalization",
+        "Etiolation",
+        "Abscission"
+      ],
+      "oh": [
+        "दीप्तिकालिता",
+        "वसंतीकरण (Vernalization)",
+        "पांडुरता",
+        "विलगन"
+      ],
+      "a": 1,
+      "ee": "Vernalization (chilling treatment) accelerates flowering in winter wheat, cabbage, and beet.",
+      "eh": "वसंतीकरण (शीत उपचार) शीतकालीन गेहूँ, पत्तागोभी आदि में पुष्पन को प्रेरित करता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Cabbage?",
+      "qh": "पत्तागोभी के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "60%",
+        "70%",
+        "65%",
+        "75%"
+      ],
+      "oh": [
+        "60%",
+        "70%",
+        "65%",
+        "75%"
+      ],
+      "a": 1,
+      "ee": "Under IMSCS, certified Cabbage seed requires at least 70% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित पत्तागोभी बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "Available soil water for plant uptake lies between which two moisture constants?",
+      "qh": "पौधों के लिए उपलब्ध मृदा जल किन दो नमी स्थिरांकों के बीच स्थित होता है?",
+      "oe": [
+        "Saturation and Field Capacity",
+        "Field Capacity and Permanent Wilting Point",
+        "PWP and Hygroscopic Coefficient",
+        "Oven dry and Saturation"
+      ],
+      "oh": [
+        "संतृप्ति और क्षेत्र क्षमता",
+        "क्षेत्र क्षमता और स्थायी म्लानि बिंदु",
+        "स्थायी म्लानि बिंदु और आर्द्रताग्राही गुणांक",
+        "ओवन शुष्क और संतृप्ति"
+      ],
+      "a": 1,
+      "ee": "Available water is held between Field Capacity (−0.33 bar) and PWP (−15 bar).",
+      "eh": "उपलब्ध जल क्षेत्र क्षमता (−0.33 बार) और स्थायी म्लानि बिंदु (−15 बार) के बीच रहता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which monocot crop is a notable exception exhibiting epigeal germination?",
+      "qh": "कौन सी एकबीजपत्री फसल अपवाद स्वरूप भूम्युपरिक (Epigeal) अंकुरण दर्शाती है?",
+      "oe": [
+        "Maize",
+        "Wheat",
+        "Onion",
+        "Sorghum"
+      ],
+      "oh": [
+        "मक्का",
+        "गेहूँ",
+        "प्याज",
+        "ज्वार"
+      ],
+      "a": 2,
+      "ee": "Unlike most monocots (hypogeal), onion shows epigeal germination with a looped cotyledon.",
+      "eh": "अधिकांश एकबीजपत्री फसलों के विपरीत प्याज में भूम्युपरिक (Epigeal) अंकुरण होता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "What is the recommended seed rate for normal timely-sown irrigated wheat per hectare?",
+      "qh": "सामान्य समय पर बोए जाने वाले सिंचित गेहूँ की अनुशंसित बीज दर प्रति हेक्टेयर कितनी है?",
+      "oe": [
+        "60 kg/ha",
+        "100 kg/ha",
+        "150 kg/ha",
+        "180 kg/ha"
+      ],
+      "oh": [
+        "60 किग्रा/हे.",
+        "100 किग्रा/हे.",
+        "150 किग्रा/हे.",
+        "180 किग्रा/हे."
+      ],
+      "a": 1,
+      "ee": "Timely sown irrigated wheat requires 100 kg/ha; late sown or zero-till uses 125 kg/ha.",
+      "eh": "समय पर बोए गए सिंचित गेहूँ के लिए 100 किग्रा/हे. तथा देरी से बुवाई हेतु 125 किग्रा/हे. बीज दर है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "The phenomenon where an F1 hybrid outperforms both of its parents is termed:",
+      "qh": "वह घटना जिसमें F1 संकर अपने दोनों जनकों से श्रेष्ठ प्रदर्शन करता है, कहलाती है:",
+      "oe": [
+        "Inbreeding depression",
+        "Heterosis",
+        "Epistasis",
+        "Pleiotropy"
+      ],
+      "oh": [
+        "अंतःप्रजनन अवसाद",
+        "संकर ओज (Heterosis)",
+        "प्रबलता",
+        "बहुप्रभाविता"
+      ],
+      "a": 1,
+      "ee": "Coined by G.H. Shull (1914); superiority over better parent is heterobeltiosis.",
+      "eh": "जी.एच. शल (1914) ने संकर ओज (Heterosis) शब्द दिया।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Loose smut of wheat (Ustilago nuda tritici) is classified as:",
+      "qh": "गेहूँ का अनावृत कंडुआ (Loose smut) रोग किस प्रकार का बीजजनित रोग है?",
+      "oe": [
+        "Externally seed-borne",
+        "Internally seed-borne",
+        "Strictly soil-borne",
+        "Insect-transmitted viral"
+      ],
+      "oh": [
+        "बाह्य बीजजनित",
+        "आंतरिक बीजजनित",
+        "पूर्णतः मृदाजनित",
+        "कीट-जनित विषाणु"
+      ],
+      "a": 1,
+      "ee": "Dormant mycelium resides inside the wheat embryo; controlled by Carboxin (Vitavax) or solar heat.",
+      "eh": "इसका कवकजाल बीज के भ्रूण के भीतर रहता है; कारबॉक्सिन (विटावैक्स) से नियंत्रित होता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Black layer formation at the kernel base is the field indicator of physiological maturity in:",
+      "qh": "दाने के आधार पर काली परत (Black layer) बनना किस फसल में कायिक परिपक्वता का सूचक है?",
+      "oe": [
+        "Wheat and barley",
+        "Maize and sorghum",
+        "Chickpea and lentil",
+        "Mustard and sesame"
+      ],
+      "oh": [
+        "गेहूँ और जौ",
+        "मक्का और ज्वार",
+        "चना और मसूर",
+        "सरसों और तिल"
+      ],
+      "a": 1,
+      "ee": "Placental black layer formation marks maximum dry weight (PM) in maize and sorghum.",
+      "eh": "मक्का और ज्वार में काली परत बनना अधिकतम शुष्क भार (कायिक परिपक्वता) का स्पष्ट संकेत है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the official tag color prescribed under Indian Seed Certification for Truthfully Labeled (TL) Seed?",
+      "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत सत्य लेबल वाला बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?",
+      "oe": [
+        "Opal Green",
+        "Golden Yellow",
+        "White",
+        "Azure Blue"
+      ],
+      "oh": [
+        "ओपल हरा",
+        "सुनहरा पीला",
+        "सफेद",
+        "आसमानी नीला"
+      ],
+      "a": 0,
+      "ee": "Voluntary quality label; producer guarantees purity and germination standards.",
+      "eh": "सत्य लेबल वाला बीज का आधिकारिक टैग रंग ओपल हरा होता है।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Which chemical is widely used in plant breeding to induce artificial polyploidy (chromosome doubling)?",
+      "qh": "पादप प्रजनन में कृत्रिम बहुगुणिता (गुणसूत्र द्विगुणन) प्रेरित करने हेतु कौन सा रसायन प्रयुक्त होता है?",
+      "oe": [
+        "EMS",
+        "Colchicine",
+        "Gibberellin",
+        "Ethidium bromide"
+      ],
+      "oh": [
+        "EMS",
+        "कोल्चिसिन",
+        "जिबरेलिन",
+        "एथीडियम ब्रोमाइड"
+      ],
+      "a": 1,
+      "ee": "Colchicine (from Colchicum autumnale) inhibits spindle fiber formation during metaphase.",
+      "eh": "कोल्चिसिन मेटाफेज में स्पिंडल फाइबर निर्माण रोककर गुणसूत्र संख्या दोगुनी करता है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which keyboard shortcut is used to 'Undo' the last action in MS Office?",
+      "qh": "MS Office में अंतिम कार्य को 'Undo' करने की शॉर्टकट कुंजी क्या है?",
+      "oe": [
+        "Ctrl + Z",
+        "Ctrl + Y",
+        "Ctrl + X",
+        "Ctrl + C"
+      ],
+      "oh": [
+        "Ctrl + Z",
+        "Ctrl + Y",
+        "Ctrl + X",
+        "Ctrl + C"
+      ],
+      "a": 0,
+      "ee": "Ctrl + Z undoes the last action; Ctrl + Y redoes it.",
+      "eh": "Ctrl + Z से Undo तथा Ctrl + Y से Redo होता है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Seed : Germination :: Bud : ?",
+      "qh": "बीज : अंकुरण :: कली : ?",
+      "oe": [
+        "Flower",
+        "Root",
+        "Soil",
+        "Water"
+      ],
+      "oh": [
+        "फूल",
+        "जड़",
+        "मिट्टी",
+        "पानी"
+      ],
+      "a": 0,
+      "ee": "A seed develops by germination; a bud develops into a flower.",
+      "eh": "बीज से अंकुरण होता है और कली से फूल बनता है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 10, 21, 33, 46, 60, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 10, 21, 33, 46, 60, ?",
+      "oe": [
+        "75",
+        "77",
+        "72",
+        "80"
+      ],
+      "oh": [
+        "75",
+        "77",
+        "72",
+        "80"
+      ],
+      "a": 0,
+      "ee": "Consecutive differences increase by +1 each step; adding 15 gives 75.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 60 + 15 = 75।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 15% of 750 kg of certified seed?",
+      "qh": "750 किग्रा प्रमाणित बीज का 15% कितना होगा?",
+      "oe": [
+        "112 kg",
+        "127 kg",
+        "102 kg",
+        "137 kg"
+      ],
+      "oh": [
+        "112 किग्रा",
+        "127 किग्रा",
+        "102 किग्रा",
+        "137 किग्रा"
+      ],
+      "a": 0,
+      "ee": "(15/100) × 750 = 112 kg.",
+      "eh": "(15/100) × 750 = 112 किग्रा।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Kisan Credit Card (KCC) scheme was introduced in 1998 based on the committee of:",
+      "qh": "किसान क्रेडिट कार्ड (KCC) योजना 1998 में किस समिति की सिफारिश पर शुरू हुई?",
+      "oe": [
+        "R.V. Gupta Committee",
+        "Swaminathan Committee",
+        "Ashok Dalwai Committee",
+        "Shanta Kumar Committee"
+      ],
+      "oh": [
+        "आर.वी. गुप्ता समिति",
+        "स्वामीनाथन समिति",
+        "अशोक दलवई समिति",
+        "शांता कुमार समिति"
+      ],
+      "a": 0,
+      "ee": "KCC was introduced in August 1998 by NABARD on R.V. Gupta Committee recommendations.",
+      "eh": "आर.वी. गुप्ता समिति की सिफारिश पर अगस्त 1998 में KCC योजना प्रारंभ हुई।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 4, 9, 15, 22, 30, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 4, 9, 15, 22, 30, ?",
+      "oe": [
+        "36",
+        "41",
+        "39",
+        "44"
+      ],
+      "oh": [
+        "36",
+        "41",
+        "39",
+        "44"
+      ],
+      "a": 2,
+      "ee": "Consecutive differences increase by +1 each step; adding 9 gives 39.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 30 + 9 = 39।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 15% of 1000 kg of certified seed?",
+      "qh": "1000 किग्रा प्रमाणित बीज का 15% कितना होगा?",
+      "oe": [
+        "165 kg",
+        "150 kg",
+        "140 kg",
+        "175 kg"
+      ],
+      "oh": [
+        "165 किग्रा",
+        "150 किग्रा",
+        "140 किग्रा",
+        "175 किग्रा"
+      ],
+      "a": 1,
+      "ee": "(15/100) × 1000 = 150 kg.",
+      "eh": "(15/100) × 1000 = 150 किग्रा।"
+    }
+  ]
+}

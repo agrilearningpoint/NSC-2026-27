@@ -1,0 +1,413 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 3,
+  "date": "2026-12-24",
+  "phase": "Phase 1: Core Part I + Part II Syllabus",
+  "test_key": "test2",
+  "title": "Day 03 Part II Aptitude Test — Part II #03: MS Office — MS Word Essentials",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1200,
+  "questions": [
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Which digital portal tracks seed traceability from Breeder to Certified seed in India?",
+      "qh": "भारत में प्रजनक से प्रमाणित बीज तक ट्रेसेबिलिटी हेतु कौन सा डिजिटल पोर्टल है?",
+      "oe": [
+        "SATHI Portal",
+        "e-NAM Portal",
+        "PM-KUSUM",
+        "BHIM Portal"
+      ],
+      "oh": [
+        "साथी (SATHI) पोर्टल",
+        "ई-नाम पोर्टल",
+        "पीएम-कुसुम",
+        "भीम पोर्टल"
+      ],
+      "a": 0,
+      "ee": "SATHI (Seed Traceability, Authentication and Holistic Inventory) ensures QR-verified seed quality.",
+      "eh": "SATHI पोर्टल क्यूआर कोड द्वारा बीज की शुद्धता और ट्रेसेबिलिटी सुनिश्चित करता है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 22, 45, 69, 94, 120, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 22, 45, 69, 94, 120, ?",
+      "oe": [
+        "147",
+        "149",
+        "144",
+        "152"
+      ],
+      "oh": [
+        "147",
+        "149",
+        "144",
+        "152"
+      ],
+      "a": 0,
+      "ee": "Consecutive differences increase by +1 each step; adding 27 gives 147.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 120 + 27 = 147।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which function key starts a Slide Show from the beginning in MS PowerPoint?",
+      "qh": "MS PowerPoint में शुरुआत से स्लाइड शो चलाने हेतु कौन सी फंक्शन कुंजी है?",
+      "oe": [
+        "F2",
+        "F5",
+        "F7",
+        "F12"
+      ],
+      "oh": [
+        "F2",
+        "F5",
+        "F7",
+        "F12"
+      ],
+      "a": 1,
+      "ee": "F5 starts from slide 1; Shift+F5 starts from current slide.",
+      "eh": "F5 से पहली स्लाइड से स्लाइड शो शुरू होता है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 10% of 700 kg of certified seed?",
+      "qh": "700 किग्रा प्रमाणित बीज का 10% कितना होगा?",
+      "oe": [
+        "95 kg",
+        "85 kg",
+        "60 kg",
+        "70 kg"
+      ],
+      "oh": [
+        "95 किग्रा",
+        "85 किग्रा",
+        "60 किग्रा",
+        "70 किग्रा"
+      ],
+      "a": 3,
+      "ee": "(10/100) × 700 = 70 kg.",
+      "eh": "(10/100) × 700 = 70 किग्रा।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which keyboard shortcut is used to 'Undo' the last action in MS Office?",
+      "qh": "MS Office में अंतिम कार्य को 'Undo' करने की शॉर्टकट कुंजी क्या है?",
+      "oe": [
+        "Ctrl + Z",
+        "Ctrl + Y",
+        "Ctrl + X",
+        "Ctrl + C"
+      ],
+      "oh": [
+        "Ctrl + Z",
+        "Ctrl + Y",
+        "Ctrl + X",
+        "Ctrl + C"
+      ],
+      "a": 0,
+      "ee": "Ctrl + Z undoes the last action; Ctrl + Y redoes it.",
+      "eh": "Ctrl + Z से Undo तथा Ctrl + Y से Redo होता है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In MS Excel, which function calculates the arithmetic mean of a cell range?",
+      "qh": "MS Excel में सेल रेंज का अंकगणितीय औसत निकालने वाला फंक्शन कौन सा है?",
+      "oe": [
+        "=SUM()",
+        "=AVERAGE()",
+        "=COUNT()",
+        "=MAX()"
+      ],
+      "oh": [
+        "=SUM()",
+        "=AVERAGE()",
+        "=COUNT()",
+        "=MAX()"
+      ],
+      "a": 1,
+      "ee": "=AVERAGE(A1:A10) computes the arithmetic mean.",
+      "eh": "=AVERAGE() चयनित सेल का औसत निकालता है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "What does HTTP stand for in web browsing?",
+      "qh": "वेब ब्राउज़िंग में HTTP का पूर्ण रूप क्या है?",
+      "oe": [
+        "HyperText Transfer Protocol",
+        "High Tech Text Process",
+        "Hyper Transfer Text Path",
+        "Host Terminal Transfer Port"
+      ],
+      "oh": [
+        "हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल",
+        "हाई टेक टेक्स्ट प्रोसेस",
+        "हाइपर ट्रांसफर टेक्स्ट पाथ",
+        "होस्ट टर्मिनल पोर्ट"
+      ],
+      "a": 0,
+      "ee": "HTTP is the foundational protocol for transferring web pages.",
+      "eh": "HTTP का पूर्ण रूप हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In MS Excel, every formula must begin with which symbol?",
+      "qh": "MS Excel में प्रत्येक फॉर्मूला किस चिह्न से शुरू होना चाहिए?",
+      "oe": [
+        "=",
+        "#",
+        "@",
+        "$"
+      ],
+      "oh": [
+        "=",
+        "#",
+        "@",
+        "$"
+      ],
+      "a": 0,
+      "ee": "All Excel formulas start with the equals sign (=).",
+      "eh": "Excel में सभी फॉर्मूले (=) चिह्न से शुरू होते हैं।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which shortcut aligns selected text to 'Justify' in MS Word?",
+      "qh": "MS Word में चयनित टेक्स्ट को 'Justify' करने की शॉर्टकट कुंजी क्या है?",
+      "oe": [
+        "Ctrl + J",
+        "Ctrl + E",
+        "Ctrl + L",
+        "Ctrl + R"
+      ],
+      "oh": [
+        "Ctrl + J",
+        "Ctrl + E",
+        "Ctrl + L",
+        "Ctrl + R"
+      ],
+      "a": 0,
+      "ee": "Ctrl+J Justify, Ctrl+E Center, Ctrl+L Left, Ctrl+R Right.",
+      "eh": "Ctrl + J से टेक्स्ट दोनों किनारों पर बराबर (Justify) होता है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "What is the default file extension of modern MS Word documents?",
+      "qh": "आधुनिक MS Word दस्तावेज़ों का डिफ़ॉल्ट फाइल एक्सटेंशन क्या है?",
+      "oe": [
+        ".docx",
+        ".xlsx",
+        ".pptx",
+        ".pdf"
+      ],
+      "oh": [
+        ".docx",
+        ".xlsx",
+        ".pptx",
+        ".pdf"
+      ],
+      "a": 0,
+      "ee": ".docx is Word, .xlsx is Excel, and .pptx is PowerPoint.",
+      "eh": "MS Word का डिफ़ॉल्ट एक्सटेंशन .docx है।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Under PM-KISAN scheme, eligible farmer families receive annual direct income support of:",
+      "qh": "पीएम-किसान योजना के अंतर्गत पात्र किसान परिवारों को प्रति वर्ष कितनी सहायता राशि मिलती है?",
+      "oe": [
+        "₹6,000 in 3 installments",
+        "₹10,000 in 2 installments",
+        "₹4,000 in 4 installments",
+        "₹12,000 in 1 installment"
+      ],
+      "oh": [
+        "₹6,000 (3 किस्तों में)",
+        "₹10,000 (2 किस्तों में)",
+        "₹4,000 (4 किस्तों में)",
+        "₹12,000 (1 किस्त में)"
+      ],
+      "a": 0,
+      "ee": "PM-KISAN provides ₹6,000/year in three equal installments of ₹2,000 via DBT.",
+      "eh": "पीएम-किसान में ₹2,000 की तीन किस्तों में प्रति वर्ष ₹6,000 सीधे खाते में मिलते हैं।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 7, 15, 24, 34, 45, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 7, 15, 24, 34, 45, ?",
+      "oe": [
+        "59",
+        "57",
+        "54",
+        "62"
+      ],
+      "oh": [
+        "59",
+        "57",
+        "54",
+        "62"
+      ],
+      "a": 1,
+      "ee": "Consecutive differences increase by +1 each step; adding 12 gives 57.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 45 + 12 = 57।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "National Agriculture Market (e-NAM) was launched in April 2016 as a:",
+      "qh": "राष्ट्रीय कृषि बाजार (e-NAM) अप्रैल 2016 में किस रूप में शुरू किया गया?",
+      "oe": [
+        "Pan-India electronic trading portal",
+        "Crop insurance portal",
+        "Seed certification lab",
+        "Weather satellite"
+      ],
+      "oh": [
+        "अखिल भारतीय इलेक्ट्रॉनिक ट्रेडिंग पोर्टल",
+        "फसल बीमा पोर्टल",
+        "बीज प्रयोगशाला",
+        "मौसम उपग्रह"
+      ],
+      "a": 0,
+      "ee": "e-NAM networks existing APMC mandis into a unified national agricultural market.",
+      "eh": "e-NAM देश की APMC मंडियों को एकीकृत ऑनलाइन बाजार से जोड़ता है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which shortcut checks spelling and grammar in MS Word?",
+      "qh": "MS Word में स्पेलिंग और ग्रामर जाँचने की शॉर्टकट कुंजी कौन सी है?",
+      "oe": [
+        "F5",
+        "F7",
+        "F9",
+        "F11"
+      ],
+      "oh": [
+        "F5",
+        "F7",
+        "F9",
+        "F11"
+      ],
+      "a": 1,
+      "ee": "F7 launches the Spelling & Grammar check tool.",
+      "eh": "F7 स्पेलिंग और ग्रामर चेक खोलती है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In MS Excel, the intersection of a row and a column is called a:",
+      "qh": "MS Excel में एक पंक्ति (row) और एक स्तंभ (column) के प्रतिच्छेदन को क्या कहते हैं?",
+      "oe": [
+        "Cell",
+        "Sheet",
+        "Formula",
+        "Ribbon"
+      ],
+      "oh": [
+        "सेल (Cell)",
+        "शीट",
+        "फॉर्मूला",
+        "रिबन"
+      ],
+      "a": 0,
+      "ee": "Each cell has a unique address like A1 or C5.",
+      "eh": "पंक्ति और स्तंभ का मिलन बिंदु सेल (Cell) कहलाता है।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Which Indian river is known as the 'Sorrow of Bihar'?",
+      "qh": "किस भारतीय नदी को 'बिहार का शोक' कहा जाता है?",
+      "oe": [
+        "Kosi",
+        "Damodar",
+        "Ganga",
+        "Son"
+      ],
+      "oh": [
+        "कोसी",
+        "दामोदर",
+        "गंगा",
+        "सोन"
+      ],
+      "a": 0,
+      "ee": "Kosi river frequently shifts its course causing severe floods in north Bihar.",
+      "eh": "कोसी नदी मार्ग बदलने व बाढ़ के कारण बिहार का शोक कहलाती है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "A farmer walks 4 km North, then turns right and walks 3 km East. How far is he from the starting point?",
+      "qh": "एक किसान 4 किमी उत्तर चलता है, फिर दाएँ मुड़कर 3 किमी पूर्व चलता है। वह प्रारंभिक बिंदु से कितनी दूर है?",
+      "oe": [
+        "5 km",
+        "7 km",
+        "6 km",
+        "4.5 km"
+      ],
+      "oh": [
+        "5 किमी",
+        "7 किमी",
+        "6 किमी",
+        "4.5 किमी"
+      ],
+      "a": 0,
+      "ee": "By Pythagoras theorem: sqrt(4² + 3²) = sqrt(25) = 5 km.",
+      "eh": "पाइथागोरस प्रमेय से √(4² + 3²) = 5 किमी।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 8, 17, 27, 38, 50, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 8, 17, 27, 38, 50, ?",
+      "oe": [
+        "60",
+        "65",
+        "63",
+        "68"
+      ],
+      "oh": [
+        "60",
+        "65",
+        "63",
+        "68"
+      ],
+      "a": 2,
+      "ee": "Consecutive differences increase by +1 each step; adding 13 gives 63.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 50 + 13 = 63।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "The International Year of Millets (Shree Anna) was celebrated globally in:",
+      "qh": "अंतर्राष्ट्रीय मोटा अनाज वर्ष (श्री अन्न) विश्व स्तर पर किस वर्ष मनाया गया?",
+      "oe": [
+        "2023",
+        "2021",
+        "2025",
+        "2020"
+      ],
+      "oh": [
+        "2023",
+        "2021",
+        "2025",
+        "2020"
+      ],
+      "a": 0,
+      "ee": "UN declared 2023 as the International Year of Millets on India's proposal.",
+      "eh": "भारत के प्रस्ताव पर संयुक्त राष्ट्र ने 2023 को अंतर्राष्ट्रीय मिलेट वर्ष घोषित किया।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which shortcut key is used to save a document in MS Word?",
+      "qh": "MS Word में दस्तावेज़ सेव करने की शॉर्टकट कुंजी क्या है?",
+      "oe": [
+        "Ctrl + S",
+        "Ctrl + P",
+        "Ctrl + V",
+        "Ctrl + Z"
+      ],
+      "oh": [
+        "Ctrl + S",
+        "Ctrl + P",
+        "Ctrl + V",
+        "Ctrl + Z"
+      ],
+      "a": 0,
+      "ee": "Ctrl + S saves the active file; Ctrl + P prints; Ctrl + Z undoes.",
+      "eh": "Ctrl + S से फाइल सेव होती है।"
+    }
+  ]
+}

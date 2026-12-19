@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Day 16 Combined Revision Test (20 Part I + 10 Part II) · NSC 2026-27 CBT</title>
+<style>
+  :root {
+    --blue: #1D4ED8; --blue-dark: #1E3A8A; --blue-soft: #EFF6FF;
+    --orange: #EA580C; --orange-soft: #FFF7ED;
+    --teal: #0D9488; --teal-soft: #F0FDFA;
+    --purple: #6D28D9; --red: #DC2626; --green: #16A34A;
+    --bg: #F8FAFC; --card: #FFFFFF; --text: #0F172A; --muted: #475569; --border: #CBD5E1;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans Devanagari', sans-serif; background: var(--bg); color: var(--text); }
+  header {
+    background: linear-gradient(135deg, #0F172A 0%, #1E3A8A 65%, #1D4ED8 100%);
+    color: #fff; padding: 12px 16px; border-bottom: 4px solid #F97316;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    position: sticky; top: 0; z-index: 50;
+  }
+  .brand { font-size: 12px; font-weight: 800; letter-spacing: .06em; color: #FDBA74; text-transform: uppercase; }
+  .title { font-size: 16px; font-weight: 800; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .pill { background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.28); padding: 5px 10px; border-radius: 999px; font-size: 13px; font-weight: 700; }
+  .btn { border: none; border-radius: 8px; padding: 8px 13px; font-size: 13px; font-weight: 700; cursor: pointer; transition: .15s; }
+  .btn-lang { background: #F97316; color: #fff; }
+  .btn-submit { background: #10B981; color: #fff; }
+  .btn-nav { background: var(--blue); color: #fff; }
+  .btn-outline { background: #fff; color: var(--blue-dark); border: 1.5px solid var(--blue); }
+  .btn-review { background: var(--purple); color: #fff; }
+  .layout { max-width: 1120px; margin: 16px auto; padding: 0 12px; display: grid; grid-template-columns: 1fr 290px; gap: 16px; }
+  @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; box-shadow: 0 2px 10px rgba(15,23,42,.05); }
+  .q-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1.5px solid #E2E8F0; }
+  .sec-badge { background: var(--blue-soft); color: var(--blue-dark); font-size: 12px; font-weight: 800; padding: 4px 10px; border-radius: 999px; }
+  .mark-badge { background: var(--orange-soft); color: var(--orange); font-size: 12px; font-weight: 800; padding: 4px 10px; border-radius: 999px; }
+  .q-text { font-size: 17px; font-weight: 700; line-height: 1.5; margin-bottom: 14px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px; width: 100%; text-align: left;
+    padding: 11px 13px; margin-bottom: 9px; border: 1.5px solid var(--border); border-radius: 10px;
+    background: #fff; font-size: 15px; line-height: 1.4; cursor: pointer; color: var(--text);
+  }
+  .opt:hover { border-color: var(--blue); background: var(--blue-soft); }
+  .opt.selected { border-color: var(--blue); background: #DBEAFE; font-weight: 700; }
+  .opt.correct { border-color: var(--green); background: #DCFCE7; font-weight: 700; }
+  .opt.wrong { border-color: var(--red); background: #FEE2E2; font-weight: 700; }
+  .opt-key { min-width: 26px; height: 26px; border-radius: 50%; background: #E2E8F0; color: var(--text); display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 13px; flex-shrink: 0; }
+  .opt.selected .opt-key { background: var(--blue); color: #fff; }
+  .exp-box { display: none; margin-top: 12px; padding: 12px 14px; border-radius: 10px; background: var(--teal-soft); border-left: 4px solid var(--teal); font-size: 14.5px; line-height: 1.45; }
+  .nav-bar { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-top: 16px; padding-top: 12px; border-top: 1px solid #E2E8F0; }
+  .palette { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-top: 10px; max-height: 360px; overflow-y: auto; }
+  .p-btn { padding: 7px 0; border-radius: 7px; border: 1px solid var(--border); background: #fff; font-weight: 700; font-size: 12.5px; cursor: pointer; }
+  .p-btn.cur { outline: 2.5px solid var(--orange); }
+  .p-btn.ans { background: var(--teal); color: #fff; border-color: var(--teal); }
+  .p-btn.rev { background: var(--purple); color: #fff; border-color: var(--purple); }
+  .p-btn.ok { background: var(--green); color: #fff; border-color: var(--green); }
+  .p-btn.bad { background: var(--red); color: #fff; border-color: var(--red); }
+  .summary { display: none; margin-bottom: 14px; background: linear-gradient(135deg, #EFF6FF, #F0FDFA); border: 2px solid var(--blue); border-radius: 12px; padding: 16px; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin-top: 10px; }
+  .stat { background: #fff; border: 1px solid var(--border); border-radius: 9px; padding: 10px; text-align: center; }
+  .stat-val { font-size: 20px; font-weight: 800; color: var(--blue-dark); }
+  .stat-lbl { font-size: 12px; color: var(--muted); font-weight: 700; }
+  footer { text-align: center; padding: 16px; font-size: 12.5px; color: var(--muted); font-weight: 600; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <div class="brand">AGRI QUIZ WORLD · NSC 2026–27 TRAINEE AGRICULTURE CBT · DAY 16</div>
+    <div class="title">Day 16 Combined Revision Test (20 Part I + 10 Part II)</div>
+  </div>
+  <div class="controls">
+    <span class="pill" id="timer">⏱ 27:00</span>
+    <span class="pill">+1 / −0.25</span>
+    <button class="btn btn-lang" id="langBtn" onclick="toggleLang()">हिन्दी / EN</button>
+    <button class="btn btn-submit" id="submitBtn" onclick="submitTest()">Submit CBT</button>
+  </div>
+</header>
+
+<div class="layout">
+  <div>
+    <div class="summary" id="summaryBox"></div>
+    <div class="card">
+      <div class="q-meta">
+        <span class="sec-badge" id="qCounter">Question 1 / 30</span>
+        <span class="mark-badge" id="qSection">Phase 1: Core Part I + Part II Syllabus</span>
+      </div>
+      <div class="q-text" id="qText"></div>
+      <div id="optsWrap"></div>
+      <div class="exp-box" id="expBox"></div>
+      <div class="nav-bar">
+        <button class="btn btn-outline" onclick="go(cur - 1)">← Previous</button>
+        <button class="btn btn-outline" onclick="clearAns()">Clear</button>
+        <button class="btn btn-review" onclick="toggleReview()">Mark Review</button>
+        <button class="btn btn-nav" onclick="go(cur + 1)">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div style="font-weight:800;font-size:14px;color:var(--blue-dark);">Question Palette (30 Qs)</div>
+    <div style="font-size:12px;color:var(--muted);margin-top:4px;">Teal: Answered · Purple: Review</div>
+    <div class="palette" id="palette"></div>
+    <button class="btn btn-outline" style="width:100%;margin-top:12px;" onclick="restartTest()">Reset / Retest</button>
+  </div>
+</div>
+
+<footer>NSC 2026–27 Automated CBT Batch · Official +1 / −0.25 Pattern · AGRI QUIZ WORLD · By Satyam Sir &amp; Team</footer>
+
+<script>
+const QS = [{"sec": "Part I · Seed Science", "qe": "What is the IMSCS minimum germination percentage required for certified seed of Pea?", "qh": "मटर के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?", "oe": ["65%", "60%", "75%", "70%"], "oh": ["65%", "60%", "75%", "70%"], "a": 2, "ee": "Under IMSCS, certified Pea seed requires at least 75% germination and 98% physical purity.", "eh": "IMSCS के अनुसार प्रमाणित मटर बीज के लिए न्यूनतम 75% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"}, {"sec": "Part I · Genetics & Breeding", "qe": "Which chemical is widely used in plant breeding to induce artificial polyploidy (chromosome doubling)?", "qh": "पादप प्रजनन में कृत्रिम बहुगुणिता (गुणसूत्र द्विगुणन) प्रेरित करने हेतु कौन सा रसायन प्रयुक्त होता है?", "oe": ["EMS", "Colchicine", "Gibberellin", "Ethidium bromide"], "oh": ["EMS", "कोल्चिसिन", "जिबरेलिन", "एथीडियम ब्रोमाइड"], "a": 1, "ee": "Colchicine (from Colchicum autumnale) inhibits spindle fiber formation during metaphase.", "eh": "कोल्चिसिन मेटाफेज में स्पिंडल फाइबर निर्माण रोककर गुणसूत्र संख्या दोगुनी करता है।"}, {"sec": "Part I · Horticulture", "qe": "Which fruit is the richest natural source of Vitamin C (ascorbic acid) after Barbados cherry?", "qh": "बारबाडोस चेरी के बाद कौन सा फल विटामिन C का सर्वाधिक समृद्ध प्राकृतिक स्रोत है?", "oe": ["Aonla (Indian gooseberry)", "Mango", "Banana", "Papaya"], "oh": ["आँवला", "आम", "केला", "पपीता"], "a": 0, "ee": "Aonla contains ~600 mg Vitamin C per 100 g edible pulp.", "eh": "आँवले के 100 ग्राम गूदे में लगभग 600 मिग्रा विटामिन C पाया जाता है।"}, {"sec": "Part I · Agronomy", "qe": "Which crop requires 'Earthing Up' to prevent tuber greening (solanin formation)?", "qh": "कंदों को हरा होने (सोलेनिन बनने) से बचाने हेतु किस फसल में मिट्टी चढ़ाना आवश्यक है?", "oe": ["Onion", "Potato", "Carrot", "Radish"], "oh": ["प्याज", "आलू", "गाजर", "मूली"], "a": 1, "ee": "Exposed potato tubers turn green due to toxic glycoalkaloid solanin; earthing up prevents it.", "eh": "धूप के संपर्क में आने से आलू में विषाक्त सोलेनिन बनता है जिसे मिट्टी चढ़ाकर रोका जाता है।"}, {"sec": "Part I · Seed Science", "qe": "What is the IMSCS minimum germination percentage required for certified seed of Jute?", "qh": "जूट के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?", "oe": ["60%", "80%", "65%", "70%"], "oh": ["60%", "80%", "65%", "70%"], "a": 1, "ee": "Under IMSCS, certified Jute seed requires at least 80% germination and 97% physical purity.", "eh": "IMSCS के अनुसार प्रमाणित जूट बीज के लिए न्यूनतम 80% अंकुरण और 97% भौतिक शुद्धता आवश्यक है।"}, {"sec": "Part I · Agri Econ / Ext / Engg", "qe": "The Law of Diminishing Marginal Returns operates primarily in which zone of production function?", "qh": "ह्रासमान सीमांत प्रतिफल का नियम उत्पादन फलन के किस क्षेत्र (Zone) में कार्य करता है?", "oe": ["Zone II (Rational Zone)", "Zone I only", "Zone III only", "Outside production curve"], "oh": ["क्षेत्र II (तर्कसंगत क्षेत्र)", "केवल क्षेत्र I", "केवल क्षेत्र III", "उत्पादन वक्र के बाहर"], "a": 0, "ee": "Zone II (where MPP > 0 and MPP < APP) is the rational economic decision zone for farmers.", "eh": "क्षेत्र II किसानों के लिए सर्वाधिक लाभकारी और तर्कसंगत उत्पादन क्षेत्र है।"}, {"sec": "Part I · Seed Science", "qe": "Protection of Plant Varieties and Farmers' Rights (PPV&FR) Act was enacted in:", "qh": "पौध किस्म और कृषक अधिकार संरक्षण (PPV&FR) अधिनियम किस वर्ष पारित हुआ?", "oe": ["1995", "2001", "2004", "2008"], "oh": ["1995", "2001", "2004", "2008"], "a": 1, "ee": "PPV&FR Act was enacted in 2001 to protect breeders' and farmers' rights over plant varieties.", "eh": "PPV&FR अधिनियम वर्ष 2001 में पौध किस्मों और किसानों के अधिकारों की सुरक्षा हेतु पारित हुआ।"}, {"sec": "Part I · Seed Science", "qe": "What is the IMSCS minimum germination percentage required for certified seed of Cabbage?", "qh": "पत्तागोभी के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?", "oe": ["60%", "70%", "65%", "75%"], "oh": ["60%", "70%", "65%", "75%"], "a": 1, "ee": "Under IMSCS, certified Cabbage seed requires at least 70% germination and 98% physical purity.", "eh": "IMSCS के अनुसार प्रमाणित पत्तागोभी बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"}, {"sec": "Part I · Genetics & Breeding", "qe": "The phenomenon where an F1 hybrid outperforms both of its parents is termed:", "qh": "वह घटना जिसमें F1 संकर अपने दोनों जनकों से श्रेष्ठ प्रदर्शन करता है, कहलाती है:", "oe": ["Inbreeding depression", "Heterosis", "Epistasis", "Pleiotropy"], "oh": ["अंतःप्रजनन अवसाद", "संकर ओज (Heterosis)", "प्रबलता", "बहुप्रभाविता"], "a": 1, "ee": "Coined by G.H. Shull (1914); superiority over better parent is heterobeltiosis.", "eh": "जी.एच. शल (1914) ने संकर ओज (Heterosis) शब्द दिया।"}, {"sec": "Part I · Soil Science", "qe": "The average particle density of normal mineral agricultural soil is:", "qh": "सामान्य खनिज कृषि मृदा का औसत कण घनत्व (Particle Density) कितना होता है?", "oe": ["1.33 g/cm³", "2.65 g/cm³", "3.45 g/cm³", "1.95 g/cm³"], "oh": ["1.33 g/cm³", "2.65 g/cm³", "3.45 g/cm³", "1.95 g/cm³"], "a": 1, "ee": "Particle density averages 2.65 g/cm³ (quartz density), while bulk density averages 1.33 g/cm³.", "eh": "मृदा का औसत कण घनत्व 2.65 g/cm³ तथा स्थूल घनत्व 1.33 g/cm³ होता है।"}, {"sec": "Part I · Genetics & Breeding", "qe": "The Center of Origin of Cultivated Rice (Oryza sativa) is:", "qh": "कृषि योग्य धान (Oryza sativa) का उत्पत्ति केंद्र कौन सा क्षेत्र है?", "oe": ["South-East Asia (Indo-Burma)", "Central America", "Ethiopia", "Mediterranean"], "oh": ["दक्षिण-पूर्व एशिया (भारत-बर्मा)", "मध्य अमेरिका", "इथियोपिया", "भूमध्यसागरीय क्षेत्र"], "a": 0, "ee": "Vavilov identified the Indo-Burma region of South-East Asia as the primary center of rice.", "eh": "वाविलोव के अनुसार धान का प्राथमिक उत्पत्ति केंद्र भारत-बर्मा (दक्षिण-पूर्व एशिया) है।"}, {"sec": "Part I · Seed Science", "qe": "Which hormone synthesized by the cereal embryo stimulates alpha-amylase in the aleurone layer?", "qh": "अनाज के भ्रूण द्वारा निर्मित कौन सा हार्मोन एल्यूरॉन परत में अल्फा-एमाइलेज को प्रेरित करता है?", "oe": ["Abscisic acid (ABA)", "Gibberellic acid (GA3)", "Auxin (IAA)", "Cytokinin"], "oh": ["एब्सिसिक अम्ल (ABA)", "जिबरेलिक अम्ल (GA3)", "ऑक्सिन (IAA)", "साइटोकाइनिन"], "a": 1, "ee": "GA3 diffuses from embryo to aleurone layer to induce de novo alpha-amylase synthesis.", "eh": "GA3 भ्रूण से एल्यूरॉन परत तक पहुँचकर अल्फा-एमाइलेज के संश्लेषण को प्रेरित करता है।"}, {"sec": "Part I · Seed Science", "qe": "What is the IMSCS minimum germination percentage required for certified seed of Mustard / Rapeseed?", "qh": "सरसों / राई के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?", "oe": ["65%", "60%", "85%", "70%"], "oh": ["65%", "60%", "85%", "70%"], "a": 2, "ee": "Under IMSCS, certified Mustard / Rapeseed seed requires at least 85% germination and 97% physical purity.", "eh": "IMSCS के अनुसार प्रमाणित सरसों / राई बीज के लिए न्यूनतम 85% अंकुरण और 97% भौतिक शुद्धता आवश्यक है।"}, {"sec": "Part I · Seed Science", "qe": "Grow-Out Test (GOT) is conducted by seed testing agencies primarily to verify:", "qh": "बीज परीक्षण एजेंसियों द्वारा ग्रो-आउट टेस्ट (GOT) मुख्यतः किसकी जाँच के लिए किया जाता है?", "oe": ["Physical purity", "Genetic purity", "Moisture content", "Seed vigour"], "oh": ["भौतिक शुद्धता", "आनुवंशिक शुद्धता", "नमी की मात्रा", "बीज ओज"], "a": 1, "ee": "GOT confirms genetic purity of hybrid seeds (especially cotton, castor, musk melon, brinjal).", "eh": "GOT संकर बीजों (कपास, अरंडी, बैंगन आदि) की आनुवंशिक शुद्धता की पुष्टि करता है।"}, {"sec": "Part I · Seed Science", "qe": "The International Seed Testing Association (ISTA) headquarters is located in:", "qh": "अंतर्राष्ट्रीय बीज परीक्षण संघ (ISTA) का मुख्यालय कहाँ स्थित है?", "oe": ["Rome, Italy", "Bassersdorf, Switzerland", "Geneva, Switzerland", "Paris, France"], "oh": ["रोम, इटली", "बासेर्सडोर्फ, स्विट्जरलैंड", "जिनेवा, स्विट्जरलैंड", "पेरिस, फ्रांस"], "a": 1, "ee": "ISTA (founded 1924) has its secretariat at Bassersdorf (Zurich), Switzerland.", "eh": "ISTA (स्थापना 1924) का मुख्यालय बासेर्सडोर्फ (ज्यूरिख), स्विट्जरलैंड में है।"}, {"sec": "Part I · Soil Science", "qe": "Available soil water for plant uptake lies between which two moisture constants?", "qh": "पौधों के लिए उपलब्ध मृदा जल किन दो नमी स्थिरांकों के बीच स्थित होता है?", "oe": ["Saturation and Field Capacity", "Field Capacity and Permanent Wilting Point", "PWP and Hygroscopic Coefficient", "Oven dry and Saturation"], "oh": ["संतृप्ति और क्षेत्र क्षमता", "क्षेत्र क्षमता और स्थायी म्लानि बिंदु", "स्थायी म्लानि बिंदु और आर्द्रताग्राही गुणांक", "ओवन शुष्क और संतृप्ति"], "a": 1, "ee": "Available water is held between Field Capacity (−0.33 bar) and PWP (−15 bar).", "eh": "उपलब्ध जल क्षेत्र क्षमता (−0.33 बार) और स्थायी म्लानि बिंदु (−15 बार) के बीच रहता है।"}, {"sec": "Part I · Soil Science", "qe": "What is the N and P2O5 percentage in Di-Ammonium Phosphate (DAP)?", "qh": "डाई-अमोनियम फॉस्फेट (DAP) में नाइट्रोजन और P2O5 की मात्रा कितनी होती है?", "oe": ["18% N and 46% P2O5", "20% N and 20% P2O5", "12% N and 32% P2O5", "46% N and 18% P2O5"], "oh": ["18% N और 46% P2O5", "20% N और 20% P2O5", "12% N और 32% P2O5", "46% N और 18% P2O5"], "a": 0, "ee": "DAP contains 18% ammoniacal N and 46% P2O5 (total 64% plant nutrients).", "eh": "DAP में 18% नाइट्रोजन तथा 46% फॉस्फोरस (P2O5) होता है।"}, {"sec": "Part I · Horticulture", "qe": "Red colour in ripe tomato fruit is attributed to which carotenoid pigment?", "qh": "पके टमाटर के लाल रंग के लिए कौन सा कैरोटीनॉयड वर्णक उत्तरदायी है?", "oe": ["Lycopene", "Anthocyanin", "Beta-carotene", "Xanthophyll"], "oh": ["लाइकोपीन", "एंथोसाइनिन", "बीटा-कैरोटीन", "जैंथोफिल"], "a": 0, "ee": "Lycopene synthesis peaks at 21–24°C and stops above 30°C.", "eh": "टमाटर का लाल रंग लाइकोपीन वर्णक के कारण होता है जो 21–24°C पर सर्वाधिक बनता है।"}, {"sec": "Part I · Plant Physiology", "qe": "Which plant growth retardant is sprayed on onion before harvest to prevent sprouting in storage?", "qh": "भंडारण में प्याज के अंकुरण को रोकने हेतु कटाई से पूर्व किस वृद्धि अवरोधक का छिड़काव किया जाता है?", "oe": ["Maleic Hydrazide (MH)", "GA3", "NAA", "2,4-D"], "oh": ["मेलिक हाइड्राजाइड (MH)", "GA3", "NAA", "2,4-D"], "a": 0, "ee": "Spraying Maleic Hydrazide (2000–2500 ppm) 15 days before harvest prevents onion sprouting.", "eh": "कटाई के 15 दिन पूर्व मेलिक हाइड्राजाइड का छिड़काव भंडारण में प्याज का अंकुरण रोकता है।"}, {"sec": "Part I · Soil Science", "qe": "Black cotton soils (Vertisols) swell when wet and crack deeply when dry due to:", "qh": "काली कपास मिट्टी (वर्टिसोल) गीली होने पर फूलती है और सूखने पर दरारें पड़ती हैं, जिसका कारण है:", "oe": ["Kaolinite clay", "Montmorillonite clay", "Illite clay", "Chlorite clay"], "oh": ["काओलिनाइट क्ले", "मॉन्टमोरिलोनाइट क्ले", "इलाइट क्ले", "क्लोराइट क्ले"], "a": 1, "ee": "2:1 expanding-type Montmorillonite clay gives Vertisols high CEC and self-mulching cracks.", "eh": "2:1 विस्तारशील मॉन्टमोरिलोनाइट क्ले के कारण काली मिट्टी में गहरी दरारें पड़ती हैं।"}, {"sec": "Part II · Quantitative Aptitude", "qe": "What is 15% of 1000 kg of certified seed?", "qh": "1000 किग्रा प्रमाणित बीज का 15% कितना होगा?", "oe": ["165 kg", "150 kg", "140 kg", "175 kg"], "oh": ["165 किग्रा", "150 किग्रा", "140 किग्रा", "175 किग्रा"], "a": 1, "ee": "(15/100) × 1000 = 150 kg.", "eh": "(15/100) × 1000 = 150 किग्रा।"}, {"sec": "Part II · Quantitative Aptitude", "qe": "If the ratio of N:P:K is 4:2:1 in 140 kg fertilizer mix, how much P is present?", "qh": "यदि 140 किग्रा उर्वरक मिश्रण में N:P:K का अनुपात 4:2:1 है, तो P की मात्रा कितनी है?", "oe": ["20 kg", "40 kg", "60 kg", "80 kg"], "oh": ["20 किग्रा", "40 किग्रा", "60 किग्रा", "80 किग्रा"], "a": 1, "ee": "Sum of parts = 7; P = (2/7) × 140 = 40 kg.", "eh": "कुल भाग = 7; P = (2/7) × 140 = 40 किग्रा।"}, {"sec": "Part II · Reasoning", "qe": "Find the next term in the number series: 22, 45, 69, 94, 120, ?", "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 22, 45, 69, 94, 120, ?", "oe": ["147", "149", "144", "152"], "oh": ["147", "149", "144", "152"], "a": 0, "ee": "Consecutive differences increase by +1 each step; adding 27 gives 147.", "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 120 + 27 = 147।"}, {"sec": "Part II · Reasoning", "qe": "Pointing to a man, Riya said, 'He is the only son of my grandfather's only son.' How is he related to Riya?", "qh": "एक पुरुष की ओर इशारा करते हुए रिया ने कहा, 'वह मेरे दादा के इकलौते पुत्र का इकलौता पुत्र है।' वह रिया का क्या है?", "oe": ["Brother", "Uncle", "Father", "Cousin"], "oh": ["भाई", "चाचा", "पिता", "चचेरा भाई"], "a": 0, "ee": "Grandfather's only son is Riya's father; father's only son is Riya's brother.", "eh": "दादा का इकलौता पुत्र रिया का पिता है, और पिता का इकलौता पुत्र रिया का भाई है।"}, {"sec": "Part II · MS Office & Computer", "qe": "Which keyboard shortcut is used to 'Undo' the last action in MS Office?", "qh": "MS Office में अंतिम कार्य को 'Undo' करने की शॉर्टकट कुंजी क्या है?", "oe": ["Ctrl + Z", "Ctrl + Y", "Ctrl + X", "Ctrl + C"], "oh": ["Ctrl + Z", "Ctrl + Y", "Ctrl + X", "Ctrl + C"], "a": 0, "ee": "Ctrl + Z undoes the last action; Ctrl + Y redoes it.", "eh": "Ctrl + Z से Undo तथा Ctrl + Y से Redo होता है।"}, {"sec": "Part II · Reasoning", "qe": "Find the next term in the number series: 17, 35, 54, 74, 95, ?", "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 17, 35, 54, 74, 95, ?", "oe": ["122", "119", "114", "117"], "oh": ["122", "119", "114", "117"], "a": 3, "ee": "Consecutive differences increase by +1 each step; adding 22 gives 117.", "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 95 + 22 = 117।"}, {"sec": "Part II · Quantitative Aptitude", "qe": "What is 15% of 250 kg of certified seed?", "qh": "250 किग्रा प्रमाणित बीज का 15% कितना होगा?", "oe": ["27 kg", "52 kg", "37 kg", "62 kg"], "oh": ["27 किग्रा", "52 किग्रा", "37 किग्रा", "62 किग्रा"], "a": 2, "ee": "(15/100) × 250 = 37 kg.", "eh": "(15/100) × 250 = 37 किग्रा।"}, {"sec": "Part II · Reasoning", "qe": "Find the next term in the number series: 14, 29, 45, 62, 80, ?", "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 14, 29, 45, 62, 80, ?", "oe": ["99", "101", "96", "104"], "oh": ["99", "101", "96", "104"], "a": 0, "ee": "Consecutive differences increase by +1 each step; adding 19 gives 99.", "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 80 + 19 = 99।"}, {"sec": "Part II · Quantitative Aptitude", "qe": "What is 30% of 650 kg of certified seed?", "qh": "650 किग्रा प्रमाणित बीज का 30% कितना होगा?", "oe": ["185 kg", "210 kg", "195 kg", "220 kg"], "oh": ["185 किग्रा", "210 किग्रा", "195 किग्रा", "220 किग्रा"], "a": 2, "ee": "(30/100) × 650 = 195 kg.", "eh": "(30/100) × 650 = 195 किग्रा।"}, {"sec": "Part II · Reasoning", "qe": "Find the next term in the number series: 6, 13, 21, 30, 40, ?", "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 6, 13, 21, 30, 40, ?", "oe": ["51", "53", "48", "56"], "oh": ["51", "53", "48", "56"], "a": 0, "ee": "Consecutive differences increase by +1 each step; adding 11 gives 51.", "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 40 + 11 = 51।"}];
+const TOTAL_SECS = 1620;
+let cur = 0, lang = 'en', submitted = false, secsLeft = TOTAL_SECS;
+let answers = new Array(QS.length).fill(null);
+let reviews = new Array(QS.length).fill(false);
+
+const timerEl = document.getElementById('timer');
+let tHandle = setInterval(() => {
+  if (submitted) return;
+  secsLeft = Math.max(0, secsLeft - 1);
+  const m = String(Math.floor(secsLeft / 60)).padStart(2, '0');
+  const s = String(secsLeft % 60).padStart(2, '0');
+  timerEl.textContent = '⏱ ' + m + ':' + s;
+  if (secsLeft === 0) submitTest();
+}, 1000);
+
+function toggleLang() {
+  lang = lang === 'en' ? 'hi' : 'en';
+  document.getElementById('langBtn').textContent = lang === 'en' ? 'हिन्दी में देखें' : 'Switch to English';
+  render();
+}
+
+function selectOpt(idx) {
+  if (submitted) return;
+  answers[cur] = idx;
+  render();
+}
+
+function clearAns() {
+  if (submitted) return;
+  answers[cur] = null;
+  render();
+}
+
+function toggleReview() {
+  if (submitted) return;
+  reviews[cur] = !reviews[cur];
+  render();
+}
+
+function go(idx) {
+  if (idx < 0 || idx >= QS.length) return;
+  cur = idx;
+  render();
+}
+
+function submitTest() {
+  if (submitted) return;
+  submitted = true;
+  let right = 0, wrong = 0, unatt = 0;
+  QS.forEach((q, i) => {
+    if (answers[i] === null) unatt++;
+    else if (answers[i] === q.a) right++;
+    else wrong++;
+  });
+  const score = (right * 1.0 - wrong * 0.25).toFixed(2);
+  const pct = ((score / QS.length) * 100).toFixed(1);
+  const status = parseFloat(pct) >= 35 ? 'QUALIFIED (≥35%)' : 'NEEDS REVISION (<35%)';
+  const sum = document.getElementById('summaryBox');
+  sum.style.display = 'block';
+  sum.innerHTML = `
+    <div style="font-size:17px;font-weight:800;color:var(--blue-dark);">NSC CBT Result · ${status}</div>
+    <div class="stats">
+      <div class="stat"><div class="stat-val">${score} / ${QS.length}</div><div class="stat-lbl">Net Score (+1/−0.25)</div></div>
+      <div class="stat"><div class="stat-val" style="color:var(--green)">${right}</div><div class="stat-lbl">Correct</div></div>
+      <div class="stat"><div class="stat-val" style="color:var(--red)">${wrong}</div><div class="stat-lbl">Wrong (−${(wrong*0.25).toFixed(2)})</div></div>
+      <div class="stat"><div class="stat-val">${unatt}</div><div class="stat-lbl">Skipped</div></div>
+      <div class="stat"><div class="stat-val">${pct}%</div><div class="stat-lbl">Percentage</div></div>
+    </div>`;
+  render();
+}
+
+function restartTest() {
+  submitted = false; secsLeft = TOTAL_SECS; cur = 0;
+  answers.fill(null); reviews.fill(false);
+  document.getElementById('summaryBox').style.display = 'none';
+  render();
+}
+
+function render() {
+  const q = QS[cur];
+  document.getElementById('qCounter').textContent = `Question ${cur + 1} / ${QS.length}`;
+  document.getElementById('qSection').textContent = q.sec || 'NSC 2026-27 CBT';
+  document.getElementById('qText').textContent = (lang === 'hi' && q.qh) ? q.qh : q.qe;
+  const opts = (lang === 'hi' && q.oh && q.oh.length === 4) ? q.oh : q.oe;
+  const wrap = document.getElementById('optsWrap');
+  wrap.innerHTML = '';
+  const keys = ['A', 'B', 'C', 'D'];
+  opts.forEach((txt, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'opt';
+    if (submitted) {
+      if (i === q.a) btn.classList.add('correct');
+      else if (answers[cur] === i) btn.classList.add('wrong');
+    } else if (answers[cur] === i) {
+      btn.classList.add('selected');
+    }
+    btn.onclick = () => selectOpt(i);
+    btn.innerHTML = `<span class="opt-key">${keys[i]}</span><span>${txt}</span>`;
+    wrap.appendChild(btn);
+  });
+  const exp = document.getElementById('expBox');
+  if (submitted) {
+    exp.style.display = 'block';
+    const eTxt = (lang === 'hi' && q.eh) ? q.eh : q.ee;
+    exp.innerHTML = `<strong>Solution (${keys[q.a]}):</strong> ${eTxt}`;
+  } else {
+    exp.style.display = 'none';
+  }
+  const pal = document.getElementById('palette');
+  pal.innerHTML = '';
+  QS.forEach((item, i) => {
+    const b = document.createElement('button');
+    b.className = 'p-btn' + (i === cur ? ' cur' : '');
+    if (submitted) {
+      if (answers[i] === item.a) b.classList.add('ok');
+      else if (answers[i] !== null) b.classList.add('bad');
+    } else {
+      if (reviews[i]) b.classList.add('rev');
+      else if (answers[i] !== null) b.classList.add('ans');
+    }
+    b.textContent = i + 1;
+    b.onclick = () => go(i);
+    pal.appendChild(b);
+  });
+}
+render();
+</script>
+</body>
+</html>

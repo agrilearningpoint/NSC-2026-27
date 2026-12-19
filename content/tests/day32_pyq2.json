@@ -1,0 +1,1013 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 32,
+  "date": "2027-01-22",
+  "phase": "Phase 2: NSC PYQ (2018-2025) & Seed-Tech Sprint",
+  "test_key": "pyq2",
+  "title": "NSC Part II Aptitude + Agri CA Mega Set 2B (50 Qs)",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 2700,
+  "questions": [
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 10% of 950 kg of certified seed?",
+      "qh": "950 किग्रा प्रमाणित बीज का 10% कितना होगा?",
+      "oe": [
+        "95 kg",
+        "110 kg",
+        "85 kg",
+        "120 kg"
+      ],
+      "oh": [
+        "95 किग्रा",
+        "110 किग्रा",
+        "85 किग्रा",
+        "120 किग्रा"
+      ],
+      "a": 0,
+      "ee": "(10/100) × 950 = 95 kg.",
+      "eh": "(10/100) × 950 = 95 किग्रा।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 10% of 450 kg of certified seed?",
+      "qh": "450 किग्रा प्रमाणित बीज का 10% कितना होगा?",
+      "oe": [
+        "35 kg",
+        "60 kg",
+        "45 kg",
+        "70 kg"
+      ],
+      "oh": [
+        "35 किग्रा",
+        "60 किग्रा",
+        "45 किग्रा",
+        "70 किग्रा"
+      ],
+      "a": 2,
+      "ee": "(10/100) × 450 = 45 kg.",
+      "eh": "(10/100) × 450 = 45 किग्रा।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the odd one out: Wheat, Rice, Maize, Mustard.",
+      "qh": "विषम चुनिए: गेहूँ, धान, मक्का, सरसों।",
+      "oe": [
+        "Wheat",
+        "Rice",
+        "Maize",
+        "Mustard"
+      ],
+      "oh": [
+        "गेहूँ",
+        "धान",
+        "मक्का",
+        "सरसों"
+      ],
+      "a": 3,
+      "ee": "Mustard is an oilseed crop while Wheat, Rice, and Maize are cereal crops.",
+      "eh": "सरसों तिलहनी फसल है जबकि गेहूँ, धान और मक्का अनाज फसलें हैं।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 15% of 500 kg of certified seed?",
+      "qh": "500 किग्रा प्रमाणित बीज का 15% कितना होगा?",
+      "oe": [
+        "100 kg",
+        "90 kg",
+        "65 kg",
+        "75 kg"
+      ],
+      "oh": [
+        "100 किग्रा",
+        "90 किग्रा",
+        "65 किग्रा",
+        "75 किग्रा"
+      ],
+      "a": 3,
+      "ee": "(15/100) × 500 = 75 kg.",
+      "eh": "(15/100) × 500 = 75 किग्रा।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Identify the grammatically correct sentence:",
+      "qh": "व्याकरण की दृष्टि से शुद्ध वाक्य चुनें:",
+      "oe": [
+        "Neither of the seeds has germinated.",
+        "Neither of the seeds have germinated.",
+        "Neither of the seed are germinated.",
+        "Neither seeds were germinate."
+      ],
+      "oh": [
+        "Neither of the seeds has germinated.",
+        "Neither of the seeds have germinated.",
+        "Neither of the seed are germinated.",
+        "Neither seeds were germinate."
+      ],
+      "a": 0,
+      "ee": "'Neither of + plural noun' takes a singular verb ('has').",
+      "eh": "'Neither of' के साथ एकवचन क्रिया ('has') प्रयुक्त होती है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 20, 41, 63, 86, 110, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 20, 41, 63, 86, 110, ?",
+      "oe": [
+        "132",
+        "137",
+        "135",
+        "140"
+      ],
+      "oh": [
+        "132",
+        "137",
+        "135",
+        "140"
+      ],
+      "a": 2,
+      "ee": "Consecutive differences increase by +1 each step; adding 25 gives 135.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 110 + 25 = 135।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 12, 25, 39, 54, 70, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 12, 25, 39, 54, 70, ?",
+      "oe": [
+        "84",
+        "89",
+        "87",
+        "92"
+      ],
+      "oh": [
+        "84",
+        "89",
+        "87",
+        "92"
+      ],
+      "a": 2,
+      "ee": "Consecutive differences increase by +1 each step; adding 17 gives 87.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 70 + 17 = 87।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Choose the passive voice of: 'Farmers sow wheat in November.'",
+      "qh": "Passive voice चुनें: 'Farmers sow wheat in November.'",
+      "oe": [
+        "Wheat is sown by farmers in November.",
+        "Wheat was sown by farmers in November.",
+        "Wheat is sowing by farmers.",
+        "Wheat has been sow by farmers."
+      ],
+      "oh": [
+        "Wheat is sown by farmers in November.",
+        "Wheat was sown by farmers in November.",
+        "Wheat is sowing by farmers.",
+        "Wheat has been sow by farmers."
+      ],
+      "a": 0,
+      "ee": "Simple present active converts to 'is/are + V3 (sown)'.",
+      "eh": "Simple Present का Passive 'is + V3 (sown)' होता है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "What does HTTP stand for in web browsing?",
+      "qh": "वेब ब्राउज़िंग में HTTP का पूर्ण रूप क्या है?",
+      "oe": [
+        "HyperText Transfer Protocol",
+        "High Tech Text Process",
+        "Hyper Transfer Text Path",
+        "Host Terminal Transfer Port"
+      ],
+      "oh": [
+        "हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल",
+        "हाई टेक टेक्स्ट प्रोसेस",
+        "हाइपर ट्रांसफर टेक्स्ट पाथ",
+        "होस्ट टर्मिनल पोर्ट"
+      ],
+      "a": 0,
+      "ee": "HTTP is the foundational protocol for transferring web pages.",
+      "eh": "HTTP का पूर्ण रूप हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Seed : Germination :: Bud : ?",
+      "qh": "बीज : अंकुरण :: कली : ?",
+      "oe": [
+        "Flower",
+        "Root",
+        "Soil",
+        "Water"
+      ],
+      "oh": [
+        "फूल",
+        "जड़",
+        "मिट्टी",
+        "पानी"
+      ],
+      "a": 0,
+      "ee": "A seed develops by germination; a bud develops into a flower.",
+      "eh": "बीज से अंकुरण होता है और कली से फूल बनता है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 30% of 900 kg of certified seed?",
+      "qh": "900 किग्रा प्रमाणित बीज का 30% कितना होगा?",
+      "oe": [
+        "295 kg",
+        "285 kg",
+        "260 kg",
+        "270 kg"
+      ],
+      "oh": [
+        "295 किग्रा",
+        "285 किग्रा",
+        "260 किग्रा",
+        "270 किग्रा"
+      ],
+      "a": 3,
+      "ee": "(30/100) × 900 = 270 kg.",
+      "eh": "(30/100) × 900 = 270 किग्रा।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 4, 9, 15, 22, 30, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 4, 9, 15, 22, 30, ?",
+      "oe": [
+        "36",
+        "41",
+        "39",
+        "44"
+      ],
+      "oh": [
+        "36",
+        "41",
+        "39",
+        "44"
+      ],
+      "a": 2,
+      "ee": "Consecutive differences increase by +1 each step; adding 9 gives 39.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 30 + 9 = 39।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "The average yield of 5 plots is 40 quintals. If one plot yielding 48 q is replaced by 38 q, the new average is:",
+      "qh": "5 खेतों की औसत उपज 40 क्विंटल है। यदि 48 क्विंटल वाले खेत की जगह 38 क्विंटल हो, तो नया औसत होगा:",
+      "oe": [
+        "38 q",
+        "39 q",
+        "41 q",
+        "37 q"
+      ],
+      "oh": [
+        "38 क्विंटल",
+        "39 क्विंटल",
+        "41 क्विंटल",
+        "37 क्विंटल"
+      ],
+      "a": 0,
+      "ee": "Total drops by 10 q across 5 plots → average drops by 2 q to 38 q.",
+      "eh": "कुल योग 10 कम हुआ, अतः औसत 2 कम होकर 38 क्विंटल।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "What is the default file extension of modern MS Word documents?",
+      "qh": "आधुनिक MS Word दस्तावेज़ों का डिफ़ॉल्ट फाइल एक्सटेंशन क्या है?",
+      "oe": [
+        ".docx",
+        ".xlsx",
+        ".pptx",
+        ".pdf"
+      ],
+      "oh": [
+        ".docx",
+        ".xlsx",
+        ".pptx",
+        ".pdf"
+      ],
+      "a": 0,
+      "ee": ".docx is Word, .xlsx is Excel, and .pptx is PowerPoint.",
+      "eh": "MS Word का डिफ़ॉल्ट एक्सटेंशन .docx है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 3, 7, 12, 18, 25, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 3, 7, 12, 18, 25, ?",
+      "oe": [
+        "35",
+        "33",
+        "30",
+        "38"
+      ],
+      "oh": [
+        "35",
+        "33",
+        "30",
+        "38"
+      ],
+      "a": 1,
+      "ee": "Consecutive differences increase by +1 each step; adding 8 gives 33.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 25 + 8 = 33।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 6, 13, 21, 30, 40, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 6, 13, 21, 30, 40, ?",
+      "oe": [
+        "51",
+        "53",
+        "48",
+        "56"
+      ],
+      "oh": [
+        "51",
+        "53",
+        "48",
+        "56"
+      ],
+      "a": 0,
+      "ee": "Consecutive differences increase by +1 each step; adding 11 gives 51.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 40 + 11 = 51।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In MS Excel, the intersection of a row and a column is called a:",
+      "qh": "MS Excel में एक पंक्ति (row) और एक स्तंभ (column) के प्रतिच्छेदन को क्या कहते हैं?",
+      "oe": [
+        "Cell",
+        "Sheet",
+        "Formula",
+        "Ribbon"
+      ],
+      "oh": [
+        "सेल (Cell)",
+        "शीट",
+        "फॉर्मूला",
+        "रिबन"
+      ],
+      "a": 0,
+      "ee": "Each cell has a unique address like A1 or C5.",
+      "eh": "पंक्ति और स्तंभ का मिलन बिंदु सेल (Cell) कहलाता है।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "National Agriculture Market (e-NAM) was launched in April 2016 as a:",
+      "qh": "राष्ट्रीय कृषि बाजार (e-NAM) अप्रैल 2016 में किस रूप में शुरू किया गया?",
+      "oe": [
+        "Pan-India electronic trading portal",
+        "Crop insurance portal",
+        "Seed certification lab",
+        "Weather satellite"
+      ],
+      "oh": [
+        "अखिल भारतीय इलेक्ट्रॉनिक ट्रेडिंग पोर्टल",
+        "फसल बीमा पोर्टल",
+        "बीज प्रयोगशाला",
+        "मौसम उपग्रह"
+      ],
+      "a": 0,
+      "ee": "e-NAM networks existing APMC mandis into a unified national agricultural market.",
+      "eh": "e-NAM देश की APMC मंडियों को एकीकृत ऑनलाइन बाजार से जोड़ता है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 10% of 1200 kg of certified seed?",
+      "qh": "1200 किग्रा प्रमाणित बीज का 10% कितना होगा?",
+      "oe": [
+        "135 kg",
+        "120 kg",
+        "110 kg",
+        "145 kg"
+      ],
+      "oh": [
+        "135 किग्रा",
+        "120 किग्रा",
+        "110 किग्रा",
+        "145 किग्रा"
+      ],
+      "a": 1,
+      "ee": "(10/100) × 1200 = 120 kg.",
+      "eh": "(10/100) × 1200 = 120 किग्रा।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Fill in the blank: The farmer is proficient ___ modern seed technology.",
+      "qh": "रिक्त स्थान भरें: The farmer is proficient ___ modern seed technology.",
+      "oe": [
+        "in",
+        "at",
+        "on",
+        "to"
+      ],
+      "oh": [
+        "in",
+        "at",
+        "on",
+        "to"
+      ],
+      "a": 0,
+      "ee": "The adjective 'proficient' takes the preposition 'in'.",
+      "eh": "'Proficient' के साथ 'in' प्रीपोजिशन आता है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 15% of 750 kg of certified seed?",
+      "qh": "750 किग्रा प्रमाणित बीज का 15% कितना होगा?",
+      "oe": [
+        "112 kg",
+        "127 kg",
+        "102 kg",
+        "137 kg"
+      ],
+      "oh": [
+        "112 किग्रा",
+        "127 किग्रा",
+        "102 किग्रा",
+        "137 किग्रा"
+      ],
+      "a": 0,
+      "ee": "(15/100) × 750 = 112 kg.",
+      "eh": "(15/100) × 750 = 112 किग्रा।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Choose the correctly spelled word:",
+      "qh": "सही वर्तनी वाला शब्द चुनें:",
+      "oe": [
+        "Germination",
+        "Germinetion",
+        "Jermination",
+        "Germinasion"
+      ],
+      "oh": [
+        "Germination",
+        "Germinetion",
+        "Jermination",
+        "Germinasion"
+      ],
+      "a": 0,
+      "ee": "'Germination' is the correct spelling.",
+      "eh": "'Germination' सही वर्तनी है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 20% of 550 kg of certified seed?",
+      "qh": "550 किग्रा प्रमाणित बीज का 20% कितना होगा?",
+      "oe": [
+        "110 kg",
+        "125 kg",
+        "100 kg",
+        "135 kg"
+      ],
+      "oh": [
+        "110 किग्रा",
+        "125 किग्रा",
+        "100 किग्रा",
+        "135 किग्रा"
+      ],
+      "a": 0,
+      "ee": "(20/100) × 550 = 110 kg.",
+      "eh": "(20/100) × 550 = 110 किग्रा।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "What does the idiom 'Once in a blue moon' mean?",
+      "qh": "मुहावरे 'Once in a blue moon' का क्या अर्थ है?",
+      "oe": [
+        "Very rarely",
+        "Every month",
+        "Very quickly",
+        "In bright sunlight"
+      ],
+      "oh": [
+        "बहुत कम / दुर्लभ",
+        "हर महीने",
+        "बहुत तेजी से",
+        "तेज धूप में"
+      ],
+      "a": 0,
+      "ee": "'Once in a blue moon' means an event that happens very rarely.",
+      "eh": "इसका अर्थ अत्यंत दुर्लभ घटना होता है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 11, 23, 36, 50, 65, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 11, 23, 36, 50, 65, ?",
+      "oe": [
+        "83",
+        "81",
+        "78",
+        "86"
+      ],
+      "oh": [
+        "83",
+        "81",
+        "78",
+        "86"
+      ],
+      "a": 1,
+      "ee": "Consecutive differences increase by +1 each step; adding 16 gives 81.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 65 + 16 = 81।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which shortcut key is used to save a document in MS Word?",
+      "qh": "MS Word में दस्तावेज़ सेव करने की शॉर्टकट कुंजी क्या है?",
+      "oe": [
+        "Ctrl + S",
+        "Ctrl + P",
+        "Ctrl + V",
+        "Ctrl + Z"
+      ],
+      "oh": [
+        "Ctrl + S",
+        "Ctrl + P",
+        "Ctrl + V",
+        "Ctrl + Z"
+      ],
+      "a": 0,
+      "ee": "Ctrl + S saves the active file; Ctrl + P prints; Ctrl + Z undoes.",
+      "eh": "Ctrl + S से फाइल सेव होती है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "A seed bag bought for ₹800 is sold for ₹960. What is the profit percentage?",
+      "qh": "₹800 में खरीदा गया बीज का बैग ₹960 में बेचा गया। लाभ प्रतिशत क्या है?",
+      "oe": [
+        "15%",
+        "20%",
+        "25%",
+        "18%"
+      ],
+      "oh": [
+        "15%",
+        "20%",
+        "25%",
+        "18%"
+      ],
+      "a": 1,
+      "ee": "Profit = 160; Profit % = (160 / 800) × 100 = 20%.",
+      "eh": "लाभ = 160; लाभ % = (160/800)×100 = 20%।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 22, 45, 69, 94, 120, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 22, 45, 69, 94, 120, ?",
+      "oe": [
+        "147",
+        "149",
+        "144",
+        "152"
+      ],
+      "oh": [
+        "147",
+        "149",
+        "144",
+        "152"
+      ],
+      "a": 0,
+      "ee": "Consecutive differences increase by +1 each step; adding 27 gives 147.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 120 + 27 = 147।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Who is revered as the 'Father of the Green Revolution in India'?",
+      "qh": "भारत में 'हरित क्रांति के जनक' किसे कहा जाता है?",
+      "oe": [
+        "Dr. M.S. Swaminathan",
+        "Dr. Verghese Kurien",
+        "Dr. B.P. Pal",
+        "Dr. Norman Borlaug"
+      ],
+      "oh": [
+        "डॉ. एम.एस. स्वामीनाथन",
+        "डॉ. वर्गीज कुरियन",
+        "डॉ. बी.पी. पाल",
+        "डॉ. नॉर्मन बोरलॉग"
+      ],
+      "a": 0,
+      "ee": "Dr. M.S. Swaminathan (Bharat Ratna) spearheaded India's Green Revolution.",
+      "eh": "भारत रत्न डॉ. एम.एस. स्वामीनाथन भारत में हरित क्रांति के जनक हैं।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 15% of 1000 kg of certified seed?",
+      "qh": "1000 किग्रा प्रमाणित बीज का 15% कितना होगा?",
+      "oe": [
+        "165 kg",
+        "150 kg",
+        "140 kg",
+        "175 kg"
+      ],
+      "oh": [
+        "165 किग्रा",
+        "150 किग्रा",
+        "140 किग्रा",
+        "175 किग्रा"
+      ],
+      "a": 1,
+      "ee": "(15/100) × 1000 = 150 kg.",
+      "eh": "(15/100) × 1000 = 150 किग्रा।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Which Article of the Indian Constitution deals with the Finance Commission?",
+      "qh": "भारतीय संविधान का कौन सा अनुच्छेद वित्त आयोग से संबंधित है?",
+      "oe": [
+        "Article 280",
+        "Article 324",
+        "Article 110",
+        "Article 356"
+      ],
+      "oh": [
+        "अनुच्छेद 280",
+        "अनुच्छेद 324",
+        "अनुच्छेद 110",
+        "अनुच्छेद 356"
+      ],
+      "a": 0,
+      "ee": "Article 280 provides for the Finance Commission constituted every 5 years.",
+      "eh": "अनुच्छेद 280 के अंतर्गत राष्ट्रपति द्वारा वित्त आयोग का गठन किया जाता है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 9, 19, 30, 42, 55, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 9, 19, 30, 42, 55, ?",
+      "oe": [
+        "74",
+        "71",
+        "66",
+        "69"
+      ],
+      "oh": [
+        "74",
+        "71",
+        "66",
+        "69"
+      ],
+      "a": 3,
+      "ee": "Consecutive differences increase by +1 each step; adding 14 gives 69.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 55 + 14 = 69।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "A can harvest a plot in 12 days and B in 6 days. Together they will finish it in:",
+      "qh": "A एक खेत की कटाई 12 दिन में और B 6 दिन में करता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "oe": [
+        "4 days",
+        "5 days",
+        "3 days",
+        "6 days"
+      ],
+      "oh": [
+        "4 दिन",
+        "5 दिन",
+        "3 दिन",
+        "6 दिन"
+      ],
+      "a": 0,
+      "ee": "Combined rate = 1/12 + 1/6 = 3/12 = 1/4 per day → 4 days.",
+      "eh": "संयुक्त कार्य = 1/12 + 1/6 = 1/4 → 4 दिन।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Select the antonym of 'ARID':",
+      "qh": "'ARID' का विलोम शब्द चुनें:",
+      "oe": [
+        "Humid",
+        "Dry",
+        "Barren",
+        "Parched"
+      ],
+      "oh": [
+        "Humid (आर्द्र)",
+        "Dry",
+        "Barren",
+        "Parched"
+      ],
+      "a": 0,
+      "ee": "Arid means extremely dry; its antonym is humid/moist.",
+      "eh": "Arid (शुष्क) का विलोम Humid (आर्द्र) है।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Soil Health Card (SHC) scheme was launched in 2015 from which state?",
+      "qh": "मृदा स्वास्थ्य कार्ड (SHC) योजना 2015 में किस राज्य से शुरू की गई थी?",
+      "oe": [
+        "Rajasthan (Suratgarh)",
+        "Gujarat",
+        "Punjab",
+        "Madhya Pradesh"
+      ],
+      "oh": [
+        "राजस्थान (सूरतगढ़)",
+        "गुजरात",
+        "पंजाब",
+        "मध्य प्रदेश"
+      ],
+      "a": 0,
+      "ee": "Launched on 19 Feb 2015 at Suratgarh, Rajasthan; evaluates 12 soil parameters.",
+      "eh": "19 फरवरी 2015 को सूरतगढ़ (राजस्थान) से शुरू हुई; यह 12 मृदा मानकों की जाँच करती है।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "The headquarters of National Seeds Corporation (NSC) is located in:",
+      "qh": "राष्ट्रीय बीज निगम (NSC) का मुख्यालय कहाँ स्थित है?",
+      "oe": [
+        "New Delhi (Beej Bhavan)",
+        "Mumbai",
+        "Lucknow",
+        "Jaipur"
+      ],
+      "oh": [
+        "नई दिल्ली (बीज भवन)",
+        "मुंबई",
+        "लखनऊ",
+        "जयपुर"
+      ],
+      "a": 0,
+      "ee": "NSC head office is at Beej Bhavan, Pusa Complex, New Delhi.",
+      "eh": "NSC का मुख्यालय बीज भवन, पूसा कॉम्प्लेक्स, नई दिल्ली में स्थित है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 25% of 600 kg of certified seed?",
+      "qh": "600 किग्रा प्रमाणित बीज का 25% कितना होगा?",
+      "oe": [
+        "165 kg",
+        "150 kg",
+        "140 kg",
+        "175 kg"
+      ],
+      "oh": [
+        "165 किग्रा",
+        "150 किग्रा",
+        "140 किग्रा",
+        "175 किग्रा"
+      ],
+      "a": 1,
+      "ee": "(25/100) × 600 = 150 kg.",
+      "eh": "(25/100) × 600 = 150 किग्रा।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Pointing to a man, Riya said, 'He is the only son of my grandfather's only son.' How is he related to Riya?",
+      "qh": "एक पुरुष की ओर इशारा करते हुए रिया ने कहा, 'वह मेरे दादा के इकलौते पुत्र का इकलौता पुत्र है।' वह रिया का क्या है?",
+      "oe": [
+        "Brother",
+        "Uncle",
+        "Father",
+        "Cousin"
+      ],
+      "oh": [
+        "भाई",
+        "चाचा",
+        "पिता",
+        "चचेरा भाई"
+      ],
+      "a": 0,
+      "ee": "Grandfather's only son is Riya's father; father's only son is Riya's brother.",
+      "eh": "दादा का इकलौता पुत्र रिया का पिता है, और पिता का इकलौता पुत्र रिया का भाई है।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which shortcut checks spelling and grammar in MS Word?",
+      "qh": "MS Word में स्पेलिंग और ग्रामर जाँचने की शॉर्टकट कुंजी कौन सी है?",
+      "oe": [
+        "F5",
+        "F7",
+        "F9",
+        "F11"
+      ],
+      "oh": [
+        "F5",
+        "F7",
+        "F9",
+        "F11"
+      ],
+      "a": 1,
+      "ee": "F7 launches the Spelling & Grammar check tool.",
+      "eh": "F7 स्पेलिंग और ग्रामर चेक खोलती है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 30% of 1150 kg of certified seed?",
+      "qh": "1150 किग्रा प्रमाणित बीज का 30% कितना होगा?",
+      "oe": [
+        "345 kg",
+        "360 kg",
+        "335 kg",
+        "370 kg"
+      ],
+      "oh": [
+        "345 किग्रा",
+        "360 किग्रा",
+        "335 किग्रा",
+        "370 किग्रा"
+      ],
+      "a": 0,
+      "ee": "(30/100) × 1150 = 345 kg.",
+      "eh": "(30/100) × 1150 = 345 किग्रा।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "Simple interest on ₹5,000 at 8% per annum for 3 years is:",
+      "qh": "₹5,000 पर 8% वार्षिक दर से 3 वर्षों का साधारण ब्याज कितना होगा?",
+      "oe": [
+        "₹1,000",
+        "₹1,200",
+        "₹1,400",
+        "₹1,500"
+      ],
+      "oh": [
+        "₹1,000",
+        "₹1,200",
+        "₹1,400",
+        "₹1,500"
+      ],
+      "a": 1,
+      "ee": "SI = (5000 × 8 × 3) / 100 = ₹1,200.",
+      "eh": "साधारण ब्याज = (5000 × 8 × 3) / 100 = ₹1,200।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 10% of 700 kg of certified seed?",
+      "qh": "700 किग्रा प्रमाणित बीज का 10% कितना होगा?",
+      "oe": [
+        "95 kg",
+        "85 kg",
+        "60 kg",
+        "70 kg"
+      ],
+      "oh": [
+        "95 किग्रा",
+        "85 किग्रा",
+        "60 किग्रा",
+        "70 किग्रा"
+      ],
+      "a": 3,
+      "ee": "(10/100) × 700 = 70 kg.",
+      "eh": "(10/100) × 700 = 70 किग्रा।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 15, 31, 48, 66, 85, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 15, 31, 48, 66, 85, ?",
+      "oe": [
+        "107",
+        "105",
+        "102",
+        "110"
+      ],
+      "oh": [
+        "107",
+        "105",
+        "102",
+        "110"
+      ],
+      "a": 1,
+      "ee": "Consecutive differences increase by +1 each step; adding 20 gives 105.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 85 + 20 = 105।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Fill in the blank: Good quality seeds are essential ___ higher crop yield.",
+      "qh": "रिक्त स्थान भरें: Good quality seeds are essential ___ higher crop yield.",
+      "oe": [
+        "for",
+        "by",
+        "from",
+        "into"
+      ],
+      "oh": [
+        "for",
+        "by",
+        "from",
+        "into"
+      ],
+      "a": 0,
+      "ee": "'Essential for' expresses necessity for an outcome.",
+      "eh": "'Essential' के साथ 'for' का प्रयोग होता है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 13, 27, 42, 58, 75, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 13, 27, 42, 58, 75, ?",
+      "oe": [
+        "98",
+        "95",
+        "90",
+        "93"
+      ],
+      "oh": [
+        "98",
+        "95",
+        "90",
+        "93"
+      ],
+      "a": 3,
+      "ee": "Consecutive differences increase by +1 each step; adding 18 gives 93.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 75 + 18 = 93।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 10, 21, 33, 46, 60, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 10, 21, 33, 46, 60, ?",
+      "oe": [
+        "75",
+        "77",
+        "72",
+        "80"
+      ],
+      "oh": [
+        "75",
+        "77",
+        "72",
+        "80"
+      ],
+      "a": 0,
+      "ee": "Consecutive differences increase by +1 each step; adding 15 gives 75.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 60 + 15 = 75।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In MS Excel, every formula must begin with which symbol?",
+      "qh": "MS Excel में प्रत्येक फॉर्मूला किस चिह्न से शुरू होना चाहिए?",
+      "oe": [
+        "=",
+        "#",
+        "@",
+        "$"
+      ],
+      "oh": [
+        "=",
+        "#",
+        "@",
+        "$"
+      ],
+      "a": 0,
+      "ee": "All Excel formulas start with the equals sign (=).",
+      "eh": "Excel में सभी फॉर्मूले (=) चिह्न से शुरू होते हैं।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Select the synonym of 'DORMANT':",
+      "qh": "'DORMANT' का पर्यायवाची शब्द चुनें:",
+      "oe": [
+        "Inactive",
+        "Vigorous",
+        "Rapid",
+        "Fertile"
+      ],
+      "oh": [
+        "Inactive (निष्क्रिय)",
+        "Vigorous",
+        "Rapid",
+        "Fertile"
+      ],
+      "a": 0,
+      "ee": "Dormant means temporarily inactive or resting.",
+      "eh": "Dormant का अर्थ निष्क्रिय या सुषुप्त होता है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 20% of 300 kg of certified seed?",
+      "qh": "300 किग्रा प्रमाणित बीज का 20% कितना होगा?",
+      "oe": [
+        "85 kg",
+        "75 kg",
+        "50 kg",
+        "60 kg"
+      ],
+      "oh": [
+        "85 किग्रा",
+        "75 किग्रा",
+        "50 किग्रा",
+        "60 किग्रा"
+      ],
+      "a": 3,
+      "ee": "(20/100) × 300 = 60 kg.",
+      "eh": "(20/100) × 300 = 60 किग्रा।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 20% of 800 kg of certified seed?",
+      "qh": "800 किग्रा प्रमाणित बीज का 20% कितना होगा?",
+      "oe": [
+        "175 kg",
+        "160 kg",
+        "150 kg",
+        "185 kg"
+      ],
+      "oh": [
+        "175 किग्रा",
+        "160 किग्रा",
+        "150 किग्रा",
+        "185 किग्रा"
+      ],
+      "a": 1,
+      "ee": "(20/100) × 800 = 160 kg.",
+      "eh": "(20/100) × 800 = 160 किग्रा।"
+    }
+  ]
+}

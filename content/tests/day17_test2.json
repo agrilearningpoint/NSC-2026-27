@@ -1,0 +1,413 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 17,
+  "date": "2027-01-07",
+  "phase": "Phase 1: Core Part I + Part II Syllabus",
+  "test_key": "test2",
+  "title": "Day 17 Part II Aptitude Test — Part II #17: Mixed Aptitude Drill B (30 Qs)",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1200,
+  "questions": [
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which shortcut aligns selected text to 'Justify' in MS Word?",
+      "qh": "MS Word में चयनित टेक्स्ट को 'Justify' करने की शॉर्टकट कुंजी क्या है?",
+      "oe": [
+        "Ctrl + J",
+        "Ctrl + E",
+        "Ctrl + L",
+        "Ctrl + R"
+      ],
+      "oh": [
+        "Ctrl + J",
+        "Ctrl + E",
+        "Ctrl + L",
+        "Ctrl + R"
+      ],
+      "a": 0,
+      "ee": "Ctrl+J Justify, Ctrl+E Center, Ctrl+L Left, Ctrl+R Right.",
+      "eh": "Ctrl + J से टेक्स्ट दोनों किनारों पर बराबर (Justify) होता है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 5, 11, 18, 26, 35, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 5, 11, 18, 26, 35, ?",
+      "oe": [
+        "50",
+        "47",
+        "42",
+        "45"
+      ],
+      "oh": [
+        "50",
+        "47",
+        "42",
+        "45"
+      ],
+      "a": 3,
+      "ee": "Consecutive differences increase by +1 each step; adding 10 gives 45.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 35 + 10 = 45।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 15% of 750 kg of certified seed?",
+      "qh": "750 किग्रा प्रमाणित बीज का 15% कितना होगा?",
+      "oe": [
+        "112 kg",
+        "127 kg",
+        "102 kg",
+        "137 kg"
+      ],
+      "oh": [
+        "112 किग्रा",
+        "127 किग्रा",
+        "102 किग्रा",
+        "137 किग्रा"
+      ],
+      "a": 0,
+      "ee": "(15/100) × 750 = 112 kg.",
+      "eh": "(15/100) × 750 = 112 किग्रा।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 15, 31, 48, 66, 85, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 15, 31, 48, 66, 85, ?",
+      "oe": [
+        "107",
+        "105",
+        "102",
+        "110"
+      ],
+      "oh": [
+        "107",
+        "105",
+        "102",
+        "110"
+      ],
+      "a": 1,
+      "ee": "Consecutive differences increase by +1 each step; adding 20 gives 105.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 85 + 20 = 105।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Under PM-KISAN scheme, eligible farmer families receive annual direct income support of:",
+      "qh": "पीएम-किसान योजना के अंतर्गत पात्र किसान परिवारों को प्रति वर्ष कितनी सहायता राशि मिलती है?",
+      "oe": [
+        "₹6,000 in 3 installments",
+        "₹10,000 in 2 installments",
+        "₹4,000 in 4 installments",
+        "₹12,000 in 1 installment"
+      ],
+      "oh": [
+        "₹6,000 (3 किस्तों में)",
+        "₹10,000 (2 किस्तों में)",
+        "₹4,000 (4 किस्तों में)",
+        "₹12,000 (1 किस्त में)"
+      ],
+      "a": 0,
+      "ee": "PM-KISAN provides ₹6,000/year in three equal installments of ₹2,000 via DBT.",
+      "eh": "पीएम-किसान में ₹2,000 की तीन किस्तों में प्रति वर्ष ₹6,000 सीधे खाते में मिलते हैं।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 18, 37, 57, 78, 100, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 18, 37, 57, 78, 100, ?",
+      "oe": [
+        "123",
+        "125",
+        "120",
+        "128"
+      ],
+      "oh": [
+        "123",
+        "125",
+        "120",
+        "128"
+      ],
+      "a": 0,
+      "ee": "Consecutive differences increase by +1 each step; adding 23 gives 123.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 100 + 23 = 123।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Identify the grammatically correct sentence:",
+      "qh": "व्याकरण की दृष्टि से शुद्ध वाक्य चुनें:",
+      "oe": [
+        "Neither of the seeds has germinated.",
+        "Neither of the seeds have germinated.",
+        "Neither of the seed are germinated.",
+        "Neither seeds were germinate."
+      ],
+      "oh": [
+        "Neither of the seeds has germinated.",
+        "Neither of the seeds have germinated.",
+        "Neither of the seed are germinated.",
+        "Neither seeds were germinate."
+      ],
+      "a": 0,
+      "ee": "'Neither of + plural noun' takes a singular verb ('has').",
+      "eh": "'Neither of' के साथ एकवचन क्रिया ('has') प्रयुक्त होती है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 10% of 1200 kg of certified seed?",
+      "qh": "1200 किग्रा प्रमाणित बीज का 10% कितना होगा?",
+      "oe": [
+        "135 kg",
+        "120 kg",
+        "110 kg",
+        "145 kg"
+      ],
+      "oh": [
+        "135 किग्रा",
+        "120 किग्रा",
+        "110 किग्रा",
+        "145 किग्रा"
+      ],
+      "a": 1,
+      "ee": "(10/100) × 1200 = 120 kg.",
+      "eh": "(10/100) × 1200 = 120 किग्रा।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 20% of 1050 kg of certified seed?",
+      "qh": "1050 किग्रा प्रमाणित बीज का 20% कितना होगा?",
+      "oe": [
+        "200 kg",
+        "225 kg",
+        "210 kg",
+        "235 kg"
+      ],
+      "oh": [
+        "200 किग्रा",
+        "225 किग्रा",
+        "210 किग्रा",
+        "235 किग्रा"
+      ],
+      "a": 2,
+      "ee": "(20/100) × 1050 = 210 kg.",
+      "eh": "(20/100) × 1050 = 210 किग्रा।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Kisan Credit Card (KCC) scheme was introduced in 1998 based on the committee of:",
+      "qh": "किसान क्रेडिट कार्ड (KCC) योजना 1998 में किस समिति की सिफारिश पर शुरू हुई?",
+      "oe": [
+        "R.V. Gupta Committee",
+        "Swaminathan Committee",
+        "Ashok Dalwai Committee",
+        "Shanta Kumar Committee"
+      ],
+      "oh": [
+        "आर.वी. गुप्ता समिति",
+        "स्वामीनाथन समिति",
+        "अशोक दलवई समिति",
+        "शांता कुमार समिति"
+      ],
+      "a": 0,
+      "ee": "KCC was introduced in August 1998 by NABARD on R.V. Gupta Committee recommendations.",
+      "eh": "आर.वी. गुप्ता समिति की सिफारिश पर अगस्त 1998 में KCC योजना प्रारंभ हुई।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Which digital portal tracks seed traceability from Breeder to Certified seed in India?",
+      "qh": "भारत में प्रजनक से प्रमाणित बीज तक ट्रेसेबिलिटी हेतु कौन सा डिजिटल पोर्टल है?",
+      "oe": [
+        "SATHI Portal",
+        "e-NAM Portal",
+        "PM-KUSUM",
+        "BHIM Portal"
+      ],
+      "oh": [
+        "साथी (SATHI) पोर्टल",
+        "ई-नाम पोर्टल",
+        "पीएम-कुसुम",
+        "भीम पोर्टल"
+      ],
+      "a": 0,
+      "ee": "SATHI (Seed Traceability, Authentication and Holistic Inventory) ensures QR-verified seed quality.",
+      "eh": "SATHI पोर्टल क्यूआर कोड द्वारा बीज की शुद्धता और ट्रेसेबिलिटी सुनिश्चित करता है।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Choose the correctly spelled word:",
+      "qh": "सही वर्तनी वाला शब्द चुनें:",
+      "oe": [
+        "Germination",
+        "Germinetion",
+        "Jermination",
+        "Germinasion"
+      ],
+      "oh": [
+        "Germination",
+        "Germinetion",
+        "Jermination",
+        "Germinasion"
+      ],
+      "a": 0,
+      "ee": "'Germination' is the correct spelling.",
+      "eh": "'Germination' सही वर्तनी है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "The average yield of 5 plots is 40 quintals. If one plot yielding 48 q is replaced by 38 q, the new average is:",
+      "qh": "5 खेतों की औसत उपज 40 क्विंटल है। यदि 48 क्विंटल वाले खेत की जगह 38 क्विंटल हो, तो नया औसत होगा:",
+      "oe": [
+        "38 q",
+        "39 q",
+        "41 q",
+        "37 q"
+      ],
+      "oh": [
+        "38 क्विंटल",
+        "39 क्विंटल",
+        "41 क्विंटल",
+        "37 क्विंटल"
+      ],
+      "a": 0,
+      "ee": "Total drops by 10 q across 5 plots → average drops by 2 q to 38 q.",
+      "eh": "कुल योग 10 कम हुआ, अतः औसत 2 कम होकर 38 क्विंटल।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Which Article of the Indian Constitution deals with the Finance Commission?",
+      "qh": "भारतीय संविधान का कौन सा अनुच्छेद वित्त आयोग से संबंधित है?",
+      "oe": [
+        "Article 280",
+        "Article 324",
+        "Article 110",
+        "Article 356"
+      ],
+      "oh": [
+        "अनुच्छेद 280",
+        "अनुच्छेद 324",
+        "अनुच्छेद 110",
+        "अनुच्छेद 356"
+      ],
+      "a": 0,
+      "ee": "Article 280 provides for the Finance Commission constituted every 5 years.",
+      "eh": "अनुच्छेद 280 के अंतर्गत राष्ट्रपति द्वारा वित्त आयोग का गठन किया जाता है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "A can harvest a plot in 12 days and B in 6 days. Together they will finish it in:",
+      "qh": "A एक खेत की कटाई 12 दिन में और B 6 दिन में करता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "oe": [
+        "4 days",
+        "5 days",
+        "3 days",
+        "6 days"
+      ],
+      "oh": [
+        "4 दिन",
+        "5 दिन",
+        "3 दिन",
+        "6 दिन"
+      ],
+      "a": 0,
+      "ee": "Combined rate = 1/12 + 1/6 = 3/12 = 1/4 per day → 4 days.",
+      "eh": "संयुक्त कार्य = 1/12 + 1/6 = 1/4 → 4 दिन।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "The headquarters of National Seeds Corporation (NSC) is located in:",
+      "qh": "राष्ट्रीय बीज निगम (NSC) का मुख्यालय कहाँ स्थित है?",
+      "oe": [
+        "New Delhi (Beej Bhavan)",
+        "Mumbai",
+        "Lucknow",
+        "Jaipur"
+      ],
+      "oh": [
+        "नई दिल्ली (बीज भवन)",
+        "मुंबई",
+        "लखनऊ",
+        "जयपुर"
+      ],
+      "a": 0,
+      "ee": "NSC head office is at Beej Bhavan, Pusa Complex, New Delhi.",
+      "eh": "NSC का मुख्यालय बीज भवन, पूसा कॉम्प्लेक्स, नई दिल्ली में स्थित है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "If the ratio of N:P:K is 4:2:1 in 140 kg fertilizer mix, how much P is present?",
+      "qh": "यदि 140 किग्रा उर्वरक मिश्रण में N:P:K का अनुपात 4:2:1 है, तो P की मात्रा कितनी है?",
+      "oe": [
+        "20 kg",
+        "40 kg",
+        "60 kg",
+        "80 kg"
+      ],
+      "oh": [
+        "20 किग्रा",
+        "40 किग्रा",
+        "60 किग्रा",
+        "80 किग्रा"
+      ],
+      "a": 1,
+      "ee": "Sum of parts = 7; P = (2/7) × 140 = 40 kg.",
+      "eh": "कुल भाग = 7; P = (2/7) × 140 = 40 किग्रा।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Select the synonym of 'DORMANT':",
+      "qh": "'DORMANT' का पर्यायवाची शब्द चुनें:",
+      "oe": [
+        "Inactive",
+        "Vigorous",
+        "Rapid",
+        "Fertile"
+      ],
+      "oh": [
+        "Inactive (निष्क्रिय)",
+        "Vigorous",
+        "Rapid",
+        "Fertile"
+      ],
+      "a": 0,
+      "ee": "Dormant means temporarily inactive or resting.",
+      "eh": "Dormant का अर्थ निष्क्रिय या सुषुप्त होता है।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "The International Year of Millets (Shree Anna) was celebrated globally in:",
+      "qh": "अंतर्राष्ट्रीय मोटा अनाज वर्ष (श्री अन्न) विश्व स्तर पर किस वर्ष मनाया गया?",
+      "oe": [
+        "2023",
+        "2021",
+        "2025",
+        "2020"
+      ],
+      "oh": [
+        "2023",
+        "2021",
+        "2025",
+        "2020"
+      ],
+      "a": 0,
+      "ee": "UN declared 2023 as the International Year of Millets on India's proposal.",
+      "eh": "भारत के प्रस्ताव पर संयुक्त राष्ट्र ने 2023 को अंतर्राष्ट्रीय मिलेट वर्ष घोषित किया।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 30% of 900 kg of certified seed?",
+      "qh": "900 किग्रा प्रमाणित बीज का 30% कितना होगा?",
+      "oe": [
+        "295 kg",
+        "285 kg",
+        "260 kg",
+        "270 kg"
+      ],
+      "oh": [
+        "295 किग्रा",
+        "285 किग्रा",
+        "260 किग्रा",
+        "270 किग्रा"
+      ],
+      "a": 3,
+      "ee": "(30/100) × 900 = 270 kg.",
+      "eh": "(30/100) × 900 = 270 किग्रा।"
+    }
+  ]
+}

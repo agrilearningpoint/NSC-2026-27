@@ -1,0 +1,56 @@
+name: NSC 2026-27 Daily IST Auto-Poster
+
+on:
+  schedule:
+    # 08:30, 09:30, 10:30, 14:30, 15:30, 17:30 IST (30-min offset from CUET PG)
+    - cron: '0 3 * * *'
+    - cron: '0 4 * * *'
+    - cron: '0 5 * * *'
+    - cron: '0 9 * * *'
+    - cron: '0 10 * * *'
+    - cron: '0 12 * * *'
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: 'IST Slot (0830, 0930, 1030, 1430, 1530, 1730)'
+        required: true
+        default: '0830'
+      day:
+        description: 'Batch Day Override (1..59, blank = auto IST date)'
+        required: false
+        default: ''
+      dry_run:
+        description: 'Dry run without posting to Telegram'
+        required: false
+        type: boolean
+        default: true
+
+jobs:
+  dispatch_nsc_slot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run NSC Scheduled Coaching Slot
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          EVENT_CRON: ${{ github.event.schedule }}
+          INPUT_SLOT: ${{ inputs.slot }}
+          INPUT_DAY: ${{ inputs.day }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          if [ -n "$INPUT_SLOT" ]; then
+            CMD="python3 coaching_engine/run_scheduled_slot.py --slot $INPUT_SLOT"
+            if [ -n "$INPUT_DAY" ]; then
+              CMD="$CMD --day $INPUT_DAY"
+            fi
+            if [ "$INPUT_DRY_RUN" = "true" ]; then
+              CMD="$CMD --dry-run"
+            fi
+            eval "$CMD"
+          else
+            python3 coaching_engine/run_scheduled_slot.py --cron "$EVENT_CRON"
+          fi

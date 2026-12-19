@@ -1,0 +1,613 @@
+{
+  "batch": "NSC 2026-27 Trainee Agriculture",
+  "brand": "AGRI QUIZ WORLD · By Satyam Sir & Team",
+  "day": 36,
+  "date": "2027-01-26",
+  "phase": "Phase 2: NSC PYQ (2018-2025) & Seed-Tech Sprint",
+  "test_key": "rapid3",
+  "title": "NSC High-Yield Rapid Live Quiz 6C (30 Qs)",
+  "marking": "+1 / -0.25",
+  "duration_seconds": 1500,
+  "questions": [
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Brinjal?",
+      "qh": "बैंगन के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "70%",
+        "60%",
+        "65%",
+        "75%"
+      ],
+      "oh": [
+        "70%",
+        "60%",
+        "65%",
+        "75%"
+      ],
+      "a": 0,
+      "ee": "Under IMSCS, certified Brinjal seed requires at least 70% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित बैंगन बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Berseem?",
+      "qh": "बरसीम के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "50 m",
+        "3 m",
+        "10 m",
+        "400 m"
+      ],
+      "oh": [
+        "50 m",
+        "3 m",
+        "10 m",
+        "400 m"
+      ],
+      "a": 3,
+      "ee": "IMSCS prescribes 400 m isolation for Foundation seed and 100 m for Certified seed of Berseem.",
+      "eh": "बरसीम में आधार बीज के लिए 400 m और प्रमाणित बीज के लिए 100 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Bordeaux mixture, the first commercial fungicide, was discovered by Millardet (1885) using:",
+      "qh": "प्रथम व्यावसायिक कवकनाशी बोर्डो मिश्रण की खोज मिलार्डेट (1885) ने किनसे की थी?",
+      "oe": [
+        "Copper sulphate + Lime + Water",
+        "Sulphur + Lime + Water",
+        "Zinc sulphate + Urea",
+        "Mercury + Talc"
+      ],
+      "oh": [
+        "कॉपर सल्फेट + चूना + पानी",
+        "सल्फर + चूना + पानी",
+        "जिंक सल्फेट + यूरिया",
+        "पारा + टैल्क"
+      ],
+      "a": 0,
+      "ee": "Bordeaux mixture (CuSO4 : CaO : Water) was discovered against downy mildew of grape.",
+      "eh": "बोर्डो मिश्रण (नीला थोथा + चूना + पानी) अंगूर के मृदुरोमिल आसिता रोग हेतु खोजा गया।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "Red colour in ripe tomato fruit is attributed to which carotenoid pigment?",
+      "qh": "पके टमाटर के लाल रंग के लिए कौन सा कैरोटीनॉयड वर्णक उत्तरदायी है?",
+      "oe": [
+        "Lycopene",
+        "Anthocyanin",
+        "Beta-carotene",
+        "Xanthophyll"
+      ],
+      "oh": [
+        "लाइकोपीन",
+        "एंथोसाइनिन",
+        "बीटा-कैरोटीन",
+        "जैंथोफिल"
+      ],
+      "a": 0,
+      "ee": "Lycopene synthesis peaks at 21–24°C and stops above 30°C.",
+      "eh": "टमाटर का लाल रंग लाइकोपीन वर्णक के कारण होता है जो 21–24°C पर सर्वाधिक बनता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Maize (Hybrid)?",
+      "qh": "संकर मक्का के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "400 m",
+        "3 m",
+        "10 m",
+        "50 m"
+      ],
+      "oh": [
+        "400 m",
+        "3 m",
+        "10 m",
+        "50 m"
+      ],
+      "a": 0,
+      "ee": "IMSCS prescribes 400 m isolation for Foundation seed and 200 m for Certified seed of Maize (Hybrid).",
+      "eh": "संकर मक्का में आधार बीज के लिए 400 m और प्रमाणित बीज के लिए 200 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Puddling in transplanted rice is performed mainly to:",
+      "qh": "रोपित धान में पडलिंग (कीचड़ करना) मुख्यतः किस उद्देश्य से किया जाता है?",
+      "oe": [
+        "Increase deep percolation",
+        "Reduce percolation losses",
+        "Increase soil aeration",
+        "Promote tap root growth"
+      ],
+      "oh": [
+        "जल रिसाव बढ़ाना",
+        "जल रिसाव हानि घटाना",
+        "मृदा वातन बढ़ाना",
+        "मूसला जड़ बढ़ाना"
+      ],
+      "a": 1,
+      "ee": "Puddling destroys soil aggregates, forming a hardpan that minimizes percolation losses.",
+      "eh": "पडलिंग मृदा कणों को तोड़कर अभेद्य परत बनाती है जिससे पानी का रिसाव कम होता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Onion?",
+      "qh": "प्याज के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "1000 m",
+        "3 m",
+        "10 m",
+        "50 m"
+      ],
+      "oh": [
+        "1000 m",
+        "3 m",
+        "10 m",
+        "50 m"
+      ],
+      "a": 0,
+      "ee": "IMSCS prescribes 1000 m isolation for Foundation seed and 500 m for Certified seed of Onion.",
+      "eh": "प्याज में आधार बीज के लिए 1000 m और प्रमाणित बीज के लिए 500 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Bacterial Leaf Blight (BLB) of rice showing 'kresek' symptom is caused by:",
+      "qh": "धान का जीवाणु पत्ती झुलसा (BLB) जिसमें 'क्रेसेक' लक्षण दिखता है, किसके कारण होता है?",
+      "oe": [
+        "Xanthomonas oryzae pv. oryzae",
+        "Magnaporthe oryzae",
+        "Pseudomonas syringae",
+        "Erwinia carotovora"
+      ],
+      "oh": [
+        "जैंथोमोनास ओराइजी",
+        "मैग्नापोर्थे ओराइजी",
+        "स्यूडोमोनास सिरिंजी",
+        "इरविनिया कैरोटोवोरा"
+      ],
+      "a": 0,
+      "ee": "Xanthomonas oryzae pv. oryzae causes bacterial ooze and seedling wilting (kresek).",
+      "eh": "जैंथोमोनास ओराइजी जीवाणु धान में क्रेसेक और पत्ती झुलसा लक्षण पैदा करता है।"
+    },
+    {
+      "sec": "Part I · Entomology",
+      "qe": "Pulse beetle (Callosobruchus chinensis) is the most destructive storage pest of:",
+      "qh": "पल्स बीटल (Callosobruchus chinensis) किसका सर्वाधिक विनाशकारी भंडारण कीट है?",
+      "oe": [
+        "Stored pulses (gram, mung, arhar)",
+        "Stored wheat flour",
+        "Stored potato tubers",
+        "Cotton lint"
+      ],
+      "oh": [
+        "भंडारित दलहन (चना, मूँग, अरहर)",
+        "भंडारित गेहूँ का आटा",
+        "भंडारित आलू कंद",
+        "कपास रेशा"
+      ],
+      "a": 0,
+      "ee": "Bruchids lay white eggs glued to pulse seed coats and larvae bore inside cotyledons.",
+      "eh": "पल्स बीटल दलहनी बीजों की सतह पर सफेद अंडे देता है और लार्वा दाने को खोखला कर देता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Black layer formation at the kernel base is the field indicator of physiological maturity in:",
+      "qh": "दाने के आधार पर काली परत (Black layer) बनना किस फसल में कायिक परिपक्वता का सूचक है?",
+      "oe": [
+        "Wheat and barley",
+        "Maize and sorghum",
+        "Chickpea and lentil",
+        "Mustard and sesame"
+      ],
+      "oh": [
+        "गेहूँ और जौ",
+        "मक्का और ज्वार",
+        "चना और मसूर",
+        "सरसों और तिल"
+      ],
+      "a": 1,
+      "ee": "Placental black layer formation marks maximum dry weight (PM) in maize and sorghum.",
+      "eh": "मक्का और ज्वार में काली परत बनना अधिकतम शुष्क भार (कायिक परिपक्वता) का स्पष्ट संकेत है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "If a farmer grows Rice (Kharif) and Wheat (Rabi) on the same 2 ha field, what is the Cropping Intensity?",
+      "qh": "यदि किसान 2 हेक्टेयर खेत में खरीफ में धान और रबी में गेहूँ उगाता है, तो फसल सघनता कितनी होगी?",
+      "oe": [
+        "100%",
+        "150%",
+        "200%",
+        "300%"
+      ],
+      "oh": [
+        "100%",
+        "150%",
+        "200%",
+        "300%"
+      ],
+      "a": 2,
+      "ee": "Cropping Intensity = (Gross Cropped Area / Net Sown Area) × 100 = (4 / 2) × 100 = 200%.",
+      "eh": "फसल सघनता = (सकल बोया क्षेत्र / शुद्ध बोया क्षेत्र) × 100 = (4/2) × 100 = 200%।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "NABARD (National Bank for Agriculture and Rural Development) was established on:",
+      "qh": "नाबार्ड (NABARD) की स्थापना किस तिथि को हुई थी?",
+      "oe": [
+        "12 July 1982",
+        "1 April 1975",
+        "2 October 1975",
+        "15 August 1980"
+      ],
+      "oh": [
+        "12 जुलाई 1982",
+        "1 अप्रैल 1975",
+        "2 अक्टूबर 1975",
+        "15 अगस्त 1980"
+      ],
+      "a": 0,
+      "ee": "NABARD was established on 12 July 1982 on the recommendation of the B. Sivaraman Committee.",
+      "eh": "बी. शिवरामन समिति की सिफारिश पर 12 जुलाई 1982 को नाबार्ड की स्थापना हुई।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "In the Topographical Tetrazolium (TZ) test, viable embryo cells stain red due to which enzyme?",
+      "qh": "टेट्राजोलियम (TZ) परीक्षण में जीवित भ्रूण कोशिकाएं किस एंजाइम के कारण लाल रंग की होती हैं?",
+      "oe": [
+        "Catalase",
+        "Dehydrogenase",
+        "Peroxidase",
+        "Nitrate reductase"
+      ],
+      "oh": [
+        "कैटालेज",
+        "डिहाइड्रोजनेज",
+        "परॉक्सीडेज",
+        "नाइट्रेट रिडक्टेज"
+      ],
+      "a": 1,
+      "ee": "Respiratory dehydrogenase reduces colourless TTC (2,3,5-triphenyl tetrazolium chloride) into red formazan.",
+      "eh": "श्वसन डिहाइड्रोजनेज एंजाइम रंगहीन TTC को लाल रंग के फॉर्मैजान में परिवर्तित करता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Chilli?",
+      "qh": "मिर्च के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "10 m",
+        "3 m",
+        "400 m",
+        "50 m"
+      ],
+      "oh": [
+        "10 m",
+        "3 m",
+        "400 m",
+        "50 m"
+      ],
+      "a": 2,
+      "ee": "IMSCS prescribes 400 m isolation for Foundation seed and 200 m for Certified seed of Chilli.",
+      "eh": "मिर्च में आधार बीज के लिए 400 m और प्रमाणित बीज के लिए 200 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "A saline soil is characterized by ECe > 4 dS/m, ESP < 15%, and pH:",
+      "qh": "लवणीय मृदा की विशेषता ECe > 4 dS/m, ESP < 15% और pH कितना होता है?",
+      "oe": [
+        "Less than 8.5",
+        "More than 8.5",
+        "Exactly 10.0",
+        "Below 4.5"
+      ],
+      "oh": [
+        "8.5 से कम",
+        "8.5 से अधिक",
+        "ठीक 10.0",
+        "4.5 से कम"
+      ],
+      "a": 0,
+      "ee": "Saline soils (White alkali) have ECe > 4 dS/m, ESP < 15%, and pH < 8.5.",
+      "eh": "लवणीय मृदा में ECe > 4 dS/m, ESP < 15% तथा pH 8.5 से कम होता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Onion?",
+      "qh": "प्याज के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "75%",
+        "60%",
+        "65%",
+        "70%"
+      ],
+      "oh": [
+        "75%",
+        "60%",
+        "65%",
+        "70%"
+      ],
+      "a": 3,
+      "ee": "Under IMSCS, certified Onion seed requires at least 70% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित प्याज बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Cabbage?",
+      "qh": "पत्तागोभी के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "10 m",
+        "3 m",
+        "1600 m",
+        "50 m"
+      ],
+      "oh": [
+        "10 m",
+        "3 m",
+        "1600 m",
+        "50 m"
+      ],
+      "a": 2,
+      "ee": "IMSCS prescribes 1600 m isolation for Foundation seed and 1000 m for Certified seed of Cabbage.",
+      "eh": "पत्तागोभी में आधार बीज के लिए 1600 m और प्रमाणित बीज के लिए 1000 m पृथक्करण दूरी निर्धारित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "In a seed lot with 96% physical purity and 85% germination, what is the Real Value (%)?",
+      "qh": "यदि किसी बीज लॉट की भौतिक शुद्धता 96% और अंकुरण 85% है, तो उसका वास्तविक मान (Real Value %) क्या होगा?",
+      "oe": [
+        "79.4%",
+        "81.6%",
+        "84.2%",
+        "90.5%"
+      ],
+      "oh": [
+        "79.4%",
+        "81.6%",
+        "84.2%",
+        "90.5%"
+      ],
+      "a": 1,
+      "ee": "Real Value = (Purity % × Germination %) / 100 = (96 × 85) / 100 = 81.6%.",
+      "eh": "वास्तविक मान = (शुद्धता % × अंकुरण %) / 100 = (96 × 85) / 100 = 81.6%।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Single-cross hybrid maize production was revolutionized by the double-cross method proposed by:",
+      "qh": "मक्का में द्विसंकरण (Double-cross) संकर बीज उत्पादन विधि किसने प्रतिपादित की?",
+      "oe": [
+        "D.F. Jones (1918)",
+        "G.H. Shull (1908)",
+        "R.A. Fisher (1925)",
+        "H. Nilsson-Ehle"
+      ],
+      "oh": [
+        "डी.एफ. जोन्स (1918)",
+        "जी.एच. शल (1908)",
+        "आर.ए. फिशर (1925)",
+        "एच. निल्सन-एहले"
+      ],
+      "a": 0,
+      "ee": "D.F. Jones (1918) proposed double cross (A×B) × (C×D) to make hybrid maize seed economical.",
+      "eh": "डी.एफ. जोन्स (1918) ने संकर मक्का बीज उत्पादन को किफायती बनाने हेतु डबल क्रॉस विधि दी।"
+    },
+    {
+      "sec": "Part I · Entomology",
+      "qe": "Which fumigant tablet (releasing phosphine gas) is standard for commercial seed godown fumigation?",
+      "qh": "व्यावसायिक बीज गोदामों में धूम्रीकरण हेतु फॉस्फीन गैस छोड़ने वाली कौन सी गोली प्रयुक्त होती है?",
+      "oe": [
+        "Aluminium phosphide",
+        "Malathion dust",
+        "Chlorpyrifos",
+        "Imidacloprid"
+      ],
+      "oh": [
+        "एल्युमिनियम फॉस्फाइड",
+        "मैलाथियान चूर्ण",
+        "क्लोरपायरीफॉस",
+        "इमिडाक्लोप्रिड"
+      ],
+      "a": 0,
+      "ee": "Aluminium phosphide (3 g tablet per tonne) releases PH3 gas without impairing seed germination.",
+      "eh": "एल्युमिनियम फॉस्फाइड (3 ग्राम/टन) अंकुरण को नुकसान पहुँचाए बिना भंडारण कीट नष्ट करता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "The Seeds Act in India was enacted in 1966 and came into force nationwide on:",
+      "qh": "भारत में बीज अधिनियम 1966 पारित हुआ और देशभर में कब लागू हुआ?",
+      "oe": [
+        "2 October 1969",
+        "29 December 1966",
+        "15 August 1968",
+        "1 January 1970"
+      ],
+      "oh": [
+        "2 अक्टूबर 1969",
+        "29 दिसंबर 1966",
+        "15 अगस्त 1968",
+        "1 जनवरी 1970"
+      ],
+      "a": 0,
+      "ee": "The Seeds Act was passed on 29 Dec 1966, Seeds Rules framed in 1968, and enforced from 2 Oct 1969.",
+      "eh": "बीज अधिनियम 29 दिसंबर 1966 को पारित हुआ और 2 अक्टूबर 1969 से पूरे देश में लागू हुआ।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "PM-KUSUM scheme focuses primarily on promoting which technology in agriculture?",
+      "qh": "पीएम-कुसुम योजना कृषि में मुख्यतः किस तकनीक को बढ़ावा देती है?",
+      "oe": [
+        "Solar irrigation pumps",
+        "Drone spraying",
+        "Cold chain warehouses",
+        "Organic certification"
+      ],
+      "oh": [
+        "सौर सिंचाई पंप",
+        "ड्रोन छिड़काव",
+        "कोल्ड स्टोरेज",
+        "जैविक प्रमाणीकरण"
+      ],
+      "a": 0,
+      "ee": "PM-KUSUM promotes standalone solar pumps and solarization of grid-connected agriculture feeders.",
+      "eh": "पीएम-कुसुम किसानों को सौर ऊर्जा सिंचाई पंप उपलब्ध कराने की योजना है।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 10, 21, 33, 46, 60, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 10, 21, 33, 46, 60, ?",
+      "oe": [
+        "75",
+        "77",
+        "72",
+        "80"
+      ],
+      "oh": [
+        "75",
+        "77",
+        "72",
+        "80"
+      ],
+      "a": 0,
+      "ee": "Consecutive differences increase by +1 each step; adding 15 gives 75.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 60 + 15 = 75।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 9, 19, 30, 42, 55, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 9, 19, 30, 42, 55, ?",
+      "oe": [
+        "74",
+        "71",
+        "66",
+        "69"
+      ],
+      "oh": [
+        "74",
+        "71",
+        "66",
+        "69"
+      ],
+      "a": 3,
+      "ee": "Consecutive differences increase by +1 each step; adding 14 gives 69.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 55 + 14 = 69।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Soil Health Card (SHC) scheme was launched in 2015 from which state?",
+      "qh": "मृदा स्वास्थ्य कार्ड (SHC) योजना 2015 में किस राज्य से शुरू की गई थी?",
+      "oe": [
+        "Rajasthan (Suratgarh)",
+        "Gujarat",
+        "Punjab",
+        "Madhya Pradesh"
+      ],
+      "oh": [
+        "राजस्थान (सूरतगढ़)",
+        "गुजरात",
+        "पंजाब",
+        "मध्य प्रदेश"
+      ],
+      "a": 0,
+      "ee": "Launched on 19 Feb 2015 at Suratgarh, Rajasthan; evaluates 12 soil parameters.",
+      "eh": "19 फरवरी 2015 को सूरतगढ़ (राजस्थान) से शुरू हुई; यह 12 मृदा मानकों की जाँच करती है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "What is 30% of 400 kg of certified seed?",
+      "qh": "400 किग्रा प्रमाणित बीज का 30% कितना होगा?",
+      "oe": [
+        "135 kg",
+        "120 kg",
+        "110 kg",
+        "145 kg"
+      ],
+      "oh": [
+        "135 किग्रा",
+        "120 किग्रा",
+        "110 किग्रा",
+        "145 किग्रा"
+      ],
+      "a": 1,
+      "ee": "(30/100) × 400 = 120 kg.",
+      "eh": "(30/100) × 400 = 120 किग्रा।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 20, 41, 63, 86, 110, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 20, 41, 63, 86, 110, ?",
+      "oe": [
+        "132",
+        "137",
+        "135",
+        "140"
+      ],
+      "oh": [
+        "132",
+        "137",
+        "135",
+        "140"
+      ],
+      "a": 2,
+      "ee": "Consecutive differences increase by +1 each step; adding 25 gives 135.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 110 + 25 = 135।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
+      "qe": "If the ratio of N:P:K is 4:2:1 in 140 kg fertilizer mix, how much P is present?",
+      "qh": "यदि 140 किग्रा उर्वरक मिश्रण में N:P:K का अनुपात 4:2:1 है, तो P की मात्रा कितनी है?",
+      "oe": [
+        "20 kg",
+        "40 kg",
+        "60 kg",
+        "80 kg"
+      ],
+      "oh": [
+        "20 किग्रा",
+        "40 किग्रा",
+        "60 किग्रा",
+        "80 किग्रा"
+      ],
+      "a": 1,
+      "ee": "Sum of parts = 7; P = (2/7) × 140 = 40 kg.",
+      "eh": "कुल भाग = 7; P = (2/7) × 140 = 40 किग्रा।"
+    },
+    {
+      "sec": "Part II · Reasoning",
+      "qe": "Find the next term in the number series: 8, 17, 27, 38, 50, ?",
+      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 8, 17, 27, 38, 50, ?",
+      "oe": [
+        "60",
+        "65",
+        "63",
+        "68"
+      ],
+      "oh": [
+        "60",
+        "65",
+        "63",
+        "68"
+      ],
+      "a": 2,
+      "ee": "Consecutive differences increase by +1 each step; adding 13 gives 63.",
+      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 50 + 13 = 63।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Which Indian river is known as the 'Sorrow of Bihar'?",
+      "qh": "किस भारतीय नदी को 'बिहार का शोक' कहा जाता है?",
+      "oe": [
+        "Kosi",
+        "Damodar",
+        "Ganga",
+        "Son"
+      ],
+      "oh": [
+        "कोसी",
+        "दामोदर",
+        "गंगा",
+        "सोन"
+      ],
+      "a": 0,
+      "ee": "Kosi river frequently shifts its course causing severe floods in north Bihar.",
+      "eh": "कोसी नदी मार्ग बदलने व बाढ़ के कारण बिहार का शोक कहलाती है।"
+    }
+  ]
+}

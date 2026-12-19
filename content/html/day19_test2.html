@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Day 19 Part II Aptitude Test — Part II #19: Mixed Aptitude Drill D (30 Qs) · NSC 2026-27 CBT</title>
+<style>
+  :root {
+    --blue: #1D4ED8; --blue-dark: #1E3A8A; --blue-soft: #EFF6FF;
+    --orange: #EA580C; --orange-soft: #FFF7ED;
+    --teal: #0D9488; --teal-soft: #F0FDFA;
+    --purple: #6D28D9; --red: #DC2626; --green: #16A34A;
+    --bg: #F8FAFC; --card: #FFFFFF; --text: #0F172A; --muted: #475569; --border: #CBD5E1;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans Devanagari', sans-serif; background: var(--bg); color: var(--text); }
+  header {
+    background: linear-gradient(135deg, #0F172A 0%, #1E3A8A 65%, #1D4ED8 100%);
+    color: #fff; padding: 12px 16px; border-bottom: 4px solid #F97316;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    position: sticky; top: 0; z-index: 50;
+  }
+  .brand { font-size: 12px; font-weight: 800; letter-spacing: .06em; color: #FDBA74; text-transform: uppercase; }
+  .title { font-size: 16px; font-weight: 800; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .pill { background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.28); padding: 5px 10px; border-radius: 999px; font-size: 13px; font-weight: 700; }
+  .btn { border: none; border-radius: 8px; padding: 8px 13px; font-size: 13px; font-weight: 700; cursor: pointer; transition: .15s; }
+  .btn-lang { background: #F97316; color: #fff; }
+  .btn-submit { background: #10B981; color: #fff; }
+  .btn-nav { background: var(--blue); color: #fff; }
+  .btn-outline { background: #fff; color: var(--blue-dark); border: 1.5px solid var(--blue); }
+  .btn-review { background: var(--purple); color: #fff; }
+  .layout { max-width: 1120px; margin: 16px auto; padding: 0 12px; display: grid; grid-template-columns: 1fr 290px; gap: 16px; }
+  @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; box-shadow: 0 2px 10px rgba(15,23,42,.05); }
+  .q-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1.5px solid #E2E8F0; }
+  .sec-badge { background: var(--blue-soft); color: var(--blue-dark); font-size: 12px; font-weight: 800; padding: 4px 10px; border-radius: 999px; }
+  .mark-badge { background: var(--orange-soft); color: var(--orange); font-size: 12px; font-weight: 800; padding: 4px 10px; border-radius: 999px; }
+  .q-text { font-size: 17px; font-weight: 700; line-height: 1.5; margin-bottom: 14px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px; width: 100%; text-align: left;
+    padding: 11px 13px; margin-bottom: 9px; border: 1.5px solid var(--border); border-radius: 10px;
+    background: #fff; font-size: 15px; line-height: 1.4; cursor: pointer; color: var(--text);
+  }
+  .opt:hover { border-color: var(--blue); background: var(--blue-soft); }
+  .opt.selected { border-color: var(--blue); background: #DBEAFE; font-weight: 700; }
+  .opt.correct { border-color: var(--green); background: #DCFCE7; font-weight: 700; }
+  .opt.wrong { border-color: var(--red); background: #FEE2E2; font-weight: 700; }
+  .opt-key { min-width: 26px; height: 26px; border-radius: 50%; background: #E2E8F0; color: var(--text); display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 13px; flex-shrink: 0; }
+  .opt.selected .opt-key { background: var(--blue); color: #fff; }
+  .exp-box { display: none; margin-top: 12px; padding: 12px 14px; border-radius: 10px; background: var(--teal-soft); border-left: 4px solid var(--teal); font-size: 14.5px; line-height: 1.45; }
+  .nav-bar { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-top: 16px; padding-top: 12px; border-top: 1px solid #E2E8F0; }
+  .palette { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-top: 10px; max-height: 360px; overflow-y: auto; }
+  .p-btn { padding: 7px 0; border-radius: 7px; border: 1px solid var(--border); background: #fff; font-weight: 700; font-size: 12.5px; cursor: pointer; }
+  .p-btn.cur { outline: 2.5px solid var(--orange); }
+  .p-btn.ans { background: var(--teal); color: #fff; border-color: var(--teal); }
+  .p-btn.rev { background: var(--purple); color: #fff; border-color: var(--purple); }
+  .p-btn.ok { background: var(--green); color: #fff; border-color: var(--green); }
+  .p-btn.bad { background: var(--red); color: #fff; border-color: var(--red); }
+  .summary { display: none; margin-bottom: 14px; background: linear-gradient(135deg, #EFF6FF, #F0FDFA); border: 2px solid var(--blue); border-radius: 12px; padding: 16px; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin-top: 10px; }
+  .stat { background: #fff; border: 1px solid var(--border); border-radius: 9px; padding: 10px; text-align: center; }
+  .stat-val { font-size: 20px; font-weight: 800; color: var(--blue-dark); }
+  .stat-lbl { font-size: 12px; color: var(--muted); font-weight: 700; }
+  footer { text-align: center; padding: 16px; font-size: 12.5px; color: var(--muted); font-weight: 600; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <div class="brand">AGRI QUIZ WORLD · NSC 2026–27 TRAINEE AGRICULTURE CBT · DAY 19</div>
+    <div class="title">Day 19 Part II Aptitude Test — Part II #19: Mixed Aptitude Drill D (30 Qs)</div>
+  </div>
+  <div class="controls">
+    <span class="pill" id="timer">⏱ 20:00</span>
+    <span class="pill">+1 / −0.25</span>
+    <button class="btn btn-lang" id="langBtn" onclick="toggleLang()">हिन्दी / EN</button>
+    <button class="btn btn-submit" id="submitBtn" onclick="submitTest()">Submit CBT</button>
+  </div>
+</header>
+
+<div class="layout">
+  <div>
+    <div class="summary" id="summaryBox"></div>
+    <div class="card">
+      <div class="q-meta">
+        <span class="sec-badge" id="qCounter">Question 1 / 20</span>
+        <span class="mark-badge" id="qSection">Phase 1: Core Part I + Part II Syllabus</span>
+      </div>
+      <div class="q-text" id="qText"></div>
+      <div id="optsWrap"></div>
+      <div class="exp-box" id="expBox"></div>
+      <div class="nav-bar">
+        <button class="btn btn-outline" onclick="go(cur - 1)">← Previous</button>
+        <button class="btn btn-outline" onclick="clearAns()">Clear</button>
+        <button class="btn btn-review" onclick="toggleReview()">Mark Review</button>
+        <button class="btn btn-nav" onclick="go(cur + 1)">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div style="font-weight:800;font-size:14px;color:var(--blue-dark);">Question Palette (20 Qs)</div>
+    <div style="font-size:12px;color:var(--muted);margin-top:4px;">Teal: Answered · Purple: Review</div>
+    <div class="palette" id="palette"></div>
+    <button class="btn btn-outline" style="width:100%;margin-top:12px;" onclick="restartTest()">Reset / Retest</button>
+  </div>
+</div>
+
+<footer>NSC 2026–27 Automated CBT Batch · Official +1 / −0.25 Pattern · AGRI QUIZ WORLD · By Satyam Sir &amp; Team</footer>
+
+<script>
+const QS = [{"sec": "Part II · Agri Current Affairs", "qe": "Under Pradhan Mantri Fasal Bima Yojana (PMFBY), the uniform farmer premium for Kharif crops is:", "qh": "प्रधानमंत्री फसल बीमा योजना (PMFBY) में खरीफ फसलों हेतु किसान प्रीमियम दर कितनी है?", "oe": ["2.0%", "1.5%", "5.0%", "3.5%"], "oh": ["2.0%", "1.5%", "5.0%", "3.5%"], "a": 0, "ee": "PMFBY caps farmer premium at 2% for Kharif, 1.5% for Rabi, and 5% for commercial/horticultural crops.", "eh": "PMFBY में खरीफ हेतु 2%, रबी हेतु 1.5% और बागवानी फसलों हेतु 5% प्रीमियम है।"}, {"sec": "Part II · MS Office & Computer", "qe": "Which keyboard shortcut is used to 'Undo' the last action in MS Office?", "qh": "MS Office में अंतिम कार्य को 'Undo' करने की शॉर्टकट कुंजी क्या है?", "oe": ["Ctrl + Z", "Ctrl + Y", "Ctrl + X", "Ctrl + C"], "oh": ["Ctrl + Z", "Ctrl + Y", "Ctrl + X", "Ctrl + C"], "a": 0, "ee": "Ctrl + Z undoes the last action; Ctrl + Y redoes it.", "eh": "Ctrl + Z से Undo तथा Ctrl + Y से Redo होता है।"}, {"sec": "Part II · Reasoning", "qe": "Find the next term in the number series: 18, 37, 57, 78, 100, ?", "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 18, 37, 57, 78, 100, ?", "oe": ["123", "125", "120", "128"], "oh": ["123", "125", "120", "128"], "a": 0, "ee": "Consecutive differences increase by +1 each step; adding 23 gives 123.", "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 100 + 23 = 123।"}, {"sec": "Part II · Reasoning", "qe": "Find the next term in the number series: 17, 35, 54, 74, 95, ?", "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 17, 35, 54, 74, 95, ?", "oe": ["122", "119", "114", "117"], "oh": ["122", "119", "114", "117"], "a": 3, "ee": "Consecutive differences increase by +1 each step; adding 22 gives 117.", "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 95 + 22 = 117।"}, {"sec": "Part II · Quantitative Aptitude", "qe": "What is 25% of 350 kg of certified seed?", "qh": "350 किग्रा प्रमाणित बीज का 25% कितना होगा?", "oe": ["87 kg", "102 kg", "77 kg", "112 kg"], "oh": ["87 किग्रा", "102 किग्रा", "77 किग्रा", "112 किग्रा"], "a": 0, "ee": "(25/100) × 350 = 87 kg.", "eh": "(25/100) × 350 = 87 किग्रा।"}, {"sec": "Part II · Static GK", "qe": "Where is the headquarters of ICAR (Indian Council of Agricultural Research) located?", "qh": "भारतीय कृषि अनुसंधान परिषद (ICAR) का मुख्यालय कहाँ स्थित है?", "oe": ["New Delhi", "Hyderabad", "Bengaluru", "Karnal"], "oh": ["नई दिल्ली", "हैदराबाद", "बेंगलुरु", "करनाल"], "a": 0, "ee": "ICAR (established 16 July 1929) is headquartered at Krishi Bhavan, New Delhi.", "eh": "ICAR (स्थापना 16 जुलाई 1929) का मुख्यालय नई दिल्ली में है।"}, {"sec": "Part II · MS Office & Computer", "qe": "In MS Excel, every formula must begin with which symbol?", "qh": "MS Excel में प्रत्येक फॉर्मूला किस चिह्न से शुरू होना चाहिए?", "oe": ["=", "#", "@", "$"], "oh": ["=", "#", "@", "$"], "a": 0, "ee": "All Excel formulas start with the equals sign (=).", "eh": "Excel में सभी फॉर्मूले (=) चिह्न से शुरू होते हैं।"}, {"sec": "Part II · Static GK", "qe": "Which Article of the Indian Constitution deals with the Finance Commission?", "qh": "भारतीय संविधान का कौन सा अनुच्छेद वित्त आयोग से संबंधित है?", "oe": ["Article 280", "Article 324", "Article 110", "Article 356"], "oh": ["अनुच्छेद 280", "अनुच्छेद 324", "अनुच्छेद 110", "अनुच्छेद 356"], "a": 0, "ee": "Article 280 provides for the Finance Commission constituted every 5 years.", "eh": "अनुच्छेद 280 के अंतर्गत राष्ट्रपति द्वारा वित्त आयोग का गठन किया जाता है।"}, {"sec": "Part II · Reasoning", "qe": "Find the next term in the number series: 14, 29, 45, 62, 80, ?", "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 14, 29, 45, 62, 80, ?", "oe": ["99", "101", "96", "104"], "oh": ["99", "101", "96", "104"], "a": 0, "ee": "Consecutive differences increase by +1 each step; adding 19 gives 99.", "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 80 + 19 = 99।"}, {"sec": "Part II · Quantitative Aptitude", "qe": "What is 25% of 1100 kg of certified seed?", "qh": "1100 किग्रा प्रमाणित बीज का 25% कितना होगा?", "oe": ["300 kg", "290 kg", "265 kg", "275 kg"], "oh": ["300 किग्रा", "290 किग्रा", "265 किग्रा", "275 किग्रा"], "a": 3, "ee": "(25/100) × 1100 = 275 kg.", "eh": "(25/100) × 1100 = 275 किग्रा।"}, {"sec": "Part II · Reasoning", "qe": "Find the next term in the number series: 20, 41, 63, 86, 110, ?", "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 20, 41, 63, 86, 110, ?", "oe": ["132", "137", "135", "140"], "oh": ["132", "137", "135", "140"], "a": 2, "ee": "Consecutive differences increase by +1 each step; adding 25 gives 135.", "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 110 + 25 = 135।"}, {"sec": "Part II · MS Office & Computer", "qe": "What is the default file extension of modern MS Word documents?", "qh": "आधुनिक MS Word दस्तावेज़ों का डिफ़ॉल्ट फाइल एक्सटेंशन क्या है?", "oe": [".docx", ".xlsx", ".pptx", ".pdf"], "oh": [".docx", ".xlsx", ".pptx", ".pdf"], "a": 0, "ee": ".docx is Word, .xlsx is Excel, and .pptx is PowerPoint.", "eh": "MS Word का डिफ़ॉल्ट एक्सटेंशन .docx है।"}, {"sec": "Part II · English", "qe": "Select the synonym of 'DORMANT':", "qh": "'DORMANT' का पर्यायवाची शब्द चुनें:", "oe": ["Inactive", "Vigorous", "Rapid", "Fertile"], "oh": ["Inactive (निष्क्रिय)", "Vigorous", "Rapid", "Fertile"], "a": 0, "ee": "Dormant means temporarily inactive or resting.", "eh": "Dormant का अर्थ निष्क्रिय या सुषुप्त होता है।"}, {"sec": "Part II · Reasoning", "qe": "Find the next term in the number series: 10, 21, 33, 46, 60, ?", "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 10, 21, 33, 46, 60, ?", "oe": ["75", "77", "72", "80"], "oh": ["75", "77", "72", "80"], "a": 0, "ee": "Consecutive differences increase by +1 each step; adding 15 gives 75.", "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 60 + 15 = 75।"}, {"sec": "Part II · Quantitative Aptitude", "qe": "What is 10% of 450 kg of certified seed?", "qh": "450 किग्रा प्रमाणित बीज का 10% कितना होगा?", "oe": ["35 kg", "60 kg", "45 kg", "70 kg"], "oh": ["35 किग्रा", "60 किग्रा", "45 किग्रा", "70 किग्रा"], "a": 2, "ee": "(10/100) × 450 = 45 kg.", "eh": "(10/100) × 450 = 45 किग्रा।"}, {"sec": "Part II · Reasoning", "qe": "Seed : Germination :: Bud : ?", "qh": "बीज : अंकुरण :: कली : ?", "oe": ["Flower", "Root", "Soil", "Water"], "oh": ["फूल", "जड़", "मिट्टी", "पानी"], "a": 0, "ee": "A seed develops by germination; a bud develops into a flower.", "eh": "बीज से अंकुरण होता है और कली से फूल बनता है।"}, {"sec": "Part II · Quantitative Aptitude", "qe": "If the ratio of N:P:K is 4:2:1 in 140 kg fertilizer mix, how much P is present?", "qh": "यदि 140 किग्रा उर्वरक मिश्रण में N:P:K का अनुपात 4:2:1 है, तो P की मात्रा कितनी है?", "oe": ["20 kg", "40 kg", "60 kg", "80 kg"], "oh": ["20 किग्रा", "40 किग्रा", "60 किग्रा", "80 किग्रा"], "a": 1, "ee": "Sum of parts = 7; P = (2/7) × 140 = 40 kg.", "eh": "कुल भाग = 7; P = (2/7) × 140 = 40 किग्रा।"}, {"sec": "Part II · Quantitative Aptitude", "qe": "A can harvest a plot in 12 days and B in 6 days. Together they will finish it in:", "qh": "A एक खेत की कटाई 12 दिन में और B 6 दिन में करता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?", "oe": ["4 days", "5 days", "3 days", "6 days"], "oh": ["4 दिन", "5 दिन", "3 दिन", "6 दिन"], "a": 0, "ee": "Combined rate = 1/12 + 1/6 = 3/12 = 1/4 per day → 4 days.", "eh": "संयुक्त कार्य = 1/12 + 1/6 = 1/4 → 4 दिन।"}, {"sec": "Part II · English", "qe": "Choose the correctly spelled word:", "qh": "सही वर्तनी वाला शब्द चुनें:", "oe": ["Germination", "Germinetion", "Jermination", "Germinasion"], "oh": ["Germination", "Germinetion", "Jermination", "Germinasion"], "a": 0, "ee": "'Germination' is the correct spelling.", "eh": "'Germination' सही वर्तनी है।"}, {"sec": "Part II · Reasoning", "qe": "Find the next term in the number series: 5, 11, 18, 26, 35, ?", "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 5, 11, 18, 26, 35, ?", "oe": ["50", "47", "42", "45"], "oh": ["50", "47", "42", "45"], "a": 3, "ee": "Consecutive differences increase by +1 each step; adding 10 gives 45.", "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 35 + 10 = 45।"}];
+const TOTAL_SECS = 1200;
+let cur = 0, lang = 'en', submitted = false, secsLeft = TOTAL_SECS;
+let answers = new Array(QS.length).fill(null);
+let reviews = new Array(QS.length).fill(false);
+
+const timerEl = document.getElementById('timer');
+let tHandle = setInterval(() => {
+  if (submitted) return;
+  secsLeft = Math.max(0, secsLeft - 1);
+  const m = String(Math.floor(secsLeft / 60)).padStart(2, '0');
+  const s = String(secsLeft % 60).padStart(2, '0');
+  timerEl.textContent = '⏱ ' + m + ':' + s;
+  if (secsLeft === 0) submitTest();
+}, 1000);
+
+function toggleLang() {
+  lang = lang === 'en' ? 'hi' : 'en';
+  document.getElementById('langBtn').textContent = lang === 'en' ? 'हिन्दी में देखें' : 'Switch to English';
+  render();
+}
+
+function selectOpt(idx) {
+  if (submitted) return;
+  answers[cur] = idx;
+  render();
+}
+
+function clearAns() {
+  if (submitted) return;
+  answers[cur] = null;
+  render();
+}
+
+function toggleReview() {
+  if (submitted) return;
+  reviews[cur] = !reviews[cur];
+  render();
+}
+
+function go(idx) {
+  if (idx < 0 || idx >= QS.length) return;
+  cur = idx;
+  render();
+}
+
+function submitTest() {
+  if (submitted) return;
+  submitted = true;
+  let right = 0, wrong = 0, unatt = 0;
+  QS.forEach((q, i) => {
+    if (answers[i] === null) unatt++;
+    else if (answers[i] === q.a) right++;
+    else wrong++;
+  });
+  const score = (right * 1.0 - wrong * 0.25).toFixed(2);
+  const pct = ((score / QS.length) * 100).toFixed(1);
+  const status = parseFloat(pct) >= 35 ? 'QUALIFIED (≥35%)' : 'NEEDS REVISION (<35%)';
+  const sum = document.getElementById('summaryBox');
+  sum.style.display = 'block';
+  sum.innerHTML = `
+    <div style="font-size:17px;font-weight:800;color:var(--blue-dark);">NSC CBT Result · ${status}</div>
+    <div class="stats">
+      <div class="stat"><div class="stat-val">${score} / ${QS.length}</div><div class="stat-lbl">Net Score (+1/−0.25)</div></div>
+      <div class="stat"><div class="stat-val" style="color:var(--green)">${right}</div><div class="stat-lbl">Correct</div></div>
+      <div class="stat"><div class="stat-val" style="color:var(--red)">${wrong}</div><div class="stat-lbl">Wrong (−${(wrong*0.25).toFixed(2)})</div></div>
+      <div class="stat"><div class="stat-val">${unatt}</div><div class="stat-lbl">Skipped</div></div>
+      <div class="stat"><div class="stat-val">${pct}%</div><div class="stat-lbl">Percentage</div></div>
+    </div>`;
+  render();
+}
+
+function restartTest() {
+  submitted = false; secsLeft = TOTAL_SECS; cur = 0;
+  answers.fill(null); reviews.fill(false);
+  document.getElementById('summaryBox').style.display = 'none';
+  render();
+}
+
+function render() {
+  const q = QS[cur];
+  document.getElementById('qCounter').textContent = `Question ${cur + 1} / ${QS.length}`;
+  document.getElementById('qSection').textContent = q.sec || 'NSC 2026-27 CBT';
+  document.getElementById('qText').textContent = (lang === 'hi' && q.qh) ? q.qh : q.qe;
+  const opts = (lang === 'hi' && q.oh && q.oh.length === 4) ? q.oh : q.oe;
+  const wrap = document.getElementById('optsWrap');
+  wrap.innerHTML = '';
+  const keys = ['A', 'B', 'C', 'D'];
+  opts.forEach((txt, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'opt';
+    if (submitted) {
+      if (i === q.a) btn.classList.add('correct');
+      else if (answers[cur] === i) btn.classList.add('wrong');
+    } else if (answers[cur] === i) {
+      btn.classList.add('selected');
+    }
+    btn.onclick = () => selectOpt(i);
+    btn.innerHTML = `<span class="opt-key">${keys[i]}</span><span>${txt}</span>`;
+    wrap.appendChild(btn);
+  });
+  const exp = document.getElementById('expBox');
+  if (submitted) {
+    exp.style.display = 'block';
+    const eTxt = (lang === 'hi' && q.eh) ? q.eh : q.ee;
+    exp.innerHTML = `<strong>Solution (${keys[q.a]}):</strong> ${eTxt}`;
+  } else {
+    exp.style.display = 'none';
+  }
+  const pal = document.getElementById('palette');
+  pal.innerHTML = '';
+  QS.forEach((item, i) => {
+    const b = document.createElement('button');
+    b.className = 'p-btn' + (i === cur ? ' cur' : '');
+    if (submitted) {
+      if (answers[i] === item.a) b.classList.add('ok');
+      else if (answers[i] !== null) b.classList.add('bad');
+    } else {
+      if (reviews[i]) b.classList.add('rev');
+      else if (answers[i] !== null) b.classList.add('ans');
+    }
+    b.textContent = i + 1;
+    b.onclick = () => go(i);
+    pal.appendChild(b);
+  });
+}
+render();
+</script>
+</body>
+</html>

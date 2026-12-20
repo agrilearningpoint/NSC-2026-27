@@ -23,24 +23,36 @@ function getDayNumber(istDateStr) {
   return Math.floor((cur - start) / (24 * 60 * 60 * 1000)) + 1;
 }
 
-function slotFromCron(cron) {
-  return {
+function slotFromCron(cron, scheduledTime) {
+  const map = {
     "0 3 * * *": "0830",
     "0 4 * * *": "0930",
     "0 5 * * *": "1030",
     "0 9 * * *": "1430",
     "0 10 * * *": "1530",
     "0 12 * * *": "1730",
-  }[cron] || null;
+  };
+  if (map[cron]) return map[cron];
+  const d = scheduledTime ? new Date(scheduledTime) : new Date();
+  const h = d.getUTCHours();
+  return { 3: "0830", 4: "0930", 5: "1030", 9: "1430", 10: "1530", 12: "1730" }[h] || null;
 }
 
-async function tgCall(env, method, payload) {
-  const r = await fetch(`https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}/${method}`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(payload),
-  });
-  return r.json();
+async function tgCall(env, method, payload, retries = 4) {
+  for (let a = 0; a < retries; a++) {
+    const r = await fetch(`https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}/${method}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+    const data = await r.json();
+    if (r.status === 429 && data?.parameters?.retry_after) {
+      await new Promise((res) => setTimeout(res, (data.parameters.retry_after + 1) * 1000));
+      continue;
+    }
+    return data;
+  }
+  return { ok: false, error: "Max retries exceeded" };
 }
 
 async function tgSendFileFromUrl(env, fileUrl, filename, caption, mime = "application/pdf") {
@@ -143,7 +155,7 @@ export default {
   async scheduled(event, env, ctx) {
     const dayNum = getDayNumber(getIstDateString());
     if (dayNum < 1 || dayNum > TOTAL_DAYS) return;
-    const slot = slotFromCron(event.cron);
+    const slot = slotFromCron(event.cron, event.scheduledTime);
     if (slot) ctx.waitUntil(runSlot(env, dayNum, slot));
   },
   async fetch(request, env) {

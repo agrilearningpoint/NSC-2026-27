@@ -103,6 +103,7 @@ async function runSlot(env, dayNum, slot) {
       `📘 <b>NSC 2026–27 STUDY NOTE — ${noteId}</b>\n` +
       `<b>${label}</b>\n` +
       `⏰ Live Test (+1 / -0.25) + Bilingual HTML Retest starts at <b>${nextT} IST</b>.\n\n` +
+      (slot === "0930" && dayObj.youtube_url_p1 ? `🎬 <b>Part I Video Class:</b> <a href="${dayObj.youtube_url_p1}">Watch on Agri Learning Point</a>\n\n` : (slot === "1430" && dayObj.youtube_url_p2 ? `🎬 <b>Part II Video Class:</b> <a href="${dayObj.youtube_url_p2}">Watch on Agri Learning Point</a>\n\n` : (dayObj.youtube_url ? `🎬 <b>Today's Video Class:</b> <a href="${dayObj.youtube_url}">Watch on Agri Learning Point</a>\n\n` : ""))) +
       `🌾 <i>AGRI QUIZ WORLD · By Satyam Sir &amp; Team</i>`;
     return tgSendFileFromUrl(env, `${REPO_RAW_BASE}/content/pdfs/${noteId}.pdf`, `${noteId}_NSC_2026_AgriQuizWorld.pdf`, caption, "application/pdf");
   }

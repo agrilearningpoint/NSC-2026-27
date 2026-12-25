@@ -147,6 +147,7 @@ async function runSlot(env, dayNum, slot) {
       explanation: (q.ee || "").slice(0, 200),
       is_anonymous: true,
     });
+    if (i < qCount - 1) await new Promise((r) => setTimeout(r, 1600));
   }
   const reCap = `💻 <b>NSC OFFLINE CBT RETEST (EN + HINDI)</b>\n<b>${testData.title}</b>\nQuestions: ${qCount} | +1 / -0.25 | Re-attempt anytime.\n\n🌾 <i>AGRI QUIZ WORLD · By Satyam Sir &amp; Team</i>`;
   return tgSendFileFromUrl(env, htmlUrl, `${dayTag}_${testKey}_NSC_CBT.html`, reCap, "text/html");
@@ -157,11 +158,22 @@ export default {
     const dayNum = getDayNumber(getIstDateString());
     if (dayNum < 1 || dayNum > TOTAL_DAYS) return;
     const slot = slotFromCron(event.cron, event.scheduledTime);
-    if (slot) ctx.waitUntil(runSlot(env, dayNum, slot));
+    if (slot) ctx.waitUntil(runSlot(env, dayNum, slot).catch((err) => console.error("NSC Scheduled Slot Error:", err)));
   },
   async fetch(request, env) {
+    const url = new URL(request.url);
     const istDate = getIstDateString();
     const dayNum = getDayNumber(istDate);
+    if (url.pathname === "/trigger") {
+      const expected = env.TRIGGER_KEY || env.CBT_ACCESS_KEY || (env.TELEGRAM_BOT_TOKEN || "").slice(-10);
+      const k = url.searchParams.get("k") || "";
+      if (!expected || k !== expected) return Response.json({ ok: false, error: "Unauthorized" }, { status: 403 });
+      const reqDay = parseInt(url.searchParams.get("day") || String(dayNum), 10);
+      const reqSlot = url.searchParams.get("slot") || "";
+      if (!reqSlot) return Response.json({ ok: false, error: "Missing slot param" }, { status: 400 });
+      const result = await runSlot(env, reqDay, reqSlot);
+      return Response.json({ ok: true, day: reqDay, slot: reqSlot, result });
+    }
     return Response.json({
       service: "NSC 2026-27 Trainee Agriculture — 59-Day Automated CBT Worker",
       brand: "AGRI QUIZ WORLD · By Satyam Sir & Team",

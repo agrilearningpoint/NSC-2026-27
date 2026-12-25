@@ -10,404 +10,404 @@
   "duration_seconds": 1200,
   "questions": [
     {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 15% of 1000 kg of certified seed?",
-      "qh": "1000 किग्रा प्रमाणित बीज का 15% कितना होगा?",
+      "qe": "A sum of Rs. 2280 is divided between Ram and Shyam in the ratio 5 : 7. Find Ram's share.",
+      "qh": "Rs. 2280 की राशि को राम और श्याम के बीच 5 : 7 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
       "oe": [
-        "165 kg",
-        "150 kg",
-        "140 kg",
-        "175 kg"
+        "Rs. 760",
+        "Rs. 1140",
+        "Rs. 1330",
+        "Rs. 950"
       ],
       "oh": [
-        "165 किग्रा",
-        "150 किग्रा",
-        "140 किग्रा",
-        "175 किग्रा"
-      ],
-      "a": 1,
-      "ee": "(15/100) × 1000 = 150 kg.",
-      "eh": "(15/100) × 1000 = 150 किग्रा।"
-    },
-    {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 21, 43, 66, 90, 115, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 21, 43, 66, 90, 115, ?",
-      "oe": [
-        "146",
-        "143",
-        "138",
-        "141"
-      ],
-      "oh": [
-        "146",
-        "143",
-        "138",
-        "141"
+        "Rs. 760",
+        "Rs. 1140",
+        "Rs. 1330",
+        "Rs. 950"
       ],
       "a": 3,
-      "ee": "Consecutive differences increase by +1 each step; adding 26 gives 141.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 115 + 26 = 141।"
+      "ee": "Ram's share = (5/(5+7)) × 2280 = Rs. 950.",
+      "eh": "राम का हिस्सा = (5/12) × 2280 = Rs. 950।",
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 30% of 1150 kg of certified seed?",
-      "qh": "1150 किग्रा प्रमाणित बीज का 30% कितना होगा?",
+      "qe": "Find the next number in the series: 31, 41, 61, 91, 131, ?",
+      "qh": "दी गई श्रृंखला में अगली संख्या ज्ञात कीजिए: 31, 41, 61, 91, 131, ?",
       "oe": [
-        "345 kg",
-        "360 kg",
-        "335 kg",
-        "370 kg"
+        "191",
+        "181",
+        "183",
+        "171"
       ],
       "oh": [
-        "345 किग्रा",
-        "360 किग्रा",
-        "335 किग्रा",
-        "370 किग्रा"
-      ],
-      "a": 0,
-      "ee": "(30/100) × 1150 = 345 kg.",
-      "eh": "(30/100) × 1150 = 345 किग्रा।"
-    },
-    {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "Which function key starts a Slide Show from the beginning in MS PowerPoint?",
-      "qh": "MS PowerPoint में शुरुआत से स्लाइड शो चलाने हेतु कौन सी फंक्शन कुंजी है?",
-      "oe": [
-        "F2",
-        "F5",
-        "F7",
-        "F12"
-      ],
-      "oh": [
-        "F2",
-        "F5",
-        "F7",
-        "F12"
+        "191",
+        "181",
+        "183",
+        "171"
       ],
       "a": 1,
-      "ee": "F5 starts from slide 1; Shift+F5 starts from current slide.",
-      "eh": "F5 से पहली स्लाइड से स्लाइड शो शुरू होता है।"
+      "ee": "Differences increase by +10 each step (+10, +20, +30, +40, +50) -> 131 + 50 = 181.",
+      "eh": "अंतर क्रमशः +10, +20, +30, +40, +50 बढ़ रहा है -> 181।",
+      "sec": "Part II · Reasoning"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "National Agriculture Market (e-NAM) was launched in April 2016 as a:",
-      "qh": "राष्ट्रीय कृषि बाजार (e-NAM) अप्रैल 2016 में किस रूप में शुरू किया गया?",
+      "qe": "Evaluate the algebraic expression: (6 + 3)² − (6 − 3)².",
+      "qh": "बीजगणितीय व्यंजक (6 + 3)² − (6 − 3)² का मान ज्ञात कीजिए।",
       "oe": [
-        "Pan-India electronic trading portal",
-        "Crop insurance portal",
-        "Seed certification lab",
-        "Weather satellite"
+        "90",
+        "72",
+        "84",
+        "66"
       ],
       "oh": [
-        "अखिल भारतीय इलेक्ट्रॉनिक ट्रेडिंग पोर्टल",
-        "फसल बीमा पोर्टल",
-        "बीज प्रयोगशाला",
-        "मौसम उपग्रह"
-      ],
-      "a": 0,
-      "ee": "e-NAM networks existing APMC mandis into a unified national agricultural market.",
-      "eh": "e-NAM देश की APMC मंडियों को एकीकृत ऑनलाइन बाजार से जोड़ता है।"
-    },
-    {
-      "sec": "Part II · English",
-      "qe": "Choose the correctly spelled word:",
-      "qh": "सही वर्तनी वाला शब्द चुनें:",
-      "oe": [
-        "Germination",
-        "Germinetion",
-        "Jermination",
-        "Germinasion"
-      ],
-      "oh": [
-        "Germination",
-        "Germinetion",
-        "Jermination",
-        "Germinasion"
-      ],
-      "a": 0,
-      "ee": "'Germination' is the correct spelling.",
-      "eh": "'Germination' सही वर्तनी है।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 20% of 800 kg of certified seed?",
-      "qh": "800 किग्रा प्रमाणित बीज का 20% कितना होगा?",
-      "oe": [
-        "175 kg",
-        "160 kg",
-        "150 kg",
-        "185 kg"
-      ],
-      "oh": [
-        "175 किग्रा",
-        "160 किग्रा",
-        "150 किग्रा",
-        "185 किग्रा"
+        "90",
+        "72",
+        "84",
+        "66"
       ],
       "a": 1,
-      "ee": "(20/100) × 800 = 160 kg.",
-      "eh": "(20/100) × 800 = 160 किग्रा।"
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 6 × 3 = 72.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 6 × 3 = 72।",
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "Where is the headquarters of ICAR (Indian Council of Agricultural Research) located?",
-      "qh": "भारतीय कृषि अनुसंधान परिषद (ICAR) का मुख्यालय कहाँ स्थित है?",
+      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Cow Milk = 3.2–3.5% Fat, 8.5%\"?",
+      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Cow Milk = 3.2–3.5% Fat, 8.5%\"?",
       "oe": [
-        "New Delhi",
-        "Hyderabad",
-        "Bengaluru",
-        "Karnal"
+        "FSSAI Minimum Standards",
+        "Inhibitory Gene Action 13",
+        "Core Concept",
+        "Gravitational Water (0 to −1/3 bar)"
       ],
       "oh": [
-        "नई दिल्ली",
-        "हैदराबाद",
-        "बेंगलुरु",
-        "करनाल"
+        "FSSAI Minimum Standards",
+        "Inhibitory Gene Action 13",
+        "Core Concept",
+        "Gravitational Water (0 to −1/3 bar)"
       ],
       "a": 0,
-      "ee": "ICAR (established 16 July 1929) is headquartered at Krishi Bhavan, New Delhi.",
-      "eh": "ICAR (स्थापना 16 जुलाई 1929) का मुख्यालय नई दिल्ली में है।"
+      "ee": "Correct answer: FSSAI Minimum Standards (Cow Milk = 3.2–3.5% Fat, 8.5%).",
+      "eh": "सही उत्तर: FSSAI Minimum Standards (Cow Milk = 3.2–3.5% Fat, 8.5%)।",
+      "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · English",
-      "qe": "Fill in the blank: The farmer is proficient ___ modern seed technology.",
-      "qh": "रिक्त स्थान भरें: The farmer is proficient ___ modern seed technology.",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Concept — Apply PT² = PA × PB..\nStatement II: Groundnut) — 3 m (Foundation.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Concept — Apply PT² = PA × PB.।\nकथन II: Groundnut) — 3 m (Foundation।",
       "oe": [
-        "in",
-        "at",
-        "on",
-        "to"
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
       ],
       "oh": [
-        "in",
-        "at",
-        "on",
-        "to"
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
       ],
-      "a": 0,
-      "ee": "The adjective 'proficient' takes the preposition 'in'.",
-      "eh": "'Proficient' के साथ 'in' प्रीपोजिशन आता है।"
+      "a": 3,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "Soil Health Card (SHC) scheme was launched in 2015 from which state?",
-      "qh": "मृदा स्वास्थ्य कार्ड (SHC) योजना 2015 में किस राज्य से शुरू की गई थी?",
+      "qe": "Fill in the blank with the grammatically correct verb form:\n\"The district agriculture officer _____ the drip irrigation pressure gauges in the annual symposium.\"",
+      "qh": "Fill in the blank with the grammatically correct verb form:\n\"The district agriculture officer _____ the drip irrigation pressure gauges in the annual symposium.\"",
       "oe": [
-        "Rajasthan (Suratgarh)",
-        "Gujarat",
-        "Punjab",
-        "Madhya Pradesh"
+        "monitored",
+        "are monitoring",
+        "monitoring",
+        "is monitoring"
       ],
       "oh": [
-        "राजस्थान (सूरतगढ़)",
-        "गुजरात",
-        "पंजाब",
-        "मध्य प्रदेश"
+        "monitored",
+        "are monitoring",
+        "monitoring",
+        "is monitoring"
       ],
-      "a": 0,
-      "ee": "Launched on 19 Feb 2015 at Suratgarh, Rajasthan; evaluates 12 soil parameters.",
-      "eh": "19 फरवरी 2015 को सूरतगढ़ (राजस्थान) से शुरू हुई; यह 12 मृदा मानकों की जाँच करती है।"
+      "a": 3,
+      "ee": "Singular subject 'The district agriculture officer' takes singular verb 'is monitoring'.",
+      "eh": "Singular subject 'The district agriculture officer' takes singular verb 'is monitoring'.",
+      "sec": "Part II · English"
     },
     {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 25% of 600 kg of certified seed?",
-      "qh": "600 किग्रा प्रमाणित बीज का 25% कितना होगा?",
+      "qe": "An agricultural sprayer is marked at Rs. 1100 and sold at a discount of 12%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 1100 है और इसे 12% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "165 kg",
-        "150 kg",
-        "140 kg",
-        "175 kg"
+        "Rs. 938",
+        "Rs. 1008",
+        "Rs. 1040",
+        "Rs. 968"
       ],
       "oh": [
-        "165 किग्रा",
-        "150 किग्रा",
-        "140 किग्रा",
-        "175 किग्रा"
+        "Rs. 938",
+        "Rs. 1008",
+        "Rs. 1040",
+        "Rs. 968"
+      ],
+      "a": 3,
+      "ee": "SP = MP × (100 − 12)/100 = 1100 × 88/100 = Rs. 968.",
+      "eh": "विक्रय मूल्य = 1100 × 88/100 = Rs. 968।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "Regarding Two-Digit Reversal Rule & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
+      "qh": "Two-Digit Reversal Rule और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "oe": [
+        "Trap 1 — Equal CP with +x% and −x% gives 0% (No Profit, No",
+        "Land Equivalent Ratio (LER — Willey, 197 — LER = (Yab/Yaa)",
+        "Two-Digit Reversal Rule — For any 2-digit number ab (= 10a +",
+        "Composites) — LER = (Yab/Yaa)"
+      ],
+      "oh": [
+        "Trap 1 — Equal CP with +x% and −x% gives 0% (No Profit, No",
+        "Land Equivalent Ratio (LER — Willey, 197 — LER = (Yab/Yaa)",
+        "Two-Digit Reversal Rule — For any 2-digit number ab (= 10a +",
+        "Composites) — LER = (Yab/Yaa)"
+      ],
+      "a": 3,
+      "ee": "'Composites)' is mismatched; its actual specification is: Integrate ICAR.",
+      "eh": "'Composites)' गलत सुमेलित है; सही विवरण: Integrate ICAR।",
+      "sec": "Part II · Static GK"
+    },
+    {
+      "qe": "Select the correct option to complete the sentence:\n\"Many certified seed agencies _____ a detailed soil health bulletin in the research council.\"",
+      "qh": "Select the correct option to complete the sentence:\n\"Many certified seed agencies _____ a detailed soil health bulletin in the research council.\"",
+      "oe": [
+        "prepared",
+        "are preparing",
+        "is preparing",
+        "preparing"
+      ],
+      "oh": [
+        "prepared",
+        "are preparing",
+        "is preparing",
+        "preparing"
       ],
       "a": 1,
-      "ee": "(25/100) × 600 = 150 kg.",
-      "eh": "(25/100) × 600 = 150 किग्रा।"
+      "ee": "Plural subject 'Many certified seed agencies' requires plural verb 'are preparing'.",
+      "eh": "Plural subject 'Many certified seed agencies' requires plural verb 'are preparing'.",
+      "sec": "Part II · English"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "In MS Excel, every formula must begin with which symbol?",
-      "qh": "MS Excel में प्रत्येक फॉर्मूला किस चिह्न से शुरू होना चाहिए?",
+      "qe": "In Agriculture & Seed Science, which statement accurately describes 'intent. Remember two absolute structural laws'?",
+      "qh": "Agriculture & Seed Science के संदर्भ में 'intent. Remember two absolute structural laws' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "=",
-        "#",
-        "@",
-        "$"
+        "Puddling destroys soil",
+        "(1) Every pure",
+        "Low Auxin → Shoot formation (Caulogenesis);",
+        "In replacement problems, 'repeated twice more' means"
       ],
       "oh": [
-        "=",
-        "#",
-        "@",
-        "$"
+        "Puddling destroys soil",
+        "(1) Every pure",
+        "Low Auxin → Shoot formation (Caulogenesis);",
+        "In replacement problems, 'repeated twice more' means"
+      ],
+      "a": 1,
+      "ee": "Verified fact: intent. Remember two absolute structural laws — (1) Every pure",
+      "eh": "सत्यापित तथ्य: intent. Remember two absolute structural laws — (1) Every pure",
+      "sec": "Part II · Agri Current Affairs"
+    },
+    {
+      "qe": "A vehicle travels at a uniform speed of 54 km/h for 2 hours. What total distance does it cover?",
+      "qh": "एक वाहन 54 किमी/घंटा की एकसमान गति से 2 घंटे चलता है। वह कुल कितनी दूरी तय करेगा?",
+      "oe": [
+        "108 km",
+        "81 km",
+        "162 km",
+        "133 km"
+      ],
+      "oh": [
+        "108 km",
+        "81 km",
+        "162 km",
+        "133 km"
       ],
       "a": 0,
-      "ee": "All Excel formulas start with the equals sign (=).",
-      "eh": "Excel में सभी फॉर्मूले (=) चिह्न से शुरू होते हैं।"
+      "ee": "Distance = Speed × Time = 54 × 2 = 108 km.",
+      "eh": "दूरी = चाल × समय = 54 × 2 = 108 किमी।",
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "What is the default file extension of modern MS Word documents?",
-      "qh": "आधुनिक MS Word दस्तावेज़ों का डिफ़ॉल्ट फाइल एक्सटेंशन क्या है?",
+      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Biological Yield = 5,000 + 6,000 = 11,000 kg/ha ⇒ HI = (5,000 /\"?",
+      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Biological Yield = 5,000 + 6,000 = 11,000 kg/ha ⇒ HI = (5,000 /\"?",
       "oe": [
-        ".docx",
-        ".xlsx",
-        ".pptx",
-        ".pdf"
+        "Artificial Insemination (AI) Exact Specs",
+        "Laughing Gas = N₂O; Aqua Regia = 3 HCl",
+        "Solution",
+        "ICAR Institutes to Remember"
       ],
       "oh": [
-        ".docx",
-        ".xlsx",
-        ".pptx",
-        ".pdf"
-      ],
-      "a": 0,
-      "ee": ".docx is Word, .xlsx is Excel, and .pptx is PowerPoint.",
-      "eh": "MS Word का डिफ़ॉल्ट एक्सटेंशन .docx है।"
-    },
-    {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 8, 17, 27, 38, 50, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 8, 17, 27, 38, 50, ?",
-      "oe": [
-        "60",
-        "65",
-        "63",
-        "68"
-      ],
-      "oh": [
-        "60",
-        "65",
-        "63",
-        "68"
+        "Artificial Insemination (AI) Exact Specs",
+        "Laughing Gas = N₂O; Aqua Regia = 3 HCl",
+        "Solution",
+        "ICAR Institutes to Remember"
       ],
       "a": 2,
-      "ee": "Consecutive differences increase by +1 each step; adding 13 gives 63.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 50 + 13 = 63।"
+      "ee": "Correct answer: Solution (Biological Yield = 5,000 + 6,000 = 11,000 kg/ha ⇒ HI = (5,000 /).",
+      "eh": "सही उत्तर: Solution (Biological Yield = 5,000 + 6,000 = 11,000 kg/ha ⇒ HI = (5,000 /)।",
+      "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 25% of 1100 kg of certified seed?",
-      "qh": "1100 किग्रा प्रमाणित बीज का 25% कितना होगा?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Forecasting Scales (IMD / NCMRWF) — Short-Range (1–3.\nStatement II: Core Concept — Number must be of form N = LCM(6, 9, 15, 18) ×.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Forecasting Scales (IMD / NCMRWF) — Short-Range (1–3।\nकथन II: Core Concept — Number must be of form N = LCM(6, 9, 15, 18) ×।",
       "oe": [
-        "300 kg",
-        "290 kg",
-        "265 kg",
-        "275 kg"
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
       ],
       "oh": [
-        "300 किग्रा",
-        "290 किग्रा",
-        "265 किग्रा",
-        "275 किग्रा"
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
       ],
       "a": 3,
-      "ee": "(25/100) × 1100 = 275 kg.",
-      "eh": "(25/100) × 1100 = 275 किग्रा।"
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "Which shortcut checks spelling and grammar in MS Word?",
-      "qh": "MS Word में स्पेलिंग और ग्रामर जाँचने की शॉर्टकट कुंजी कौन सी है?",
+      "qe": "Select the related number from the given alternatives: 11 : 126 :: 14 : ?",
+      "qh": "दिए गए विकल्पों में से संबंधित संख्या चुनिए: 11 : 126 :: 14 : ?",
       "oe": [
-        "F5",
-        "F7",
-        "F9",
-        "F11"
+        "201",
+        "199",
+        "203",
+        "196"
       ],
       "oh": [
-        "F5",
-        "F7",
-        "F9",
-        "F11"
+        "201",
+        "199",
+        "203",
+        "196"
+      ],
+      "a": 0,
+      "ee": "Rule is n -> n² + 5: 14² + 5 = 201.",
+      "eh": "नियम n -> n² + 5: 14² + 5 = 201।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "An agricultural sprayer is marked at Rs. 2000 and sold at a discount of 10%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 2000 है और इसे 10% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
+      "oe": [
+        "Rs. 1840",
+        "Rs. 1950",
+        "Rs. 1800",
+        "Rs. 1770"
+      ],
+      "oh": [
+        "Rs. 1840",
+        "Rs. 1950",
+        "Rs. 1800",
+        "Rs. 1770"
+      ],
+      "a": 2,
+      "ee": "SP = MP × (100 − 10)/100 = 2000 × 90/100 = Rs. 1800.",
+      "eh": "विक्रय मूल्य = 2000 × 90/100 = Rs. 1800।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "Regarding Trap 1 & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
+      "qh": "Trap 1 और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "oe": [
+        "Germination — 'Germination' is",
+        "Trap 1 — In Secant-Tangent (PT² = PA × PB), PB is the FULL",
+        "Trap 2 — Always check whether parallel chords are on the SAME",
+        "Core Concept — 'Germination' is"
+      ],
+      "oh": [
+        "Germination — 'Germination' is",
+        "Trap 1 — In Secant-Tangent (PT² = PA × PB), PB is the FULL",
+        "Trap 2 — Always check whether parallel chords are on the SAME",
+        "Core Concept — 'Germination' is"
+      ],
+      "a": 3,
+      "ee": "'Core Concept' is mismatched; its actual specification is: Exterior angle = 180° − 144° = 36° ⇒ n = 360° /.",
+      "eh": "'Core Concept' गलत सुमेलित है; सही विवरण: Exterior angle = 180° − 144° = 36° ⇒ n = 360° /।",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "An agricultural sprayer is marked at Rs. 1200 and sold at a discount of 20%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 1200 है और इसे 20% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
+      "oe": [
+        "Rs. 930",
+        "Rs. 1100",
+        "Rs. 960",
+        "Rs. 1000"
+      ],
+      "oh": [
+        "Rs. 930",
+        "Rs. 1100",
+        "Rs. 960",
+        "Rs. 1000"
+      ],
+      "a": 2,
+      "ee": "SP = MP × (100 − 20)/100 = 1200 × 80/100 = Rs. 960.",
+      "eh": "विक्रय मूल्य = 1200 × 80/100 = Rs. 960।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agri Current Affairs):\nStatement I: − (8 − 3)²] = √(169 − 25) = √144 = 12 cm.  •  Q27 — (A) Let CP = 100 -> MP =.\nStatement II: bisectors; Orthocentre = altitudes.  •  Q18 — (B) Amount = (75° / 360°) × 72,000 =.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Current Affairs):\nकथन I: − (8 − 3)²] = √(169 − 25) = √144 = 12 cm.  •  Q27 — (A) Let CP = 100 -> MP =।\nकथन II: bisectors; Orthocentre = altitudes.  •  Q18 — (B) Amount = (75° / 360°) × 72,000 =।",
+      "oe": [
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "oh": [
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
       ],
       "a": 1,
-      "ee": "F7 launches the Spelling & Grammar check tool.",
-      "eh": "F7 स्पेलिंग और ग्रामर चेक खोलती है।"
+      "ee": "Both statements are verified from Agri Current Affairs curriculum.",
+      "eh": "दोनों कथन Agri Current Affairs पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "A can harvest a plot in 12 days and B in 6 days. Together they will finish it in:",
-      "qh": "A एक खेत की कटाई 12 दिन में और B 6 दिन में करता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "qe": "Fill in the blank with the grammatically correct verb form:\n\"The horticulture specialist _____ the annual procurement schedule during the field trial.\"",
+      "qh": "Fill in the blank with the grammatically correct verb form:\n\"The horticulture specialist _____ the annual procurement schedule during the field trial.\"",
       "oe": [
-        "4 days",
-        "5 days",
-        "3 days",
-        "6 days"
+        "approve",
+        "has approved",
+        "have approved",
+        "approving"
       ],
       "oh": [
-        "4 दिन",
-        "5 दिन",
-        "3 दिन",
-        "6 दिन"
+        "approve",
+        "has approved",
+        "have approved",
+        "approving"
       ],
-      "a": 0,
-      "ee": "Combined rate = 1/12 + 1/6 = 3/12 = 1/4 per day → 4 days.",
-      "eh": "संयुक्त कार्य = 1/12 + 1/6 = 1/4 → 4 दिन।"
+      "a": 1,
+      "ee": "Singular subject 'The horticulture specialist' takes singular verb 'has approved'.",
+      "eh": "Singular subject 'The horticulture specialist' takes singular verb 'has approved'.",
+      "sec": "Part II · English"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "PM-KUSUM scheme focuses primarily on promoting which technology in agriculture?",
-      "qh": "पीएम-कुसुम योजना कृषि में मुख्यतः किस तकनीक को बढ़ावा देती है?",
+      "qe": "An agricultural sprayer is marked at Rs. 1300 and sold at a discount of 15%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 1300 है और इसे 15% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "Solar irrigation pumps",
-        "Drone spraying",
-        "Cold chain warehouses",
-        "Organic certification"
+        "Rs. 1075",
+        "Rs. 1105",
+        "Rs. 1145",
+        "Rs. 1225"
       ],
       "oh": [
-        "सौर सिंचाई पंप",
-        "ड्रोन छिड़काव",
-        "कोल्ड स्टोरेज",
-        "जैविक प्रमाणीकरण"
+        "Rs. 1075",
+        "Rs. 1105",
+        "Rs. 1145",
+        "Rs. 1225"
       ],
-      "a": 0,
-      "ee": "PM-KUSUM promotes standalone solar pumps and solarization of grid-connected agriculture feeders.",
-      "eh": "पीएम-कुसुम किसानों को सौर ऊर्जा सिंचाई पंप उपलब्ध कराने की योजना है।"
-    },
-    {
-      "sec": "Part II · English",
-      "qe": "Select the synonym of 'DORMANT':",
-      "qh": "'DORMANT' का पर्यायवाची शब्द चुनें:",
-      "oe": [
-        "Inactive",
-        "Vigorous",
-        "Rapid",
-        "Fertile"
-      ],
-      "oh": [
-        "Inactive (निष्क्रिय)",
-        "Vigorous",
-        "Rapid",
-        "Fertile"
-      ],
-      "a": 0,
-      "ee": "Dormant means temporarily inactive or resting.",
-      "eh": "Dormant का अर्थ निष्क्रिय या सुषुप्त होता है।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 10% of 700 kg of certified seed?",
-      "qh": "700 किग्रा प्रमाणित बीज का 10% कितना होगा?",
-      "oe": [
-        "95 kg",
-        "85 kg",
-        "60 kg",
-        "70 kg"
-      ],
-      "oh": [
-        "95 किग्रा",
-        "85 किग्रा",
-        "60 किग्रा",
-        "70 किग्रा"
-      ],
-      "a": 3,
-      "ee": "(10/100) × 700 = 70 kg.",
-      "eh": "(10/100) × 700 = 70 किग्रा।"
+      "a": 1,
+      "ee": "SP = MP × (100 − 15)/100 = 1300 × 85/100 = Rs. 1105.",
+      "eh": "विक्रय मूल्य = 1300 × 85/100 = Rs. 1105।",
+      "sec": "Part II · Quantitative Aptitude"
     }
   ]
 }

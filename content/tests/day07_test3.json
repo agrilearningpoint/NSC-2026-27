@@ -10,64 +10,64 @@
   "duration_seconds": 1620,
   "questions": [
     {
-      "sec": "Part I · Agri Econ / Ext / Engg",
-      "qe": "Which instrument is used to measure the draft (pulling force) of tillage implements?",
-      "qh": "जुताई यंत्रों का खिंचाव बल (Draft) मापने के लिए किस उपकरण का उपयोग होता है?",
+      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"</b> Added Part IX-A & <b>12th\"?",
+      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"</b> Added Part IX-A & <b>12th\"?",
       "oe": [
-        "Dynamometer",
-        "Tensiometer",
-        "Anemometer",
-        "Hygrometer"
+        "(e.g., Wheat ideotype",
+        "<b>74th Amendment (1992)",
+        "Indian Governor",
+        "Isodrosotherm"
       ],
       "oh": [
-        "डायनेमोमीटर",
-        "टेंसियोमीटर",
-        "एनीमोमीटर",
-        "हाइग्रोमीटर"
-      ],
-      "a": 0,
-      "ee": "Hydraulic or spring dynamometer measures horizontal draft force of farm implements.",
-      "eh": "डायनेमोमीटर कृषि यंत्रों के खिंचाव बल (Draft) को मापता है।"
-    },
-    {
-      "sec": "Part I · Agronomy",
-      "qe": "Which herbicide is specifically recommended to control Phalaris minor in wheat?",
-      "qh": "गेहूँ में गेहूँसा (Phalaris minor) के नियंत्रण हेतु कौन सा शाकनाशी अनुशंसित है?",
-      "oe": [
-        "Atrazine",
-        "Sulfosulfuron",
-        "Pendimethalin",
-        "Butachlor"
-      ],
-      "oh": [
-        "एट्राजीन",
-        "सल्फोसल्फ्यूरॉन",
-        "पेंडीमेथालिन",
-        "ब्यूटाक्लोर"
+        "(e.g., Wheat ideotype",
+        "<b>74th Amendment (1992)",
+        "Indian Governor",
+        "Isodrosotherm"
       ],
       "a": 1,
-      "ee": "Sulfosulfuron (25 g a.i./ha) or Clodinafop controls isoproturon-resistant Phalaris minor.",
-      "eh": "सल्फोसल्फ्यूरॉन या क्लोडिनाफॉप गेहूँ में फेलैरिस माइनर के प्रभावी नियंत्रण हेतु उपयोगी है।"
+      "ee": "Correct answer: <b>74th Amendment (1992) (</b> Added Part IX-A & <b>12th).",
+      "eh": "सही उत्तर: <b>74th Amendment (1992) (</b> Added Part IX-A & <b>12th)।",
+      "sec": "Part I · Agri Econ / Ext / Engg"
     },
     {
-      "sec": "Part I · Horticulture",
-      "qe": "Which fruit is the richest natural source of Vitamin C (ascorbic acid) after Barbados cherry?",
-      "qh": "बारबाडोस चेरी के बाद कौन सा फल विटामिन C का सर्वाधिक समृद्ध प्राकृतिक स्रोत है?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Physiology) — Integrate ICAR.\nStatement II: Core Concept — CP of 800 g = ₹800; SP charged = 110% of ₹1000 =.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Physiology) — Integrate ICAR।\nकथन II: Core Concept — CP of 800 g = ₹800; SP charged = 110% of ₹1000 =।",
       "oe": [
-        "Aonla (Indian gooseberry)",
-        "Mango",
-        "Banana",
-        "Papaya"
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct"
       ],
       "oh": [
-        "आँवला",
-        "आम",
-        "केला",
-        "पपीता"
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct"
+      ],
+      "a": 3,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Agronomy"
+    },
+    {
+      "qe": "Regarding Zinc (Zn) & related Horticulture standards, identify the INCORRECTly matched pair:",
+      "qh": "Zinc (Zn) और संबंधित Horticulture मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "oe": [
+        "Recessive epistasis — 5-Bromouracil (5-BU, thymine analogue) and 2-Aminopurine (adenine analogue) are ",
+        "Zinc (Zn) — Discovered by Y.L.",
+        "Kusum; Aghani & Jethwi — Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superi",
+        "5-Bromouracil — 5-Bromouracil (5-BU, thymine analogue) and 2-Aminopurine (adenine analogue) are "
+      ],
+      "oh": [
+        "Recessive epistasis — 5-Bromouracil (5-BU, thymine analogue) and 2-Aminopurine (adenine analogue) are ",
+        "Zinc (Zn) — Discovered by Y.L.",
+        "Kusum; Aghani & Jethwi — Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superi",
+        "5-Bromouracil — 5-Bromouracil (5-BU, thymine analogue) and 2-Aminopurine (adenine analogue) are "
       ],
       "a": 0,
-      "ee": "Aonla contains ~600 mg Vitamin C per 100 g edible pulp.",
-      "eh": "आँवले के 100 ग्राम गूदे में लगभग 600 मिग्रा विटामिन C पाया जाता है।"
+      "ee": "'Recessive epistasis' is mismatched; its actual specification is: Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa).",
+      "eh": "'Recessive epistasis' गलत सुमेलित है; सही विवरण: Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa)।",
+      "sec": "Part I · Horticulture"
     },
     {
       "sec": "Part I · Seed Science",
@@ -90,24 +90,24 @@
       "eh": "संकर मक्का में आधार बीज के लिए 400 m और प्रमाणित बीज के लिए 200 m पृथक्करण दूरी निर्धारित है।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Soybean?",
-      "qh": "सोयाबीन के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "qe": "In Seed Science, which statement accurately describes 'Clipping seedling leaf tips'?",
+      "qh": "Seed Science के संदर्भ में 'Clipping seedling leaf tips' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "70%",
-        "60%",
-        "65%",
-        "75%"
+        "Kosi river frequently",
+        "Seed Control Order",
+        "Yellow stem borer females lay buff-colored hair-covered egg masses near leaf tips; clipping 2–3 cm of nursery seedling tips before tran",
+        "Higher valence and smaller hydrated radius increase adsorption strength: Al3+ > H+ > Ca2+ > Mg2+ > K+ ≈ NH4+ > Na+."
       ],
       "oh": [
-        "70%",
-        "60%",
-        "65%",
-        "75%"
+        "Kosi river frequently",
+        "Seed Control Order",
+        "Yellow stem borer females lay buff-colored hair-covered egg masses near leaf tips; clipping 2–3 cm of nursery seedling tips before tran",
+        "Higher valence and smaller hydrated radius increase adsorption strength: Al3+ > H+ > Ca2+ > Mg2+ > K+ ≈ NH4+ > Na+."
       ],
-      "a": 0,
-      "ee": "Under IMSCS, certified Soybean seed requires at least 70% germination and 98% physical purity.",
-      "eh": "IMSCS के अनुसार प्रमाणित सोयाबीन बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+      "a": 2,
+      "ee": "Verified fact: Clipping seedling leaf tips — Yellow stem borer females lay buff-colored hair-covered egg masses near leaf tips; clipping 2–3 cm of nursery seedling tips before transplanting removes them.",
+      "eh": "सत्यापित तथ्य: Clipping seedling leaf tips — Yellow stem borer females lay buff-colored hair-covered egg masses near leaf tips; clipping 2–3 cm of nursery seedling tips before transplanting removes them.",
+      "sec": "Part I · Seed Science"
     },
     {
       "sec": "Part I · Horticulture",
@@ -150,464 +150,464 @@
       "eh": "चावल घुन (सिटोफिलस ओराइजी) प्रमुख आंतरिक भंडारण कीट है।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "Black layer formation at the kernel base is the field indicator of physiological maturity in:",
-      "qh": "दाने के आधार पर काली परत (Black layer) बनना किस फसल में कायिक परिपक्वता का सूचक है?",
+      "qe": "Which Seed Science concept or standard is correctly defined as: \"Higher CEC and clay content confer greater reserve acidity and buffering capacity, so clay loam requires substantially more lime than sandy loam \"?",
+      "qh": "Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Higher CEC and clay content confer greater reserve acidity and buffering capacity, so clay loam requires substantially more lime than sandy loam \"?",
       "oe": [
-        "Wheat and barley",
-        "Maize and sorghum",
-        "Chickpea and lentil",
-        "Mustard and sesame"
+        "Al3+ > Ca2+ > Mg2+ > K+ > Na+",
+        "Recessive epistasis",
+        "56.25 percent",
+        "Clay loam needs higher lime dose"
       ],
       "oh": [
-        "गेहूँ और जौ",
-        "मक्का और ज्वार",
-        "चना और मसूर",
-        "सरसों और तिल"
+        "Al3+ > Ca2+ > Mg2+ > K+ > Na+",
+        "Recessive epistasis",
+        "56.25 percent",
+        "Clay loam needs higher lime dose"
       ],
-      "a": 1,
-      "ee": "Placental black layer formation marks maximum dry weight (PM) in maize and sorghum.",
-      "eh": "मक्का और ज्वार में काली परत बनना अधिकतम शुष्क भार (कायिक परिपक्वता) का स्पष्ट संकेत है।"
+      "a": 3,
+      "ee": "Correct answer: Clay loam needs higher lime dose (Higher CEC and clay content confer greater reserve acidity and buffering capacity, so clay loam requires substantially more lime than sandy loam at the same pH.).",
+      "eh": "सही उत्तर: Clay loam needs higher lime dose (Higher CEC and clay content confer greater reserve acidity and buffering capacity, so clay loam requires substantially more lime than sandy loam at the same pH.)।",
+      "sec": "Part I · Seed Science"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Onion?",
-      "qh": "प्याज के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "qe": "Regarding capital is Thimphu and currency is  & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
+      "qh": "capital is Thimphu and currency is  और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "oe": [
+        "Ploidy — NSC head office is at Beej",
+        "capital is Thimphu and currency is Ngult — 1 to Indian Rupee).",
+        "ripening enzymes inside the pulp. Remedy — Sod culture / mulching",
+        "Bhavan) — NSC head office is at Beej"
+      ],
+      "oh": [
+        "Ploidy — NSC head office is at Beej",
+        "capital is Thimphu and currency is Ngult — 1 to Indian Rupee).",
+        "ripening enzymes inside the pulp. Remedy — Sod culture / mulching",
+        "Bhavan) — NSC head office is at Beej"
+      ],
+      "a": 0,
+      "ee": "'Ploidy' is mismatched; its actual specification is: Embryo 2n | Endosperm 3n |.",
+      "eh": "'Ploidy' गलत सुमेलित है; सही विवरण: Embryo 2n | Endosperm 3n |।",
+      "sec": "Part I · Seed Science"
+    },
+    {
+      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Seed Technology'?",
+      "qh": "Agriculture & Seed Science के संदर्भ में 'Seed Technology' के लिए कौन-सा कथन सही है?",
+      "oe": [
+        "4 Seed Classes,",
+        "2, 3, 5 ⇒ 3). Total prime factors (with",
+        "A = 40×4 + 30×8 =",
+        "NSC head office is at Beej"
+      ],
+      "oh": [
+        "4 Seed Classes,",
+        "2, 3, 5 ⇒ 3). Total prime factors (with",
+        "A = 40×4 + 30×8 =",
+        "NSC head office is at Beej"
+      ],
+      "a": 0,
+      "ee": "Verified fact: Seed Technology — 4 Seed Classes,",
+      "eh": "सत्यापित तथ्य: Seed Technology — 4 Seed Classes,",
+      "sec": "Part I · Seed Science"
+    },
+    {
+      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"FIR Sequence (Mandatory Order):\"?",
+      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"FIR Sequence (Mandatory Order):\"?",
+      "oe": [
+        "Bhavan)",
+        "Optimal Pond Water Quality",
+        "Induced Breeding (Hypophysation)",
+        "SEED TREATMENT & PACKAGING"
+      ],
+      "oh": [
+        "Bhavan)",
+        "Optimal Pond Water Quality",
+        "Induced Breeding (Hypophysation)",
+        "SEED TREATMENT & PACKAGING"
+      ],
+      "a": 3,
+      "ee": "Correct answer: SEED TREATMENT & PACKAGING (FIR Sequence (Mandatory Order):).",
+      "eh": "सही उत्तर: SEED TREATMENT & PACKAGING (FIR Sequence (Mandatory Order):)।",
+      "sec": "Part I · Soil Science"
+    },
+    {
+      "qe": "Which Seed Science concept or standard is correctly defined as: \"The District Level Technical Committee (DLTC)—chaired by the District Collector/DCCB with agriculture experts and bankers—fixes crop-wise Scale o\"?",
+      "qh": "Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"The District Level Technical Committee (DLTC)—chaired by the District Collector/DCCB with agriculture experts and bankers—fixes crop-wise Scale o\"?",
+      "oe": [
+        "Directly toward the sun",
+        "District Level Technical Committee",
+        "Nematospora gossypii",
+        "Hemelytra with scutellum"
+      ],
+      "oh": [
+        "Directly toward the sun",
+        "District Level Technical Committee",
+        "Nematospora gossypii",
+        "Hemelytra with scutellum"
+      ],
+      "a": 1,
+      "ee": "Correct answer: District Level Technical Committee (The District Level Technical Committee (DLTC)—chaired by the District Collector/DCCB with agriculture experts and bankers—fixes crop-wise Scale of Finance annually.).",
+      "eh": "सही उत्तर: District Level Technical Committee (The District Level Technical Committee (DLTC)—chaired by the District Collector/DCCB with agriculture experts and bankers—fixes crop-wise Scale of Finance annually.)।",
+      "sec": "Part I · Seed Science"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: <b>Vitamins (Water vs Fat Soluble) — </b> Fat-soluble = <b>A, D,.\nStatement II: ✗ Incorrect / Trap — Distribute the seeds between all five farmers..",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: <b>Vitamins (Water vs Fat Soluble) — </b> Fat-soluble = <b>A, D,।\nकथन II: ✗ Incorrect / Trap — Distribute the seeds between all five farmers.।",
+      "oe": [
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct"
+      ],
+      "oh": [
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct"
+      ],
+      "a": 3,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Seed Science"
+    },
+    {
+      "qe": "Regarding Substrates & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
+      "qh": "Substrates और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "oe": [
+        "Divisible by 12 — pull out 12 = 2²×3¹ ⇒ 720 = 12 × (2²×3¹×5¹) ⇒",
+        "Substrates — TP (small), BP /",
+        "✗ Incorrect / Trap — ∠BOC = 2(64°) = 128°;",
+        "Exam-Hall Smart Method (15–20 Sec) — ∠BOC = 2(64°) = 128°;"
+      ],
+      "oh": [
+        "Divisible by 12 — pull out 12 = 2²×3¹ ⇒ 720 = 12 × (2²×3¹×5¹) ⇒",
+        "Substrates — TP (small), BP /",
+        "✗ Incorrect / Trap — ∠BOC = 2(64°) = 128°;",
+        "Exam-Hall Smart Method (15–20 Sec) — ∠BOC = 2(64°) = 128°;"
+      ],
+      "a": 2,
+      "ee": "'✗ Incorrect / Trap' is mismatched; its actual specification is: Distribute the seeds between all five farmers..",
+      "eh": "'✗ Incorrect / Trap' गलत सुमेलित है; सही विवरण: Distribute the seeds between all five farmers.।",
+      "sec": "Part I · Seed Science"
+    },
+    {
+      "qe": "In Agronomy, which statement accurately describes 'Clubbed antennae and diurnal habit'?",
+      "qh": "Agronomy के संदर्भ में 'Clubbed antennae and diurnal habit' के लिए कौन-सा कथन सही है?",
+      "oe": [
+        "TP (small), BP /",
+        "Seed Control Order",
+        "Butterflies are mostly diurnal with slender bodies, clubbed (clavate) antennae, and wings held vertically at rest; moths are mostly noc",
+        "Higher valence and smaller hydrated radius increase adsorption strength: Al3+ > H+ > Ca2+ > Mg2+ > K+ ≈ NH4+ > Na+."
+      ],
+      "oh": [
+        "TP (small), BP /",
+        "Seed Control Order",
+        "Butterflies are mostly diurnal with slender bodies, clubbed (clavate) antennae, and wings held vertically at rest; moths are mostly noc",
+        "Higher valence and smaller hydrated radius increase adsorption strength: Al3+ > H+ > Ca2+ > Mg2+ > K+ ≈ NH4+ > Na+."
+      ],
+      "a": 2,
+      "ee": "Verified fact: Clubbed antennae and diurnal habit — Butterflies are mostly diurnal with slender bodies, clubbed (clavate) antennae, and wings held vertically at rest; moths are mostly nocturnal with pectinate/filiform antennae and frenulum.",
+      "eh": "सत्यापित तथ्य: Clubbed antennae and diurnal habit — Butterflies are mostly diurnal with slender bodies, clubbed (clavate) antennae, and wings held vertically at rest; moths are mostly nocturnal with pectinate/filiform antennae and frenulum.",
+      "sec": "Part I · Agronomy"
+    },
+    {
+      "qe": "In Agriculture & Seed Science, which statement accurately describes '= 8. Positive pairs summing to 8'?",
+      "qh": "Agriculture & Seed Science के संदर्भ में '= 8. Positive pairs summing to 8' के लिए कौन-सा कथन सही है?",
+      "oe": [
+        "(1, 7), (2, 6), (3, 5), (4, 4). Reject",
+        "Step 1 (DAP for 60 kg P₂O₅) = (60 × 100) / 46 = 130.4 kg DAP/",
+        "If unit digit subtraction gives a",
+        "V × (9/10) × (9/10) ×"
+      ],
+      "oh": [
+        "(1, 7), (2, 6), (3, 5), (4, 4). Reject",
+        "Step 1 (DAP for 60 kg P₂O₅) = (60 × 100) / 46 = 130.4 kg DAP/",
+        "If unit digit subtraction gives a",
+        "V × (9/10) × (9/10) ×"
+      ],
+      "a": 0,
+      "ee": "Verified fact: = 8. Positive pairs summing to 8 — (1, 7), (2, 6), (3, 5), (4, 4). Reject",
+      "eh": "सत्यापित तथ्य: = 8. Positive pairs summing to 8 — (1, 7), (2, 6), (3, 5), (4, 4). Reject",
+      "sec": "Part I · Seed Science"
+    },
+    {
+      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"The soil is being tested by the lab.\"?",
+      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"The soil is being tested by the lab.\"?",
+      "oe": [
+        "bases (for 360",
+        "Core Principle",
+        "✓ Exam-Correct Usage",
+        "Parallel Cropping"
+      ],
+      "oh": [
+        "bases (for 360",
+        "Core Principle",
+        "✓ Exam-Correct Usage",
+        "Parallel Cropping"
+      ],
+      "a": 2,
+      "ee": "Correct answer: ✓ Exam-Correct Usage (The soil is being tested by the lab.).",
+      "eh": "सही उत्तर: ✓ Exam-Correct Usage (The soil is being tested by the lab.)।",
+      "sec": "Part I · Agronomy"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Herbicide Application Timing — PPI (Pre-Plant Incorporation).\nStatement II: Solution — Step 1 (DAP for 60 kg P₂O₅) = (60 × 100) / 46 = 130.4 kg DAP/.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Herbicide Application Timing — PPI (Pre-Plant Incorporation)।\nकथन II: Solution — Step 1 (DAP for 60 kg P₂O₅) = (60 × 100) / 46 = 130.4 kg DAP/।",
+      "oe": [
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "oh": [
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "a": 3,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Agronomy"
+    },
+    {
+      "qe": "In Soil Science, which statement accurately describes 'Recessive epistasis'?",
+      "qh": "Soil Science के संदर्भ में 'Recessive epistasis' के लिए कौन-सा कथन सही है?",
+      "oe": [
+        "Zea mays indurata (Flint corn) dominates India; indentata is Dent corn (USA); everta is Popcorn; saccharata is Sweet corn.",
+        "Particle density",
+        "Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of allel",
+        "IMSCS prescribes"
+      ],
+      "oh": [
+        "Zea mays indurata (Flint corn) dominates India; indentata is Dent corn (USA); everta is Popcorn; saccharata is Sweet corn.",
+        "Particle density",
+        "Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of allel",
+        "IMSCS prescribes"
+      ],
+      "a": 2,
+      "ee": "Verified fact: Recessive epistasis — Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of alleles at the second locus.",
+      "eh": "सत्यापित तथ्य: Recessive epistasis — Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of alleles at the second locus.",
+      "sec": "Part I · Soil Science"
+    },
+    {
+      "qe": "Regarding Master Soil Horizons & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
+      "qh": "Master Soil Horizons और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "oe": [
+        "Trap 1 — Zeros = ⌊n/5⌋ + ⌊n/25⌋ + ⌊n/125⌋ + ... (e.g., in",
+        "<b>Location & Extent — </b> 8°4'N to 37°6'N latitude; 68°7'E to",
+        "power of 5 — Zeros = ⌊n/5⌋ + ⌊n/25⌋ + ⌊n/125⌋ + ... (e.g., in",
+        "Master Soil Horizons — O Horizon (organic litter/humus,"
+      ],
+      "oh": [
+        "Trap 1 — Zeros = ⌊n/5⌋ + ⌊n/25⌋ + ⌊n/125⌋ + ... (e.g., in",
+        "<b>Location & Extent — </b> 8°4'N to 37°6'N latitude; 68°7'E to",
+        "power of 5 — Zeros = ⌊n/5⌋ + ⌊n/25⌋ + ⌊n/125⌋ + ... (e.g., in",
+        "Master Soil Horizons — O Horizon (organic litter/humus,"
+      ],
+      "a": 0,
+      "ee": "'Trap 1' is mismatched; its actual specification is: In Alternate-Day pipe problems (fill + empty), NEVER.",
+      "eh": "'Trap 1' गलत सुमेलित है; सही विवरण: In Alternate-Day pipe problems (fill + empty), NEVER।",
+      "sec": "Part I · Seed Science"
+    },
+    {
+      "qe": "In Agriculture & Seed Science, which statement accurately describes '(e.g., Wheat ideotype'?",
+      "qh": "Agriculture & Seed Science के संदर्भ में '(e.g., Wheat ideotype' के लिए कौन-सा कथन सही है?",
+      "oe": [
+        "Only the helping verb + V3 changes; Present stays",
+        "short strong stem, erect leaves, single large",
+        "A pyramidal multi-row shelterbelt has a central tall tree height",
+        "Equal dew point temperature."
+      ],
+      "oh": [
+        "Only the helping verb + V3 changes; Present stays",
+        "short strong stem, erect leaves, single large",
+        "A pyramidal multi-row shelterbelt has a central tall tree height",
+        "Equal dew point temperature."
+      ],
+      "a": 1,
+      "ee": "Verified fact: (e.g., Wheat ideotype — short strong stem, erect leaves, single large",
+      "eh": "सत्यापित तथ्य: (e.g., Wheat ideotype — short strong stem, erect leaves, single large",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "Complete the number series: 2, 5, 11, 23, 47, ?",
+      "qh": "संख्या श्रृंखला पूर्ण कीजिए: 2, 5, 11, 23, 47, ?",
+      "oe": [
+        "97",
+        "96",
+        "94",
+        "95"
+      ],
+      "oh": [
+        "97",
+        "96",
+        "94",
+        "95"
+      ],
+      "a": 3,
+      "ee": "Pattern is (×2 + 1): 47 × 2 + 1 = 95.",
+      "eh": "नियम (×2 + 1): 47 × 2 + 1 = 95।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "Find the next number in the series: 21, 25, 33, 45, 61, ?",
+      "qh": "दी गई श्रृंखला में अगली संख्या ज्ञात कीजिए: 21, 25, 33, 45, 61, ?",
+      "oe": [
+        "85",
+        "81",
+        "83",
+        "77"
+      ],
+      "oh": [
+        "85",
+        "81",
+        "83",
+        "77"
+      ],
+      "a": 1,
+      "ee": "Differences increase by +4 each step (+4, +8, +12, +16, +20) -> 61 + 20 = 81.",
+      "eh": "अंतर क्रमशः +4, +8, +12, +16, +20 बढ़ रहा है -> 81।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"+100% every 5 yrs); in CI, it quadruples in 10 years\"?",
+      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"+100% every 5 yrs); in CI, it quadruples in 10 years\"?",
+      "oe": [
+        "Core Principle",
+        "(linear",
+        "Isodrosotherm",
+        "<b>Location & Extent"
+      ],
+      "oh": [
+        "Core Principle",
+        "(linear",
+        "Isodrosotherm",
+        "<b>Location & Extent"
+      ],
+      "a": 1,
+      "ee": "Correct answer: (linear (+100% every 5 yrs); in CI, it quadruples in 10 years).",
+      "eh": "सही उत्तर: (linear (+100% every 5 yrs); in CI, it quadruples in 10 years)।",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: time). Notice — Present Perfect Continuous (has/have been +.\nStatement II: Premier ICAR Fisheries Institutes — ICAR–CIFA (Freshwater.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: time). Notice — Present Perfect Continuous (has/have been +।\nकथन II: Premier ICAR Fisheries Institutes — ICAR–CIFA (Freshwater।",
+      "oe": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "oh": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "a": 0,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "A farmer walks 10 m towards West, then turns and walks 24 m towards South. What is the shortest distance from the starting point?",
+      "qh": "एक किसान West दिशा में 10 मीटर चलता है, फिर South दिशा में 24 मीटर चलता है। प्रारंभिक बिंदु से न्यूनतम दूरी क्या है?",
+      "oe": [
+        "24 m",
+        "28 m",
+        "34 m",
+        "26 m"
+      ],
+      "oh": [
+        "24 m",
+        "28 m",
+        "34 m",
+        "26 m"
+      ],
+      "a": 3,
+      "ee": "Shortest distance = √(10² + 24²) = √676 = 26 m.",
+      "eh": "न्यूनतम दूरी = √(10² + 24²) = 26 मीटर।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Embryo 2n | Endosperm 3n |\"?",
+      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Embryo 2n | Endosperm 3n |\"?",
+      "oe": [
+        "Ploidy",
+        "Three Subspecies of Rice",
+        "Induced Breeding (Hypophysation)",
+        "Premier ICAR Fisheries Institutes"
+      ],
+      "oh": [
+        "Ploidy",
+        "Three Subspecies of Rice",
+        "Induced Breeding (Hypophysation)",
+        "Premier ICAR Fisheries Institutes"
+      ],
+      "a": 0,
+      "ee": "Correct answer: Ploidy (Embryo 2n | Endosperm 3n |).",
+      "eh": "सही उत्तर: Ploidy (Embryo 2n | Endosperm 3n |)।",
+      "sec": "Part II · Agri Current Affairs"
+    },
+    {
+      "qe": "The price of a commodity increases successively by 40% and then by 25%. What is the net percentage increase?",
+      "qh": "किसी वस्तु की कीमत में लगातार पहले 40% और फिर 25% की वृद्धि होती है। कुल प्रतिशत वृद्धि क्या है?",
       "oe": [
         "75%",
-        "60%",
-        "65%",
-        "70%"
+        "25%",
+        "70%",
+        "65%"
       ],
       "oh": [
         "75%",
-        "60%",
-        "65%",
-        "70%"
-      ],
-      "a": 3,
-      "ee": "Under IMSCS, certified Onion seed requires at least 70% germination and 98% physical purity.",
-      "eh": "IMSCS के अनुसार प्रमाणित प्याज बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
-    },
-    {
-      "sec": "Part I · Seed Science",
-      "qe": "What is the minimum isolation distance for Foundation Seed production of Chickpea (Gram)?",
-      "qh": "चना के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
-      "oe": [
-        "100 m",
-        "3 m",
-        "50 m",
-        "10 m"
-      ],
-      "oh": [
-        "100 m",
-        "3 m",
-        "50 m",
-        "10 m"
-      ],
-      "a": 3,
-      "ee": "IMSCS prescribes 10 m isolation for Foundation seed and 5 m for Certified seed of Chickpea (Gram).",
-      "eh": "चना में आधार बीज के लिए 10 m और प्रमाणित बीज के लिए 5 m पृथक्करण दूरी निर्धारित है।"
-    },
-    {
-      "sec": "Part I · Soil Science",
-      "qe": "Black cotton soils (Vertisols) swell when wet and crack deeply when dry due to:",
-      "qh": "काली कपास मिट्टी (वर्टिसोल) गीली होने पर फूलती है और सूखने पर दरारें पड़ती हैं, जिसका कारण है:",
-      "oe": [
-        "Kaolinite clay",
-        "Montmorillonite clay",
-        "Illite clay",
-        "Chlorite clay"
-      ],
-      "oh": [
-        "काओलिनाइट क्ले",
-        "मॉन्टमोरिलोनाइट क्ले",
-        "इलाइट क्ले",
-        "क्लोराइट क्ले"
-      ],
-      "a": 1,
-      "ee": "2:1 expanding-type Montmorillonite clay gives Vertisols high CEC and self-mulching cracks.",
-      "eh": "2:1 विस्तारशील मॉन्टमोरिलोनाइट क्ले के कारण काली मिट्टी में गहरी दरारें पड़ती हैं।"
-    },
-    {
-      "sec": "Part I · Seed Science",
-      "qe": "What is the official tag color prescribed under Indian Seed Certification for Certified Seed?",
-      "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत प्रमाणित बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?",
-      "oe": [
-        "Opal Green",
-        "Golden Yellow",
-        "White",
-        "Azure Blue"
-      ],
-      "oh": [
-        "ओपल हरा",
-        "सुनहरा पीला",
-        "सफेद",
-        "आसमानी नीला"
-      ],
-      "a": 3,
-      "ee": "Commercial seed distributed to farmers; progeny of Foundation seed.",
-      "eh": "प्रमाणित बीज का आधिकारिक टैग रंग आसमानी नीला होता है।"
-    },
-    {
-      "sec": "Part I · Seed Science",
-      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Groundnut?",
-      "qh": "मूँगफली के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
-      "oe": [
-        "60%",
+        "25%",
         "70%",
-        "65%",
-        "75%"
+        "65%"
       ],
-      "oh": [
-        "60%",
-        "70%",
-        "65%",
-        "75%"
-      ],
-      "a": 1,
-      "ee": "Under IMSCS, certified Groundnut seed requires at least 70% germination and 96% physical purity.",
-      "eh": "IMSCS के अनुसार प्रमाणित मूँगफली बीज के लिए न्यूनतम 70% अंकुरण और 96% भौतिक शुद्धता आवश्यक है।"
+      "a": 0,
+      "ee": "Net % = 40 + 25 + (40×25)/100 = 75%.",
+      "eh": "कुल वृद्धि = 40 + 25 + (40×25)/100 = 75%।",
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "What is the official tag color prescribed under Indian Seed Certification for Nucleus Seed?",
-      "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत केंद्रक बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?",
+      "qe": "What is 25% of 1400?",
+      "qh": "1400 का 25% कितना होगा?",
       "oe": [
-        "Golden Yellow",
-        "No Official Tag",
-        "White",
-        "Azure Blue"
+        "385",
+        "365",
+        "350",
+        "330"
       ],
       "oh": [
-        "सुनहरा पीला",
-        "कोई आधिकारिक टैग नहीं",
-        "सफेद",
-        "आसमानी नीला"
-      ],
-      "a": 1,
-      "ee": "Initial genetically 100% pure seed maintained directly by the originating breeder.",
-      "eh": "केंद्रक बीज का आधिकारिक टैग रंग कोई आधिकारिक टैग नहीं होता है।"
-    },
-    {
-      "sec": "Part I · Agronomy",
-      "qe": "Which oilseed crop is known as the 'Queen of Oilseeds' due to high oil stability?",
-      "qh": "उच्च तेल स्थिरता के कारण किस तिलहनी फसल को 'तिलहनों की रानी' कहा जाता है?",
-      "oe": [
-        "Groundnut",
-        "Sesame",
-        "Mustard",
-        "Sunflower"
-      ],
-      "oh": [
-        "मूँगफली",
-        "तिल",
-        "सरसों",
-        "सूरजमुखी"
-      ],
-      "a": 1,
-      "ee": "Sesame (Sesamum indicum) contains sesamol antioxidant giving exceptional shelf stability.",
-      "eh": "तिल में सेसामॉल एंटीऑक्सीडेंट होता है जिससे इसके तेल की गुणवत्ता लंबे समय तक बनी रहती है।"
-    },
-    {
-      "sec": "Part I · Seed Science",
-      "qe": "What is the minimum isolation distance for Foundation Seed production of Groundnut?",
-      "qh": "मूँगफली के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
-      "oe": [
-        "50 m",
-        "10 m",
-        "3 m",
-        "100 m"
-      ],
-      "oh": [
-        "50 m",
-        "10 m",
-        "3 m",
-        "100 m"
+        "385",
+        "365",
+        "350",
+        "330"
       ],
       "a": 2,
-      "ee": "IMSCS prescribes 3 m isolation for Foundation seed and 3 m for Certified seed of Groundnut.",
-      "eh": "मूँगफली में आधार बीज के लिए 3 m और प्रमाणित बीज के लिए 3 m पृथक्करण दूरी निर्धारित है।"
+      "ee": "25% of 1400 = (25/100) × 1400 = 350.",
+      "eh": "1400 × 25/100 = 350।",
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part I · Agronomy",
-      "qe": "Zero tillage in India was popularized primarily in which cropping system?",
-      "qh": "भारत में शून्य जुताई (Zero Tillage) मुख्यतः किस फसल प्रणाली में लोकप्रिय हुई?",
+      "qe": "What is the unit digit of (32)^62?",
+      "qh": "(32)^62 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "Rice–Wheat",
-        "Cotton–Wheat",
-        "Maize–Potato",
-        "Sugarcane–Ratoon"
+        "1",
+        "4",
+        "5",
+        "0"
       ],
       "oh": [
-        "धान–गेहूँ",
-        "कपास–गेहूँ",
-        "मक्का–आलू",
-        "गन्ना–पेड़ी"
-      ],
-      "a": 0,
-      "ee": "Zero-till wheat after rice saves time, fuel, and suppresses Phalaris minor in Indo-Gangetic Plains.",
-      "eh": "धान के बाद शून्य जुताई गेहूँ से समय, ईंधन बचता है और गेहूँसा खरपतवार कम होता है।"
-    },
-    {
-      "sec": "Part I · Agronomy",
-      "qe": "Retting is an essential microbial post-harvest process associated with:",
-      "qh": "रेटिंग (सड़ाना) एक आवश्यक सूक्ष्मजीवी फसल-उपरांत प्रक्रिया है जो किससे संबंधित है?",
-      "oe": [
-        "Cotton",
-        "Jute",
-        "Sugarcane",
-        "Tobacco"
-      ],
-      "oh": [
-        "कपास",
-        "जूट",
-        "गन्ना",
-        "तंबाकू"
+        "1",
+        "4",
+        "5",
+        "0"
       ],
       "a": 1,
-      "ee": "Retting uses anaerobic bacteria to separate bast fibre cleanly from jute woody stems.",
-      "eh": "रेटिंग में सूक्ष्मजीवों द्वारा जूट के तने से रेशे को अलग किया जाता है।"
-    },
-    {
-      "sec": "Part I · Soil Science",
-      "qe": "Which soil order covers the largest geographical area in India?",
-      "qh": "भारत के सर्वाधिक भौगोलिक क्षेत्रफल पर कौन सा मृदा वर्ग (Soil Order) फैला है?",
-      "oe": [
-        "Vertisols",
-        "Inceptisols",
-        "Aridisols",
-        "Oxisols"
-      ],
-      "oh": [
-        "वर्टिसोल्स",
-        "इन्सेप्टिसोल्स",
-        "एरिडिसोल्स",
-        "ऑक्सिसोल्स"
-      ],
-      "a": 1,
-      "ee": "Inceptisols (~39.7% of India's area) dominate the fertile Indo-Gangetic alluvial plains.",
-      "eh": "इन्सेप्टिसोल्स (लगभग 39.7%) भारत के सर्वाधिक क्षेत्रफल पर विस्तृत हैं।"
-    },
-    {
-      "sec": "Part I · Seed Science",
-      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Castor?",
-      "qh": "अरंडी के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
-      "oe": [
-        "70%",
-        "60%",
-        "65%",
-        "75%"
-      ],
-      "oh": [
-        "70%",
-        "60%",
-        "65%",
-        "75%"
-      ],
-      "a": 0,
-      "ee": "Under IMSCS, certified Castor seed requires at least 70% germination and 98% physical purity.",
-      "eh": "IMSCS के अनुसार प्रमाणित अरंडी बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
-    },
-    {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "What is the default file extension of modern MS Word documents?",
-      "qh": "आधुनिक MS Word दस्तावेज़ों का डिफ़ॉल्ट फाइल एक्सटेंशन क्या है?",
-      "oe": [
-        ".docx",
-        ".xlsx",
-        ".pptx",
-        ".pdf"
-      ],
-      "oh": [
-        ".docx",
-        ".xlsx",
-        ".pptx",
-        ".pdf"
-      ],
-      "a": 0,
-      "ee": ".docx is Word, .xlsx is Excel, and .pptx is PowerPoint.",
-      "eh": "MS Word का डिफ़ॉल्ट एक्सटेंशन .docx है।"
-    },
-    {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 8, 17, 27, 38, 50, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 8, 17, 27, 38, 50, ?",
-      "oe": [
-        "60",
-        "65",
-        "63",
-        "68"
-      ],
-      "oh": [
-        "60",
-        "65",
-        "63",
-        "68"
-      ],
-      "a": 2,
-      "ee": "Consecutive differences increase by +1 each step; adding 13 gives 63.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 50 + 13 = 63।"
-    },
-    {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 14, 29, 45, 62, 80, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 14, 29, 45, 62, 80, ?",
-      "oe": [
-        "99",
-        "101",
-        "96",
-        "104"
-      ],
-      "oh": [
-        "99",
-        "101",
-        "96",
-        "104"
-      ],
-      "a": 0,
-      "ee": "Consecutive differences increase by +1 each step; adding 19 gives 99.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 80 + 19 = 99।"
-    },
-    {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "In MS Excel, every formula must begin with which symbol?",
-      "qh": "MS Excel में प्रत्येक फॉर्मूला किस चिह्न से शुरू होना चाहिए?",
-      "oe": [
-        "=",
-        "#",
-        "@",
-        "$"
-      ],
-      "oh": [
-        "=",
-        "#",
-        "@",
-        "$"
-      ],
-      "a": 0,
-      "ee": "All Excel formulas start with the equals sign (=).",
-      "eh": "Excel में सभी फॉर्मूले (=) चिह्न से शुरू होते हैं।"
-    },
-    {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "What does HTTP stand for in web browsing?",
-      "qh": "वेब ब्राउज़िंग में HTTP का पूर्ण रूप क्या है?",
-      "oe": [
-        "HyperText Transfer Protocol",
-        "High Tech Text Process",
-        "Hyper Transfer Text Path",
-        "Host Terminal Transfer Port"
-      ],
-      "oh": [
-        "हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल",
-        "हाई टेक टेक्स्ट प्रोसेस",
-        "हाइपर ट्रांसफर टेक्स्ट पाथ",
-        "होस्ट टर्मिनल पोर्ट"
-      ],
-      "a": 0,
-      "ee": "HTTP is the foundational protocol for transferring web pages.",
-      "eh": "HTTP का पूर्ण रूप हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल है।"
-    },
-    {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 16, 33, 51, 70, 90, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 16, 33, 51, 70, 90, ?",
-      "oe": [
-        "108",
-        "113",
-        "111",
-        "116"
-      ],
-      "oh": [
-        "108",
-        "113",
-        "111",
-        "116"
-      ],
-      "a": 2,
-      "ee": "Consecutive differences increase by +1 each step; adding 21 gives 111.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 90 + 21 = 111।"
-    },
-    {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "Under Pradhan Mantri Fasal Bima Yojana (PMFBY), the uniform farmer premium for Kharif crops is:",
-      "qh": "प्रधानमंत्री फसल बीमा योजना (PMFBY) में खरीफ फसलों हेतु किसान प्रीमियम दर कितनी है?",
-      "oe": [
-        "2.0%",
-        "1.5%",
-        "5.0%",
-        "3.5%"
-      ],
-      "oh": [
-        "2.0%",
-        "1.5%",
-        "5.0%",
-        "3.5%"
-      ],
-      "a": 0,
-      "ee": "PMFBY caps farmer premium at 2% for Kharif, 1.5% for Rabi, and 5% for commercial/horticultural crops.",
-      "eh": "PMFBY में खरीफ हेतु 2%, रबी हेतु 1.5% और बागवानी फसलों हेतु 5% प्रीमियम है।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 20% of 550 kg of certified seed?",
-      "qh": "550 किग्रा प्रमाणित बीज का 20% कितना होगा?",
-      "oe": [
-        "110 kg",
-        "125 kg",
-        "100 kg",
-        "135 kg"
-      ],
-      "oh": [
-        "110 किग्रा",
-        "125 किग्रा",
-        "100 किग्रा",
-        "135 किग्रा"
-      ],
-      "a": 0,
-      "ee": "(20/100) × 550 = 110 kg.",
-      "eh": "(20/100) × 550 = 110 किग्रा।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 25% of 1100 kg of certified seed?",
-      "qh": "1100 किग्रा प्रमाणित बीज का 25% कितना होगा?",
-      "oe": [
-        "300 kg",
-        "290 kg",
-        "265 kg",
-        "275 kg"
-      ],
-      "oh": [
-        "300 किग्रा",
-        "290 किग्रा",
-        "265 किग्रा",
-        "275 किग्रा"
-      ],
-      "a": 3,
-      "ee": "(25/100) × 1100 = 275 kg.",
-      "eh": "(25/100) × 1100 = 275 किग्रा।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 30% of 650 kg of certified seed?",
-      "qh": "650 किग्रा प्रमाणित बीज का 30% कितना होगा?",
-      "oe": [
-        "185 kg",
-        "210 kg",
-        "195 kg",
-        "220 kg"
-      ],
-      "oh": [
-        "185 किग्रा",
-        "210 किग्रा",
-        "195 किग्रा",
-        "220 किग्रा"
-      ],
-      "a": 2,
-      "ee": "(30/100) × 650 = 195 kg.",
-      "eh": "(30/100) × 650 = 195 किग्रा।"
+      "ee": "Cyclicity of 2 is 4. 62 mod 4 = 2 -> unit digit = 4.",
+      "eh": "इकाई अंक चक्र 4 है -> (32)^62 का इकाई अंक = 4।",
+      "sec": "Part II · Quantitative Aptitude"
     }
   ]
 }

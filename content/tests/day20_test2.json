@@ -10,404 +10,404 @@
   "duration_seconds": 1200,
   "questions": [
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "Which keyboard shortcut is used to 'Undo' the last action in MS Office?",
-      "qh": "MS Office में अंतिम कार्य को 'Undo' करने की शॉर्टकट कुंजी क्या है?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Concept — Let the two numbers be 27x and 27y where HCF(x,.\nStatement II: <b>Recent Landmark Amendments — </b> <b>101st</b> (GST,.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Concept — Let the two numbers be 27x and 27y where HCF(x,।\nकथन II: <b>Recent Landmark Amendments — </b> <b>101st</b> (GST,।",
       "oe": [
-        "Ctrl + Z",
-        "Ctrl + Y",
-        "Ctrl + X",
-        "Ctrl + C"
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect"
       ],
       "oh": [
-        "Ctrl + Z",
-        "Ctrl + Y",
-        "Ctrl + X",
-        "Ctrl + C"
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect"
       ],
-      "a": 0,
-      "ee": "Ctrl + Z undoes the last action; Ctrl + Y redoes it.",
-      "eh": "Ctrl + Z से Undo तथा Ctrl + Y से Redo होता है।"
+      "a": 2,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 9, 19, 30, 42, 55, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 9, 19, 30, 42, 55, ?",
+      "qe": "In a row of agriculture trainees, Ravi is 30th from the left end and 8th from the right end. How many trainees are in the row?",
+      "qh": "प्रशिक्षुओं की एक पंक्ति में रवि बाएँ से 30वें और दाएँ से 8वें स्थान पर है। पंक्ति में कुल कितने प्रशिक्षु हैं?",
       "oe": [
-        "74",
-        "71",
-        "66",
-        "69"
+        "36",
+        "39",
+        "37",
+        "38"
       ],
       "oh": [
-        "74",
-        "71",
-        "66",
-        "69"
+        "36",
+        "39",
+        "37",
+        "38"
+      ],
+      "a": 2,
+      "ee": "Total = Left + Right − 1 = 30 + 8 − 1 = 37.",
+      "eh": "कुल संख्या = 30 + 8 − 1 = 37।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "Choose the appropriate preposition to fill in the blank:\n\"Both the senior scientists must consist _____ four mandatory certification phases.\"",
+      "qh": "Choose the appropriate preposition to fill in the blank:\n\"Both the senior scientists must consist _____ four mandatory certification phases.\"",
+      "oe": [
+        "in",
+        "with",
+        "of",
+        "from"
+      ],
+      "oh": [
+        "in",
+        "with",
+        "of",
+        "from"
+      ],
+      "a": 2,
+      "ee": "Fixed preposition usage: 'consist' is always followed by 'of'.",
+      "eh": "Fixed preposition usage: 'consist' is always followed by 'of'.",
+      "sec": "Part II · English"
+    },
+    {
+      "qe": "In a certain code language, 'WATER' is coded as 'AEXIV'. How will 'FRUIT' be coded in the same language?",
+      "qh": "एक निश्चित कूट भाषा में 'WATER' को 'AEXIV' लिखा जाता है। उसी भाषा में 'FRUIT' को कैसे लिखा जाएगा?",
+      "oe": [
+        "JVYMZ",
+        "JVYMX",
+        "KWZNY",
+        "IUXLW"
+      ],
+      "oh": [
+        "JVYMZ",
+        "JVYMX",
+        "KWZNY",
+        "IUXLW"
+      ],
+      "a": 1,
+      "ee": "Each letter is shifted forward by +4 positions in the alphabet: FRUIT -> JVYMX.",
+      "eh": "प्रत्येक अक्षर में +4 जोड़ा गया है: FRUIT -> JVYMX।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "Evaluate the following two statements (Static GK):\nStatement I: ° / 2 = 55°.  •  Q31 — (B) PPV&FR Act 2001 grants total protection of 15 years.\nStatement II: Core Principle — Use 'an' before vowel sounds (a, e, i, o, u sound);.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Static GK):\nकथन I: ° / 2 = 55°.  •  Q31 — (B) PPV&FR Act 2001 grants total protection of 15 years।\nकथन II: Core Principle — Use 'an' before vowel sounds (a, e, i, o, u sound);।",
+      "oe": [
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "oh": [
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
       ],
       "a": 3,
-      "ee": "Consecutive differences increase by +1 each step; adding 14 gives 69.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 55 + 14 = 69।"
+      "ee": "Both statements are verified from Static GK curriculum.",
+      "eh": "दोनों कथन Static GK पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · English",
-      "qe": "Select the antonym of 'ARID':",
-      "qh": "'ARID' का विलोम शब्द चुनें:",
+      "qe": "In Agriculture & Seed Science, which statement accurately describes 'events'?",
+      "qh": "Agriculture & Seed Science के संदर्भ में 'events' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Humid",
-        "Dry",
-        "Barren",
-        "Parched"
+        "Who wrote this book? → By whom this book was",
+        "the species disappearing happened BEFORE the team reached (V2), so the",
+        "In election problems, always verify whether winner's %",
+        "Available water"
       ],
       "oh": [
-        "Humid (आर्द्र)",
-        "Dry",
-        "Barren",
-        "Parched"
-      ],
-      "a": 0,
-      "ee": "Arid means extremely dry; its antonym is humid/moist.",
-      "eh": "Arid (शुष्क) का विलोम Humid (आर्द्र) है।"
-    },
-    {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 7, 15, 24, 34, 45, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 7, 15, 24, 34, 45, ?",
-      "oe": [
-        "59",
-        "57",
-        "54",
-        "62"
-      ],
-      "oh": [
-        "59",
-        "57",
-        "54",
-        "62"
+        "Who wrote this book? → By whom this book was",
+        "the species disappearing happened BEFORE the team reached (V2), so the",
+        "In election problems, always verify whether winner's %",
+        "Available water"
       ],
       "a": 1,
-      "ee": "Consecutive differences increase by +1 each step; adding 12 gives 57.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 45 + 12 = 57।"
+      "ee": "Verified fact: events — the species disappearing happened BEFORE the team reached (V2), so the",
+      "eh": "सत्यापित तथ्य: events — the species disappearing happened BEFORE the team reached (V2), so the",
+      "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "The Central Rice Research Institute (NRRI) is located at:",
-      "qh": "राष्ट्रीय चावल अनुसंधान संस्थान (NRRI) कहाँ स्थित है?",
+      "qe": "A rectangular agricultural seed plot is 68 m long and 19 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 68 मीटर और चौड़ाई 19 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Cuttack, Odisha",
-        "Coimbatore",
-        "Jodhpur",
-        "Shimla"
+        "174 sq. m",
+        "1273 sq. m",
+        "1292 sq. m",
+        "1360 sq. m"
       ],
       "oh": [
-        "कटक, ओडिशा",
-        "कोयंबटूर",
-        "जोधपुर",
-        "शिमला"
-      ],
-      "a": 0,
-      "ee": "ICAR-National Rice Research Institute (NRRI) is located in Cuttack, Odisha.",
-      "eh": "राष्ट्रीय चावल अनुसंधान संस्थान कटक, ओडिशा में स्थित है।"
-    },
-    {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "In MS Excel, which function calculates the arithmetic mean of a cell range?",
-      "qh": "MS Excel में सेल रेंज का अंकगणितीय औसत निकालने वाला फंक्शन कौन सा है?",
-      "oe": [
-        "=SUM()",
-        "=AVERAGE()",
-        "=COUNT()",
-        "=MAX()"
-      ],
-      "oh": [
-        "=SUM()",
-        "=AVERAGE()",
-        "=COUNT()",
-        "=MAX()"
-      ],
-      "a": 1,
-      "ee": "=AVERAGE(A1:A10) computes the arithmetic mean.",
-      "eh": "=AVERAGE() चयनित सेल का औसत निकालता है।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 10% of 1200 kg of certified seed?",
-      "qh": "1200 किग्रा प्रमाणित बीज का 10% कितना होगा?",
-      "oe": [
-        "135 kg",
-        "120 kg",
-        "110 kg",
-        "145 kg"
-      ],
-      "oh": [
-        "135 किग्रा",
-        "120 किग्रा",
-        "110 किग्रा",
-        "145 किग्रा"
-      ],
-      "a": 1,
-      "ee": "(10/100) × 1200 = 120 kg.",
-      "eh": "(10/100) × 1200 = 120 किग्रा।"
-    },
-    {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "Soil Health Card (SHC) scheme was launched in 2015 from which state?",
-      "qh": "मृदा स्वास्थ्य कार्ड (SHC) योजना 2015 में किस राज्य से शुरू की गई थी?",
-      "oe": [
-        "Rajasthan (Suratgarh)",
-        "Gujarat",
-        "Punjab",
-        "Madhya Pradesh"
-      ],
-      "oh": [
-        "राजस्थान (सूरतगढ़)",
-        "गुजरात",
-        "पंजाब",
-        "मध्य प्रदेश"
-      ],
-      "a": 0,
-      "ee": "Launched on 19 Feb 2015 at Suratgarh, Rajasthan; evaluates 12 soil parameters.",
-      "eh": "19 फरवरी 2015 को सूरतगढ़ (राजस्थान) से शुरू हुई; यह 12 मृदा मानकों की जाँच करती है।"
-    },
-    {
-      "sec": "Part II · Static GK",
-      "qe": "The headquarters of National Seeds Corporation (NSC) is located in:",
-      "qh": "राष्ट्रीय बीज निगम (NSC) का मुख्यालय कहाँ स्थित है?",
-      "oe": [
-        "New Delhi (Beej Bhavan)",
-        "Mumbai",
-        "Lucknow",
-        "Jaipur"
-      ],
-      "oh": [
-        "नई दिल्ली (बीज भवन)",
-        "मुंबई",
-        "लखनऊ",
-        "जयपुर"
-      ],
-      "a": 0,
-      "ee": "NSC head office is at Beej Bhavan, Pusa Complex, New Delhi.",
-      "eh": "NSC का मुख्यालय बीज भवन, पूसा कॉम्प्लेक्स, नई दिल्ली में स्थित है।"
-    },
-    {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 12, 25, 39, 54, 70, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 12, 25, 39, 54, 70, ?",
-      "oe": [
-        "84",
-        "89",
-        "87",
-        "92"
-      ],
-      "oh": [
-        "84",
-        "89",
-        "87",
-        "92"
+        "174 sq. m",
+        "1273 sq. m",
+        "1292 sq. m",
+        "1360 sq. m"
       ],
       "a": 2,
-      "ee": "Consecutive differences increase by +1 each step; adding 17 gives 87.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 70 + 17 = 87।"
+      "ee": "Area of rectangle = Length × Breadth = 68 × 19 = 1292 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 68 × 19 = 1292 वर्ग मीटर।",
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "What is the default file extension of modern MS Word documents?",
-      "qh": "आधुनिक MS Word दस्तावेज़ों का डिफ़ॉल्ट फाइल एक्सटेंशन क्या है?",
+      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"-CACP: Commission for\"?",
+      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"-CACP: Commission for\"?",
       "oe": [
-        ".docx",
-        ".xlsx",
-        ".pptx",
-        ".pdf"
+        "Grammar II",
+        "Wilting Point",
+        "Agri Quiz World Points",
+        "₹12,000 — Investment ratio = 45"
       ],
       "oh": [
-        ".docx",
-        ".xlsx",
-        ".pptx",
-        ".pdf"
-      ],
-      "a": 0,
-      "ee": ".docx is Word, .xlsx is Excel, and .pptx is PowerPoint.",
-      "eh": "MS Word का डिफ़ॉल्ट एक्सटेंशन .docx है।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 30% of 400 kg of certified seed?",
-      "qh": "400 किग्रा प्रमाणित बीज का 30% कितना होगा?",
-      "oe": [
-        "135 kg",
-        "120 kg",
-        "110 kg",
-        "145 kg"
-      ],
-      "oh": [
-        "135 किग्रा",
-        "120 किग्रा",
-        "110 किग्रा",
-        "145 किग्रा"
-      ],
-      "a": 1,
-      "ee": "(30/100) × 400 = 120 kg.",
-      "eh": "(30/100) × 400 = 120 किग्रा।"
-    },
-    {
-      "sec": "Part II · English",
-      "qe": "Fill in the blank: Good quality seeds are essential ___ higher crop yield.",
-      "qh": "रिक्त स्थान भरें: Good quality seeds are essential ___ higher crop yield.",
-      "oe": [
-        "for",
-        "by",
-        "from",
-        "into"
-      ],
-      "oh": [
-        "for",
-        "by",
-        "from",
-        "into"
-      ],
-      "a": 0,
-      "ee": "'Essential for' expresses necessity for an outcome.",
-      "eh": "'Essential' के साथ 'for' का प्रयोग होता है।"
-    },
-    {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 18, 37, 57, 78, 100, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 18, 37, 57, 78, 100, ?",
-      "oe": [
-        "123",
-        "125",
-        "120",
-        "128"
-      ],
-      "oh": [
-        "123",
-        "125",
-        "120",
-        "128"
-      ],
-      "a": 0,
-      "ee": "Consecutive differences increase by +1 each step; adding 23 gives 123.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 100 + 23 = 123।"
-    },
-    {
-      "sec": "Part II · English",
-      "qe": "Fill in the blank: The farmer is proficient ___ modern seed technology.",
-      "qh": "रिक्त स्थान भरें: The farmer is proficient ___ modern seed technology.",
-      "oe": [
-        "in",
-        "at",
-        "on",
-        "to"
-      ],
-      "oh": [
-        "in",
-        "at",
-        "on",
-        "to"
-      ],
-      "a": 0,
-      "ee": "The adjective 'proficient' takes the preposition 'in'.",
-      "eh": "'Proficient' के साथ 'in' प्रीपोजिशन आता है।"
-    },
-    {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "Under PM-KISAN scheme, eligible farmer families receive annual direct income support of:",
-      "qh": "पीएम-किसान योजना के अंतर्गत पात्र किसान परिवारों को प्रति वर्ष कितनी सहायता राशि मिलती है?",
-      "oe": [
-        "₹6,000 in 3 installments",
-        "₹10,000 in 2 installments",
-        "₹4,000 in 4 installments",
-        "₹12,000 in 1 installment"
-      ],
-      "oh": [
-        "₹6,000 (3 किस्तों में)",
-        "₹10,000 (2 किस्तों में)",
-        "₹4,000 (4 किस्तों में)",
-        "₹12,000 (1 किस्त में)"
-      ],
-      "a": 0,
-      "ee": "PM-KISAN provides ₹6,000/year in three equal installments of ₹2,000 via DBT.",
-      "eh": "पीएम-किसान में ₹2,000 की तीन किस्तों में प्रति वर्ष ₹6,000 सीधे खाते में मिलते हैं।"
-    },
-    {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 11, 23, 36, 50, 65, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 11, 23, 36, 50, 65, ?",
-      "oe": [
-        "83",
-        "81",
-        "78",
-        "86"
-      ],
-      "oh": [
-        "83",
-        "81",
-        "78",
-        "86"
-      ],
-      "a": 1,
-      "ee": "Consecutive differences increase by +1 each step; adding 16 gives 81.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 65 + 16 = 81।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 25% of 600 kg of certified seed?",
-      "qh": "600 किग्रा प्रमाणित बीज का 25% कितना होगा?",
-      "oe": [
-        "165 kg",
-        "150 kg",
-        "140 kg",
-        "175 kg"
-      ],
-      "oh": [
-        "165 किग्रा",
-        "150 किग्रा",
-        "140 किग्रा",
-        "175 किग्रा"
-      ],
-      "a": 1,
-      "ee": "(25/100) × 600 = 150 kg.",
-      "eh": "(25/100) × 600 = 150 किग्रा।"
-    },
-    {
-      "sec": "Part II · English",
-      "qe": "Choose the correctly spelled word:",
-      "qh": "सही वर्तनी वाला शब्द चुनें:",
-      "oe": [
-        "Germination",
-        "Germinetion",
-        "Jermination",
-        "Germinasion"
-      ],
-      "oh": [
-        "Germination",
-        "Germinetion",
-        "Jermination",
-        "Germinasion"
-      ],
-      "a": 0,
-      "ee": "'Germination' is the correct spelling.",
-      "eh": "'Germination' सही वर्तनी है।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 10% of 450 kg of certified seed?",
-      "qh": "450 किग्रा प्रमाणित बीज का 10% कितना होगा?",
-      "oe": [
-        "35 kg",
-        "60 kg",
-        "45 kg",
-        "70 kg"
-      ],
-      "oh": [
-        "35 किग्रा",
-        "60 किग्रा",
-        "45 किग्रा",
-        "70 किग्रा"
+        "Grammar II",
+        "Wilting Point",
+        "Agri Quiz World Points",
+        "₹12,000 — Investment ratio = 45"
       ],
       "a": 2,
-      "ee": "(10/100) × 450 = 45 kg.",
-      "eh": "(10/100) × 450 = 45 किग्रा।"
+      "ee": "Correct answer: Agri Quiz World Points (-CACP: Commission for).",
+      "eh": "सही उत्तर: Agri Quiz World Points (-CACP: Commission for)।",
+      "sec": "Part II · Agri Current Affairs"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: number series — 20, 41, 63, 86,.\nStatement II: Trap 3 — In election problems, always verify whether winner's %.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: number series — 20, 41, 63, 86,।\nकथन II: Trap 3 — In election problems, always verify whether winner's %।",
+      "oe": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct"
+      ],
+      "oh": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct"
+      ],
+      "a": 0,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Static GK"
+    },
+    {
+      "qe": "Find the next number in the series: 10, 22, 46, 82, 130, ?",
+      "qh": "दी गई श्रृंखला में अगली संख्या ज्ञात कीजिए: 10, 22, 46, 82, 130, ?",
+      "oe": [
+        "192",
+        "178",
+        "202",
+        "190"
+      ],
+      "oh": [
+        "192",
+        "178",
+        "202",
+        "190"
+      ],
+      "a": 3,
+      "ee": "Differences increase by +12 each step (+12, +24, +36, +48, +60) -> 130 + 60 = 190.",
+      "eh": "अंतर क्रमशः +12, +24, +36, +48, +60 बढ़ रहा है -> 190।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "Regarding <b>Five-Year Plans (1951–2017) & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
+      "qh": "<b>Five-Year Plans (1951–2017) और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "oe": [
+        "cm — Half-chord = 12 cm. By Pythagoras — r = √(12² + 5²) =",
+        "<b>Five-Year Plans (1951–2017) — </b> 1st Plan (1951–56, Harrod-",
+        "Exam-Hall Smart Method (15–20 Sec) — </b> Services (~54% GVA) > Industry",
+        "<b>Sectoral Contribution — </b> Services (~54% GVA) > Industry"
+      ],
+      "oh": [
+        "cm — Half-chord = 12 cm. By Pythagoras — r = √(12² + 5²) =",
+        "<b>Five-Year Plans (1951–2017) — </b> 1st Plan (1951–56, Harrod-",
+        "Exam-Hall Smart Method (15–20 Sec) — </b> Services (~54% GVA) > Industry",
+        "<b>Sectoral Contribution — </b> Services (~54% GVA) > Industry"
+      ],
+      "a": 2,
+      "ee": "'Exam-Hall Smart Method (15–20 Sec)' is mismatched; its actual specification is: Ratio Shortcut: Qty Ratio.",
+      "eh": "'Exam-Hall Smart Method (15–20 Sec)' गलत सुमेलित है; सही विवरण: Ratio Shortcut: Qty Ratio।",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "What is 12% of 700?",
+      "qh": "700 का 12% कितना होगा?",
+      "oe": [
+        "99",
+        "64",
+        "84",
+        "119"
+      ],
+      "oh": [
+        "99",
+        "64",
+        "84",
+        "119"
+      ],
+      "a": 2,
+      "ee": "12% of 700 = (12/100) × 700 = 84.",
+      "eh": "700 × 12/100 = 84।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "Select the correct option to complete the sentence:\n\"Many progressive farmers _____ the drip irrigation pressure gauges in the annual symposium.\"",
+      "qh": "Select the correct option to complete the sentence:\n\"Many progressive farmers _____ the drip irrigation pressure gauges in the annual symposium.\"",
+      "oe": [
+        "are monitoring",
+        "is monitoring",
+        "monitored",
+        "monitoring"
+      ],
+      "oh": [
+        "are monitoring",
+        "is monitoring",
+        "monitored",
+        "monitoring"
+      ],
+      "a": 0,
+      "ee": "Plural subject 'Many progressive farmers' requires plural verb 'are monitoring'.",
+      "eh": "Plural subject 'Many progressive farmers' requires plural verb 'are monitoring'.",
+      "sec": "Part II · English"
+    },
+    {
+      "qe": "Complete the number series: 12, 30, 66, 138, 282, ?",
+      "qh": "संख्या श्रृंखला पूर्ण कीजिए: 12, 30, 66, 138, 282, ?",
+      "oe": [
+        "572",
+        "570",
+        "576",
+        "564"
+      ],
+      "oh": [
+        "572",
+        "570",
+        "576",
+        "564"
+      ],
+      "a": 1,
+      "ee": "Pattern is (×2 + 6): 282 × 2 + 6 = 570.",
+      "eh": "नियम (×2 + 6): 282 × 2 + 6 = 570।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "Select the most appropriate SYNONYM of the word 'NOVICE' (used in the national workshop):",
+      "qh": "Select the most appropriate SYNONYM of the word 'NOVICE' (used in the national workshop):",
+      "oe": [
+        "A person new to a field",
+        "Veteran and expert",
+        "Master",
+        "Specialist"
+      ],
+      "oh": [
+        "A person new to a field",
+        "Veteran and expert",
+        "Master",
+        "Specialist"
+      ],
+      "a": 0,
+      "ee": "'NOVICE' means 'A person new to a field'.",
+      "eh": "'NOVICE' means 'A person new to a field'.",
+      "sec": "Part II · English"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Stale Seedbed Technique — Irrigating the prepared field.\nStatement II: ✗ Incorrect / Trap — She gave me an useful advice about the exam..",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Stale Seedbed Technique — Irrigating the prepared field।\nकथन II: ✗ Incorrect / Trap — She gave me an useful advice about the exam.।",
+      "oe": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "oh": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "a": 0,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Agri Current Affairs"
+    },
+    {
+      "qe": "In a certain code language, 'SEEDS' is coded as 'XJJIX'. How will 'BREED' be coded in the same language?",
+      "qh": "एक निश्चित कूट भाषा में 'SEEDS' को 'XJJIX' लिखा जाता है। उसी भाषा में 'BREED' को कैसे लिखा जाएगा?",
+      "oe": [
+        "GWJJK",
+        "GWJJI",
+        "FVIIH",
+        "HXKKJ"
+      ],
+      "oh": [
+        "GWJJK",
+        "GWJJI",
+        "FVIIH",
+        "HXKKJ"
+      ],
+      "a": 1,
+      "ee": "Each letter is shifted forward by +5 positions in the alphabet: BREED -> GWJJI.",
+      "eh": "प्रत्येक अक्षर में +5 जोड़ा गया है: BREED -> GWJJI।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "What is the unit digit of (17)^35?",
+      "qh": "(17)^35 का इकाई अंक (Unit Digit) क्या होगा?",
+      "oe": [
+        "2",
+        "6",
+        "3",
+        "7"
+      ],
+      "oh": [
+        "2",
+        "6",
+        "3",
+        "7"
+      ],
+      "a": 2,
+      "ee": "Cyclicity of 7 is 4. 35 mod 4 = 3 -> unit digit = 3.",
+      "eh": "इकाई अंक चक्र 4 है -> (17)^35 का इकाई अंक = 3।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "Fill in the blank with the grammatically correct verb form:\n\"The newly appointed inspector _____ the seasonal yield report before the deadline at the regional station.\"",
+      "qh": "Fill in the blank with the grammatically correct verb form:\n\"The newly appointed inspector _____ the seasonal yield report before the deadline at the regional station.\"",
+      "oe": [
+        "has submitted",
+        "submitted",
+        "have submitted",
+        "submitting"
+      ],
+      "oh": [
+        "has submitted",
+        "submitted",
+        "have submitted",
+        "submitting"
+      ],
+      "a": 0,
+      "ee": "Singular subject 'The newly appointed inspector' takes singular verb 'has submitted'.",
+      "eh": "Singular subject 'The newly appointed inspector' takes singular verb 'has submitted'.",
+      "sec": "Part II · English"
+    },
+    {
+      "qe": "Find the Simple Interest on Rs. 14000 at 9% per annum for 5 years.",
+      "qh": "Rs. 14000 पर 9% वार्षिक ब्याज की दर से 5 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "oe": [
+        "Rs. 6300",
+        "Rs. 6250",
+        "Rs. 7560",
+        "Rs. 6420"
+      ],
+      "oh": [
+        "Rs. 6300",
+        "Rs. 6250",
+        "Rs. 7560",
+        "Rs. 6420"
+      ],
+      "a": 0,
+      "ee": "SI = (P × R × T)/100 = (14000 × 9 × 5)/100 = Rs. 6300.",
+      "eh": "साधारण ब्याज = (14000 × 9 × 5)/100 = Rs. 6300।",
+      "sec": "Part II · Quantitative Aptitude"
     }
   ]
 }

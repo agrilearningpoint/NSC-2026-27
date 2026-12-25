@@ -70,24 +70,24 @@
       "eh": "0.2% KNO3 घोल घास व धान्य बीजों की सुषुप्तावस्था तोड़ने का मानक ISTA रसायन है।"
     },
     {
-      "sec": "Part I · Horticulture",
-      "qe": "Which fruit is the richest natural source of Vitamin C (ascorbic acid) after Barbados cherry?",
-      "qh": "बारबाडोस चेरी के बाद कौन सा फल विटामिन C का सर्वाधिक समृद्ध प्राकृतिक स्रोत है?",
+      "qe": "In Horticulture, which statement accurately describes 'Primary Credit Society'?",
+      "qh": "Horticulture के संदर्भ में 'Primary Credit Society' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Aonla (Indian gooseberry)",
-        "Mango",
-        "Banana",
-        "Papaya"
+        "Ctrl + S saves the",
+        "Mass-selected varieties consist of a mixture of several homozygous purelines, making them genetically heterogeneous with wider adaptabi",
+        "Short-term 3-tier cooperative credit: PACS (village level) -> DCCB (district level) -> SCB (state level). Long-term cooperative credit ",
+        "3:3:1: Independent"
       ],
       "oh": [
-        "आँवला",
-        "आम",
-        "केला",
-        "पपीता"
+        "Ctrl + S saves the",
+        "Mass-selected varieties consist of a mixture of several homozygous purelines, making them genetically heterogeneous with wider adaptabi",
+        "Short-term 3-tier cooperative credit: PACS (village level) -> DCCB (district level) -> SCB (state level). Long-term cooperative credit ",
+        "3:3:1: Independent"
       ],
-      "a": 0,
-      "ee": "Aonla contains ~600 mg Vitamin C per 100 g edible pulp.",
-      "eh": "आँवले के 100 ग्राम गूदे में लगभग 600 मिग्रा विटामिन C पाया जाता है।"
+      "a": 2,
+      "ee": "Verified fact: Primary Credit Society — Short-term 3-tier cooperative credit: PACS (village level) -> DCCB (district level) -> SCB (state level). Long-term cooperative credit is handled by SCARDB/PCARDB (Land Development Banks).",
+      "eh": "सत्यापित तथ्य: Primary Credit Society — Short-term 3-tier cooperative credit: PACS (village level) -> DCCB (district level) -> SCB (state level). Long-term cooperative credit is handled by SCARDB/PCARDB (Land Development Banks).",
+      "sec": "Part I · Horticulture"
     },
     {
       "sec": "Part I · Seed Science",
@@ -570,24 +570,24 @@
       "eh": "(25/100) × 350 = 87 किग्रा।"
     },
     {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 6, 13, 21, 30, 40, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 6, 13, 21, 30, 40, ?",
+      "qe": "In a certain code language, 'GENES' is coded as 'HFOFT'. How will 'FRUIT' be coded in the same language?",
+      "qh": "एक निश्चित कूट भाषा में 'GENES' को 'HFOFT' लिखा जाता है। उसी भाषा में 'FRUIT' को कैसे लिखा जाएगा?",
       "oe": [
-        "51",
-        "53",
-        "48",
-        "56"
+        "FRUIT",
+        "GSVJW",
+        "GSVJU",
+        "HTWKV"
       ],
       "oh": [
-        "51",
-        "53",
-        "48",
-        "56"
+        "FRUIT",
+        "GSVJW",
+        "GSVJU",
+        "HTWKV"
       ],
-      "a": 0,
-      "ee": "Consecutive differences increase by +1 each step; adding 11 gives 51.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 40 + 11 = 51।"
+      "a": 2,
+      "ee": "Each letter is shifted forward by +1 positions in the alphabet: FRUIT -> GSVJU.",
+      "eh": "प्रत्येक अक्षर में +1 जोड़ा गया है: FRUIT -> GSVJU।",
+      "sec": "Part II · Reasoning"
     },
     {
       "sec": "Part II · Static GK",

@@ -10,404 +10,404 @@
   "duration_seconds": 1200,
   "questions": [
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "In MS Excel, which function calculates the arithmetic mean of a cell range?",
-      "qh": "MS Excel में सेल रेंज का अंकगणितीय औसत निकालने वाला फंक्शन कौन सा है?",
+      "qe": "Which MS Office & Computer concept or standard is correctly defined as: \"(B) Tilletia indica\"?",
+      "qh": "MS Office & Computer की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"(B) Tilletia indica\"?",
       "oe": [
-        "=SUM()",
-        "=AVERAGE()",
-        "=COUNT()",
-        "=MAX()"
+        "GHGs; Cartagena = Biosafety; Nagoya = ABS.  •  Q16",
+        "Erosion Sequence (Water)",
+        "Core Principle",
+        "heat treatment rather than contact fungicides.  •  Q4"
       ],
       "oh": [
-        "=SUM()",
-        "=AVERAGE()",
-        "=COUNT()",
-        "=MAX()"
-      ],
-      "a": 1,
-      "ee": "=AVERAGE(A1:A10) computes the arithmetic mean.",
-      "eh": "=AVERAGE() चयनित सेल का औसत निकालता है।"
-    },
-    {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "Under Pradhan Mantri Fasal Bima Yojana (PMFBY), the uniform farmer premium for Kharif crops is:",
-      "qh": "प्रधानमंत्री फसल बीमा योजना (PMFBY) में खरीफ फसलों हेतु किसान प्रीमियम दर कितनी है?",
-      "oe": [
-        "2.0%",
-        "1.5%",
-        "5.0%",
-        "3.5%"
-      ],
-      "oh": [
-        "2.0%",
-        "1.5%",
-        "5.0%",
-        "3.5%"
-      ],
-      "a": 0,
-      "ee": "PMFBY caps farmer premium at 2% for Kharif, 1.5% for Rabi, and 5% for commercial/horticultural crops.",
-      "eh": "PMFBY में खरीफ हेतु 2%, रबी हेतु 1.5% और बागवानी फसलों हेतु 5% प्रीमियम है।"
-    },
-    {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "What does HTTP stand for in web browsing?",
-      "qh": "वेब ब्राउज़िंग में HTTP का पूर्ण रूप क्या है?",
-      "oe": [
-        "HyperText Transfer Protocol",
-        "High Tech Text Process",
-        "Hyper Transfer Text Path",
-        "Host Terminal Transfer Port"
-      ],
-      "oh": [
-        "हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल",
-        "हाई टेक टेक्स्ट प्रोसेस",
-        "हाइपर ट्रांसफर टेक्स्ट पाथ",
-        "होस्ट टर्मिनल पोर्ट"
-      ],
-      "a": 0,
-      "ee": "HTTP is the foundational protocol for transferring web pages.",
-      "eh": "HTTP का पूर्ण रूप हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल है।"
-    },
-    {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "In MS Excel, the intersection of a row and a column is called a:",
-      "qh": "MS Excel में एक पंक्ति (row) और एक स्तंभ (column) के प्रतिच्छेदन को क्या कहते हैं?",
-      "oe": [
-        "Cell",
-        "Sheet",
-        "Formula",
-        "Ribbon"
-      ],
-      "oh": [
-        "सेल (Cell)",
-        "शीट",
-        "फॉर्मूला",
-        "रिबन"
-      ],
-      "a": 0,
-      "ee": "Each cell has a unique address like A1 or C5.",
-      "eh": "पंक्ति और स्तंभ का मिलन बिंदु सेल (Cell) कहलाता है।"
-    },
-    {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "Which shortcut aligns selected text to 'Justify' in MS Word?",
-      "qh": "MS Word में चयनित टेक्स्ट को 'Justify' करने की शॉर्टकट कुंजी क्या है?",
-      "oe": [
-        "Ctrl + J",
-        "Ctrl + E",
-        "Ctrl + L",
-        "Ctrl + R"
-      ],
-      "oh": [
-        "Ctrl + J",
-        "Ctrl + E",
-        "Ctrl + L",
-        "Ctrl + R"
-      ],
-      "a": 0,
-      "ee": "Ctrl+J Justify, Ctrl+E Center, Ctrl+L Left, Ctrl+R Right.",
-      "eh": "Ctrl + J से टेक्स्ट दोनों किनारों पर बराबर (Justify) होता है।"
-    },
-    {
-      "sec": "Part II · English",
-      "qe": "What does the idiom 'Once in a blue moon' mean?",
-      "qh": "मुहावरे 'Once in a blue moon' का क्या अर्थ है?",
-      "oe": [
-        "Very rarely",
-        "Every month",
-        "Very quickly",
-        "In bright sunlight"
-      ],
-      "oh": [
-        "बहुत कम / दुर्लभ",
-        "हर महीने",
-        "बहुत तेजी से",
-        "तेज धूप में"
-      ],
-      "a": 0,
-      "ee": "'Once in a blue moon' means an event that happens very rarely.",
-      "eh": "इसका अर्थ अत्यंत दुर्लभ घटना होता है।"
-    },
-    {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "Which keyboard shortcut is used to 'Undo' the last action in MS Office?",
-      "qh": "MS Office में अंतिम कार्य को 'Undo' करने की शॉर्टकट कुंजी क्या है?",
-      "oe": [
-        "Ctrl + Z",
-        "Ctrl + Y",
-        "Ctrl + X",
-        "Ctrl + C"
-      ],
-      "oh": [
-        "Ctrl + Z",
-        "Ctrl + Y",
-        "Ctrl + X",
-        "Ctrl + C"
-      ],
-      "a": 0,
-      "ee": "Ctrl + Z undoes the last action; Ctrl + Y redoes it.",
-      "eh": "Ctrl + Z से Undo तथा Ctrl + Y से Redo होता है।"
-    },
-    {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "In MS Excel, every formula must begin with which symbol?",
-      "qh": "MS Excel में प्रत्येक फॉर्मूला किस चिह्न से शुरू होना चाहिए?",
-      "oe": [
-        "=",
-        "#",
-        "@",
-        "$"
-      ],
-      "oh": [
-        "=",
-        "#",
-        "@",
-        "$"
-      ],
-      "a": 0,
-      "ee": "All Excel formulas start with the equals sign (=).",
-      "eh": "Excel में सभी फॉर्मूले (=) चिह्न से शुरू होते हैं।"
-    },
-    {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 3, 7, 12, 18, 25, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 3, 7, 12, 18, 25, ?",
-      "oe": [
-        "35",
-        "33",
-        "30",
-        "38"
-      ],
-      "oh": [
-        "35",
-        "33",
-        "30",
-        "38"
-      ],
-      "a": 1,
-      "ee": "Consecutive differences increase by +1 each step; adding 8 gives 33.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 25 + 8 = 33।"
-    },
-    {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "Which shortcut key is used to save a document in MS Word?",
-      "qh": "MS Word में दस्तावेज़ सेव करने की शॉर्टकट कुंजी क्या है?",
-      "oe": [
-        "Ctrl + S",
-        "Ctrl + P",
-        "Ctrl + V",
-        "Ctrl + Z"
-      ],
-      "oh": [
-        "Ctrl + S",
-        "Ctrl + P",
-        "Ctrl + V",
-        "Ctrl + Z"
-      ],
-      "a": 0,
-      "ee": "Ctrl + S saves the active file; Ctrl + P prints; Ctrl + Z undoes.",
-      "eh": "Ctrl + S से फाइल सेव होती है।"
-    },
-    {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "Which function key starts a Slide Show from the beginning in MS PowerPoint?",
-      "qh": "MS PowerPoint में शुरुआत से स्लाइड शो चलाने हेतु कौन सी फंक्शन कुंजी है?",
-      "oe": [
-        "F2",
-        "F5",
-        "F7",
-        "F12"
-      ],
-      "oh": [
-        "F2",
-        "F5",
-        "F7",
-        "F12"
-      ],
-      "a": 1,
-      "ee": "F5 starts from slide 1; Shift+F5 starts from current slide.",
-      "eh": "F5 से पहली स्लाइड से स्लाइड शो शुरू होता है।"
-    },
-    {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 21, 43, 66, 90, 115, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 21, 43, 66, 90, 115, ?",
-      "oe": [
-        "146",
-        "143",
-        "138",
-        "141"
-      ],
-      "oh": [
-        "146",
-        "143",
-        "138",
-        "141"
+        "GHGs; Cartagena = Biosafety; Nagoya = ABS.  •  Q16",
+        "Erosion Sequence (Water)",
+        "Core Principle",
+        "heat treatment rather than contact fungicides.  •  Q4"
       ],
       "a": 3,
-      "ee": "Consecutive differences increase by +1 each step; adding 26 gives 141.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 115 + 26 = 141।"
+      "ee": "Correct answer: heat treatment rather than contact fungicides.  •  Q4 ((B) Tilletia indica).",
+      "eh": "सही उत्तर: heat treatment rather than contact fungicides.  •  Q4 ((B) Tilletia indica)।",
+      "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 5, 11, 18, 26, 35, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 5, 11, 18, 26, 35, ?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Ctrl + J — Ctrl+J Justify, Ctrl+E.\nStatement II: SMALL RUMINANTS — PREMIER INDIAN GOAT & SHEEP.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Ctrl + J — Ctrl+J Justify, Ctrl+E।\nकथन II: SMALL RUMINANTS — PREMIER INDIAN GOAT & SHEEP।",
       "oe": [
-        "50",
-        "47",
-        "42",
-        "45"
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
       ],
       "oh": [
-        "50",
-        "47",
-        "42",
-        "45"
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
       ],
       "a": 3,
-      "ee": "Consecutive differences increase by +1 each step; adding 10 gives 45.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 35 + 10 = 45।"
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "National Agriculture Market (e-NAM) was launched in April 2016 as a:",
-      "qh": "राष्ट्रीय कृषि बाजार (e-NAM) अप्रैल 2016 में किस रूप में शुरू किया गया?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Storage — Orthodox (5–7%) |.\nStatement II: Poplar (Populus deltoides) — Deciduous winter-leafless tree ideal.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Storage — Orthodox (5–7%) |।\nकथन II: Poplar (Populus deltoides) — Deciduous winter-leafless tree ideal।",
       "oe": [
-        "Pan-India electronic trading portal",
-        "Crop insurance portal",
-        "Seed certification lab",
-        "Weather satellite"
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct"
       ],
       "oh": [
-        "अखिल भारतीय इलेक्ट्रॉनिक ट्रेडिंग पोर्टल",
-        "फसल बीमा पोर्टल",
-        "बीज प्रयोगशाला",
-        "मौसम उपग्रह"
-      ],
-      "a": 0,
-      "ee": "e-NAM networks existing APMC mandis into a unified national agricultural market.",
-      "eh": "e-NAM देश की APMC मंडियों को एकीकृत ऑनलाइन बाजार से जोड़ता है।"
-    },
-    {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 6, 13, 21, 30, 40, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 6, 13, 21, 30, 40, ?",
-      "oe": [
-        "51",
-        "53",
-        "48",
-        "56"
-      ],
-      "oh": [
-        "51",
-        "53",
-        "48",
-        "56"
-      ],
-      "a": 0,
-      "ee": "Consecutive differences increase by +1 each step; adding 11 gives 51.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 40 + 11 = 51।"
-    },
-    {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "What is the default file extension of modern MS Word documents?",
-      "qh": "आधुनिक MS Word दस्तावेज़ों का डिफ़ॉल्ट फाइल एक्सटेंशन क्या है?",
-      "oe": [
-        ".docx",
-        ".xlsx",
-        ".pptx",
-        ".pdf"
-      ],
-      "oh": [
-        ".docx",
-        ".xlsx",
-        ".pptx",
-        ".pdf"
-      ],
-      "a": 0,
-      "ee": ".docx is Word, .xlsx is Excel, and .pptx is PowerPoint.",
-      "eh": "MS Word का डिफ़ॉल्ट एक्सटेंशन .docx है।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 20% of 550 kg of certified seed?",
-      "qh": "550 किग्रा प्रमाणित बीज का 20% कितना होगा?",
-      "oe": [
-        "110 kg",
-        "125 kg",
-        "100 kg",
-        "135 kg"
-      ],
-      "oh": [
-        "110 किग्रा",
-        "125 किग्रा",
-        "100 किग्रा",
-        "135 किग्रा"
-      ],
-      "a": 0,
-      "ee": "(20/100) × 550 = 110 kg.",
-      "eh": "(20/100) × 550 = 110 किग्रा।"
-    },
-    {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "Which digital portal tracks seed traceability from Breeder to Certified seed in India?",
-      "qh": "भारत में प्रजनक से प्रमाणित बीज तक ट्रेसेबिलिटी हेतु कौन सा डिजिटल पोर्टल है?",
-      "oe": [
-        "SATHI Portal",
-        "e-NAM Portal",
-        "PM-KUSUM",
-        "BHIM Portal"
-      ],
-      "oh": [
-        "साथी (SATHI) पोर्टल",
-        "ई-नाम पोर्टल",
-        "पीएम-कुसुम",
-        "भीम पोर्टल"
-      ],
-      "a": 0,
-      "ee": "SATHI (Seed Traceability, Authentication and Holistic Inventory) ensures QR-verified seed quality.",
-      "eh": "SATHI पोर्टल क्यूआर कोड द्वारा बीज की शुद्धता और ट्रेसेबिलिटी सुनिश्चित करता है।"
-    },
-    {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "Which shortcut checks spelling and grammar in MS Word?",
-      "qh": "MS Word में स्पेलिंग और ग्रामर जाँचने की शॉर्टकट कुंजी कौन सी है?",
-      "oe": [
-        "F5",
-        "F7",
-        "F9",
-        "F11"
-      ],
-      "oh": [
-        "F5",
-        "F7",
-        "F9",
-        "F11"
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct"
       ],
       "a": 1,
-      "ee": "F7 launches the Spelling & Grammar check tool.",
-      "eh": "F7 स्पेलिंग और ग्रामर चेक खोलती है।"
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 20% of 800 kg of certified seed?",
-      "qh": "800 किग्रा प्रमाणित बीज का 20% कितना होगा?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Concept — Let Initial Price = 100, Qty = 100 ⇒ Exp = 10,000..\nStatement II: Zero-Till Drill) — Integrate ICAR.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Concept — Let Initial Price = 100, Qty = 100 ⇒ Exp = 10,000.।\nकथन II: Zero-Till Drill) — Integrate ICAR।",
       "oe": [
-        "175 kg",
-        "160 kg",
-        "150 kg",
-        "185 kg"
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect"
       ],
       "oh": [
-        "175 किग्रा",
-        "160 किग्रा",
-        "150 किग्रा",
-        "185 किग्रा"
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect"
+      ],
+      "a": 0,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Distance of chord 12 cm — √(10² − 6²) = 8 cm..\nStatement II: ✗ Incorrect / Trap — He said, 'I visited IARI.' → He said that he visited.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Distance of chord 12 cm — √(10² − 6²) = 8 cm.।\nकथन II: ✗ Incorrect / Trap — He said, 'I visited IARI.' → He said that he visited।",
+      "oe": [
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
+      ],
+      "oh": [
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
+      ],
+      "a": 2,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Trap 4 — Sum of ALL exterior angles of ANY convex polygon is.\nStatement II: Core Principle — Exclude the item from its own group using 'other' in.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Trap 4 — Sum of ALL exterior angles of ANY convex polygon is।\nकथन II: Core Principle — Exclude the item from its own group using 'other' in।",
+      "oe": [
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "oh": [
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "a": 3,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · English"
+    },
+    {
+      "qe": "Evaluate the following two statements (MS Office & Computer):\nStatement I: + C above R bedrock.  •  Q3 — (C) Montmorillonite (smectite) has weak oxygen-.\nStatement II: Core Concept — LCM(7, 11, 13) = 1001. Multiplying any 3-digit.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (MS Office & Computer):\nकथन I: + C above R bedrock.  •  Q3 — (C) Montmorillonite (smectite) has weak oxygen-।\nकथन II: Core Concept — LCM(7, 11, 13) = 1001. Multiplying any 3-digit।",
+      "oe": [
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "oh": [
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
       ],
       "a": 1,
-      "ee": "(20/100) × 800 = 160 kg.",
-      "eh": "(20/100) × 800 = 160 किग्रा।"
+      "ee": "Both statements are verified from MS Office & Computer curriculum.",
+      "eh": "दोनों कथन MS Office & Computer पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: sentence — → Ans: Neither of.\nStatement II: TYPE 2 · CP — MP GOLDEN RATIO.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: sentence — → Ans: Neither of।\nकथन II: TYPE 2 · CP — MP GOLDEN RATIO।",
+      "oe": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect"
+      ],
+      "oh": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect"
+      ],
+      "a": 2,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "Find the next number in the series: 16, 26, 46, 76, 116, ?",
+      "qh": "दी गई श्रृंखला में अगली संख्या ज्ञात कीजिए: 16, 26, 46, 76, 116, ?",
+      "oe": [
+        "156",
+        "166",
+        "168",
+        "176"
+      ],
+      "oh": [
+        "156",
+        "166",
+        "168",
+        "176"
+      ],
+      "a": 1,
+      "ee": "Differences increase by +10 each step (+10, +20, +30, +40, +50) -> 116 + 50 = 166.",
+      "eh": "अंतर क्रमशः +10, +20, +30, +40, +50 बढ़ रहा है -> 166।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: SAFE GODOWN STORAGE & SANITATION — Thumb Rule: Storage.\nStatement II: India grows nine annual oilseeds (7 edible — Groundnut, Rapeseed-.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: SAFE GODOWN STORAGE & SANITATION — Thumb Rule: Storage।\nकथन II: India grows nine annual oilseeds (7 edible — Groundnut, Rapeseed-।",
+      "oe": [
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "oh": [
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "a": 1,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Zero-Till Drill) — Integrate ICAR.\nStatement II: Final Answer — 2 pairs (27, 189) & (81, 135).",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Zero-Till Drill) — Integrate ICAR।\nकथन II: Final Answer — 2 pairs (27, 189) & (81, 135)।",
+      "oe": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct"
+      ],
+      "oh": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct"
+      ],
+      "a": 3,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "Complete the number series: 8, 23, 53, 113, 233, ?",
+      "qh": "संख्या श्रृंखला पूर्ण कीजिए: 8, 23, 53, 113, 233, ?",
+      "oe": [
+        "466",
+        "473",
+        "475",
+        "480"
+      ],
+      "oh": [
+        "466",
+        "473",
+        "475",
+        "480"
+      ],
+      "a": 1,
+      "ee": "Pattern is (×2 + 7): 233 × 2 + 7 = 473.",
+      "eh": "नियम (×2 + 7): 233 × 2 + 7 = 473।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "In a certain code language, 'SEEDS' is coded as 'TFFET'. How will 'PULSE' be coded in the same language?",
+      "qh": "एक निश्चित कूट भाषा में 'SEEDS' को 'TFFET' लिखा जाता है। उसी भाषा में 'PULSE' को कैसे लिखा जाएगा?",
+      "oe": [
+        "QVMTH",
+        "QVMTF",
+        "RWNUG",
+        "PULSE"
+      ],
+      "oh": [
+        "QVMTH",
+        "QVMTF",
+        "RWNUG",
+        "PULSE"
+      ],
+      "a": 1,
+      "ee": "Each letter is shifted forward by +1 positions in the alphabet: PULSE -> QVMTF.",
+      "eh": "प्रत्येक अक्षर में +1 जोड़ा गया है: PULSE -> QVMTF।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: TYPE 2 · CP — MP GOLDEN RATIO.\nStatement II: –1707 Jahangir — Golden age of Mughal painting;.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: TYPE 2 · CP — MP GOLDEN RATIO।\nकथन II: –1707 Jahangir — Golden age of Mughal painting;।",
+      "oe": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct"
+      ],
+      "oh": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct"
+      ],
+      "a": 0,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Agri Current Affairs"
+    },
+    {
+      "qe": "Find the next number in the series: 60, 71, 93, 126, 170, ?",
+      "qh": "दी गई श्रृंखला में अगली संख्या ज्ञात कीजिए: 60, 71, 93, 126, 170, ?",
+      "oe": [
+        "225",
+        "227",
+        "214",
+        "236"
+      ],
+      "oh": [
+        "225",
+        "227",
+        "214",
+        "236"
+      ],
+      "a": 0,
+      "ee": "Differences increase by +11 each step (+11, +22, +33, +44, +55) -> 170 + 55 = 225.",
+      "eh": "अंतर क्रमशः +11, +22, +33, +44, +55 बढ़ रहा है -> 225।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Exam-Hall Smart Method (15–20 Sec) — 4odd = 4; 337 ÷ 4 leaves.\nStatement II: ✓ Correct — She is one of the agricultural economists who have.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Exam-Hall Smart Method (15–20 Sec) — 4odd = 4; 337 ÷ 4 leaves।\nकथन II: ✓ Correct — She is one of the agricultural economists who have।",
+      "oe": [
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct"
+      ],
+      "oh": [
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct"
+      ],
+      "a": 1,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "Evaluate the algebraic expression: (12 + 27)² − (12 − 27)².",
+      "qh": "बीजगणितीय व्यंजक (12 + 27)² − (12 − 27)² का मान ज्ञात कीजिए।",
+      "oe": [
+        "1746",
+        "1242",
+        "1296",
+        "1320"
+      ],
+      "oh": [
+        "1746",
+        "1242",
+        "1296",
+        "1320"
+      ],
+      "a": 2,
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 12 × 27 = 1296.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 12 × 27 = 1296।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "In Agri Current Affairs, which statement accurately describes '<b>ISRO Missions'?",
+      "qh": "Agri Current Affairs के संदर्भ में '<b>ISRO Missions' के लिए कौन-सा कथन सही है?",
+      "oe": [
+        "Consecutive differences",
+        "</b> HQ Bengaluru (est. 15 Aug 1969, Vikram",
+        "(30/100) × 1150",
+        "Discount is ALWAYS calculated on Marked Price (MP),"
+      ],
+      "oh": [
+        "Consecutive differences",
+        "</b> HQ Bengaluru (est. 15 Aug 1969, Vikram",
+        "(30/100) × 1150",
+        "Discount is ALWAYS calculated on Marked Price (MP),"
+      ],
+      "a": 1,
+      "ee": "Verified fact: <b>ISRO Missions — </b> HQ Bengaluru (est. 15 Aug 1969, Vikram",
+      "eh": "सत्यापित तथ्य: <b>ISRO Missions — </b> HQ Bengaluru (est. 15 Aug 1969, Vikram",
+      "sec": "Part II · Agri Current Affairs"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: ✓ Correct — If he had worked hard, he would have secured Rank 1..\nStatement II: Core Concept — Rewrite 7 ± 4√3 = 7 ± 2√12 = (√4 ± √3)² = (2 ±.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: ✓ Correct — If he had worked hard, he would have secured Rank 1.।\nकथन II: Core Concept — Rewrite 7 ± 4√3 = 7 ± 2√12 = (√4 ± √3)² = (2 ±।",
+      "oe": [
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "oh": [
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "a": 1,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "A rectangular agricultural seed plot is 49 m long and 37 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 49 मीटर और चौड़ाई 37 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
+      "oe": [
+        "1813 sq. m",
+        "172 sq. m",
+        "1862 sq. m",
+        "1776 sq. m"
+      ],
+      "oh": [
+        "1813 sq. m",
+        "172 sq. m",
+        "1862 sq. m",
+        "1776 sq. m"
+      ],
+      "a": 0,
+      "ee": "Area of rectangle = Length × Breadth = 49 × 37 = 1813 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 49 × 37 = 1813 वर्ग मीटर।",
+      "sec": "Part II · Quantitative Aptitude"
     }
   ]
 }

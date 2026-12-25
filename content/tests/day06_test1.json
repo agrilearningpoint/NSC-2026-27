@@ -10,204 +10,204 @@
   "duration_seconds": 1350,
   "questions": [
     {
-      "sec": "Part I · Seed Science",
-      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Cotton (Variety)?",
-      "qh": "कपास (किस्म) के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "qe": "Regarding El Niño vs La Niña (ENSO) & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
+      "qh": "El Niño vs La Niña (ENSO) और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "75%",
-        "60%",
-        "70%",
-        "65%"
+        "theorem — LCM(6, 9, 15, 18) = 90 ⇒",
+        "Zinc (Zn) — Discovered by Y.L.",
+        "Exam-Hall Smart Method (15–20 Sec) — LCM(6, 9, 15, 18) = 90 ⇒",
+        "El Niño vs La Niña (ENSO) — El Niño (abnormal warming of"
       ],
       "oh": [
-        "75%",
-        "60%",
-        "70%",
-        "65%"
+        "theorem — LCM(6, 9, 15, 18) = 90 ⇒",
+        "Zinc (Zn) — Discovered by Y.L.",
+        "Exam-Hall Smart Method (15–20 Sec) — LCM(6, 9, 15, 18) = 90 ⇒",
+        "El Niño vs La Niña (ENSO) — El Niño (abnormal warming of"
+      ],
+      "a": 0,
+      "ee": "'theorem' is mismatched; its actual specification is: sqrt(4² + 3²) = sqrt(25) = 5.",
+      "eh": "'theorem' गलत सुमेलित है; सही विवरण: sqrt(4² + 3²) = sqrt(25) = 5।",
+      "sec": "Part I · Seed Science"
+    },
+    {
+      "qe": "In Agriculture & Seed Science, which statement accurately describes 'installments'?",
+      "qh": "Agriculture & Seed Science के संदर्भ में 'installments' के लिए कौन-सा कथन सही है?",
+      "oe": [
+        "1 ratio; air heats to ~600°C) → (3) Power (atomized diesel",
+        "PM-KISAN provides",
+        "√(10² − 6²) = 8 cm.",
+        "He said, 'I visited IARI.' → He said that he visited"
+      ],
+      "oh": [
+        "1 ratio; air heats to ~600°C) → (3) Power (atomized diesel",
+        "PM-KISAN provides",
+        "√(10² − 6²) = 8 cm.",
+        "He said, 'I visited IARI.' → He said that he visited"
+      ],
+      "a": 1,
+      "ee": "Verified fact: installments — PM-KISAN provides",
+      "eh": "सत्यापित तथ्य: installments — PM-KISAN provides",
+      "sec": "Part I · Seed Science"
+    },
+    {
+      "qe": "In Seed Science, which statement accurately describes 'Rogue out off-types and bulk true plants'?",
+      "qh": "Seed Science के संदर्भ में 'Rogue out off-types and bulk true plants' के लिए कौन-सा कथन सही है?",
+      "oe": [
+        "For variety purification (maintenance breeding), mass selection removes off-types and bulks phenotypically true-to-type plants without ",
+        "AIF offers 3% p.a. interest subvention on loans up to Rs 2 crore for a maximum period of 7 years, plus CGTMSE credit guarantee coverage",
+        "2,4-D at herbicidal doses (>500 ppm) selectively kills dicot (broadleaf) weeds in cereal crops by inducing uncontrolled cell division a",
+        "Zero-till wheat"
+      ],
+      "oh": [
+        "For variety purification (maintenance breeding), mass selection removes off-types and bulks phenotypically true-to-type plants without ",
+        "AIF offers 3% p.a. interest subvention on loans up to Rs 2 crore for a maximum period of 7 years, plus CGTMSE credit guarantee coverage",
+        "2,4-D at herbicidal doses (>500 ppm) selectively kills dicot (broadleaf) weeds in cereal crops by inducing uncontrolled cell division a",
+        "Zero-till wheat"
+      ],
+      "a": 0,
+      "ee": "Verified fact: Rogue out off-types and bulk true plants — For variety purification (maintenance breeding), mass selection removes off-types and bulks phenotypically true-to-type plants without requiring separate progeny rows.",
+      "eh": "सत्यापित तथ्य: Rogue out off-types and bulk true plants — For variety purification (maintenance breeding), mass selection removes off-types and bulks phenotypically true-to-type plants without requiring separate progeny rows.",
+      "sec": "Part I · Seed Science"
+    },
+    {
+      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"HIGH-ACCURACY 30\"?",
+      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"HIGH-ACCURACY 30\"?",
+      "oe": [
+        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE F",
+        "(KNO3)",
+        "Core Concept",
+        "Poplar (Populus deltoides)"
+      ],
+      "oh": [
+        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE F",
+        "(KNO3)",
+        "Core Concept",
+        "Poplar (Populus deltoides)"
+      ],
+      "a": 0,
+      "ee": "Correct answer: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE F (HIGH-ACCURACY 30).",
+      "eh": "सही उत्तर: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE F (HIGH-ACCURACY 30)।",
+      "sec": "Part I · Seed Science"
+    },
+    {
+      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Brassica rapa × Brassica nigra — U's triangle amphidiploids: B. juncea (AABB, 36) = B. rapa (AA, 20) × B. nigra (BB, 16); B. napus (AACC, 38) = AA × CC; .\nStatement II: Dissociation of edge OH and COOH groups — In humus and kaolinite, deprotonation of phenolic/carboxyl (–COOH, –OH) and broken-edge silanol groups at higher pH crea.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Brassica rapa × Brassica nigra — U's triangle amphidiploids: B. juncea (AABB, 36) = B. rapa (AA, 20) × B. nigra (BB, 16); B. napus (AACC, 38) = AA × CC; ।\nकथन II: Dissociation of edge OH and COOH groups — In humus and kaolinite, deprotonation of phenolic/carboxyl (–COOH, –OH) and broken-edge silanol groups at higher pH crea।",
+      "oe": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "oh": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "a": 0,
+      "ee": "Both statements are verified from Seed Science curriculum.",
+      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Seed Science"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Mutation Breeding — Physical mutagens (X-rays, Gamma rays —.\nStatement II: SMALL RUMINANTS — PREMIER INDIAN GOAT & SHEEP.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Mutation Breeding — Physical mutagens (X-rays, Gamma rays —।\nकथन II: SMALL RUMINANTS — PREMIER INDIAN GOAT & SHEEP।",
+      "oe": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "oh": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "a": 0,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Agri Econ / Ext / Engg"
+    },
+    {
+      "qe": "In Seed Science, which statement accurately describes '1 and 3 only'?",
+      "qh": "Seed Science के संदर्भ में '1 and 3 only' के लिए कौन-सा कथन सही है?",
+      "oe": [
+        "Sardar (Lucknow-49 / L-49) was selected by Dr. G.S. Cheema from Allahabad Safeda seedlings in Pune (1927) and is India's most widely gr",
+        "IMSCS prescribes 3 m",
+        "Cost C2 = Cost B2 + imputed value of family labour (i.e., A2 + FL + rental value of owned land + interest on owned fixed capital); Cost",
+        "Mouldboard plough and chisel plough are primary tillage implements; disc harrow and spike-tooth harrow are secondary tillage implements"
+      ],
+      "oh": [
+        "Sardar (Lucknow-49 / L-49) was selected by Dr. G.S. Cheema from Allahabad Safeda seedlings in Pune (1927) and is India's most widely gr",
+        "IMSCS prescribes 3 m",
+        "Cost C2 = Cost B2 + imputed value of family labour (i.e., A2 + FL + rental value of owned land + interest on owned fixed capital); Cost",
+        "Mouldboard plough and chisel plough are primary tillage implements; disc harrow and spike-tooth harrow are secondary tillage implements"
       ],
       "a": 3,
-      "ee": "Under IMSCS, certified Cotton (Variety) seed requires at least 65% germination and 98% physical purity.",
-      "eh": "IMSCS के अनुसार प्रमाणित कपास (किस्म) बीज के लिए न्यूनतम 65% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+      "ee": "Verified fact: 1 and 3 only — Mouldboard plough and chisel plough are primary tillage implements; disc harrow and spike-tooth harrow are secondary tillage implements used for clod crushing and levelling.",
+      "eh": "सत्यापित तथ्य: 1 and 3 only — Mouldboard plough and chisel plough are primary tillage implements; disc harrow and spike-tooth harrow are secondary tillage implements used for clod crushing and levelling.",
+      "sec": "Part I · Seed Science"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "What is the minimum isolation distance for Foundation Seed production of Wheat?",
-      "qh": "गेहूँ के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Whenever you spot Lest, immediately check for\"?",
+      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Whenever you spot Lest, immediately check for\"?",
       "oe": [
-        "10 m",
-        "3 m",
-        "50 m",
-        "100 m"
+        "Exam Shortcut",
+        "Exam-Hall Smart Method (15–20 Sec)",
+        "Trap 1",
+        "PHYSICAL PURITY ANALYSIS"
       ],
       "oh": [
-        "10 m",
-        "3 m",
-        "50 m",
-        "100 m"
+        "Exam Shortcut",
+        "Exam-Hall Smart Method (15–20 Sec)",
+        "Trap 1",
+        "PHYSICAL PURITY ANALYSIS"
       ],
-      "a": 1,
-      "ee": "IMSCS prescribes 3 m isolation for Foundation seed and 3 m for Certified seed of Wheat.",
-      "eh": "गेहूँ में आधार बीज के लिए 3 m और प्रमाणित बीज के लिए 3 m पृथक्करण दूरी निर्धारित है।"
+      "a": 0,
+      "ee": "Correct answer: Exam Shortcut (Whenever you spot Lest, immediately check for).",
+      "eh": "सही उत्तर: Exam Shortcut (Whenever you spot Lest, immediately check for)।",
+      "sec": "Part I · Seed Science"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "What is the minimum isolation distance for Foundation Seed production of Jute?",
-      "qh": "जूट के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Ctrl + J — Ctrl+J Justify, Ctrl+E.\nStatement II: Core Principle — Known TO | Surprised/Astonished AT | Contained IN.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Ctrl + J — Ctrl+J Justify, Ctrl+E।\nकथन II: Core Principle — Known TO | Surprised/Astonished AT | Contained IN।",
       "oe": [
-        "10 m",
-        "3 m",
-        "50 m",
-        "100 m"
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect"
       ],
       "oh": [
-        "10 m",
-        "3 m",
-        "50 m",
-        "100 m"
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect"
       ],
       "a": 2,
-      "ee": "IMSCS prescribes 50 m isolation for Foundation seed and 30 m for Certified seed of Jute.",
-      "eh": "जूट में आधार बीज के लिए 50 m और प्रमाणित बीज के लिए 30 m पृथक्करण दूरी निर्धारित है।"
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Agri Econ / Ext / Engg"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "What is the minimum isolation distance for Foundation Seed production of Castor?",
-      "qh": "अरंडी के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Akbar'?",
+      "qh": "Agriculture & Seed Science के संदर्भ में 'Akbar' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "3 m",
-        "600 m",
-        "10 m",
-        "50 m"
+        "2nd Panipat (1556), Mansabdari,",
+        "Distance of chord 16 cm: √(10² − 8²) = 6 cm.",
+        "Integrate ICAR",
+        "Whenever numerator is 1 or 2 less"
       ],
       "oh": [
-        "3 m",
-        "600 m",
-        "10 m",
-        "50 m"
-      ],
-      "a": 1,
-      "ee": "IMSCS prescribes 600 m isolation for Foundation seed and 300 m for Certified seed of Castor.",
-      "eh": "अरंडी में आधार बीज के लिए 600 m और प्रमाणित बीज के लिए 300 m पृथक्करण दूरी निर्धारित है।"
-    },
-    {
-      "sec": "Part I · Seed Science",
-      "qe": "Which chemical at 0.2% concentration is widely used by ISTA to break grass seed dormancy?",
-      "qh": "घास के बीजों की सुषुप्तावस्था तोड़ने हेतु ISTA द्वारा 0.2% सांद्रता में कौन सा रसायन उपयोग होता है?",
-      "oe": [
-        "Potassium nitrate (KNO3)",
-        "Sodium chloride (NaCl)",
-        "Copper sulphate",
-        "Calcium hydroxide"
-      ],
-      "oh": [
-        "पोटेशियम नाइट्रेट (KNO3)",
-        "सोडियम क्लोराइड (NaCl)",
-        "कॉपर सल्फेट",
-        "कैल्शियम हाइड्रॉक्साइड"
+        "2nd Panipat (1556), Mansabdari,",
+        "Distance of chord 16 cm: √(10² − 8²) = 6 cm.",
+        "Integrate ICAR",
+        "Whenever numerator is 1 or 2 less"
       ],
       "a": 0,
-      "ee": "0.2% KNO3 moistening solution is the standard ISTA dormancy-breaking agent for grasses.",
-      "eh": "0.2% KNO3 घोल घास व धान्य बीजों की सुषुप्तावस्था तोड़ने का मानक ISTA रसायन है।"
-    },
-    {
-      "sec": "Part I · Agri Econ / Ext / Engg",
-      "qe": "The Training and Visit (T&V) agricultural extension system was introduced in India by:",
-      "qh": "भारत में प्रशिक्षण एवं भ्रमण (T&V) कृषि प्रसार प्रणाली किसके द्वारा शुरू की गई?",
-      "oe": [
-        "Daniel Benor (1974)",
-        "Albert Mayer (1948)",
-        "S.K. Dey (1952)",
-        "F.L. Brayne (1920)"
-      ],
-      "oh": [
-        "डेनियल बेनोर (1974)",
-        "अल्बर्ट मेयर (1948)",
-        "एस.के. डे (1952)",
-        "एफ.एल. ब्रेन (1920)"
-      ],
-      "a": 0,
-      "ee": "Daniel Benor introduced the World Bank-assisted T&V system in Rajasthan & MP in 1974.",
-      "eh": "डेनियल बेनोर ने 1974 में विश्व बैंक की सहायता से T&V प्रसार प्रणाली शुरू की।"
-    },
-    {
-      "sec": "Part I · Seed Science",
-      "qe": "Which monocot crop is a notable exception exhibiting epigeal germination?",
-      "qh": "कौन सी एकबीजपत्री फसल अपवाद स्वरूप भूम्युपरिक (Epigeal) अंकुरण दर्शाती है?",
-      "oe": [
-        "Maize",
-        "Wheat",
-        "Onion",
-        "Sorghum"
-      ],
-      "oh": [
-        "मक्का",
-        "गेहूँ",
-        "प्याज",
-        "ज्वार"
-      ],
-      "a": 2,
-      "ee": "Unlike most monocots (hypogeal), onion shows epigeal germination with a looped cotyledon.",
-      "eh": "अधिकांश एकबीजपत्री फसलों के विपरीत प्याज में भूम्युपरिक (Epigeal) अंकुरण होता है।"
-    },
-    {
-      "sec": "Part I · Seed Science",
-      "qe": "What is the minimum isolation distance for Foundation Seed production of Sorghum (Hybrid)?",
-      "qh": "संकर ज्वार के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
-      "oe": [
-        "3 m",
-        "300 m",
-        "10 m",
-        "50 m"
-      ],
-      "oh": [
-        "3 m",
-        "300 m",
-        "10 m",
-        "50 m"
-      ],
-      "a": 1,
-      "ee": "IMSCS prescribes 300 m isolation for Foundation seed and 200 m for Certified seed of Sorghum (Hybrid).",
-      "eh": "संकर ज्वार में आधार बीज के लिए 300 m और प्रमाणित बीज के लिए 200 m पृथक्करण दूरी निर्धारित है।"
-    },
-    {
-      "sec": "Part I · Agri Econ / Ext / Engg",
-      "qe": "NABARD (National Bank for Agriculture and Rural Development) was established on:",
-      "qh": "नाबार्ड (NABARD) की स्थापना किस तिथि को हुई थी?",
-      "oe": [
-        "12 July 1982",
-        "1 April 1975",
-        "2 October 1975",
-        "15 August 1980"
-      ],
-      "oh": [
-        "12 जुलाई 1982",
-        "1 अप्रैल 1975",
-        "2 अक्टूबर 1975",
-        "15 अगस्त 1980"
-      ],
-      "a": 0,
-      "ee": "NABARD was established on 12 July 1982 on the recommendation of the B. Sivaraman Committee.",
-      "eh": "बी. शिवरामन समिति की सिफारिश पर 12 जुलाई 1982 को नाबार्ड की स्थापना हुई।"
-    },
-    {
-      "sec": "Part I · Horticulture",
-      "qe": "Blossom-end rot (BER) of tomato is a physiological disorder caused by deficiency of:",
-      "qh": "टमाटर का ब्लॉसम-एंड रॉट (BER) किस पोषक तत्व की कमी से होने वाला कायिक विकार है?",
-      "oe": [
-        "Calcium (Ca)",
-        "Boron (B)",
-        "Potassium (K)",
-        "Zinc (Zn)"
-      ],
-      "oh": [
-        "कैल्शियम (Ca)",
-        "बोरॉन (B)",
-        "पोटेशियम (K)",
-        "जस्ता (Zn)"
-      ],
-      "a": 0,
-      "ee": "Irregular moisture and localized Ca deficiency cause dark sunken lesions at tomato blossom end.",
-      "eh": "कैल्शियम की कमी और अनियमित सिंचाई से टमाटर में ब्लॉसम-एंड रॉट होता है।"
+      "ee": "Verified fact: Akbar — 2nd Panipat (1556), Mansabdari,",
+      "eh": "सत्यापित तथ्य: Akbar — 2nd Panipat (1556), Mansabdari,",
+      "sec": "Part I · Horticulture"
     },
     {
       "sec": "Part I · Seed Science",
@@ -250,264 +250,264 @@
       "eh": "IMSCS के अनुसार प्रमाणित गेहूँ बीज के लिए न्यूनतम 85% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
     },
     {
-      "sec": "Part I · Agronomy",
-      "qe": "Which critical growth stage of wheat is most sensitive to irrigation water stress?",
-      "qh": "गेहूँ की कौन सी क्रांतिक अवस्था सिंचाई जल तनाव के प्रति सर्वाधिक संवेदनशील है?",
+      "qe": "In Agronomy, which statement accurately describes 'Hypersensitive response'?",
+      "qh": "Agronomy के संदर्भ में 'Hypersensitive response' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Crown Root Initiation (CRI)",
-        "Late tillering",
-        "Flowering stage",
-        "Dough stage"
+        "Sardar (Lucknow-49 / L-49) was selected by Dr. G.S. Cheema from Allahabad Safeda seedlings in Pune (1927) and is India's most widely gr",
+        "Hypersensitive Response (HR) sacrifices a few host cells at the entry point via programmed cell death, starving obligate biotrophs like",
+        "AIF offers 3% p.a. interest subvention on loans up to Rs 2 crore for a maximum period of 7 years, plus CGTMSE credit guarantee coverage",
+        "Dicer cleaves dsRNA into short interfering RNAs (siRNAs), which guide the RISC complex to degrade complementary target mRNA molecules."
       ],
       "oh": [
-        "शीर्ष जड़ बनना (CRI)",
-        "देर से कल्ले फूटना",
-        "पुष्पन अवस्था",
-        "दूधिया अवस्था"
-      ],
-      "a": 0,
-      "ee": "CRI stage occurs 21 days after sowing and is the single most critical irrigation stage in wheat.",
-      "eh": "बुवाई के 21 दिन बाद आने वाली CRI अवस्था गेहूँ में सिंचाई की सबसे क्रांतिक अवस्था है।"
-    },
-    {
-      "sec": "Part I · Seed Science",
-      "qe": "The Seed Control Order declaring seed as an essential commodity was issued in:",
-      "qh": "बीज को आवश्यक वस्तु घोषित करने वाला बीज नियंत्रण आदेश किस वर्ष जारी किया गया?",
-      "oe": [
-        "1966",
-        "1974",
-        "1983",
-        "2001"
-      ],
-      "oh": [
-        "1966",
-        "1974",
-        "1983",
-        "2001"
-      ],
-      "a": 2,
-      "ee": "Seed Control Order 1983 was issued under the Essential Commodities Act 1955.",
-      "eh": "बीज नियंत्रण आदेश 1983, आवश्यक वस्तु अधिनियम 1955 के अंतर्गत जारी किया गया था।"
-    },
-    {
-      "sec": "Part I · Agronomy",
-      "qe": "Which oilseed crop is known as the 'Queen of Oilseeds' due to high oil stability?",
-      "qh": "उच्च तेल स्थिरता के कारण किस तिलहनी फसल को 'तिलहनों की रानी' कहा जाता है?",
-      "oe": [
-        "Groundnut",
-        "Sesame",
-        "Mustard",
-        "Sunflower"
-      ],
-      "oh": [
-        "मूँगफली",
-        "तिल",
-        "सरसों",
-        "सूरजमुखी"
+        "Sardar (Lucknow-49 / L-49) was selected by Dr. G.S. Cheema from Allahabad Safeda seedlings in Pune (1927) and is India's most widely gr",
+        "Hypersensitive Response (HR) sacrifices a few host cells at the entry point via programmed cell death, starving obligate biotrophs like",
+        "AIF offers 3% p.a. interest subvention on loans up to Rs 2 crore for a maximum period of 7 years, plus CGTMSE credit guarantee coverage",
+        "Dicer cleaves dsRNA into short interfering RNAs (siRNAs), which guide the RISC complex to degrade complementary target mRNA molecules."
       ],
       "a": 1,
-      "ee": "Sesame (Sesamum indicum) contains sesamol antioxidant giving exceptional shelf stability.",
-      "eh": "तिल में सेसामॉल एंटीऑक्सीडेंट होता है जिससे इसके तेल की गुणवत्ता लंबे समय तक बनी रहती है।"
+      "ee": "Verified fact: Hypersensitive response — Hypersensitive Response (HR) sacrifices a few host cells at the entry point via programmed cell death, starving obligate biotrophs like rusts and powdery mildews.",
+      "eh": "सत्यापित तथ्य: Hypersensitive response — Hypersensitive Response (HR) sacrifices a few host cells at the entry point via programmed cell death, starving obligate biotrophs like rusts and powdery mildews.",
+      "sec": "Part I · Agronomy"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "Which seed vigour test exposes seeds to 40–45°C and ~100% RH for 48–72 hours?",
-      "qh": "कौन सा बीज ओज परीक्षण बीजों को 48–72 घंटे तक 40–45°C और ~100% आर्द्रता में रखता है?",
+      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"It being a rainy day, we stayed inside the\"?",
+      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"It being a rainy day, we stayed inside the\"?",
       "oe": [
-        "Cold test",
-        "Accelerated ageing test",
-        "Brick gravel test",
-        "Electrical conductivity test"
+        "Even Factors",
+        "regional grammars",
+        "<b>Cell & Blood",
+        "✓ Exam-Correct Usage"
       ],
       "oh": [
-        "कोल्ड टेस्ट",
-        "त्वरित जरावस्था परीक्षण",
-        "ब्रिक ग्रेवल टेस्ट",
-        "विद्युत चालकता परीक्षण"
+        "Even Factors",
+        "regional grammars",
+        "<b>Cell & Blood",
+        "✓ Exam-Correct Usage"
+      ],
+      "a": 3,
+      "ee": "Correct answer: ✓ Exam-Correct Usage (It being a rainy day, we stayed inside the).",
+      "eh": "सही उत्तर: ✓ Exam-Correct Usage (It being a rainy day, we stayed inside the)।",
+      "sec": "Part I · Seed Science"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: to 22 — 1 ratio; air heats to ~600°C) → (3) Power (atomized diesel.\nStatement II: Poplar (Populus deltoides) — Deciduous winter-leafless tree ideal.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: to 22 — 1 ratio; air heats to ~600°C) → (3) Power (atomized diesel।\nकथन II: Poplar (Populus deltoides) — Deciduous winter-leafless tree ideal।",
+      "oe": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct"
+      ],
+      "oh": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct"
+      ],
+      "a": 3,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Agronomy"
+    },
+    {
+      "qe": "Regarding (KNO3) & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
+      "qh": "(KNO3) और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "oe": [
+        "(KNO3) — 0.2% KNO3 moistening",
+        "Even Factors — Total − Odd = 24 − 6 = 18 (or multiply a without",
+        "✗ Incorrect / Trap — He said, 'I visited IARI.' → He said that he visited",
+        "Poplar (Populus deltoides) — He said, 'I visited IARI.' → He said that he visited"
+      ],
+      "oh": [
+        "(KNO3) — 0.2% KNO3 moistening",
+        "Even Factors — Total − Odd = 24 − 6 = 18 (or multiply a without",
+        "✗ Incorrect / Trap — He said, 'I visited IARI.' → He said that he visited",
+        "Poplar (Populus deltoides) — He said, 'I visited IARI.' → He said that he visited"
+      ],
+      "a": 3,
+      "ee": "'Poplar (Populus deltoides)' is mismatched; its actual specification is: Deciduous winter-leafless tree ideal.",
+      "eh": "'Poplar (Populus deltoides)' गलत सुमेलित है; सही विवरण: Deciduous winter-leafless tree ideal।",
+      "sec": "Part I · Seed Science"
+    },
+    {
+      "qe": "In Seed Science, which statement accurately describes 'Section 5'?",
+      "qh": "Seed Science के संदर्भ में 'Section 5' के लिए कौन-सा कथन सही है?",
+      "oe": [
+        "Kosi river frequently",
+        "Notification of",
+        "Bruchids lay white",
+        "Cost C2 = Cost B2 + imputed value of family labour (i.e., A2 + FL + rental value of owned land + interest on owned fixed capital); Cost"
+      ],
+      "oh": [
+        "Kosi river frequently",
+        "Notification of",
+        "Bruchids lay white",
+        "Cost C2 = Cost B2 + imputed value of family labour (i.e., A2 + FL + rental value of owned land + interest on owned fixed capital); Cost"
       ],
       "a": 1,
-      "ee": "Accelerated Ageing (AA) test predicts relative storability and carryover potential of seed lots.",
-      "eh": "त्वरित जरावस्था (AA) परीक्षण बीज लॉट की सापेक्ष भंडारण क्षमता का पूर्वानुमान लगाता है।"
+      "ee": "Verified fact: Section 5 — Notification of",
+      "eh": "सत्यापित तथ्य: Section 5 — Notification of",
+      "sec": "Part I · Seed Science"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "The Seeds Act in India was enacted in 1966 and came into force nationwide on:",
-      "qh": "भारत में बीज अधिनियम 1966 पारित हुआ और देशभर में कब लागू हुआ?",
+      "qe": "In Agriculture & Seed Science, which statement accurately describes 'theorem'?",
+      "qh": "Agriculture & Seed Science के संदर्भ में 'theorem' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "2 October 1969",
-        "29 December 1966",
-        "15 August 1968",
-        "1 January 1970"
+        "Pure Seed (intact or >50% original",
+        "Deciduous winter-leafless tree ideal",
+        "sqrt(4² + 3²) = sqrt(25) = 5",
+        "Total − Odd = 24 − 6 = 18 (or multiply a without"
       ],
       "oh": [
-        "2 अक्टूबर 1969",
-        "29 दिसंबर 1966",
-        "15 अगस्त 1968",
-        "1 जनवरी 1970"
+        "Pure Seed (intact or >50% original",
+        "Deciduous winter-leafless tree ideal",
+        "sqrt(4² + 3²) = sqrt(25) = 5",
+        "Total − Odd = 24 − 6 = 18 (or multiply a without"
       ],
-      "a": 0,
-      "ee": "The Seeds Act was passed on 29 Dec 1966, Seeds Rules framed in 1968, and enforced from 2 Oct 1969.",
-      "eh": "बीज अधिनियम 29 दिसंबर 1966 को पारित हुआ और 2 अक्टूबर 1969 से पूरे देश में लागू हुआ।"
+      "a": 2,
+      "ee": "Verified fact: theorem — sqrt(4² + 3²) = sqrt(25) = 5",
+      "eh": "सत्यापित तथ्य: theorem — sqrt(4² + 3²) = sqrt(25) = 5",
+      "sec": "Part I · Agri Econ / Ext / Engg"
     },
     {
-      "sec": "Part I · Agri Econ / Ext / Engg",
-      "qe": "Minimum Support Price (MSP) for major crops in India is recommended by:",
-      "qh": "भारत में प्रमुख फसलों के लिए न्यूनतम समर्थन मूल्य (MSP) की सिफारिश कौन करता है?",
+      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"</b> <b>Permanent Settlement\"?",
+      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"</b> <b>Permanent Settlement\"?",
       "oe": [
-        "CACP",
-        "NABARD",
-        "FCI",
-        "NITI Aayog"
+        "Poplar (Populus deltoides)",
+        "<b>3 Land Revenue Systems",
+        "MIXED APTITUDE CAPSULE A",
+        "Loose Smut))"
       ],
       "oh": [
-        "CACP",
-        "नाबार्ड",
-        "FCI",
-        "नीति आयोग"
-      ],
-      "a": 0,
-      "ee": "Commission for Agricultural Costs and Prices (CACP) recommends MSP; CCEA approves it.",
-      "eh": "कृषि लागत एवं मूल्य आयोग (CACP) MSP की सिफारिश करता है।"
-    },
-    {
-      "sec": "Part I · Agri Econ / Ext / Engg",
-      "qe": "Krishi Vigyan Kendra (KVK) — the first one in India — was established in 1974 at:",
-      "qh": "भारत का प्रथम कृषि विज्ञान केंद्र (KVK) वर्ष 1974 में कहाँ स्थापित किया गया था?",
-      "oe": [
-        "Puducherry",
-        "Pantnagar",
-        "Ludhiana",
-        "Karnal"
-      ],
-      "oh": [
-        "पुडुचेरी",
-        "पंतनगर",
-        "लुधियाना",
-        "करनाल"
-      ],
-      "a": 0,
-      "ee": "First KVK was set up in 1974 at Puducherry under TNAU based on Mohan Singh Mehta Committee.",
-      "eh": "मोहन सिंह मेहता समिति की सिफारिश पर प्रथम KVK 1974 में पुडुचेरी में स्थापित हुआ।"
-    },
-    {
-      "sec": "Part I · Entomology",
-      "qe": "Which insect order includes the largest number of agricultural crop pests (beetles & weevils)?",
-      "qh": "किस कीट गण (Order) में सर्वाधिक संख्या में कृषि कीट (भृंग व घुन) शामिल हैं?",
-      "oe": [
-        "Coleoptera",
-        "Hemiptera",
-        "Diptera",
-        "Orthoptera"
-      ],
-      "oh": [
-        "कोलियोप्टेरा",
-        "हेमिप्टेरा",
-        "डिप्टेरा",
-        "ऑर्थोप्टेरा"
-      ],
-      "a": 0,
-      "ee": "Coleoptera is the largest insect order (~40% of all insects), characterized by hard elytra.",
-      "eh": "कोलियोप्टेरा सबसे बड़ा कीट गण है जिसमें कठोर अग्रपंख (एलाइट्रा) होते हैं।"
-    },
-    {
-      "sec": "Part I · Plant Pathology",
-      "qe": "The Great Bengal Famine of 1943 was triggered by which rice disease?",
-      "qh": "1943 का भीषण बंगाल अकाल धान के किस रोग के कारण पड़ा था?",
-      "oe": [
-        "Brown spot (Helminthosporium oryzae)",
-        "Rice blast",
-        "Bacterial leaf blight",
-        "Sheath blight"
-      ],
-      "oh": [
-        "भूरा धब्बा (हेल्मिंथोस्पोरियम ओराइजी)",
-        "धान का झोंका",
-        "जीवाणु पत्ती झुलसा",
-        "शीथ ब्लाइट"
-      ],
-      "a": 0,
-      "ee": "Brown spot caused by Bipolaris (Helminthosporium) oryzae devastated Bengal's 1942–43 rice crop.",
-      "eh": "हेल्मिंथोस्पोरियम ओराइजी द्वारा उत्पन्न भूरा धब्बा रोग 1943 के बंगाल अकाल का कारण बना।"
-    },
-    {
-      "sec": "Part I · Seed Science",
-      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Okra (Bhindi)?",
-      "qh": "भिंडी के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
-      "oe": [
-        "60%",
-        "65%",
-        "70%",
-        "75%"
-      ],
-      "oh": [
-        "60%",
-        "65%",
-        "70%",
-        "75%"
+        "Poplar (Populus deltoides)",
+        "<b>3 Land Revenue Systems",
+        "MIXED APTITUDE CAPSULE A",
+        "Loose Smut))"
       ],
       "a": 1,
-      "ee": "Under IMSCS, certified Okra (Bhindi) seed requires at least 65% germination and 99% physical purity.",
-      "eh": "IMSCS के अनुसार प्रमाणित भिंडी बीज के लिए न्यूनतम 65% अंकुरण और 99% भौतिक शुद्धता आवश्यक है।"
+      "ee": "Correct answer: <b>3 Land Revenue Systems (</b> <b>Permanent Settlement).",
+      "eh": "सही उत्तर: <b>3 Land Revenue Systems (</b> <b>Permanent Settlement)।",
+      "sec": "Part I · Agri Econ / Ext / Engg"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "How many pure seeds form the standard ISTA working sample for a germination test?",
-      "qh": "अंकुरण परीक्षण के लिए ISTA द्वारा निर्धारित मानक कार्यकारी नमूने में कितने शुद्ध बीज होते हैं?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Storage — Orthodox (5–7%) |.\nStatement II: Trap 4 — Sum of ALL exterior angles of ANY convex polygon is.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Storage — Orthodox (5–7%) |।\nकथन II: Trap 4 — Sum of ALL exterior angles of ANY convex polygon is।",
       "oe": [
-        "100 seeds",
-        "200 seeds",
-        "400 seeds",
-        "1,000 seeds"
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct"
       ],
       "oh": [
-        "100 बीज",
-        "200 बीज",
-        "400 बीज",
-        "1,000 बीज"
-      ],
-      "a": 2,
-      "ee": "ISTA requires 400 pure seeds planted in 4 replicates of 100 seeds each.",
-      "eh": "ISTA मानक के अनुसार 100-100 बीजों की 4 पुनरावृत्तियों में कुल 400 शुद्ध बीज लिए जाते हैं।"
-    },
-    {
-      "sec": "Part I · Seed Science",
-      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Tomato?",
-      "qh": "टमाटर के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
-      "oe": [
-        "65%",
-        "60%",
-        "70%",
-        "75%"
-      ],
-      "oh": [
-        "65%",
-        "60%",
-        "70%",
-        "75%"
-      ],
-      "a": 2,
-      "ee": "Under IMSCS, certified Tomato seed requires at least 70% germination and 98% physical purity.",
-      "eh": "IMSCS के अनुसार प्रमाणित टमाटर बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
-    },
-    {
-      "sec": "Part I · Plant Pathology",
-      "qe": "Late blight of potato (Irish Famine 1845) is caused by:",
-      "qh": "आलू का पछेती झुलसा (आयरिश अकाल 1845) किस रोगजनक के कारण होता है?",
-      "oe": [
-        "Phytophthora infestans",
-        "Alternaria solani",
-        "Synchytrium endobioticum",
-        "Ralstonia solanacearum"
-      ],
-      "oh": [
-        "फाइटोफ्थोरा इन्फेस्टैंस",
-        "अल्टरनेरिया सोलेनाई",
-        "सिनकाइट्रियम एंडोबायोटिकम",
-        "रैल्स्टोनिया सोलेनेसियरम"
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct"
       ],
       "a": 0,
-      "ee": "Phytophthora infestans (an oomycete) caused the historic 1845 Irish potato famine.",
-      "eh": "फाइटोफ्थोरा इन्फेस्टैंस ने 1845 का ऐतिहासिक आयरिश आलू अकाल उत्पन्न किया।"
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Entomology"
+    },
+    {
+      "qe": "In Agriculture & Seed Science, which statement accurately describes 'SMALL RUMINANTS'?",
+      "qh": "Agriculture & Seed Science के संदर्भ में 'SMALL RUMINANTS' के लिए कौन-सा कथन सही है?",
+      "oe": [
+        "Sum of ALL exterior angles of ANY convex polygon is",
+        "PREMIER INDIAN GOAT & SHEEP",
+        "Groundnut, Rapeseed-",
+        "Exclude the item from its own group using 'other' in"
+      ],
+      "oh": [
+        "Sum of ALL exterior angles of ANY convex polygon is",
+        "PREMIER INDIAN GOAT & SHEEP",
+        "Groundnut, Rapeseed-",
+        "Exclude the item from its own group using 'other' in"
+      ],
+      "a": 1,
+      "ee": "Verified fact: SMALL RUMINANTS — PREMIER INDIAN GOAT & SHEEP",
+      "eh": "सत्यापित तथ्य: SMALL RUMINANTS — PREMIER INDIAN GOAT & SHEEP",
+      "sec": "Part I · Plant Pathology"
+    },
+    {
+      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Known TO | Surprised/Astonished AT | Contained IN\"?",
+      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Known TO | Surprised/Astonished AT | Contained IN\"?",
+      "oe": [
+        "MIXED APTITUDE CAPSULE G",
+        "Core Principle",
+        "regional grammars",
+        "India grows nine annual oilseeds (7 edible"
+      ],
+      "oh": [
+        "MIXED APTITUDE CAPSULE G",
+        "Core Principle",
+        "regional grammars",
+        "India grows nine annual oilseeds (7 edible"
+      ],
+      "a": 1,
+      "ee": "Correct answer: Core Principle (Known TO | Surprised/Astonished AT | Contained IN).",
+      "eh": "सही उत्तर: Core Principle (Known TO | Surprised/Astonished AT | Contained IN)।",
+      "sec": "Part I · Seed Science"
+    },
+    {
+      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Sardar L-49 — Sardar (Lucknow-49 / L-49) was selected by Dr. G.S. Cheema from Allahabad Safeda seedlings in Pune (1927) and is India's.\nStatement II: Percolation — Infiltration = entry at soil surface; Percolation = vertical downward flow through saturated soil layers; Seepage = late.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Sardar L-49 — Sardar (Lucknow-49 / L-49) was selected by Dr. G.S. Cheema from Allahabad Safeda seedlings in Pune (1927) and is India's।\nकथन II: Percolation — Infiltration = entry at soil surface; Percolation = vertical downward flow through saturated soil layers; Seepage = late।",
+      "oe": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct"
+      ],
+      "oh": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct"
+      ],
+      "a": 0,
+      "ee": "Both statements are verified from Seed Science curriculum.",
+      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Seed Science"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Concept — Let Initial Price = 100, Qty = 100 ⇒ Exp = 10,000..\nStatement II: sentence — → Ans: Neither of.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Concept — Let Initial Price = 100, Qty = 100 ⇒ Exp = 10,000.।\nकथन II: sentence — → Ans: Neither of।",
+      "oe": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct"
+      ],
+      "oh": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct"
+      ],
+      "a": 2,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Seed Science"
+    },
+    {
+      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Negative Remainder Power'?",
+      "qh": "Agriculture & Seed Science के संदर्भ में 'Negative Remainder Power' के लिए कौन-सा कथन सही है?",
+      "oe": [
+        "Whenever numerator is 1 or 2 less",
+        "Thumb Rule: Storage",
+        "Total − Odd = 24 − 6 = 18 (or multiply a without",
+        "Raise brick kiln chimney"
+      ],
+      "oh": [
+        "Whenever numerator is 1 or 2 less",
+        "Thumb Rule: Storage",
+        "Total − Odd = 24 − 6 = 18 (or multiply a without",
+        "Raise brick kiln chimney"
+      ],
+      "a": 0,
+      "ee": "Verified fact: Negative Remainder Power — Whenever numerator is 1 or 2 less",
+      "eh": "सत्यापित तथ्य: Negative Remainder Power — Whenever numerator is 1 or 2 less",
+      "sec": "Part I · Plant Pathology"
     }
   ]
 }

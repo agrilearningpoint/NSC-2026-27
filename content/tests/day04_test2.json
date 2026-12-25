@@ -10,164 +10,164 @@
   "duration_seconds": 1200,
   "questions": [
     {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 6, 13, 21, 30, 40, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 6, 13, 21, 30, 40, ?",
+      "qe": "Complete the number series: 4, 15, 37, 81, 169, ?",
+      "qh": "संख्या श्रृंखला पूर्ण कीजिए: 4, 15, 37, 81, 169, ?",
       "oe": [
-        "51",
-        "53",
-        "48",
-        "56"
+        "345",
+        "338",
+        "352",
+        "347"
       ],
       "oh": [
-        "51",
-        "53",
-        "48",
-        "56"
+        "345",
+        "338",
+        "352",
+        "347"
       ],
       "a": 0,
-      "ee": "Consecutive differences increase by +1 each step; adding 11 gives 51.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 40 + 11 = 51।"
+      "ee": "Pattern is (×2 + 7): 169 × 2 + 7 = 345.",
+      "eh": "नियम (×2 + 7): 169 × 2 + 7 = 345।",
+      "sec": "Part II · Reasoning"
     },
     {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 21, 43, 66, 90, 115, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 21, 43, 66, 90, 115, ?",
+      "qe": "A farmer walks 30 m towards North, then turns and walks 40 m towards East. What is the shortest distance from the starting point?",
+      "qh": "एक किसान North दिशा में 30 मीटर चलता है, फिर East दिशा में 40 मीटर चलता है। प्रारंभिक बिंदु से न्यूनतम दूरी क्या है?",
       "oe": [
-        "146",
-        "143",
-        "138",
-        "141"
+        "48 m",
+        "50 m",
+        "70 m",
+        "52 m"
       ],
       "oh": [
-        "146",
-        "143",
-        "138",
-        "141"
-      ],
-      "a": 3,
-      "ee": "Consecutive differences increase by +1 each step; adding 26 gives 141.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 115 + 26 = 141।"
-    },
-    {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "What does HTTP stand for in web browsing?",
-      "qh": "वेब ब्राउज़िंग में HTTP का पूर्ण रूप क्या है?",
-      "oe": [
-        "HyperText Transfer Protocol",
-        "High Tech Text Process",
-        "Hyper Transfer Text Path",
-        "Host Terminal Transfer Port"
-      ],
-      "oh": [
-        "हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल",
-        "हाई टेक टेक्स्ट प्रोसेस",
-        "हाइपर ट्रांसफर टेक्स्ट पाथ",
-        "होस्ट टर्मिनल पोर्ट"
-      ],
-      "a": 0,
-      "ee": "HTTP is the foundational protocol for transferring web pages.",
-      "eh": "HTTP का पूर्ण रूप हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल है।"
-    },
-    {
-      "sec": "Part II · English",
-      "qe": "Identify the grammatically correct sentence:",
-      "qh": "व्याकरण की दृष्टि से शुद्ध वाक्य चुनें:",
-      "oe": [
-        "Neither of the seeds has germinated.",
-        "Neither of the seeds have germinated.",
-        "Neither of the seed are germinated.",
-        "Neither seeds were germinate."
-      ],
-      "oh": [
-        "Neither of the seeds has germinated.",
-        "Neither of the seeds have germinated.",
-        "Neither of the seed are germinated.",
-        "Neither seeds were germinate."
-      ],
-      "a": 0,
-      "ee": "'Neither of + plural noun' takes a singular verb ('has').",
-      "eh": "'Neither of' के साथ एकवचन क्रिया ('has') प्रयुक्त होती है।"
-    },
-    {
-      "sec": "Part II · English",
-      "qe": "Select the antonym of 'ARID':",
-      "qh": "'ARID' का विलोम शब्द चुनें:",
-      "oe": [
-        "Humid",
-        "Dry",
-        "Barren",
-        "Parched"
-      ],
-      "oh": [
-        "Humid (आर्द्र)",
-        "Dry",
-        "Barren",
-        "Parched"
-      ],
-      "a": 0,
-      "ee": "Arid means extremely dry; its antonym is humid/moist.",
-      "eh": "Arid (शुष्क) का विलोम Humid (आर्द्र) है।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "A can harvest a plot in 12 days and B in 6 days. Together they will finish it in:",
-      "qh": "A एक खेत की कटाई 12 दिन में और B 6 दिन में करता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
-      "oe": [
-        "4 days",
-        "5 days",
-        "3 days",
-        "6 days"
-      ],
-      "oh": [
-        "4 दिन",
-        "5 दिन",
-        "3 दिन",
-        "6 दिन"
-      ],
-      "a": 0,
-      "ee": "Combined rate = 1/12 + 1/6 = 3/12 = 1/4 per day → 4 days.",
-      "eh": "संयुक्त कार्य = 1/12 + 1/6 = 1/4 → 4 दिन।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "Simple interest on ₹5,000 at 8% per annum for 3 years is:",
-      "qh": "₹5,000 पर 8% वार्षिक दर से 3 वर्षों का साधारण ब्याज कितना होगा?",
-      "oe": [
-        "₹1,000",
-        "₹1,200",
-        "₹1,400",
-        "₹1,500"
-      ],
-      "oh": [
-        "₹1,000",
-        "₹1,200",
-        "₹1,400",
-        "₹1,500"
+        "48 m",
+        "50 m",
+        "70 m",
+        "52 m"
       ],
       "a": 1,
-      "ee": "SI = (5000 × 8 × 3) / 100 = ₹1,200.",
-      "eh": "साधारण ब्याज = (5000 × 8 × 3) / 100 = ₹1,200।"
+      "ee": "Shortest distance = √(30² + 40²) = √2500 = 50 m.",
+      "eh": "न्यूनतम दूरी = √(30² + 40²) = 50 मीटर।",
+      "sec": "Part II · Reasoning"
     },
     {
-      "sec": "Part II · English",
-      "qe": "What does the idiom 'Once in a blue moon' mean?",
-      "qh": "मुहावरे 'Once in a blue moon' का क्या अर्थ है?",
+      "qe": "Evaluate the following two statements (MS Office & Computer):\nStatement I: = 5/4 -> tan θ + sec θ = 8/4 = 2.0.  •  Q22 — (B) Since sin 65° = cos 25°, sin²25° +.\nStatement II: <b>Quantitative Tools — </b> <b>Repo Rate</b> (RBI lends short-.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (MS Office & Computer):\nकथन I: = 5/4 -> tan θ + sec θ = 8/4 = 2.0.  •  Q22 — (B) Since sin 65° = cos 25°, sin²25° +।\nकथन II: <b>Quantitative Tools — </b> <b>Repo Rate</b> (RBI lends short-।",
       "oe": [
-        "Very rarely",
-        "Every month",
-        "Very quickly",
-        "In bright sunlight"
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct"
       ],
       "oh": [
-        "बहुत कम / दुर्लभ",
-        "हर महीने",
-        "बहुत तेजी से",
-        "तेज धूप में"
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct"
+      ],
+      "a": 2,
+      "ee": "Both statements are verified from MS Office & Computer curriculum.",
+      "eh": "दोनों कथन MS Office & Computer पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: trading portal — e-NAM networks.\nStatement II: — composition 5 — 5:50 (5 lb CuSO₄ : 5 lb Quick Lime : 50 gal.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: trading portal — e-NAM networks।\nकथन II: — composition 5 — 5:50 (5 lb CuSO₄ : 5 lb Quick Lime : 50 gal।",
+      "oe": [
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct"
+      ],
+      "oh": [
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct"
+      ],
+      "a": 3,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · English"
+    },
+    {
+      "qe": "Choose the appropriate preposition to fill in the blank:\n\"One of the research fellows must deprived _____ adequate soil moisture during flowering.\"",
+      "qh": "Choose the appropriate preposition to fill in the blank:\n\"One of the research fellows must deprived _____ adequate soil moisture during flowering.\"",
+      "oe": [
+        "from",
+        "of",
+        "by",
+        "with"
+      ],
+      "oh": [
+        "from",
+        "of",
+        "by",
+        "with"
+      ],
+      "a": 1,
+      "ee": "Fixed preposition usage: 'deprived' is always followed by 'of'.",
+      "eh": "Fixed preposition usage: 'deprived' is always followed by 'of'.",
+      "sec": "Part II · English"
+    },
+    {
+      "qe": "What is 35% of 2600?",
+      "qh": "2600 का 35% कितना होगा?",
+      "oe": [
+        "925",
+        "945",
+        "910",
+        "890"
+      ],
+      "oh": [
+        "925",
+        "945",
+        "910",
+        "890"
+      ],
+      "a": 2,
+      "ee": "35% of 2600 = (35/100) × 2600 = 910.",
+      "eh": "2600 × 35/100 = 910।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "A grain merchant buys a seed lot for Rs. 3650 and sells it at a profit of 16%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 3650 में बीज खरीदकर 16% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
+      "oe": [
+        "Rs. 4284",
+        "Rs. 3810",
+        "Rs. 4189",
+        "Rs. 4234"
+      ],
+      "oh": [
+        "Rs. 4284",
+        "Rs. 3810",
+        "Rs. 4189",
+        "Rs. 4234"
+      ],
+      "a": 3,
+      "ee": "SP = CP × (100 + 16)/100 = 3650 × 116/100 = Rs. 4234.",
+      "eh": "SP = 3650 × 116/100 = Rs. 4234।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "Select the most appropriate ANTONYM of the word 'PLACATE' (used in the national workshop):",
+      "qh": "Select the most appropriate ANTONYM of the word 'PLACATE' (used in the national workshop):",
+      "oe": [
+        "Provoke or infuriate",
+        "Agitate",
+        "Make someone less angry",
+        "Incense"
+      ],
+      "oh": [
+        "Provoke or infuriate",
+        "Agitate",
+        "Make someone less angry",
+        "Incense"
       ],
       "a": 0,
-      "ee": "'Once in a blue moon' means an event that happens very rarely.",
-      "eh": "इसका अर्थ अत्यंत दुर्लभ घटना होता है।"
+      "ee": "The opposite (antonym) of 'PLACATE' is 'Provoke or infuriate'.",
+      "eh": "The opposite (antonym) of 'PLACATE' is 'Provoke or infuriate'.",
+      "sec": "Part II · English"
     },
     {
       "sec": "Part II · English",
@@ -190,24 +190,24 @@
       "eh": "'Proficient' के साथ 'in' प्रीपोजिशन आता है।"
     },
     {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 19, 39, 60, 82, 105, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 19, 39, 60, 82, 105, ?",
+      "qe": "A farmer walks 18 m towards East, then turns and walks 24 m towards North. What is the shortest distance from the starting point?",
+      "qh": "एक किसान East दिशा में 18 मीटर चलता है, फिर North दिशा में 24 मीटर चलता है। प्रारंभिक बिंदु से न्यूनतम दूरी क्या है?",
       "oe": [
-        "131",
-        "129",
-        "126",
-        "134"
+        "28 m",
+        "30 m",
+        "32 m",
+        "42 m"
       ],
       "oh": [
-        "131",
-        "129",
-        "126",
-        "134"
+        "28 m",
+        "30 m",
+        "32 m",
+        "42 m"
       ],
       "a": 1,
-      "ee": "Consecutive differences increase by +1 each step; adding 24 gives 129.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 105 + 24 = 129।"
+      "ee": "Shortest distance = √(18² + 24²) = √900 = 30 m.",
+      "eh": "न्यूनतम दूरी = √(18² + 24²) = 30 मीटर।",
+      "sec": "Part II · Reasoning"
     },
     {
       "sec": "Part II · English",
@@ -230,84 +230,84 @@
       "eh": "'Germination' सही वर्तनी है।"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "In MS Excel, which function calculates the arithmetic mean of a cell range?",
-      "qh": "MS Excel में सेल रेंज का अंकगणितीय औसत निकालने वाला फंक्शन कौन सा है?",
+      "qe": "Regarding Mustard Quality Standards & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
+      "qh": "Mustard Quality Standards और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "=SUM()",
-        "=AVERAGE()",
-        "=COUNT()",
-        "=MAX()"
+        "Soil Fertility Rating Limits (ICAR) — Chicory); Lucerne (Medicago",
+        "alexandrinum) is the 'King of Fodder' (m — Chicory); Lucerne (Medicago",
+        "Mustard Quality Standards — Standard mustard oil has high",
+        "Sushruta & Charaka — Sushruta (Sushruta Samhita) is hailed"
       ],
       "oh": [
-        "=SUM()",
-        "=AVERAGE()",
-        "=COUNT()",
-        "=MAX()"
-      ],
-      "a": 1,
-      "ee": "=AVERAGE(A1:A10) computes the arithmetic mean.",
-      "eh": "=AVERAGE() चयनित सेल का औसत निकालता है।"
-    },
-    {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 20, 41, 63, 86, 110, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 20, 41, 63, 86, 110, ?",
-      "oe": [
-        "132",
-        "137",
-        "135",
-        "140"
-      ],
-      "oh": [
-        "132",
-        "137",
-        "135",
-        "140"
-      ],
-      "a": 2,
-      "ee": "Consecutive differences increase by +1 each step; adding 25 gives 135.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 110 + 25 = 135।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 20% of 800 kg of certified seed?",
-      "qh": "800 किग्रा प्रमाणित बीज का 20% कितना होगा?",
-      "oe": [
-        "175 kg",
-        "160 kg",
-        "150 kg",
-        "185 kg"
-      ],
-      "oh": [
-        "175 किग्रा",
-        "160 किग्रा",
-        "150 किग्रा",
-        "185 किग्रा"
-      ],
-      "a": 1,
-      "ee": "(20/100) × 800 = 160 kg.",
-      "eh": "(20/100) × 800 = 160 किग्रा।"
-    },
-    {
-      "sec": "Part II · English",
-      "qe": "Select the synonym of 'DORMANT':",
-      "qh": "'DORMANT' का पर्यायवाची शब्द चुनें:",
-      "oe": [
-        "Inactive",
-        "Vigorous",
-        "Rapid",
-        "Fertile"
-      ],
-      "oh": [
-        "Inactive (निष्क्रिय)",
-        "Vigorous",
-        "Rapid",
-        "Fertile"
+        "Soil Fertility Rating Limits (ICAR) — Chicory); Lucerne (Medicago",
+        "alexandrinum) is the 'King of Fodder' (m — Chicory); Lucerne (Medicago",
+        "Mustard Quality Standards — Standard mustard oil has high",
+        "Sushruta & Charaka — Sushruta (Sushruta Samhita) is hailed"
       ],
       "a": 0,
-      "ee": "Dormant means temporarily inactive or resting.",
-      "eh": "Dormant का अर्थ निष्क्रिय या सुषुप्त होता है।"
+      "ee": "'Soil Fertility Rating Limits (ICAR)' is mismatched; its actual specification is: Available N (Alkaline KMnO₄.",
+      "eh": "'Soil Fertility Rating Limits (ICAR)' गलत सुमेलित है; सही विवरण: Available N (Alkaline KMnO₄।",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "Find the next number in the series: 43, 47, 55, 67, 83, ?",
+      "qh": "दी गई श्रृंखला में अगली संख्या ज्ञात कीजिए: 43, 47, 55, 67, 83, ?",
+      "oe": [
+        "103",
+        "99",
+        "105",
+        "107"
+      ],
+      "oh": [
+        "103",
+        "99",
+        "105",
+        "107"
+      ],
+      "a": 0,
+      "ee": "Differences increase by +4 each step (+4, +8, +12, +16, +20) -> 83 + 20 = 103.",
+      "eh": "अंतर क्रमशः +4, +8, +12, +16, +20 बढ़ रहा है -> 103।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "What is the unit digit of (38)^29?",
+      "qh": "(38)^29 का इकाई अंक (Unit Digit) क्या होगा?",
+      "oe": [
+        "0",
+        "8",
+        "2",
+        "6"
+      ],
+      "oh": [
+        "0",
+        "8",
+        "2",
+        "6"
+      ],
+      "a": 1,
+      "ee": "Cyclicity of 8 is 4. 29 mod 4 = 1 -> unit digit = 8.",
+      "eh": "इकाई अंक चक्र 4 है -> (38)^29 का इकाई अंक = 8।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "Select the most appropriate ANTONYM of the word 'COGENT' (used in the national workshop):",
+      "qh": "Select the most appropriate ANTONYM of the word 'COGENT' (used in the national workshop):",
+      "oe": [
+        "Clear, logical, and convincing",
+        "Illogical",
+        "Vague and unconvincing",
+        "Weak"
+      ],
+      "oh": [
+        "Clear, logical, and convincing",
+        "Illogical",
+        "Vague and unconvincing",
+        "Weak"
+      ],
+      "a": 2,
+      "ee": "The opposite (antonym) of 'COGENT' is 'Vague and unconvincing'.",
+      "eh": "The opposite (antonym) of 'COGENT' is 'Vague and unconvincing'.",
+      "sec": "Part II · English"
     },
     {
       "sec": "Part II · Quantitative Aptitude",
@@ -330,44 +330,44 @@
       "eh": "(25/100) × 1100 = 275 किग्रा।"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "PM-KUSUM scheme focuses primarily on promoting which technology in agriculture?",
-      "qh": "पीएम-कुसुम योजना कृषि में मुख्यतः किस तकनीक को बढ़ावा देती है?",
+      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Elements))'?",
+      "qh": "Agriculture & Seed Science के संदर्भ में 'Elements))' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Solar irrigation pumps",
-        "Drone spraying",
-        "Cold chain warehouses",
-        "Organic certification"
+        "Seldom we have seen such severe drought in",
+        "Soil moisture deficit directly causing crop",
+        "Integrate ICAR",
+        "The selection committee was divided in its opinions"
       ],
       "oh": [
-        "सौर सिंचाई पंप",
-        "ड्रोन छिड़काव",
-        "कोल्ड स्टोरेज",
-        "जैविक प्रमाणीकरण"
+        "Seldom we have seen such severe drought in",
+        "Soil moisture deficit directly causing crop",
+        "Integrate ICAR",
+        "The selection committee was divided in its opinions"
       ],
-      "a": 0,
-      "ee": "PM-KUSUM promotes standalone solar pumps and solarization of grid-connected agriculture feeders.",
-      "eh": "पीएम-कुसुम किसानों को सौर ऊर्जा सिंचाई पंप उपलब्ध कराने की योजना है।"
+      "a": 2,
+      "ee": "Verified fact: Elements)) — Integrate ICAR",
+      "eh": "सत्यापित तथ्य: Elements)) — Integrate ICAR",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 14, 29, 45, 62, 80, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 14, 29, 45, 62, 80, ?",
+      "qe": "Find the next number in the series: 34, 46, 70, 106, 154, ?",
+      "qh": "दी गई श्रृंखला में अगली संख्या ज्ञात कीजिए: 34, 46, 70, 106, 154, ?",
       "oe": [
-        "99",
-        "101",
-        "96",
-        "104"
+        "202",
+        "226",
+        "216",
+        "214"
       ],
       "oh": [
-        "99",
-        "101",
-        "96",
-        "104"
+        "202",
+        "226",
+        "216",
+        "214"
       ],
-      "a": 0,
-      "ee": "Consecutive differences increase by +1 each step; adding 19 gives 99.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 80 + 19 = 99।"
+      "a": 3,
+      "ee": "Differences increase by +12 each step (+12, +24, +36, +48, +60) -> 154 + 60 = 214.",
+      "eh": "अंतर क्रमशः +12, +24, +36, +48, +60 बढ़ रहा है -> 214।",
+      "sec": "Part II · Reasoning"
     },
     {
       "sec": "Part II · English",
@@ -390,24 +390,24 @@
       "eh": "'Essential' के साथ 'for' का प्रयोग होता है।"
     },
     {
-      "sec": "Part II · English",
-      "qe": "Choose the passive voice of: 'Farmers sow wheat in November.'",
-      "qh": "Passive voice चुनें: 'Farmers sow wheat in November.'",
+      "qe": "Fill in the blank with the grammatically correct verb form:\n\"Every member of the committee _____ the foundation seed plot carefully for the certification board.\"",
+      "qh": "Fill in the blank with the grammatically correct verb form:\n\"Every member of the committee _____ the foundation seed plot carefully for the certification board.\"",
       "oe": [
-        "Wheat is sown by farmers in November.",
-        "Wheat was sown by farmers in November.",
-        "Wheat is sowing by farmers.",
-        "Wheat has been sow by farmers."
+        "inspects",
+        "inspecting",
+        "were inspecting",
+        "was inspecting"
       ],
       "oh": [
-        "Wheat is sown by farmers in November.",
-        "Wheat was sown by farmers in November.",
-        "Wheat is sowing by farmers.",
-        "Wheat has been sow by farmers."
+        "inspects",
+        "inspecting",
+        "were inspecting",
+        "was inspecting"
       ],
-      "a": 0,
-      "ee": "Simple present active converts to 'is/are + V3 (sown)'.",
-      "eh": "Simple Present का Passive 'is + V3 (sown)' होता है।"
+      "a": 3,
+      "ee": "Singular subject 'Every member of the committee' takes singular verb 'was inspecting'.",
+      "eh": "Singular subject 'Every member of the committee' takes singular verb 'was inspecting'.",
+      "sec": "Part II · English"
     }
   ]
 }

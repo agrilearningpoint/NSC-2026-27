@@ -10,404 +10,404 @@
   "duration_seconds": 1200,
   "questions": [
     {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 30% of 400 kg of certified seed?",
-      "qh": "400 किग्रा प्रमाणित बीज का 30% कितना होगा?",
+      "qe": "Person A can complete a field survey in 30 days and Person B can complete it in 120 days. In how many days will they complete it working together?",
+      "qh": "व्यक्ति A एक कार्य को 30 दिनों में और B उसे 120 दिनों में पूरा करता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
       "oe": [
-        "135 kg",
-        "120 kg",
-        "110 kg",
-        "145 kg"
+        "22 days",
+        "24 days",
+        "28 days",
+        "26 days"
       ],
       "oh": [
-        "135 किग्रा",
-        "120 किग्रा",
-        "110 किग्रा",
-        "145 किग्रा"
+        "22 days",
+        "24 days",
+        "28 days",
+        "26 days"
       ],
       "a": 1,
-      "ee": "(30/100) × 400 = 120 kg.",
-      "eh": "(30/100) × 400 = 120 किग्रा।"
+      "ee": "Combined time = (A × B)/(A + B) = (30 × 120)/(30 + 120) = 24 days.",
+      "eh": "कुल समय = (30 × 120)/(30 + 120) = 24 दिन।",
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "In MS Excel, the intersection of a row and a column is called a:",
-      "qh": "MS Excel में एक पंक्ति (row) और एक स्तंभ (column) के प्रतिच्छेदन को क्या कहते हैं?",
+      "qe": "Evaluate the following two statements (MS Office & Computer):\nStatement I: Allelopathy (Hans Molisch, 1937) — Release of biochemical.\nStatement II: Problem — Recommended fertilizer dose for wheat is 120:60:40 kg.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (MS Office & Computer):\nकथन I: Allelopathy (Hans Molisch, 1937) — Release of biochemical।\nकथन II: Problem — Recommended fertilizer dose for wheat is 120:60:40 kg।",
       "oe": [
-        "Cell",
-        "Sheet",
-        "Formula",
-        "Ribbon"
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct"
       ],
       "oh": [
-        "सेल (Cell)",
-        "शीट",
-        "फॉर्मूला",
-        "रिबन"
-      ],
-      "a": 0,
-      "ee": "Each cell has a unique address like A1 or C5.",
-      "eh": "पंक्ति और स्तंभ का मिलन बिंदु सेल (Cell) कहलाता है।"
-    },
-    {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 9, 19, 30, 42, 55, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 9, 19, 30, 42, 55, ?",
-      "oe": [
-        "74",
-        "71",
-        "66",
-        "69"
-      ],
-      "oh": [
-        "74",
-        "71",
-        "66",
-        "69"
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct"
       ],
       "a": 3,
-      "ee": "Consecutive differences increase by +1 each step; adding 14 gives 69.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 55 + 14 = 69।"
+      "ee": "Both statements are verified from MS Office & Computer curriculum.",
+      "eh": "दोनों कथन MS Office & Computer पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "Which shortcut checks spelling and grammar in MS Word?",
-      "qh": "MS Word में स्पेलिंग और ग्रामर जाँचने की शॉर्टकट कुंजी कौन सी है?",
+      "qe": "A farmer walks 15 m towards South, then turns and walks 20 m towards West. What is the shortest distance from the starting point?",
+      "qh": "एक किसान South दिशा में 15 मीटर चलता है, फिर West दिशा में 20 मीटर चलता है। प्रारंभिक बिंदु से न्यूनतम दूरी क्या है?",
       "oe": [
-        "F5",
-        "F7",
-        "F9",
-        "F11"
+        "25 m",
+        "27 m",
+        "35 m",
+        "23 m"
       ],
       "oh": [
-        "F5",
-        "F7",
-        "F9",
-        "F11"
-      ],
-      "a": 1,
-      "ee": "F7 launches the Spelling & Grammar check tool.",
-      "eh": "F7 स्पेलिंग और ग्रामर चेक खोलती है।"
-    },
-    {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "What does HTTP stand for in web browsing?",
-      "qh": "वेब ब्राउज़िंग में HTTP का पूर्ण रूप क्या है?",
-      "oe": [
-        "HyperText Transfer Protocol",
-        "High Tech Text Process",
-        "Hyper Transfer Text Path",
-        "Host Terminal Transfer Port"
-      ],
-      "oh": [
-        "हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल",
-        "हाई टेक टेक्स्ट प्रोसेस",
-        "हाइपर ट्रांसफर टेक्स्ट पाथ",
-        "होस्ट टर्मिनल पोर्ट"
+        "25 m",
+        "27 m",
+        "35 m",
+        "23 m"
       ],
       "a": 0,
-      "ee": "HTTP is the foundational protocol for transferring web pages.",
-      "eh": "HTTP का पूर्ण रूप हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल है।"
+      "ee": "Shortest distance = √(15² + 20²) = √625 = 25 m.",
+      "eh": "न्यूनतम दूरी = √(15² + 20²) = 25 मीटर।",
+      "sec": "Part II · Reasoning"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "What is the default file extension of modern MS Word documents?",
-      "qh": "आधुनिक MS Word दस्तावेज़ों का डिफ़ॉल्ट फाइल एक्सटेंशन क्या है?",
+      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Zero-Borrow Subtraction Trap'?",
+      "qh": "Agriculture & Seed Science के संदर्भ में 'Zero-Borrow Subtraction Trap' के लिए कौन-सा कथन सही है?",
       "oe": [
-        ".docx",
-        ".xlsx",
-        ".pptx",
-        ".pdf"
+        "If unit digit subtraction gives a",
+        "Few/Little = Almost None (negative) | A few/A little",
+        "Indica (tropical India, tall, awnless),",
+        "SELF & CROSS-POLLI"
       ],
       "oh": [
-        ".docx",
-        ".xlsx",
-        ".pptx",
-        ".pdf"
+        "If unit digit subtraction gives a",
+        "Few/Little = Almost None (negative) | A few/A little",
+        "Indica (tropical India, tall, awnless),",
+        "SELF & CROSS-POLLI"
       ],
       "a": 0,
-      "ee": ".docx is Word, .xlsx is Excel, and .pptx is PowerPoint.",
-      "eh": "MS Word का डिफ़ॉल्ट एक्सटेंशन .docx है।"
+      "ee": "Verified fact: Zero-Borrow Subtraction Trap — If unit digit subtraction gives a",
+      "eh": "सत्यापित तथ्य: Zero-Borrow Subtraction Trap — If unit digit subtraction gives a",
+      "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "Which shortcut key is used to save a document in MS Word?",
-      "qh": "MS Word में दस्तावेज़ सेव करने की शॉर्टकट कुंजी क्या है?",
+      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Pioneered by Dr. Hiralal\"?",
+      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Pioneered by Dr. Hiralal\"?",
       "oe": [
-        "Ctrl + S",
-        "Ctrl + P",
-        "Ctrl + V",
-        "Ctrl + Z"
+        "Three Subspecies of Rice",
+        "Solution",
+        "Core Principle",
+        "Induced Breeding (Hypophysation)"
       ],
       "oh": [
-        "Ctrl + S",
-        "Ctrl + P",
-        "Ctrl + V",
-        "Ctrl + Z"
+        "Three Subspecies of Rice",
+        "Solution",
+        "Core Principle",
+        "Induced Breeding (Hypophysation)"
       ],
-      "a": 0,
-      "ee": "Ctrl + S saves the active file; Ctrl + P prints; Ctrl + Z undoes.",
-      "eh": "Ctrl + S से फाइल सेव होती है।"
+      "a": 3,
+      "ee": "Correct answer: Induced Breeding (Hypophysation) (Pioneered by Dr. Hiralal).",
+      "eh": "सही उत्तर: Induced Breeding (Hypophysation) (Pioneered by Dr. Hiralal)।",
+      "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "Simple interest on ₹5,000 at 8% per annum for 3 years is:",
-      "qh": "₹5,000 पर 8% वार्षिक दर से 3 वर्षों का साधारण ब्याज कितना होगा?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Divisible by 12 — pull out 12 = 2²×3¹ ⇒ 720 = 12 × (2²×3¹×5¹) ⇒.\nStatement II: Exam Questions) — Samrupa (Feb 2009 — world's 1st cloned.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Divisible by 12 — pull out 12 = 2²×3¹ ⇒ 720 = 12 × (2²×3¹×5¹) ⇒।\nकथन II: Exam Questions) — Samrupa (Feb 2009 — world's 1st cloned।",
       "oe": [
-        "₹1,000",
-        "₹1,200",
-        "₹1,400",
-        "₹1,500"
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
       ],
       "oh": [
-        "₹1,000",
-        "₹1,200",
-        "₹1,400",
-        "₹1,500"
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
       ],
-      "a": 1,
-      "ee": "SI = (5000 × 8 × 3) / 100 = ₹1,200.",
-      "eh": "साधारण ब्याज = (5000 × 8 × 3) / 100 = ₹1,200।"
+      "a": 3,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 8, 17, 27, 38, 50, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 8, 17, 27, 38, 50, ?",
+      "qe": "Evaluate the following two statements (MS Office & Computer):\nStatement I: = 8/4 = 2.0.  •  Q8 — (C) Doubles (+100%) in 8 yrs -> 4 times (+300%) takes 3 × 8.\nStatement II: Stale Seedbed Technique — Irrigating the prepared field.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (MS Office & Computer):\nकथन I: = 8/4 = 2.0.  •  Q8 — (C) Doubles (+100%) in 8 yrs -> 4 times (+300%) takes 3 × 8।\nकथन II: Stale Seedbed Technique — Irrigating the prepared field।",
       "oe": [
-        "60",
-        "65",
-        "63",
-        "68"
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect"
       ],
       "oh": [
-        "60",
-        "65",
-        "63",
-        "68"
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect"
       ],
       "a": 2,
-      "ee": "Consecutive differences increase by +1 each step; adding 13 gives 63.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 50 + 13 = 63।"
+      "ee": "Both statements are verified from MS Office & Computer curriculum.",
+      "eh": "दोनों कथन MS Office & Computer पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "In MS Excel, which function calculates the arithmetic mean of a cell range?",
-      "qh": "MS Excel में सेल रेंज का अंकगणितीय औसत निकालने वाला फंक्शन कौन सा है?",
+      "qe": "A grain merchant buys a seed lot for Rs. 2250 and sells it at a profit of 40%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 2250 में बीज खरीदकर 40% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "=SUM()",
-        "=AVERAGE()",
-        "=COUNT()",
-        "=MAX()"
+        "Rs. 3170",
+        "Rs. 3100",
+        "Rs. 3150",
+        "Rs. 2650"
       ],
       "oh": [
-        "=SUM()",
-        "=AVERAGE()",
-        "=COUNT()",
-        "=MAX()"
+        "Rs. 3170",
+        "Rs. 3100",
+        "Rs. 3150",
+        "Rs. 2650"
       ],
-      "a": 1,
-      "ee": "=AVERAGE(A1:A10) computes the arithmetic mean.",
-      "eh": "=AVERAGE() चयनित सेल का औसत निकालता है।"
+      "a": 2,
+      "ee": "SP = CP × (100 + 40)/100 = 2250 × 140/100 = Rs. 3150.",
+      "eh": "SP = 2250 × 140/100 = Rs. 3150।",
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "Under Pradhan Mantri Fasal Bima Yojana (PMFBY), the uniform farmer premium for Kharif crops is:",
-      "qh": "प्रधानमंत्री फसल बीमा योजना (PMFBY) में खरीफ फसलों हेतु किसान प्रीमियम दर कितनी है?",
+      "qe": "In a certain code language, 'FRUIT' is coded as 'IUXLW'. How will 'WATER' be coded in the same language?",
+      "qh": "एक निश्चित कूट भाषा में 'FRUIT' को 'IUXLW' लिखा जाता है। उसी भाषा में 'WATER' को कैसे लिखा जाएगा?",
       "oe": [
-        "2.0%",
-        "1.5%",
-        "5.0%",
-        "3.5%"
+        "YCVGT",
+        "ZDWHW",
+        "AEXIV",
+        "ZDWHU"
       ],
       "oh": [
-        "2.0%",
-        "1.5%",
-        "5.0%",
-        "3.5%"
-      ],
-      "a": 0,
-      "ee": "PMFBY caps farmer premium at 2% for Kharif, 1.5% for Rabi, and 5% for commercial/horticultural crops.",
-      "eh": "PMFBY में खरीफ हेतु 2%, रबी हेतु 1.5% और बागवानी फसलों हेतु 5% प्रीमियम है।"
-    },
-    {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "Which shortcut aligns selected text to 'Justify' in MS Word?",
-      "qh": "MS Word में चयनित टेक्स्ट को 'Justify' करने की शॉर्टकट कुंजी क्या है?",
-      "oe": [
-        "Ctrl + J",
-        "Ctrl + E",
-        "Ctrl + L",
-        "Ctrl + R"
-      ],
-      "oh": [
-        "Ctrl + J",
-        "Ctrl + E",
-        "Ctrl + L",
-        "Ctrl + R"
-      ],
-      "a": 0,
-      "ee": "Ctrl+J Justify, Ctrl+E Center, Ctrl+L Left, Ctrl+R Right.",
-      "eh": "Ctrl + J से टेक्स्ट दोनों किनारों पर बराबर (Justify) होता है।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 15% of 500 kg of certified seed?",
-      "qh": "500 किग्रा प्रमाणित बीज का 15% कितना होगा?",
-      "oe": [
-        "100 kg",
-        "90 kg",
-        "65 kg",
-        "75 kg"
-      ],
-      "oh": [
-        "100 किग्रा",
-        "90 किग्रा",
-        "65 किग्रा",
-        "75 किग्रा"
+        "YCVGT",
+        "ZDWHW",
+        "AEXIV",
+        "ZDWHU"
       ],
       "a": 3,
-      "ee": "(15/100) × 500 = 75 kg.",
-      "eh": "(15/100) × 500 = 75 किग्रा।"
+      "ee": "Each letter is shifted forward by +3 positions in the alphabet: WATER -> ZDWHU.",
+      "eh": "प्रत्येक अक्षर में +3 जोड़ा गया है: WATER -> ZDWHU।",
+      "sec": "Part II · Reasoning"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "Which keyboard shortcut is used to 'Undo' the last action in MS Office?",
-      "qh": "MS Office में अंतिम कार्य को 'Undo' करने की शॉर्टकट कुंजी क्या है?",
+      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Dryland agronomy hinges on a simple rule'?",
+      "qh": "Agriculture & Seed Science के संदर्भ में 'Dryland agronomy hinges on a simple rule' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Ctrl + Z",
-        "Ctrl + Y",
-        "Ctrl + X",
-        "Ctrl + C"
+        "Catla = 20% of 5,000 = 1,000 fingerlings; Rohu = 20% of",
+        "Major export menace in Alphonso",
+        "1 Cotton bale = 170 kg lint; 1 Jute/Mesta bale = 180 kg fibre.",
+        "capture every drop of"
       ],
       "oh": [
-        "Ctrl + Z",
-        "Ctrl + Y",
-        "Ctrl + X",
-        "Ctrl + C"
+        "Catla = 20% of 5,000 = 1,000 fingerlings; Rohu = 20% of",
+        "Major export menace in Alphonso",
+        "1 Cotton bale = 170 kg lint; 1 Jute/Mesta bale = 180 kg fibre.",
+        "capture every drop of"
       ],
-      "a": 0,
-      "ee": "Ctrl + Z undoes the last action; Ctrl + Y redoes it.",
-      "eh": "Ctrl + Z से Undo तथा Ctrl + Y से Redo होता है।"
+      "a": 3,
+      "ee": "Verified fact: Dryland agronomy hinges on a simple rule — capture every drop of",
+      "eh": "सत्यापित तथ्य: Dryland agronomy hinges on a simple rule — capture every drop of",
+      "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "In MS Excel, every formula must begin with which symbol?",
-      "qh": "MS Excel में प्रत्येक फॉर्मूला किस चिह्न से शुरू होना चाहिए?",
+      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"A pyramidal multi-row shelterbelt has a central tall tree height\"?",
+      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"A pyramidal multi-row shelterbelt has a central tall tree height\"?",
       "oe": [
-        "=",
-        "#",
-        "@",
-        "$"
+        "Exam Questions)",
+        "<b>Key Dates",
+        "Primary Macronutrients (3)",
+        "Problem"
       ],
       "oh": [
-        "=",
-        "#",
-        "@",
-        "$"
+        "Exam Questions)",
+        "<b>Key Dates",
+        "Primary Macronutrients (3)",
+        "Problem"
       ],
-      "a": 0,
-      "ee": "All Excel formulas start with the equals sign (=).",
-      "eh": "Excel में सभी फॉर्मूले (=) चिह्न से शुरू होते हैं।"
+      "a": 3,
+      "ee": "Correct answer: Problem (A pyramidal multi-row shelterbelt has a central tall tree height).",
+      "eh": "सही उत्तर: Problem (A pyramidal multi-row shelterbelt has a central tall tree height)।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
-      "sec": "Part II · Reasoning",
-      "qe": "Seed : Germination :: Bud : ?",
-      "qh": "बीज : अंकुरण :: कली : ?",
+      "qe": "Which MS Office & Computer concept or standard is correctly defined as: \"d/12 + d/8 = 5 ⇒ 5d/24 =\"?",
+      "qh": "MS Office & Computer की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"d/12 + d/8 = 5 ⇒ 5d/24 =\"?",
       "oe": [
-        "Flower",
-        "Root",
-        "Soil",
-        "Water"
+        "soil.  •  Q15",
+        "Rule 1",
+        "Exam-Hall Smart Method (15–20 Sec)",
+        "(74th Amendment) lists 18 subjects for Municipalities.  •  Q10"
       ],
       "oh": [
-        "फूल",
-        "जड़",
-        "मिट्टी",
-        "पानी"
+        "soil.  •  Q15",
+        "Rule 1",
+        "Exam-Hall Smart Method (15–20 Sec)",
+        "(74th Amendment) lists 18 subjects for Municipalities.  •  Q10"
       ],
-      "a": 0,
-      "ee": "A seed develops by germination; a bud develops into a flower.",
-      "eh": "बीज से अंकुरण होता है और कली से फूल बनता है।"
+      "a": 2,
+      "ee": "Correct answer: Exam-Hall Smart Method (15–20 Sec) (d/12 + d/8 = 5 ⇒ 5d/24 =).",
+      "eh": "सही उत्तर: Exam-Hall Smart Method (15–20 Sec) (d/12 + d/8 = 5 ⇒ 5d/24 =)।",
+      "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "Which function key starts a Slide Show from the beginning in MS PowerPoint?",
-      "qh": "MS PowerPoint में शुरुआत से स्लाइड शो चलाने हेतु कौन सी फंक्शन कुंजी है?",
+      "qe": "An agricultural sprayer is marked at Rs. 3400 and sold at a discount of 12%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 3400 है और इसे 12% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "F2",
-        "F5",
-        "F7",
-        "F12"
+        "Rs. 3032",
+        "Rs. 2992",
+        "Rs. 2962",
+        "Rs. 3340"
       ],
       "oh": [
-        "F2",
-        "F5",
-        "F7",
-        "F12"
+        "Rs. 3032",
+        "Rs. 2992",
+        "Rs. 2962",
+        "Rs. 3340"
       ],
       "a": 1,
-      "ee": "F5 starts from slide 1; Shift+F5 starts from current slide.",
-      "eh": "F5 से पहली स्लाइड से स्लाइड शो शुरू होता है।"
+      "ee": "SP = MP × (100 − 12)/100 = 3400 × 88/100 = Rs. 2992.",
+      "eh": "विक्रय मूल्य = 3400 × 88/100 = Rs. 2992।",
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part II · English",
-      "qe": "Select the antonym of 'ARID':",
-      "qh": "'ARID' का विलोम शब्द चुनें:",
+      "qe": "Evaluate the following two statements (MS Office & Computer):\nStatement I: main clause.  •  Q29 — (A) Interrogative simple past ('Who + V2') converts to 'By.\nStatement II: (74th Amendment) lists 18 subjects for Municipalities.  •  Q10 — (B) Narmada and.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (MS Office & Computer):\nकथन I: main clause.  •  Q29 — (A) Interrogative simple past ('Who + V2') converts to 'By।\nकथन II: (74th Amendment) lists 18 subjects for Municipalities.  •  Q10 — (B) Narmada and।",
       "oe": [
-        "Humid",
-        "Dry",
-        "Barren",
-        "Parched"
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect"
       ],
       "oh": [
-        "Humid (आर्द्र)",
-        "Dry",
-        "Barren",
-        "Parched"
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect"
       ],
-      "a": 0,
-      "ee": "Arid means extremely dry; its antonym is humid/moist.",
-      "eh": "Arid (शुष्क) का विलोम Humid (आर्द्र) है।"
+      "a": 2,
+      "ee": "Both statements are verified from MS Office & Computer curriculum.",
+      "eh": "दोनों कथन MS Office & Computer पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 19, 39, 60, 82, 105, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 19, 39, 60, 82, 105, ?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Allelopathy (Hans Molisch, 1937) — Release of biochemical.\nStatement II: <b>Ozone Protection — </b> Vienna Convention (1985) →.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Allelopathy (Hans Molisch, 1937) — Release of biochemical।\nकथन II: <b>Ozone Protection — </b> Vienna Convention (1985) →।",
       "oe": [
-        "131",
-        "129",
-        "126",
-        "134"
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
       ],
       "oh": [
-        "131",
-        "129",
-        "126",
-        "134"
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "a": 3,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "Select the related number from the given alternatives: 5 : 29 :: 10 : ?",
+      "qh": "दिए गए विकल्पों में से संबंधित संख्या चुनिए: 5 : 29 :: 10 : ?",
+      "oe": [
+        "106",
+        "100",
+        "102",
+        "104"
+      ],
+      "oh": [
+        "106",
+        "100",
+        "102",
+        "104"
+      ],
+      "a": 3,
+      "ee": "Rule is n -> n² + 4: 10² + 4 = 104.",
+      "eh": "नियम n -> n² + 4: 10² + 4 = 104।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "Regarding <b>Location & Extent & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
+      "qh": "<b>Location & Extent और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "oe": [
+        "<b>Location & Extent — </b> 8°4'N to 37°6'N latitude; 68°7'E to",
+        "Soil pH & Nutrient Availability — Soil pH (coined by S.P.L.",
+        "Essentiality — (1) the plant cannot complete its vegetative or",
+        "<b>Plassey (1757) & Buxar (1764) — Soil pH (coined by S.P.L."
+      ],
+      "oh": [
+        "<b>Location & Extent — </b> 8°4'N to 37°6'N latitude; 68°7'E to",
+        "Soil pH & Nutrient Availability — Soil pH (coined by S.P.L.",
+        "Essentiality — (1) the plant cannot complete its vegetative or",
+        "<b>Plassey (1757) & Buxar (1764) — Soil pH (coined by S.P.L."
+      ],
+      "a": 3,
+      "ee": "'<b>Plassey (1757) & Buxar (1764)' is mismatched; its actual specification is: </b> Battle of Buxar (Hector.",
+      "eh": "'<b>Plassey (1757) & Buxar (1764)' गलत सुमेलित है; सही विवरण: </b> Battle of Buxar (Hector।",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "Choose the appropriate preposition to fill in the blank:\n\"The newly appointed inspector must susceptible _____ stem rust and lodging under high humidity.\"",
+      "qh": "Choose the appropriate preposition to fill in the blank:\n\"The newly appointed inspector must susceptible _____ stem rust and lodging under high humidity.\"",
+      "oe": [
+        "for",
+        "with",
+        "to",
+        "from"
+      ],
+      "oh": [
+        "for",
+        "with",
+        "to",
+        "from"
+      ],
+      "a": 2,
+      "ee": "Fixed preposition usage: 'susceptible' is always followed by 'to'.",
+      "eh": "Fixed preposition usage: 'susceptible' is always followed by 'to'.",
+      "sec": "Part II · English"
+    },
+    {
+      "qe": "In a certain code language, 'CROPS' is coded as 'GVSTW'. How will 'JUTES' be coded in the same language?",
+      "qh": "एक निश्चित कूट भाषा में 'CROPS' को 'GVSTW' लिखा जाता है। उसी भाषा में 'JUTES' को कैसे लिखा जाएगा?",
+      "oe": [
+        "NYXIY",
+        "MXWHV",
+        "NYXIW",
+        "OZYJX"
+      ],
+      "oh": [
+        "NYXIY",
+        "MXWHV",
+        "NYXIW",
+        "OZYJX"
+      ],
+      "a": 2,
+      "ee": "Each letter is shifted forward by +4 positions in the alphabet: JUTES -> NYXIW.",
+      "eh": "प्रत्येक अक्षर में +4 जोड़ा गया है: JUTES -> NYXIW।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "Find the Simple Interest on Rs. 13000 at 4% per annum for 2 years.",
+      "qh": "Rs. 13000 पर 4% वार्षिक ब्याज की दर से 2 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "oe": [
+        "Rs. 1560",
+        "Rs. 1040",
+        "Rs. 990",
+        "Rs. 1160"
+      ],
+      "oh": [
+        "Rs. 1560",
+        "Rs. 1040",
+        "Rs. 990",
+        "Rs. 1160"
       ],
       "a": 1,
-      "ee": "Consecutive differences increase by +1 each step; adding 24 gives 129.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 105 + 24 = 129।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 25% of 600 kg of certified seed?",
-      "qh": "600 किग्रा प्रमाणित बीज का 25% कितना होगा?",
-      "oe": [
-        "165 kg",
-        "150 kg",
-        "140 kg",
-        "175 kg"
-      ],
-      "oh": [
-        "165 किग्रा",
-        "150 किग्रा",
-        "140 किग्रा",
-        "175 किग्रा"
-      ],
-      "a": 1,
-      "ee": "(25/100) × 600 = 150 kg.",
-      "eh": "(25/100) × 600 = 150 किग्रा।"
+      "ee": "SI = (P × R × T)/100 = (13000 × 4 × 2)/100 = Rs. 1040.",
+      "eh": "साधारण ब्याज = (13000 × 4 × 2)/100 = Rs. 1040।",
+      "sec": "Part II · Quantitative Aptitude"
     }
   ]
 }

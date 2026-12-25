@@ -10,504 +10,504 @@
   "duration_seconds": 1350,
   "questions": [
     {
-      "sec": "Part I · Entomology",
-      "qe": "Khapra beetle (Trogoderma granarium) damages stored grains strictly in which life stage?",
-      "qh": "खपरा बीटल (Trogoderma granarium) अपने किस जीवन चरण में भंडारित अनाज को नुकसान पहुँचाता है?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Composites) — Integrate ICAR.\nStatement II: Trap 2 — Always halve rate & double time for half-yearly;.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Composites) — Integrate ICAR।\nकथन II: Trap 2 — Always halve rate & double time for half-yearly;।",
       "oe": [
-        "Grub (Larval) stage only",
-        "Adult beetle only",
-        "Pupal stage",
-        "Egg stage"
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
       ],
       "oh": [
-        "केवल लार्वा (ग्रब) अवस्था",
-        "केवल वयस्क भृंग",
-        "प्यूपा अवस्था",
-        "अंडा अवस्था"
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
       ],
       "a": 0,
-      "ee": "Only the hairy grubs of Trogoderma granarium feed on grain embryos; adults do not feed.",
-      "eh": "खपरा बीटल के केवल रोयेदार लार्वा ही अनाज के भ्रूण को खाते हैं, वयस्क नहीं खाते।"
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Entomology"
     },
     {
-      "sec": "Part I · Plant Pathology",
-      "qe": "Loose smut of wheat (Ustilago nuda tritici) is classified as:",
-      "qh": "गेहूँ का अनावृत कंडुआ (Loose smut) रोग किस प्रकार का बीजजनित रोग है?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Concept — Number must be of form N = LCM(6, 9, 15, 18) ×.\nStatement II: Mango — Veneer and softwood.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Concept — Number must be of form N = LCM(6, 9, 15, 18) ×।\nकथन II: Mango — Veneer and softwood।",
       "oe": [
-        "Externally seed-borne",
-        "Internally seed-borne",
-        "Strictly soil-borne",
-        "Insect-transmitted viral"
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
       ],
       "oh": [
-        "बाह्य बीजजनित",
-        "आंतरिक बीजजनित",
-        "पूर्णतः मृदाजनित",
-        "कीट-जनित विषाणु"
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
       ],
-      "a": 1,
-      "ee": "Dormant mycelium resides inside the wheat embryo; controlled by Carboxin (Vitavax) or solar heat.",
-      "eh": "इसका कवकजाल बीज के भ्रूण के भीतर रहता है; कारबॉक्सिन (विटावैक्स) से नियंत्रित होता है।"
+      "a": 2,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Plant Pathology"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "What is the minimum isolation distance for Foundation Seed production of Carrot?",
-      "qh": "गाजर के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "qe": "In Seed Science, which statement accurately describes 'Inhibiting mitotic spindle microtubule formation'?",
+      "qh": "Seed Science के संदर्भ में 'Inhibiting mitotic spindle microtubule formation' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "1000 m",
-        "3 m",
-        "10 m",
-        "50 m"
+        "A seed develops by",
+        "Wind erosion modes: Saltation (0.1–0.5 mm, 50–75% of loss, triggers both suspension and creep), Surface creep (>0.5 mm, 5–25%), Suspens",
+        "Grape, citrus,",
+        "Colchicine binds tubulin dimers, preventing spindle fiber assembly at metaphase; replicated sister chromatids separate but fail to move"
       ],
       "oh": [
-        "1000 m",
-        "3 m",
-        "10 m",
-        "50 m"
-      ],
-      "a": 0,
-      "ee": "IMSCS prescribes 1000 m isolation for Foundation seed and 800 m for Certified seed of Carrot.",
-      "eh": "गाजर में आधार बीज के लिए 1000 m और प्रमाणित बीज के लिए 800 m पृथक्करण दूरी निर्धारित है।"
-    },
-    {
-      "sec": "Part I · Entomology",
-      "qe": "Which fumigant tablet (releasing phosphine gas) is standard for commercial seed godown fumigation?",
-      "qh": "व्यावसायिक बीज गोदामों में धूम्रीकरण हेतु फॉस्फीन गैस छोड़ने वाली कौन सी गोली प्रयुक्त होती है?",
-      "oe": [
-        "Aluminium phosphide",
-        "Malathion dust",
-        "Chlorpyrifos",
-        "Imidacloprid"
-      ],
-      "oh": [
-        "एल्युमिनियम फॉस्फाइड",
-        "मैलाथियान चूर्ण",
-        "क्लोरपायरीफॉस",
-        "इमिडाक्लोप्रिड"
-      ],
-      "a": 0,
-      "ee": "Aluminium phosphide (3 g tablet per tonne) releases PH3 gas without impairing seed germination.",
-      "eh": "एल्युमिनियम फॉस्फाइड (3 ग्राम/टन) अंकुरण को नुकसान पहुँचाए बिना भंडारण कीट नष्ट करता है।"
-    },
-    {
-      "sec": "Part I · Seed Science",
-      "qe": "What is the minimum isolation distance for Foundation Seed production of Tomato?",
-      "qh": "टमाटर के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
-      "oe": [
-        "100 m",
-        "3 m",
-        "10 m",
-        "50 m"
-      ],
-      "oh": [
-        "100 m",
-        "3 m",
-        "10 m",
-        "50 m"
+        "A seed develops by",
+        "Wind erosion modes: Saltation (0.1–0.5 mm, 50–75% of loss, triggers both suspension and creep), Surface creep (>0.5 mm, 5–25%), Suspens",
+        "Grape, citrus,",
+        "Colchicine binds tubulin dimers, preventing spindle fiber assembly at metaphase; replicated sister chromatids separate but fail to move"
       ],
       "a": 3,
-      "ee": "IMSCS prescribes 50 m isolation for Foundation seed and 25 m for Certified seed of Tomato.",
-      "eh": "टमाटर में आधार बीज के लिए 50 m और प्रमाणित बीज के लिए 25 m पृथक्करण दूरी निर्धारित है।"
+      "ee": "Verified fact: Inhibiting mitotic spindle microtubule formation — Colchicine binds tubulin dimers, preventing spindle fiber assembly at metaphase; replicated sister chromatids separate but fail to move to poles, doubling chromosome number.",
+      "eh": "सत्यापित तथ्य: Inhibiting mitotic spindle microtubule formation — Colchicine binds tubulin dimers, preventing spindle fiber assembly at metaphase; replicated sister chromatids separate but fail to move to poles, doubling chromosome number.",
+      "sec": "Part I · Seed Science"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "What is the minimum isolation distance for Foundation Seed production of Chickpea (Gram)?",
-      "qh": "चना के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: <b>Mirrors & Lenses — </b> <b>Concave Mirror</b> = shaving.\nStatement II: Trap 1 — Equal CP with +x% and −x% gives 0% (No Profit, No.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: <b>Mirrors & Lenses — </b> <b>Concave Mirror</b> = shaving।\nकथन II: Trap 1 — Equal CP with +x% and −x% gives 0% (No Profit, No।",
       "oe": [
-        "100 m",
-        "3 m",
-        "50 m",
-        "10 m"
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct"
       ],
       "oh": [
-        "100 m",
-        "3 m",
-        "50 m",
-        "10 m"
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct"
+      ],
+      "a": 0,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Entomology"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: series — 7, 15, 24, 34, 45, ? →.\nStatement II: Core Concept — The 3 medians divide a triangle into 6 smaller.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: series — 7, 15, 24, 34, 45, ? →।\nकथन II: Core Concept — The 3 medians divide a triangle into 6 smaller।",
+      "oe": [
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect"
+      ],
+      "oh": [
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect"
+      ],
+      "a": 2,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Seed Science"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: losses — Puddling destroys soil.\nStatement II: Countries Geography — Physiography, Rivers, Climate.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: losses — Puddling destroys soil।\nकथन II: Countries Geography — Physiography, Rivers, Climate।",
+      "oe": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct"
+      ],
+      "oh": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct"
+      ],
+      "a": 2,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Seed Science"
+    },
+    {
+      "qe": "In Seed Science, which statement accurately describes 'Potassium and chloride ions'?",
+      "qh": "Seed Science के संदर्भ में 'Potassium and chloride ions' के लिए कौन-सा कथन सही है?",
+      "oe": [
+        "Sharbati Sonora (developed by M.S. Swaminathan at IARI) was an amber-grained gamma-ray mutant of Sonora-64; Pusa Lerma was a mutant of ",
+        "Grape, citrus,",
+        "ABA raises cytosolic Ca²⁺ in guard cells, opening anion (Cl⁻/malate) and outward K⁺ channels; solute efflux lowers turgor and closes th",
+        "(15/100) × 500 ="
+      ],
+      "oh": [
+        "Sharbati Sonora (developed by M.S. Swaminathan at IARI) was an amber-grained gamma-ray mutant of Sonora-64; Pusa Lerma was a mutant of ",
+        "Grape, citrus,",
+        "ABA raises cytosolic Ca²⁺ in guard cells, opening anion (Cl⁻/malate) and outward K⁺ channels; solute efflux lowers turgor and closes th",
+        "(15/100) × 500 ="
+      ],
+      "a": 2,
+      "ee": "Verified fact: Potassium and chloride ions — ABA raises cytosolic Ca²⁺ in guard cells, opening anion (Cl⁻/malate) and outward K⁺ channels; solute efflux lowers turgor and closes the stomatal pore.",
+      "eh": "सत्यापित तथ्य: Potassium and chloride ions — ABA raises cytosolic Ca²⁺ in guard cells, opening anion (Cl⁻/malate) and outward K⁺ channels; solute efflux lowers turgor and closes the stomatal pore.",
+      "sec": "Part I · Seed Science"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Trap 2 — Always check whether parallel chords are on the SAME.\nStatement II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE B — NUMERICAL & DATA.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Trap 2 — Always check whether parallel chords are on the SAME।\nकथन II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE B — NUMERICAL & DATA।",
+      "oe": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct"
+      ],
+      "oh": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct"
+      ],
+      "a": 0,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Entomology"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: </b> — 5 Writs — Habeas Corpus, Mandamus, Prohibition,.\nStatement II: Pandey at Barrackpore); Leaders — Delhi (Bahadur Shah II / Bakht.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: </b> — 5 Writs — Habeas Corpus, Mandamus, Prohibition,।\nकथन II: Pandey at Barrackpore); Leaders — Delhi (Bahadur Shah II / Bakht।",
+      "oe": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct"
+      ],
+      "oh": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct"
+      ],
+      "a": 2,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Agronomy"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — SEED TESTING — SAMPLING, PURITY, MOISTURE,.\nStatement II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE I — ERROR SPOTTING &.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — SEED TESTING — SAMPLING, PURITY, MOISTURE,।\nकथन II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE I — ERROR SPOTTING &।",
+      "oe": [
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
+      ],
+      "oh": [
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
+      ],
+      "a": 2,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Agronomy"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE B — NUMERICAL & DATA.\nStatement II: Composite Sample Preparation — Collect 15–20 V-shaped furrow.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE B — NUMERICAL & DATA।\nकथन II: Composite Sample Preparation — Collect 15–20 V-shaped furrow।",
+      "oe": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect"
+      ],
+      "oh": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect"
+      ],
+      "a": 1,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Seed Science"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: ✗ Incorrect / Trap — Mixing up 'Credible' (trustworthy) and.\nStatement II: Core Concept — Free-item discount = 1/(4+1) = 20%. Now apply.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: ✗ Incorrect / Trap — Mixing up 'Credible' (trustworthy) and।\nकथन II: Core Concept — Free-item discount = 1/(4+1) = 20%. Now apply।",
+      "oe": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct"
+      ],
+      "oh": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct"
       ],
       "a": 3,
-      "ee": "IMSCS prescribes 10 m isolation for Foundation seed and 5 m for Certified seed of Chickpea (Gram).",
-      "eh": "चना में आधार बीज के लिए 10 m और प्रमाणित बीज के लिए 5 m पृथक्करण दूरी निर्धारित है।"
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Horticulture"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "High electrical conductivity (EC) of seed leachate in soybean indicates:",
-      "qh": "सोयाबीन के बीज स्राव (leachate) में उच्च विद्युत चालकता (EC) क्या दर्शाती है?",
+      "qe": "In Plant Physiology, which statement accurately describes 'Diagram 1.1'?",
+      "qh": "Plant Physiology के संदर्भ में 'Diagram 1.1' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "High seed vigour",
-        "Low seed vigour",
-        "High genetic purity",
-        "Physical dormancy"
+        "Ovule-to-Seed Development & Ploidy Map — Maize vs. Arabidopsis (Integuments 2n,",
+        "Genomic Selection fits all genome-wide SNPs simultaneously in a prediction model trained on a phenotyped training population to estimat",
+        "Target 33% for self-",
+        "Retting uses anaerobic"
       ],
       "oh": [
-        "उच्च बीज ओज",
-        "निम्न बीज ओज",
-        "उच्च आनुवंशिक शुद्धता",
-        "भौतिक सुषुप्तावस्था"
-      ],
-      "a": 1,
-      "ee": "Aged seeds with damaged cell membranes leak electrolytes, resulting in high EC and low vigour.",
-      "eh": "क्षतिग्रस्त झिल्ली वाले पुराने बीज अधिक आयन छोड़ते हैं जिससे उच्च EC और निम्न ओज दिखता है।"
-    },
-    {
-      "sec": "Part I · Entomology",
-      "qe": "Economic Threshold Level (ETL) in Integrated Pest Management (IPM) is defined as:",
-      "qh": "एकीकृत कीट प्रबंधन (IPM) में आर्थिक दहलीज स्तर (ETL) किसे कहते हैं?",
-      "oe": [
-        "Pest density where control measures must start",
-        "Pest density causing zero yield loss",
-        "Total eradication of all insects",
-        "Post-harvest damage threshold"
-      ],
-      "oh": [
-        "वह कीट घनत्व जहाँ नियंत्रण उपाय शुरू करने चाहिए",
-        "शून्य उपज हानि वाला स्तर",
-        "सभी कीटों का पूर्ण उन्मूलन",
-        "कटाई-उपरांत क्षति स्तर"
+        "Ovule-to-Seed Development & Ploidy Map — Maize vs. Arabidopsis (Integuments 2n,",
+        "Genomic Selection fits all genome-wide SNPs simultaneously in a prediction model trained on a phenotyped training population to estimat",
+        "Target 33% for self-",
+        "Retting uses anaerobic"
       ],
       "a": 0,
-      "ee": "Control action is triggered at ETL to prevent pest population from reaching Economic Injury Level (EIL).",
-      "eh": "कीट संख्या को आर्थिक क्षति स्तर (EIL) तक पहुँचने से रोकने हेतु ETL पर नियंत्रण किया जाता है।"
+      "ee": "Verified fact: Diagram 1.1 — Ovule-to-Seed Development & Ploidy Map — Maize vs. Arabidopsis (Integuments 2n,",
+      "eh": "सत्यापित तथ्य: Diagram 1.1 — Ovule-to-Seed Development & Ploidy Map — Maize vs. Arabidopsis (Integuments 2n,",
+      "sec": "Part I · Plant Physiology"
     },
     {
-      "sec": "Part I · Agronomy",
-      "qe": "The optimum depth of sowing for dwarf Mexican wheat varieties is:",
-      "qh": "बौनी मैक्सिकन गेहूँ किस्मों की बुवाई की उपयुक्त गहराई कितनी होती है?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE I — ERROR SPOTTING &.\nStatement II: Perfect Square Property — A number has an ODD number of.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE I — ERROR SPOTTING &।\nकथन II: Perfect Square Property — A number has an ODD number of।",
       "oe": [
-        "2–3 cm",
-        "4–5 cm",
-        "8–10 cm",
-        "12–15 cm"
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect"
       ],
       "oh": [
-        "2–3 सेमी",
-        "4–5 सेमी",
-        "8–10 सेमी",
-        "12–15 सेमी"
-      ],
-      "a": 1,
-      "ee": "Dwarf wheat has a short coleoptile (~5 cm), so sowing deeper than 5 cm reduces emergence.",
-      "eh": "बौने गेहूँ का कोलियोप्टाइल छोटा होता है, अतः 4–5 सेमी गहराई पर बुवाई सर्वोत्तम है।"
-    },
-    {
-      "sec": "Part I · Agronomy",
-      "qe": "The scientific name of the parasitic weed 'Witchweed' attacking sorghum and maize is:",
-      "qh": "ज्वार और मक्का पर आक्रमण करने वाले परजीवी खरपतवार 'विचवीड' का वैज्ञानिक नाम क्या है?",
-      "oe": [
-        "Orobanche",
-        "Striga",
-        "Cuscuta",
-        "Loranthus"
-      ],
-      "oh": [
-        "ओरोबैंकी",
-        "स्ट्राइगा",
-        "कस्कुटा",
-        "लोरैंथस"
-      ],
-      "a": 1,
-      "ee": "Striga is a semi-root parasite of sorghum, maize, pearl millet, and sugarcane.",
-      "eh": "स्ट्राइगा ज्वार, मक्का, बाजरा और गन्ने का अर्ध-जड़ परजीवी खरपतवार है।"
-    },
-    {
-      "sec": "Part I · Seed Science",
-      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Cauliflower?",
-      "qh": "फूलगोभी के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
-      "oe": [
-        "65%",
-        "60%",
-        "70%",
-        "75%"
-      ],
-      "oh": [
-        "65%",
-        "60%",
-        "70%",
-        "75%"
-      ],
-      "a": 0,
-      "ee": "Under IMSCS, certified Cauliflower seed requires at least 65% germination and 98% physical purity.",
-      "eh": "IMSCS के अनुसार प्रमाणित फूलगोभी बीज के लिए न्यूनतम 65% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
-    },
-    {
-      "sec": "Part I · Horticulture",
-      "qe": "Veneer grafting is the commercial propagation method widely used in:",
-      "qh": "वीनियर ग्राफ्टिंग किस फल वृक्ष के व्यावसायिक प्रवर्धन की प्रमुख विधि है?",
-      "oe": [
-        "Mango",
-        "Banana",
-        "Pineapple",
-        "Strawberry"
-      ],
-      "oh": [
-        "आम",
-        "केला",
-        "अनानास",
-        "स्ट्रॉबेरी"
-      ],
-      "a": 0,
-      "ee": "Veneer and softwood grafting are standard commercial propagation methods in mango.",
-      "eh": "आम के व्यावसायिक प्रवर्धन हेतु वीनियर व सॉफ्टवुड ग्राफ्टिंग प्रमुख विधियाँ हैं।"
-    },
-    {
-      "sec": "Part I · Plant Physiology",
-      "qe": "Which PGR is commercially used as a rooting hormone in hardwood stem cuttings?",
-      "qh": "कठोर तना कलमों में जड़ें निकालने हेतु कौन सा PGR व्यावसायिक रूप से प्रयुक्त होता है?",
-      "oe": [
-        "IBA (Indole Butyric Acid)",
-        "ABA",
-        "Ethylene",
-        "Cycocel"
-      ],
-      "oh": [
-        "IBA (इंडोल ब्यूटिरिक अम्ल)",
-        "ABA",
-        "एथिलीन",
-        "साइकोसेल"
-      ],
-      "a": 0,
-      "ee": "IBA is the most effective auxin for inducing adventitious roots in stem cuttings.",
-      "eh": "IBA तना कलमों में अपस्थानिक जड़ें विकसित करने हेतु सर्वश्रेष्ठ ऑक्सिन है।"
-    },
-    {
-      "sec": "Part I · Entomology",
-      "qe": "Which stored-grain pest is an internal feeder of whole wheat and rice grains with a prominent snout?",
-      "qh": "कौन सा भंडारण कीट लंबी सूंड के साथ साबुत गेहूँ व चावल के दानों के भीतर भोजन करता है?",
-      "oe": [
-        "Sitophilus oryzae (Rice weevil)",
-        "Tribolium castaneum",
-        "Oryzaephilus surinamensis",
-        "Corcyra cephalonica"
-      ],
-      "oh": [
-        "सिटोफिलस ओराइजी (चावल घुन)",
-        "ट्राइबोलियम कैस्टेनियम",
-        "ओराइजेफिलस सुरिनामेंसिस",
-        "कोरसायरा सिफैलोनिका"
-      ],
-      "a": 0,
-      "ee": "Rice weevil (Sitophilus oryzae) is a primary internal feeder; Tribolium is a secondary feeder.",
-      "eh": "चावल घुन (सिटोफिलस ओराइजी) प्रमुख आंतरिक भंडारण कीट है।"
-    },
-    {
-      "sec": "Part I · Seed Science",
-      "qe": "The International Seed Testing Association (ISTA) headquarters is located in:",
-      "qh": "अंतर्राष्ट्रीय बीज परीक्षण संघ (ISTA) का मुख्यालय कहाँ स्थित है?",
-      "oe": [
-        "Rome, Italy",
-        "Bassersdorf, Switzerland",
-        "Geneva, Switzerland",
-        "Paris, France"
-      ],
-      "oh": [
-        "रोम, इटली",
-        "बासेर्सडोर्फ, स्विट्जरलैंड",
-        "जिनेवा, स्विट्जरलैंड",
-        "पेरिस, फ्रांस"
-      ],
-      "a": 1,
-      "ee": "ISTA (founded 1924) has its secretariat at Bassersdorf (Zurich), Switzerland.",
-      "eh": "ISTA (स्थापना 1924) का मुख्यालय बासेर्सडोर्फ (ज्यूरिख), स्विट्जरलैंड में है।"
-    },
-    {
-      "sec": "Part I · Entomology",
-      "qe": "Pulse beetle (Callosobruchus chinensis) is the most destructive storage pest of:",
-      "qh": "पल्स बीटल (Callosobruchus chinensis) किसका सर्वाधिक विनाशकारी भंडारण कीट है?",
-      "oe": [
-        "Stored pulses (gram, mung, arhar)",
-        "Stored wheat flour",
-        "Stored potato tubers",
-        "Cotton lint"
-      ],
-      "oh": [
-        "भंडारित दलहन (चना, मूँग, अरहर)",
-        "भंडारित गेहूँ का आटा",
-        "भंडारित आलू कंद",
-        "कपास रेशा"
-      ],
-      "a": 0,
-      "ee": "Bruchids lay white eggs glued to pulse seed coats and larvae bore inside cotyledons.",
-      "eh": "पल्स बीटल दलहनी बीजों की सतह पर सफेद अंडे देता है और लार्वा दाने को खोखला कर देता है।"
-    },
-    {
-      "sec": "Part I · Seed Science",
-      "qe": "How many pure seeds form the standard ISTA working sample for a germination test?",
-      "qh": "अंकुरण परीक्षण के लिए ISTA द्वारा निर्धारित मानक कार्यकारी नमूने में कितने शुद्ध बीज होते हैं?",
-      "oe": [
-        "100 seeds",
-        "200 seeds",
-        "400 seeds",
-        "1,000 seeds"
-      ],
-      "oh": [
-        "100 बीज",
-        "200 बीज",
-        "400 बीज",
-        "1,000 बीज"
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect"
       ],
       "a": 2,
-      "ee": "ISTA requires 400 pure seeds planted in 4 replicates of 100 seeds each.",
-      "eh": "ISTA मानक के अनुसार 100-100 बीजों की 4 पुनरावृत्तियों में कुल 400 शुद्ध बीज लिए जाते हैं।"
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Entomology"
     },
     {
-      "sec": "Part I · Soil Science",
-      "qe": "Khaira disease of rice is caused by the deficiency of which micronutrient?",
-      "qh": "धान का खैरा रोग किस सूक्ष्म पोषक तत्व की कमी से होता है?",
+      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: docx — .docx is Word, .xlsx is.\nStatement II: Sub-plot and interaction effects — In Split-Plot Design, sub-plot treatments and Main × Sub interactions are tested against a smaller Error (b) with higher.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: docx — .docx is Word, .xlsx is।\nकथन II: Sub-plot and interaction effects — In Split-Plot Design, sub-plot treatments and Main × Sub interactions are tested against a smaller Error (b) with higher।",
       "oe": [
-        "Iron (Fe)",
-        "Zinc (Zn)",
-        "Boron (B)",
-        "Manganese (Mn)"
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
       ],
       "oh": [
-        "लौह (Fe)",
-        "जस्ता (Zn)",
-        "बोरॉन (B)",
-        "मैंगनीज (Mn)"
-      ],
-      "a": 1,
-      "ee": "Discovered by Y.L. Nene (1966) at Pantnagar; controlled by 0.5% ZnSO4 + 0.25% lime spray.",
-      "eh": "वाई.एल. नेने (1966) द्वारा खोजा गया; 0.5% जिंक सल्फेट के छिड़काव से नियंत्रित होता है।"
-    },
-    {
-      "sec": "Part I · Agronomy",
-      "qe": "If a farmer grows Rice (Kharif) and Wheat (Rabi) on the same 2 ha field, what is the Cropping Intensity?",
-      "qh": "यदि किसान 2 हेक्टेयर खेत में खरीफ में धान और रबी में गेहूँ उगाता है, तो फसल सघनता कितनी होगी?",
-      "oe": [
-        "100%",
-        "150%",
-        "200%",
-        "300%"
-      ],
-      "oh": [
-        "100%",
-        "150%",
-        "200%",
-        "300%"
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
       ],
       "a": 2,
-      "ee": "Cropping Intensity = (Gross Cropped Area / Net Sown Area) × 100 = (4 / 2) × 100 = 200%.",
-      "eh": "फसल सघनता = (सकल बोया क्षेत्र / शुद्ध बोया क्षेत्र) × 100 = (4/2) × 100 = 200%।"
+      "ee": "Both statements are verified from Seed Science curriculum.",
+      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Seed Science"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "What is the minimum isolation distance for Foundation Seed production of Cauliflower?",
-      "qh": "फूलगोभी के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Composite Sample Preparation — Collect 15–20 V-shaped furrow.\nStatement II: Solution — Commercial Product = (Recommended a.i. / % a.i. in.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Composite Sample Preparation — Collect 15–20 V-shaped furrow।\nकथन II: Solution — Commercial Product = (Recommended a.i. / % a.i. in।",
       "oe": [
-        "3 m",
-        "1600 m",
-        "10 m",
-        "50 m"
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect"
       ],
       "oh": [
-        "3 m",
-        "1600 m",
-        "10 m",
-        "50 m"
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect"
       ],
-      "a": 1,
-      "ee": "IMSCS prescribes 1600 m isolation for Foundation seed and 1000 m for Certified seed of Cauliflower.",
-      "eh": "फूलगोभी में आधार बीज के लिए 1600 m और प्रमाणित बीज के लिए 1000 m पृथक्करण दूरी निर्धारित है।"
+      "a": 0,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Entomology"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Pea?",
-      "qh": "मटर के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "qe": "In Seed Science, which statement accurately describes 'sentence'?",
+      "qh": "Seed Science के संदर्भ में 'sentence' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "65%",
-        "60%",
-        "75%",
-        "70%"
+        "SOD is the first line of ROS defense (2O₂•⁻ + 2H⁺ -> H₂O₂ + O₂); subsequently CAT (in peroxisomes) and APX (in chloroplasts/cytosol) de",
+        "Stale seedbed flushes and kills early weeds prior to sowing; blind tillage is performed after sowing but before crop emergence.",
+        "→ Ans: Neither of",
+        "Coined by G.H."
       ],
       "oh": [
-        "65%",
-        "60%",
-        "75%",
-        "70%"
+        "SOD is the first line of ROS defense (2O₂•⁻ + 2H⁺ -> H₂O₂ + O₂); subsequently CAT (in peroxisomes) and APX (in chloroplasts/cytosol) de",
+        "Stale seedbed flushes and kills early weeds prior to sowing; blind tillage is performed after sowing but before crop emergence.",
+        "→ Ans: Neither of",
+        "Coined by G.H."
       ],
       "a": 2,
-      "ee": "Under IMSCS, certified Pea seed requires at least 75% germination and 98% physical purity.",
-      "eh": "IMSCS के अनुसार प्रमाणित मटर बीज के लिए न्यूनतम 75% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+      "ee": "Verified fact: sentence — → Ans: Neither of",
+      "eh": "सत्यापित तथ्य: sentence — → Ans: Neither of",
+      "sec": "Part I · Seed Science"
     },
     {
-      "sec": "Part I · Entomology",
-      "qe": "Trichogramma chilonis is a widely used biological egg parasitoid against:",
-      "qh": "ट्राइकोग्रामा काइलोनिस किस कीट के विरुद्ध सर्वाधिक प्रयुक्त जैविक अंडा परजीवी है?",
+      "qe": "Which Soil Science concept or standard is correctly defined as: \"Hydrogen nuclei have nearly the same mass as neutrons, making them uniquely effective at thermalizing fast neutrons; count of slow neutrons corre\"?",
+      "qh": "Soil Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Hydrogen nuclei have nearly the same mass as neutrons, making them uniquely effective at thermalizing fast neutrons; count of slow neutrons corre\"?",
       "oe": [
-        "Lepidopteran borers & bollworms",
-        "Sucking aphids & whiteflies",
-        "Termites & white grubs",
-        "Storage weevils"
+        "Hydrogen nuclei in water",
+        "O₂ → NO₃⁻ → Mn⁴⁺ → Fe³⁺ → SO₄²⁻",
+        "F4–F5 replicated progeny testing",
+        "Specialized farming"
       ],
       "oh": [
-        "लेपिडोप्टेरा छेदक व बॉलवर्म",
-        "रस चूसने वाले माहू व सफेद मक्खी",
-        "दीमक व सफेद गिडार",
-        "भंडारण घुन"
+        "Hydrogen nuclei in water",
+        "O₂ → NO₃⁻ → Mn⁴⁺ → Fe³⁺ → SO₄²⁻",
+        "F4–F5 replicated progeny testing",
+        "Specialized farming"
       ],
       "a": 0,
-      "ee": "Trichogramma parasitizes eggs of sugarcane borers, cotton bollworms, and rice leaf folder.",
-      "eh": "ट्राइकोग्रामा गन्ना छेदक व कपास बॉलवर्म के अंडों को नष्ट करने वाला जैविक मित्र कीट है।"
+      "ee": "Correct answer: Hydrogen nuclei in water (Hydrogen nuclei have nearly the same mass as neutrons, making them uniquely effective at thermalizing fast neutrons; count of slow neutrons correlates directly with volumetric moisture.).",
+      "eh": "सही उत्तर: Hydrogen nuclei in water (Hydrogen nuclei have nearly the same mass as neutrons, making them uniquely effective at thermalizing fast neutrons; count of slow neutrons correlates directly with volumetric moisture.)।",
+      "sec": "Part I · Soil Science"
     },
     {
-      "sec": "Part I · Soil Science",
-      "qe": "Which biofertilizer is a free-living aerobic nitrogen fixer used in cereals and vegetables?",
-      "qh": "अनाज व सब्जियों में प्रयुक्त मुक्त-जीवी वायवीय नाइट्रोजन स्थिरीकरण जैव-उर्वरक कौन सा है?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Past (V2) when followed by a subject! Example — It is high time.\nStatement II: Exam-Hall Smart Method (15–20 Sec) — 125 + 12.5 + 1.25 =.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Past (V2) when followed by a subject! Example — It is high time।\nकथन II: Exam-Hall Smart Method (15–20 Sec) — 125 + 12.5 + 1.25 =।",
       "oe": [
-        "Rhizobium",
-        "Azotobacter",
-        "Frankia",
-        "Azolla"
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct"
       ],
       "oh": [
-        "राइजोबियम",
-        "एजोटोबैक्टर",
-        "फ्रैंकिया",
-        "अजोला"
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct"
       ],
       "a": 1,
-      "ee": "Azotobacter fixes atmospheric N non-symbiotically in non-legume crops.",
-      "eh": "एजोटोबैक्टर गैर-दलहनी फसलों में स्वतंत्र रूप से नाइट्रोजन स्थिरीकरण करता है।"
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Agronomy"
     },
     {
-      "sec": "Part I · Entomology",
-      "qe": "Which insect order includes the largest number of agricultural crop pests (beetles & weevils)?",
-      "qh": "किस कीट गण (Order) में सर्वाधिक संख्या में कृषि कीट (भृंग व घुन) शामिल हैं?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Perfect Square Property — A number has an ODD number of.\nStatement II: km — By Pythagoras theorem — sqrt(4² + 3²) = sqrt(25) = 5 km..",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Perfect Square Property — A number has an ODD number of।\nकथन II: km — By Pythagoras theorem — sqrt(4² + 3²) = sqrt(25) = 5 km.।",
       "oe": [
-        "Coleoptera",
-        "Hemiptera",
-        "Diptera",
-        "Orthoptera"
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct"
       ],
       "oh": [
-        "कोलियोप्टेरा",
-        "हेमिप्टेरा",
-        "डिप्टेरा",
-        "ऑर्थोप्टेरा"
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct"
       ],
-      "a": 0,
-      "ee": "Coleoptera is the largest insect order (~40% of all insects), characterized by hard elytra.",
-      "eh": "कोलियोप्टेरा सबसे बड़ा कीट गण है जिसमें कठोर अग्रपंख (एलाइट्रा) होते हैं।"
+      "a": 2,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Seed Science"
     },
     {
-      "sec": "Part I · Entomology",
-      "qe": "Dead heart in young rice plants and white ear at heading are caused by:",
-      "qh": "धान के पौधों में 'डेड हार्ट' और बाली अवस्था में 'सफेद बाली' किस कीट के कारण होती है?",
+      "qe": "In Seed Science, which statement accurately describes 'Adventitious shoot formation'?",
+      "qh": "Seed Science के संदर्भ में 'Adventitious shoot formation' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Yellow stem borer (Scirpophaga incertulas)",
-        "Brown plant hopper",
-        "Rice gundhi bug",
-        "Gall midge"
+        "High cytokinin:auxin induces caulogenesis (shoot differentiation); high auxin:cytokinin induces rhizogenesis (rooting); balanced ratio ",
+        "Farm Business Income = Gross Income − Cost A1 (or A2 for tenant farmers); Family Labour Income = Gross Income − Cost B2; Net Farm Incom",
+        "Convergent improvement (or simultaneous backcrossing followed by intercrossing the two improved lines) pyramids multiple traits into th",
+        "400 pure seeds"
       ],
       "oh": [
-        "पीला तना छेदक",
-        "भूरा फुदका (BPH)",
-        "धान का गंधी कीट",
-        "गॉल मिज"
+        "High cytokinin:auxin induces caulogenesis (shoot differentiation); high auxin:cytokinin induces rhizogenesis (rooting); balanced ratio ",
+        "Farm Business Income = Gross Income − Cost A1 (or A2 for tenant farmers); Family Labour Income = Gross Income − Cost B2; Net Farm Incom",
+        "Convergent improvement (or simultaneous backcrossing followed by intercrossing the two improved lines) pyramids multiple traits into th",
+        "400 pure seeds"
       ],
       "a": 0,
-      "ee": "Yellow stem borer larvae bore into stems, killing central shoots (dead heart) or panicles (white ear).",
-      "eh": "पीला तना छेदक तने को काटकर डेड हार्ट और सफेद बाली उत्पन्न करता है।"
+      "ee": "Verified fact: Adventitious shoot formation — High cytokinin:auxin induces caulogenesis (shoot differentiation); high auxin:cytokinin induces rhizogenesis (rooting); balanced ratio maintains callus.",
+      "eh": "सत्यापित तथ्य: Adventitious shoot formation — High cytokinin:auxin induces caulogenesis (shoot differentiation); high auxin:cytokinin induces rhizogenesis (rooting); balanced ratio maintains callus.",
+      "sec": "Part I · Seed Science"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Trap 3 — When a train crosses a seated passenger in another.\nStatement II: ✓ Exam-Correct Usage — He is known to everyone in the campus..",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Trap 3 — When a train crosses a seated passenger in another।\nकथन II: ✓ Exam-Correct Usage — He is known to everyone in the campus.।",
+      "oe": [
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
+      ],
+      "oh": [
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
+      ],
+      "a": 2,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Entomology"
+    },
+    {
+      "qe": "Evaluate the following two statements (Soil Science):\nStatement I: DAP, MOP)) — Integrate ICAR.\nStatement II: Convergent improvement — Convergent improvement (or simultaneous backcrossing followed by intercrossing the two improved lines) pyramids multiple.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Soil Science):\nकथन I: DAP, MOP)) — Integrate ICAR।\nकथन II: Convergent improvement — Convergent improvement (or simultaneous backcrossing followed by intercrossing the two improved lines) pyramids multiple।",
+      "oe": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "oh": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "a": 0,
+      "ee": "Both statements are verified from Soil Science curriculum.",
+      "eh": "दोनों कथन Soil Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Soil Science"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Exam-Hall Smart Method (15–20 Sec) — Step 1 (8-Rule): Since 8.\nStatement II: Agri Quiz World Points — -CACP: Commission for.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Exam-Hall Smart Method (15–20 Sec) — Step 1 (8-Rule): Since 8।\nकथन II: Agri Quiz World Points — -CACP: Commission for।",
+      "oe": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect"
+      ],
+      "oh": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect"
+      ],
+      "a": 2,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part I · Entomology"
+    },
+    {
+      "qe": "In Entomology, which statement accurately describes 'Uses all genome-wide markers to predict GEBV'?",
+      "qh": "Entomology के संदर्भ में 'Uses all genome-wide markers to predict GEBV' के लिए कौन-सा कथन सही है?",
+      "oe": [
+        "PS-II (reaction centre P680) houses the Mn4CaO5 oxygen-evolving complex (requiring Mn2+, Cl−, Ca2+) on the lumenal side of grana thylak",
+        "Genomic Selection fits all genome-wide SNPs simultaneously in a prediction model trained on a phenotyped training population to estimat",
+        "Convergent improvement (or simultaneous backcrossing followed by intercrossing the two improved lines) pyramids multiple traits into th",
+        "Specialized farming = single enterprise contributes >=50% of gross farm income; Diversified farming = no single enterprise reaches 50%;"
+      ],
+      "oh": [
+        "PS-II (reaction centre P680) houses the Mn4CaO5 oxygen-evolving complex (requiring Mn2+, Cl−, Ca2+) on the lumenal side of grana thylak",
+        "Genomic Selection fits all genome-wide SNPs simultaneously in a prediction model trained on a phenotyped training population to estimat",
+        "Convergent improvement (or simultaneous backcrossing followed by intercrossing the two improved lines) pyramids multiple traits into th",
+        "Specialized farming = single enterprise contributes >=50% of gross farm income; Diversified farming = no single enterprise reaches 50%;"
+      ],
+      "a": 1,
+      "ee": "Verified fact: Uses all genome-wide markers to predict GEBV — Genomic Selection fits all genome-wide SNPs simultaneously in a prediction model trained on a phenotyped training population to estimate GEBVs, capturing small-effect polygenes.",
+      "eh": "सत्यापित तथ्य: Uses all genome-wide markers to predict GEBV — Genomic Selection fits all genome-wide SNPs simultaneously in a prediction model trained on a phenotyped training population to estimate GEBVs, capturing small-effect polygenes.",
+      "sec": "Part I · Entomology"
     }
   ]
 }

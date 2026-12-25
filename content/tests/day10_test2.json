@@ -10,404 +10,404 @@
   "duration_seconds": 1200,
   "questions": [
     {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "If the ratio of N:P:K is 4:2:1 in 140 kg fertilizer mix, how much P is present?",
-      "qh": "यदि 140 किग्रा उर्वरक मिश्रण में N:P:K का अनुपात 4:2:1 है, तो P की मात्रा कितनी है?",
+      "qe": "An agricultural sprayer is marked at Rs. 2100 and sold at a discount of 25%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 2100 है और इसे 25% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "20 kg",
-        "40 kg",
-        "60 kg",
-        "80 kg"
+        "Rs. 1575",
+        "Rs. 1615",
+        "Rs. 1975",
+        "Rs. 1545"
       ],
       "oh": [
-        "20 किग्रा",
-        "40 किग्रा",
-        "60 किग्रा",
-        "80 किग्रा"
-      ],
-      "a": 1,
-      "ee": "Sum of parts = 7; P = (2/7) × 140 = 40 kg.",
-      "eh": "कुल भाग = 7; P = (2/7) × 140 = 40 किग्रा।"
-    },
-    {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "Which keyboard shortcut is used to 'Undo' the last action in MS Office?",
-      "qh": "MS Office में अंतिम कार्य को 'Undo' करने की शॉर्टकट कुंजी क्या है?",
-      "oe": [
-        "Ctrl + Z",
-        "Ctrl + Y",
-        "Ctrl + X",
-        "Ctrl + C"
-      ],
-      "oh": [
-        "Ctrl + Z",
-        "Ctrl + Y",
-        "Ctrl + X",
-        "Ctrl + C"
+        "Rs. 1575",
+        "Rs. 1615",
+        "Rs. 1975",
+        "Rs. 1545"
       ],
       "a": 0,
-      "ee": "Ctrl + Z undoes the last action; Ctrl + Y redoes it.",
-      "eh": "Ctrl + Z से Undo तथा Ctrl + Y से Redo होता है।"
+      "ee": "SP = MP × (100 − 25)/100 = 2100 × 75/100 = Rs. 1575.",
+      "eh": "विक्रय मूल्य = 2100 × 75/100 = Rs. 1575।",
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "The headquarters of National Seeds Corporation (NSC) is located in:",
-      "qh": "राष्ट्रीय बीज निगम (NSC) का मुख्यालय कहाँ स्थित है?",
+      "qe": "In Agriculture & Seed Science, which statement accurately describes 'chord = 12 cm. By Pythagoras'?",
+      "qh": "Agriculture & Seed Science के संदर्भ में 'chord = 12 cm. By Pythagoras' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "New Delhi (Beej Bhavan)",
-        "Mumbai",
-        "Lucknow",
-        "Jaipur"
+        "Dwarfing rootstocks enable High Density",
+        "A10) computes the",
+        "r = √(12² + 5²) = √(144 + 25) = 13 cm.  •  Q21:",
+        "Notification of"
       ],
       "oh": [
-        "नई दिल्ली (बीज भवन)",
-        "मुंबई",
-        "लखनऊ",
-        "जयपुर"
-      ],
-      "a": 0,
-      "ee": "NSC head office is at Beej Bhavan, Pusa Complex, New Delhi.",
-      "eh": "NSC का मुख्यालय बीज भवन, पूसा कॉम्प्लेक्स, नई दिल्ली में स्थित है।"
-    },
-    {
-      "sec": "Part II · Static GK",
-      "qe": "Where is the headquarters of ICAR (Indian Council of Agricultural Research) located?",
-      "qh": "भारतीय कृषि अनुसंधान परिषद (ICAR) का मुख्यालय कहाँ स्थित है?",
-      "oe": [
-        "New Delhi",
-        "Hyderabad",
-        "Bengaluru",
-        "Karnal"
-      ],
-      "oh": [
-        "नई दिल्ली",
-        "हैदराबाद",
-        "बेंगलुरु",
-        "करनाल"
-      ],
-      "a": 0,
-      "ee": "ICAR (established 16 July 1929) is headquartered at Krishi Bhavan, New Delhi.",
-      "eh": "ICAR (स्थापना 16 जुलाई 1929) का मुख्यालय नई दिल्ली में है।"
-    },
-    {
-      "sec": "Part II · Static GK",
-      "qe": "Who is revered as the 'Father of the Green Revolution in India'?",
-      "qh": "भारत में 'हरित क्रांति के जनक' किसे कहा जाता है?",
-      "oe": [
-        "Dr. M.S. Swaminathan",
-        "Dr. Verghese Kurien",
-        "Dr. B.P. Pal",
-        "Dr. Norman Borlaug"
-      ],
-      "oh": [
-        "डॉ. एम.एस. स्वामीनाथन",
-        "डॉ. वर्गीज कुरियन",
-        "डॉ. बी.पी. पाल",
-        "डॉ. नॉर्मन बोरलॉग"
-      ],
-      "a": 0,
-      "ee": "Dr. M.S. Swaminathan (Bharat Ratna) spearheaded India's Green Revolution.",
-      "eh": "भारत रत्न डॉ. एम.एस. स्वामीनाथन भारत में हरित क्रांति के जनक हैं।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 15% of 250 kg of certified seed?",
-      "qh": "250 किग्रा प्रमाणित बीज का 15% कितना होगा?",
-      "oe": [
-        "27 kg",
-        "52 kg",
-        "37 kg",
-        "62 kg"
-      ],
-      "oh": [
-        "27 किग्रा",
-        "52 किग्रा",
-        "37 किग्रा",
-        "62 किग्रा"
+        "Dwarfing rootstocks enable High Density",
+        "A10) computes the",
+        "r = √(12² + 5²) = √(144 + 25) = 13 cm.  •  Q21:",
+        "Notification of"
       ],
       "a": 2,
-      "ee": "(15/100) × 250 = 37 kg.",
-      "eh": "(15/100) × 250 = 37 किग्रा।"
+      "ee": "Verified fact: chord = 12 cm. By Pythagoras — r = √(12² + 5²) = √(144 + 25) = 13 cm.  •  Q21:",
+      "eh": "सत्यापित तथ्य: chord = 12 cm. By Pythagoras — r = √(12² + 5²) = √(144 + 25) = 13 cm.  •  Q21:",
+      "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "In MS Excel, the intersection of a row and a column is called a:",
-      "qh": "MS Excel में एक पंक्ति (row) और एक स्तंभ (column) के प्रतिच्छेदन को क्या कहते हैं?",
+      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Let old average after 16 innings = A. Then 16A + 87\"?",
+      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Let old average after 16 innings = A. Then 16A + 87\"?",
       "oe": [
-        "Cell",
-        "Sheet",
-        "Formula",
-        "Ribbon"
+        "Core Concept",
+        "Trap 4",
+        "Section 5",
+        "Fig 1.2"
       ],
       "oh": [
-        "सेल (Cell)",
-        "शीट",
-        "फॉर्मूला",
-        "रिबन"
+        "Core Concept",
+        "Trap 4",
+        "Section 5",
+        "Fig 1.2"
       ],
       "a": 0,
-      "ee": "Each cell has a unique address like A1 or C5.",
-      "eh": "पंक्ति और स्तंभ का मिलन बिंदु सेल (Cell) कहलाता है।"
+      "ee": "Correct answer: Core Concept (Let old average after 16 innings = A. Then 16A + 87).",
+      "eh": "सही उत्तर: Core Concept (Let old average after 16 innings = A. Then 16A + 87)।",
+      "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "Which Indian river is known as the 'Sorrow of Bihar'?",
-      "qh": "किस भारतीय नदी को 'बिहार का शोक' कहा जाता है?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Sprayer Classification by Volume — High Volume (>400 L/ha.\nStatement II: Fig 1.2 — Epigeal Bean (Left) vs. Hypogeal Maize.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Sprayer Classification by Volume — High Volume (>400 L/ha।\nकथन II: Fig 1.2 — Epigeal Bean (Left) vs. Hypogeal Maize।",
       "oe": [
-        "Kosi",
-        "Damodar",
-        "Ganga",
-        "Son"
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect"
       ],
       "oh": [
-        "कोसी",
-        "दामोदर",
-        "गंगा",
-        "सोन"
-      ],
-      "a": 0,
-      "ee": "Kosi river frequently shifts its course causing severe floods in north Bihar.",
-      "eh": "कोसी नदी मार्ग बदलने व बाढ़ के कारण बिहार का शोक कहलाती है।"
-    },
-    {
-      "sec": "Part II · Static GK",
-      "qe": "Which Article of the Indian Constitution deals with the Finance Commission?",
-      "qh": "भारतीय संविधान का कौन सा अनुच्छेद वित्त आयोग से संबंधित है?",
-      "oe": [
-        "Article 280",
-        "Article 324",
-        "Article 110",
-        "Article 356"
-      ],
-      "oh": [
-        "अनुच्छेद 280",
-        "अनुच्छेद 324",
-        "अनुच्छेद 110",
-        "अनुच्छेद 356"
-      ],
-      "a": 0,
-      "ee": "Article 280 provides for the Finance Commission constituted every 5 years.",
-      "eh": "अनुच्छेद 280 के अंतर्गत राष्ट्रपति द्वारा वित्त आयोग का गठन किया जाता है।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 30% of 400 kg of certified seed?",
-      "qh": "400 किग्रा प्रमाणित बीज का 30% कितना होगा?",
-      "oe": [
-        "135 kg",
-        "120 kg",
-        "110 kg",
-        "145 kg"
-      ],
-      "oh": [
-        "135 किग्रा",
-        "120 किग्रा",
-        "110 किग्रा",
-        "145 किग्रा"
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect"
       ],
       "a": 1,
-      "ee": "(30/100) × 400 = 120 kg.",
-      "eh": "(30/100) × 400 = 120 किग्रा।"
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "The average yield of 5 plots is 40 quintals. If one plot yielding 48 q is replaced by 38 q, the new average is:",
-      "qh": "5 खेतों की औसत उपज 40 क्विंटल है। यदि 48 क्विंटल वाले खेत की जगह 38 क्विंटल हो, तो नया औसत होगा:",
+      "qe": "Regarding True-to-Type Uniformity & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
+      "qh": "True-to-Type Uniformity और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "38 q",
-        "39 q",
-        "41 q",
-        "37 q"
+        "Trap 2 — Daily Colostrum = 1/10th (10%) of body weight = 25 / 10 = 2.5",
+        "True-to-Type Uniformity — Most perennial fruits (mango, apple,",
+        "✗ Incorrect / Trap — Despite of heavy rainfall, the team discussed",
+        "Solution — Daily Colostrum = 1/10th (10%) of body weight = 25 / 10 = 2.5"
       ],
       "oh": [
-        "38 क्विंटल",
-        "39 क्विंटल",
-        "41 क्विंटल",
-        "37 क्विंटल"
+        "Trap 2 — Daily Colostrum = 1/10th (10%) of body weight = 25 / 10 = 2.5",
+        "True-to-Type Uniformity — Most perennial fruits (mango, apple,",
+        "✗ Incorrect / Trap — Despite of heavy rainfall, the team discussed",
+        "Solution — Daily Colostrum = 1/10th (10%) of body weight = 25 / 10 = 2.5"
       ],
       "a": 0,
-      "ee": "Total drops by 10 q across 5 plots → average drops by 2 q to 38 q.",
-      "eh": "कुल योग 10 कम हुआ, अतः औसत 2 कम होकर 38 क्विंटल।"
+      "ee": "'Trap 2' is mismatched; its actual specification is: In √(7 − 4√3), always write larger number first (2 − √3,.",
+      "eh": "'Trap 2' गलत सुमेलित है; सही विवरण: In √(7 − 4√3), always write larger number first (2 − √3,।",
+      "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "Operation Flood (White Revolution) in India was led by:",
-      "qh": "भारत में ऑपरेशन फ्लड (श्वेत क्रांति) का नेतृत्व किसने किया?",
+      "qe": "Calculate the Compound Interest on Rs. 13500 at 20% per annum compounded annually for 2 years.",
+      "qh": "Rs. 13500 पर 20% वार्षिक चक्रवृद्धि ब्याज दर से 2 वर्षों का चक्रवृद्धि ब्याज (CI) ज्ञात कीजिए।",
       "oe": [
-        "Dr. Verghese Kurien",
-        "Dr. M.S. Swaminathan",
-        "Dr. Hiralal Chaudhuri",
-        "Sam Pitroda"
+        "Rs. 5915",
+        "Rs. 5990",
+        "Rs. 5400",
+        "Rs. 5940"
       ],
       "oh": [
-        "डॉ. वर्गीज कुरियन",
-        "डॉ. एम.एस. स्वामीनाथन",
-        "डॉ. हीरालाल चौधरी",
-        "सैम पित्रोदा"
+        "Rs. 5915",
+        "Rs. 5990",
+        "Rs. 5400",
+        "Rs. 5940"
+      ],
+      "a": 3,
+      "ee": "A = 13500 × (1 + 20/100)^2 = Rs. 19440; CI = A − P = Rs. 5940.",
+      "eh": "मिश्रधन = Rs. 19440; चक्रवृद्धि ब्याज = 19440 − 13500 = Rs. 5940।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "In Agriculture & Seed Science, which statement accurately describes 'globally in'?",
+      "qh": "Agriculture & Seed Science के संदर्भ में 'globally in' के लिए कौन-सा कथन सही है?",
+      "oe": [
+        "A = R × K × L × S × C × P (R = Rainfall erosivity, K",
+        "3, 7, 12, 18, 25, ?",
+        "Self-Pollinated Cereals",
+        "→ Ans: 2023 (UN"
+      ],
+      "oh": [
+        "A = R × K × L × S × C × P (R = Rainfall erosivity, K",
+        "3, 7, 12, 18, 25, ?",
+        "Self-Pollinated Cereals",
+        "→ Ans: 2023 (UN"
+      ],
+      "a": 3,
+      "ee": "Verified fact: globally in — → Ans: 2023 (UN",
+      "eh": "सत्यापित तथ्य: globally in — → Ans: 2023 (UN",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"He likes reading journals, to analyze data, and\"?",
+      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"He likes reading journals, to analyze data, and\"?",
+      "oe": [
+        "✗ Incorrect / Trap",
+        "Smith)",
+        "Aflatoxin))",
+        "Core Concept"
+      ],
+      "oh": [
+        "✗ Incorrect / Trap",
+        "Smith)",
+        "Aflatoxin))",
+        "Core Concept"
       ],
       "a": 0,
-      "ee": "Dr. Verghese Kurien made India the world's largest milk producer.",
-      "eh": "डॉ. वर्गीज कुरियन को भारत में श्वेत क्रांति का जनक कहा जाता है।"
+      "ee": "Correct answer: ✗ Incorrect / Trap (He likes reading journals, to analyze data, and).",
+      "eh": "सही उत्तर: ✗ Incorrect / Trap (He likes reading journals, to analyze data, and)।",
+      "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 12, 25, 39, 54, 70, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 12, 25, 39, 54, 70, ?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Liebig's Law of the Minimum (1840) — Crop yield is limited by.\nStatement II: Trap 2 — In √(7 − 4√3), always write larger number first (2 − √3,.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Liebig's Law of the Minimum (1840) — Crop yield is limited by।\nकथन II: Trap 2 — In √(7 − 4√3), always write larger number first (2 − √3,।",
       "oe": [
-        "84",
-        "89",
-        "87",
-        "92"
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect"
       ],
       "oh": [
-        "84",
-        "89",
-        "87",
-        "92"
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are incorrect"
+      ],
+      "a": 0,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Static GK"
+    },
+    {
+      "qe": "The price of a commodity increases successively by 10% and then by 15%. What is the net percentage increase?",
+      "qh": "किसी वस्तु की कीमत में लगातार पहले 10% और फिर 15% की वृद्धि होती है। कुल प्रतिशत वृद्धि क्या है?",
+      "oe": [
+        "15%",
+        "26.50%",
+        "25%",
+        "30%"
+      ],
+      "oh": [
+        "15%",
+        "26.50%",
+        "25%",
+        "30%"
+      ],
+      "a": 1,
+      "ee": "Net % = 10 + 15 + (10×15)/100 = 26.50%.",
+      "eh": "कुल वृद्धि = 10 + 15 + (10×15)/100 = 26.50%।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "Find the Simple Interest on Rs. 15500 at 7% per annum for 6 years.",
+      "qh": "Rs. 15500 पर 7% वार्षिक ब्याज की दर से 6 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "oe": [
+        "Rs. 6510",
+        "Rs. 6630",
+        "Rs. 7595",
+        "Rs. 6460"
+      ],
+      "oh": [
+        "Rs. 6510",
+        "Rs. 6630",
+        "Rs. 7595",
+        "Rs. 6460"
+      ],
+      "a": 0,
+      "ee": "SI = (P × R × T)/100 = (15500 × 7 × 6)/100 = Rs. 6510.",
+      "eh": "साधारण ब्याज = (15500 × 7 × 6)/100 = Rs. 6510।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "In Static GK, which statement accurately describes 'Solution'?",
+      "qh": "Static GK के संदर्भ में 'Solution' के लिए कौन-सा कथन सही है?",
+      "oe": [
+        "Better Parent (BP) = 50 q/ha. Heterobeltiosis (%) = [(F₁ − BP) /",
+        "(30/100) × 400 =",
+        "Tenses, Subject-Verb Agreement,",
+        ".docx is Word, .xlsx"
+      ],
+      "oh": [
+        "Better Parent (BP) = 50 q/ha. Heterobeltiosis (%) = [(F₁ − BP) /",
+        "(30/100) × 400 =",
+        "Tenses, Subject-Verb Agreement,",
+        ".docx is Word, .xlsx"
+      ],
+      "a": 0,
+      "ee": "Verified fact: Solution — Better Parent (BP) = 50 q/ha. Heterobeltiosis (%) = [(F₁ − BP) /",
+      "eh": "सत्यापित तथ्य: Solution — Better Parent (BP) = 50 q/ha. Heterobeltiosis (%) = [(F₁ − BP) /",
+      "sec": "Part II · Static GK"
+    },
+    {
+      "qe": "Find the next number in the series: 26, 37, 59, 92, 136, ?",
+      "qh": "दी गई श्रृंखला में अगली संख्या ज्ञात कीजिए: 26, 37, 59, 92, 136, ?",
+      "oe": [
+        "180",
+        "202",
+        "193",
+        "191"
+      ],
+      "oh": [
+        "180",
+        "202",
+        "193",
+        "191"
+      ],
+      "a": 3,
+      "ee": "Differences increase by +11 each step (+11, +22, +33, +44, +55) -> 136 + 55 = 191.",
+      "eh": "अंतर क्रमशः +11, +22, +33, +44, +55 बढ़ रहा है -> 191।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Epigeal = Hypocotyl |\"?",
+      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Epigeal = Hypocotyl |\"?",
+      "oe": [
+        "number series",
+        "Emergence",
+        "(Cast out 9s)",
+        "Trap 4"
+      ],
+      "oh": [
+        "number series",
+        "Emergence",
+        "(Cast out 9s)",
+        "Trap 4"
+      ],
+      "a": 1,
+      "ee": "Correct answer: Emergence (Epigeal = Hypocotyl |).",
+      "eh": "सही उत्तर: Emergence (Epigeal = Hypocotyl |)।",
+      "sec": "Part II · Static GK"
+    },
+    {
+      "qe": "Evaluate the following two statements (Static GK):\nStatement I: New Delhi — ICAR (established.\nStatement II: Poplar (Populus deltoides) — Deciduous winter-leafless tree ideal.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Static GK):\nकथन I: New Delhi — ICAR (established।\nकथन II: Poplar (Populus deltoides) — Deciduous winter-leafless tree ideal।",
+      "oe": [
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "oh": [
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "a": 1,
+      "ee": "Both statements are verified from Static GK curriculum.",
+      "eh": "दोनों कथन Static GK पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Static GK"
+    },
+    {
+      "qe": "Select the related number from the given alternatives: 9 : 84 :: 16 : ?",
+      "qh": "दिए गए विकल्पों में से संबंधित संख्या चुनिए: 9 : 84 :: 16 : ?",
+      "oe": [
+        "259",
+        "261",
+        "256",
+        "257"
+      ],
+      "oh": [
+        "259",
+        "261",
+        "256",
+        "257"
+      ],
+      "a": 0,
+      "ee": "Rule is n -> n² + 3: 16² + 3 = 259.",
+      "eh": "नियम n -> n² + 3: 16² + 3 = 259।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "A vehicle travels at a uniform speed of 81 km/h for 9 hours. What total distance does it cover?",
+      "qh": "एक वाहन 81 किमी/घंटा की एकसमान गति से 9 घंटे चलता है। वह कुल कितनी दूरी तय करेगा?",
+      "oe": [
+        "689 km",
+        "810 km",
+        "754 km",
+        "729 km"
+      ],
+      "oh": [
+        "689 km",
+        "810 km",
+        "754 km",
+        "729 km"
+      ],
+      "a": 3,
+      "ee": "Distance = Speed × Time = 81 × 9 = 729 km.",
+      "eh": "दूरी = चाल × समय = 81 × 9 = 729 किमी।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "The price of a commodity increases successively by 25% and then by 10%. What is the net percentage increase?",
+      "qh": "किसी वस्तु की कीमत में लगातार पहले 25% और फिर 10% की वृद्धि होती है। कुल प्रतिशत वृद्धि क्या है?",
+      "oe": [
+        "25%",
+        "40%",
+        "37.50%",
+        "35%"
+      ],
+      "oh": [
+        "25%",
+        "40%",
+        "37.50%",
+        "35%"
       ],
       "a": 2,
-      "ee": "Consecutive differences increase by +1 each step; adding 17 gives 87.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 70 + 17 = 87।"
+      "ee": "Net % = 25 + 10 + (25×10)/100 = 37.50%.",
+      "eh": "कुल वृद्धि = 25 + 10 + (25×10)/100 = 37.50%।",
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "Which state is the largest producer of Wheat in India?",
-      "qh": "भारत में गेहूँ का सर्वाधिक उत्पादन करने वाला राज्य कौन सा है?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Voice & Direct-Indirect Speech — All Exam Exception.\nStatement II: number series — 3, 7, 12, 18, 25, ?.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Voice & Direct-Indirect Speech — All Exam Exception।\nकथन II: number series — 3, 7, 12, 18, 25, ?।",
       "oe": [
-        "Uttar Pradesh",
-        "Punjab",
-        "Haryana",
-        "Bihar"
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct"
       ],
       "oh": [
-        "उत्तर प्रदेश",
-        "पंजाब",
-        "हरियाणा",
-        "बिहार"
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct"
+      ],
+      "a": 2,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Agri Current Affairs"
+    },
+    {
+      "qe": "Fill in the blank with the grammatically correct verb form:\n\"Every member of the committee _____ the pest incidence across districts for the certification board.\"",
+      "qh": "Fill in the blank with the grammatically correct verb form:\n\"Every member of the committee _____ the pest incidence across districts for the certification board.\"",
+      "oe": [
+        "has documented",
+        "document",
+        "documenting",
+        "have documented"
+      ],
+      "oh": [
+        "has documented",
+        "document",
+        "documenting",
+        "have documented"
       ],
       "a": 0,
-      "ee": "Uttar Pradesh leads India in total wheat production; Punjab leads in productivity (yield/ha).",
-      "eh": "उत्तर प्रदेश कुल गेहूँ उत्पादन में प्रथम है जबकि पंजाब उत्पादकता में प्रथम है।"
-    },
-    {
-      "sec": "Part II · Static GK",
-      "qe": "The Central Rice Research Institute (NRRI) is located at:",
-      "qh": "राष्ट्रीय चावल अनुसंधान संस्थान (NRRI) कहाँ स्थित है?",
-      "oe": [
-        "Cuttack, Odisha",
-        "Coimbatore",
-        "Jodhpur",
-        "Shimla"
-      ],
-      "oh": [
-        "कटक, ओडिशा",
-        "कोयंबटूर",
-        "जोधपुर",
-        "शिमला"
-      ],
-      "a": 0,
-      "ee": "ICAR-National Rice Research Institute (NRRI) is located in Cuttack, Odisha.",
-      "eh": "राष्ट्रीय चावल अनुसंधान संस्थान कटक, ओडिशा में स्थित है।"
-    },
-    {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 19, 39, 60, 82, 105, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 19, 39, 60, 82, 105, ?",
-      "oe": [
-        "131",
-        "129",
-        "126",
-        "134"
-      ],
-      "oh": [
-        "131",
-        "129",
-        "126",
-        "134"
-      ],
-      "a": 1,
-      "ee": "Consecutive differences increase by +1 each step; adding 24 gives 129.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 105 + 24 = 129।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 15% of 1000 kg of certified seed?",
-      "qh": "1000 किग्रा प्रमाणित बीज का 15% कितना होगा?",
-      "oe": [
-        "165 kg",
-        "150 kg",
-        "140 kg",
-        "175 kg"
-      ],
-      "oh": [
-        "165 किग्रा",
-        "150 किग्रा",
-        "140 किग्रा",
-        "175 किग्रा"
-      ],
-      "a": 1,
-      "ee": "(15/100) × 1000 = 150 kg.",
-      "eh": "(15/100) × 1000 = 150 किग्रा।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 15% of 750 kg of certified seed?",
-      "qh": "750 किग्रा प्रमाणित बीज का 15% कितना होगा?",
-      "oe": [
-        "112 kg",
-        "127 kg",
-        "102 kg",
-        "137 kg"
-      ],
-      "oh": [
-        "112 किग्रा",
-        "127 किग्रा",
-        "102 किग्रा",
-        "137 किग्रा"
-      ],
-      "a": 0,
-      "ee": "(15/100) × 750 = 112 kg.",
-      "eh": "(15/100) × 750 = 112 किग्रा।"
-    },
-    {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "The International Year of Millets (Shree Anna) was celebrated globally in:",
-      "qh": "अंतर्राष्ट्रीय मोटा अनाज वर्ष (श्री अन्न) विश्व स्तर पर किस वर्ष मनाया गया?",
-      "oe": [
-        "2023",
-        "2021",
-        "2025",
-        "2020"
-      ],
-      "oh": [
-        "2023",
-        "2021",
-        "2025",
-        "2020"
-      ],
-      "a": 0,
-      "ee": "UN declared 2023 as the International Year of Millets on India's proposal.",
-      "eh": "भारत के प्रस्ताव पर संयुक्त राष्ट्र ने 2023 को अंतर्राष्ट्रीय मिलेट वर्ष घोषित किया।"
-    },
-    {
-      "sec": "Part II · English",
-      "qe": "Fill in the blank: The farmer is proficient ___ modern seed technology.",
-      "qh": "रिक्त स्थान भरें: The farmer is proficient ___ modern seed technology.",
-      "oe": [
-        "in",
-        "at",
-        "on",
-        "to"
-      ],
-      "oh": [
-        "in",
-        "at",
-        "on",
-        "to"
-      ],
-      "a": 0,
-      "ee": "The adjective 'proficient' takes the preposition 'in'.",
-      "eh": "'Proficient' के साथ 'in' प्रीपोजिशन आता है।"
+      "ee": "Singular subject 'Every member of the committee' takes singular verb 'has documented'.",
+      "eh": "Singular subject 'Every member of the committee' takes singular verb 'has documented'.",
+      "sec": "Part II · English"
     }
   ]
 }

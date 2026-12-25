@@ -10,404 +10,404 @@
   "duration_seconds": 1200,
   "questions": [
     {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 15% of 500 kg of certified seed?",
-      "qh": "500 किग्रा प्रमाणित बीज का 15% कितना होगा?",
+      "qe": "Find the Least Common Multiple (LCM) of 42 and 56.",
+      "qh": "42 और 56 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
       "oe": [
-        "100 kg",
-        "90 kg",
-        "65 kg",
-        "75 kg"
+        "84",
+        "210",
+        "168",
+        "14"
       ],
       "oh": [
-        "100 किग्रा",
-        "90 किग्रा",
-        "65 किग्रा",
-        "75 किग्रा"
-      ],
-      "a": 3,
-      "ee": "(15/100) × 500 = 75 kg.",
-      "eh": "(15/100) × 500 = 75 किग्रा।"
-    },
-    {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "Which shortcut checks spelling and grammar in MS Word?",
-      "qh": "MS Word में स्पेलिंग और ग्रामर जाँचने की शॉर्टकट कुंजी कौन सी है?",
-      "oe": [
-        "F5",
-        "F7",
-        "F9",
-        "F11"
-      ],
-      "oh": [
-        "F5",
-        "F7",
-        "F9",
-        "F11"
-      ],
-      "a": 1,
-      "ee": "F7 launches the Spelling & Grammar check tool.",
-      "eh": "F7 स्पेलिंग और ग्रामर चेक खोलती है।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "A seed bag bought for ₹800 is sold for ₹960. What is the profit percentage?",
-      "qh": "₹800 में खरीदा गया बीज का बैग ₹960 में बेचा गया। लाभ प्रतिशत क्या है?",
-      "oe": [
-        "15%",
-        "20%",
-        "25%",
-        "18%"
-      ],
-      "oh": [
-        "15%",
-        "20%",
-        "25%",
-        "18%"
-      ],
-      "a": 1,
-      "ee": "Profit = 160; Profit % = (160 / 800) × 100 = 20%.",
-      "eh": "लाभ = 160; लाभ % = (160/800)×100 = 20%।"
-    },
-    {
-      "sec": "Part II · English",
-      "qe": "Choose the passive voice of: 'Farmers sow wheat in November.'",
-      "qh": "Passive voice चुनें: 'Farmers sow wheat in November.'",
-      "oe": [
-        "Wheat is sown by farmers in November.",
-        "Wheat was sown by farmers in November.",
-        "Wheat is sowing by farmers.",
-        "Wheat has been sow by farmers."
-      ],
-      "oh": [
-        "Wheat is sown by farmers in November.",
-        "Wheat was sown by farmers in November.",
-        "Wheat is sowing by farmers.",
-        "Wheat has been sow by farmers."
-      ],
-      "a": 0,
-      "ee": "Simple present active converts to 'is/are + V3 (sown)'.",
-      "eh": "Simple Present का Passive 'is + V3 (sown)' होता है।"
-    },
-    {
-      "sec": "Part II · English",
-      "qe": "Select the antonym of 'ARID':",
-      "qh": "'ARID' का विलोम शब्द चुनें:",
-      "oe": [
-        "Humid",
-        "Dry",
-        "Barren",
-        "Parched"
-      ],
-      "oh": [
-        "Humid (आर्द्र)",
-        "Dry",
-        "Barren",
-        "Parched"
-      ],
-      "a": 0,
-      "ee": "Arid means extremely dry; its antonym is humid/moist.",
-      "eh": "Arid (शुष्क) का विलोम Humid (आर्द्र) है।"
-    },
-    {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "Which shortcut key is used to save a document in MS Word?",
-      "qh": "MS Word में दस्तावेज़ सेव करने की शॉर्टकट कुंजी क्या है?",
-      "oe": [
-        "Ctrl + S",
-        "Ctrl + P",
-        "Ctrl + V",
-        "Ctrl + Z"
-      ],
-      "oh": [
-        "Ctrl + S",
-        "Ctrl + P",
-        "Ctrl + V",
-        "Ctrl + Z"
-      ],
-      "a": 0,
-      "ee": "Ctrl + S saves the active file; Ctrl + P prints; Ctrl + Z undoes.",
-      "eh": "Ctrl + S से फाइल सेव होती है।"
-    },
-    {
-      "sec": "Part II · Static GK",
-      "qe": "Which Indian river is known as the 'Sorrow of Bihar'?",
-      "qh": "किस भारतीय नदी को 'बिहार का शोक' कहा जाता है?",
-      "oe": [
-        "Kosi",
-        "Damodar",
-        "Ganga",
-        "Son"
-      ],
-      "oh": [
-        "कोसी",
-        "दामोदर",
-        "गंगा",
-        "सोन"
-      ],
-      "a": 0,
-      "ee": "Kosi river frequently shifts its course causing severe floods in north Bihar.",
-      "eh": "कोसी नदी मार्ग बदलने व बाढ़ के कारण बिहार का शोक कहलाती है।"
-    },
-    {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "Soil Health Card (SHC) scheme was launched in 2015 from which state?",
-      "qh": "मृदा स्वास्थ्य कार्ड (SHC) योजना 2015 में किस राज्य से शुरू की गई थी?",
-      "oe": [
-        "Rajasthan (Suratgarh)",
-        "Gujarat",
-        "Punjab",
-        "Madhya Pradesh"
-      ],
-      "oh": [
-        "राजस्थान (सूरतगढ़)",
-        "गुजरात",
-        "पंजाब",
-        "मध्य प्रदेश"
-      ],
-      "a": 0,
-      "ee": "Launched on 19 Feb 2015 at Suratgarh, Rajasthan; evaluates 12 soil parameters.",
-      "eh": "19 फरवरी 2015 को सूरतगढ़ (राजस्थान) से शुरू हुई; यह 12 मृदा मानकों की जाँच करती है।"
-    },
-    {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "In MS Excel, which function calculates the arithmetic mean of a cell range?",
-      "qh": "MS Excel में सेल रेंज का अंकगणितीय औसत निकालने वाला फंक्शन कौन सा है?",
-      "oe": [
-        "=SUM()",
-        "=AVERAGE()",
-        "=COUNT()",
-        "=MAX()"
-      ],
-      "oh": [
-        "=SUM()",
-        "=AVERAGE()",
-        "=COUNT()",
-        "=MAX()"
-      ],
-      "a": 1,
-      "ee": "=AVERAGE(A1:A10) computes the arithmetic mean.",
-      "eh": "=AVERAGE() चयनित सेल का औसत निकालता है।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 25% of 600 kg of certified seed?",
-      "qh": "600 किग्रा प्रमाणित बीज का 25% कितना होगा?",
-      "oe": [
-        "165 kg",
-        "150 kg",
-        "140 kg",
-        "175 kg"
-      ],
-      "oh": [
-        "165 किग्रा",
-        "150 किग्रा",
-        "140 किग्रा",
-        "175 किग्रा"
-      ],
-      "a": 1,
-      "ee": "(25/100) × 600 = 150 kg.",
-      "eh": "(25/100) × 600 = 150 किग्रा।"
-    },
-    {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 5, 11, 18, 26, 35, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 5, 11, 18, 26, 35, ?",
-      "oe": [
-        "50",
-        "47",
-        "42",
-        "45"
-      ],
-      "oh": [
-        "50",
-        "47",
-        "42",
-        "45"
-      ],
-      "a": 3,
-      "ee": "Consecutive differences increase by +1 each step; adding 10 gives 45.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 35 + 10 = 45।"
-    },
-    {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 16, 33, 51, 70, 90, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 16, 33, 51, 70, 90, ?",
-      "oe": [
-        "108",
-        "113",
-        "111",
-        "116"
-      ],
-      "oh": [
-        "108",
-        "113",
-        "111",
-        "116"
+        "84",
+        "210",
+        "168",
+        "14"
       ],
       "a": 2,
-      "ee": "Consecutive differences increase by +1 each step; adding 21 gives 111.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 90 + 21 = 111।"
+      "ee": "HCF(42, 56) = 14; LCM = (42 × 56) / 14 = 168.",
+      "eh": "LCM = (42 × 56) / 14 = 168।",
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 20% of 550 kg of certified seed?",
-      "qh": "550 किग्रा प्रमाणित बीज का 20% कितना होगा?",
+      "qe": "Regarding Azide) created landmark Indian muta & related MS Office & Computer standards, identify the INCORRECTly matched pair:",
+      "qh": "Azide) created landmark Indian muta और संबंधित MS Office & Computer मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "110 kg",
-        "125 kg",
-        "100 kg",
-        "135 kg"
+        "Problem — Sole pigeonpea yields 16 q/ha and sole sorghum yields 30 q/ha.",
+        "− (8 − 3)²] = √(169 − 25) = √144 = 12 cm — (A) Let CP = 100 -> MP =",
+        "Azide) created landmark Indian mutants — Sharbati Sonora",
+        "= 15 km/h. Time = 45 / 15 = 3.0 hours.   — (A) Let CP = 100 -> MP ="
       ],
       "oh": [
-        "110 किग्रा",
-        "125 किग्रा",
-        "100 किग्रा",
-        "135 किग्रा"
+        "Problem — Sole pigeonpea yields 16 q/ha and sole sorghum yields 30 q/ha.",
+        "− (8 − 3)²] = √(169 − 25) = √144 = 12 cm — (A) Let CP = 100 -> MP =",
+        "Azide) created landmark Indian mutants — Sharbati Sonora",
+        "= 15 km/h. Time = 45 / 15 = 3.0 hours.   — (A) Let CP = 100 -> MP ="
       ],
-      "a": 0,
-      "ee": "(20/100) × 550 = 110 kg.",
-      "eh": "(20/100) × 550 = 110 किग्रा।"
+      "a": 3,
+      "ee": "'= 15 km/h. Time = 45 / 15 = 3.0 hours.  •  Q4' is mismatched; its actual specification is: (B) Speed = 72 × (5/18) = 20 m/.",
+      "eh": "'= 15 km/h. Time = 45 / 15 = 3.0 hours.  •  Q4' गलत सुमेलित है; सही विवरण: (B) Speed = 72 × (5/18) = 20 m/।",
+      "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 7, 15, 24, 34, 45, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 7, 15, 24, 34, 45, ?",
+      "qe": "A vehicle travels at a uniform speed of 81 km/h for 6 hours. What total distance does it cover?",
+      "qh": "एक वाहन 81 किमी/घंटा की एकसमान गति से 6 घंटे चलता है। वह कुल कितनी दूरी तय करेगा?",
       "oe": [
-        "59",
-        "57",
-        "54",
-        "62"
+        "567 km",
+        "486 km",
+        "446 km",
+        "511 km"
       ],
       "oh": [
-        "59",
-        "57",
-        "54",
-        "62"
+        "567 km",
+        "486 km",
+        "446 km",
+        "511 km"
       ],
       "a": 1,
-      "ee": "Consecutive differences increase by +1 each step; adding 12 gives 57.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 45 + 12 = 57।"
+      "ee": "Distance = Speed × Time = 81 × 6 = 486 km.",
+      "eh": "दूरी = चाल × समय = 81 × 6 = 486 किमी।",
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "Under Pradhan Mantri Fasal Bima Yojana (PMFBY), the uniform farmer premium for Kharif crops is:",
-      "qh": "प्रधानमंत्री फसल बीमा योजना (PMFBY) में खरीफ फसलों हेतु किसान प्रीमियम दर कितनी है?",
+      "qe": "Choose the appropriate preposition to fill in the blank:\n\"Most seed inspectors must comply _____ the Seeds Act 1966 regulations.\"",
+      "qh": "Choose the appropriate preposition to fill in the blank:\n\"Most seed inspectors must comply _____ the Seeds Act 1966 regulations.\"",
       "oe": [
-        "2.0%",
-        "1.5%",
-        "5.0%",
-        "3.5%"
+        "to",
+        "for",
+        "with",
+        "by"
       ],
       "oh": [
-        "2.0%",
-        "1.5%",
-        "5.0%",
-        "3.5%"
+        "to",
+        "for",
+        "with",
+        "by"
       ],
-      "a": 0,
-      "ee": "PMFBY caps farmer premium at 2% for Kharif, 1.5% for Rabi, and 5% for commercial/horticultural crops.",
-      "eh": "PMFBY में खरीफ हेतु 2%, रबी हेतु 1.5% और बागवानी फसलों हेतु 5% प्रीमियम है।"
+      "a": 2,
+      "ee": "Fixed preposition usage: 'comply' is always followed by 'with'.",
+      "eh": "Fixed preposition usage: 'comply' is always followed by 'with'.",
+      "sec": "Part II · English"
     },
     {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 30% of 400 kg of certified seed?",
-      "qh": "400 किग्रा प्रमाणित बीज का 30% कितना होगा?",
+      "qe": "Select the most appropriate ANTONYM of the word 'RESILIENT' (used at the regional station):",
+      "qh": "Select the most appropriate ANTONYM of the word 'RESILIENT' (used at the regional station):",
       "oe": [
-        "135 kg",
-        "120 kg",
-        "110 kg",
-        "145 kg"
+        "Vulnerable",
+        "Delicate",
+        "Able to recover quickly from adversity",
+        "Fragile and brittle"
       ],
       "oh": [
-        "135 किग्रा",
-        "120 किग्रा",
-        "110 किग्रा",
-        "145 किग्रा"
+        "Vulnerable",
+        "Delicate",
+        "Able to recover quickly from adversity",
+        "Fragile and brittle"
+      ],
+      "a": 3,
+      "ee": "The opposite (antonym) of 'RESILIENT' is 'Fragile and brittle'.",
+      "eh": "The opposite (antonym) of 'RESILIENT' is 'Fragile and brittle'.",
+      "sec": "Part II · English"
+    },
+    {
+      "qe": "Regarding Biocontrol & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
+      "qh": "Biocontrol और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "oe": [
+        "Diagram 1.1 — Ovule-to-Seed Development & Ploidy Map — Maize vs. Arabidopsis (Integuments 2n,",
+        "Cropping Intensity (CI) — Grasspea (Lathyrus",
+        "Biocontrol — Dactylopius tomentosus",
+        "Classic Anti-Nutritional Factors — Grasspea (Lathyrus"
+      ],
+      "oh": [
+        "Diagram 1.1 — Ovule-to-Seed Development & Ploidy Map — Maize vs. Arabidopsis (Integuments 2n,",
+        "Cropping Intensity (CI) — Grasspea (Lathyrus",
+        "Biocontrol — Dactylopius tomentosus",
+        "Classic Anti-Nutritional Factors — Grasspea (Lathyrus"
       ],
       "a": 1,
-      "ee": "(30/100) × 400 = 120 kg.",
-      "eh": "(30/100) × 400 = 120 किग्रा।"
+      "ee": "'Cropping Intensity (CI)' is mismatched; its actual specification is: CI (%) = (Gross Cropped Area / Net.",
+      "eh": "'Cropping Intensity (CI)' गलत सुमेलित है; सही विवरण: CI (%) = (Gross Cropped Area / Net।",
+      "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · Reasoning",
-      "qe": "If SEED is coded as TFFE, how is CROP coded?",
-      "qh": "यदि SEED को TFFE लिखा जाए, तो CROP को कैसे लिखा जाएगा?",
+      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Hypotheses)'?",
+      "qh": "Agriculture & Seed Science के संदर्भ में 'Hypotheses)' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "DSPQ",
-        "DSQP",
-        "CSPQ",
-        "DRPQ"
+        "Integrate ICAR",
+        "e.g., 67 ÷ 68 leaves",
+        "Strategic Research,",
+        "Launched by Govt. of India on"
       ],
       "oh": [
-        "DSPQ",
-        "DSQP",
-        "CSPQ",
-        "DRPQ"
+        "Integrate ICAR",
+        "e.g., 67 ÷ 68 leaves",
+        "Strategic Research,",
+        "Launched by Govt. of India on"
       ],
       "a": 0,
-      "ee": "Each letter shifts +1 forward: C→D, R→S, O→P, P→Q (DSPQ).",
-      "eh": "प्रत्येक अक्षर +1 आगे बढ़ता है: CROP → DSPQ।"
+      "ee": "Verified fact: Hypotheses) — Integrate ICAR",
+      "eh": "सत्यापित तथ्य: Hypotheses) — Integrate ICAR",
+      "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "In MS Excel, the intersection of a row and a column is called a:",
-      "qh": "MS Excel में एक पंक्ति (row) और एक स्तंभ (column) के प्रतिच्छेदन को क्या कहते हैं?",
+      "qe": "Evaluate the following two statements (Agri Current Affairs):\nStatement I: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE H — EXCEL FUNCTIONS.\nStatement II: Problem — A 500 kg lactating Murrah buffalo yields 10 litres of milk/day..",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Current Affairs):\nकथन I: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE H — EXCEL FUNCTIONS।\nकथन II: Problem — A 500 kg lactating Murrah buffalo yields 10 litres of milk/day.।",
       "oe": [
-        "Cell",
-        "Sheet",
-        "Formula",
-        "Ribbon"
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
       ],
       "oh": [
-        "सेल (Cell)",
-        "शीट",
-        "फॉर्मूला",
-        "रिबन"
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
       ],
       "a": 0,
-      "ee": "Each cell has a unique address like A1 or C5.",
-      "eh": "पंक्ति और स्तंभ का मिलन बिंदु सेल (Cell) कहलाता है।"
+      "ee": "Both statements are verified from Agri Current Affairs curriculum.",
+      "eh": "दोनों कथन Agri Current Affairs पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "PM-KUSUM scheme focuses primarily on promoting which technology in agriculture?",
-      "qh": "पीएम-कुसुम योजना कृषि में मुख्यतः किस तकनीक को बढ़ावा देती है?",
+      "qe": "Regarding deceptively simple & related MS Office & Computer standards, identify the INCORRECTly matched pair:",
+      "qh": "deceptively simple और संबंधित MS Office & Computer मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Solar irrigation pumps",
-        "Drone spraying",
-        "Cold chain warehouses",
-        "Organic certification"
+        "disconnected pieces; its direct antonym  — (B) Third conditional",
+        "deceptively simple — identify the TRUE grammatical subject —",
+        "Core Concept — Track remaining valid votes step by step: V × 0.9 ×",
+        "assisting smallholders.  •  Q31 — Track remaining valid votes step by step: V × 0.9 ×"
       ],
       "oh": [
-        "सौर सिंचाई पंप",
-        "ड्रोन छिड़काव",
-        "कोल्ड स्टोरेज",
-        "जैविक प्रमाणीकरण"
+        "disconnected pieces; its direct antonym  — (B) Third conditional",
+        "deceptively simple — identify the TRUE grammatical subject —",
+        "Core Concept — Track remaining valid votes step by step: V × 0.9 ×",
+        "assisting smallholders.  •  Q31 — Track remaining valid votes step by step: V × 0.9 ×"
       ],
-      "a": 0,
-      "ee": "PM-KUSUM promotes standalone solar pumps and solarization of grid-connected agriculture feeders.",
-      "eh": "पीएम-कुसुम किसानों को सौर ऊर्जा सिंचाई पंप उपलब्ध कराने की योजना है।"
+      "a": 3,
+      "ee": "'assisting smallholders.  •  Q31' is mismatched; its actual specification is: (B) The passage explicitly attributes uneven.",
+      "eh": "'assisting smallholders.  •  Q31' गलत सुमेलित है; सही विवरण: (B) The passage explicitly attributes uneven।",
+      "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · English",
-      "qe": "What does the idiom 'Once in a blue moon' mean?",
-      "qh": "मुहावरे 'Once in a blue moon' का क्या अर्थ है?",
+      "qe": "What is the unit digit of (12)^65?",
+      "qh": "(12)^65 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "Very rarely",
-        "Every month",
-        "Very quickly",
-        "In bright sunlight"
+        "3",
+        "2",
+        "8",
+        "1"
       ],
       "oh": [
-        "बहुत कम / दुर्लभ",
-        "हर महीने",
-        "बहुत तेजी से",
-        "तेज धूप में"
+        "3",
+        "2",
+        "8",
+        "1"
+      ],
+      "a": 1,
+      "ee": "Cyclicity of 2 is 4. 65 mod 4 = 1 -> unit digit = 2.",
+      "eh": "इकाई अंक चक्र 4 है -> (12)^65 का इकाई अंक = 2।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "Find the next number in the series: 6, 15, 33, 60, 96, ?",
+      "qh": "दी गई श्रृंखला में अगली संख्या ज्ञात कीजिए: 6, 15, 33, 60, 96, ?",
+      "oe": [
+        "141",
+        "132",
+        "150",
+        "143"
+      ],
+      "oh": [
+        "141",
+        "132",
+        "150",
+        "143"
       ],
       "a": 0,
-      "ee": "'Once in a blue moon' means an event that happens very rarely.",
-      "eh": "इसका अर्थ अत्यंत दुर्लभ घटना होता है।"
+      "ee": "Differences increase by +9 each step (+9, +18, +27, +36, +45) -> 96 + 45 = 141.",
+      "eh": "अंतर क्रमशः +9, +18, +27, +36, +45 बढ़ रहा है -> 141।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "Complete the number series: 3, 12, 30, 66, 138, ?",
+      "qh": "संख्या श्रृंखला पूर्ण कीजिए: 3, 12, 30, 66, 138, ?",
+      "oe": [
+        "276",
+        "284",
+        "282",
+        "288"
+      ],
+      "oh": [
+        "276",
+        "284",
+        "282",
+        "288"
+      ],
+      "a": 2,
+      "ee": "Pattern is (×2 + 6): 138 × 2 + 6 = 282.",
+      "eh": "नियम (×2 + 6): 138 × 2 + 6 = 282।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "A grain merchant buys a seed lot for Rs. 3550 and sells it at a profit of 12%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 3550 में बीज खरीदकर 12% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
+      "oe": [
+        "Rs. 3996",
+        "Rs. 3951",
+        "Rs. 3670",
+        "Rs. 3976"
+      ],
+      "oh": [
+        "Rs. 3996",
+        "Rs. 3951",
+        "Rs. 3670",
+        "Rs. 3976"
+      ],
+      "a": 3,
+      "ee": "SP = CP × (100 + 12)/100 = 3550 × 112/100 = Rs. 3976.",
+      "eh": "SP = 3550 × 112/100 = Rs. 3976।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "Select the related number from the given alternatives: 14 : 197 :: 25 : ?",
+      "qh": "दिए गए विकल्पों में से संबंधित संख्या चुनिए: 14 : 197 :: 25 : ?",
+      "oe": [
+        "624",
+        "625",
+        "626",
+        "628"
+      ],
+      "oh": [
+        "624",
+        "625",
+        "626",
+        "628"
+      ],
+      "a": 2,
+      "ee": "Rule is n -> n² + 1: 25² + 1 = 626.",
+      "eh": "नियम n -> n² + 1: 25² + 1 = 626।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"If you heat ice, it\"?",
+      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"If you heat ice, it\"?",
+      "oe": [
+        "Cropping Intensity (CI)",
+        "Soil Health Card (SHC) Scheme",
+        "Present (V1) → Simple Present (V1). Example",
+        "Classic Anti-Nutritional Factors"
+      ],
+      "oh": [
+        "Cropping Intensity (CI)",
+        "Soil Health Card (SHC) Scheme",
+        "Present (V1) → Simple Present (V1). Example",
+        "Classic Anti-Nutritional Factors"
+      ],
+      "a": 2,
+      "ee": "Correct answer: Present (V1) → Simple Present (V1). Example (If you heat ice, it).",
+      "eh": "सही उत्तर: Present (V1) → Simple Present (V1). Example (If you heat ice, it)।",
+      "sec": "Part II · Agri Current Affairs"
+    },
+    {
+      "qe": "Person A can complete a field survey in 72 days and Person B can complete it in 144 days. In how many days will they complete it working together?",
+      "qh": "व्यक्ति A एक कार्य को 72 दिनों में और B उसे 144 दिनों में पूरा करता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
+      "oe": [
+        "46 days",
+        "48 days",
+        "52 days",
+        "50 days"
+      ],
+      "oh": [
+        "46 days",
+        "48 days",
+        "52 days",
+        "50 days"
+      ],
+      "a": 1,
+      "ee": "Combined time = (A × B)/(A + B) = (72 × 144)/(72 + 144) = 48 days.",
+      "eh": "कुल समय = (72 × 144)/(72 + 144) = 48 दिन।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "A farmer walks 6 m towards East, then turns and walks 8 m towards North. What is the shortest distance from the starting point?",
+      "qh": "एक किसान East दिशा में 6 मीटर चलता है, फिर North दिशा में 8 मीटर चलता है। प्रारंभिक बिंदु से न्यूनतम दूरी क्या है?",
+      "oe": [
+        "10 m",
+        "14 m",
+        "8 m",
+        "12 m"
+      ],
+      "oh": [
+        "10 m",
+        "14 m",
+        "8 m",
+        "12 m"
+      ],
+      "a": 0,
+      "ee": "Shortest distance = √(6² + 8²) = √100 = 10 m.",
+      "eh": "न्यूनतम दूरी = √(6² + 8²) = 10 मीटर।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Problem — Sole pigeonpea yields 16 q/ha and sole sorghum yields 30 q/ha..\nStatement II: Nozzle Selection — Hollow Cone Nozzle = best for.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Problem — Sole pigeonpea yields 16 q/ha and sole sorghum yields 30 q/ha.।\nकथन II: Nozzle Selection — Hollow Cone Nozzle = best for।",
+      "oe": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect"
+      ],
+      "oh": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect"
+      ],
+      "a": 1,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agri Current Affairs):\nStatement I: means to visit.  •  Q33 — (B) Accommodation contains double 'c' and double 'm'.  •.\nStatement II: Rice–Fish–Duck Synergy — Stocking 200–300 ducks/ha in.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Current Affairs):\nकथन I: means to visit.  •  Q33 — (B) Accommodation contains double 'c' and double 'm'.  •।\nकथन II: Rice–Fish–Duck Synergy — Stocking 200–300 ducks/ha in।",
+      "oe": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "oh": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "a": 0,
+      "ee": "Both statements are verified from Agri Current Affairs curriculum.",
+      "eh": "दोनों कथन Agri Current Affairs पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Agri Current Affairs"
+    },
+    {
+      "qe": "Select the most appropriate ANTONYM of the word 'ARID' (used in the research council):",
+      "qh": "Select the most appropriate ANTONYM of the word 'ARID' (used in the research council):",
+      "oe": [
+        "Lush and humid",
+        "Fertile",
+        "Extremely dry with little rainfall",
+        "Damp"
+      ],
+      "oh": [
+        "Lush and humid",
+        "Fertile",
+        "Extremely dry with little rainfall",
+        "Damp"
+      ],
+      "a": 0,
+      "ee": "The opposite (antonym) of 'ARID' is 'Lush and humid'.",
+      "eh": "The opposite (antonym) of 'ARID' is 'Lush and humid'.",
+      "sec": "Part II · English"
     }
   ]
 }

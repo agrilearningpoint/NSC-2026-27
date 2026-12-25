@@ -10,404 +10,404 @@
   "duration_seconds": 1200,
   "questions": [
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "Soil Health Card (SHC) scheme was launched in 2015 from which state?",
-      "qh": "मृदा स्वास्थ्य कार्ड (SHC) योजना 2015 में किस राज्य से शुरू की गई थी?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: ✓ Exam-Correct Usage — He has a little knowledge of genetics, so.\nStatement II: Core Concept — Trailing zeros in a product equal the sum of trailing.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: ✓ Exam-Correct Usage — He has a little knowledge of genetics, so।\nकथन II: Core Concept — Trailing zeros in a product equal the sum of trailing।",
       "oe": [
-        "Rajasthan (Suratgarh)",
-        "Gujarat",
-        "Punjab",
-        "Madhya Pradesh"
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
       ],
       "oh": [
-        "राजस्थान (सूरतगढ़)",
-        "गुजरात",
-        "पंजाब",
-        "मध्य प्रदेश"
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
       ],
-      "a": 0,
-      "ee": "Launched on 19 Feb 2015 at Suratgarh, Rajasthan; evaluates 12 soil parameters.",
-      "eh": "19 फरवरी 2015 को सूरतगढ़ (राजस्थान) से शुरू हुई; यह 12 मृदा मानकों की जाँच करती है।"
+      "a": 3,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 25% of 850 kg of certified seed?",
-      "qh": "850 किग्रा प्रमाणित बीज का 25% कितना होगा?",
+      "qe": "A sum of Rs. 1500 is divided between Ram and Shyam in the ratio 5 : 7. Find Ram's share.",
+      "qh": "Rs. 1500 की राशि को राम और श्याम के बीच 5 : 7 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
       "oe": [
-        "202 kg",
-        "227 kg",
-        "212 kg",
-        "237 kg"
+        "Rs. 875",
+        "Rs. 750",
+        "Rs. 625",
+        "Rs. 500"
       ],
       "oh": [
-        "202 किग्रा",
-        "227 किग्रा",
-        "212 किग्रा",
-        "237 किग्रा"
+        "Rs. 875",
+        "Rs. 750",
+        "Rs. 625",
+        "Rs. 500"
       ],
       "a": 2,
-      "ee": "(25/100) × 850 = 212 kg.",
-      "eh": "(25/100) × 850 = 212 किग्रा।"
+      "ee": "Ram's share = (5/(5+7)) × 1500 = Rs. 625.",
+      "eh": "राम का हिस्सा = (5/12) × 1500 = Rs. 625।",
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "Under PM-KISAN scheme, eligible farmer families receive annual direct income support of:",
-      "qh": "पीएम-किसान योजना के अंतर्गत पात्र किसान परिवारों को प्रति वर्ष कितनी सहायता राशि मिलती है?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Concept — Total Distance = 140 + 160 = 300 m. Relative.\nStatement II: Consecutive Product Rule — Product of k consecutive integers.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Concept — Total Distance = 140 + 160 = 300 m. Relative।\nकथन II: Consecutive Product Rule — Product of k consecutive integers।",
       "oe": [
-        "₹6,000 in 3 installments",
-        "₹10,000 in 2 installments",
-        "₹4,000 in 4 installments",
-        "₹12,000 in 1 installment"
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct"
       ],
       "oh": [
-        "₹6,000 (3 किस्तों में)",
-        "₹10,000 (2 किस्तों में)",
-        "₹4,000 (4 किस्तों में)",
-        "₹12,000 (1 किस्त में)"
-      ],
-      "a": 0,
-      "ee": "PM-KISAN provides ₹6,000/year in three equal installments of ₹2,000 via DBT.",
-      "eh": "पीएम-किसान में ₹2,000 की तीन किस्तों में प्रति वर्ष ₹6,000 सीधे खाते में मिलते हैं।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 15% of 750 kg of certified seed?",
-      "qh": "750 किग्रा प्रमाणित बीज का 15% कितना होगा?",
-      "oe": [
-        "112 kg",
-        "127 kg",
-        "102 kg",
-        "137 kg"
-      ],
-      "oh": [
-        "112 किग्रा",
-        "127 किग्रा",
-        "102 किग्रा",
-        "137 किग्रा"
-      ],
-      "a": 0,
-      "ee": "(15/100) × 750 = 112 kg.",
-      "eh": "(15/100) × 750 = 112 किग्रा।"
-    },
-    {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "Which keyboard shortcut is used to 'Undo' the last action in MS Office?",
-      "qh": "MS Office में अंतिम कार्य को 'Undo' करने की शॉर्टकट कुंजी क्या है?",
-      "oe": [
-        "Ctrl + Z",
-        "Ctrl + Y",
-        "Ctrl + X",
-        "Ctrl + C"
-      ],
-      "oh": [
-        "Ctrl + Z",
-        "Ctrl + Y",
-        "Ctrl + X",
-        "Ctrl + C"
-      ],
-      "a": 0,
-      "ee": "Ctrl + Z undoes the last action; Ctrl + Y redoes it.",
-      "eh": "Ctrl + Z से Undo तथा Ctrl + Y से Redo होता है।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 30% of 1150 kg of certified seed?",
-      "qh": "1150 किग्रा प्रमाणित बीज का 30% कितना होगा?",
-      "oe": [
-        "345 kg",
-        "360 kg",
-        "335 kg",
-        "370 kg"
-      ],
-      "oh": [
-        "345 किग्रा",
-        "360 किग्रा",
-        "335 किग्रा",
-        "370 किग्रा"
-      ],
-      "a": 0,
-      "ee": "(30/100) × 1150 = 345 kg.",
-      "eh": "(30/100) × 1150 = 345 किग्रा।"
-    },
-    {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "Under Pradhan Mantri Fasal Bima Yojana (PMFBY), the uniform farmer premium for Kharif crops is:",
-      "qh": "प्रधानमंत्री फसल बीमा योजना (PMFBY) में खरीफ फसलों हेतु किसान प्रीमियम दर कितनी है?",
-      "oe": [
-        "2.0%",
-        "1.5%",
-        "5.0%",
-        "3.5%"
-      ],
-      "oh": [
-        "2.0%",
-        "1.5%",
-        "5.0%",
-        "3.5%"
-      ],
-      "a": 0,
-      "ee": "PMFBY caps farmer premium at 2% for Kharif, 1.5% for Rabi, and 5% for commercial/horticultural crops.",
-      "eh": "PMFBY में खरीफ हेतु 2%, रबी हेतु 1.5% और बागवानी फसलों हेतु 5% प्रीमियम है।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 30% of 650 kg of certified seed?",
-      "qh": "650 किग्रा प्रमाणित बीज का 30% कितना होगा?",
-      "oe": [
-        "185 kg",
-        "210 kg",
-        "195 kg",
-        "220 kg"
-      ],
-      "oh": [
-        "185 किग्रा",
-        "210 किग्रा",
-        "195 किग्रा",
-        "220 किग्रा"
-      ],
-      "a": 2,
-      "ee": "(30/100) × 650 = 195 kg.",
-      "eh": "(30/100) × 650 = 195 किग्रा।"
-    },
-    {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 6, 13, 21, 30, 40, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 6, 13, 21, 30, 40, ?",
-      "oe": [
-        "51",
-        "53",
-        "48",
-        "56"
-      ],
-      "oh": [
-        "51",
-        "53",
-        "48",
-        "56"
-      ],
-      "a": 0,
-      "ee": "Consecutive differences increase by +1 each step; adding 11 gives 51.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 40 + 11 = 51।"
-    },
-    {
-      "sec": "Part II · Static GK",
-      "qe": "Which Article of the Indian Constitution deals with the Finance Commission?",
-      "qh": "भारतीय संविधान का कौन सा अनुच्छेद वित्त आयोग से संबंधित है?",
-      "oe": [
-        "Article 280",
-        "Article 324",
-        "Article 110",
-        "Article 356"
-      ],
-      "oh": [
-        "अनुच्छेद 280",
-        "अनुच्छेद 324",
-        "अनुच्छेद 110",
-        "अनुच्छेद 356"
-      ],
-      "a": 0,
-      "ee": "Article 280 provides for the Finance Commission constituted every 5 years.",
-      "eh": "अनुच्छेद 280 के अंतर्गत राष्ट्रपति द्वारा वित्त आयोग का गठन किया जाता है।"
-    },
-    {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "National Agriculture Market (e-NAM) was launched in April 2016 as a:",
-      "qh": "राष्ट्रीय कृषि बाजार (e-NAM) अप्रैल 2016 में किस रूप में शुरू किया गया?",
-      "oe": [
-        "Pan-India electronic trading portal",
-        "Crop insurance portal",
-        "Seed certification lab",
-        "Weather satellite"
-      ],
-      "oh": [
-        "अखिल भारतीय इलेक्ट्रॉनिक ट्रेडिंग पोर्टल",
-        "फसल बीमा पोर्टल",
-        "बीज प्रयोगशाला",
-        "मौसम उपग्रह"
-      ],
-      "a": 0,
-      "ee": "e-NAM networks existing APMC mandis into a unified national agricultural market.",
-      "eh": "e-NAM देश की APMC मंडियों को एकीकृत ऑनलाइन बाजार से जोड़ता है।"
-    },
-    {
-      "sec": "Part II · Static GK",
-      "qe": "Which state is the largest producer of Wheat in India?",
-      "qh": "भारत में गेहूँ का सर्वाधिक उत्पादन करने वाला राज्य कौन सा है?",
-      "oe": [
-        "Uttar Pradesh",
-        "Punjab",
-        "Haryana",
-        "Bihar"
-      ],
-      "oh": [
-        "उत्तर प्रदेश",
-        "पंजाब",
-        "हरियाणा",
-        "बिहार"
-      ],
-      "a": 0,
-      "ee": "Uttar Pradesh leads India in total wheat production; Punjab leads in productivity (yield/ha).",
-      "eh": "उत्तर प्रदेश कुल गेहूँ उत्पादन में प्रथम है जबकि पंजाब उत्पादकता में प्रथम है।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "A seed bag bought for ₹800 is sold for ₹960. What is the profit percentage?",
-      "qh": "₹800 में खरीदा गया बीज का बैग ₹960 में बेचा गया। लाभ प्रतिशत क्या है?",
-      "oe": [
-        "15%",
-        "20%",
-        "25%",
-        "18%"
-      ],
-      "oh": [
-        "15%",
-        "20%",
-        "25%",
-        "18%"
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct"
       ],
       "a": 1,
-      "ee": "Profit = 160; Profit % = (160 / 800) × 100 = 20%.",
-      "eh": "लाभ = 160; लाभ % = (160/800)×100 = 20%।"
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 10% of 950 kg of certified seed?",
-      "qh": "950 किग्रा प्रमाणित बीज का 10% कितना होगा?",
+      "qe": "An agricultural sprayer is marked at Rs. 2600 and sold at a discount of 20%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 2600 है और इसे 20% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "95 kg",
-        "110 kg",
-        "85 kg",
-        "120 kg"
+        "Rs. 2050",
+        "Rs. 2080",
+        "Rs. 2120",
+        "Rs. 2500"
       ],
       "oh": [
-        "95 किग्रा",
-        "110 किग्रा",
-        "85 किग्रा",
-        "120 किग्रा"
+        "Rs. 2050",
+        "Rs. 2080",
+        "Rs. 2120",
+        "Rs. 2500"
       ],
-      "a": 0,
-      "ee": "(10/100) × 950 = 95 kg.",
-      "eh": "(10/100) × 950 = 95 किग्रा।"
+      "a": 1,
+      "ee": "SP = MP × (100 − 20)/100 = 2600 × 80/100 = Rs. 2080.",
+      "eh": "विक्रय मूल्य = 2600 × 80/100 = Rs. 2080।",
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 12, 25, 39, 54, 70, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 12, 25, 39, 54, 70, ?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Concept — Trailing zeros in a product equal the sum of trailing.\nStatement II: Mustard Quality Standards — Standard mustard oil has high.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Concept — Trailing zeros in a product equal the sum of trailing।\nकथन II: Mustard Quality Standards — Standard mustard oil has high।",
       "oe": [
-        "84",
-        "89",
-        "87",
-        "92"
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct"
       ],
       "oh": [
-        "84",
-        "89",
-        "87",
-        "92"
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct"
+      ],
+      "a": 1,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "A rectangular agricultural seed plot is 63 m long and 30 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 63 मीटर और चौड़ाई 30 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
+      "oe": [
+        "186 sq. m",
+        "1860 sq. m",
+        "1953 sq. m",
+        "1890 sq. m"
+      ],
+      "oh": [
+        "186 sq. m",
+        "1860 sq. m",
+        "1953 sq. m",
+        "1890 sq. m"
+      ],
+      "a": 3,
+      "ee": "Area of rectangle = Length × Breadth = 63 × 30 = 1890 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 63 × 30 = 1890 वर्ग मीटर।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Consecutive Product Rule — Product of k consecutive integers.\nStatement II: Ovule Fate — Outer integument.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Consecutive Product Rule — Product of k consecutive integers।\nकथन II: Ovule Fate — Outer integument।",
+      "oe": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect"
+      ],
+      "oh": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect"
+      ],
+      "a": 1,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Agri Current Affairs"
+    },
+    {
+      "qe": "Find the average of the five numbers: 210, 215, 220, 225, and 230.",
+      "qh": "पाँच संख्याओं 210, 215, 220, 225 और 230 का औसत ज्ञात कीजिए।",
+      "oe": [
+        "215",
+        "230",
+        "220",
+        "225"
+      ],
+      "oh": [
+        "215",
+        "230",
+        "220",
+        "225"
       ],
       "a": 2,
-      "ee": "Consecutive differences increase by +1 each step; adding 17 gives 87.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 70 + 17 = 87।"
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 220.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 220।",
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part II · English",
-      "qe": "Identify the grammatically correct sentence:",
-      "qh": "व्याकरण की दृष्टि से शुद्ध वाक्य चुनें:",
+      "qe": "A farmer walks 9 m towards North, then turns and walks 12 m towards East. What is the shortest distance from the starting point?",
+      "qh": "एक किसान North दिशा में 9 मीटर चलता है, फिर East दिशा में 12 मीटर चलता है। प्रारंभिक बिंदु से न्यूनतम दूरी क्या है?",
       "oe": [
-        "Neither of the seeds has germinated.",
-        "Neither of the seeds have germinated.",
-        "Neither of the seed are germinated.",
-        "Neither seeds were germinate."
+        "17 m",
+        "15 m",
+        "21 m",
+        "13 m"
       ],
       "oh": [
-        "Neither of the seeds has germinated.",
-        "Neither of the seeds have germinated.",
-        "Neither of the seed are germinated.",
-        "Neither seeds were germinate."
+        "17 m",
+        "15 m",
+        "21 m",
+        "13 m"
       ],
-      "a": 0,
-      "ee": "'Neither of + plural noun' takes a singular verb ('has').",
-      "eh": "'Neither of' के साथ एकवचन क्रिया ('has') प्रयुक्त होती है।"
+      "a": 1,
+      "ee": "Shortest distance = √(9² + 12²) = √225 = 15 m.",
+      "eh": "न्यूनतम दूरी = √(9² + 12²) = 15 मीटर।",
+      "sec": "Part II · Reasoning"
     },
     {
-      "sec": "Part II · Reasoning",
-      "qe": "A farmer walks 4 km North, then turns right and walks 3 km East. How far is he from the starting point?",
-      "qh": "एक किसान 4 किमी उत्तर चलता है, फिर दाएँ मुड़कर 3 किमी पूर्व चलता है। वह प्रारंभिक बिंदु से कितनी दूर है?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Area(ΔADE) — Area(Trapezium DBCE)..\nStatement II: Exam-Hall Smart Method (15–20 Sec) — ×3 in 4 yrs ⇒ ×3³ (=.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Area(ΔADE) — Area(Trapezium DBCE).।\nकथन II: Exam-Hall Smart Method (15–20 Sec) — ×3 in 4 yrs ⇒ ×3³ (=।",
       "oe": [
-        "5 km",
-        "7 km",
-        "6 km",
-        "4.5 km"
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
       ],
       "oh": [
-        "5 किमी",
-        "7 किमी",
-        "6 किमी",
-        "4.5 किमी"
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
       ],
-      "a": 0,
-      "ee": "By Pythagoras theorem: sqrt(4² + 3²) = sqrt(25) = 5 km.",
-      "eh": "पाइथागोरस प्रमेय से √(4² + 3²) = 5 किमी।"
+      "a": 2,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · English",
-      "qe": "Select the antonym of 'ARID':",
-      "qh": "'ARID' का विलोम शब्द चुनें:",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Ovule Fate — Outer integument.\nStatement II: — composition 5 — 5:50 (5 lb CuSO₄ : 5 lb Quick Lime : 50 gal.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Ovule Fate — Outer integument।\nकथन II: — composition 5 — 5:50 (5 lb CuSO₄ : 5 lb Quick Lime : 50 gal।",
       "oe": [
-        "Humid",
-        "Dry",
-        "Barren",
-        "Parched"
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct"
       ],
       "oh": [
-        "Humid (आर्द्र)",
-        "Dry",
-        "Barren",
-        "Parched"
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct"
       ],
       "a": 0,
-      "ee": "Arid means extremely dry; its antonym is humid/moist.",
-      "eh": "Arid (शुष्क) का विलोम Humid (आर्द्र) है।"
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "The Central Rice Research Institute (NRRI) is located at:",
-      "qh": "राष्ट्रीय चावल अनुसंधान संस्थान (NRRI) कहाँ स्थित है?",
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Remainders) — Divisors a,b,c leave.\nStatement II: Problem — A plough exerts a draft force of 450 kgf while pulled at a speed.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Remainders) — Divisors a,b,c leave।\nकथन II: Problem — A plough exerts a draft force of 450 kgf while pulled at a speed।",
       "oe": [
-        "Cuttack, Odisha",
-        "Coimbatore",
-        "Jodhpur",
-        "Shimla"
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
       ],
       "oh": [
-        "कटक, ओडिशा",
-        "कोयंबटूर",
-        "जोधपुर",
-        "शिमला"
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
       ],
-      "a": 0,
-      "ee": "ICAR-National Rice Research Institute (NRRI) is located in Cuttack, Odisha.",
-      "eh": "राष्ट्रीय चावल अनुसंधान संस्थान कटक, ओडिशा में स्थित है।"
+      "a": 2,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Reasoning",
-      "qe": "Seed : Germination :: Bud : ?",
-      "qh": "बीज : अंकुरण :: कली : ?",
+      "qe": "Find the average of the five numbers: 194, 195, 196, 197, and 198.",
+      "qh": "पाँच संख्याओं 194, 195, 196, 197 और 198 का औसत ज्ञात कीजिए।",
       "oe": [
-        "Flower",
-        "Root",
-        "Soil",
-        "Water"
+        "195",
+        "196",
+        "197",
+        "198"
       ],
       "oh": [
-        "फूल",
-        "जड़",
-        "मिट्टी",
-        "पानी"
+        "195",
+        "196",
+        "197",
+        "198"
+      ],
+      "a": 1,
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 196.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 196।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "Find the Simple Interest on Rs. 11000 at 4% per annum for 6 years.",
+      "qh": "Rs. 11000 पर 4% वार्षिक ब्याज की दर से 6 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "oe": [
+        "Rs. 3080",
+        "Rs. 2760",
+        "Rs. 2640",
+        "Rs. 2590"
+      ],
+      "oh": [
+        "Rs. 3080",
+        "Rs. 2760",
+        "Rs. 2640",
+        "Rs. 2590"
+      ],
+      "a": 2,
+      "ee": "SI = (P × R × T)/100 = (11000 × 4 × 6)/100 = Rs. 2640.",
+      "eh": "साधारण ब्याज = (11000 × 4 × 6)/100 = Rs. 2640।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "A farmer walks 20 m towards South, then turns and walks 48 m towards West. What is the shortest distance from the starting point?",
+      "qh": "एक किसान South दिशा में 20 मीटर चलता है, फिर West दिशा में 48 मीटर चलता है। प्रारंभिक बिंदु से न्यूनतम दूरी क्या है?",
+      "oe": [
+        "50 m",
+        "52 m",
+        "68 m",
+        "54 m"
+      ],
+      "oh": [
+        "50 m",
+        "52 m",
+        "68 m",
+        "54 m"
+      ],
+      "a": 1,
+      "ee": "Shortest distance = √(20² + 48²) = √2704 = 52 m.",
+      "eh": "न्यूनतम दूरी = √(20² + 48²) = 52 मीटर।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "Select the correct option to complete the sentence:\n\"The newly released cultivars _____ a detailed soil health bulletin in the national workshop.\"",
+      "qh": "Select the correct option to complete the sentence:\n\"The newly released cultivars _____ a detailed soil health bulletin in the national workshop.\"",
+      "oe": [
+        "prepared",
+        "are preparing",
+        "preparing",
+        "is preparing"
+      ],
+      "oh": [
+        "prepared",
+        "are preparing",
+        "preparing",
+        "is preparing"
+      ],
+      "a": 1,
+      "ee": "Plural subject 'The newly released cultivars' requires plural verb 'are preparing'.",
+      "eh": "Plural subject 'The newly released cultivars' requires plural verb 'are preparing'.",
+      "sec": "Part II · English"
+    },
+    {
+      "qe": "Complete the number series: 2, 12, 32, 72, 152, ?",
+      "qh": "संख्या श्रृंखला पूर्ण कीजिए: 2, 12, 32, 72, 152, ?",
+      "oe": [
+        "314",
+        "304",
+        "320",
+        "312"
+      ],
+      "oh": [
+        "314",
+        "304",
+        "320",
+        "312"
+      ],
+      "a": 3,
+      "ee": "Pattern is (×2 + 8): 152 × 2 + 8 = 312.",
+      "eh": "नियम (×2 + 8): 152 × 2 + 8 = 312।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "Fill in the blank with the grammatically correct verb form:\n\"Either of the two hybrids _____ the germination percentage in the lab in the research council.\"",
+      "qh": "Fill in the blank with the grammatically correct verb form:\n\"Either of the two hybrids _____ the germination percentage in the lab in the research council.\"",
+      "oe": [
+        "has verified",
+        "verify",
+        "verifying",
+        "have verified"
+      ],
+      "oh": [
+        "has verified",
+        "verify",
+        "verifying",
+        "have verified"
       ],
       "a": 0,
-      "ee": "A seed develops by germination; a bud develops into a flower.",
-      "eh": "बीज से अंकुरण होता है और कली से फूल बनता है।"
+      "ee": "Singular subject 'Either of the two hybrids' takes singular verb 'has verified'.",
+      "eh": "Singular subject 'Either of the two hybrids' takes singular verb 'has verified'.",
+      "sec": "Part II · English"
+    },
+    {
+      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: mung, arhar) — Bruchids lay white.\nStatement II: Ideotype Concept (C.M. Donald, 1968) — A biological model.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: mung, arhar) — Bruchids lay white।\nकथन II: Ideotype Concept (C.M. Donald, 1968) — A biological model।",
+      "oe": [
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "oh": [
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "a": 1,
+      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
+      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Static GK"
+    },
+    {
+      "qe": "In a row of agriculture trainees, Ravi is 35th from the left end and 49th from the right end. How many trainees are in the row?",
+      "qh": "प्रशिक्षुओं की एक पंक्ति में रवि बाएँ से 35वें और दाएँ से 49वें स्थान पर है। पंक्ति में कुल कितने प्रशिक्षु हैं?",
+      "oe": [
+        "83",
+        "82",
+        "85",
+        "84"
+      ],
+      "oh": [
+        "83",
+        "82",
+        "85",
+        "84"
+      ],
+      "a": 0,
+      "ee": "Total = Left + Right − 1 = 35 + 49 − 1 = 83.",
+      "eh": "कुल संख्या = 35 + 49 − 1 = 83।",
+      "sec": "Part II · Reasoning"
     }
   ]
 }

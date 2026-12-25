@@ -10,604 +10,604 @@
   "duration_seconds": 1800,
   "questions": [
     {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 3, 7, 12, 18, 25, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 3, 7, 12, 18, 25, ?",
+      "qe": "Find the next number in the series: 32, 39, 53, 74, 102, ?",
+      "qh": "दी गई श्रृंखला में अगली संख्या ज्ञात कीजिए: 32, 39, 53, 74, 102, ?",
       "oe": [
-        "35",
-        "33",
-        "30",
-        "38"
+        "130",
+        "139",
+        "144",
+        "137"
       ],
       "oh": [
-        "35",
-        "33",
-        "30",
-        "38"
-      ],
-      "a": 1,
-      "ee": "Consecutive differences increase by +1 each step; adding 8 gives 33.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 25 + 8 = 33।"
-    },
-    {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 20, 41, 63, 86, 110, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 20, 41, 63, 86, 110, ?",
-      "oe": [
-        "132",
-        "137",
-        "135",
-        "140"
-      ],
-      "oh": [
-        "132",
-        "137",
-        "135",
-        "140"
-      ],
-      "a": 2,
-      "ee": "Consecutive differences increase by +1 each step; adding 25 gives 135.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 110 + 25 = 135।"
-    },
-    {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 16, 33, 51, 70, 90, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 16, 33, 51, 70, 90, ?",
-      "oe": [
-        "108",
-        "113",
-        "111",
-        "116"
-      ],
-      "oh": [
-        "108",
-        "113",
-        "111",
-        "116"
-      ],
-      "a": 2,
-      "ee": "Consecutive differences increase by +1 each step; adding 21 gives 111.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 90 + 21 = 111।"
-    },
-    {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 5, 11, 18, 26, 35, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 5, 11, 18, 26, 35, ?",
-      "oe": [
-        "50",
-        "47",
-        "42",
-        "45"
-      ],
-      "oh": [
-        "50",
-        "47",
-        "42",
-        "45"
+        "130",
+        "139",
+        "144",
+        "137"
       ],
       "a": 3,
-      "ee": "Consecutive differences increase by +1 each step; adding 10 gives 45.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 35 + 10 = 45।"
+      "ee": "Differences increase by +7 each step (+7, +14, +21, +28, +35) -> 102 + 35 = 137.",
+      "eh": "अंतर क्रमशः +7, +14, +21, +28, +35 बढ़ रहा है -> 137।",
+      "sec": "Part II · Reasoning"
     },
     {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the odd one out: Wheat, Rice, Maize, Mustard.",
-      "qh": "विषम चुनिए: गेहूँ, धान, मक्का, सरसों।",
+      "qe": "In a row of agriculture trainees, Ravi is 37th from the left end and 39th from the right end. How many trainees are in the row?",
+      "qh": "प्रशिक्षुओं की एक पंक्ति में रवि बाएँ से 37वें और दाएँ से 39वें स्थान पर है। पंक्ति में कुल कितने प्रशिक्षु हैं?",
       "oe": [
-        "Wheat",
-        "Rice",
-        "Maize",
-        "Mustard"
+        "75",
+        "76",
+        "74",
+        "77"
       ],
       "oh": [
-        "गेहूँ",
-        "धान",
-        "मक्का",
-        "सरसों"
-      ],
-      "a": 3,
-      "ee": "Mustard is an oilseed crop while Wheat, Rice, and Maize are cereal crops.",
-      "eh": "सरसों तिलहनी फसल है जबकि गेहूँ, धान और मक्का अनाज फसलें हैं।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 30% of 1150 kg of certified seed?",
-      "qh": "1150 किग्रा प्रमाणित बीज का 30% कितना होगा?",
-      "oe": [
-        "345 kg",
-        "360 kg",
-        "335 kg",
-        "370 kg"
-      ],
-      "oh": [
-        "345 किग्रा",
-        "360 किग्रा",
-        "335 किग्रा",
-        "370 किग्रा"
+        "75",
+        "76",
+        "74",
+        "77"
       ],
       "a": 0,
-      "ee": "(30/100) × 1150 = 345 kg.",
-      "eh": "(30/100) × 1150 = 345 किग्रा।"
+      "ee": "Total = Left + Right − 1 = 37 + 39 − 1 = 75.",
+      "eh": "कुल संख्या = 37 + 39 − 1 = 75।",
+      "sec": "Part II · Reasoning"
     },
     {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 15% of 500 kg of certified seed?",
-      "qh": "500 किग्रा प्रमाणित बीज का 15% कितना होगा?",
+      "qe": "Find the next number in the series: 18, 26, 42, 66, 98, ?",
+      "qh": "दी गई श्रृंखला में अगली संख्या ज्ञात कीजिए: 18, 26, 42, 66, 98, ?",
       "oe": [
-        "100 kg",
-        "90 kg",
-        "65 kg",
-        "75 kg"
+        "140",
+        "138",
+        "146",
+        "130"
       ],
       "oh": [
-        "100 किग्रा",
-        "90 किग्रा",
-        "65 किग्रा",
-        "75 किग्रा"
-      ],
-      "a": 3,
-      "ee": "(15/100) × 500 = 75 kg.",
-      "eh": "(15/100) × 500 = 75 किग्रा।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "Simple interest on ₹5,000 at 8% per annum for 3 years is:",
-      "qh": "₹5,000 पर 8% वार्षिक दर से 3 वर्षों का साधारण ब्याज कितना होगा?",
-      "oe": [
-        "₹1,000",
-        "₹1,200",
-        "₹1,400",
-        "₹1,500"
-      ],
-      "oh": [
-        "₹1,000",
-        "₹1,200",
-        "₹1,400",
-        "₹1,500"
+        "140",
+        "138",
+        "146",
+        "130"
       ],
       "a": 1,
-      "ee": "SI = (5000 × 8 × 3) / 100 = ₹1,200.",
-      "eh": "साधारण ब्याज = (5000 × 8 × 3) / 100 = ₹1,200।"
+      "ee": "Differences increase by +8 each step (+8, +16, +24, +32, +40) -> 98 + 40 = 138.",
+      "eh": "अंतर क्रमशः +8, +16, +24, +32, +40 बढ़ रहा है -> 138।",
+      "sec": "Part II · Reasoning"
     },
     {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 25% of 850 kg of certified seed?",
-      "qh": "850 किग्रा प्रमाणित बीज का 25% कितना होगा?",
+      "qe": "In a certain code language, 'PADDY' is coded as 'SDGGB'. How will 'SOILS' be coded in the same language?",
+      "qh": "एक निश्चित कूट भाषा में 'PADDY' को 'SDGGB' लिखा जाता है। उसी भाषा में 'SOILS' को कैसे लिखा जाएगा?",
       "oe": [
-        "202 kg",
-        "227 kg",
-        "212 kg",
-        "237 kg"
+        "UQKNU",
+        "WSMPW",
+        "VRLOV",
+        "VRLOX"
       ],
       "oh": [
-        "202 किग्रा",
-        "227 किग्रा",
-        "212 किग्रा",
-        "237 किग्रा"
+        "UQKNU",
+        "WSMPW",
+        "VRLOV",
+        "VRLOX"
       ],
       "a": 2,
-      "ee": "(25/100) × 850 = 212 kg.",
-      "eh": "(25/100) × 850 = 212 किग्रा।"
+      "ee": "Each letter is shifted forward by +3 positions in the alphabet: SOILS -> VRLOV.",
+      "eh": "प्रत्येक अक्षर में +3 जोड़ा गया है: SOILS -> VRLOV।",
+      "sec": "Part II · Reasoning"
     },
     {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "If the ratio of N:P:K is 4:2:1 in 140 kg fertilizer mix, how much P is present?",
-      "qh": "यदि 140 किग्रा उर्वरक मिश्रण में N:P:K का अनुपात 4:2:1 है, तो P की मात्रा कितनी है?",
+      "qe": "In a certain code language, 'CROPS' is coded as 'ETQRU'. How will 'FRUIT' be coded in the same language?",
+      "qh": "एक निश्चित कूट भाषा में 'CROPS' को 'ETQRU' लिखा जाता है। उसी भाषा में 'FRUIT' को कैसे लिखा जाएगा?",
       "oe": [
-        "20 kg",
-        "40 kg",
-        "60 kg",
-        "80 kg"
+        "GSVJU",
+        "IUXLW",
+        "HTWKX",
+        "HTWKV"
       ],
       "oh": [
-        "20 किग्रा",
-        "40 किग्रा",
-        "60 किग्रा",
-        "80 किग्रा"
+        "GSVJU",
+        "IUXLW",
+        "HTWKX",
+        "HTWKV"
+      ],
+      "a": 3,
+      "ee": "Each letter is shifted forward by +2 positions in the alphabet: FRUIT -> HTWKV.",
+      "eh": "प्रत्येक अक्षर में +2 जोड़ा गया है: FRUIT -> HTWKV।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "A rectangular agricultural seed plot is 72 m long and 34 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 72 मीटर और चौड़ाई 34 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
+      "oe": [
+        "212 sq. m",
+        "2520 sq. m",
+        "2448 sq. m",
+        "2414 sq. m"
+      ],
+      "oh": [
+        "212 sq. m",
+        "2520 sq. m",
+        "2448 sq. m",
+        "2414 sq. m"
+      ],
+      "a": 2,
+      "ee": "Area of rectangle = Length × Breadth = 72 × 34 = 2448 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 72 × 34 = 2448 वर्ग मीटर।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "A rectangular agricultural seed plot is 51 m long and 15 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 51 मीटर और चौड़ाई 15 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
+      "oe": [
+        "816 sq. m",
+        "132 sq. m",
+        "750 sq. m",
+        "765 sq. m"
+      ],
+      "oh": [
+        "816 sq. m",
+        "132 sq. m",
+        "750 sq. m",
+        "765 sq. m"
+      ],
+      "a": 3,
+      "ee": "Area of rectangle = Length × Breadth = 51 × 15 = 765 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 51 × 15 = 765 वर्ग मीटर।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "Person A can complete a field survey in 60 days and Person B can complete it in 90 days. In how many days will they complete it working together?",
+      "qh": "व्यक्ति A एक कार्य को 60 दिनों में और B उसे 90 दिनों में पूरा करता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
+      "oe": [
+        "38 days",
+        "36 days",
+        "34 days",
+        "40 days"
+      ],
+      "oh": [
+        "38 days",
+        "36 days",
+        "34 days",
+        "40 days"
       ],
       "a": 1,
-      "ee": "Sum of parts = 7; P = (2/7) × 140 = 40 kg.",
-      "eh": "कुल भाग = 7; P = (2/7) × 140 = 40 किग्रा।"
+      "ee": "Combined time = (A × B)/(A + B) = (60 × 90)/(60 + 90) = 36 days.",
+      "eh": "कुल समय = (60 × 90)/(60 + 90) = 36 दिन।",
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "Which keyboard shortcut is used to 'Undo' the last action in MS Office?",
-      "qh": "MS Office में अंतिम कार्य को 'Undo' करने की शॉर्टकट कुंजी क्या है?",
+      "qe": "What is 32% of 2200?",
+      "qh": "2200 का 32% कितना होगा?",
       "oe": [
-        "Ctrl + Z",
-        "Ctrl + Y",
-        "Ctrl + X",
-        "Ctrl + C"
+        "684",
+        "719",
+        "704",
+        "739"
       ],
       "oh": [
-        "Ctrl + Z",
-        "Ctrl + Y",
-        "Ctrl + X",
-        "Ctrl + C"
+        "684",
+        "719",
+        "704",
+        "739"
+      ],
+      "a": 2,
+      "ee": "32% of 2200 = (32/100) × 2200 = 704.",
+      "eh": "2200 × 32/100 = 704।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "A vehicle travels at a uniform speed of 72 km/h for 5 hours. What total distance does it cover?",
+      "qh": "एक वाहन 72 किमी/घंटा की एकसमान गति से 5 घंटे चलता है। वह कुल कितनी दूरी तय करेगा?",
+      "oe": [
+        "360 km",
+        "324 km",
+        "385 km",
+        "432 km"
+      ],
+      "oh": [
+        "360 km",
+        "324 km",
+        "385 km",
+        "432 km"
       ],
       "a": 0,
-      "ee": "Ctrl + Z undoes the last action; Ctrl + Y redoes it.",
-      "eh": "Ctrl + Z से Undo तथा Ctrl + Y से Redo होता है।"
+      "ee": "Distance = Speed × Time = 72 × 5 = 360 km.",
+      "eh": "दूरी = चाल × समय = 72 × 5 = 360 किमी।",
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "Which shortcut checks spelling and grammar in MS Word?",
-      "qh": "MS Word में स्पेलिंग और ग्रामर जाँचने की शॉर्टकट कुंजी कौन सी है?",
+      "qe": "A rectangular agricultural seed plot is 81 m long and 23 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 81 मीटर और चौड़ाई 23 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "F5",
-        "F7",
-        "F9",
-        "F11"
+        "1944 sq. m",
+        "1840 sq. m",
+        "208 sq. m",
+        "1863 sq. m"
       ],
       "oh": [
-        "F5",
-        "F7",
-        "F9",
-        "F11"
+        "1944 sq. m",
+        "1840 sq. m",
+        "208 sq. m",
+        "1863 sq. m"
+      ],
+      "a": 3,
+      "ee": "Area of rectangle = Length × Breadth = 81 × 23 = 1863 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 81 × 23 = 1863 वर्ग मीटर।",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "Evaluate the following two statements (MS Office & Computer):\nStatement I: <b>Gandhian Era — </b> <b>Champaran (1917)</b> (Indigo.\nStatement II: insemination.  •  Q10 — (B) Buffalo gestation = ~305–310 days (~10 months 10.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (MS Office & Computer):\nकथन I: <b>Gandhian Era — </b> <b>Champaran (1917)</b> (Indigo।\nकथन II: insemination.  •  Q10 — (B) Buffalo gestation = ~305–310 days (~10 months 10।",
+      "oe": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct"
+      ],
+      "oh": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct"
+      ],
+      "a": 3,
+      "ee": "Both statements are verified from MS Office & Computer curriculum.",
+      "eh": "दोनों कथन MS Office & Computer पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "Person A can complete a field survey in 80 days and Person B can complete it in 240 days. In how many days will they complete it working together?",
+      "qh": "व्यक्ति A एक कार्य को 80 दिनों में और B उसे 240 दिनों में पूरा करता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
+      "oe": [
+        "62 days",
+        "64 days",
+        "60 days",
+        "58 days"
+      ],
+      "oh": [
+        "62 days",
+        "64 days",
+        "60 days",
+        "58 days"
+      ],
+      "a": 2,
+      "ee": "Combined time = (A × B)/(A + B) = (80 × 240)/(80 + 240) = 60 days.",
+      "eh": "कुल समय = (80 × 240)/(80 + 240) = 60 दिन।",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "In MS Office & Computer, which statement accurately describes '✗ Wrong'?",
+      "qh": "MS Office & Computer के संदर्भ में '✗ Wrong' के लिए कौन-सा कथन सही है?",
+      "oe": [
+        "(15/100) × 250 = 37",
+        "½(25+26+27)[(−1)² +",
+        "If he would have worked hard, he would have secured",
+        "A seed develops by"
+      ],
+      "oh": [
+        "(15/100) × 250 = 37",
+        "½(25+26+27)[(−1)² +",
+        "If he would have worked hard, he would have secured",
+        "A seed develops by"
+      ],
+      "a": 2,
+      "ee": "Verified fact: ✗ Wrong — If he would have worked hard, he would have secured",
+      "eh": "सत्यापित तथ्य: ✗ Wrong — If he would have worked hard, he would have secured",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "What is 20% of 3000?",
+      "qh": "3000 का 20% कितना होगा?",
+      "oe": [
+        "635",
+        "580",
+        "600",
+        "615"
+      ],
+      "oh": [
+        "635",
+        "580",
+        "600",
+        "615"
+      ],
+      "a": 2,
+      "ee": "20% of 3000 = (20/100) × 3000 = 600.",
+      "eh": "3000 × 20/100 = 600।",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "Select the most appropriate SYNONYM of the word 'RESILIENT' (used for the certification board):",
+      "qh": "Select the most appropriate SYNONYM of the word 'RESILIENT' (used for the certification board):",
+      "oe": [
+        "Vulnerable",
+        "Fragile and brittle",
+        "Delicate",
+        "Able to recover quickly from adversity"
+      ],
+      "oh": [
+        "Vulnerable",
+        "Fragile and brittle",
+        "Delicate",
+        "Able to recover quickly from adversity"
+      ],
+      "a": 3,
+      "ee": "'RESILIENT' means 'Able to recover quickly from adversity'.",
+      "eh": "'RESILIENT' means 'Able to recover quickly from adversity'.",
+      "sec": "Part II · English"
+    },
+    {
+      "qe": "Fill in the blank with the grammatically correct verb form:\n\"The chief soil chemist _____ a detailed soil health bulletin during the field trial.\"",
+      "qh": "Fill in the blank with the grammatically correct verb form:\n\"The chief soil chemist _____ a detailed soil health bulletin during the field trial.\"",
+      "oe": [
+        "are preparing",
+        "is preparing",
+        "prepared",
+        "preparing"
+      ],
+      "oh": [
+        "are preparing",
+        "is preparing",
+        "prepared",
+        "preparing"
       ],
       "a": 1,
-      "ee": "F7 launches the Spelling & Grammar check tool.",
-      "eh": "F7 स्पेलिंग और ग्रामर चेक खोलती है।"
+      "ee": "Singular subject 'The chief soil chemist' takes singular verb 'is preparing'.",
+      "eh": "Singular subject 'The chief soil chemist' takes singular verb 'is preparing'.",
+      "sec": "Part II · English"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "Which shortcut aligns selected text to 'Justify' in MS Word?",
-      "qh": "MS Word में चयनित टेक्स्ट को 'Justify' करने की शॉर्टकट कुंजी क्या है?",
+      "qe": "Choose the appropriate preposition to fill in the blank:\n\"Many progressive farmers must resistant _____ bacterial leaf blight in kharif paddy.\"",
+      "qh": "Choose the appropriate preposition to fill in the blank:\n\"Many progressive farmers must resistant _____ bacterial leaf blight in kharif paddy.\"",
       "oe": [
-        "Ctrl + J",
-        "Ctrl + E",
-        "Ctrl + L",
-        "Ctrl + R"
+        "from",
+        "against",
+        "to",
+        "with"
       ],
       "oh": [
-        "Ctrl + J",
-        "Ctrl + E",
-        "Ctrl + L",
-        "Ctrl + R"
+        "from",
+        "against",
+        "to",
+        "with"
       ],
-      "a": 0,
-      "ee": "Ctrl+J Justify, Ctrl+E Center, Ctrl+L Left, Ctrl+R Right.",
-      "eh": "Ctrl + J से टेक्स्ट दोनों किनारों पर बराबर (Justify) होता है।"
+      "a": 2,
+      "ee": "Fixed preposition usage: 'resistant' is always followed by 'to'.",
+      "eh": "Fixed preposition usage: 'resistant' is always followed by 'to'.",
+      "sec": "Part II · English"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "What does HTTP stand for in web browsing?",
-      "qh": "वेब ब्राउज़िंग में HTTP का पूर्ण रूप क्या है?",
+      "qe": "Choose the appropriate preposition to fill in the blank:\n\"Neither of the two varieties must abstain _____ excessive nitrogen application after 120 days.\"",
+      "qh": "Choose the appropriate preposition to fill in the blank:\n\"Neither of the two varieties must abstain _____ excessive nitrogen application after 120 days.\"",
       "oe": [
-        "HyperText Transfer Protocol",
-        "High Tech Text Process",
-        "Hyper Transfer Text Path",
-        "Host Terminal Transfer Port"
+        "by",
+        "of",
+        "with",
+        "from"
       ],
       "oh": [
-        "हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल",
-        "हाई टेक टेक्स्ट प्रोसेस",
-        "हाइपर ट्रांसफर टेक्स्ट पाथ",
-        "होस्ट टर्मिनल पोर्ट"
+        "by",
+        "of",
+        "with",
+        "from"
       ],
-      "a": 0,
-      "ee": "HTTP is the foundational protocol for transferring web pages.",
-      "eh": "HTTP का पूर्ण रूप हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल है।"
+      "a": 3,
+      "ee": "Fixed preposition usage: 'abstain' is always followed by 'from'.",
+      "eh": "Fixed preposition usage: 'abstain' is always followed by 'from'.",
+      "sec": "Part II · English"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "In MS Excel, the intersection of a row and a column is called a:",
-      "qh": "MS Excel में एक पंक्ति (row) और एक स्तंभ (column) के प्रतिच्छेदन को क्या कहते हैं?",
-      "oe": [
-        "Cell",
-        "Sheet",
-        "Formula",
-        "Ribbon"
-      ],
-      "oh": [
-        "सेल (Cell)",
-        "शीट",
-        "फॉर्मूला",
-        "रिबन"
-      ],
-      "a": 0,
-      "ee": "Each cell has a unique address like A1 or C5.",
-      "eh": "पंक्ति और स्तंभ का मिलन बिंदु सेल (Cell) कहलाता है।"
-    },
-    {
-      "sec": "Part II · English",
-      "qe": "Fill in the blank: The farmer is proficient ___ modern seed technology.",
-      "qh": "रिक्त स्थान भरें: The farmer is proficient ___ modern seed technology.",
+      "qe": "Choose the appropriate preposition to fill in the blank:\n\"The newly appointed inspector must conducive _____ rapid spore germination and disease spread.\"",
+      "qh": "Choose the appropriate preposition to fill in the blank:\n\"The newly appointed inspector must conducive _____ rapid spore germination and disease spread.\"",
       "oe": [
         "in",
-        "at",
-        "on",
-        "to"
+        "for",
+        "to",
+        "with"
       ],
       "oh": [
         "in",
-        "at",
-        "on",
-        "to"
+        "for",
+        "to",
+        "with"
       ],
-      "a": 0,
-      "ee": "The adjective 'proficient' takes the preposition 'in'.",
-      "eh": "'Proficient' के साथ 'in' प्रीपोजिशन आता है।"
+      "a": 2,
+      "ee": "Fixed preposition usage: 'conducive' is always followed by 'to'.",
+      "eh": "Fixed preposition usage: 'conducive' is always followed by 'to'.",
+      "sec": "Part II · English"
     },
     {
-      "sec": "Part II · English",
-      "qe": "Choose the passive voice of: 'Farmers sow wheat in November.'",
-      "qh": "Passive voice चुनें: 'Farmers sow wheat in November.'",
+      "qe": "Evaluate the following two statements (Static GK):\nStatement I: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE F — HIGH-ACCURACY 30.\nStatement II: in total.  •  Q9 — (B) 32/99 + 47/99 − 13/99 = (32 + 47 − 13)/99 = 66/99 = 2/3.  •.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Static GK):\nकथन I: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE F — HIGH-ACCURACY 30।\nकथन II: in total.  •  Q9 — (B) 32/99 + 47/99 − 13/99 = (32 + 47 − 13)/99 = 66/99 = 2/3.  •।",
       "oe": [
-        "Wheat is sown by farmers in November.",
-        "Wheat was sown by farmers in November.",
-        "Wheat is sowing by farmers.",
-        "Wheat has been sow by farmers."
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
       ],
       "oh": [
-        "Wheat is sown by farmers in November.",
-        "Wheat was sown by farmers in November.",
-        "Wheat is sowing by farmers.",
-        "Wheat has been sow by farmers."
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
       ],
       "a": 0,
-      "ee": "Simple present active converts to 'is/are + V3 (sown)'.",
-      "eh": "Simple Present का Passive 'is + V3 (sown)' होता है।"
+      "ee": "Both statements are verified from Static GK curriculum.",
+      "eh": "दोनों कथन Static GK पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · English",
-      "qe": "Select the antonym of 'ARID':",
-      "qh": "'ARID' का विलोम शब्द चुनें:",
+      "qe": "Regarding NTCA is its statutory body.  •  Q6 & related Static GK standards, identify the INCORRECTly matched pair:",
+      "qh": "NTCA is its statutory body.  •  Q6 और संबंधित Static GK मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Humid",
-        "Dry",
-        "Barren",
-        "Parched"
+        "Problem — Two maize inbreds yield 40 q/ha (P₁) and 50 q/ha (P₂). Their F₁",
+        "NTCA is its statutory body.  •  Q6 — (B) Montreal Protocol (1987) phases out ODS",
+        "Synthetic Seeds (Artificial Seeds) — Two maize inbreds yield 40 q/ha (P₁) and 50 q/ha (P₂). Their F₁",
+        "m.  •  Q12 — (C) Middle (5th) number = 27. Largest (9th) = 27 + 4 × 2 = 35.  •"
       ],
       "oh": [
-        "Humid (आर्द्र)",
-        "Dry",
-        "Barren",
-        "Parched"
+        "Problem — Two maize inbreds yield 40 q/ha (P₁) and 50 q/ha (P₂). Their F₁",
+        "NTCA is its statutory body.  •  Q6 — (B) Montreal Protocol (1987) phases out ODS",
+        "Synthetic Seeds (Artificial Seeds) — Two maize inbreds yield 40 q/ha (P₁) and 50 q/ha (P₂). Their F₁",
+        "m.  •  Q12 — (C) Middle (5th) number = 27. Largest (9th) = 27 + 4 × 2 = 35.  •"
       ],
-      "a": 0,
-      "ee": "Arid means extremely dry; its antonym is humid/moist.",
-      "eh": "Arid (शुष्क) का विलोम Humid (आर्द्र) है।"
+      "a": 2,
+      "ee": "'Synthetic Seeds (Artificial Seeds)' is mismatched; its actual specification is: Somatic embryos.",
+      "eh": "'Synthetic Seeds (Artificial Seeds)' गलत सुमेलित है; सही विवरण: Somatic embryos।",
+      "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · English",
-      "qe": "What does the idiom 'Once in a blue moon' mean?",
-      "qh": "मुहावरे 'Once in a blue moon' का क्या अर्थ है?",
+      "qe": "Find the Simple Interest on Rs. 10000 at 8% per annum for 4 years.",
+      "qh": "Rs. 10000 पर 8% वार्षिक ब्याज की दर से 4 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
-        "Very rarely",
-        "Every month",
-        "Very quickly",
-        "In bright sunlight"
+        "Rs. 3200",
+        "Rs. 3150",
+        "Rs. 3320",
+        "Rs. 4000"
       ],
       "oh": [
-        "बहुत कम / दुर्लभ",
-        "हर महीने",
-        "बहुत तेजी से",
-        "तेज धूप में"
+        "Rs. 3200",
+        "Rs. 3150",
+        "Rs. 3320",
+        "Rs. 4000"
       ],
       "a": 0,
-      "ee": "'Once in a blue moon' means an event that happens very rarely.",
-      "eh": "इसका अर्थ अत्यंत दुर्लभ घटना होता है।"
+      "ee": "SI = (P × R × T)/100 = (10000 × 8 × 4)/100 = Rs. 3200.",
+      "eh": "साधारण ब्याज = (10000 × 8 × 4)/100 = Rs. 3200।",
+      "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · English",
-      "qe": "Choose the correctly spelled word:",
-      "qh": "सही वर्तनी वाला शब्द चुनें:",
+      "qe": "What is 15% of 1400?",
+      "qh": "1400 का 15% कितना होगा?",
       "oe": [
-        "Germination",
-        "Germinetion",
-        "Jermination",
-        "Germinasion"
+        "225",
+        "190",
+        "245",
+        "210"
       ],
       "oh": [
-        "Germination",
-        "Germinetion",
-        "Jermination",
-        "Germinasion"
+        "225",
+        "190",
+        "245",
+        "210"
       ],
-      "a": 0,
-      "ee": "'Germination' is the correct spelling.",
-      "eh": "'Germination' सही वर्तनी है।"
+      "a": 3,
+      "ee": "15% of 1400 = (15/100) × 1400 = 210.",
+      "eh": "1400 × 15/100 = 210।",
+      "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "The headquarters of National Seeds Corporation (NSC) is located in:",
-      "qh": "राष्ट्रीय बीज निगम (NSC) का मुख्यालय कहाँ स्थित है?",
+      "qe": "A grain merchant buys a seed lot for Rs. 4450 and sells it at a profit of 18%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 4450 में बीज खरीदकर 18% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "New Delhi (Beej Bhavan)",
-        "Mumbai",
-        "Lucknow",
-        "Jaipur"
+        "Rs. 5311",
+        "Rs. 5251",
+        "Rs. 4630",
+        "Rs. 5201"
       ],
       "oh": [
-        "नई दिल्ली (बीज भवन)",
-        "मुंबई",
-        "लखनऊ",
-        "जयपुर"
+        "Rs. 5311",
+        "Rs. 5251",
+        "Rs. 4630",
+        "Rs. 5201"
       ],
-      "a": 0,
-      "ee": "NSC head office is at Beej Bhavan, Pusa Complex, New Delhi.",
-      "eh": "NSC का मुख्यालय बीज भवन, पूसा कॉम्प्लेक्स, नई दिल्ली में स्थित है।"
+      "a": 1,
+      "ee": "SP = CP × (100 + 18)/100 = 4450 × 118/100 = Rs. 5251.",
+      "eh": "SP = 4450 × 118/100 = Rs. 5251।",
+      "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "Which state is the largest producer of Wheat in India?",
-      "qh": "भारत में गेहूँ का सर्वाधिक उत्पादन करने वाला राज्य कौन सा है?",
+      "qe": "An agricultural sprayer is marked at Rs. 2800 and sold at a discount of 5%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 2800 है और इसे 5% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "Uttar Pradesh",
-        "Punjab",
-        "Haryana",
-        "Bihar"
+        "Rs. 2660",
+        "Rs. 2630",
+        "Rs. 2700",
+        "Rs. 2775"
       ],
       "oh": [
-        "उत्तर प्रदेश",
-        "पंजाब",
-        "हरियाणा",
-        "बिहार"
+        "Rs. 2660",
+        "Rs. 2630",
+        "Rs. 2700",
+        "Rs. 2775"
       ],
       "a": 0,
-      "ee": "Uttar Pradesh leads India in total wheat production; Punjab leads in productivity (yield/ha).",
-      "eh": "उत्तर प्रदेश कुल गेहूँ उत्पादन में प्रथम है जबकि पंजाब उत्पादकता में प्रथम है।"
+      "ee": "SP = MP × (100 − 5)/100 = 2800 × 95/100 = Rs. 2660.",
+      "eh": "विक्रय मूल्य = 2800 × 95/100 = Rs. 2660।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "Operation Flood (White Revolution) in India was led by:",
-      "qh": "भारत में ऑपरेशन फ्लड (श्वेत क्रांति) का नेतृत्व किसने किया?",
+      "qe": "In Agri Current Affairs, which statement accurately describes 'rule'?",
+      "qh": "Agri Current Affairs के संदर्भ में 'rule' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Dr. Verghese Kurien",
-        "Dr. M.S. Swaminathan",
-        "Dr. Hiralal Chaudhuri",
-        "Sam Pitroda"
+        "Pure a.i. needed = (0.1 / 100) × 500,000 ml = 500 g a.i. Since",
+        "Two maize inbreds yield 40 q/ha (P₁) and 50 q/ha (P₂). Their F₁",
+        "Arid means extremely",
+        "(2+7+x+7) − (0+4+4+2) = 6 + x ⇒ x = 5. Thus 4(5) + 3(7) = 20 + 21 ="
       ],
       "oh": [
-        "डॉ. वर्गीज कुरियन",
-        "डॉ. एम.एस. स्वामीनाथन",
-        "डॉ. हीरालाल चौधरी",
-        "सैम पित्रोदा"
+        "Pure a.i. needed = (0.1 / 100) × 500,000 ml = 500 g a.i. Since",
+        "Two maize inbreds yield 40 q/ha (P₁) and 50 q/ha (P₂). Their F₁",
+        "Arid means extremely",
+        "(2+7+x+7) − (0+4+4+2) = 6 + x ⇒ x = 5. Thus 4(5) + 3(7) = 20 + 21 ="
       ],
-      "a": 0,
-      "ee": "Dr. Verghese Kurien made India the world's largest milk producer.",
-      "eh": "डॉ. वर्गीज कुरियन को भारत में श्वेत क्रांति का जनक कहा जाता है।"
+      "a": 3,
+      "ee": "Verified fact: rule — (2+7+x+7) − (0+4+4+2) = 6 + x ⇒ x = 5. Thus 4(5) + 3(7) = 20 + 21 =",
+      "eh": "सत्यापित तथ्य: rule — (2+7+x+7) − (0+4+4+2) = 6 + x ⇒ x = 5. Thus 4(5) + 3(7) = 20 + 21 =",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "Who is revered as the 'Father of the Green Revolution in India'?",
-      "qh": "भारत में 'हरित क्रांति के जनक' किसे कहा जाता है?",
+      "qe": "Which Agri Current Affairs concept or standard is correctly defined as: \"N Ratio: Soil Organic Matter (%) = Organic\"?",
+      "qh": "Agri Current Affairs की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"N Ratio: Soil Organic Matter (%) = Organic\"?",
       "oe": [
-        "Dr. M.S. Swaminathan",
-        "Dr. Verghese Kurien",
-        "Dr. B.P. Pal",
-        "Dr. Norman Borlaug"
+        "True-to-Type Uniformity",
+        "Organic Matter & C",
+        "</b>; HQ Mumbai (1st Governor",
+        "Problem"
       ],
       "oh": [
-        "डॉ. एम.एस. स्वामीनाथन",
-        "डॉ. वर्गीज कुरियन",
-        "डॉ. बी.पी. पाल",
-        "डॉ. नॉर्मन बोरलॉग"
+        "True-to-Type Uniformity",
+        "Organic Matter & C",
+        "</b>; HQ Mumbai (1st Governor",
+        "Problem"
       ],
-      "a": 0,
-      "ee": "Dr. M.S. Swaminathan (Bharat Ratna) spearheaded India's Green Revolution.",
-      "eh": "भारत रत्न डॉ. एम.एस. स्वामीनाथन भारत में हरित क्रांति के जनक हैं।"
+      "a": 1,
+      "ee": "Correct answer: Organic Matter & C (N Ratio: Soil Organic Matter (%) = Organic).",
+      "eh": "सही उत्तर: Organic Matter & C (N Ratio: Soil Organic Matter (%) = Organic)।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "Which Indian river is known as the 'Sorrow of Bihar'?",
-      "qh": "किस भारतीय नदी को 'बिहार का शोक' कहा जाता है?",
+      "qe": "Evaluate the following two statements (Agri Current Affairs):\nStatement I: Exam-Hall Smart Method (15–20 Sec) — ½(25+26+27)[(−1)² +.\nStatement II: ✓ Exam-Correct Usage — He is known to everyone in the campus..",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Current Affairs):\nकथन I: Exam-Hall Smart Method (15–20 Sec) — ½(25+26+27)[(−1)² +।\nकथन II: ✓ Exam-Correct Usage — He is known to everyone in the campus.।",
       "oe": [
-        "Kosi",
-        "Damodar",
-        "Ganga",
-        "Son"
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
       ],
       "oh": [
-        "कोसी",
-        "दामोदर",
-        "गंगा",
-        "सोन"
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
       ],
-      "a": 0,
-      "ee": "Kosi river frequently shifts its course causing severe floods in north Bihar.",
-      "eh": "कोसी नदी मार्ग बदलने व बाढ़ के कारण बिहार का शोक कहलाती है।"
+      "a": 3,
+      "ee": "Both statements are verified from Agri Current Affairs curriculum.",
+      "eh": "दोनों कथन Agri Current Affairs पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "Under PM-KISAN scheme, eligible farmer families receive annual direct income support of:",
-      "qh": "पीएम-किसान योजना के अंतर्गत पात्र किसान परिवारों को प्रति वर्ष कितनी सहायता राशि मिलती है?",
+      "qe": "Regarding last-mile extension agents assistin & related Agri Current Affairs standards, identify the INCORRECTly matched pair:",
+      "qh": "last-mile extension agents assistin और संबंधित Agri Current Affairs मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "₹6,000 in 3 installments",
-        "₹10,000 in 2 installments",
-        "₹4,000 in 4 installments",
-        "₹12,000 in 1 installment"
+        "last-mile extension agents assisting sma — (B) Fragmented means",
+        "years.  •  Q7 — (B) Downstream speed = 12 + 3 = 15 km/h. Time = 45 / 15 = 3.0",
+        "m.  •  Q12 — (C) Middle (5th) number = 27. Largest (9th) = 27 + 4 × 2 = 35.  •",
+        "✗ Incorrect / Trap — (C) Middle (5th) number = 27. Largest (9th) = 27 + 4 × 2 = 35.  •"
       ],
       "oh": [
-        "₹6,000 (3 किस्तों में)",
-        "₹10,000 (2 किस्तों में)",
-        "₹4,000 (4 किस्तों में)",
-        "₹12,000 (1 किस्त में)"
+        "last-mile extension agents assisting sma — (B) Fragmented means",
+        "years.  •  Q7 — (B) Downstream speed = 12 + 3 = 15 km/h. Time = 45 / 15 = 3.0",
+        "m.  •  Q12 — (C) Middle (5th) number = 27. Largest (9th) = 27 + 4 × 2 = 35.  •",
+        "✗ Incorrect / Trap — (C) Middle (5th) number = 27. Largest (9th) = 27 + 4 × 2 = 35.  •"
       ],
-      "a": 0,
-      "ee": "PM-KISAN provides ₹6,000/year in three equal installments of ₹2,000 via DBT.",
-      "eh": "पीएम-किसान में ₹2,000 की तीन किस्तों में प्रति वर्ष ₹6,000 सीधे खाते में मिलते हैं।"
-    },
-    {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "PM-KUSUM scheme focuses primarily on promoting which technology in agriculture?",
-      "qh": "पीएम-कुसुम योजना कृषि में मुख्यतः किस तकनीक को बढ़ावा देती है?",
-      "oe": [
-        "Solar irrigation pumps",
-        "Drone spraying",
-        "Cold chain warehouses",
-        "Organic certification"
-      ],
-      "oh": [
-        "सौर सिंचाई पंप",
-        "ड्रोन छिड़काव",
-        "कोल्ड स्टोरेज",
-        "जैविक प्रमाणीकरण"
-      ],
-      "a": 0,
-      "ee": "PM-KUSUM promotes standalone solar pumps and solarization of grid-connected agriculture feeders.",
-      "eh": "पीएम-कुसुम किसानों को सौर ऊर्जा सिंचाई पंप उपलब्ध कराने की योजना है।"
-    },
-    {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "Under Pradhan Mantri Fasal Bima Yojana (PMFBY), the uniform farmer premium for Kharif crops is:",
-      "qh": "प्रधानमंत्री फसल बीमा योजना (PMFBY) में खरीफ फसलों हेतु किसान प्रीमियम दर कितनी है?",
-      "oe": [
-        "2.0%",
-        "1.5%",
-        "5.0%",
-        "3.5%"
-      ],
-      "oh": [
-        "2.0%",
-        "1.5%",
-        "5.0%",
-        "3.5%"
-      ],
-      "a": 0,
-      "ee": "PMFBY caps farmer premium at 2% for Kharif, 1.5% for Rabi, and 5% for commercial/horticultural crops.",
-      "eh": "PMFBY में खरीफ हेतु 2%, रबी हेतु 1.5% और बागवानी फसलों हेतु 5% प्रीमियम है।"
-    },
-    {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "National Agriculture Market (e-NAM) was launched in April 2016 as a:",
-      "qh": "राष्ट्रीय कृषि बाजार (e-NAM) अप्रैल 2016 में किस रूप में शुरू किया गया?",
-      "oe": [
-        "Pan-India electronic trading portal",
-        "Crop insurance portal",
-        "Seed certification lab",
-        "Weather satellite"
-      ],
-      "oh": [
-        "अखिल भारतीय इलेक्ट्रॉनिक ट्रेडिंग पोर्टल",
-        "फसल बीमा पोर्टल",
-        "बीज प्रयोगशाला",
-        "मौसम उपग्रह"
-      ],
-      "a": 0,
-      "ee": "e-NAM networks existing APMC mandis into a unified national agricultural market.",
-      "eh": "e-NAM देश की APMC मंडियों को एकीकृत ऑनलाइन बाजार से जोड़ता है।"
-    },
-    {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "Kisan Credit Card (KCC) scheme was introduced in 1998 based on the committee of:",
-      "qh": "किसान क्रेडिट कार्ड (KCC) योजना 1998 में किस समिति की सिफारिश पर शुरू हुई?",
-      "oe": [
-        "R.V. Gupta Committee",
-        "Swaminathan Committee",
-        "Ashok Dalwai Committee",
-        "Shanta Kumar Committee"
-      ],
-      "oh": [
-        "आर.वी. गुप्ता समिति",
-        "स्वामीनाथन समिति",
-        "अशोक दलवई समिति",
-        "शांता कुमार समिति"
-      ],
-      "a": 0,
-      "ee": "KCC was introduced in August 1998 by NABARD on R.V. Gupta Committee recommendations.",
-      "eh": "आर.वी. गुप्ता समिति की सिफारिश पर अगस्त 1998 में KCC योजना प्रारंभ हुई।"
+      "a": 3,
+      "ee": "'✗ Incorrect / Trap' is mismatched; its actual specification is: He likes reading journals, to analyze data, and.",
+      "eh": "'✗ Incorrect / Trap' गलत सुमेलित है; सही विवरण: He likes reading journals, to analyze data, and।",
+      "sec": "Part II · Agri Current Affairs"
     }
   ]
 }

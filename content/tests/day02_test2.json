@@ -50,24 +50,24 @@
       "eh": "(10/100) × 950 = 95 किग्रा।"
     },
     {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "If the ratio of N:P:K is 4:2:1 in 140 kg fertilizer mix, how much P is present?",
-      "qh": "यदि 140 किग्रा उर्वरक मिश्रण में N:P:K का अनुपात 4:2:1 है, तो P की मात्रा कितनी है?",
+      "qe": "Calculate the Compound Interest on Rs. 3000 at 10% per annum compounded annually for 2 years.",
+      "qh": "Rs. 3000 पर 10% वार्षिक चक्रवृद्धि ब्याज दर से 2 वर्षों का चक्रवृद्धि ब्याज (CI) ज्ञात कीजिए।",
       "oe": [
-        "20 kg",
-        "40 kg",
-        "60 kg",
-        "80 kg"
+        "Rs. 680",
+        "Rs. 600",
+        "Rs. 630",
+        "Rs. 605"
       ],
       "oh": [
-        "20 किग्रा",
-        "40 किग्रा",
-        "60 किग्रा",
-        "80 किग्रा"
+        "Rs. 680",
+        "Rs. 600",
+        "Rs. 630",
+        "Rs. 605"
       ],
-      "a": 1,
-      "ee": "Sum of parts = 7; P = (2/7) × 140 = 40 kg.",
-      "eh": "कुल भाग = 7; P = (2/7) × 140 = 40 किग्रा।"
+      "a": 2,
+      "ee": "A = 3000 × (1 + 10/100)^2 = Rs. 3630; CI = A − P = Rs. 630.",
+      "eh": "मिश्रधन = Rs. 3630; चक्रवृद्धि ब्याज = 3630 − 3000 = Rs. 630।",
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part II · Static GK",
@@ -110,44 +110,44 @@
       "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 55 + 14 = 69।"
     },
     {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 15% of 1000 kg of certified seed?",
-      "qh": "1000 किग्रा प्रमाणित बीज का 15% कितना होगा?",
+      "qe": "The price of a commodity increases successively by 10% and then by 10%. What is the net percentage increase?",
+      "qh": "किसी वस्तु की कीमत में लगातार पहले 10% और फिर 10% की वृद्धि होती है। कुल प्रतिशत वृद्धि क्या है?",
       "oe": [
-        "165 kg",
-        "150 kg",
-        "140 kg",
-        "175 kg"
+        "20%",
+        "21%",
+        "25%",
+        "10%"
       ],
       "oh": [
-        "165 किग्रा",
-        "150 किग्रा",
-        "140 किग्रा",
-        "175 किग्रा"
+        "20%",
+        "21%",
+        "25%",
+        "10%"
       ],
       "a": 1,
-      "ee": "(15/100) × 1000 = 150 kg.",
-      "eh": "(15/100) × 1000 = 150 किग्रा।"
+      "ee": "Net % = 10 + 10 + (10×10)/100 = 21%.",
+      "eh": "कुल वृद्धि = 10 + 10 + (10×10)/100 = 21%।",
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part II · English",
-      "qe": "Choose the passive voice of: 'Farmers sow wheat in November.'",
-      "qh": "Passive voice चुनें: 'Farmers sow wheat in November.'",
+      "qe": "Fill in the blank with the grammatically correct verb form:\n\"Every certified seed lot _____ the drip irrigation pressure gauges for the certification board.\"",
+      "qh": "Fill in the blank with the grammatically correct verb form:\n\"Every certified seed lot _____ the drip irrigation pressure gauges for the certification board.\"",
       "oe": [
-        "Wheat is sown by farmers in November.",
-        "Wheat was sown by farmers in November.",
-        "Wheat is sowing by farmers.",
-        "Wheat has been sow by farmers."
+        "monitored",
+        "monitoring",
+        "is monitoring",
+        "are monitoring"
       ],
       "oh": [
-        "Wheat is sown by farmers in November.",
-        "Wheat was sown by farmers in November.",
-        "Wheat is sowing by farmers.",
-        "Wheat has been sow by farmers."
+        "monitored",
+        "monitoring",
+        "is monitoring",
+        "are monitoring"
       ],
-      "a": 0,
-      "ee": "Simple present active converts to 'is/are + V3 (sown)'.",
-      "eh": "Simple Present का Passive 'is + V3 (sown)' होता है।"
+      "a": 2,
+      "ee": "Singular subject 'Every certified seed lot' takes singular verb 'is monitoring'.",
+      "eh": "Singular subject 'Every certified seed lot' takes singular verb 'is monitoring'.",
+      "sec": "Part II · English"
     },
     {
       "sec": "Part II · Reasoning",
@@ -210,24 +210,24 @@
       "eh": "(20/100) × 300 = 60 किग्रा।"
     },
     {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 25% of 600 kg of certified seed?",
-      "qh": "600 किग्रा प्रमाणित बीज का 25% कितना होगा?",
+      "qe": "Find the average of the five numbers: 82, 86, 90, 94, and 98.",
+      "qh": "पाँच संख्याओं 82, 86, 90, 94 और 98 का औसत ज्ञात कीजिए।",
       "oe": [
-        "165 kg",
-        "150 kg",
-        "140 kg",
-        "175 kg"
+        "98",
+        "90",
+        "86",
+        "94"
       ],
       "oh": [
-        "165 किग्रा",
-        "150 किग्रा",
-        "140 किग्रा",
-        "175 किग्रा"
+        "98",
+        "90",
+        "86",
+        "94"
       ],
       "a": 1,
-      "ee": "(25/100) × 600 = 150 kg.",
-      "eh": "(25/100) × 600 = 150 किग्रा।"
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 90.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 90।",
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part II · Reasoning",
@@ -290,24 +290,24 @@
       "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 70 + 17 = 87।"
     },
     {
-      "sec": "Part II · Reasoning",
-      "qe": "If SEED is coded as TFFE, how is CROP coded?",
-      "qh": "यदि SEED को TFFE लिखा जाए, तो CROP को कैसे लिखा जाएगा?",
+      "qe": "In a certain code language, 'GENES' is coded as 'LJSJX'. How will 'WATER' be coded in the same language?",
+      "qh": "एक निश्चित कूट भाषा में 'GENES' को 'LJSJX' लिखा जाता है। उसी भाषा में 'WATER' को कैसे लिखा जाएगा?",
       "oe": [
-        "DSPQ",
-        "DSQP",
-        "CSPQ",
-        "DRPQ"
+        "BFYJW",
+        "CGZKX",
+        "BFYJY",
+        "AEXIV"
       ],
       "oh": [
-        "DSPQ",
-        "DSQP",
-        "CSPQ",
-        "DRPQ"
+        "BFYJW",
+        "CGZKX",
+        "BFYJY",
+        "AEXIV"
       ],
       "a": 0,
-      "ee": "Each letter shifts +1 forward: C→D, R→S, O→P, P→Q (DSPQ).",
-      "eh": "प्रत्येक अक्षर +1 आगे बढ़ता है: CROP → DSPQ।"
+      "ee": "Each letter is shifted forward by +5 positions in the alphabet: WATER -> BFYJW.",
+      "eh": "प्रत्येक अक्षर में +5 जोड़ा गया है: WATER -> BFYJW।",
+      "sec": "Part II · Reasoning"
     },
     {
       "sec": "Part II · Quantitative Aptitude",
@@ -330,24 +330,24 @@
       "eh": "(20/100) × 550 = 110 किग्रा।"
     },
     {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "A can harvest a plot in 12 days and B in 6 days. Together they will finish it in:",
-      "qh": "A एक खेत की कटाई 12 दिन में और B 6 दिन में करता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "qe": "Find the Simple Interest on Rs. 11000 at 12% per annum for 4 years.",
+      "qh": "Rs. 11000 पर 12% वार्षिक ब्याज की दर से 4 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
-        "4 days",
-        "5 days",
-        "3 days",
-        "6 days"
+        "Rs. 5280",
+        "Rs. 6600",
+        "Rs. 5400",
+        "Rs. 5230"
       ],
       "oh": [
-        "4 दिन",
-        "5 दिन",
-        "3 दिन",
-        "6 दिन"
+        "Rs. 5280",
+        "Rs. 6600",
+        "Rs. 5400",
+        "Rs. 5230"
       ],
       "a": 0,
-      "ee": "Combined rate = 1/12 + 1/6 = 3/12 = 1/4 per day → 4 days.",
-      "eh": "संयुक्त कार्य = 1/12 + 1/6 = 1/4 → 4 दिन।"
+      "ee": "SI = (P × R × T)/100 = (11000 × 12 × 4)/100 = Rs. 5280.",
+      "eh": "साधारण ब्याज = (11000 × 12 × 4)/100 = Rs. 5280।",
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part II · Quantitative Aptitude",

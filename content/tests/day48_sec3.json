@@ -10,604 +10,604 @@
   "duration_seconds": 1800,
   "questions": [
     {
-      "sec": "Part II · Reasoning",
-      "qe": "Seed : Germination :: Bud : ?",
-      "qh": "बीज : अंकुरण :: कली : ?",
+      "qe": "In a row of agriculture trainees, Ravi is 42th from the left end and 25th from the right end. How many trainees are in the row?",
+      "qh": "प्रशिक्षुओं की एक पंक्ति में रवि बाएँ से 42वें और दाएँ से 25वें स्थान पर है। पंक्ति में कुल कितने प्रशिक्षु हैं?",
       "oe": [
-        "Flower",
-        "Root",
-        "Soil",
-        "Water"
+        "67",
+        "68",
+        "66",
+        "65"
       ],
       "oh": [
-        "फूल",
-        "जड़",
-        "मिट्टी",
-        "पानी"
+        "67",
+        "68",
+        "66",
+        "65"
       ],
-      "a": 0,
-      "ee": "A seed develops by germination; a bud develops into a flower.",
-      "eh": "बीज से अंकुरण होता है और कली से फूल बनता है।"
+      "a": 2,
+      "ee": "Total = Left + Right − 1 = 42 + 25 − 1 = 66.",
+      "eh": "कुल संख्या = 42 + 25 − 1 = 66।",
+      "sec": "Part II · Reasoning"
     },
     {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 6, 13, 21, 30, 40, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 6, 13, 21, 30, 40, ?",
+      "qe": "In a certain code language, 'FARMS' is coded as 'IDUPV'. How will 'PLANTS' be coded in the same language?",
+      "qh": "एक निश्चित कूट भाषा में 'FARMS' को 'IDUPV' लिखा जाता है। उसी भाषा में 'PLANTS' को कैसे लिखा जाएगा?",
       "oe": [
-        "51",
-        "53",
-        "48",
-        "56"
+        "SODQWV",
+        "RNCPVU",
+        "TPERXW",
+        "SODQWX"
       ],
       "oh": [
-        "51",
-        "53",
-        "48",
-        "56"
+        "SODQWV",
+        "RNCPVU",
+        "TPERXW",
+        "SODQWX"
       ],
       "a": 0,
-      "ee": "Consecutive differences increase by +1 each step; adding 11 gives 51.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 40 + 11 = 51।"
+      "ee": "Each letter is shifted forward by +3 positions in the alphabet: PLANTS -> SODQWV.",
+      "eh": "प्रत्येक अक्षर में +3 जोड़ा गया है: PLANTS -> SODQWV।",
+      "sec": "Part II · Reasoning"
     },
     {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 14, 29, 45, 62, 80, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 14, 29, 45, 62, 80, ?",
+      "qe": "Find the next number in the series: 54, 59, 69, 84, 104, ?",
+      "qh": "दी गई श्रृंखला में अगली संख्या ज्ञात कीजिए: 54, 59, 69, 84, 104, ?",
       "oe": [
-        "99",
+        "129",
+        "131",
+        "134",
+        "124"
+      ],
+      "oh": [
+        "129",
+        "131",
+        "134",
+        "124"
+      ],
+      "a": 0,
+      "ee": "Differences increase by +5 each step (+5, +10, +15, +20, +25) -> 104 + 25 = 129.",
+      "eh": "अंतर क्रमशः +5, +10, +15, +20, +25 बढ़ रहा है -> 129।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "In a row of agriculture trainees, Ravi is 27th from the left end and 26th from the right end. How many trainees are in the row?",
+      "qh": "प्रशिक्षुओं की एक पंक्ति में रवि बाएँ से 27वें और दाएँ से 26वें स्थान पर है। पंक्ति में कुल कितने प्रशिक्षु हैं?",
+      "oe": [
+        "53",
+        "51",
+        "54",
+        "52"
+      ],
+      "oh": [
+        "53",
+        "51",
+        "54",
+        "52"
+      ],
+      "a": 3,
+      "ee": "Total = Left + Right − 1 = 27 + 26 − 1 = 52.",
+      "eh": "कुल संख्या = 27 + 26 − 1 = 52।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "Select the related number from the given alternatives: 19 : 362 :: 13 : ?",
+      "qh": "दिए गए विकल्पों में से संबंधित संख्या चुनिए: 19 : 362 :: 13 : ?",
+      "oe": [
+        "170",
+        "169",
+        "172",
+        "168"
+      ],
+      "oh": [
+        "170",
+        "169",
+        "172",
+        "168"
+      ],
+      "a": 0,
+      "ee": "Rule is n -> n² + 1: 13² + 1 = 170.",
+      "eh": "नियम n -> n² + 1: 13² + 1 = 170।",
+      "sec": "Part II · Reasoning"
+    },
+    {
+      "qe": "The price of a commodity increases successively by 20% and then by 20%. What is the net percentage increase?",
+      "qh": "किसी वस्तु की कीमत में लगातार पहले 20% और फिर 20% की वृद्धि होती है। कुल प्रतिशत वृद्धि क्या है?",
+      "oe": [
+        "45%",
+        "44%",
+        "40%",
+        "10%"
+      ],
+      "oh": [
+        "45%",
+        "44%",
+        "40%",
+        "10%"
+      ],
+      "a": 1,
+      "ee": "Net % = 20 + 20 + (20×20)/100 = 44%.",
+      "eh": "कुल वृद्धि = 20 + 20 + (20×20)/100 = 44%।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "A vehicle travels at a uniform speed of 36 km/h for 4 hours. What total distance does it cover?",
+      "qh": "एक वाहन 36 किमी/घंटा की एकसमान गति से 4 घंटे चलता है। वह कुल कितनी दूरी तय करेगा?",
+      "oe": [
+        "126 km",
+        "169 km",
+        "144 km",
+        "180 km"
+      ],
+      "oh": [
+        "126 km",
+        "169 km",
+        "144 km",
+        "180 km"
+      ],
+      "a": 2,
+      "ee": "Distance = Speed × Time = 36 × 4 = 144 km.",
+      "eh": "दूरी = चाल × समय = 36 × 4 = 144 किमी।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "Find the Simple Interest on Rs. 10000 at 12% per annum for 6 years.",
+      "qh": "Rs. 10000 पर 12% वार्षिक ब्याज की दर से 6 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "oe": [
+        "Rs. 7320",
+        "Rs. 7150",
+        "Rs. 8400",
+        "Rs. 7200"
+      ],
+      "oh": [
+        "Rs. 7320",
+        "Rs. 7150",
+        "Rs. 8400",
+        "Rs. 7200"
+      ],
+      "a": 3,
+      "ee": "SI = (P × R × T)/100 = (10000 × 12 × 6)/100 = Rs. 7200.",
+      "eh": "साधारण ब्याज = (10000 × 12 × 6)/100 = Rs. 7200।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "A grain merchant buys a seed lot for Rs. 2650 and sells it at a profit of 12%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 2650 में बीज खरीदकर 12% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
+      "oe": [
+        "Rs. 2770",
+        "Rs. 2923",
+        "Rs. 2968",
+        "Rs. 3018"
+      ],
+      "oh": [
+        "Rs. 2770",
+        "Rs. 2923",
+        "Rs. 2968",
+        "Rs. 3018"
+      ],
+      "a": 2,
+      "ee": "SP = CP × (100 + 12)/100 = 2650 × 112/100 = Rs. 2968.",
+      "eh": "SP = 2650 × 112/100 = Rs. 2968।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "A rectangular agricultural seed plot is 61 m long and 16 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 61 मीटर और चौड़ाई 16 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
+      "oe": [
+        "154 sq. m",
+        "976 sq. m",
+        "1037 sq. m",
+        "960 sq. m"
+      ],
+      "oh": [
+        "154 sq. m",
+        "976 sq. m",
+        "1037 sq. m",
+        "960 sq. m"
+      ],
+      "a": 1,
+      "ee": "Area of rectangle = Length × Breadth = 61 × 16 = 976 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 61 × 16 = 976 वर्ग मीटर।",
+      "sec": "Part II · Quantitative Aptitude"
+    },
+    {
+      "qe": "A grain merchant buys a seed lot for Rs. 400 and sells it at a profit of 18%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 400 में बीज खरीदकर 18% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
+      "oe": [
+        "Rs. 472",
+        "Rs. 492",
+        "Rs. 397",
+        "Rs. 580"
+      ],
+      "oh": [
+        "Rs. 472",
+        "Rs. 492",
+        "Rs. 397",
+        "Rs. 580"
+      ],
+      "a": 0,
+      "ee": "SP = CP × (100 + 18)/100 = 400 × 118/100 = Rs. 472.",
+      "eh": "SP = 400 × 118/100 = Rs. 472।",
+      "sec": "Part II · MS Office & Computer"
+    },
+    {
+      "qe": "Find the average of the five numbers: 100, 101, 102, 103, and 104.",
+      "qh": "पाँच संख्याओं 100, 101, 102, 103 और 104 का औसत ज्ञात कीजिए।",
+      "oe": [
+        "102",
         "101",
-        "96",
+        "103",
         "104"
       ],
       "oh": [
-        "99",
+        "102",
         "101",
-        "96",
+        "103",
         "104"
       ],
       "a": 0,
-      "ee": "Consecutive differences increase by +1 each step; adding 19 gives 99.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 80 + 19 = 99।"
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 102.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 102।",
+      "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 13, 27, 42, 58, 75, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 13, 27, 42, 58, 75, ?",
+      "qe": "Regarding + subject + V3?'.  •  Q6 & related MS Office & Computer standards, identify the INCORRECTly matched pair:",
+      "qh": "+ subject + V3?'.  •  Q6 और संबंधित MS Office & Computer मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "98",
-        "95",
-        "90",
-        "93"
+        "₹1,200 — SI = (5000 × 8 × 3) /",
+        "+ subject + V3?'.  •  Q6 — (B) Simple future active ('will + V1') converts to 'will be",
+        "Day) is headquartered in Rome, Italy.  • — SI = (5000 × 8 × 3) /",
+        "[('Question', \"Direct — The mentor said to the aspirant, 'Do not"
       ],
       "oh": [
-        "98",
-        "95",
-        "90",
-        "93"
+        "₹1,200 — SI = (5000 × 8 × 3) /",
+        "+ subject + V3?'.  •  Q6 — (B) Simple future active ('will + V1') converts to 'will be",
+        "Day) is headquartered in Rome, Italy.  • — SI = (5000 × 8 × 3) /",
+        "[('Question', \"Direct — The mentor said to the aspirant, 'Do not"
       ],
-      "a": 3,
-      "ee": "Consecutive differences increase by +1 each step; adding 18 gives 93.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 75 + 18 = 93।"
+      "a": 2,
+      "ee": "'Day) is headquartered in Rome, Italy.  •  Q9' is mismatched; its actual specification is: (B) NABARD (HQ: Mumbai) was.",
+      "eh": "'Day) is headquartered in Rome, Italy.  •  Q9' गलत सुमेलित है; सही विवरण: (B) NABARD (HQ: Mumbai) was।",
+      "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · Reasoning",
-      "qe": "Find the next term in the number series: 5, 11, 18, 26, 35, ?",
-      "qh": "संख्या श्रृंखला में अगला पद ज्ञात कीजिए: 5, 11, 18, 26, 35, ?",
+      "qe": "Evaluate the algebraic expression: (7 + 22)² − (7 − 22)².",
+      "qh": "बीजगणितीय व्यंजक (7 + 22)² − (7 − 22)² का मान ज्ञात कीजिए।",
       "oe": [
-        "50",
-        "47",
-        "42",
-        "45"
+        "616",
+        "572",
+        "630",
+        "1066"
       ],
       "oh": [
-        "50",
-        "47",
-        "42",
-        "45"
-      ],
-      "a": 3,
-      "ee": "Consecutive differences increase by +1 each step; adding 10 gives 45.",
-      "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 35 + 10 = 45।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 20% of 300 kg of certified seed?",
-      "qh": "300 किग्रा प्रमाणित बीज का 20% कितना होगा?",
-      "oe": [
-        "85 kg",
-        "75 kg",
-        "50 kg",
-        "60 kg"
-      ],
-      "oh": [
-        "85 किग्रा",
-        "75 किग्रा",
-        "50 किग्रा",
-        "60 किग्रा"
-      ],
-      "a": 3,
-      "ee": "(20/100) × 300 = 60 kg.",
-      "eh": "(20/100) × 300 = 60 किग्रा।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 15% of 750 kg of certified seed?",
-      "qh": "750 किग्रा प्रमाणित बीज का 15% कितना होगा?",
-      "oe": [
-        "112 kg",
-        "127 kg",
-        "102 kg",
-        "137 kg"
-      ],
-      "oh": [
-        "112 किग्रा",
-        "127 किग्रा",
-        "102 किग्रा",
-        "137 किग्रा"
+        "616",
+        "572",
+        "630",
+        "1066"
       ],
       "a": 0,
-      "ee": "(15/100) × 750 = 112 kg.",
-      "eh": "(15/100) × 750 = 112 किग्रा।"
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 7 × 22 = 616.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 7 × 22 = 616।",
+      "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 25% of 600 kg of certified seed?",
-      "qh": "600 किग्रा प्रमाणित बीज का 25% कितना होगा?",
+      "qe": "Which MS Office & Computer concept or standard is correctly defined as: \"(C) Doubles (+100%) in 8 yrs -> 4 times\"?",
+      "qh": "MS Office & Computer की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"(C) Doubles (+100%) in 8 yrs -> 4 times\"?",
       "oe": [
-        "165 kg",
-        "150 kg",
-        "140 kg",
-        "175 kg"
+        "/x² = 5² − 2 = 23.  •  Q29",
+        "= (25 / 125) × 100 = 20%.  •  Q5",
+        "Total Number of Factors",
+        "reductase and causing Whiptail in cauliflower.  •  Q10"
       ],
       "oh": [
-        "165 किग्रा",
-        "150 किग्रा",
-        "140 किग्रा",
-        "175 किग्रा"
+        "/x² = 5² − 2 = 23.  •  Q29",
+        "= (25 / 125) × 100 = 20%.  •  Q5",
+        "Total Number of Factors",
+        "reductase and causing Whiptail in cauliflower.  •  Q10"
       ],
       "a": 1,
-      "ee": "(25/100) × 600 = 150 kg.",
-      "eh": "(25/100) × 600 = 150 किग्रा।"
+      "ee": "Correct answer: = (25 / 125) × 100 = 20%.  •  Q5 ((C) Doubles (+100%) in 8 yrs -> 4 times).",
+      "eh": "सही उत्तर: = (25 / 125) × 100 = 20%.  •  Q5 ((C) Doubles (+100%) in 8 yrs -> 4 times)।",
+      "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 15% of 500 kg of certified seed?",
-      "qh": "500 किग्रा प्रमाणित बीज का 15% कितना होगा?",
+      "qe": "Select the correct option to complete the sentence:\n\"Many progressive farmers _____ a detailed soil health bulletin in the national workshop.\"",
+      "qh": "Select the correct option to complete the sentence:\n\"Many progressive farmers _____ a detailed soil health bulletin in the national workshop.\"",
       "oe": [
-        "100 kg",
-        "90 kg",
-        "65 kg",
-        "75 kg"
+        "are preparing",
+        "preparing",
+        "is preparing",
+        "prepared"
       ],
       "oh": [
-        "100 किग्रा",
-        "90 किग्रा",
-        "65 किग्रा",
-        "75 किग्रा"
-      ],
-      "a": 3,
-      "ee": "(15/100) × 500 = 75 kg.",
-      "eh": "(15/100) × 500 = 75 किग्रा।"
-    },
-    {
-      "sec": "Part II · Quantitative Aptitude",
-      "qe": "What is 30% of 900 kg of certified seed?",
-      "qh": "900 किग्रा प्रमाणित बीज का 30% कितना होगा?",
-      "oe": [
-        "295 kg",
-        "285 kg",
-        "260 kg",
-        "270 kg"
-      ],
-      "oh": [
-        "295 किग्रा",
-        "285 किग्रा",
-        "260 किग्रा",
-        "270 किग्रा"
-      ],
-      "a": 3,
-      "ee": "(30/100) × 900 = 270 kg.",
-      "eh": "(30/100) × 900 = 270 किग्रा।"
-    },
-    {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "What is the default file extension of modern MS Word documents?",
-      "qh": "आधुनिक MS Word दस्तावेज़ों का डिफ़ॉल्ट फाइल एक्सटेंशन क्या है?",
-      "oe": [
-        ".docx",
-        ".xlsx",
-        ".pptx",
-        ".pdf"
-      ],
-      "oh": [
-        ".docx",
-        ".xlsx",
-        ".pptx",
-        ".pdf"
+        "are preparing",
+        "preparing",
+        "is preparing",
+        "prepared"
       ],
       "a": 0,
-      "ee": ".docx is Word, .xlsx is Excel, and .pptx is PowerPoint.",
-      "eh": "MS Word का डिफ़ॉल्ट एक्सटेंशन .docx है।"
+      "ee": "Plural subject 'Many progressive farmers' requires plural verb 'are preparing'.",
+      "eh": "Plural subject 'Many progressive farmers' requires plural verb 'are preparing'.",
+      "sec": "Part II · English"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "What does HTTP stand for in web browsing?",
-      "qh": "वेब ब्राउज़िंग में HTTP का पूर्ण रूप क्या है?",
+      "qe": "Choose the appropriate preposition to fill in the blank:\n\"Many progressive farmers must rely _____ verified meteorological forecasts.\"",
+      "qh": "Choose the appropriate preposition to fill in the blank:\n\"Many progressive farmers must rely _____ verified meteorological forecasts.\"",
       "oe": [
-        "HyperText Transfer Protocol",
-        "High Tech Text Process",
-        "Hyper Transfer Text Path",
-        "Host Terminal Transfer Port"
+        "at",
+        "on",
+        "in",
+        "with"
       ],
       "oh": [
-        "हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल",
-        "हाई टेक टेक्स्ट प्रोसेस",
-        "हाइपर ट्रांसफर टेक्स्ट पाथ",
-        "होस्ट टर्मिनल पोर्ट"
-      ],
-      "a": 0,
-      "ee": "HTTP is the foundational protocol for transferring web pages.",
-      "eh": "HTTP का पूर्ण रूप हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल है।"
-    },
-    {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "In MS Excel, which function calculates the arithmetic mean of a cell range?",
-      "qh": "MS Excel में सेल रेंज का अंकगणितीय औसत निकालने वाला फंक्शन कौन सा है?",
-      "oe": [
-        "=SUM()",
-        "=AVERAGE()",
-        "=COUNT()",
-        "=MAX()"
-      ],
-      "oh": [
-        "=SUM()",
-        "=AVERAGE()",
-        "=COUNT()",
-        "=MAX()"
+        "at",
+        "on",
+        "in",
+        "with"
       ],
       "a": 1,
-      "ee": "=AVERAGE(A1:A10) computes the arithmetic mean.",
-      "eh": "=AVERAGE() चयनित सेल का औसत निकालता है।"
+      "ee": "Fixed preposition usage: 'rely' is always followed by 'on'.",
+      "eh": "Fixed preposition usage: 'rely' is always followed by 'on'.",
+      "sec": "Part II · English"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "Which shortcut aligns selected text to 'Justify' in MS Word?",
-      "qh": "MS Word में चयनित टेक्स्ट को 'Justify' करने की शॉर्टकट कुंजी क्या है?",
+      "qe": "Fill in the blank with the grammatically correct verb form:\n\"Either of the two hybrids _____ the monsoon rainfall distribution data at the regional station.\"",
+      "qh": "Fill in the blank with the grammatically correct verb form:\n\"Either of the two hybrids _____ the monsoon rainfall distribution data at the regional station.\"",
       "oe": [
-        "Ctrl + J",
-        "Ctrl + E",
-        "Ctrl + L",
-        "Ctrl + R"
+        "analyzes",
+        "were analyzing",
+        "was analyzing",
+        "analyzing"
       ],
       "oh": [
-        "Ctrl + J",
-        "Ctrl + E",
-        "Ctrl + L",
-        "Ctrl + R"
+        "analyzes",
+        "were analyzing",
+        "was analyzing",
+        "analyzing"
       ],
-      "a": 0,
-      "ee": "Ctrl+J Justify, Ctrl+E Center, Ctrl+L Left, Ctrl+R Right.",
-      "eh": "Ctrl + J से टेक्स्ट दोनों किनारों पर बराबर (Justify) होता है।"
+      "a": 2,
+      "ee": "Singular subject 'Either of the two hybrids' takes singular verb 'was analyzing'.",
+      "eh": "Singular subject 'Either of the two hybrids' takes singular verb 'was analyzing'.",
+      "sec": "Part II · English"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "In MS Excel, every formula must begin with which symbol?",
-      "qh": "MS Excel में प्रत्येक फॉर्मूला किस चिह्न से शुरू होना चाहिए?",
+      "qe": "Select the most appropriate SYNONYM of the word 'TENACIOUS' (used for the certification board):",
+      "qh": "Select the most appropriate SYNONYM of the word 'TENACIOUS' (used for the certification board):",
       "oe": [
-        "=",
-        "#",
-        "@",
-        "$"
+        "Yielding and weak",
+        "Irresolute",
+        "Timid",
+        "Holding firmly and persistent"
       ],
       "oh": [
-        "=",
-        "#",
-        "@",
-        "$"
+        "Yielding and weak",
+        "Irresolute",
+        "Timid",
+        "Holding firmly and persistent"
       ],
-      "a": 0,
-      "ee": "All Excel formulas start with the equals sign (=).",
-      "eh": "Excel में सभी फॉर्मूले (=) चिह्न से शुरू होते हैं।"
+      "a": 3,
+      "ee": "'TENACIOUS' means 'Holding firmly and persistent'.",
+      "eh": "'TENACIOUS' means 'Holding firmly and persistent'.",
+      "sec": "Part II · English"
     },
     {
-      "sec": "Part II · English",
-      "qe": "Fill in the blank: Good quality seeds are essential ___ higher crop yield.",
-      "qh": "रिक्त स्थान भरें: Good quality seeds are essential ___ higher crop yield.",
+      "qe": "Choose the appropriate preposition to fill in the blank:\n\"All experimental plots must endowed _____ superior drought tolerance traits.\"",
+      "qh": "Choose the appropriate preposition to fill in the blank:\n\"All experimental plots must endowed _____ superior drought tolerance traits.\"",
       "oe": [
-        "for",
-        "by",
         "from",
-        "into"
+        "with",
+        "of",
+        "by"
       ],
       "oh": [
-        "for",
-        "by",
         "from",
-        "into"
+        "with",
+        "of",
+        "by"
       ],
-      "a": 0,
-      "ee": "'Essential for' expresses necessity for an outcome.",
-      "eh": "'Essential' के साथ 'for' का प्रयोग होता है।"
+      "a": 1,
+      "ee": "Fixed preposition usage: 'endowed' is always followed by 'with'.",
+      "eh": "Fixed preposition usage: 'endowed' is always followed by 'with'.",
+      "sec": "Part II · English"
     },
     {
-      "sec": "Part II · English",
-      "qe": "Identify the grammatically correct sentence:",
-      "qh": "व्याकरण की दृष्टि से शुद्ध वाक्य चुनें:",
+      "qe": "Evaluate the following two statements (Static GK):\nStatement I: Agriculture) — Launched by ICAR in February 2011 (coordinated.\nStatement II: Land Equivalent Ratio (LER — Willey, 1979) — LER = (Yab/Yaa).",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Static GK):\nकथन I: Agriculture) — Launched by ICAR in February 2011 (coordinated।\nकथन II: Land Equivalent Ratio (LER — Willey, 1979) — LER = (Yab/Yaa)।",
       "oe": [
-        "Neither of the seeds has germinated.",
-        "Neither of the seeds have germinated.",
-        "Neither of the seed are germinated.",
-        "Neither seeds were germinate."
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct"
       ],
       "oh": [
-        "Neither of the seeds has germinated.",
-        "Neither of the seeds have germinated.",
-        "Neither of the seed are germinated.",
-        "Neither seeds were germinate."
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct"
       ],
-      "a": 0,
-      "ee": "'Neither of + plural noun' takes a singular verb ('has').",
-      "eh": "'Neither of' के साथ एकवचन क्रिया ('has') प्रयुक्त होती है।"
+      "a": 1,
+      "ee": "Both statements are verified from Static GK curriculum.",
+      "eh": "दोनों कथन Static GK पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · English",
-      "qe": "Choose the passive voice of: 'Farmers sow wheat in November.'",
-      "qh": "Passive voice चुनें: 'Farmers sow wheat in November.'",
+      "qe": "Find the average of the five numbers: 162, 167, 172, 177, and 182.",
+      "qh": "पाँच संख्याओं 162, 167, 172, 177 और 182 का औसत ज्ञात कीजिए।",
       "oe": [
-        "Wheat is sown by farmers in November.",
-        "Wheat was sown by farmers in November.",
-        "Wheat is sowing by farmers.",
-        "Wheat has been sow by farmers."
+        "172",
+        "167",
+        "182",
+        "177"
       ],
       "oh": [
-        "Wheat is sown by farmers in November.",
-        "Wheat was sown by farmers in November.",
-        "Wheat is sowing by farmers.",
-        "Wheat has been sow by farmers."
+        "172",
+        "167",
+        "182",
+        "177"
       ],
       "a": 0,
-      "ee": "Simple present active converts to 'is/are + V3 (sown)'.",
-      "eh": "Simple Present का Passive 'is + V3 (sown)' होता है।"
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 172.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 172।",
+      "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · English",
-      "qe": "What does the idiom 'Once in a blue moon' mean?",
-      "qh": "मुहावरे 'Once in a blue moon' का क्या अर्थ है?",
+      "qe": "Evaluate the algebraic expression: (22 + 8)² − (22 − 8)².",
+      "qh": "बीजगणितीय व्यंजक (22 + 8)² − (22 − 8)² का मान ज्ञात कीजिए।",
       "oe": [
-        "Very rarely",
-        "Every month",
-        "Very quickly",
-        "In bright sunlight"
+        "704",
+        "1096",
+        "748",
+        "688"
       ],
       "oh": [
-        "बहुत कम / दुर्लभ",
-        "हर महीने",
-        "बहुत तेजी से",
-        "तेज धूप में"
+        "704",
+        "1096",
+        "748",
+        "688"
       ],
       "a": 0,
-      "ee": "'Once in a blue moon' means an event that happens very rarely.",
-      "eh": "इसका अर्थ अत्यंत दुर्लभ घटना होता है।"
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 22 × 8 = 704.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 22 × 8 = 704।",
+      "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · English",
-      "qe": "Select the synonym of 'DORMANT':",
-      "qh": "'DORMANT' का पर्यायवाची शब्द चुनें:",
+      "qe": "Evaluate the following two statements (Static GK):\nStatement I: speech.  •  Q2 — (C) When subjects are joined by 'along with', the verb agrees with.\nStatement II: ✓ Exam-Correct Usage — Drip irrigation is superior to flood.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Static GK):\nकथन I: speech.  •  Q2 — (C) When subjects are joined by 'along with', the verb agrees with।\nकथन II: ✓ Exam-Correct Usage — Drip irrigation is superior to flood।",
       "oe": [
-        "Inactive",
-        "Vigorous",
-        "Rapid",
-        "Fertile"
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct"
       ],
       "oh": [
-        "Inactive (निष्क्रिय)",
-        "Vigorous",
-        "Rapid",
-        "Fertile"
+        "Both Statement I and Statement II are incorrect",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct"
       ],
-      "a": 0,
-      "ee": "Dormant means temporarily inactive or resting.",
-      "eh": "Dormant का अर्थ निष्क्रिय या सुषुप्त होता है।"
+      "a": 2,
+      "ee": "Both statements are verified from Static GK curriculum.",
+      "eh": "दोनों कथन Static GK पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "Which Article of the Indian Constitution deals with the Finance Commission?",
-      "qh": "भारतीय संविधान का कौन सा अनुच्छेद वित्त आयोग से संबंधित है?",
+      "qe": "Find the Simple Interest on Rs. 7500 at 6% per annum for 4 years.",
+      "qh": "Rs. 7500 पर 6% वार्षिक ब्याज की दर से 4 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
-        "Article 280",
-        "Article 324",
-        "Article 110",
-        "Article 356"
+        "Rs. 1800",
+        "Rs. 1750",
+        "Rs. 1920",
+        "Rs. 2250"
       ],
       "oh": [
-        "अनुच्छेद 280",
-        "अनुच्छेद 324",
-        "अनुच्छेद 110",
-        "अनुच्छेद 356"
+        "Rs. 1800",
+        "Rs. 1750",
+        "Rs. 1920",
+        "Rs. 2250"
       ],
       "a": 0,
-      "ee": "Article 280 provides for the Finance Commission constituted every 5 years.",
-      "eh": "अनुच्छेद 280 के अंतर्गत राष्ट्रपति द्वारा वित्त आयोग का गठन किया जाता है।"
+      "ee": "SI = (P × R × T)/100 = (7500 × 6 × 4)/100 = Rs. 1800.",
+      "eh": "साधारण ब्याज = (7500 × 6 × 4)/100 = Rs. 1800।",
+      "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "Who is revered as the 'Father of the Green Revolution in India'?",
-      "qh": "भारत में 'हरित क्रांति के जनक' किसे कहा जाता है?",
+      "qe": "What is 65% of 1200?",
+      "qh": "1200 का 65% कितना होगा?",
       "oe": [
-        "Dr. M.S. Swaminathan",
-        "Dr. Verghese Kurien",
-        "Dr. B.P. Pal",
-        "Dr. Norman Borlaug"
+        "815",
+        "795",
+        "760",
+        "780"
       ],
       "oh": [
-        "डॉ. एम.एस. स्वामीनाथन",
-        "डॉ. वर्गीज कुरियन",
-        "डॉ. बी.पी. पाल",
-        "डॉ. नॉर्मन बोरलॉग"
+        "815",
+        "795",
+        "760",
+        "780"
       ],
-      "a": 0,
-      "ee": "Dr. M.S. Swaminathan (Bharat Ratna) spearheaded India's Green Revolution.",
-      "eh": "भारत रत्न डॉ. एम.एस. स्वामीनाथन भारत में हरित क्रांति के जनक हैं।"
+      "a": 3,
+      "ee": "65% of 1200 = (65/100) × 1200 = 780.",
+      "eh": "1200 × 65/100 = 780।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "The headquarters of National Seeds Corporation (NSC) is located in:",
-      "qh": "राष्ट्रीय बीज निगम (NSC) का मुख्यालय कहाँ स्थित है?",
+      "qe": "A rectangular agricultural seed plot is 95 m long and 32 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 95 मीटर और चौड़ाई 32 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "New Delhi (Beej Bhavan)",
-        "Mumbai",
-        "Lucknow",
-        "Jaipur"
+        "3135 sq. m",
+        "3008 sq. m",
+        "254 sq. m",
+        "3040 sq. m"
       ],
       "oh": [
-        "नई दिल्ली (बीज भवन)",
-        "मुंबई",
-        "लखनऊ",
-        "जयपुर"
+        "3135 sq. m",
+        "3008 sq. m",
+        "254 sq. m",
+        "3040 sq. m"
       ],
-      "a": 0,
-      "ee": "NSC head office is at Beej Bhavan, Pusa Complex, New Delhi.",
-      "eh": "NSC का मुख्यालय बीज भवन, पूसा कॉम्प्लेक्स, नई दिल्ली में स्थित है।"
+      "a": 3,
+      "ee": "Area of rectangle = Length × Breadth = 95 × 32 = 3040 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 95 × 32 = 3040 वर्ग मीटर।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "The Central Rice Research Institute (NRRI) is located at:",
-      "qh": "राष्ट्रीय चावल अनुसंधान संस्थान (NRRI) कहाँ स्थित है?",
+      "qe": "Evaluate the following two statements (Agri Current Affairs):\nStatement I: h / 30 -> √3 = h / 30 -> h = 30√3 m.  •  Q16 — (C) Sum of interior angles = (n − 2).\nStatement II: ✗ Wrong — Store the wheat grains properly lest moisture may not.",
+      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Current Affairs):\nकथन I: h / 30 -> √3 = h / 30 -> h = 30√3 m.  •  Q16 — (C) Sum of interior angles = (n − 2)।\nकथन II: ✗ Wrong — Store the wheat grains properly lest moisture may not।",
       "oe": [
-        "Cuttack, Odisha",
-        "Coimbatore",
-        "Jodhpur",
-        "Shimla"
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect"
       ],
       "oh": [
-        "कटक, ओडिशा",
-        "कोयंबटूर",
-        "जोधपुर",
-        "शिमला"
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect"
       ],
-      "a": 0,
-      "ee": "ICAR-National Rice Research Institute (NRRI) is located in Cuttack, Odisha.",
-      "eh": "राष्ट्रीय चावल अनुसंधान संस्थान कटक, ओडिशा में स्थित है।"
+      "a": 1,
+      "ee": "Both statements are verified from Agri Current Affairs curriculum.",
+      "eh": "दोनों कथन Agri Current Affairs पाठ्यक्रम के अनुसार सत्य हैं।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "Which state is the largest producer of Wheat in India?",
-      "qh": "भारत में गेहूँ का सर्वाधिक उत्पादन करने वाला राज्य कौन सा है?",
+      "qe": "Evaluate the algebraic expression: (6 + 33)² − (6 − 33)².",
+      "qh": "बीजगणितीय व्यंजक (6 + 33)² − (6 − 33)² का मान ज्ञात कीजिए।",
       "oe": [
-        "Uttar Pradesh",
-        "Punjab",
-        "Haryana",
-        "Bihar"
+        "792",
+        "804",
+        "2250",
+        "726"
       ],
       "oh": [
-        "उत्तर प्रदेश",
-        "पंजाब",
-        "हरियाणा",
-        "बिहार"
+        "792",
+        "804",
+        "2250",
+        "726"
       ],
       "a": 0,
-      "ee": "Uttar Pradesh leads India in total wheat production; Punjab leads in productivity (yield/ha).",
-      "eh": "उत्तर प्रदेश कुल गेहूँ उत्पादन में प्रथम है जबकि पंजाब उत्पादकता में प्रथम है।"
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 6 × 33 = 792.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 6 × 33 = 792।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "The International Year of Millets (Shree Anna) was celebrated globally in:",
-      "qh": "अंतर्राष्ट्रीय मोटा अनाज वर्ष (श्री अन्न) विश्व स्तर पर किस वर्ष मनाया गया?",
+      "qe": "Calculate the Compound Interest on Rs. 10500 at 20% per annum compounded annually for 2 years.",
+      "qh": "Rs. 10500 पर 20% वार्षिक चक्रवृद्धि ब्याज दर से 2 वर्षों का चक्रवृद्धि ब्याज (CI) ज्ञात कीजिए।",
       "oe": [
-        "2023",
-        "2021",
-        "2025",
-        "2020"
+        "Rs. 4670",
+        "Rs. 4620",
+        "Rs. 4595",
+        "Rs. 4200"
       ],
       "oh": [
-        "2023",
-        "2021",
-        "2025",
-        "2020"
+        "Rs. 4670",
+        "Rs. 4620",
+        "Rs. 4595",
+        "Rs. 4200"
       ],
-      "a": 0,
-      "ee": "UN declared 2023 as the International Year of Millets on India's proposal.",
-      "eh": "भारत के प्रस्ताव पर संयुक्त राष्ट्र ने 2023 को अंतर्राष्ट्रीय मिलेट वर्ष घोषित किया।"
-    },
-    {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "PM-KUSUM scheme focuses primarily on promoting which technology in agriculture?",
-      "qh": "पीएम-कुसुम योजना कृषि में मुख्यतः किस तकनीक को बढ़ावा देती है?",
-      "oe": [
-        "Solar irrigation pumps",
-        "Drone spraying",
-        "Cold chain warehouses",
-        "Organic certification"
-      ],
-      "oh": [
-        "सौर सिंचाई पंप",
-        "ड्रोन छिड़काव",
-        "कोल्ड स्टोरेज",
-        "जैविक प्रमाणीकरण"
-      ],
-      "a": 0,
-      "ee": "PM-KUSUM promotes standalone solar pumps and solarization of grid-connected agriculture feeders.",
-      "eh": "पीएम-कुसुम किसानों को सौर ऊर्जा सिंचाई पंप उपलब्ध कराने की योजना है।"
-    },
-    {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "Kisan Credit Card (KCC) scheme was introduced in 1998 based on the committee of:",
-      "qh": "किसान क्रेडिट कार्ड (KCC) योजना 1998 में किस समिति की सिफारिश पर शुरू हुई?",
-      "oe": [
-        "R.V. Gupta Committee",
-        "Swaminathan Committee",
-        "Ashok Dalwai Committee",
-        "Shanta Kumar Committee"
-      ],
-      "oh": [
-        "आर.वी. गुप्ता समिति",
-        "स्वामीनाथन समिति",
-        "अशोक दलवई समिति",
-        "शांता कुमार समिति"
-      ],
-      "a": 0,
-      "ee": "KCC was introduced in August 1998 by NABARD on R.V. Gupta Committee recommendations.",
-      "eh": "आर.वी. गुप्ता समिति की सिफारिश पर अगस्त 1998 में KCC योजना प्रारंभ हुई।"
-    },
-    {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "Which digital portal tracks seed traceability from Breeder to Certified seed in India?",
-      "qh": "भारत में प्रजनक से प्रमाणित बीज तक ट्रेसेबिलिटी हेतु कौन सा डिजिटल पोर्टल है?",
-      "oe": [
-        "SATHI Portal",
-        "e-NAM Portal",
-        "PM-KUSUM",
-        "BHIM Portal"
-      ],
-      "oh": [
-        "साथी (SATHI) पोर्टल",
-        "ई-नाम पोर्टल",
-        "पीएम-कुसुम",
-        "भीम पोर्टल"
-      ],
-      "a": 0,
-      "ee": "SATHI (Seed Traceability, Authentication and Holistic Inventory) ensures QR-verified seed quality.",
-      "eh": "SATHI पोर्टल क्यूआर कोड द्वारा बीज की शुद्धता और ट्रेसेबिलिटी सुनिश्चित करता है।"
-    },
-    {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "Soil Health Card (SHC) scheme was launched in 2015 from which state?",
-      "qh": "मृदा स्वास्थ्य कार्ड (SHC) योजना 2015 में किस राज्य से शुरू की गई थी?",
-      "oe": [
-        "Rajasthan (Suratgarh)",
-        "Gujarat",
-        "Punjab",
-        "Madhya Pradesh"
-      ],
-      "oh": [
-        "राजस्थान (सूरतगढ़)",
-        "गुजरात",
-        "पंजाब",
-        "मध्य प्रदेश"
-      ],
-      "a": 0,
-      "ee": "Launched on 19 Feb 2015 at Suratgarh, Rajasthan; evaluates 12 soil parameters.",
-      "eh": "19 फरवरी 2015 को सूरतगढ़ (राजस्थान) से शुरू हुई; यह 12 मृदा मानकों की जाँच करती है।"
+      "a": 1,
+      "ee": "A = 10500 × (1 + 20/100)^2 = Rs. 15120; CI = A − P = Rs. 4620.",
+      "eh": "मिश्रधन = Rs. 15120; चक्रवृद्धि ब्याज = 15120 − 10500 = Rs. 4620।",
+      "sec": "Part II · Agri Current Affairs"
     }
   ]
 }

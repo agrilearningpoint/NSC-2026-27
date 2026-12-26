@@ -10,84 +10,84 @@
   "duration_seconds": 1350,
   "questions": [
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"sorghum, cotton, pigeonpea, okra) and\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"sorghum, cotton, pigeonpea, okra) and\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "A rectangular agricultural seed plot is 29 m long and 12 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 29 मीटर और चौड़ाई 12 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Trap 4",
-        "yield. → Ans",
-        "Co-Prime (Relatively Prime) Trap",
-        "crops; Often cross-pollinated"
+        "348 sq. m",
+        "336 sq. m",
+        "82 sq. m",
+        "377 sq. m"
       ],
       "oh": [
-        "Trap 4",
-        "yield. → Ans",
-        "Co-Prime (Relatively Prime) Trap",
-        "crops; Often cross-pollinated"
+        "348 sq. m",
+        "336 sq. m",
+        "82 sq. m",
+        "377 sq. m"
       ],
-      "a": 3,
-      "ee": "Correct answer: crops; Often cross-pollinated (sorghum, cotton, pigeonpea, okra) and).",
-      "eh": "सही उत्तर: crops; Often cross-pollinated (sorghum, cotton, pigeonpea, okra) and)।",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "Area of rectangle = Length × Breadth = 29 × 12 = 348 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 29 × 12 = 348 वर्ग मीटर।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: for Averages and the CP — MP golden ratio eliminates messy decimals.\nStatement II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE E — ICAR INSTITUTES.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: for Averages and the CP — MP golden ratio eliminates messy decimals।\nकथन II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE E — ICAR INSTITUTES।",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "A rectangular agricultural seed plot is 29 m long and 24 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 29 मीटर और चौड़ाई 24 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "725 sq. m",
+        "106 sq. m",
+        "696 sq. m",
+        "672 sq. m"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Genetics & Breeding"
-    },
-    {
-      "qe": "Regarding sole crop & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "sole crop और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
-      "oe": [
-        "<b>Monetary Policy Committee (MPC, 2016) — </b> 6 members (3",
-        "high ratios (14 — 1–22:1), heating air to ~600°C so injected diesel auto-ignites",
-        "sole crop — LER > 1.0 signifies higher",
-        "yield. → Ans — </b> 6 members (3"
-      ],
-      "oh": [
-        "<b>Monetary Policy Committee (MPC, 2016) — </b> 6 members (3",
-        "high ratios (14 — 1–22:1), heating air to ~600°C so injected diesel auto-ignites",
-        "sole crop — LER > 1.0 signifies higher",
-        "yield. → Ans — </b> 6 members (3"
-      ],
-      "a": 3,
-      "ee": "'yield. → Ans' is mismatched; its actual specification is: for ('Essential.",
-      "eh": "'yield. → Ans' गलत सुमेलित है; सही विवरण: for ('Essential।",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "In Seed Science, which statement accurately describes 'Citrus canker (Xanthomonas citri)'?",
-      "qh": "Seed Science के संदर्भ में 'Citrus canker (Xanthomonas citri)' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "Sword suckers have narrow sword-shaped leaves and a well-developed vigorous rhizome (corm), yielding faster and heavier bunches than br",
-        "Multiline varieties blend 6–10 phenotypically uniform near-isogenic lines (NILs) carrying different vertical resistance genes to buffer",
-        "Citrus canker (Xanthomonas citri subsp. citri) produces corky lesions with yellow halos and spreads rapidly through wounds made by citr",
-        "Mass-reared males sterilized by Cobalt-60 gamma irradiation compete with wild males to mate with wild females (especially monogamous sp"
-      ],
-      "oh": [
-        "Sword suckers have narrow sword-shaped leaves and a well-developed vigorous rhizome (corm), yielding faster and heavier bunches than br",
-        "Multiline varieties blend 6–10 phenotypically uniform near-isogenic lines (NILs) carrying different vertical resistance genes to buffer",
-        "Citrus canker (Xanthomonas citri subsp. citri) produces corky lesions with yellow halos and spreads rapidly through wounds made by citr",
-        "Mass-reared males sterilized by Cobalt-60 gamma irradiation compete with wild males to mate with wild females (especially monogamous sp"
+        "725 sq. m",
+        "106 sq. m",
+        "696 sq. m",
+        "672 sq. m"
       ],
       "a": 2,
-      "ee": "Verified fact: Citrus canker (Xanthomonas citri) — Citrus canker (Xanthomonas citri subsp. citri) produces corky lesions with yellow halos and spreads rapidly through wounds made by citrus leaf miner (Phyllocnistis citrella).",
-      "eh": "सत्यापित तथ्य: Citrus canker (Xanthomonas citri) — Citrus canker (Xanthomonas citri subsp. citri) produces corky lesions with yellow halos and spreads rapidly through wounds made by citrus leaf miner (Phyllocnistis citrella).",
-      "sec": "Part I · Seed Science"
+      "ee": "Area of rectangle = Length × Breadth = 29 × 24 = 696 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 29 × 24 = 696 वर्ग मीटर।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "A sum of Rs. 1080 is divided between Ram and Shyam in the ratio 3 : 5. Find Ram's share.",
+      "qh": "Rs. 1080 की राशि को राम और श्याम के बीच 3 : 5 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
+      "oe": [
+        "Rs. 405",
+        "Rs. 675",
+        "Rs. 540",
+        "Rs. 270"
+      ],
+      "oh": [
+        "Rs. 405",
+        "Rs. 675",
+        "Rs. 540",
+        "Rs. 270"
+      ],
+      "a": 0,
+      "ee": "Ram's share = (3/(3+5)) × 1080 = Rs. 405.",
+      "eh": "राम का हिस्सा = (3/8) × 1080 = Rs. 405।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Evaluate the algebraic expression: (11 + 35)² − (11 − 35)².",
+      "qh": "बीजगणितीय व्यंजक (11 + 35)² − (11 − 35)² का मान ज्ञात कीजिए।",
+      "oe": [
+        "1540",
+        "2692",
+        "1562",
+        "1470"
+      ],
+      "oh": [
+        "1540",
+        "2692",
+        "1562",
+        "1470"
+      ],
+      "a": 0,
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 11 × 35 = 1540.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 11 × 35 = 1540।"
     },
     {
       "qe": "In Agriculture & Seed Science, which statement accurately describes 'NATIONAL SEED POLICY 2002 & SATHI PORTAL'?",
@@ -110,24 +110,24 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Insoluble calcium precipitates clog drip emitters — Ca²⁺ reacts with SO₄²⁻ (forming gypsum, CaSO₄) and PO₄³⁻ (forming calcium phosphate), precipitating out and clogging dri.\nStatement II: Near-isogenic lines with different resistance genes — Multiline varieties blend 6–10 phenotypically uniform near-isogenic lines (NILs) carrying different vertical resistance .",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Insoluble calcium precipitates clog drip emitters — Ca²⁺ reacts with SO₄²⁻ (forming gypsum, CaSO₄) and PO₄³⁻ (forming calcium phosphate), precipitating out and clogging dri।\nकथन II: Near-isogenic lines with different resistance genes — Multiline varieties blend 6–10 phenotypically uniform near-isogenic lines (NILs) carrying different vertical resistance ।",
+      "sec": "Part I · Seed Science",
+      "qe": "In Seed Science, which statement accurately describes 'Formula'?",
+      "qh": "Seed Science के संदर्भ में 'Formula' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "Low Constant Temp (103°C for 17 h) for oilseeds/onion;",
+        "IBA is the most effective",
+        "Deep ploughing turns up soil-hibernating pupae (Helicoverpa, Spodoptera, red hairy caterpillar) and white grub stages, exposing them to",
+        "Physical Purity (%)"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "Low Constant Temp (103°C for 17 h) for oilseeds/onion;",
+        "IBA is the most effective",
+        "Deep ploughing turns up soil-hibernating pupae (Helicoverpa, Spodoptera, red hairy caterpillar) and white grub stages, exposing them to",
+        "Physical Purity (%)"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 3,
+      "ee": "Verified fact: Formula — Physical Purity (%)",
+      "eh": "सत्यापित तथ्य: Formula — Physical Purity (%)"
     },
     {
       "qe": "Regarding Soluble salts distort electrical co & related Horticulture standards, identify the INCORRECTly matched pair:",
@@ -150,124 +150,124 @@
       "sec": "Part I · Horticulture"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Pink bollworm'?",
-      "qh": "Agronomy के संदर्भ में 'Pink bollworm' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "An agricultural sprayer is marked at Rs. 600 and sold at a discount of 20%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 600 है और इसे 20% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "Dogridge (Vitis champinii) and 110R/Salt Creek impart strong salt, drought, and nematode tolerance in grapes; Kurukkan and Olour are po",
-        "PROFIT-LOSS, SI-",
-        "Zygogramma bicolorata defoliates Parthenium (carrot grass); Neochetina spp. targets Eichhornia; Crocidosema/Teleonemia targets Lantana;",
-        "Pink bollworm (Pectinophora gossypiella, Gelechiidae) webs flower petals into rosettes and forms double seeds inside bolls where mature"
+        "Rs. 520",
+        "Rs. 500",
+        "Rs. 450",
+        "Rs. 480"
       ],
       "oh": [
-        "Dogridge (Vitis champinii) and 110R/Salt Creek impart strong salt, drought, and nematode tolerance in grapes; Kurukkan and Olour are po",
-        "PROFIT-LOSS, SI-",
-        "Zygogramma bicolorata defoliates Parthenium (carrot grass); Neochetina spp. targets Eichhornia; Crocidosema/Teleonemia targets Lantana;",
-        "Pink bollworm (Pectinophora gossypiella, Gelechiidae) webs flower petals into rosettes and forms double seeds inside bolls where mature"
+        "Rs. 520",
+        "Rs. 500",
+        "Rs. 450",
+        "Rs. 480"
       ],
       "a": 3,
-      "ee": "Verified fact: Pink bollworm — Pink bollworm (Pectinophora gossypiella, Gelechiidae) webs flower petals into rosettes and forms double seeds inside bolls where mature larvae diapause.",
-      "eh": "सत्यापित तथ्य: Pink bollworm — Pink bollworm (Pectinophora gossypiella, Gelechiidae) webs flower petals into rosettes and forms double seeds inside bolls where mature larvae diapause.",
-      "sec": "Part I · Agronomy"
+      "ee": "SP = MP × (100 − 20)/100 = 600 × 80/100 = Rs. 480.",
+      "eh": "विक्रय मूल्य = 600 × 80/100 = Rs. 480।"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Glyphosate (systemic/translocated\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Glyphosate (systemic/translocated\"?",
+      "sec": "Part I · Agronomy",
+      "qe": "Find the Simple Interest on Rs. 14500 at 5% per annum for 3 years.",
+      "qh": "Rs. 14500 पर 5% वार्षिक ब्याज की दर से 3 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
-        "Non-Selective Herbicides",
-        "formulation is 50% WP",
-        "Sampling Depth",
-        "respectively. If they start tolling together at 9"
+        "Rs. 2900",
+        "Rs. 2295",
+        "Rs. 2125",
+        "Rs. 2175"
       ],
       "oh": [
-        "Non-Selective Herbicides",
-        "formulation is 50% WP",
-        "Sampling Depth",
-        "respectively. If they start tolling together at 9"
+        "Rs. 2900",
+        "Rs. 2295",
+        "Rs. 2125",
+        "Rs. 2175"
+      ],
+      "a": 3,
+      "ee": "SI = (P × R × T)/100 = (14500 × 5 × 3)/100 = Rs. 2175.",
+      "eh": "साधारण ब्याज = (14500 × 5 × 3)/100 = Rs. 2175।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is 'Steaming Up' in dairy cattle nutrition?",
+      "qh": "What is 'Steaming Up' in dairy cattle nutrition?",
+      "oe": [
+        "Boiling drinking water during winter",
+        "Gradually increasing concentrate allowance during the last 6–8 weeks of pregnancy to support fetal growth and prime peak lactation",
+        "Exposing cows to steam baths to kill ticks",
+        "Reducing dry matter intake by 50% before calving"
+      ],
+      "oh": [
+        "Boiling drinking water during winter",
+        "Gradually increasing concentrate allowance during the last 6–8 weeks of pregnancy to support fetal growth and prime peak lactation",
+        "Exposing cows to steam baths to kill ticks",
+        "Reducing dry matter intake by 50% before calving"
+      ],
+      "a": 1,
+      "ee": "Steaming up builds body reserves and adapts rumen microbes to higher concentrates ahead of peak early-lactation energy demand.",
+      "eh": "Steaming up builds body reserves and adapts rumen microbes to higher concentrates ahead of peak early-lactation energy demand."
+    },
+    {
+      "sec": "Part I · Entomology",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Rice blast (Magnaporthe oryzae / Pyricularia oryzae) produces characteristic spindle/eye-shaped leaf spots and destructive neck blast that causes chaffy pa\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"धान का झोंका (ब्लास्ट) पत्ती पर आँख/नाव जैसे धब्बे और बाली के आधार पर गर्दन सड़न पैदा करता है जिससे दाने खोखले रह जाते हैं।\"?",
+      "oe": [
+        "Rice blast (Magnaporthe oryzae)",
+        "10 cM",
+        "Average Variable Cost",
+        "Soil available nutrient via isotopic dilution"
+      ],
+      "oh": [
+        "धान का झोंका (Magnaporthe oryzae)",
+        "10 cM",
+        "औसत परिवर्ती लागत",
+        "समस्थानिक तनुकरण से मृदा उपलब्ध पोषक"
       ],
       "a": 0,
-      "ee": "Correct answer: Non-Selective Herbicides (Glyphosate (systemic/translocated).",
-      "eh": "सही उत्तर: Non-Selective Herbicides (Glyphosate (systemic/translocated)।",
-      "sec": "Part I · Agronomy"
+      "ee": "Verified concept: Rice blast (Magnaporthe oryzae) — Rice blast (Magnaporthe oryzae / Pyricularia oryzae) produces characteristic spindle/eye-shaped leaf spots and destructive neck blast that causes chaffy panicles.",
+      "eh": "सत्यापित तथ्य: धान का झोंका (Magnaporthe oryzae) — धान का झोंका (ब्लास्ट) पत्ती पर आँख/नाव जैसे धब्बे और बाली के आधार पर गर्दन सड़न पैदा करता है जिससे दाने खोखले रह जाते हैं।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Vertical Mulching — Digging narrow 40 cm deep trenches across.\nStatement II: Odd Factors — Completely ignore the power of 2 ⇒ (b + 1)(c + 1).",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Vertical Mulching — Digging narrow 40 cm deep trenches across।\nकथन II: Odd Factors — Completely ignore the power of 2 ⇒ (b + 1)(c + 1)।",
+      "sec": "Part I · Entomology",
+      "qe": "Which of the following statements accurately describes '1000 power strokes' in CUET PG Agriculture?",
+      "qh": "CUET PG कृषि विज्ञान के संदर्भ में '1000 शक्ति स्ट्रोक' के बारे में कौन-सा कथन सही है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "A four-stroke engine completes one power stroke every two crankshaft revolutions (N/2); at 2000 RPM, this equals 2000 / 2 = 1000 power strok",
+        "Denitrification is anaerobic nitrate respiration (NO3− -> NO2− -> NO -> N2O -> N2) by Pseudomonas, Bacillus, and Paracoccus in waterlogged s",
+        "Zinc deficiency causes White Bud in maize and Khaira in rice; controlled by 25 kg/ha ZnSO4 soil application or 0.5% foliar spray.",
+        "E horizon = zone of Eluviation (Exit/washing out); B horizon = zone of Illuviation (In/washing in and accumulation); A + B = Solum; A + B +"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "चार-स्ट्रोक इंजन में क्रैंकशाफ्ट के दो चक्करों में एक शक्ति स्ट्रोक होता है; अतः 2000 RPM पर 2000/2 = 1000 शक्ति स्ट्रोक प्रति मिनट होंगे।",
+        "विनाइट्रीकरण (Denitrification) अवायवीय परिस्थितियों में स्यूडोमोनास व बैसिलस द्वारा नाइट्रेट को गैसीय N2O व N2 में बदलने की प्रक्रिया है।",
+        "जस्ता (Zn) की कमी से मक्का में सफेद कली (White Bud) और धान में खैरा रोग होता है।",
+        "E संस्तर निक्षालन (Eluviation) और B संस्तर संचयन (Illuviation) का क्षेत्र है; A + B मिलकर सोलम (Solum) बनाते हैं।"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "1000 power strokes: A four-stroke engine completes one power stroke every two crankshaft revolutions (N/2); at 2000 RPM, this equals 2000 / 2 = 1000 power strokes/min.",
+      "eh": "1000 शक्ति स्ट्रोक: चार-स्ट्रोक इंजन में क्रैंकशाफ्ट के दो चक्करों में एक शक्ति स्ट्रोक होता है; अतः 2000 RPM पर 2000/2 = 1000 शक्ति स्ट्रोक प्रति मिनट होंगे।"
     },
     {
-      "qe": "Regarding identity & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "identity और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Agronomy",
+      "qe": "Regarding 9 : 7 & related Agronomy standards, identify the INCORRECTly matched pair:",
+      "qh": "9 : 7 और संबंधित Agronomy मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Companion Cropping — Yield of BOTH crops equals their",
-        "HIGH-FREQUENCY TENSE TRAPS — Yield of BOTH crops equals their",
-        "identity — when a + b + c = 0, a³ + b³ + c³ = 3abc, so the ratio equals 3.  •  Q23:",
-        "Exam-Hall Smart Method (15–20 Sec) — Pure Milk = 60 × (9/10)³"
+        "PEP carboxylase lacks oxygenase activity — PEP carboxylase has ultra-high affinity for HCO3− (CO2) and zero oxygenase activ",
+        "Collembola — PEP carboxylase has ultra-high affinity for HCO3− (CO2) and zero oxygenase activ",
+        "9 : 7 — 9:7 = Complementary; 9:3:4 = Recessive epistasis (Supplementary); 12:3:1 = Domin",
+        "8 to 10 quanta — Transferring 4 electrons from 2 H2O through both PS-II and PS-I requires at leas"
       ],
       "oh": [
-        "Companion Cropping — Yield of BOTH crops equals their",
-        "HIGH-FREQUENCY TENSE TRAPS — Yield of BOTH crops equals their",
-        "identity — when a + b + c = 0, a³ + b³ + c³ = 3abc, so the ratio equals 3.  •  Q23:",
-        "Exam-Hall Smart Method (15–20 Sec) — Pure Milk = 60 × (9/10)³"
+        "PEP carboxylase lacks oxygenase activity — PEP carboxylase has ultra-high affinity for HCO3− (CO2) and zero oxygenase activ",
+        "Collembola — PEP carboxylase has ultra-high affinity for HCO3− (CO2) and zero oxygenase activ",
+        "9 : 7 — 9:7 = Complementary; 9:3:4 = Recessive epistasis (Supplementary); 12:3:1 = Domin",
+        "8 to 10 quanta — Transferring 4 electrons from 2 H2O through both PS-II and PS-I requires at leas"
       ],
       "a": 1,
-      "ee": "'HIGH-FREQUENCY TENSE TRAPS' is mismatched; its actual specification is: STATIVE VERBS,.",
-      "eh": "'HIGH-FREQUENCY TENSE TRAPS' गलत सुमेलित है; सही विवरण: STATIVE VERBS,।",
-      "sec": "Part I · Entomology"
-    },
-    {
-      "qe": "In Entomology, which statement accurately describes 'High atmospheric O2 concentration'?",
-      "qh": "Entomology के संदर्भ में 'High atmospheric O2 concentration' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "Sword suckers have narrow sword-shaped leaves and a well-developed vigorous rhizome (corm), yielding faster and heavier bunches than br",
-        ".docx is Word, .xlsx",
-        "High O2 (21% vs 2%) competitively stimulates the oxygenase activity of RuBisCO over carboxylation, accelerating photorespiration and su",
-        "Corchorus capsularis = White jute (bitter leaves, tolerates waterlogging); Corchorus olitorius = Tossa jute (sweet leaves, finer strong"
-      ],
-      "oh": [
-        "Sword suckers have narrow sword-shaped leaves and a well-developed vigorous rhizome (corm), yielding faster and heavier bunches than br",
-        ".docx is Word, .xlsx",
-        "High O2 (21% vs 2%) competitively stimulates the oxygenase activity of RuBisCO over carboxylation, accelerating photorespiration and su",
-        "Corchorus capsularis = White jute (bitter leaves, tolerates waterlogging); Corchorus olitorius = Tossa jute (sweet leaves, finer strong"
-      ],
-      "a": 2,
-      "ee": "Verified fact: High atmospheric O2 concentration — High O2 (21% vs 2%) competitively stimulates the oxygenase activity of RuBisCO over carboxylation, accelerating photorespiration and suppressing net C3 photosynthesis (Warburg effect).",
-      "eh": "सत्यापित तथ्य: High atmospheric O2 concentration — High O2 (21% vs 2%) competitively stimulates the oxygenase activity of RuBisCO over carboxylation, accelerating photorespiration and suppressing net C3 photosynthesis (Warburg effect).",
-      "sec": "Part I · Entomology"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agronomy):\nStatement I: Red rot (Colletotrichum falcatum) — Red rot ('cancer of sugarcane', Colletotrichum falcatum) is uniquely diagnosed by red pith interrupted by white transver.\nStatement II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE G — PROFIT-LOSS, SI-.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agronomy):\nकथन I: Red rot (Colletotrichum falcatum) — Red rot ('cancer of sugarcane', Colletotrichum falcatum) is uniquely diagnosed by red pith interrupted by white transver।\nकथन II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE G — PROFIT-LOSS, SI-।",
-      "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Agronomy curriculum.",
-      "eh": "दोनों कथन Agronomy पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "ee": "'Collembola' is mismatched; its actual specification is: Collembola (springtails) are entognathous hexapods with a 6-segmented abdomen, ventral collophore (water .",
+      "eh": "'Collembola' गलत सुमेलित है; सही विवरण: Collembola (springtails) are entognathous hexapods with a 6-segmented abdomen, ventral collophore (water ।"
     },
     {
       "qe": "Regarding Formic acid strips & related Agronomy standards, identify the INCORRECTly matched pair:",
@@ -310,104 +310,104 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Lowest SMR'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Lowest SMR' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "Regarding steep mountain slopes of 16–33%.  • & related General Agriculture standards, identify the INCORRECTly matched pair:",
+      "qh": "steep mountain slopes of 16–33%.  • और संबंधित General Agriculture मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Groundnut (1:8),",
-        "</b> Washing Soda =",
-        "</b> 6 members (3",
-        "Track remaining valid votes step by step: V × 0.9 ×"
+        "+ 2 -> x² + 1/x² = 5² − 2 = 23.  •  Q7 — (B) Volume of pyramid = (1/3) × Base Area",
+        "steep mountain slopes of 16–33%.  •  Q6 — (B) In USLE: R = Rainfall erosivity, K =",
+        "Insoluble calcium precipitates clog drip — (B) Volume of pyramid = (1/3) × Base Area",
+        "high ratios (14 — 1–22:1), heating air to ~600°C so injected diesel auto-ignites"
       ],
       "oh": [
-        "Groundnut (1:8),",
-        "</b> Washing Soda =",
-        "</b> 6 members (3",
-        "Track remaining valid votes step by step: V × 0.9 ×"
-      ],
-      "a": 0,
-      "ee": "Verified fact: Lowest SMR — Groundnut (1:8),",
-      "eh": "सत्यापित तथ्य: Lowest SMR — Groundnut (1:8),",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"C RATIO) IN IFS\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"C RATIO) IN IFS\"?",
-      "oe": [
-        "Solution",
-        "Co-Prime (Relatively Prime) Trap",
-        "formulation is 50% WP",
-        "NUMERICAL 3 · BENEFIT-COST RATIO (B"
-      ],
-      "oh": [
-        "Solution",
-        "Co-Prime (Relatively Prime) Trap",
-        "formulation is 50% WP",
-        "NUMERICAL 3 · BENEFIT-COST RATIO (B"
-      ],
-      "a": 3,
-      "ee": "Correct answer: NUMERICAL 3 · BENEFIT-COST RATIO (B (C RATIO) IN IFS).",
-      "eh": "सही उत्तर: NUMERICAL 3 · BENEFIT-COST RATIO (B (C RATIO) IN IFS)।",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "Regarding yield. → Ans & related Agronomy standards, identify the INCORRECTly matched pair:",
-      "qh": "yield. → Ans और संबंधित Agronomy मानकों में से गलत सुमेलित युग्म पहचानें:",
-      "oe": [
-        "Dashehari × Neelum — Amrapali = Dashehari × Neelum (dwarf, regular bearer, high beta-carotene); its r",
-        "yield. → Ans — for ('Essential",
-        "blank — Amrapali = Dashehari × Neelum (dwarf, regular bearer, high beta-carotene); its r",
-        "Induced mutation breeding — Jagannath (semi-dwarf rice mutant from tall T141 via X-rays) and TAU-1 (BARC bla"
-      ],
-      "oh": [
-        "Dashehari × Neelum — Amrapali = Dashehari × Neelum (dwarf, regular bearer, high beta-carotene); its r",
-        "yield. → Ans — for ('Essential",
-        "blank — Amrapali = Dashehari × Neelum (dwarf, regular bearer, high beta-carotene); its r",
-        "Induced mutation breeding — Jagannath (semi-dwarf rice mutant from tall T141 via X-rays) and TAU-1 (BARC bla"
+        "+ 2 -> x² + 1/x² = 5² − 2 = 23.  •  Q7 — (B) Volume of pyramid = (1/3) × Base Area",
+        "steep mountain slopes of 16–33%.  •  Q6 — (B) In USLE: R = Rainfall erosivity, K =",
+        "Insoluble calcium precipitates clog drip — (B) Volume of pyramid = (1/3) × Base Area",
+        "high ratios (14 — 1–22:1), heating air to ~600°C so injected diesel auto-ignites"
       ],
       "a": 2,
-      "ee": "'blank' is mismatched; its actual specification is: Good quality seeds are.",
-      "eh": "'blank' गलत सुमेलित है; सही विवरण: Good quality seeds are।",
-      "sec": "Part I · Agronomy"
+      "ee": "'Insoluble calcium precipitates clog drip emitters' is mismatched; its actual specification is: Ca²⁺ reacts with SO₄²⁻ (forming gypsum, CaSO₄) and PO₄³⁻ (forming calcium phosphate), precipitating out a.",
+      "eh": "'Insoluble calcium precipitates clog drip emitters' गलत सुमेलित है; सही विवरण: Ca²⁺ reacts with SO₄²⁻ (forming gypsum, CaSO₄) and PO₄³⁻ (forming calcium phosphate), precipitating out a।"
     },
     {
-      "qe": "In Agri Econ / Ext / Engg, which statement accurately describes 'Bengaluru, Karnataka'?",
-      "qh": "Agri Econ / Ext / Engg के संदर्भ में 'Bengaluru, Karnataka' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "A rectangular agricultural seed plot is 19 m long and 49 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 19 मीटर और चौड़ाई 49 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Zygogramma bicolorata defoliates Parthenium (carrot grass); Neochetina spp. targets Eichhornia; Crocidosema/Teleonemia targets Lantana;",
-        "NABARD launched the SHG–Bank Linkage Pilot Project in 1992 (linking 500 SHGs initially) to extend collateral-free microcredit to rural ",
-        "Central Silk Board (CSB, est. 1948) is headquartered in Bengaluru, Karnataka; CSR&TI (Mulberry) is in Mysuru, CTR&TI (Tasar) in Ranchi,",
-        "IMSCS prescribes"
+        "882 sq. m",
+        "931 sq. m",
+        "950 sq. m",
+        "136 sq. m"
       ],
       "oh": [
-        "Zygogramma bicolorata defoliates Parthenium (carrot grass); Neochetina spp. targets Eichhornia; Crocidosema/Teleonemia targets Lantana;",
-        "NABARD launched the SHG–Bank Linkage Pilot Project in 1992 (linking 500 SHGs initially) to extend collateral-free microcredit to rural ",
-        "Central Silk Board (CSB, est. 1948) is headquartered in Bengaluru, Karnataka; CSR&TI (Mulberry) is in Mysuru, CTR&TI (Tasar) in Ranchi,",
-        "IMSCS prescribes"
-      ],
-      "a": 2,
-      "ee": "Verified fact: Bengaluru, Karnataka — Central Silk Board (CSB, est. 1948) is headquartered in Bengaluru, Karnataka; CSR&TI (Mulberry) is in Mysuru, CTR&TI (Tasar) in Ranchi, and CMER&TI (Muga/Eri) in Jorhat.",
-      "eh": "सत्यापित तथ्य: Bengaluru, Karnataka — Central Silk Board (CSB, est. 1948) is headquartered in Bengaluru, Karnataka; CSR&TI (Mulberry) is in Mysuru, CTR&TI (Tasar) in Ranchi, and CMER&TI (Muga/Eri) in Jorhat.",
-      "sec": "Part I · Agri Econ / Ext / Engg"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Problem — 200 g of raw seed cotton (kapas) yields 72 g of clean lint fibre.\nStatement II: <b>Monetary Policy Committee (MPC, 2016) — </b> 6 members (3.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Problem — 200 g of raw seed cotton (kapas) yields 72 g of clean lint fibre।\nकथन II: <b>Monetary Policy Committee (MPC, 2016) — </b> 6 members (3।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "882 sq. m",
+        "931 sq. m",
+        "950 sq. m",
+        "136 sq. m"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "ee": "Area of rectangle = Length × Breadth = 19 × 49 = 931 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 19 × 49 = 931 वर्ग मीटर।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"E horizon = zone of Eluviation (Exit/washing out); B horizon = zone of Illuviation (In/washing in and accumulation); A + B = Solum; A + B + C = Regolith.\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"E संस्तर निक्षालन (Eluviation) और B संस्तर संचयन (Illuviation) का क्षेत्र है; A + B मिलकर सोलम (Solum) बनाते हैं।\"?",
+      "oe": [
+        "B horizon",
+        "Zinc",
+        "Replication",
+        "Direct farmers' markets"
+      ],
+      "oh": [
+        "B संस्तर",
+        "जस्ता (Zn)",
+        "पुनरावृत्ति (रेप्लिकेशन)",
+        "प्रत्यक्ष किसान बाजार"
+      ],
+      "a": 0,
+      "ee": "Verified concept: B horizon — E horizon = zone of Eluviation (Exit/washing out); B horizon = zone of Illuviation (In/washing in and accumulation); A + B = Solum; A + B + C = Regolith.",
+      "eh": "सत्यापित तथ्य: B संस्तर — E संस्तर निक्षालन (Eluviation) और B संस्तर संचयन (Illuviation) का क्षेत्र है; A + B मिलकर सोलम (Solum) बनाते हैं।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Loose Smut of Wheat (Ustilago segetum var. tritici) is an INTERNALLY seed-borne disease; which systemic fungicide seed treatment is the specific gold-standard control?",
+      "qh": "गेहूँ का अनावृत कंडुआ (Loose Smut) एक आंतरिक बीज-जनित रोग है; इसके सटीक नियंत्रण हेतु कौन सा दैहिक फफूंदनाशी बीजोपचार मानक है?",
+      "oe": [
+        "Mancozeb (Dithane)",
+        "Carboxin (Vitavax)",
+        "Copper oxychloride",
+        "Wettable sulphur"
+      ],
+      "oh": [
+        "मैंकोजेब (डाइथेन)",
+        "कार्बॉक्सिन (विटावैक्स)",
+        "कॉपर ऑक्सीक्लोराइड",
+        "घुलनशील गंधक"
+      ],
+      "a": 1,
+      "ee": "Carboxin (Vitavax @ 2–2.5 g/kg seed) or Tebuconazole penetrates the embryo to eradicate internal mycelium of Ustilago tritici; Luthra & Sattar's solar heat treatment also works.",
+      "eh": "कार्बॉक्सिन (विटावैक्स) एक दैहिक फफूंदनाशी है जो बीज भ्रूण के भीतर स्थित अनावृत कंडुआ कवक को नष्ट करता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "A grain merchant buys a seed lot for Rs. 1750 and sells it at a profit of 20%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 1750 में बीज खरीदकर 20% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
+      "oe": [
+        "Rs. 2050",
+        "Rs. 2100",
+        "Rs. 1950",
+        "Rs. 2150"
+      ],
+      "oh": [
+        "Rs. 2050",
+        "Rs. 2100",
+        "Rs. 1950",
+        "Rs. 2150"
+      ],
+      "a": 1,
+      "ee": "SP = CP × (100 + 20)/100 = 1750 × 120/100 = Rs. 2100.",
+      "eh": "SP = 1750 × 120/100 = Rs. 2100।"
     },
     {
       "qe": "Regarding Exam Shortcut & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
@@ -470,24 +470,24 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "Which Agronomy concept or standard is correctly defined as: \"e-NAM networks\"?",
-      "qh": "Agronomy की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"e-NAM networks\"?",
+      "sec": "Part I · Agronomy",
+      "qe": "In Agronomy, which statement accurately describes 'Only ATP (no NADPH or O2)'?",
+      "qh": "Agronomy के संदर्भ में 'Only ATP (no NADPH or O2)' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "trading portal",
-        "Rural Infrastructure Development Fund",
-        "Hyderabad, Telangana",
-        "sole crop"
+        "Early blight (Alternaria solani) produces dry necrotic lesions with concentric ridges (target-board effect) on senescing lower foliage",
+        "Intermediate class",
+        "Cyclic electron flow (P700 -> FRS -> Fd -> Cyt b6f -> PC -> P700) generates a proton gradient for ATP synthesis only; neither water spl",
+        "A rotavator (rotary tiller) driven by tractor PTO pulverizes soil, incorporates crop residue/green manure, and prepares a ready seedbed"
       ],
       "oh": [
-        "trading portal",
-        "Rural Infrastructure Development Fund",
-        "Hyderabad, Telangana",
-        "sole crop"
+        "Early blight (Alternaria solani) produces dry necrotic lesions with concentric ridges (target-board effect) on senescing lower foliage",
+        "Intermediate class",
+        "Cyclic electron flow (P700 -> FRS -> Fd -> Cyt b6f -> PC -> P700) generates a proton gradient for ATP synthesis only; neither water spl",
+        "A rotavator (rotary tiller) driven by tractor PTO pulverizes soil, incorporates crop residue/green manure, and prepares a ready seedbed"
       ],
-      "a": 0,
-      "ee": "Correct answer: trading portal (e-NAM networks).",
-      "eh": "सही उत्तर: trading portal (e-NAM networks)।",
-      "sec": "Part I · Agronomy"
+      "a": 2,
+      "ee": "Verified fact: Only ATP (no NADPH or O2) — Cyclic electron flow (P700 -> FRS -> Fd -> Cyt b6f -> PC -> P700) generates a proton gradient for ATP synthesis only; neither water splitting (O2) nor NADP+ reduction occurs.",
+      "eh": "सत्यापित तथ्य: Only ATP (no NADPH or O2) — Cyclic electron flow (P700 -> FRS -> Fd -> Cyt b6f -> PC -> P700) generates a proton gradient for ATP synthesis only; neither water splitting (O2) nor NADP+ reduction occurs."
     },
     {
       "sec": "Part I · Seed Science",

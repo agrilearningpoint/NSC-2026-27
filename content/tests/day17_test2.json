@@ -10,24 +10,24 @@
   "duration_seconds": 1200,
   "questions": [
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Trees/ha = 10,000 / (2.5 × 2.5) = 10,000 / 6.25 = 1,600 trees/\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Trees/ha = 10,000 / (2.5 × 2.5) = 10,000 / 6.25 = 1,600 trees/\"?",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which function key starts a Slide Show from the beginning in MS PowerPoint?",
+      "qh": "MS PowerPoint में शुरुआत से स्लाइड शो चलाने हेतु कौन सी फंक्शन कुंजी है?",
       "oe": [
-        "PPV&FR ACT 2001 & FARMERS' RIGHTS",
-        "Solution",
-        "resistance",
-        "Core Concept"
+        "F2",
+        "F5",
+        "F7",
+        "F12"
       ],
       "oh": [
-        "PPV&FR ACT 2001 & FARMERS' RIGHTS",
-        "Solution",
-        "resistance",
-        "Core Concept"
+        "F2",
+        "F5",
+        "F7",
+        "F12"
       ],
       "a": 1,
-      "ee": "Correct answer: Solution (Trees/ha = 10,000 / (2.5 × 2.5) = 10,000 / 6.25 = 1,600 trees/).",
-      "eh": "सही उत्तर: Solution (Trees/ha = 10,000 / (2.5 × 2.5) = 10,000 / 6.25 = 1,600 trees/)।",
-      "sec": "Part II · MS Office & Computer"
+      "ee": "F5 starts from slide 1; Shift+F5 starts from current slide.",
+      "eh": "F5 से पहली स्लाइड से स्लाइड शो शुरू होता है।"
     },
     {
       "qe": "Select the related number from the given alternatives: 18 : 328 :: 9 : ?",
@@ -90,24 +90,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Fraction Rule — if all proper fractions have the same gap.\nStatement II: PPV&FR ACT 2001 & FARMERS' RIGHTS — DUS Testing: Distinctness,.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Fraction Rule — if all proper fractions have the same gap।\nकथन II: PPV&FR ACT 2001 & FARMERS' RIGHTS — DUS Testing: Distinctness,।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Choose the pair of words that best completes the sentence:\nA ______ fiscal glide path helps ______ sovereign borrowing costs and crowd in private infrastructure investment.",
+      "qh": "Choose the pair of words that best completes the sentence:\nA ______ fiscal glide path helps ______ sovereign borrowing costs and crowd in private infrastructure investment.",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "reckless ... inflate",
+        "credible ... anchor",
+        "erratic ... stabilize",
+        "volatile ... eliminate"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "reckless ... inflate",
+        "credible ... anchor",
+        "erratic ... stabilize",
+        "volatile ... eliminate"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 1,
+      "ee": "A 'credible' fiscal glide path helps 'anchor' (stabilize/keep low) borrowing costs and encourage private investment.",
+      "eh": "A 'credible' fiscal glide path helps 'anchor' (stabilize/keep low) borrowing costs and encourage private investment."
     },
     {
       "qe": "In a row of agriculture trainees, Ravi is 21th from the left end and 30th from the right end. How many trainees are in the row?",
@@ -190,44 +190,44 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agri Current Affairs):\nStatement I: = 15 km/h. Time = 45 / 15 = 3.0 hours.  •  Q4 — (B) Speed = 72 × (5/18) = 20 m/.\nStatement II: Core Concept — Track remaining valid votes step by step: V × 0.9 ×.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Current Affairs):\nकथन I: = 15 km/h. Time = 45 / 15 = 3.0 hours.  •  Q4 — (B) Speed = 72 × (5/18) = 20 m/।\nकथन II: Core Concept — Track remaining valid votes step by step: V × 0.9 ×।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Under the Agriculture Infrastructure Fund (AIF — ₹1 lakh crore Central Sector financing facility extended up to FY 2032-33), what are the exact interest subvention rate, loan ceiling, maximum subvention tenure, and credit guarantee coverage?",
+      "qh": "Under the Agriculture Infrastructure Fund (AIF — ₹1 lakh crore Central Sector financing facility extended up to FY 2032-33), what are the exact interest subvention rate, loan ceiling, maximum subvention tenure, and credit guarantee coverage?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "5% subvention up to ₹5 crore for 10 years",
+        "3% p.a. interest subvention on loans up to ₹2 crore for a maximum period of 7 years, plus CGTMSE credit guarantee fee reimbursement for eligible borrowers up to ₹2 crore",
+        "2% subvention up to ₹1 crore for 3 years with no credit guarantee",
+        "1.5% subvention up to ₹50 lakh for 15 years"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "5% subvention up to ₹5 crore for 10 years",
+        "3% p.a. interest subvention on loans up to ₹2 crore for a maximum period of 7 years, plus CGTMSE credit guarantee fee reimbursement for eligible borrowers up to ₹2 crore",
+        "2% subvention up to ₹1 crore for 3 years with no credit guarantee",
+        "1.5% subvention up to ₹50 lakh for 15 years"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agri Current Affairs curriculum.",
-      "eh": "दोनों कथन Agri Current Affairs पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 1,
+      "ee": "AIF provides 3% p.a. interest subvention up to ₹2 crore for up to 7 years plus CGTMSE credit guarantee support for post-harvest infrastructure and community farming assets (expanded in 2024 to include viable farming assets & PM-KUSUM Component-A).",
+      "eh": "AIF provides 3% p.a. interest subvention up to ₹2 crore for up to 7 years plus CGTMSE credit guarantee support for post-harvest infrastructure and community farming assets (expanded in 2024 to include viable farming assets & PM-KUSUM Component-A)."
     },
     {
-      "qe": "Regarding Hydrological Drought & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Hydrological Drought और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "As per the October 2026 PIB PRISM review of Swachh Bharat Mission (Grameen) Phase II, approximately how many Indian villages had achieved 'ODF Plus (Model)' status?",
+      "qh": "As per the October 2026 PIB PRISM review of Swachh Bharat Mission (Grameen) Phase II, approximately how many Indian villages had achieved 'ODF Plus (Model)' status?",
       "oe": [
-        "Hydrological Drought — Prolonged meteorological drought",
-        "Production) — Integrate ICAR",
-        "Problem — Integrate ICAR",
-        "Core Concept — Prime factorize 720 = 72 × 10 = 8 × 9 × 2 × 5 ="
+        "2.50 lakh villages",
+        "3.80 lakh villages",
+        "5.25 lakh villages",
+        "1.75 lakh villages"
       ],
       "oh": [
-        "Hydrological Drought — Prolonged meteorological drought",
-        "Production) — Integrate ICAR",
-        "Problem — Integrate ICAR",
-        "Core Concept — Prime factorize 720 = 72 × 10 = 8 × 9 × 2 × 5 ="
+        "2.50 lakh villages",
+        "3.80 lakh villages",
+        "5.25 lakh villages",
+        "1.75 lakh villages"
       ],
       "a": 2,
-      "ee": "'Problem' is mismatched; its actual specification is: A 500 kg lactating Murrah buffalo yields 10 litres of milk/day..",
-      "eh": "'Problem' गलत सुमेलित है; सही विवरण: A 500 kg lactating Murrah buffalo yields 10 litres of milk/day.।",
-      "sec": "Part II · Agri Current Affairs"
+      "ee": "According to Ministry of Jal Shakti data cited in October 2026, 5.25 lakh villages (nearly 9 in 10) achieved ODF Plus (Model) status.",
+      "eh": "According to Ministry of Jal Shakti data cited in October 2026, 5.25 lakh villages (nearly 9 in 10) achieved ODF Plus (Model) status."
     },
     {
       "qe": "Choose the appropriate preposition to fill in the blank:\n\"Either of the two hybrids must aim _____ doubling pulses productivity sustainably.\"",
@@ -270,24 +270,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Shortcut: Equal SP with\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Shortcut: Equal SP with\"?",
+      "sec": "Part II · Static GK",
+      "qe": "What is the primary difference between TCP (Transmission Control Protocol) and UDP (User Datagram Protocol)?",
+      "qh": "What is the primary difference between TCP (Transmission Control Protocol) and UDP (User Datagram Protocol)?",
       "oe": [
-        "edible",
-        "Four Key Pedogenic Processes",
-        "Cardinal Temperatures",
-        "Exam-Hall Smart Method (15–20 Sec)"
+        "TCP is connection-oriented with error checking and guaranteed ordered delivery, while UDP is connectionless and faster with lower overhead",
+        "Both TCP and UDP operate at the Physical Layer",
+        "TCP is used exclusively for live video gaming while UDP is used for banking emails",
+        "UDP uses a 3-way handshake whereas TCP does not"
       ],
       "oh": [
-        "edible",
-        "Four Key Pedogenic Processes",
-        "Cardinal Temperatures",
-        "Exam-Hall Smart Method (15–20 Sec)"
+        "TCP is connection-oriented with error checking and guaranteed ordered delivery, while UDP is connectionless and faster with lower overhead",
+        "Both TCP and UDP operate at the Physical Layer",
+        "TCP is used exclusively for live video gaming while UDP is used for banking emails",
+        "UDP uses a 3-way handshake whereas TCP does not"
       ],
-      "a": 3,
-      "ee": "Correct answer: Exam-Hall Smart Method (15–20 Sec) (Shortcut: Equal SP with).",
-      "eh": "सही उत्तर: Exam-Hall Smart Method (15–20 Sec) (Shortcut: Equal SP with)।",
-      "sec": "Part II · Static GK"
+      "a": 0,
+      "ee": "TCP uses a 3-way handshake and acknowledgements for reliable delivery; UDP skips handshakes for low-latency streaming/DNS/VoIP.",
+      "eh": "TCP uses a 3-way handshake and acknowledgements for reliable delivery; UDP skips handshakes for low-latency streaming/DNS/VoIP."
     },
     {
       "qe": "Find the average of the five numbers: 183, 188, 193, 198, and 203.",
@@ -310,24 +310,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Which Static GK concept or standard is correctly defined as: \"Wet tillage in standing water breaks\"?",
-      "qh": "Static GK की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Wet tillage in standing water breaks\"?",
+      "sec": "Part II · Static GK",
+      "qe": "[Computer Awareness] Which type of software translates an ENTIRE high-level program (such as C or C++) into machine code at once BEFORE execution, producing an executable binary?",
+      "qh": "[Computer Awareness] Which type of software translates an ENTIRE high-level program (such as C or C++) into machine code at once BEFORE execution, producing an executable binary?",
       "oe": [
-        "Citrus Granulation",
-        "(−1)^15 × 2 = −2 ⇒ Positive remainder = 5 − 2 = 3.  •  Q16",
-        "+ R)] × 100 = (25 / 125) × 100 = 20%.  •  Q11",
-        "Puddling & Reduced Zone"
+        "Interpreter",
+        "Compiler",
+        "Word Processor",
+        "Browser Plugin"
       ],
       "oh": [
-        "Citrus Granulation",
-        "(−1)^15 × 2 = −2 ⇒ Positive remainder = 5 − 2 = 3.  •  Q16",
-        "+ R)] × 100 = (25 / 125) × 100 = 20%.  •  Q11",
-        "Puddling & Reduced Zone"
+        "Interpreter",
+        "Compiler",
+        "Word Processor",
+        "Browser Plugin"
       ],
-      "a": 3,
-      "ee": "Correct answer: Puddling & Reduced Zone (Wet tillage in standing water breaks).",
-      "eh": "सही उत्तर: Puddling & Reduced Zone (Wet tillage in standing water breaks)।",
-      "sec": "Part II · Static GK"
+      "a": 1,
+      "ee": "A Compiler translates the entire source program into machine code before execution (faster runtime), whereas an Interpreter translates and executes line by line.",
+      "eh": "A Compiler translates the entire source program into machine code before execution (faster runtime), whereas an Interpreter translates and executes line by line."
     },
     {
       "qe": "A sum of Rs. 660 is divided between Ram and Shyam in the ratio 4 : 7. Find Ram's share.",
@@ -350,44 +350,44 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Trap 4 — Discount is ALWAYS calculated on Marked Price (MP),.\nStatement II: Protocol — HTTP is the foundational.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Trap 4 — Discount is ALWAYS calculated on Marked Price (MP),।\nकथन II: Protocol — HTTP is the foundational।",
+      "sec": "Part II · English",
+      "qe": "Select the most appropriate SYNONYM of the word 'CORROBORATE' (used for the rabi review):",
+      "qh": "Select the most appropriate SYNONYM of the word 'CORROBORATE' (used for the rabi review):",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Confirm or give support to",
+        "Disprove",
+        "Contradict or refute",
+        "Deny"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Confirm or give support to",
+        "Disprove",
+        "Contradict or refute",
+        "Deny"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · English"
+      "a": 0,
+      "ee": "'CORROBORATE' means 'Confirm or give support to'.",
+      "eh": "'CORROBORATE' means 'Confirm or give support to'."
     },
     {
-      "qe": "Regarding Duplicate Gene Action 15 & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Duplicate Gene Action 15 और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Find the Simple Interest on Rs. 14500 at 8% per annum for 4 years.",
+      "qh": "Rs. 14500 पर 8% वार्षिक ब्याज की दर से 4 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
-        "Duplicate Gene Action 15 — 1 Shepherd's purse (Capsella bursa-",
-        "Cardinal Temperatures — Castor, Linseed). The Yellow Revolution (Technology",
-        "edible — Castor, Linseed). The Yellow Revolution (Technology",
-        "Erosion Sequence (Water) — Splash → Sheet (most insidious/"
+        "Rs. 5800",
+        "Rs. 4760",
+        "Rs. 4640",
+        "Rs. 4590"
       ],
       "oh": [
-        "Duplicate Gene Action 15 — 1 Shepherd's purse (Capsella bursa-",
-        "Cardinal Temperatures — Castor, Linseed). The Yellow Revolution (Technology",
-        "edible — Castor, Linseed). The Yellow Revolution (Technology",
-        "Erosion Sequence (Water) — Splash → Sheet (most insidious/"
+        "Rs. 5800",
+        "Rs. 4760",
+        "Rs. 4640",
+        "Rs. 4590"
       ],
-      "a": 1,
-      "ee": "'Cardinal Temperatures' is mismatched; its actual specification is: Every crop has a Minimum (growth.",
-      "eh": "'Cardinal Temperatures' गलत सुमेलित है; सही विवरण: Every crop has a Minimum (growth।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 2,
+      "ee": "SI = (P × R × T)/100 = (14500 × 8 × 4)/100 = Rs. 4640.",
+      "eh": "साधारण ब्याज = (14500 × 8 × 4)/100 = Rs. 4640।"
     },
     {
       "qe": "Find the average of the five numbers: 180, 183, 186, 189, and 192.",

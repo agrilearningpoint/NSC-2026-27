@@ -10,44 +10,44 @@
   "duration_seconds": 1350,
   "questions": [
     {
-      "qe": "Evaluate the following two statements (Soil Science):\nStatement I: FR13A landrace — Sub1 QTL (Sub1A gene on chromosome 9) was introgressed from Odisha flood-tolerant landrace FR13A into Swarna; Pokkali is.\nStatement II: Higher female flower ratio — Ethylene/Ethephon promotes femaleness (pistillate flowers) in cucurbits, thereby increasing fruit yield, whereas GA3 and.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Soil Science):\nकथन I: FR13A landrace — Sub1 QTL (Sub1A gene on chromosome 9) was introgressed from Odisha flood-tolerant landrace FR13A into Swarna; Pokkali is।\nकथन II: Higher female flower ratio — Ethylene/Ethephon promotes femaleness (pistillate flowers) in cucurbits, thereby increasing fruit yield, whereas GA3 and।",
+      "sec": "Part I · Soil Science",
+      "qe": "Regarding Wet brick-sand evaporation & related concepts, identify the INCORRECTly matched pair:",
+      "qh": "गीली ईंट-बालू वाष्पीकरण एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "Violaxanthin — Ametabolous (no metamorphosis) occurs in wingless Apterygota (silverfish); paurome",
+        "Bunch type — Bunch (erect/Spanish-Valencia, Arachis hypogaea ssp. fastigiata) matures in 95–105",
+        "Ametabolous — Ametabolous (no metamorphosis) occurs in wingless Apterygota (silverfish); paurome",
+        "Wet brick-sand evaporation — ZECC is a double-walled brick chamber with wet riverbed sand packed in the 7.5 cm"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "वायोलैक्सैंथिन — एमेटाबोलस (बिना कायांतरण) पंखहीन सिल्वरफिश में, पॉरोमेटाबोलस टिड्डों में और हेमीमे",
+        "गुच्छेदार प्रकार — गुच्छेदार (Bunch) मूंगफली 95–105 दिन में पकती है और इसमें बीज सुषुप्तावस्था नहीं ह",
+        "एमेटाबोलस — एमेटाबोलस (बिना कायांतरण) पंखहीन सिल्वरफिश में, पॉरोमेटाबोलस टिड्डों में और हेमीमे",
+        "गीली ईंट-बालू वाष्पीकरण — ZECC दोहरी ईंट दीवार के बीच गीली बालू भरकर बिना बिजली के वाष्पीकरण शीतलन द्वारा ता"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Soil Science curriculum.",
-      "eh": "दोनों कथन Soil Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Soil Science"
+      "a": 0,
+      "ee": "'Violaxanthin' is mismatched; its correct fact is: ABA is synthesized via the indirect carotenoid pathway in plastids through cleavage of 9-cis-violaxanthin.",
+      "eh": "'वायोलैक्सैंथिन' गलत सुमेलित है; सही तथ्य: ABA का संश्लेषण प्लास्टिड में कैरोटीनॉयड पथ से वायोलैक्सैंथिन के विखंडन द्वारा जैन्थॉक्सिन के माध्यम से ह।"
     },
     {
-      "qe": "Regarding Nonsense mutation & related Plant Pathology standards, identify the INCORRECTly matched pair:",
-      "qh": "Nonsense mutation और संबंधित Plant Pathology मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Plant Pathology",
+      "qe": "Chilli thrips (Scirtothrips dorsalis) causes characteristic 'upward boat-shaped leaf curling' (Chilli leaf curl / Murda complex), whereas broad mite (Polyphagotarsonemus latus) causes:",
+      "qh": "मिर्च थ्रिप्स (Scirtothrips dorsalis) पत्तियों में 'ऊपर की ओर नाव जैसा मुड़ाव' करता है, जबकि पीली मकड़ी (Polyphagotarsonemus latus) कौन सा लक्षण उत्पन्न करती है?",
       "oe": [
-        "SYNCHRONIZATION OF FLOWERING (NICKING) — Staggered Sowing:",
-        "Nonsense mutation — Nonsense mutation creates a stop codon (truncating the polypeptide); Missense su",
-        "Emergence — Staggered Sowing:",
-        "Subsoiler — Subsoilers and chisel ploughs break deep impervious hardpans through vertical sh"
+        "Upward leaf rolling",
+        "Downward leaf curling",
+        "Shot-hole leaf feeding",
+        "White powdery blisters"
       ],
       "oh": [
-        "SYNCHRONIZATION OF FLOWERING (NICKING) — Staggered Sowing:",
-        "Nonsense mutation — Nonsense mutation creates a stop codon (truncating the polypeptide); Missense su",
-        "Emergence — Staggered Sowing:",
-        "Subsoiler — Subsoilers and chisel ploughs break deep impervious hardpans through vertical sh"
+        "ऊपर की ओर पत्ती मुड़ना",
+        "नीचे की ओर पत्ती मुड़ना",
+        "पत्ती में गोल छेद होना",
+        "सफेद चूर्णी फफोले"
       ],
-      "a": 2,
-      "ee": "'Emergence' is mismatched; its actual specification is: Epigeal = Hypocotyl |.",
-      "eh": "'Emergence' गलत सुमेलित है; सही विवरण: Epigeal = Hypocotyl |।",
-      "sec": "Part I · Plant Pathology"
+      "a": 1,
+      "ee": "In chilli Murda complex: Thrips -> upward curling (boat-shaped) + elongated petioles; Broad/yellow mite -> downward curling (inverted boat) + bronzing.",
+      "eh": "मिर्च में थ्रिप्स से पत्तियाँ ऊपर की ओर मुड़ती हैं, जबकि पीली मकड़ी (माइट) से पत्तियाँ नीचे की ओर मुड़ती हैं और डंठल लंबे हो जाते हैं।"
     },
     {
       "qe": "In Entomology, which statement accurately describes 'Transmits shortwave sunlight and traps longwave heat'?",
@@ -70,64 +70,64 @@
       "sec": "Part I · Entomology"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Triticale — Triticale (Triticum ×.\nStatement II: Grass Carp 10% — Mrigal 20% : Common Carp 15%). Find exact fingerling.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Triticale — Triticale (Triticum ×।\nकथन II: Grass Carp 10% — Mrigal 20% : Common Carp 15%). Find exact fingerling।",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Which of the following statements accurately describes 'Mollisols' in CUET PG Agriculture?",
+      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'मॉलीसोल्स' के बारे में कौन-सा कथन सही है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "Mollisols (found in Uttarakhand Terai and temperate grasslands) have dark fertile Mollic epipedons; Oxisols are heavily weathered tropical s",
+        "Spo11 (a topoisomerase-like endonuclease) creates programmed double-strand breaks that initiate homologous recombination in meiosis.",
+        "Leaf Colour Chart (LCC, developed by IRRI) matches leaf greenness visually (4-panel/6-panel); SPAD meter measures chlorophyll digitally.",
+        "Diapause is neurohormonally programmed in advance by token stimuli (especially photoperiod/day length) before adverse weather arrives, and r"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "मॉलीसोल्स (तराई व प्रेयरी घास मैदान) गहरे, जैविक-समृद्ध व सर्वाधिक उपजाऊ मृदा गण हैं।",
+        "Spo11 एंडोन्यूक्लिएज अर्धसूत्री विभाजन में क्रॉसिंग ओवर शुरू करने हेतु DNA में नियंत्रित द्वि-तंतु कट लगाता है।",
+        "लीफ कलर चार्ट (LCC) पत्ती के हरेपन की रंग पट्टिका से तुलना करता है, जबकि स्पैड मीटर डिजिटल क्लोरोफिल रीडिंग देता है।",
+        "डायपॉज प्रतिकूल मौसम आने से पहले ही दीप्तिकाल जैसे संकेत उद्दीपनों से हार्मोन द्वारा पूर्व-निर्धारित होता है और तुरंत नहीं टूटता।"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "ee": "Mollisols: Mollisols (found in Uttarakhand Terai and temperate grasslands) have dark fertile Mollic epipedons; Oxisols are heavily weathered tropical soils; Aridisols are desert soils; Ultisols are strongly leached acid soils.",
+      "eh": "मॉलीसोल्स: मॉलीसोल्स (तराई व प्रेयरी घास मैदान) गहरे, जैविक-समृद्ध व सर्वाधिक उपजाऊ मृदा गण हैं।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Soil pH & Nutrient Availability — Soil pH (coined by S.P.L..\nStatement II: Exam-Hall Smart Method (15–20 Sec) — Shortcut: CP/MP =.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Soil pH & Nutrient Availability — Soil pH (coined by S.P.L.।\nकथन II: Exam-Hall Smart Method (15–20 Sec) — Shortcut: CP/MP =।",
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which insecticide group — including chlorantraniliprole and flubendiamide — activates insect ryanodine receptors (RyR), causing uncontrolled Ca2+ release and rapid feeding cessation?",
+      "qh": "क्लोरैंट्रानिलिप्रोल और फ्लूबेंडामाइड किस कीटनाशी वर्ग से हैं जो कीटों के रायनोडीन ग्राही (RyR) को सक्रिय कर अनियंत्रित Ca2+ स्राव से भोजन रोकते हैं?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "Spinosyns (Group 5)",
+        "Avermectins (Group 6)",
+        "Diamides (Group 28)",
+        "Oxadiazines (Group 22)"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Plant Physiology"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Grass Carp 10% — Mrigal 20% : Common Carp 15%). Find exact fingerling.\nStatement II: Colchicine — Colchicine (from.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Grass Carp 10% — Mrigal 20% : Common Carp 15%). Find exact fingerling।\nकथन II: Colchicine — Colchicine (from।",
-      "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "स्पिनोसिन्स (समूह 5)",
+        "एवरमेक्टिन्स (समूह 6)",
+        "डाइएमाइड्स (समूह 28)",
+        "ऑक्साडायज़ीन्स (समूह 22)"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "Diamides (chlorantraniliprole, flubendiamide) bind ryanodine receptors in muscle sarcoplasmic reticulum, causing lethal Ca2+ depletion and paralysis with very high mammalian safety.",
+      "eh": "डाइएमाइड्स (क्लोरैंट्रानिलिप्रोल, फ्लूबेंडामाइड) मांसपेशियों के रायनोडीन ग्राही पर कार्य कर Ca2+ असंतुलन से कीट को पंगु बना देते हैं।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which pre-Independence rural reconstruction experiment was initiated in 1921 by Rabindranath Tagore in West Bengal, and which landmark 1948 pilot project in Uttar Pradesh was designed by American town planner Albert Mayer?",
+      "qh": "Which pre-Independence rural reconstruction experiment was initiated in 1921 by Rabindranath Tagore in West Bengal, and which landmark 1948 pilot project in Uttar Pradesh was designed by American town planner Albert Mayer?",
+      "oe": [
+        "Gurgaon Experiment (Tagore) and Marthandam Project (Mayer)",
+        "Sriniketan Experiment (Tagore) and Etawah Pilot Project (Albert Mayer)",
+        "Sevagram Project (Tagore) and Intensive Agricultural District Programme (Mayer)",
+        "Shantiniketan Dairy (Tagore) and Grow More Food Campaign (Mayer)"
+      ],
+      "oh": [
+        "Gurgaon Experiment (Tagore) and Marthandam Project (Mayer)",
+        "Sriniketan Experiment (Tagore) and Etawah Pilot Project (Albert Mayer)",
+        "Sevagram Project (Tagore) and Intensive Agricultural District Programme (Mayer)",
+        "Shantiniketan Dairy (Tagore) and Grow More Food Campaign (Mayer)"
+      ],
+      "a": 1,
+      "ee": "Rabindranath Tagore launched Sriniketan (1921, aided by L.K. Elmhirst); Albert Mayer led the Etawah Pilot Project (1948, UP), which became the direct blueprint for India's Community Development Programme (1952).",
+      "eh": "Rabindranath Tagore launched Sriniketan (1921, aided by L.K. Elmhirst); Albert Mayer led the Etawah Pilot Project (1948, UP), which became the direct blueprint for India's Community Development Programme (1952)."
     },
     {
       "qe": "In Soil Science, which statement accurately describes 'Aonla and bael'?",
@@ -150,304 +150,304 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Role of Pink Leghaemoglobin — The oxygen-sensitive.\nStatement II: Ctrl + Z — Ctrl + Z undoes the.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Role of Pink Leghaemoglobin — The oxygen-sensitive।\nकथन II: Ctrl + Z — Ctrl + Z undoes the।",
+      "sec": "Part I · Agronomy",
+      "qe": "In sprinkler irrigation system design, the statistical index developed by Christiansen (1942) to quantify how evenly water is distributed across the wetted field area is called:",
+      "qh": "फव्वारा (स्प्रिंकलर) सिंचाई प्रणाली डिज़ाइन में गीले खेत पर जल वितरण की एकरूपता मापने हेतु क्रिश्चियनसन (1942) द्वारा विकसित सूचकांक क्या कहलाता है?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "Uniformity Coefficient (Cu)",
+        "Sodium Adsorption Ratio (SAR)",
+        "Conveyance Efficiency (Ec)",
+        "Specific Yield Factor (Sy)"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "Evaluate the following two statements (Plant Pathology):\nStatement I: Eri silkworm — Eri silkworm (Samia ricini) is domesticated, feeds on castor/kesseru leaves, spins an open-ended cocoon (spun rather tha.\nStatement II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — PLANT BREEDING METHODS — SELF & CROSS-POLLI.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Plant Pathology):\nकथन I: Eri silkworm — Eri silkworm (Samia ricini) is domesticated, feeds on castor/kesseru leaves, spins an open-ended cocoon (spun rather tha।\nकथन II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — PLANT BREEDING METHODS — SELF & CROSS-POLLI।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Plant Pathology curriculum.",
-      "eh": "दोनों कथन Plant Pathology पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Plant Pathology"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Multi-Storey / Multi-Tier Cropping — Growing crops of varying.\nStatement II: Gundhi Bug)) — Integrate ICAR.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Multi-Storey / Multi-Tier Cropping — Growing crops of varying।\nकथन II: Gundhi Bug)) — Integrate ICAR।",
-      "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
-      ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Plant Pathology"
-    },
-    {
-      "qe": "In Entomology, which statement accurately describes 'Filamentous actinomycetes'?",
-      "qh": "Entomology के संदर्भ में 'Filamentous actinomycetes' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "For n heterozygous pairs: Gametes = 2^n = 2^3 = 8; F2 genotypes = 3^n = 3^3 = 27; Total F2 combinations = 4^n = 64.",
-        "Actinomycetes (especially Streptomyces species) produce geosmin; they are transitional filamentous bacteria thriving in neutral-to-alka",
-        "APEDA (Ministry of Commerce & Industry) implements NPOP (launched 2001) and regulates the 'India Organic' trademark.",
-        "8, 17, 27, 38,"
-      ],
-      "oh": [
-        "For n heterozygous pairs: Gametes = 2^n = 2^3 = 8; F2 genotypes = 3^n = 3^3 = 27; Total F2 combinations = 4^n = 64.",
-        "Actinomycetes (especially Streptomyces species) produce geosmin; they are transitional filamentous bacteria thriving in neutral-to-alka",
-        "APEDA (Ministry of Commerce & Industry) implements NPOP (launched 2001) and regulates the 'India Organic' trademark.",
-        "8, 17, 27, 38,"
-      ],
-      "a": 1,
-      "ee": "Verified fact: Filamentous actinomycetes — Actinomycetes (especially Streptomyces species) produce geosmin; they are transitional filamentous bacteria thriving in neutral-to-alkaline, well-aerated, dry/warm soils.",
-      "eh": "सत्यापित तथ्य: Filamentous actinomycetes — Actinomycetes (especially Streptomyces species) produce geosmin; they are transitional filamentous bacteria thriving in neutral-to-alkaline, well-aerated, dry/warm soils.",
-      "sec": "Part I · Entomology"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Colchicine — Colchicine (from.\nStatement II: Gundhi Bug)) — Integrate ICAR.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Colchicine — Colchicine (from।\nकथन II: Gundhi Bug)) — Integrate ICAR।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "एकरूपता गुणांक (Cu)",
+        "सोडियम अधिशोषण अनुपात (SAR)",
+        "संवहन दक्षता गुणांक (Ec)",
+        "विशिष्ट उपज कारक (Sy)"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "ee": "Christiansen's Uniformity Coefficient Cu = [1 - (Σ|xi - x̄| / (n * x̄))] x 100%; a well-designed sprinkler layout achieves Cu >= 85%.",
+      "eh": "क्रिश्चियनसन का एकरूपता गुणांक (Cu) स्प्रिंकलर सिंचाई में जल वितरण की समानता मापता है (उत्तम डिज़ाइन हेतु Cu ≥ 85%)।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: <b>Ecological Pyramids — </b> Pyramid of <b>Energy is ALWAYS.\nStatement II: ✓ Exam-Correct Usage — Passive: A hybrid was developed by.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: <b>Ecological Pyramids — </b> Pyramid of <b>Energy is ALWAYS।\nकथन II: ✓ Exam-Correct Usage — Passive: A hybrid was developed by।",
+      "sec": "Part I · Plant Pathology",
+      "qe": "In coconut and arecanut high-density multi-species cropping systems (HDMSCS) developed by CPCRI Kasaragod, black pepper, banana, and cocoa are intercropped primarily to:",
+      "qh": "CPCRI कासरगोड द्वारा विकसित नारियल-सुपारी की सघन बहु-फसली प्रणाली (HDMSCS) में काली मिर्च, केला व कोको की अंतःखेती मुख्यतः किसलिए की जाती है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Replace coconut palms completely",
+        "Eliminate all tree roots",
+        "Harvest multi-tier solar energy",
+        "Prevent monsoon rainfall"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "नारियल पूर्णतः बदलने हेतु",
+        "सभी वृक्ष जड़ें हटाने हेतु",
+        "बहु-स्तरीय सौर ऊर्जा उपयोग हेतु",
+        "मानसून वर्षा रोकने हेतु"
+      ],
+      "a": 2,
+      "ee": "Multi-tier/multi-storey cropping utilizes vertical space, sunlight at different canopy heights, and distinct soil root zones, tripling net farm income per hectare.",
+      "eh": "बहु-स्तरीय (Multi-tier) प्रणाली विभिन्न ऊँचाइयों पर सूर्यप्रकाश और अलग जड़ गहराइयों का उपयोग कर प्रति हेक्टेयर आय बढ़ाती है।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "In farm management income measures, 'Farm Business Income' (representing returns to the farmer's own land, family labour, owned capital, and management) is mathematically defined as:",
+      "qh": "कृषि प्रबंधन के आय मापों में 'कृषि व्यवसाय आय' (Farm Business Income—जो किसान की स्वयं की भूमि, पारिवारिक श्रम, पूंजी व प्रबंधन का प्रतिफल है) गणितीय रूप से किसके बराबर होती है?",
+      "oe": [
+        "Gross Income − Cost B2",
+        "Gross Income − Cost A1/A2",
+        "Gross Income − Cost C2",
+        "Gross Income − Cost C3"
+      ],
+      "oh": [
+        "सकल आय − लागत B2",
+        "सकल आय − लागत A1/A2",
+        "सकल आय − लागत C2",
+        "सकल आय − लागत C3"
+      ],
+      "a": 1,
+      "ee": "Farm Business Income = Gross Income − Cost A1 (or A2 for tenant farmers); Family Labour Income = Gross Income − Cost B2; Net Farm Income = Gross Income − Cost C2.",
+      "eh": "कृषि व्यवसाय आय = सकल आय − लागत A1 (या A2); पारिवारिक श्रम आय = सकल आय − लागत B2; शुद्ध कृषि आय = सकल आय − लागत C2।"
+    },
+    {
+      "sec": "Part I · Entomology",
+      "qe": "In Koch's Postulates used to establish causal proof of a plant disease, which step is IMPOSSIBLE to fulfill directly for obligate biotrophic pathogens such as rusts, powdery mildews, and viruses?",
+      "qh": "पादप रोग का कारक सिद्ध करने हेतु कोच के अभिगृहीतों (Koch's Postulates) का कौन सा चरण रस्ट, चूर्णिल आसिता व विषाणु जैसे अविकल्पी परजीवियों पर सीधे लागू नहीं हो सकता?",
+      "oe": [
+        "Constant host association",
+        "Host symptom reproduction",
+        "Axenic pure culturing",
+        "Pathogen re-isolation"
+      ],
+      "oh": [
+        "पोषी से स्थायी संबद्धता",
+        "पोषी में लक्षण पुनरुत्पादन",
+        "शुद्ध संवर्धन माध्यम में उगाना",
+        "रोगजनक का पुनः पृथक्करण"
+      ],
+      "a": 2,
+      "ee": "Obligate biotrophs (viruses, viroids, phytoplasmas, rusts, powdery mildews, downy mildews) cannot be cultured on synthetic cell-free agar media (Step 2).",
+      "eh": "अविकल्पी परजीवी (विषाणु, फाइटोप्लाज्मा, रस्ट, चूर्णिल आसिता) कृत्रिम अकोशिकीय संवर्धन माध्यम (शुद्ध कल्चर) पर नहीं उगाए जा सकते।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Which cropping system occupies the single largest cultivated area (~10.5 million hectares) across India?",
+      "qh": "भारत में सर्वाधिक कृषि क्षेत्रफल (~10.5 मिलियन हेक्टेयर) में फैली सबसे प्रमुख फसल प्रणाली कौन सी है?",
+      "oe": [
+        "Rice–Rice",
+        "Rice–Wheat",
+        "Soybean–Wheat",
+        "Cotton–Wheat"
+      ],
+      "oh": [
+        "धान–धान",
+        "धान–गेहूँ",
+        "सोयाबीन–गेहूँ",
+        "कपास–गेहूँ"
+      ],
+      "a": 1,
+      "ee": "Rice–Wheat is India's dominant cropping system (~10.5 Mha), concentrated in Punjab, Haryana, Uttar Pradesh, Bihar, and West Bengal.",
+      "eh": "धान–गेहूँ भारत की सबसे बड़ी फसल प्रणाली (~10.5 मिलियन हेक्टेयर) है जो मुख्यतः सिंधु-गंगा के मैदानों में प्रचलित है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which silvicultural operation cuts off the main stem of a tree at a height of 2–3 metres above ground to produce a dense crown of young shoots beyond the reach of browsing livestock (common in Salix/willow and Hardwickia)?",
+      "qh": "Which silvicultural operation cuts off the main stem of a tree at a height of 2–3 metres above ground to produce a dense crown of young shoots beyond the reach of browsing livestock (common in Salix/willow and Hardwickia)?",
+      "oe": [
+        "Coppicing",
+        "Pollarding",
+        "Lopping",
+        "Girdling"
+      ],
+      "oh": [
+        "Coppicing",
+        "Pollarding",
+        "Lopping",
+        "Girdling"
+      ],
+      "a": 1,
+      "ee": "Pollarding cuts at 2–3 m height (safe from grazing); Coppicing cuts near ground level (15–30 cm) to regenerate stump shoots (e.g., Teak, Eucalyptus); Lopping trims side branches for fodder.",
+      "eh": "Pollarding cuts at 2–3 m height (safe from grazing); Coppicing cuts near ground level (15–30 cm) to regenerate stump shoots (e.g., Teak, Eucalyptus); Lopping trims side branches for fodder."
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Which in-situ moisture conservation practice developed by ICRISAT is most recommended for deep Vertisols (black cotton soils) in semi-arid India?",
+      "qh": "अर्ध-शुष्क भारत की गहरी काली मृदाओं (Vertisols) के लिए ICRISAT द्वारा विकसित कौन सी स्व-स्थाने नमी संरक्षण तकनीक सर्वाधिक अनुशंसित है?",
+      "oe": [
+        "Scooping and pitting",
+        "Broad Bed and Furrow (BBF)",
+        "Zingg conservation bench",
+        "Tied ridging in sand"
+      ],
+      "oh": [
+        "स्कूपिंग एवं पिटिंग",
+        "चौड़ी क्यारी एवं कूंड (BBF)",
+        "ज़िंग संरक्षण बेंच",
+        "बलुई मिट्टी में टाइड रिजिंग"
+      ],
+      "a": 1,
+      "ee": "Broad Bed and Furrow (BBF, 120–150 cm bed + 30 cm furrow) improves both in-situ rainwater infiltration and safe drainage of excess runoff in heavy Vertisols.",
+      "eh": "ICRISAT द्वारा विकसित चौड़ी क्यारी एवं कूंड (BBF) प्रणाली काली मिट्टी में नमी संरक्षण और अतिरिक्त जल निकास दोनों करती है।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Secondary dormancy (skotodormancy or thermodormancy) differs from primary dormancy in that secondary dormancy is:",
+      "qh": "द्वितीयक सुसुप्तावस्था (Secondary dormancy) प्राथमिक सुसुप्तावस्था से इस प्रकार भिन्न होती है कि द्वितीयक सुसुप्तावस्था:",
+      "oe": [
+        "Restricted exclusively to hard-coated legumes",
+        "Established on the mother plant before harvest",
+        "Caused solely by an immature embryo",
+        "Induced after shedding by unfavorable environment"
+      ],
+      "oh": [
+        "केवल कठोर बीजावरण वाले दलहनों में होती है",
+        "कटाई से पूर्व मातृ पौधे पर ही बन जाती है",
+        "केवल अपरिपक्व भ्रूण के कारण होती है",
+        "पकने के बाद प्रतिकूल पर्यावरण से प्रेरित होती है"
+      ],
+      "a": 3,
+      "ee": "Primary dormancy develops on the mother plant prior to dispersal, whereas secondary dormancy is induced in non-dormant imbibed seeds exposed to adverse temperature, darkness, or anoxia.",
+      "eh": "प्राथमिक सुसुप्तावस्था मातृ पौधे पर विकसित होती है, जबकि द्वितीयक सुसुप्तावस्था कटाई के बाद प्रतिकूल ताप/अंधकार से प्रेरित होती है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Find the average of the five numbers: 81, 84, 87, 90, and 93.",
+      "qh": "पाँच संख्याओं 81, 84, 87, 90 और 93 का औसत ज्ञात कीजिए।",
+      "oe": [
+        "87",
+        "90",
+        "84",
+        "93"
+      ],
+      "oh": [
+        "87",
+        "90",
+        "84",
+        "93"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 87.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 87।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: <b>Gandhian Era — </b> <b>Champaran (1917)</b> (Indigo.\nStatement II: Problem — A 1-ha Crop + Dairy + Poultry IFS model incurs ₹1,20,000 total.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: <b>Gandhian Era — </b> <b>Champaran (1917)</b> (Indigo।\nकथन II: Problem — A 1-ha Crop + Dairy + Poultry IFS model incurs ₹1,20,000 total।",
+      "sec": "Part I · Plant Pathology",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Cereals are deficient in Lysine (and tryptophan in maize) while rich in methionine; conversely, legumes/pulses are rich in lysine but limiting in sulfur am\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"अनाज लाइसिन में कमी वाले (मेथियोनीन में समृद्ध) होते हैं, जबकि दलहन लाइसिन में समृद्ध और मेथियोनीन में सीमित होते हैं।\"?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "Transmits shortwave sunlight and traps longwave heat",
+        "Bhagwa",
+        "LD50 dose",
+        "Lysine"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Plant Pathology"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Lac Culture — Natural resin secreted by scale insect Kerria.\nStatement II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — KHARIF CEREALS — RICE, MAIZE, SORGHUM & PEA.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Lac Culture — Natural resin secreted by scale insect Kerria।\nकथन II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — KHARIF CEREALS — RICE, MAIZE, SORGHUM & PEA।",
-      "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
-      ],
-      "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "लघुतरंग धूप अंदर भेजकर दीर्घतरंग ऊष्मा रोकती है",
+        "भगवा",
+        "LD50 खुराक",
+        "लाइसिन"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Plant Pathology"
+      "ee": "Verified concept: Lysine — Cereals are deficient in Lysine (and tryptophan in maize) while rich in methionine; conversely, legumes/pulses are rich in lysine but limiting in sulfur amino acids (methionine/cysteine).",
+      "eh": "सत्यापित तथ्य: लाइसिन — अनाज लाइसिन में कमी वाले (मेथियोनीन में समृद्ध) होते हैं, जबकि दलहन लाइसिन में समृद्ध और मेथियोनीन में सीमित होते हैं।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: ✗ Wrong — Store the wheat grains properly lest moisture may not.\nStatement II: chord = 12 cm. By Pythagoras — r = √(12² + 5²) = √(144 + 25) = 13 cm.  •  Q21:.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: ✗ Wrong — Store the wheat grains properly lest moisture may not।\nकथन II: chord = 12 cm. By Pythagoras — r = √(12² + 5²) = √(144 + 25) = 13 cm.  •  Q21:।",
+      "sec": "Part I · Soil Science",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Azadirachtin, Azadirachtin (limonoid from neem kernels) disrupts ecdysone/moulting and deters feeding; Pyrethrum comes from Chrysanthemum c.\nStatement II: Soil microbial biomass is characterized as Electronic National Agriculture Market (e-NAM), implemented by SFAC (Small Farmers' Agribusiness Consortium), integrates.",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: एज़ाडिरेक्टिन के संदर्भ में, एज़ाडिरेक्टिन (नीम बीज से) कीटों में निर्मोचन (एक्डाइसोन) व भक्षण रोकता है; पाइरेथ्रम गुलदाउदी फूलों से प्राप्त होता है।।\nकथन II: मृदा सूक्ष्मजीवी बायोमास की मुख्य विशेषता राष्ट्रीय कृषि बाजार (e-NAM), SFAC द्वारा संचालित एक ऑनलाइन ट्रेडिंग पोर्टल है जो APMC मंडियों को एकीकृत करता है। है।",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
         "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Statement I is incorrect, Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct, Statement II is incorrect"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "कथन I और कथन II दोनों सही हैं",
+        "कथन I गलत है, कथन II सही है",
+        "कथन I और कथन II दोनों गलत हैं",
+        "कथन I सही है, कथन II गलत है"
+      ],
+      "a": 3,
+      "ee": "Statement I is correct (Azadirachtin); Statement II mismatches e-NAM onto Soil microbial biomass.",
+      "eh": "कथन I सही है (एज़ाडिरेक्टिन); कथन II में ई-नाम (e-NAM) की विशेषता मृदा सूक्ष्मजीवी बायोमास पर गलत जोड़ी गई है।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "In plant-pathogenic bacteria, which specialized cell-wall-less prokaryotes are restricted to PHLOEM sieve tubes, transmitted by leafhoppers/planthoppers, and cause phyllody and little leaf?",
+      "qh": "पादप रोगजनक प्रोकैरियोट्स में वे कौन से कोशिका-भित्ति-रहित सूक्ष्मजीव हैं जो फ्लोएम चालनी नलिकाओं में रहते हैं, फुदकों से फैलते हैं और फाइलोडी व लिटिल लीफ रोग करते हैं?",
+      "oe": [
+        "Spiroplasmas",
+        "Phytoplasmas",
+        "Fastidious bacteria",
+        "Rickettsia-like organisms"
+      ],
+      "oh": [
+        "स्पाइरोप्लाज्मा",
+        "फाइटोप्लाज्मा",
+        "फास्टीडियस जीवाणु",
+        "रिकेट्सिया-सदृश जीव"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "ee": "Phytoplasmas (formerly MLOs; pleomorphic, wall-less, non-culturable, tetracycline-sensitive) inhabit phloem and cause sesame phyllody, brinjal little leaf, and sandal spike; Spiroplasmas are helical and culturable.",
+      "eh": "फाइटोप्लाज्मा (पूर्व नाम MLO) कोशिका-भित्ति-रहित, फ्लोएम-निवासी व टेट्रासाइक्लिन-संवेदनशील जीव हैं जो तिल फाइलोडी व बैंगन लिटिल लीफ करते हैं।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Trap 3 — External angle bisector meeting angle is 90° − ∠A/2.\nStatement II: Liebig's Law of the Minimum (1840) — Crop yield is limited by.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Trap 3 — External angle bisector meeting angle is 90° − ∠A/2।\nकथन II: Liebig's Law of the Minimum (1840) — Crop yield is limited by।",
+      "sec": "Part I · Seed Science",
+      "qe": "An agricultural sprayer is marked at Rs. 1200 and sold at a discount of 10%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 1200 है और इसे 10% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Rs. 1120",
+        "Rs. 1050",
+        "Rs. 1080",
+        "Rs. 1150"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Rs. 1120",
+        "Rs. 1050",
+        "Rs. 1080",
+        "Rs. 1150"
+      ],
+      "a": 2,
+      "ee": "SP = MP × (100 − 10)/100 = 1200 × 90/100 = Rs. 1080.",
+      "eh": "विक्रय मूल्य = 1200 × 90/100 = Rs. 1080।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "In aerobic cellular respiration, Glycolysis (EMP pathway) occurs in the cytosol and converts one glucose molecule into two pyruvate molecules with a direct net yield of:",
+      "qh": "वायवीय कोशिकीय श्वसन में, ग्लाइकोलाइसिस (EMP पथ) कोशिकाद्रव्य में संपन्न होता है और एक ग्लूकोज अणु को दो पाइरूवेट में बदलकर प्रत्यक्ष शुद्ध लाभ के रूप में देता है:",
+      "oe": [
+        "2 ATP and 2 NADH",
+        "4 ATP and 4 NADH",
+        "2 ATP and 6 NADH",
+        "36 ATP and 2 FADH2"
+      ],
+      "oh": [
+        "2 ATP और 2 NADH",
+        "4 ATP और 4 NADH",
+        "2 ATP और 6 NADH",
+        "36 ATP और 2 FADH2"
+      ],
+      "a": 0,
+      "ee": "Glycolysis consumes 2 ATP in the preparatory phase and generates 4 ATP + 2 NADH in the payoff phase, giving a net direct yield of 2 ATP + 2 NADH + 2 pyruvate.",
+      "eh": "ग्लाइकोलाइसिस में 2 ATP खर्च होते हैं तथा 4 ATP व 2 NADH बनते हैं, जिससे शुद्ध प्रत्यक्ष लाभ 2 ATP + 2 NADH + 2 पाइरूवेट होता है।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "In Factor–Factor analysis, the locus of all points on successive isoquants where the Marginal Rate of Technical Substitution (MRTS) equals either zero or infinity—bounding the economic region of production—is known as:",
+      "qh": "कारक-कारक विश्लेषण में क्रमिक सम-उत्पाद वक्रों पर उन बिंदुओं को जोड़ने वाली रेखाएँ जहाँ MRTS शून्य या अनंत होता है और जो उत्पादन के आर्थिक क्षेत्र की सीमा तय करती हैं, क्या कहलाती हैं?",
+      "oe": [
+        "Expansion path",
+        "Isoclines",
+        "Iso-cost lines",
+        "Ridge lines"
+      ],
+      "oh": [
+        "विस्तार पथ",
+        "आइसोक्लाइन्स",
+        "सम-लागत रेखाएँ",
+        "रिज लाइन्स"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Plant Pathology"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Switzerland — ISTA (founded 1924).\nStatement II: Exam-Hall Smart Method (15–20 Sec) — 3/6 = 2/k = 7/14 ⇒ 1/2 =.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Switzerland — ISTA (founded 1924)।\nकथन II: Exam-Hall Smart Method (15–20 Sec) — 3/6 = 2/k = 7/14 ⇒ 1/2 =।",
-      "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
-      ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Soil Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Sprayer Classification by Volume — High Volume (>400 L/ha.\nStatement II: of pollination (Self-pollinated — rice, wheat, barley, chickpea,.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Sprayer Classification by Volume — High Volume (>400 L/ha।\nकथन II: of pollination (Self-pollinated — rice, wheat, barley, chickpea,।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Soil Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Liebig's Law of the Minimum (1840) — Crop yield is limited by.\nStatement II: Section 5 — Notification of.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Liebig's Law of the Minimum (1840) — Crop yield is limited by।\nकथन II: Section 5 — Notification of।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agronomy):\nStatement I: number series — 8, 17, 27, 38,.\nStatement II: Precipitate Ca2+ and Mg2+, raising SAR — Excess CO3²⁻ and HCO3⁻ precipitate Ca2+ and Mg2+ as insoluble carbonates, increasing the relative proportion of Na+ (SAR.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agronomy):\nकथन I: number series — 8, 17, 27, 38,।\nकथन II: Precipitate Ca2+ and Mg2+, raising SAR — Excess CO3²⁻ and HCO3⁻ precipitate Ca2+ and Mg2+ as insoluble carbonates, increasing the relative proportion of Na+ (SAR।",
-      "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Agronomy curriculum.",
-      "eh": "दोनों कथन Agronomy पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Voice & Direct-Indirect Speech — All Exam Exception.\nStatement II: number series — 19, 39, 60, 82,.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Voice & Direct-Indirect Speech — All Exam Exception।\nकथन II: number series — 19, 39, 60, 82,।",
-      "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Plant Pathology"
+      "ee": "Ridge lines join points on isoquants where MPP of one input is zero (MRTS = 0 or ∞), enclosing the rational economic region of input substitution; Expansion path connects least-cost points.",
+      "eh": "रिज लाइन्स उन बिंदुओं को जोड़ती हैं जहाँ एक आदान का MPP शून्य (MRTS = 0 या ∞) होता है और आर्थिक क्षेत्र की सीमा बनाती हैं।"
     },
     {
       "qe": "In Plant Pathology, which statement accurately describes 'About 10 to 100 times higher'?",
@@ -470,44 +470,44 @@
       "sec": "Part I · Plant Pathology"
     },
     {
-      "qe": "Which Agronomy concept or standard is correctly defined as: \"Staggered Sowing:\"?",
-      "qh": "Agronomy की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Staggered Sowing:\"?",
+      "sec": "Part I · Agronomy",
+      "qe": "In the Quincunx (diagonal) system of orchard layout, an extra short-duration 'filler' tree (such as papaya, phalsa, or banana) is planted specifically:",
+      "qh": "बाग विन्यास की क्विनकंक्स (विकर्ण) प्रणाली में एक अतिरिक्त अल्पकालीन 'पूरक' वृक्ष (जैसे पपीता, फालसा या केला) विशेष रूप से कहाँ लगाया जाता है?",
       "oe": [
-        "Caryopsis",
-        "Precipitate Ca2+ and Mg2+, raising SAR",
-        "Wilting Point",
-        "SYNCHRONIZATION OF FLOWERING (NICKING)"
+        "Along the outer boundary fence",
+        "At the center of each square",
+        "Between two contour bunds",
+        "At the corners of a hexagon"
       ],
       "oh": [
-        "Caryopsis",
-        "Precipitate Ca2+ and Mg2+, raising SAR",
-        "Wilting Point",
-        "SYNCHRONIZATION OF FLOWERING (NICKING)"
+        "बाहरी सीमा बाड़ के साथ",
+        "प्रत्येक वर्ग के केंद्र में",
+        "दो समोच्च मेड़ों के बीच",
+        "षट्कोण के कोनों पर"
       ],
-      "a": 3,
-      "ee": "Correct answer: SYNCHRONIZATION OF FLOWERING (NICKING) (Staggered Sowing:).",
-      "eh": "सही उत्तर: SYNCHRONIZATION OF FLOWERING (NICKING) (Staggered Sowing:)।",
-      "sec": "Part I · Agronomy"
+      "a": 1,
+      "ee": "Quincunx adds a temporary filler tree at the center of each square of four permanent trees, nearly doubling initial plant population and generating early orchard income.",
+      "eh": "क्विनकंक्स प्रणाली में चार स्थायी वृक्षों से बने प्रत्येक वर्ग के केंद्र में एक पूरक वृक्ष लगाया जाता है, जिससे प्रारंभिक आय मिलती है।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: of pollination (Self-pollinated — rice, wheat, barley, chickpea,.\nStatement II: Colchicine (C₂₂H₂₅NO₆) — Alkaloid extracted from Colchicum.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: of pollination (Self-pollinated — rice, wheat, barley, chickpea,।\nकथन II: Colchicine (C₂₂H₂₅NO₆) — Alkaloid extracted from Colchicum।",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Fluorescent pseudomonads (Pseudomonas fluorescens) deprive soil-borne fungal pathogens of bioavailable iron in the rhizosphere by secreting:",
+      "qh": "फ्लोरेसेंट स्यूडोमोनास (Pseudomonas fluorescens) जड़ क्षेत्र में क्या स्रावित करके मृदा-जनित कवक रोगजनकों को उपलब्ध लोहे से वंचित करता है?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "Phytoalexins (pisatin)",
+        "Gibberellins (GA3)",
+        "Siderophores (pyoverdine)",
+        "Mycotoxins (aflatoxin)"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "फाइटोएलेक्सिन (पिसाटिन)",
+        "जिबरेलिन (GA3)",
+        "साइडेरोफोर्स (पायोवरडाइन)",
+        "माइकोटॉक्सिन (एफ्लाटॉक्सिन)"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Genetics & Breeding"
+      "ee": "Siderophores are high-affinity iron-chelating pigments (e.g., pyoverdine/pseudobactin) that sequester Fe³⁺ for P. fluorescens, starving competing fungal pathogens.",
+      "eh": "साइडेरोफोर्स (पायोवरडाइन) उच्च बंधुता वाले लौह-कीलेट यौगिक हैं जो लोहे को बाँधकर रोगजनक कवकों को उससे वंचित कर देते हैं।"
     }
   ]
 }

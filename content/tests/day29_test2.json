@@ -10,24 +10,24 @@
   "duration_seconds": 1200,
   "questions": [
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: ✓ Exam-Correct Usage — He has a little knowledge of genetics, so.\nStatement II: Core Concept — Trailing zeros in a product equal the sum of trailing.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: ✓ Exam-Correct Usage — He has a little knowledge of genetics, so।\nकथन II: Core Concept — Trailing zeros in a product equal the sum of trailing।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "[ARD] In a 4-stroke Compression Ignition (Diesel) tractor engine, what enters the cylinder during the Suction (Intake) stroke?",
+      "qh": "[ARD] In a 4-stroke Compression Ignition (Diesel) tractor engine, what enters the cylinder during the Suction (Intake) stroke?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Air-fuel mixture from a carburettor",
+        "Pure air ONLY",
+        "Pure diesel fuel ONLY",
+        "Exhaust gas"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Air-fuel mixture from a carburettor",
+        "Pure air ONLY",
+        "Pure diesel fuel ONLY",
+        "Exhaust gas"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 1,
+      "ee": "Diesel engines draw pure air during intake, compress it to high temperature, and inject atomized diesel near Top Dead Centre (compression ignition).",
+      "eh": "Diesel engines draw pure air during intake, compress it to high temperature, and inject atomized diesel near Top Dead Centre (compression ignition)."
     },
     {
       "qe": "A sum of Rs. 1500 is divided between Ram and Shyam in the ratio 5 : 7. Find Ram's share.",
@@ -50,24 +50,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Concept — Total Distance = 140 + 160 = 300 m. Relative.\nStatement II: Consecutive Product Rule — Product of k consecutive integers.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Concept — Total Distance = 140 + 160 = 300 m. Relative।\nकथन II: Consecutive Product Rule — Product of k consecutive integers।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "[English — Cloze] Fill in the blank: 'Unverified rumours about bank solvency can quickly ______ panic withdrawals among depositors.'",
+      "qh": "[English — Cloze] Fill in the blank: 'Unverified rumours about bank solvency can quickly ______ panic withdrawals among depositors.'",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "allay",
+        "precipitate",
+        "prevent",
+        "pacify"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "allay",
+        "precipitate",
+        "prevent",
+        "pacify"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "ee": "'Precipitate' means to trigger or bring about suddenly—fitting panic bank runs.",
+      "eh": "'Precipitate' means to trigger or bring about suddenly—fitting panic bank runs."
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 2600 and sold at a discount of 20%. Find its selling price.",
@@ -90,24 +90,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Concept — Trailing zeros in a product equal the sum of trailing.\nStatement II: Mustard Quality Standards — Standard mustard oil has high.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Concept — Trailing zeros in a product equal the sum of trailing।\nकथन II: Mustard Quality Standards — Standard mustard oil has high।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "For an inferior agricultural commodity (such as coarse millet replaced by wheat/rice as household earnings rise), the Income Elasticity of Demand (Ey) is strictly:",
+      "qh": "किसी निम्नस्तरीय (Inferior) कृषि वस्तु के लिए—जिसे आय बढ़ने पर उपभोक्ता बेहतर अनाज से प्रतिस्थापित कर देते हैं—मांग की आय लोच (Ey) कैसी होती है?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "Greater than one",
+        "Equal to zero",
+        "Less than zero",
+        "Between zero and one"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "एक से अधिक",
+        "शून्य के बराबर",
+        "शून्य से कम",
+        "शून्य और एक के बीच"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 2,
+      "ee": "Income elasticity Ey < 0 for inferior goods (demand falls as income rises), 0 < Ey < 1 for necessities, and Ey > 1 for luxury goods.",
+      "eh": "निम्नस्तरीय वस्तुओं के लिए आय लोच ऋणात्मक (Ey < 0), आवश्यक वस्तुओं के लिए 0 से 1 के बीच और विलासिता वस्तुओं के लिए Ey > 1 होती है।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 63 m long and 30 m wide. What is its area (in sq. m)?",
@@ -130,24 +130,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Consecutive Product Rule — Product of k consecutive integers.\nStatement II: Ovule Fate — Outer integument.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Consecutive Product Rule — Product of k consecutive integers।\nकथन II: Ovule Fate — Outer integument।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "[Reasoning] Statements: Some soils are sandy. Some sandy are porous. Conclusions: I. Some soils are porous. II. No soil is porous.",
+      "qh": "[Reasoning] Statements: Some soils are sandy. Some sandy are porous. Conclusions: I. Some soils are porous. II. No soil is porous.",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Only II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "ee": "No definite relation exists between soils and porous; I ('Some') and II ('No') form a valid complementary Either–Or pair.",
+      "eh": "No definite relation exists between soils and porous; I ('Some') and II ('No') form a valid complementary Either–Or pair."
     },
     {
       "qe": "Find the average of the five numbers: 210, 215, 220, 225, and 230.",
@@ -190,64 +190,64 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Area(ΔADE) — Area(Trapezium DBCE)..\nStatement II: Exam-Hall Smart Method (15–20 Sec) — ×3 in 4 yrs ⇒ ×3³ (=.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Area(ΔADE) — Area(Trapezium DBCE).।\nकथन II: Exam-Hall Smart Method (15–20 Sec) — ×3 in 4 yrs ⇒ ×3³ (=।",
+      "sec": "Part II · Static GK",
+      "qe": "[Quant] A car covers 180 km at 60 km/h and returns the same 180 km at 30 km/h. What is its average speed?",
+      "qh": "[Quant] A car covers 180 km at 60 km/h and returns the same 180 km at 30 km/h. What is its average speed?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "40 km/h",
+        "42 km/h",
+        "48 km/h",
+        "50 km/h"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Ovule Fate — Outer integument.\nStatement II: — composition 5 — 5:50 (5 lb CuSO₄ : 5 lb Quick Lime : 50 gal.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Ovule Fate — Outer integument।\nकथन II: — composition 5 — 5:50 (5 lb CuSO₄ : 5 lb Quick Lime : 50 gal।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "40 km/h",
+        "42 km/h",
+        "48 km/h",
+        "50 km/h"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "ee": "Equal distances ⇒ Average speed = 2xy/(x+y) = (2×60×30)/90 = 40 km/h.",
+      "eh": "Equal distances ⇒ Average speed = 2xy/(x+y) = (2×60×30)/90 = 40 km/h."
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Remainders) — Divisors a,b,c leave.\nStatement II: Problem — A plough exerts a draft force of 450 kgf while pulled at a speed.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Remainders) — Divisors a,b,c leave।\nकथन II: Problem — A plough exerts a draft force of 450 kgf while pulled at a speed।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "[ESI] Which measure of unemployment used by NSO in the Periodic Labour Force Survey (PLFS) classifies a person as unemployed if they did not get even ONE HOUR of work on any day during the reference week?",
+      "qh": "[ESI] Which measure of unemployment used by NSO in the Periodic Labour Force Survey (PLFS) classifies a person as unemployed if they did not get even ONE HOUR of work on any day during the reference week?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Usual Principal Status (UPS — 365 days)",
+        "Current Weekly Status (CWS — 7 days)",
+        "Disguised Unemployment",
+        "Seasonal Underemployment"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Usual Principal Status (UPS — 365 days)",
+        "Current Weekly Status (CWS — 7 days)",
+        "Disguised Unemployment",
+        "Seasonal Underemployment"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "a": 1,
+      "ee": "CWS uses a 7-day reference window (unemployed if <1 hour work in the entire week); UPS uses a 365-day majority-time criterion.",
+      "eh": "CWS uses a 7-day reference window (unemployed if <1 hour work in the entire week); UPS uses a 365-day majority-time criterion."
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Find the Simple Interest on Rs. 17500 at 7% per annum for 6 years.",
+      "qh": "Rs. 17500 पर 7% वार्षिक ब्याज की दर से 6 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "oe": [
+        "Rs. 7470",
+        "Rs. 8575",
+        "Rs. 7300",
+        "Rs. 7350"
+      ],
+      "oh": [
+        "Rs. 7470",
+        "Rs. 8575",
+        "Rs. 7300",
+        "Rs. 7350"
+      ],
+      "a": 3,
+      "ee": "SI = (P × R × T)/100 = (17500 × 7 × 6)/100 = Rs. 7350.",
+      "eh": "साधारण ब्याज = (17500 × 7 × 6)/100 = Rs. 7350।"
     },
     {
       "qe": "Find the average of the five numbers: 194, 195, 196, 197, and 198.",
@@ -370,24 +370,24 @@
       "sec": "Part II · English"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: mung, arhar) — Bruchids lay white.\nStatement II: Ideotype Concept (C.M. Donald, 1968) — A biological model.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: mung, arhar) — Bruchids lay white।\nकथन II: Ideotype Concept (C.M. Donald, 1968) — A biological model।",
+      "sec": "Part II · Static GK",
+      "qe": "According to NABARD's All India Rural Financial Inclusion Survey (NAFIS 2021-22, released October 2024), what happened to the share of rural households accessing credit from INSTITUTIONAL sources and average monthly income of agricultural households compared to NAFIS 2016-17?",
+      "qh": "According to NABARD's All India Rural Financial Inclusion Survey (NAFIS 2021-22, released October 2024), what happened to the share of rural households accessing credit from INSTITUTIONAL sources and average monthly income of agricultural households compared to NAFIS 2016-17?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Institutional credit share among indebted agricultural households rose significantly (to ~75.5% from ~60.5%), and average monthly income of agricultural households rose to Rs 13,661 (from Rs 8,931 in 2016-17)",
+        "Non-institutional moneylenders increased their share to 85%",
+        "KCC penetration dropped to zero",
+        "Only urban households were surveyed in NAFIS 2021-22"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Institutional credit share among indebted agricultural households rose significantly (to ~75.5% from ~60.5%), and average monthly income of agricultural households rose to Rs 13,661 (from Rs 8,931 in 2016-17)",
+        "Non-institutional moneylenders increased their share to 85%",
+        "KCC penetration dropped to zero",
+        "Only urban households were surveyed in NAFIS 2021-22"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "a": 0,
+      "ee": "NAFIS 2021-22 (released Oct 2024, covering 1 lakh rural households) confirmed strong financial deepening: institutional credit share jumped to ~75.5% and average monthly agricultural household income rose ~53% to Rs 13,661 (all rural households Rs 12,698).",
+      "eh": "NAFIS 2021-22 (released Oct 2024, covering 1 lakh rural households) confirmed strong financial deepening: institutional credit share jumped to ~75.5% and average monthly agricultural household income rose ~53% to Rs 13,661 (all rural households Rs 12,698)."
     },
     {
       "qe": "In a row of agriculture trainees, Ravi is 35th from the left end and 49th from the right end. How many trainees are in the row?",

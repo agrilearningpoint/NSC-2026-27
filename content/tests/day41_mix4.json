@@ -110,24 +110,24 @@
       "sec": "Part I · Genetics & Breeding"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Exorista bombycis — Exorista bombycis (Tachinidae) is the Indian Uzi fly parasitizing silkworms; Eublemma amabilis and Holcocera pulverea ar.\nStatement II: Sexual recombination on alternate host — Barberry is the alternate host of Puccinia graminis where sexual reproduction (aecial stage) generates new virulent phys.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Exorista bombycis — Exorista bombycis (Tachinidae) is the Indian Uzi fly parasitizing silkworms; Eublemma amabilis and Holcocera pulverea ar।\nकथन II: Sexual recombination on alternate host — Barberry is the alternate host of Puccinia graminis where sexual reproduction (aecial stage) generates new virulent phys।",
+      "sec": "Part I · Seed Science",
+      "qe": "Calculate the approximate seed rate required for Direct Seeded Rice (DSR) vs. System of Rice Intensification (SRI) per hectare:",
+      "qh": "Calculate the approximate seed rate required for Direct Seeded Rice (DSR) vs. System of Rice Intensification (SRI) per hectare:",
       "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "DSR: 5 kg/ha | SRI: 80 kg/ha",
+        "DSR: 25–30 kg/ha (drilled) to 60–80 kg/ha (broadcast) | SRI: 5–7 kg/ha",
+        "DSR: 150 kg/ha | SRI: 100 kg/ha",
+        "Both strictly require 100 kg/ha"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "DSR: 5 kg/ha | SRI: 80 kg/ha",
+        "DSR: 25–30 kg/ha (drilled) to 60–80 kg/ha (broadcast) | SRI: 5–7 kg/ha",
+        "DSR: 150 kg/ha | SRI: 100 kg/ha",
+        "Both strictly require 100 kg/ha"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "SRI uses single-seedling wide spacing requiring just 5–7 kg/ha, whereas drilled DSR uses ~25–30 kg/ha (broadcast up to 60–80 kg/ha).",
+      "eh": "SRI uses single-seedling wide spacing requiring just 5–7 kg/ha, whereas drilled DSR uses ~25–30 kg/ha (broadcast up to 60–80 kg/ha)."
     },
     {
       "qe": "What is the unit digit of (18)^18?",
@@ -250,64 +250,64 @@
       "sec": "Part I · Entomology"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Sexual recombination on alternate host'?",
-      "qh": "Agronomy के संदर्भ में 'Sexual recombination on alternate host' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "Regarding Core Principle & related animal standards, identify the INCORRECTly matched pair:",
+      "qh": "Core Principle और संबंधित animal मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Chytridiomycota (chytrids like Synchytrium endobioticum and Olpidium) are true fungi (chitin walls) uniquely retaining a single posteri",
-        "Xanthomonas oryzae",
-        "Emerson's red drop (>680 nm) and enhancement effect proved that two distinct pigment systems (PS-I absorbing up to 700 nm and PS-II up ",
-        "Barberry is the alternate host of Puccinia graminis where sexual reproduction (aecial stage) generates new virulent physiologic races."
+        "Sodic/Alkali soil (Black alkali) — Int Sum = (n−2)180° | Ext = 360°/n |",
+        "Regular Polygon (n) — Int Sum = (n−2)180° | Ext = 360°/n |",
+        "Trap 3 — For 1st year only, CI = SI (if compounded annually);",
+        "Core Principle — Few/Little = Almost None (negative) | A few/A little"
       ],
       "oh": [
-        "Chytridiomycota (chytrids like Synchytrium endobioticum and Olpidium) are true fungi (chitin walls) uniquely retaining a single posteri",
-        "Xanthomonas oryzae",
-        "Emerson's red drop (>680 nm) and enhancement effect proved that two distinct pigment systems (PS-I absorbing up to 700 nm and PS-II up ",
-        "Barberry is the alternate host of Puccinia graminis where sexual reproduction (aecial stage) generates new virulent physiologic races."
-      ],
-      "a": 3,
-      "ee": "Verified fact: Sexual recombination on alternate host — Barberry is the alternate host of Puccinia graminis where sexual reproduction (aecial stage) generates new virulent physiologic races.",
-      "eh": "सत्यापित तथ्य: Sexual recombination on alternate host — Barberry is the alternate host of Puccinia graminis where sexual reproduction (aecial stage) generates new virulent physiologic races.",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "Which Seed Science concept or standard is correctly defined as: \"SSR (Simple Sequence Repeats / microsatellites) are PCR-based, co-dominant, multi-allelic, and highly reproducible; RAPD and AFLP are dominant, w\"?",
-      "qh": "Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"SSR (Simple Sequence Repeats / microsatellites) are PCR-based, co-dominant, multi-allelic, and highly reproducible; RAPD and AFLP are dominant, w\"?",
-      "oe": [
-        "Ratna and Arka Anmol",
-        "SSR markers",
-        "Campoletis chlorideae",
-        "Plasmogamy -> Karyogamy -> Meiosis"
-      ],
-      "oh": [
-        "Ratna and Arka Anmol",
-        "SSR markers",
-        "Campoletis chlorideae",
-        "Plasmogamy -> Karyogamy -> Meiosis"
-      ],
-      "a": 1,
-      "ee": "Correct answer: SSR markers (SSR (Simple Sequence Repeats / microsatellites) are PCR-based, co-dominant, multi-allelic, and highly reproducible; RAPD and AFLP are dominant, while RFLP is non-PCR hybridization-based.).",
-      "eh": "सही उत्तर: SSR markers (SSR (Simple Sequence Repeats / microsatellites) are PCR-based, co-dominant, multi-allelic, and highly reproducible; RAPD and AFLP are dominant, while RFLP is non-PCR hybridization-based.)।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agronomy):\nStatement I: 77 percent — Walkley-Black oxidizes about 77% of total organic carbon using heat of dilution alone, so a recovery correction factor o.\nStatement II: NPW > 0, BCR > 1, IRR > r — Economic viability criteria: NPW > 0, BCR > 1, and IRR > opportunity cost of capital / discount rate (r)..",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agronomy):\nकथन I: 77 percent — Walkley-Black oxidizes about 77% of total organic carbon using heat of dilution alone, so a recovery correction factor o।\nकथन II: NPW > 0, BCR > 1, IRR > r — Economic viability criteria: NPW > 0, BCR > 1, and IRR > opportunity cost of capital / discount rate (r).।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Sodic/Alkali soil (Black alkali) — Int Sum = (n−2)180° | Ext = 360°/n |",
+        "Regular Polygon (n) — Int Sum = (n−2)180° | Ext = 360°/n |",
+        "Trap 3 — For 1st year only, CI = SI (if compounded annually);",
+        "Core Principle — Few/Little = Almost None (negative) | A few/A little"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Agronomy curriculum.",
-      "eh": "दोनों कथन Agronomy पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "ee": "'Sodic/Alkali soil (Black alkali)' is mismatched; its actual specification is: pH >8.5, EC <4 dS/m, ESP >15 →.",
+      "eh": "'Sodic/Alkali soil (Black alkali)' गलत सुमेलित है; सही विवरण: pH >8.5, EC <4 dS/m, ESP >15 →।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the unit digit of (33)^18?",
+      "qh": "(33)^18 का इकाई अंक (Unit Digit) क्या होगा?",
+      "oe": [
+        "4",
+        "2",
+        "7",
+        "9"
+      ],
+      "oh": [
+        "4",
+        "2",
+        "7",
+        "9"
+      ],
+      "a": 3,
+      "ee": "Cyclicity of 3 is 4. 18 mod 4 = 2 -> unit digit = 9.",
+      "eh": "इकाई अंक चक्र 4 है -> (33)^18 का इकाई अंक = 9।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "In Mendel's garden pea (Pisum sativum) experiments, how many pairs of contrasting characters did he study and how many chromosomes (2n) does pea possess?",
+      "qh": "मेंडल ने उद्यान मटर (Pisum sativum) में कितने विपरीत लक्षण जोड़ों का अध्ययन किया था और मटर में द्विगुणित गुणसूत्र संख्या (2n) कितनी होती है?",
+      "oe": [
+        "5 pairs; 2n = 12",
+        "7 pairs; 2n = 16",
+        "14 pairs; 2n = 14",
+        "7 pairs; 2n = 14"
+      ],
+      "oh": [
+        "5 जोड़े; 2n = 12",
+        "7 जोड़े; 2n = 16",
+        "14 जोड़े; 2n = 14",
+        "7 जोड़े; 2n = 14"
+      ],
+      "a": 3,
+      "ee": "Mendel studied 7 contrasting traits in Pisum sativum (2n = 14, haploid n = 7; located on 4 different chromosomes: 1, 4, 5, and 7).",
+      "eh": "मेंडल ने मटर (2n = 14) में 7 जोड़े विपरीत लक्षणों का अध्ययन किया था।"
     },
     {
       "qe": "Find the average of the five numbers: 115, 120, 125, 130, and 135.",

@@ -10,24 +10,24 @@
   "duration_seconds": 1200,
   "questions": [
     {
-      "qe": "Evaluate the following two statements (Static GK):\nStatement I: modern beekeeping; A. dorsata is the wild rock bee.  •  Q33 — (B) ICAR–NDRI Karnal.\nStatement II: Windbreaks vs Shelterbelts — A Windbreak is 1–2 rows of trees.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Static GK):\nकथन I: modern beekeeping; A. dorsata is the wild rock bee.  •  Q33 — (B) ICAR–NDRI Karnal।\nकथन II: Windbreaks vs Shelterbelts — A Windbreak is 1–2 rows of trees।",
+      "sec": "Part II · Static GK",
+      "qe": "[ARD] Which marine fishing zone is reserved exclusively for traditional non-mechanized and small artisanal fishers under Indian state Marine Fishing Regulation Acts?",
+      "qh": "[ARD] Which marine fishing zone is reserved exclusively for traditional non-mechanized and small artisanal fishers under Indian state Marine Fishing Regulation Acts?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "0 to 5–10 km (or up to 3–5 nautical miles) inshore belt",
+        "12 to 200 nautical miles EEZ",
+        "Beyond 200 nautical miles High Seas",
+        "50 to 100 nautical miles"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "0 to 5–10 km (or up to 3–5 nautical miles) inshore belt",
+        "12 to 200 nautical miles EEZ",
+        "Beyond 200 nautical miles High Seas",
+        "50 to 100 nautical miles"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Static GK curriculum.",
-      "eh": "दोनों कथन Static GK पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "a": 0,
+      "ee": "State MFRAs demarcate the near-shore coastal belt (typically 5–10 km / 3–5 nautical miles) exclusively for traditional artisanal craft.",
+      "eh": "State MFRAs demarcate the near-shore coastal belt (typically 5–10 km / 3–5 nautical miles) exclusively for traditional artisanal craft."
     },
     {
       "qe": "In a row of agriculture trainees, Ravi is 14th from the left end and 20th from the right end. How many trainees are in the row?",
@@ -70,44 +70,44 @@
       "sec": "Part II · English"
     },
     {
-      "qe": "Regarding seed? → Ans & related MS Office & Computer standards, identify the INCORRECTly matched pair:",
-      "qh": "seed? → Ans और संबंधित MS Office & Computer मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In sugarcane, the pyralid pest Scirpophaga excerptalis (Top Borer) produces which classic diagnostic damage symptom on emerging spindle leaves?",
+      "qh": "गन्ने का चोटी छेदक कीट (Scirpophaga excerptalis) निकलती हुई गोभ की पत्तियों पर कौन सा विशिष्ट नैदानिक क्षति लक्षण उत्पन्न करता है?",
       "oe": [
-        "Zero-Borrow Subtraction Trap — (B) Dr. Pushkarnath at ICAR-CPRI Shimla developed the",
-        "B), and 3 physico-chemical (pH, EC, Orga — (B) Under Fertilizer",
-        "potato storage.  •  Q11 — (B) Dr. Pushkarnath at ICAR-CPRI Shimla developed the",
-        "seed? → Ans — 45 kg ((10/100)"
+        "Parallel shot-holes and bunchy top",
+        "Webbing of apical floral tassels",
+        "White waxy woolly colonies on veins",
+        "Reddish frass mines in basal roots"
       ],
       "oh": [
-        "Zero-Borrow Subtraction Trap — (B) Dr. Pushkarnath at ICAR-CPRI Shimla developed the",
-        "B), and 3 physico-chemical (pH, EC, Orga — (B) Under Fertilizer",
-        "potato storage.  •  Q11 — (B) Dr. Pushkarnath at ICAR-CPRI Shimla developed the",
-        "seed? → Ans — 45 kg ((10/100)"
+        "समानांतर शॉट-होल और बंची टॉप",
+        "शीर्ष पुष्प गुच्छों का जाला बुनना",
+        "शिराओं पर सफेद मोमी ऊनी कॉलोनी",
+        "आधार जड़ों में लाल मल सुरंगें"
       ],
       "a": 0,
-      "ee": "'Zero-Borrow Subtraction Trap' is mismatched; its actual specification is: If unit digit subtraction gives a.",
-      "eh": "'Zero-Borrow Subtraction Trap' गलत सुमेलित है; सही विवरण: If unit digit subtraction gives a।",
-      "sec": "Part II · MS Office & Computer"
+      "ee": "Sugarcane top borer tunnels through the central whorl, producing symmetrical parallel shot-holes across unfurling leaves, reddish-brown dead heart, and side-shooting ('bunchy top').",
+      "eh": "गन्ने का चोटी छेदक खुली पत्तियों पर समानांतर गोल छेद (शॉट-होल) और पार्श्व कल्ले निकलने से 'बंची टॉप' लक्षण बनाता है।"
     },
     {
-      "qe": "In Static GK, which statement accurately describes 'Exam-Hall Smart Method (15–20 Sec)'?",
-      "qh": "Static GK के संदर्भ में 'Exam-Hall Smart Method (15–20 Sec)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part II · Static GK",
+      "qe": "[Computer Awareness] What does 'GIS (Geographic Information System)' enable in land-record modernization platforms like Bhu-Naksha and AgriStack?",
+      "qh": "[Computer Awareness] What does 'GIS (Geographic Information System)' enable in land-record modernization platforms like Bhu-Naksha and AgriStack?",
       "oe": [
-        "→ Ans: Neither of",
-        "(15/100) × 1000",
-        "A = 40×4 + 30×8 =",
-        "(10/100) × 700 = 70"
+        "Voice-to-text transcription of parliamentary debates",
+        "Capturing, storing, analyzing, and visualizing spatially referenced (latitude/longitude) map layers linked with attribute databases",
+        "Encrypting ATM PINs during cash withdrawal",
+        "Accelerating CPU clock frequency"
       ],
       "oh": [
-        "→ Ans: Neither of",
-        "(15/100) × 1000",
-        "A = 40×4 + 30×8 =",
-        "(10/100) × 700 = 70"
+        "Voice-to-text transcription of parliamentary debates",
+        "Capturing, storing, analyzing, and visualizing spatially referenced (latitude/longitude) map layers linked with attribute databases",
+        "Encrypting ATM PINs during cash withdrawal",
+        "Accelerating CPU clock frequency"
       ],
-      "a": 2,
-      "ee": "Verified fact: Exam-Hall Smart Method (15–20 Sec) — A = 40×4 + 30×8 =",
-      "eh": "सत्यापित तथ्य: Exam-Hall Smart Method (15–20 Sec) — A = 40×4 + 30×8 =",
-      "sec": "Part II · Static GK"
+      "a": 1,
+      "ee": "GIS integrates spatial geo-coordinates (polygons/boundaries) with tabular attribute data (owner, crop, soil, ULPIN).",
+      "eh": "GIS integrates spatial geo-coordinates (polygons/boundaries) with tabular attribute data (owner, crop, soil, ULPIN)."
     },
     {
       "qe": "Choose the appropriate preposition to fill in the blank:\n\"Either of the two hybrids must cope _____ erratic monsoon dry spells effectively.\"",
@@ -130,44 +130,44 @@
       "sec": "Part II · English"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: — Subbiah & Asija) — Low <280, Medium 280–560, High >560 kg/.\nStatement II: Bulk Density (BD) — Mass of oven-dry soil per unit total bulk.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: — Subbiah & Asija) — Low <280, Medium 280–560, High >560 kg/।\nकथन II: Bulk Density (BD) — Mass of oven-dry soil per unit total bulk।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "If 18 pumps can fill a hatchery reservoir in 10 hours, how many hours will 15 pumps take?",
+      "qh": "If 18 pumps can fill a hatchery reservoir in 10 hours, how many hours will 15 pumps take?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "10 hours",
+        "12 hours",
+        "13.5 hours",
+        "15 hours"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Concept — Assume final quotient = 1 (for least positive.\nStatement II: ✗ Wrong — The patient died before the doctor had arrived..",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Concept — Assume final quotient = 1 (for least positive।\nकथन II: ✗ Wrong — The patient died before the doctor had arrived.।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "10 hours",
+        "12 hours",
+        "13.5 hours",
+        "15 hours"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "ee": "18 × 10 = 15 × T -> T = 12 hours.",
+      "eh": "18 × 10 = 15 × T -> T = 12 hours."
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Find the Simple Interest on Rs. 5000 at 6% per annum for 3 years.",
+      "qh": "Rs. 5000 पर 6% वार्षिक ब्याज की दर से 3 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "oe": [
+        "Rs. 1200",
+        "Rs. 850",
+        "Rs. 900",
+        "Rs. 1020"
+      ],
+      "oh": [
+        "Rs. 1200",
+        "Rs. 850",
+        "Rs. 900",
+        "Rs. 1020"
+      ],
+      "a": 2,
+      "ee": "SI = (P × R × T)/100 = (5000 × 6 × 3)/100 = Rs. 900.",
+      "eh": "साधारण ब्याज = (5000 × 6 × 3)/100 = Rs. 900।"
     },
     {
       "qe": "Find the Simple Interest on Rs. 8000 at 6% per annum for 3 years.",
@@ -190,44 +190,44 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Masjid; Aurangzeb — Alamgir, Bibi ka.\nStatement II: RABI CEREALS & PULSES — WHEAT, BARLEY,.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Masjid; Aurangzeb — Alamgir, Bibi ka।\nकथन II: RABI CEREALS & PULSES — WHEAT, BARLEY,।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In Tea (Camellia sinensis) processing, what is the single critical biochemical difference between 'Green Tea' and 'Black Tea' manufactured from identical fresh leaves?",
+      "qh": "एक ही ताजी चाय पत्तियों से बनने वाली 'ग्रीन टी' और 'ब्लैक टी' के प्रसंस्करण के बीच एकमात्र प्रमुख जैव-रासायनिक अंतर क्या है?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Black tea is sun-bleached",
+        "Black tea skips withering",
+        "Green tea adds extra tannin",
+        "Green tea skips fermentation"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: <b>Light Phenomena — </b> Blue sky & red sunset = <b>Rayleigh.\nStatement II: Trailing Zeros in n! — A trailing zero comes from each 2 × 5 pair..",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: <b>Light Phenomena — </b> Blue sky & red sunset = <b>Rayleigh।\nकथन II: Trailing Zeros in n! — A trailing zero comes from each 2 × 5 pair.।",
-      "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "ब्लैक टी को धूप में सुखाते हैं",
+        "ब्लैक टी में मुरझाना नहीं होता",
+        "ग्रीन टी में टैनिन मिलाते हैं",
+        "ग्रीन टी में किण्वन नहीं होता"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "ee": "Green tea leaves are immediately steamed/pan-fired to inactivate polyphenol oxidase (unfermented); Black tea undergoes full enzymatic oxidation/fermentation turning catechins into theaflavins/thearubigins.",
+      "eh": "ग्रीन टी में भाप द्वारा एंजाइम निष्क्रिय कर किण्वन (ऑक्सीकरण) रोका जाता है, जबकि ब्लैक टी पूर्णतः किण्वित होती है।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "PM Surya Ghar maximum subsidy cap (for ≥3 kW rooftop solar):",
+      "qh": "PM Surya Ghar maximum subsidy cap (for ≥3 kW rooftop solar):",
+      "oe": [
+        "₹45,000",
+        "₹78,000",
+        "₹90,000",
+        "₹1,00,000"
+      ],
+      "oh": [
+        "₹45,000",
+        "₹78,000",
+        "₹90,000",
+        "₹1,00,000"
+      ],
+      "a": 1,
+      "ee": "Subsidy is ₹30k (1 kW), ₹60k (2 kW), and capped at ₹78,000 for 3 kW and above.",
+      "eh": "Subsidy is ₹30k (1 kW), ₹60k (2 kW), and capped at ₹78,000 for 3 kW and above."
     },
     {
       "qe": "Find the average of the five numbers: 140, 144, 148, 152, and 156.",
@@ -290,24 +290,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: <b>Key Indian Environmental Acts — </b> <b>Wildlife (Protection).\nStatement II: Problem — On a February day, Tmax = 28°C and Tmin = 12°C. Calculate.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: <b>Key Indian Environmental Acts — </b> <b>Wildlife (Protection)।\nकथन II: Problem — On a February day, Tmax = 28°C and Tmin = 12°C. Calculate।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In DBMS (Database Management Systems), what do 'Primary Key' and 'Foreign Key' enforce?",
+      "qh": "In DBMS (Database Management Systems), what do 'Primary Key' and 'Foreign Key' enforce?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Both allow duplicate NULL values",
+        "A Primary Key uniquely identifies each record in a table (NOT NULL, unique — Entity Integrity), whereas a Foreign Key references the Primary Key of another table to link tables (Referential Integrity)",
+        "Foreign Key must always be unique in its own table",
+        "Primary Key is only used for sorting text alphabetically"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Both allow duplicate NULL values",
+        "A Primary Key uniquely identifies each record in a table (NOT NULL, unique — Entity Integrity), whereas a Foreign Key references the Primary Key of another table to link tables (Referential Integrity)",
+        "Foreign Key must always be unique in its own table",
+        "Primary Key is only used for sorting text alphabetically"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "ee": "Primary Key = Entity Integrity (unique, non-null); Foreign Key = Referential Integrity across related tables.",
+      "eh": "Primary Key = Entity Integrity (unique, non-null); Foreign Key = Referential Integrity across related tables."
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 3400 and sold at a discount of 30%. Find its selling price.",
@@ -370,24 +370,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: RABI CEREALS & PULSES — WHEAT, BARLEY,.\nStatement II: Non-Selective Herbicides — Glyphosate (systemic/translocated.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: RABI CEREALS & PULSES — WHEAT, BARLEY,।\nकथन II: Non-Selective Herbicides — Glyphosate (systemic/translocated।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "AIF interest subvention rate, loan cap & max tenure:",
+      "qh": "AIF interest subvention rate, loan cap & max tenure:",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "3%, ₹2 Cr, 7 yrs",
+        "4%, ₹5 Cr, 10 yrs",
+        "5%, ₹2 Cr, 5 yrs",
+        "3%, ₹1 Cr, 3 yrs"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "3%, ₹2 Cr, 7 yrs",
+        "4%, ₹5 Cr, 10 yrs",
+        "5%, ₹2 Cr, 5 yrs",
+        "3%, ₹1 Cr, 3 yrs"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 0,
+      "ee": "AIF gives 3% p.a. interest subvention on loans up to ₹2 crore for up to 7 years.",
+      "eh": "AIF gives 3% p.a. interest subvention on loans up to ₹2 crore for up to 7 years."
     },
     {
       "qe": "What is 35% of 1200?",

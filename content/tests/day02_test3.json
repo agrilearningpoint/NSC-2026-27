@@ -130,24 +130,24 @@
       "eh": "तिल में सेसामॉल एंटीऑक्सीडेंट होता है जिससे इसके तेल की गुणवत्ता लंबे समय तक बनी रहती है।"
     },
     {
-      "qe": "Regarding temperature (Cool-season crops & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "temperature (Cool-season crops और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Seed Science",
+      "qe": "A grain merchant buys a seed lot for Rs. 1850 and sells it at a profit of 22%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 1850 में बीज खरीदकर 22% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "number series — Product of k consecutive integers",
-        "temperature (Cool-season crops — Opt 20–25°C; Warm-season",
-        "Brother — Grandfather's only",
-        "Consecutive Product Rule — Product of k consecutive integers"
+        "Rs. 2207",
+        "Rs. 2257",
+        "Rs. 2317",
+        "Rs. 2070"
       ],
       "oh": [
-        "number series — Product of k consecutive integers",
-        "temperature (Cool-season crops — Opt 20–25°C; Warm-season",
-        "Brother — Grandfather's only",
-        "Consecutive Product Rule — Product of k consecutive integers"
+        "Rs. 2207",
+        "Rs. 2257",
+        "Rs. 2317",
+        "Rs. 2070"
       ],
-      "a": 0,
-      "ee": "'number series' is mismatched; its actual specification is: 14, 29, 45, 62,.",
-      "eh": "'number series' गलत सुमेलित है; सही विवरण: 14, 29, 45, 62,।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "SP = CP × (100 + 22)/100 = 1850 × 122/100 = Rs. 2257.",
+      "eh": "SP = 1850 × 122/100 = Rs. 2257।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -230,44 +230,44 @@
       "eh": "कीट संख्या को आर्थिक क्षति स्तर (EIL) तक पहुँचने से रोकने हेतु ETL पर नियंत्रण किया जाता है।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'to + V1'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'to + V1' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the unit digit of (37)^56?",
+      "qh": "(37)^56 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "Distance between centres d = 9 + 4 = 13 cm.",
-        "14, 29, 45, 62,",
-        "Premier Indian",
-        "It is time to start.)"
+        "7",
+        "2",
+        "9",
+        "1"
       ],
       "oh": [
-        "Distance between centres d = 9 + 4 = 13 cm.",
-        "14, 29, 45, 62,",
-        "Premier Indian",
-        "It is time to start.)"
+        "7",
+        "2",
+        "9",
+        "1"
       ],
       "a": 3,
-      "ee": "Verified fact: to + V1 — It is time to start.)",
-      "eh": "सत्यापित तथ्य: to + V1 — It is time to start.)",
-      "sec": "Part I · Seed Science"
+      "ee": "Cyclicity of 7 is 4. 56 mod 4 = 4 -> unit digit = 1.",
+      "eh": "इकाई अंक चक्र 4 है -> (37)^56 का इकाई अंक = 1।"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Yellow : Green)\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Yellow : Green)\"?",
+      "sec": "Part I · Agronomy",
+      "qe": "Find the average of the five numbers: 83, 84, 85, 86, and 87.",
+      "qh": "पाँच संख्याओं 83, 84, 85, 86 और 87 का औसत ज्ञात कीजिए।",
       "oe": [
-        "Titles), Freedom (19–22",
-        "<b>Protected Areas in India",
-        "fruit colour (White",
-        "Core Concept"
+        "84",
+        "85",
+        "87",
+        "86"
       ],
       "oh": [
-        "Titles), Freedom (19–22",
-        "<b>Protected Areas in India",
-        "fruit colour (White",
-        "Core Concept"
+        "84",
+        "85",
+        "87",
+        "86"
       ],
-      "a": 2,
-      "ee": "Correct answer: fruit colour (White (Yellow : Green)).",
-      "eh": "सही उत्तर: fruit colour (White (Yellow : Green))।",
-      "sec": "Part I · Agronomy"
+      "a": 1,
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 85.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 85।"
     },
     {
       "sec": "Part I · Soil Science",
@@ -290,44 +290,44 @@
       "eh": "इन्सेप्टिसोल्स (लगभग 39.7%) भारत के सर्वाधिक क्षेत्रफल पर विस्तृत हैं।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Azide) created landmark Indian mutants — Sharbati Sonora.\nStatement II: Powerhouse I — High-Frequency Synonyms, Antonyms.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Azide) created landmark Indian mutants — Sharbati Sonora।\nकथन II: Powerhouse I — High-Frequency Synonyms, Antonyms।",
+      "sec": "Part I · Seed Science",
+      "qe": "A sum of Rs. 1485 is divided between Ram and Shyam in the ratio 4 : 7. Find Ram's share.",
+      "qh": "Rs. 1485 की राशि को राम और श्याम के बीच 4 : 7 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Rs. 405",
+        "Rs. 945",
+        "Rs. 540",
+        "Rs. 675"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Rs. 405",
+        "Rs. 945",
+        "Rs. 540",
+        "Rs. 675"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 2,
+      "ee": "Ram's share = (4/(4+7)) × 1485 = Rs. 540.",
+      "eh": "राम का हिस्सा = (4/11) × 1485 = Rs. 540।"
     },
     {
-      "qe": "Regarding Example & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Example और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Soil Science",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Prosthetic group, Cofactors = Prosthetic groups (tightly/covalently bound, e.g., haem, FAD) + Coenzymes (loosely/transiently bound, e.g., NAD+).\nStatement II: Regarding Apply inputs site-specifically by zone, VRT dynamically adjusts seed, fertilizer, lime, or pesticide application rates across micro-zones based on yield maps, soil s.",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: प्रॉस्थेटिक समूह के संदर्भ में, प्रॉस्थेटिक समूह (जैसे हीम, FAD) एपोएंजाइम से स्थायी रूप से बंधे होते हैं, जबकि सह-एंजाइम (NAD+) अस्थायी रूप से जुड़ते हैं।।\nकथन II: क्षेत्र-विशिष्ट मात्रा में आदान प्रयोग के संदर्भ में, VRT तकनीक मृदा परीक्षण व सेंसर मानचित्र के अनुसार खेत के विभिन्न खंडों में सटीक आवश्यकतानुसार उर्वरक/बीज डालती है।।",
       "oe": [
-        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP —  — Ctrl + Z (Ctrl +",
-        "Office? → Ans — Ctrl + Z (Ctrl +",
-        "Example — ✗ I have passed my graduation in 2022. → ✓ I passed",
-        "Ovule Fate — Outer integument"
+        "Statement I is correct, Statement II is incorrect",
+        "Both Statement I and Statement II are correct",
+        "Statement I is incorrect, Statement II is correct",
+        "Both Statement I and Statement II are incorrect"
       ],
       "oh": [
-        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP —  — Ctrl + Z (Ctrl +",
-        "Office? → Ans — Ctrl + Z (Ctrl +",
-        "Example — ✗ I have passed my graduation in 2022. → ✓ I passed",
-        "Ovule Fate — Outer integument"
+        "कथन I सही है, कथन II गलत है",
+        "कथन I और कथन II दोनों सही हैं",
+        "कथन I गलत है, कथन II सही है",
+        "कथन I और कथन II दोनों गलत हैं"
       ],
-      "a": 0,
-      "ee": "'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE C' is mismatched; its actual specification is: OFFICE SUITE + E.",
-      "eh": "'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE C' गलत सुमेलित है; सही विवरण: OFFICE SUITE + E।",
-      "sec": "Part I · Soil Science"
+      "a": 1,
+      "ee": "Both statements are verified: Prosthetic group & Apply inputs site-specifically by zone.",
+      "eh": "दोनों कथन सत्य हैं: प्रॉस्थेटिक समूह और क्षेत्र-विशिष्ट मात्रा में आदान प्रयोग।"
     },
     {
       "qe": "In Agriculture & Seed Science, which statement accurately describes 'located in'?",
@@ -350,44 +350,44 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Sexual recombination on alternate host'?",
-      "qh": "Seed Science के संदर्भ में 'Sexual recombination on alternate host' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "A sum of Rs. 480 is divided between Ram and Shyam in the ratio 3 : 5. Find Ram's share.",
+      "qh": "Rs. 480 की राशि को राम और श्याम के बीच 3 : 5 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
       "oe": [
-        "Barberry is the alternate host of Puccinia graminis where sexual reproduction (aecial stage) generates new virulent physiologic races.",
-        "Emerson's red drop (>680 nm) and enhancement effect proved that two distinct pigment systems (PS-I absorbing up to 700 nm and PS-II up ",
-        "LD50 (Lethal Dose 50%) balances maximum mutation frequency against acceptable survival and fertility in M1 plants.",
-        "MABC uses foreground selection (target gene), recombinant selection (flanking markers to cut linkage drag), and background selection (g"
+        "Rs. 240",
+        "Rs. 300",
+        "Rs. 180",
+        "Rs. 120"
       ],
       "oh": [
-        "Barberry is the alternate host of Puccinia graminis where sexual reproduction (aecial stage) generates new virulent physiologic races.",
-        "Emerson's red drop (>680 nm) and enhancement effect proved that two distinct pigment systems (PS-I absorbing up to 700 nm and PS-II up ",
-        "LD50 (Lethal Dose 50%) balances maximum mutation frequency against acceptable survival and fertility in M1 plants.",
-        "MABC uses foreground selection (target gene), recombinant selection (flanking markers to cut linkage drag), and background selection (g"
+        "Rs. 240",
+        "Rs. 300",
+        "Rs. 180",
+        "Rs. 120"
       ],
-      "a": 0,
-      "ee": "Verified fact: Sexual recombination on alternate host — Barberry is the alternate host of Puccinia graminis where sexual reproduction (aecial stage) generates new virulent physiologic races.",
-      "eh": "सत्यापित तथ्य: Sexual recombination on alternate host — Barberry is the alternate host of Puccinia graminis where sexual reproduction (aecial stage) generates new virulent physiologic races.",
-      "sec": "Part I · Seed Science"
+      "a": 2,
+      "ee": "Ram's share = (3/(3+5)) × 480 = Rs. 180.",
+      "eh": "राम का हिस्सा = (3/8) × 480 = Rs. 180।"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Two parallel lines (a1/a2 = b1/b2 ≠ c1/c2) are\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Two parallel lines (a1/a2 = b1/b2 ≠ c1/c2) are\"?",
+      "sec": "Part I · Soil Science",
+      "qe": "Which classic disease-forecasting system—originally developed in the USA using weekly rainfall and moving-average temperature thresholds—predicts outbreaks of Potato Late Blight (Phytophthora infestans)?",
+      "qh": "साप्ताहिक वर्षा और औसत तापमान सीमाओं का उपयोग कर आलू के पछेती झुलसा (Phytophthora infestans) के प्रकोप की भविष्यवाणी करने वाली प्रसिद्ध प्रणाली कौन सी है?",
       "oe": [
-        "Trap 3",
-        "Powerhouse I",
-        "Exam-Hall Smart Method (15–20 Sec)",
-        "Core Concept"
+        "MARYBLYT",
+        "EPIPRE",
+        "TOM-CAST",
+        "BLITECAST"
       ],
       "oh": [
-        "Trap 3",
-        "Powerhouse I",
-        "Exam-Hall Smart Method (15–20 Sec)",
-        "Core Concept"
+        "मैरीब्लाइट (MARYBLYT)",
+        "एपीप्री (EPIPRE)",
+        "टॉम-कास्ट (TOM-CAST)",
+        "ब्लाइटकास्ट (BLITECAST)"
       ],
-      "a": 0,
-      "ee": "Correct answer: Trap 3 (Two parallel lines (a1/a2 = b1/b2 ≠ c1/c2) are).",
-      "eh": "सही उत्तर: Trap 3 (Two parallel lines (a1/a2 = b1/b2 ≠ c1/c2) are)।",
-      "sec": "Part I · Soil Science"
+      "a": 3,
+      "ee": "BLITECAST (Krause et al., 1975) forecasts potato late blight (combining Hyre & Wallin models); EPIPRE is for winter wheat diseases; TOM-CAST is for tomato early blight; MARYBLYT is for apple fire blight.",
+      "eh": "BLITECAST आलू के पछेती झुलसा हेतु, EPIPRE गेहूँ रोगों हेतु, TOM-CAST टमाटर के अगेती झुलसा हेतु और MARYBLYT सेब के फायर ब्लाइट हेतु पूर्वानुमान प्रणाली है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -510,24 +510,24 @@
       "eh": "पंक्ति और स्तंभ का मिलन बिंदु सेल (Cell) कहलाता है।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: ✓ Exam-Correct Usage — He has a little knowledge of genetics, so.\nStatement II: High Auxin — Low Cytokinin → Root formation.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: ✓ Exam-Correct Usage — He has a little knowledge of genetics, so।\nकथन II: High Auxin — Low Cytokinin → Root formation।",
+      "sec": "Part II · Static GK",
+      "qe": "[ESI] Which index compiled by NITI Aayog measures the fiscal discipline and expenditure quality of Indian states?",
+      "qh": "[ESI] Which index compiled by NITI Aayog measures the fiscal discipline and expenditure quality of Indian states?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Fiscal Health Index (FHI)",
+        "Logistics Ease Index",
+        "Export Preparedness Index",
+        "Multidimensional Poverty Index"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Fiscal Health Index (FHI)",
+        "Logistics Ease Index",
+        "Export Preparedness Index",
+        "Multidimensional Poverty Index"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "a": 0,
+      "ee": "NITI Aayog's Fiscal Health Index evaluates states across Quality of Expenditure, Revenue Mobilisation, Fiscal Prudence, Debt Index, and Debt Sustainability.",
+      "eh": "NITI Aayog's Fiscal Health Index evaluates states across Quality of Expenditure, Revenue Mobilisation, Fiscal Prudence, Debt Index, and Debt Sustainability."
     },
     {
       "sec": "Part II · Quantitative Aptitude",

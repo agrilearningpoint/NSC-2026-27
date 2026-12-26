@@ -50,44 +50,44 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Evaluate the following two statements (MS Office & Computer):\nStatement I: = 5/4 -> tan θ + sec θ = 8/4 = 2.0.  •  Q22 — (B) Since sin 65° = cos 25°, sin²25° +.\nStatement II: <b>Quantitative Tools — </b> <b>Repo Rate</b> (RBI lends short-.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (MS Office & Computer):\nकथन I: = 5/4 -> tan θ + sec θ = 8/4 = 2.0.  •  Q22 — (B) Since sin 65° = cos 25°, sin²25° +।\nकथन II: <b>Quantitative Tools — </b> <b>Repo Rate</b> (RBI lends short-।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In binary number system, what is the decimal equivalent of binary 10110?",
+      "qh": "In binary number system, what is the decimal equivalent of binary 10110?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "18",
+        "20",
+        "22",
+        "26"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "18",
+        "20",
+        "22",
+        "26"
       ],
       "a": 2,
-      "ee": "Both statements are verified from MS Office & Computer curriculum.",
-      "eh": "दोनों कथन MS Office & Computer पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "ee": "1×16 + 0×8 + 1×4 + 1×2 + 0×1 = 16 + 4 + 2 = 22.",
+      "eh": "1×16 + 0×8 + 1×4 + 1×2 + 0×1 = 16 + 4 + 2 = 22."
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: trading portal — e-NAM networks.\nStatement II: — composition 5 — 5:50 (5 lb CuSO₄ : 5 lb Quick Lime : 50 gal.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: trading portal — e-NAM networks।\nकथन II: — composition 5 — 5:50 (5 lb CuSO₄ : 5 lb Quick Lime : 50 gal।",
+      "sec": "Part II · English",
+      "qe": "Fill in the blank with the grammatically correct verb form:\n\"Every member of the committee _____ balanced integrated nutrient management in the research council.\"",
+      "qh": "Fill in the blank with the grammatically correct verb form:\n\"Every member of the committee _____ balanced integrated nutrient management in the research council.\"",
       "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "have recommended",
+        "recommending",
+        "recommend",
+        "has recommended"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "have recommended",
+        "recommending",
+        "recommend",
+        "has recommended"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · English"
+      "ee": "Singular subject 'Every member of the committee' takes singular verb 'has recommended'.",
+      "eh": "Singular subject 'Every member of the committee' takes singular verb 'has recommended'."
     },
     {
       "qe": "Choose the appropriate preposition to fill in the blank:\n\"One of the research fellows must deprived _____ adequate soil moisture during flowering.\"",
@@ -330,24 +330,24 @@
       "eh": "(25/100) × 1100 = 275 किग्रा।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Elements))'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Elements))' के लिए कौन-सा कथन सही है?",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Which scheme of the Ministry of Social Justice & Empowerment (MoSJE) provides comprehensive rehabilitation, shelter ('Garima Greh'), healthcare, and livelihood support to Transgender persons and persons engaged in the act of begging?",
+      "qh": "Which scheme of the Ministry of Social Justice & Empowerment (MoSJE) provides comprehensive rehabilitation, shelter ('Garima Greh'), healthcare, and livelihood support to Transgender persons and persons engaged in the act of begging?",
       "oe": [
-        "Seldom we have seen such severe drought in",
-        "Soil moisture deficit directly causing crop",
-        "Integrate ICAR",
-        "The selection committee was divided in its opinions"
+        "SMILE (Support for Marginalized Individuals for Livelihood and Enterprise)",
+        "SHRESHTA",
+        "AVYAY",
+        "PM-DAKSH"
       ],
       "oh": [
-        "Seldom we have seen such severe drought in",
-        "Soil moisture deficit directly causing crop",
-        "Integrate ICAR",
-        "The selection committee was divided in its opinions"
+        "SMILE (Support for Marginalized Individuals for Livelihood and Enterprise)",
+        "SHRESHTA",
+        "AVYAY",
+        "PM-DAKSH"
       ],
-      "a": 2,
-      "ee": "Verified fact: Elements)) — Integrate ICAR",
-      "eh": "सत्यापित तथ्य: Elements)) — Integrate ICAR",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 0,
+      "ee": "SMILE (launched Feb 2022) has two sub-schemes covering Transgender welfare (Garima Greh shelter homes, National Portal for Transgender Persons) and comprehensive rehabilitation of persons engaged in begging.",
+      "eh": "SMILE (launched Feb 2022) has two sub-schemes covering Transgender welfare (Garima Greh shelter homes, National Portal for Transgender Persons) and comprehensive rehabilitation of persons engaged in begging."
     },
     {
       "qe": "Find the next number in the series: 34, 46, 70, 106, 154, ?",

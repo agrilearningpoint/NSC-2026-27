@@ -10,104 +10,104 @@
   "duration_seconds": 1350,
   "questions": [
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Principle — No 'a/an' before advice, information, luggage,.\nStatement II: Sample Size — 400 pure seeds.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Principle — No 'a/an' before advice, information, luggage,।\nकथन II: Sample Size — 400 pure seeds।",
+      "sec": "Part I · Seed Science",
+      "qe": "Find the average of the five numbers: 211, 214, 217, 220, and 223.",
+      "qh": "पाँच संख्याओं 211, 214, 217, 220 और 223 का औसत ज्ञात कीजिए।",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "223",
+        "214",
+        "220",
+        "217"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: number series — 4, 9, 15, 22, 30, ?.\nStatement II: Problem — Calculate the number of Mango trees accommodated in 1.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: number series — 4, 9, 15, 22, 30, ?।\nकथन II: Problem — Calculate the number of Mango trees accommodated in 1।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Concept — Put y=0 ⇒ x=6; put x=0 ⇒ y=8. Right triangle with.\nStatement II: <b>Coastline (7,516.6 km) — </b> 9 coastal states + 4 UTs; longest.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Concept — Put y=0 ⇒ x=6; put x=0 ⇒ y=8. Right triangle with।\nकथन II: <b>Coastline (7,516.6 km) — </b> 9 coastal states + 4 UTs; longest।",
-      "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: number series — 13, 27, 42, 58,.\nStatement II: Bunchy top (BBTV via banana aphid) — Banana Bunchy Top Virus (BBTV) is persistently transmitted by banana aphid (Pentalonia nigronervosa) and causes classic .",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: number series — 13, 27, 42, 58,।\nकथन II: Bunchy top (BBTV via banana aphid) — Banana Bunchy Top Virus (BBTV) is persistently transmitted by banana aphid (Pentalonia nigronervosa) and causes classic ।",
-      "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "223",
+        "214",
+        "220",
+        "217"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 217.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 217।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: series — 6, 13, 21, 30, 40, ? →.\nStatement II: Acid) — IBA is the most effective.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: series — 6, 13, 21, 30, 40, ? →।\nकथन II: Acid) — IBA is the most effective।",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Under the FAO framework of Conservation Agriculture (CA), what is the minimum permanent organic soil cover required on the soil surface after planting?",
+      "qh": "FAO के संरक्षण कृषि (Conservation Agriculture) ढांचे के अंतर्गत बुवाई के बाद मृदा सतह पर न्यूनतम स्थायी जैविक आवरण कितना होना आवश्यक है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "At least 30%",
+        "At least 20%",
+        "At least 15%",
+        "At least 50%"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "कम से कम 30%",
+        "कम से कम 20%",
+        "कम से कम 15%",
+        "कम से कम 50%"
+      ],
+      "a": 0,
+      "ee": "FAO defines Conservation Agriculture by three linked principles: minimal soil disturbance, >=30% permanent organic surface cover, and diversified crop rotations.",
+      "eh": "FAO के अनुसार संरक्षण कृषि के 3 स्तंभ हैं: न्यूनतम जुताई, कम से कम 30% स्थायी फसल अवशेष आवरण और फसल विविधीकरण।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Under the WTO Agreement on Agriculture (AoA), domestic agricultural subsidies that directly distort production and trade—such as Minimum Support Prices (MSP) and fertilizer/power input subsidies—are placed in the:",
+      "qh": "WTO के कृषि समझौते (AoA) के अंतर्गत वे घरेलू कृषि सब्सिडी जो उत्पादन व व्यापार को सीधे विकृत करती हैं—जैसे MSP और उर्वरक/बिजली सब्सिडी—किस बॉक्स में रखी जाती हैं?",
+      "oe": [
+        "Green Box",
+        "Amber Box",
+        "Blue Box",
+        "Red Box"
+      ],
+      "oh": [
+        "ग्रीन बॉक्स",
+        "एम्बर बॉक्स",
+        "ब्लू बॉक्स",
+        "रेड बॉक्स"
+      ],
+      "a": 1,
+      "ee": "Amber Box = trade-distorting subsidies (measured by Aggregate Measurement of Support, AMS, subject to reduction); Green Box = non-distorting (R&D, extension, food aid, decoupled income support); Blue Box = production-limiting subsidies.",
+      "eh": "एम्बर बॉक्स में व्यापार-विकृत करने वाली सब्सिडी (MSP, उर्वरक/बिजली), ग्रीन बॉक्स में गैर-विकृतकारी (शोध, प्रसार) और ब्लू बॉक्स में उत्पादन-सीमित करने वाली सब्सिडी आती हैं।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "In Seed Science, which statement accurately describes 'Tift-23A'?",
+      "qh": "Seed Science के संदर्भ में 'Tift-23A' के लिए कौन-सा कथन सही है?",
+      "oe": [
+        "HB-1 = Tift-23A × BIL-3B; Combine Kafir-60 is the CMS source in Sorghum (CSH-1); WA is used in Rice; T-cytoplasm in Maize.",
+        "Each letter shifts +1",
+        "In a moderately skewed distribution, Mean − Mode = 3(Mean − Median), which rearranges to Mode = 3 Median − 2 Mean.",
+        "Brick kiln fumes (SO2, CO, ethylene) cause black tip; spraying 0.6–0.8% borax or 0.8% washing soda at marble stage effectively prevents"
+      ],
+      "oh": [
+        "HB-1 = Tift-23A × BIL-3B; Combine Kafir-60 is the CMS source in Sorghum (CSH-1); WA is used in Rice; T-cytoplasm in Maize.",
+        "Each letter shifts +1",
+        "In a moderately skewed distribution, Mean − Mode = 3(Mean − Median), which rearranges to Mode = 3 Median − 2 Mean.",
+        "Brick kiln fumes (SO2, CO, ethylene) cause black tip; spraying 0.6–0.8% borax or 0.8% washing soda at marble stage effectively prevents"
+      ],
+      "a": 0,
+      "ee": "Verified fact: Tift-23A — HB-1 = Tift-23A × BIL-3B; Combine Kafir-60 is the CMS source in Sorghum (CSH-1); WA is used in Rice; T-cytoplasm in Maize.",
+      "eh": "सत्यापित तथ्य: Tift-23A — HB-1 = Tift-23A × BIL-3B; Combine Kafir-60 is the CMS source in Sorghum (CSH-1); WA is used in Rice; T-cytoplasm in Maize."
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Training is practiced mainly in young trees to establish a strong, well-spaced scaffold architecture; pruning is a regular practice on bearing trees to bal\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सधाई युवा वृक्षों को मजबूत ढाँचा व आकार देने हेतु की जाती है, जबकि छँटाई फलदार वृक्षों में वानस्पतिक वृद्धि व फलन संतुलन हेतु होती है।\"?",
+      "oe": [
+        "Allyl isothiocyanate",
+        "Multi-storeyed cropping",
+        "4–5 outward scaffold limbs with an open center",
+        "Training builds tree architecture; pruning regulates fruiting"
+      ],
+      "oh": [
+        "एलाइल आइसोथायोसायनेट",
+        "बहु-मंजिला फसल",
+        "खुले केंद्र संग 4–5 बाहर फैलती मुख्य शाखाएँ",
+        "सधाई वृक्ष का ढाँचा बनाती है; छँटाई फलन नियंत्रित करती है"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "ee": "Verified concept: Training builds tree architecture; pruning regulates fruiting — Training is practiced mainly in young trees to establish a strong, well-spaced scaffold architecture; pruning is a regular practice on bearing trees to balance vegetative growth and fruiting.",
+      "eh": "सत्यापित तथ्य: सधाई वृक्ष का ढाँचा बनाती है; छँटाई फलन नियंत्रित करती है — सधाई युवा वृक्षों को मजबूत ढाँचा व आकार देने हेतु की जाती है, जबकि छँटाई फलदार वृक्षों में वानस्पतिक वृद्धि व फलन संतुलन हेतु होती है।"
     },
     {
       "qe": "In Seed Science, which statement accurately describes 'It combined radish tops with cabbage roots'?",
@@ -130,64 +130,64 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Principle — Credulous (easily fooled), Credible (believable),.\nStatement II: Exam-Hall Smart Method (15–20 Sec) — x²+1/x² = 3²−2 = 7;.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Principle — Credulous (easily fooled), Credible (believable),।\nकथन II: Exam-Hall Smart Method (15–20 Sec) — x²+1/x² = 3²−2 = 7;।",
+      "sec": "Part I · Seed Science",
+      "qe": "Where is the ICAR-Central Soil Salinity Research Institute (CSSRI) located?",
+      "qh": "Where is the ICAR-Central Soil Salinity Research Institute (CSSRI) located?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "Nagpur, Maharashtra",
+        "Karnal, Haryana",
+        "Jodhpur, Rajasthan",
+        "Bhopal, Madhya Pradesh"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "Nagpur, Maharashtra",
+        "Karnal, Haryana",
+        "Jodhpur, Rajasthan",
+        "Bhopal, Madhya Pradesh"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "ICAR-CSSRI is headquartered at Karnal, Haryana (NBSS&LUP is at Nagpur; IISWC is at Dehradun).",
+      "eh": "ICAR-CSSRI is headquartered at Karnal, Haryana (NBSS&LUP is at Nagpur; IISWC is at Dehradun)."
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Weather parameter deviations — RWBCIS uses objective weather-station triggers (rainfall, temperature, humidity, wind speed deviations) for rapid payout.\nStatement II: Whiteflies, aphids, and leafminers — Yellow sticky traps attract phototactic whiteflies, winged aphids, jassids, and serpentine leafminers, whereas blue stic.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Weather parameter deviations — RWBCIS uses objective weather-station triggers (rainfall, temperature, humidity, wind speed deviations) for rapid payout।\nकथन II: Whiteflies, aphids, and leafminers — Yellow sticky traps attract phototactic whiteflies, winged aphids, jassids, and serpentine leafminers, whereas blue stic।",
+      "sec": "Part I · Seed Science",
+      "qe": "A grain merchant buys a seed lot for Rs. 3200 and sells it at a profit of 8%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 3200 में बीज खरीदकर 8% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Rs. 3496",
+        "Rs. 3280",
+        "Rs. 3411",
+        "Rs. 3456"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Caryopsis — Pericarp fused with.\nStatement II: Clay Colloids) — Al³⁺ > Ca²⁺ > Mg²⁺ > K⁺ = NH₄⁺ > Na⁺. This.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Caryopsis — Pericarp fused with।\nकथन II: Clay Colloids) — Al³⁺ > Ca²⁺ > Mg²⁺ > K⁺ = NH₄⁺ > Na⁺. This।",
-      "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
-      ],
-      "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "Rs. 3496",
+        "Rs. 3280",
+        "Rs. 3411",
+        "Rs. 3456"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "ee": "SP = CP × (100 + 8)/100 = 3200 × 108/100 = Rs. 3456.",
+      "eh": "SP = 3200 × 108/100 = Rs. 3456।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Find the Simple Interest on Rs. 14000 at 10% per annum for 3 years.",
+      "qh": "Rs. 14000 पर 10% वार्षिक ब्याज की दर से 3 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "oe": [
+        "Rs. 4200",
+        "Rs. 4150",
+        "Rs. 5600",
+        "Rs. 4320"
+      ],
+      "oh": [
+        "Rs. 4200",
+        "Rs. 4150",
+        "Rs. 5600",
+        "Rs. 4320"
+      ],
+      "a": 0,
+      "ee": "SI = (P × R × T)/100 = (14000 × 10 × 3)/100 = Rs. 4200.",
+      "eh": "साधारण ब्याज = (14000 × 10 × 3)/100 = Rs. 4200।"
     },
     {
       "qe": "In Seed Science, which statement accurately describes 'Saponins'?",
@@ -210,224 +210,224 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Class II Chemical Preservatives — KMS (Potassium.\nStatement II: Diagram 3 — Interactive 4-Stage Mastery Loop — NSC_P1_02 (PART I · SEED SCIENCE II).",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Class II Chemical Preservatives — KMS (Potassium।\nकथन II: Diagram 3 — Interactive 4-Stage Mastery Loop — NSC_P1_02 (PART I · SEED SCIENCE II)।",
+      "sec": "Part I · Agronomy",
+      "qe": "Regarding 8 gametes; 27 genotypes & related Agronomy standards, identify the INCORRECTly matched pair:",
+      "qh": "8 gametes; 27 genotypes और संबंधित Agronomy मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "8 gametes; 27 genotypes — For n heterozygous pairs: Gametes = 2^n = 2^3 = 8; F2 genotypes = 3^n = 3^3 = 27",
+        "Jethro Tull — In polymeric/additive gene action (9:6:1), either dominant gene alone gives the",
+        "Ustilaginoidea virens (False smut) — False smut (Ustilaginoidea virens) transforms individual spikelets into spore ba",
+        "Polymeric (Additive) — In polymeric/additive gene action (9:6:1), either dominant gene alone gives the"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "Evaluate the following two statements (Horticulture):\nStatement I: Timely termination and stalk destruction — Terminating the crop by December (avoiding extended ratoon growth), grazing sheep/goats on leftover bolls, and destroyin.\nStatement II: Buffer against boom-and-bust breakdown — Multiline varieties create genetic diversity in the field so a newly mutated pathogen race can infect only a fraction of.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Horticulture):\nकथन I: Timely termination and stalk destruction — Terminating the crop by December (avoiding extended ratoon growth), grazing sheep/goats on leftover bolls, and destroyin।\nकथन II: Buffer against boom-and-bust breakdown — Multiline varieties create genetic diversity in the field so a newly mutated pathogen race can infect only a fraction of।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "8 gametes; 27 genotypes — For n heterozygous pairs: Gametes = 2^n = 2^3 = 8; F2 genotypes = 3^n = 3^3 = 27",
+        "Jethro Tull — In polymeric/additive gene action (9:6:1), either dominant gene alone gives the",
+        "Ustilaginoidea virens (False smut) — False smut (Ustilaginoidea virens) transforms individual spikelets into spore ba",
+        "Polymeric (Additive) — In polymeric/additive gene action (9:6:1), either dominant gene alone gives the"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Horticulture curriculum.",
-      "eh": "दोनों कथन Horticulture पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Horticulture"
+      "ee": "'Jethro Tull' is mismatched; its actual specification is: Jethro Tull authored 'Horse Hoeing Husbandry' and is the Father of Tillage; Pietro de' Crescenzi is the F.",
+      "eh": "'Jethro Tull' गलत सुमेलित है; सही विवरण: Jethro Tull authored 'Horse Hoeing Husbandry' and is the Father of Tillage; Pietro de' Crescenzi is the F।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: seed? → Ans — 87 kg ((25/100).\nStatement II: Problem — A 1-ha freshwater pond is stocked with 5,000 carp fingerlings in.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: seed? → Ans — 87 kg ((25/100)।\nकथन II: Problem — A 1-ha freshwater pond is stocked with 5,000 carp fingerlings in।",
+      "sec": "Part I · Horticulture",
+      "qe": "Which international organization headquartered in Wallisellen (Zurich), Switzerland sets globally uniform rules for seed sampling, purity, germination, and vigor testing?",
+      "qh": "वालिसेलेन (ज्यूरिख), स्विट्ज़रलैंड में मुख्यालय वाला कौन सा अंतर्राष्ट्रीय संगठन बीज नमूनाकरण, शुद्धता, अंकुरण और ओज परीक्षण हेतु वैश्विक नियम बनाता है?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "OECD (Seed Schemes Body)",
+        "UPOV (Plant Variety Union)",
+        "ISTA (Int. Seed Testing Assoc.)",
+        "IPGRI (Germplasm Institute)"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Plant Physiology"
-    },
-    {
-      "qe": "In Agri Econ / Ext / Engg, which statement accurately describes 'Complete life cycle at high salinity'?",
-      "qh": "Agri Econ / Ext / Engg के संदर्भ में 'Complete life cycle at high salinity' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "Termites have beaded (moniliform) antennae, broadly joined thorax–abdomen, and two pairs of equal wings; ants have geniculate antennae ",
-        "Halophytes (e.g., Atriplex, Salicornia, mangroves) complete their life cycle at >=200 mM NaCl via vacuolar Na⁺ sequestration (NHX antip",
-        "Direct-sown bajra needs 4–5 kg/ha seed (transplanted nursery needs only 2 kg/ha) at 45×12–15 cm spacing.",
-        "Maleic hydrazide (MH @ 2000–2500 ppm) acts as an anti-auxin/mitotic inhibitor that suppresses bud sprouting in stored onions and potato"
-      ],
-      "oh": [
-        "Termites have beaded (moniliform) antennae, broadly joined thorax–abdomen, and two pairs of equal wings; ants have geniculate antennae ",
-        "Halophytes (e.g., Atriplex, Salicornia, mangroves) complete their life cycle at >=200 mM NaCl via vacuolar Na⁺ sequestration (NHX antip",
-        "Direct-sown bajra needs 4–5 kg/ha seed (transplanted nursery needs only 2 kg/ha) at 45×12–15 cm spacing.",
-        "Maleic hydrazide (MH @ 2000–2500 ppm) acts as an anti-auxin/mitotic inhibitor that suppresses bud sprouting in stored onions and potato"
-      ],
-      "a": 1,
-      "ee": "Verified fact: Complete life cycle at high salinity — Halophytes (e.g., Atriplex, Salicornia, mangroves) complete their life cycle at >=200 mM NaCl via vacuolar Na⁺ sequestration (NHX antiporters) and salt glands; most crops are glycophytes.",
-      "eh": "सत्यापित तथ्य: Complete life cycle at high salinity — Halophytes (e.g., Atriplex, Salicornia, mangroves) complete their life cycle at >=200 mM NaCl via vacuolar Na⁺ sequestration (NHX antiporters) and salt glands; most crops are glycophytes.",
-      "sec": "Part I · Agri Econ / Ext / Engg"
-    },
-    {
-      "qe": "Which Plant Pathology concept or standard is correctly defined as: \"A moderately permeable shelterbelt reduces wind velocity up to 2–5H on the windward side and 15–20H (up to 25–30H under optimal porosity) on the \"?",
-      "qh": "Plant Pathology की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"A moderately permeable shelterbelt reduces wind velocity up to 2–5H on the windward side and 15–20H (up to 25–30H under optimal porosity) on the \"?",
-      "oe": [
-        "98.44 percent",
-        "oryzae",
-        "2 revolutions and 4 strokes",
-        "15H to 20H distance"
-      ],
-      "oh": [
-        "98.44 percent",
-        "oryzae",
-        "2 revolutions and 4 strokes",
-        "15H to 20H distance"
-      ],
-      "a": 3,
-      "ee": "Correct answer: 15H to 20H distance (A moderately permeable shelterbelt reduces wind velocity up to 2–5H on the windward side and 15–20H (up to 25–30H under optimal porosity) on the leeward side.).",
-      "eh": "सही उत्तर: 15H to 20H distance (A moderately permeable shelterbelt reduces wind velocity up to 2–5H on the windward side and 15–20H (up to 25–30H under optimal porosity) on the leeward side.)।",
-      "sec": "Part I · Plant Pathology"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Principle — Order: Let + Obj + be + V3 | Who + Verb → By.\nStatement II: MAJOR CEREAL CROPS OF INDIA — RICE, WHEAT, MAIZE,.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Principle — Order: Let + Obj + be + V3 | Who + Verb → By।\nकथन II: MAJOR CEREAL CROPS OF INDIA — RICE, WHEAT, MAIZE,।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Exam-Hall Smart Method (15–20 Sec) — ½(25+26+27)[(−1)² +.\nStatement II: Example — ✗ I have passed my graduation in 2022. → ✓ I passed.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Exam-Hall Smart Method (15–20 Sec) — ½(25+26+27)[(−1)² +।\nकथन II: Example — ✗ I have passed my graduation in 2022. → ✓ I passed।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "OECD (आर्थिक सहयोग बीज योजना)",
+        "UPOV (पादप किस्म संरक्षण संघ)",
+        "ISTA (अंतर्राष्ट्रीय बीज परीक्षण संघ)",
+        "IPGRI (जननद्रव्य अनुसंधान संस्थान)"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "ee": "ISTA (International Seed Testing Association, founded 1924, HQ Zurich) publishes the International Rules for Seed Testing and issues Orange/Blue International Certificates.",
+      "eh": "ISTA (अंतर्राष्ट्रीय बीज परीक्षण संघ, स्थापना 1924, ज्यूरिख) बीज परीक्षण के अंतर्राष्ट्रीय नियम और ऑरेंज/ब्लू प्रमाणपत्र जारी करता है।"
     },
     {
-      "qe": "In Agri Econ / Ext / Engg, which statement accurately describes 'Bunchy top (BBTV via banana aphid)'?",
-      "qh": "Agri Econ / Ext / Engg के संदर्भ में 'Bunchy top (BBTV via banana aphid)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Plant Physiology",
+      "qe": "In rapeseed–mustard agronomy, 'Thinning' of excess seedlings at 15–20 DAS to maintain an intra-row spacing of 10–15 cm is critical primarily because overcrowded mustard:",
+      "qh": "सरसों की खेती में 15–20 DAS पर अतिरिक्त पौधों का विरलीकरण (Thinning, पौधे-से-पौधे 10–15 सेमी) करना मुख्यतः क्यों अनिवार्य है?",
       "oe": [
-        "Banana Bunchy Top Virus (BBTV) is persistently transmitted by banana aphid (Pentalonia nigronervosa) and causes classic Morse-code stre",
-        "Ethephon/Ethrel) ripens",
-        "A 4-stroke engine completes suction, compression, power, and exhaust in 4 piston strokes = 2 crankshaft revolutions (720°), whereas a 2",
-        "Mandatory for hybrid cotton, castor, musk melon, and"
+        "Fails to germinate without dense canopy",
+        "Produces weak lanky stems with few siliquae",
+        "Attracts zero mustard aphid infestations",
+        "Fixes excess nitrogen causing root burn"
       ],
       "oh": [
-        "Banana Bunchy Top Virus (BBTV) is persistently transmitted by banana aphid (Pentalonia nigronervosa) and causes classic Morse-code stre",
-        "Ethephon/Ethrel) ripens",
-        "A 4-stroke engine completes suction, compression, power, and exhaust in 4 piston strokes = 2 crankshaft revolutions (720°), whereas a 2",
-        "Mandatory for hybrid cotton, castor, musk melon, and"
+        "सघन छत्र के बिना अंकुरित नहीं होती",
+        "कमजोर पतले तने व बहुत कम फलियां (सिलिकुआ) बनाती है",
+        "सरसों माहू को बिल्कुल आकर्षित नहीं करती",
+        "अतिरिक्त नाइट्रोजन स्थिर कर जड़ें जलाती है"
       ],
-      "a": 0,
-      "ee": "Verified fact: Bunchy top (BBTV via banana aphid) — Banana Bunchy Top Virus (BBTV) is persistently transmitted by banana aphid (Pentalonia nigronervosa) and causes classic Morse-code streaking and choked rosetted crowns.",
-      "eh": "सत्यापित तथ्य: Bunchy top (BBTV via banana aphid) — Banana Bunchy Top Virus (BBTV) is persistently transmitted by banana aphid (Pentalonia nigronervosa) and causes classic Morse-code streaking and choked rosetted crowns.",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "a": 1,
+      "ee": "Mustard has tiny seeds (4–5 kg/ha); unthinned crowded stands suffer severe etiolation, lodging, poor basal branching, and sharply reduced siliquae per plant.",
+      "eh": "सरसों में विरलीकरण न करने पर सघन पौधे पतले व लंबे होकर गिर जाते हैं और शाखाएं व फलियां (सिलिकुआ) बहुत कम बनती हैं।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Solution — 1 ppm = 1 mg per litre ⇒ 50 ppm = 50 mg/L. For 10 litres = 50.\nStatement II: located in — → Ans: New Delhi.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Solution — 1 ppm = 1 mg per litre ⇒ 50 ppm = 50 mg/L. For 10 litres = 50।\nकथन II: located in — → Ans: New Delhi।",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Blanching of vegetables (brief dipping in boiling water or steam for 2–5 minutes followed by rapid cooling) prior to canning, freezing, or dehydration is performed primarily to:",
+      "qh": "डिब्बाबंदी, हिमीकरण या निर्जलीकरण से पूर्व सब्जियों की ब्लांचिंग (2–5 मिनट उबलते पानी/भाप में डुबोकर शीघ्र ठंडा करना) मुख्यतः किस हेतु की जाती है?",
       "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "Convert starch into alcohol for preservation",
+        "Sterilize heat-resistant bacterial spores completely",
+        "Add extra sugar and salt into vegetable cores",
+        "Inactivate browning enzymes and expel tissue gases"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "परिरक्षण हेतु स्टार्च को अल्कोहल में बदलने",
+        "ऊष्मा-रोधी जीवाणु बीजाणु पूर्णतः नष्ट करने",
+        "सब्जी के भीतर अतिरिक्त शर्करा व नमक भरने",
+        "भूरापन करने वाले एंजाइम निष्क्रिय व गैस बाहर निकालने"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Plant Pathology"
+      "ee": "Blanching inactivates polyphenol oxidase (PPO), peroxidase, and catalase (preventing off-flavor/browning), fixes bright green chlorophyll color, and removes trapped intercellular O2.",
+      "eh": "ब्लांचिंग PPO व पेरोक्सीडेज एंजाइमों को निष्क्रिय कर भूरापन रोकती है, हरा रंग स्थिर रखती है और ऊतकों की फंसी हवा निकालती है।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Problem — A lined dryland farm pond stores 1,500 m³ of harvested.\nStatement II: located in — → Ans: New Delhi.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Problem — A lined dryland farm pond stores 1,500 m³ of harvested।\nकथन II: located in — → Ans: New Delhi।",
+      "sec": "Part I · Plant Pathology",
+      "qe": "For an inferior agricultural commodity (such as coarse millet replaced by wheat/rice as household earnings rise), the Income Elasticity of Demand (Ey) is strictly:",
+      "qh": "किसी निम्नस्तरीय (Inferior) कृषि वस्तु के लिए—जिसे आय बढ़ने पर उपभोक्ता बेहतर अनाज से प्रतिस्थापित कर देते हैं—मांग की आय लोच (Ey) कैसी होती है?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "Greater than one",
+        "Equal to zero",
+        "Less than zero",
+        "Between zero and one"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: MAJOR CEREAL CROPS OF INDIA — RICE, WHEAT, MAIZE,.\nStatement II: Conservation) — Integrate ICAR.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: MAJOR CEREAL CROPS OF INDIA — RICE, WHEAT, MAIZE,।\nकथन II: Conservation) — Integrate ICAR।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "एक से अधिक",
+        "शून्य के बराबर",
+        "शून्य से कम",
+        "शून्य और एक के बीच"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "ee": "Income elasticity Ey < 0 for inferior goods (demand falls as income rises), 0 < Ey < 1 for necessities, and Ey > 1 for luxury goods.",
+      "eh": "निम्नस्तरीय वस्तुओं के लिए आय लोच ऋणात्मक (Ey < 0), आवश्यक वस्तुओं के लिए 0 से 1 के बीच और विलासिता वस्तुओं के लिए Ey > 1 होती है।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Which hymenopteran larval parasitoid is mass-multiplied and released against coconut black-headed caterpillar (Opisina arenosella) in South Indian coconut belts?",
+      "qh": "दक्षिण भारत के नारियल क्षेत्रों में ब्लैक-हेडेड कैटरपिलर (Opisina arenosella) के जैविक नियंत्रण हेतु किस लार्वा परजीव्याभ का बहुगुणन व विमोचन किया जाता है?",
+      "oe": [
+        "Trichogramma japonicum",
+        "Goniozus nephantidis",
+        "Encarsia formosa",
+        "Cotesia flavipes"
+      ],
+      "oh": [
+        "ट्राइकोग्रामा जैपोनिकम",
+        "गोनियोज़स नेफैंटिडिस",
+        "एनकार्सिया फॉर्मोसा",
+        "कोटेशिया फ्लेविपेस"
+      ],
+      "a": 1,
+      "ee": "Goniozus nephantidis (Bethylidae) and Bracon brevicornis are larval parasitoids of Opisina arenosella; Trichogramma japonicum targets rice yellow stem borer; Cotesia flavipes targets sugarcane borers.",
+      "eh": "गोनियोज़स नेफैंटिडिस नारियल ब्लैक-हेडेड कैटरपिलर का प्रमुख लार्वा परजीव्याभ है; ट्राइकोग्रामा जैपोनिकम धान तना छेदक हेतु है।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "In the Walkley and Black rapid titration method for estimating Soil Organic Carbon (SOC), the recovery of oxidizable organic carbon is ~77%, and Soil Organic Matter (%) is obtained by multiplying SOC (%) by Bemmelen factor:",
+      "qh": "मृदा जैविक कार्बन (SOC) मापने की वॉक्ले-ब्लैक विधि में मृदा जैविक पदार्थ (SOM %) प्राप्त करने हेतु SOC (%) को किस बेमेलेन गुणांक से गुणा किया जाता है?",
+      "oe": [
+        "1.724",
+        "2.290",
+        "1.200",
+        "6.250"
+      ],
+      "oh": [
+        "1.724",
+        "2.290",
+        "1.200",
+        "6.250"
+      ],
+      "a": 0,
+      "ee": "Assuming SOM contains ~58% organic carbon, Van Bemmelen factor = 100 / 58 = 1.724; P × 2.29 = P2O5; K × 1.20 = K2O; N × 6.25 = Crude protein.",
+      "eh": "जैविक पदार्थ में ~58% कार्बन मानकर वैन बेमेलेन गुणांक 100/58 = 1.724 होता है (P×2.29 = P2O5, K×1.20 = K2O, N×6.25 = प्रोटीन)।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "In a test cross of a dihybrid heterozygote (AaBb x aabb) where the two genes assort independently without epistasis, the expected phenotypic ratio is:",
+      "qh": "जब दो जीन बिना किसी प्रबलता के स्वतंत्र अपव्यूहन करते हैं, तो द्विसंकर विषमयुग्मजी के परीक्षार्थ संकरण (AaBb × aabb) का दृश्यप्ररूप अनुपात क्या होगा?",
+      "oe": [
+        "3 : 1 : 3 : 1",
+        "9 : 3 : 3 : 1",
+        "1 : 1 : 1 : 1",
+        "1 : 2 : 1 : 0"
+      ],
+      "oh": [
+        "3 : 1 : 3 : 1",
+        "9 : 3 : 3 : 1",
+        "1 : 1 : 1 : 1",
+        "1 : 2 : 1 : 0"
+      ],
+      "a": 2,
+      "ee": "An unlinked dihybrid AaBb produces four gametes (AB, Ab, aB, ab) in equal 1:1:1:1 proportions, yielding a 1:1:1:1 test-cross ratio.",
+      "eh": "स्वतंत्र अपव्यूहन में AaBb चार प्रकार के युग्मक बराबर अनुपात में बनाता है, जिससे परीक्षार्थ संकरण अनुपात 1:1:1:1 प्राप्त होता है।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Which disaccharide is a NON-REDUCING sugar and the principal form in which photoassimilates are translocated long-distance through the phloem?",
+      "qh": "कौन सा डाइसैकेराइड एक गैर-अपचायक शर्करा (Non-reducing sugar) है और फ्लोएम द्वारा दीर्घ-दूरी परिवहन का प्रमुख रूप है?",
+      "oe": [
+        "Cellobiose",
+        "Maltose",
+        "Lactose",
+        "Sucrose"
+      ],
+      "oh": [
+        "सेलोबायोज़",
+        "माल्टोज़",
+        "लैक्टोज़",
+        "सुक्रोज़"
+      ],
+      "a": 3,
+      "ee": "Sucrose (glucose alpha-1,2-beta fructose) has both anomeric carbons locked in the glycosidic bond, making it chemically inert/non-reducing and ideal for phloem transport.",
+      "eh": "सुक्रोज़ में दोनों एनोमेरिक कार्बन बंधे होने से यह गैर-अपचायक और रासायनिक रूप से स्थिर है, अतः फ्लोएम परिवहन का मुख्य रूप है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which organic acid preserves green fodder under anaerobic Silage fermentation?",
+      "qh": "Which organic acid preserves green fodder under anaerobic Silage fermentation?",
+      "oe": [
+        "Acetic acid",
+        "Lactic acid",
+        "Citric acid",
+        "Formic acid"
+      ],
+      "oh": [
+        "Acetic acid",
+        "Lactic acid",
+        "Citric acid",
+        "Formic acid"
+      ],
+      "a": 1,
+      "ee": "Lactobacillus bacteria produce lactic acid, dropping silage pH to ~3.8–4.2.",
+      "eh": "Lactobacillus bacteria produce lactic acid, dropping silage pH to ~3.8–4.2."
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Which parent material class is correctly matched with its geological transporting agent?",
+      "qh": "निम्नलिखित में से कौन सा पैतृक पदार्थ वर्ग अपने भूगर्भीय परिवहन कारक से सही सुमेलित है?",
+      "oe": [
+        "Loess — Glaciers",
+        "Alluvium — Wind",
+        "Colluvium — Gravity",
+        "Moraine — Running water"
+      ],
+      "oh": [
+        "लोएस (Loess) — हिमनद",
+        "जलोढ़ (Alluvium) — पवन",
+        "कोलुवियम — गुरुत्वाकर्षण",
+        "मोरेन (Moraine) — बहता जल"
+      ],
+      "a": 2,
+      "ee": "Colluvium is transported by gravity (talus slopes); Alluvium by running water; Loess/Aeolian by wind; Moraine/Till by glaciers; Lacustrine in lake beds.",
+      "eh": "कोलुवियम गुरुत्वाकर्षण से, जलोढ़ बहते जल से, लोएस पवन से, और मोरेन हिमनद (ग्लेशियर) द्वारा परिवहन किए जाते हैं।"
     },
     {
       "qe": "In Agri Econ / Ext / Engg, which statement accurately describes 'Whiteflies, aphids, and leafminers'?",
@@ -450,64 +450,64 @@
       "sec": "Part I · Agri Econ / Ext / Engg"
     },
     {
-      "qe": "Which Seed Science concept or standard is correctly defined as: \"Multiline varieties create genetic diversity in the field so a newly mutated pathogen race can infect only a fraction of plants, preventing sever\"?",
-      "qh": "Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Multiline varieties create genetic diversity in the field so a newly mutated pathogen race can infect only a fraction of plants, preventing sever\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "Evaluate the algebraic expression: (37 + 35)² − (37 − 35)².",
+      "qh": "बीजगणितीय व्यंजक (37 + 35)² − (37 − 35)² का मान ज्ञात कीजिए।",
       "oe": [
-        "Buffer against boom-and-bust breakdown",
-        "installments",
-        "oryzae",
-        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE E"
+        "5110",
+        "5180",
+        "5188",
+        "5254"
       ],
       "oh": [
-        "Buffer against boom-and-bust breakdown",
-        "installments",
-        "oryzae",
-        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE E"
-      ],
-      "a": 0,
-      "ee": "Correct answer: Buffer against boom-and-bust breakdown (Multiline varieties create genetic diversity in the field so a newly mutated pathogen race can infect only a fraction of plants, preventing severe boom-and-bust epidemics.).",
-      "eh": "सही उत्तर: Buffer against boom-and-bust breakdown (Multiline varieties create genetic diversity in the field so a newly mutated pathogen race can infect only a fraction of plants, preventing severe boom-and-bust epidemics.)।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agronomy):\nStatement I: cry1Ac and cry2Ab — Bollgard-I contained single-gene cry1Ac; Bollgard-II pyramids cry1Ac + cry2Ab, whose protoxins activate in the alkaline .\nStatement II: 98.44 percent — Recurrent parent genome recovery after n backcrosses = [1 - (1/2)^(n+1)] × 100. For BC5 (n=5): [1 - 1/64] × 100 = 63/64 .",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agronomy):\nकथन I: cry1Ac and cry2Ab — Bollgard-I contained single-gene cry1Ac; Bollgard-II pyramids cry1Ac + cry2Ab, whose protoxins activate in the alkaline ।\nकथन II: 98.44 percent — Recurrent parent genome recovery after n backcrosses = [1 - (1/2)^(n+1)] × 100. For BC5 (n=5): [1 - 1/64] × 100 = 63/64 ।",
-      "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "a": 3,
-      "ee": "Both statements are verified from Agronomy curriculum.",
-      "eh": "दोनों कथन Agronomy पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Azide) created landmark Indian mutants — Sharbati Sonora.\nStatement II: High Auxin — Low Cytokinin → Root formation.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Azide) created landmark Indian mutants — Sharbati Sonora।\nकथन II: High Auxin — Low Cytokinin → Root formation।",
-      "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "5110",
+        "5180",
+        "5188",
+        "5254"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Horticulture"
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 37 × 35 = 5180.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 37 × 35 = 5180।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "What is the unit digit of (17)^28?",
+      "qh": "(17)^28 का इकाई अंक (Unit Digit) क्या होगा?",
+      "oe": [
+        "6",
+        "0",
+        "5",
+        "1"
+      ],
+      "oh": [
+        "6",
+        "0",
+        "5",
+        "1"
+      ],
+      "a": 3,
+      "ee": "Cyclicity of 7 is 4. 28 mod 4 = 4 -> unit digit = 1.",
+      "eh": "इकाई अंक चक्र 4 है -> (17)^28 का इकाई अंक = 1।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Rice blast (Magnaporthe oryzae / Pyricularia oryzae) produces characteristic spindle/eye-shaped leaf spots and destructive neck blast that causes chaffy pa\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"धान का झोंका (ब्लास्ट) पत्ती पर आँख/नाव जैसे धब्बे और बाली के आधार पर गर्दन सड़न पैदा करता है जिससे दाने खोखले रह जाते हैं।\"?",
+      "oe": [
+        "Rice blast (Magnaporthe oryzae)",
+        "10 cM",
+        "Average Variable Cost",
+        "Soil available nutrient via isotopic dilution"
+      ],
+      "oh": [
+        "धान का झोंका (Magnaporthe oryzae)",
+        "10 cM",
+        "औसत परिवर्ती लागत",
+        "समस्थानिक तनुकरण से मृदा उपलब्ध पोषक"
+      ],
+      "a": 0,
+      "ee": "Verified concept: Rice blast (Magnaporthe oryzae) — Rice blast (Magnaporthe oryzae / Pyricularia oryzae) produces characteristic spindle/eye-shaped leaf spots and destructive neck blast that causes chaffy panicles.",
+      "eh": "सत्यापित तथ्य: धान का झोंका (Magnaporthe oryzae) — धान का झोंका (ब्लास्ट) पत्ती पर आँख/नाव जैसे धब्बे और बाली के आधार पर गर्दन सड़न पैदा करता है जिससे दाने खोखले रह जाते हैं।"
     }
   ]
 }

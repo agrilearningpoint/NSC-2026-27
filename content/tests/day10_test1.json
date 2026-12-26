@@ -10,24 +10,24 @@
   "duration_seconds": 1350,
   "questions": [
     {
-      "qe": "In Seed Science, which statement accurately describes 'Dense long leaf trichomes'?",
-      "qh": "Seed Science के संदर्भ में 'Dense long leaf trichomes' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Which index measures the efficiency of a cropping system by accounting for BOTH number of crops grown and their duration in the field (days occupied out of 365)?",
+      "qh": "Which index measures the efficiency of a cropping system by accounting for BOTH number of crops grown and their duration in the field (days occupied out of 365)?",
       "oe": [
-        "Standard greenhouse cladding is 200-micron (0.2 mm / 800 gauge) UV-stabilized, diffused, anti-drip LDPE film with a service life of 3–5",
-        "Long, dense trichomes (hairiness) on the abaxial leaf surface physically impede jassid oviposition and feeding; however, excessive hair",
-        "19, 39, 60, 82,",
-        "Germination :: Bud : ?"
+        "Cultivated Land Utilization Index (CLUI)",
+        "Harvest Index (HI)",
+        "Leaf Area Index (LAI)",
+        "Moisture Availability Index (MAI)"
       ],
       "oh": [
-        "Standard greenhouse cladding is 200-micron (0.2 mm / 800 gauge) UV-stabilized, diffused, anti-drip LDPE film with a service life of 3–5",
-        "Long, dense trichomes (hairiness) on the abaxial leaf surface physically impede jassid oviposition and feeding; however, excessive hair",
-        "19, 39, 60, 82,",
-        "Germination :: Bud : ?"
+        "Cultivated Land Utilization Index (CLUI)",
+        "Harvest Index (HI)",
+        "Leaf Area Index (LAI)",
+        "Moisture Availability Index (MAI)"
       ],
-      "a": 1,
-      "ee": "Verified fact: Dense long leaf trichomes — Long, dense trichomes (hairiness) on the abaxial leaf surface physically impede jassid oviposition and feeding; however, excessive hairiness can favor whitefly.",
-      "eh": "सत्यापित तथ्य: Dense long leaf trichomes — Long, dense trichomes (hairiness) on the abaxial leaf surface physically impede jassid oviposition and feeding; however, excessive hairiness can favor whitefly.",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "CLUI = Sum(ai × di) / (A × 365), capturing both spatial area and temporal occupancy across the 365-day year.",
+      "eh": "CLUI = Sum(ai × di) / (A × 365), capturing both spatial area and temporal occupancy across the 365-day year."
     },
     {
       "sec": "Part I · Plant Physiology",
@@ -50,124 +50,124 @@
       "eh": "एथिलीन (एथ्रेल) फलों को पकाने और मूँगफली की सुषुप्तावस्था तोड़ने में प्रयुक्त होता है।"
     },
     {
-      "qe": "Which Agronomy concept or standard is correctly defined as: \"Biodynamic farming (Rudolf Steiner, 1924) incorporates cosmic/lunar planting rhythms and numbered preparations (BD-500 to BD-508).\"?",
-      "qh": "Agronomy की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Biodynamic farming (Rudolf Steiner, 1924) incorporates cosmic/lunar planting rhythms and numbered preparations (BD-500 to BD-508).\"?",
+      "sec": "Part I · Agronomy",
+      "qe": "Regarding Complete self-fertilization & related General Agriculture standards, identify the INCORRECTly matched pair:",
+      "qh": "Complete self-fertilization और संबंधित General Agriculture मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Integrates lunar calendar & preparations",
-        "Proline",
-        "Aflatoxin))",
-        "10% of Cost C2"
+        "Complete self-fertilization — Pureline genetic purity deteriorates via mechanical mixtures, natural outcrossin",
+        "in the Arabian Sea.  •  Q7 — (B) PM-KISAN (launched 24 Feb 2019 at Gorakhpur)",
+        "°/π -> (5π/6) × (180°/π) = 5 × 30° = 150 — (B) PM-KISAN (launched 24 Feb 2019 at Gorakhpur)",
+        "<b>Location & Extent — </b> 8°4'N to 37°6'N latitude; 68°7'E to"
       ],
       "oh": [
-        "Integrates lunar calendar & preparations",
-        "Proline",
-        "Aflatoxin))",
-        "10% of Cost C2"
-      ],
-      "a": 0,
-      "ee": "Correct answer: Integrates lunar calendar & preparations (Biodynamic farming (Rudolf Steiner, 1924) incorporates cosmic/lunar planting rhythms and numbered preparations (BD-500 to BD-508).).",
-      "eh": "सही उत्तर: Integrates lunar calendar & preparations (Biodynamic farming (Rudolf Steiner, 1924) incorporates cosmic/lunar planting rhythms and numbered preparations (BD-500 to BD-508).)।",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "Regarding deceptively simple & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "deceptively simple और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
-      "oe": [
-        "globally in — → Ans: 2023 (UN",
-        "Problem — A 2.0 m wide tractor seed drill operates at a forward speed of",
-        "leached below the root zone — → Ans: 2023 (UN",
-        "deceptively simple — identify the TRUE grammatical subject —"
-      ],
-      "oh": [
-        "globally in — → Ans: 2023 (UN",
-        "Problem — A 2.0 m wide tractor seed drill operates at a forward speed of",
-        "leached below the root zone — → Ans: 2023 (UN",
-        "deceptively simple — identify the TRUE grammatical subject —"
+        "Complete self-fertilization — Pureline genetic purity deteriorates via mechanical mixtures, natural outcrossin",
+        "in the Arabian Sea.  •  Q7 — (B) PM-KISAN (launched 24 Feb 2019 at Gorakhpur)",
+        "°/π -> (5π/6) × (180°/π) = 5 × 30° = 150 — (B) PM-KISAN (launched 24 Feb 2019 at Gorakhpur)",
+        "<b>Location & Extent — </b> 8°4'N to 37°6'N latitude; 68°7'E to"
       ],
       "a": 2,
-      "ee": "'leached below the root zone' is mismatched; its actual specification is: 2Na-Clay + CaSO₄ → Ca-Clay +.",
-      "eh": "'leached below the root zone' गलत सुमेलित है; सही विवरण: 2Na-Clay + CaSO₄ → Ca-Clay +।",
-      "sec": "Part I · Agronomy"
+      "ee": "'°/π -> (5π/6) × (180°/π) = 5 × 30° = 150°.  •  Q20' is mismatched; its actual specification is: (B) In a histogram.",
+      "eh": "'°/π -> (5π/6) × (180°/π) = 5 × 30° = 150°.  •  Q20' गलत सुमेलित है; सही विवरण: (B) In a histogram।"
     },
     {
-      "qe": "Regarding Commercial H2SO4 & related Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Commercial H2SO4 और संबंधित Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Agronomy",
+      "qe": "Which hymenopteran larval parasitoid is mass-multiplied and released against coconut black-headed caterpillar (Opisina arenosella) in South Indian coconut belts?",
+      "qh": "दक्षिण भारत के नारियल क्षेत्रों में ब्लैक-हेडेड कैटरपिलर (Opisina arenosella) के जैविक नियंत्रण हेतु किस लार्वा परजीव्याभ का बहुगुणन व विमोचन किया जाता है?",
       "oe": [
-        "Proline — Zero tillage (No-till) avoids all primary tillage and opens only a narrow slit f",
-        "Commercial H2SO4 — Commercial sulphuric acid (H2SO4 @ 100 ml/kg seed for 2–3 minutes followed by th",
-        "Zero tillage — Zero tillage (No-till) avoids all primary tillage and opens only a narrow slit f",
-        "10% of Cost C2 — Cost C3 = Cost C2 + 10% of Cost C2 to account for the farmer's managerial functi"
+        "Trichogramma japonicum",
+        "Goniozus nephantidis",
+        "Encarsia formosa",
+        "Cotesia flavipes"
       ],
       "oh": [
-        "Proline — Zero tillage (No-till) avoids all primary tillage and opens only a narrow slit f",
-        "Commercial H2SO4 — Commercial sulphuric acid (H2SO4 @ 100 ml/kg seed for 2–3 minutes followed by th",
-        "Zero tillage — Zero tillage (No-till) avoids all primary tillage and opens only a narrow slit f",
-        "10% of Cost C2 — Cost C3 = Cost C2 + 10% of Cost C2 to account for the farmer's managerial functi"
+        "ट्राइकोग्रामा जैपोनिकम",
+        "गोनियोज़स नेफैंटिडिस",
+        "एनकार्सिया फॉर्मोसा",
+        "कोटेशिया फ्लेविपेस"
       ],
-      "a": 0,
-      "ee": "'Proline' is mismatched; its actual specification is: Proline accumulates up to 100-fold under drought/salinity stress, lowering cellular osmotic potential, sc.",
-      "eh": "'Proline' गलत सुमेलित है; सही विवरण: Proline accumulates up to 100-fold under drought/salinity stress, lowering cellular osmotic potential, sc।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Goniozus nephantidis (Bethylidae) and Bracon brevicornis are larval parasitoids of Opisina arenosella; Trichogramma japonicum targets rice yellow stem borer; Cotesia flavipes targets sugarcane borers.",
+      "eh": "गोनियोज़स नेफैंटिडिस नारियल ब्लैक-हेडेड कैटरपिलर का प्रमुख लार्वा परजीव्याभ है; ट्राइकोग्रामा जैपोनिकम धान तना छेदक हेतु है।"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Between = 2 (or reciprocal relation) | Among = 3+ |\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Between = 2 (or reciprocal relation) | Among = 3+ |\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is 18% of 3000?",
+      "qh": "3000 का 18% कितना होगा?",
       "oe": [
-        "Exam-Hall Smart Method (15–20 Sec)",
-        "leached below the root zone",
-        "Problem",
-        "Core Principle"
+        "520",
+        "540",
+        "555",
+        "575"
       ],
       "oh": [
-        "Exam-Hall Smart Method (15–20 Sec)",
-        "leached below the root zone",
-        "Problem",
-        "Core Principle"
+        "520",
+        "540",
+        "555",
+        "575"
+      ],
+      "a": 1,
+      "ee": "18% of 3000 = (18/100) × 3000 = 540.",
+      "eh": "3000 × 18/100 = 540।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Find the Simple Interest on Rs. 7000 at 12% per annum for 4 years.",
+      "qh": "Rs. 7000 पर 12% वार्षिक ब्याज की दर से 4 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "oe": [
+        "Rs. 4200",
+        "Rs. 3310",
+        "Rs. 3360",
+        "Rs. 3480"
+      ],
+      "oh": [
+        "Rs. 4200",
+        "Rs. 3310",
+        "Rs. 3360",
+        "Rs. 3480"
+      ],
+      "a": 2,
+      "ee": "SI = (P × R × T)/100 = (7000 × 12 × 4)/100 = Rs. 3360.",
+      "eh": "साधारण ब्याज = (7000 × 12 × 4)/100 = Rs. 3360।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Radopholus similis causes blackhead/toppling disease of banana (and slow wilt of black pepper & spreading decline of citrus); managed by paring and hot-wat\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"रैडोफोलस सिमिलिस केले का ब्लैकहेड/टॉपलिंग रोग करता है; प्रकंद छीलने व 55°C गर्म जल उपचार से इसका प्रबंधन होता है।\"?",
+      "oe": [
+        "Cohesion-tension theory",
+        "Papaya Ringspot Virus (PRSV)",
+        "Phosphogypsum (CaSO4·2H2O)",
+        "Blackhead / Toppling disease"
+      ],
+      "oh": [
+        "ससंजन-तनाव सिद्धांत",
+        "पपीता रिंगस्पॉट वायरस (PRSV)",
+        "फॉस्फोजिप्सम (CaSO4·2H2O)",
+        "ब्लैकहेड / टॉपलिंग रोग"
       ],
       "a": 3,
-      "ee": "Correct answer: Core Principle (Between = 2 (or reciprocal relation) | Among = 3+ |).",
-      "eh": "सही उत्तर: Core Principle (Between = 2 (or reciprocal relation) | Among = 3+ |)।",
-      "sec": "Part I · Agronomy"
+      "ee": "Verified concept: Blackhead / Toppling disease — Radopholus similis causes blackhead/toppling disease of banana (and slow wilt of black pepper & spreading decline of citrus); managed by paring and hot-water dipping (55°C, 20 min) of suckers.",
+      "eh": "सत्यापित तथ्य: ब्लैकहेड / टॉपलिंग रोग — रैडोफोलस सिमिलिस केले का ब्लैकहेड/टॉपलिंग रोग करता है; प्रकंद छीलने व 55°C गर्म जल उपचार से इसका प्रबंधन होता है।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Lac Culture — Natural resin secreted by scale insect Kerria.\nStatement II: chord = 12 cm. By Pythagoras — r = √(12² + 5²) = √(144 + 25) = 13 cm.  •  Q21:.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Lac Culture — Natural resin secreted by scale insect Kerria।\nकथन II: chord = 12 cm. By Pythagoras — r = √(12² + 5²) = √(144 + 25) = 13 cm.  •  Q21:।",
+      "sec": "Part I · Agronomy",
+      "qe": "Which plant-parasitic nematode ('Reniform nematode') has a kidney-shaped swollen sedentary female and is a major pest of cotton, castor, cowpea, and papaya across peninsular India?",
+      "qh": "किस पादप-परजीवी सूत्रकृमि ('रेनीफॉर्म निमेटोड') की स्थानबद्ध मादा गुर्दे के आकार की फूली होती है और यह कपास, अरंडी, लोबिया व पपीते का प्रमुख पीड़क है?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "Meloidogyne incognita",
+        "Rotylenchulus reniformis",
+        "Heterodera cajani",
+        "Pratylenchus thornei"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "मेलॉइडोगाइन इनकॉग्निटा",
+        "रोटिलेंकुलस रेनीफॉर्मिस",
+        "हेटेरोडेरा कैजैनी",
+        "प्रैटाइलेंकस थॉर्नी"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agronomy):\nStatement I: Sugarcane) — C4 crops (maize,.\nStatement II: 3 turns (3 CO2) — 3 turns fix 3 CO2 into 6 G3P molecules: 1 G3P (3C) is exported as net gain, while 5 G3P (15C) regenerate 3 RuBP (15C). E.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agronomy):\nकथन I: Sugarcane) — C4 crops (maize,।\nकथन II: 3 turns (3 CO2) — 3 turns fix 3 CO2 into 6 G3P molecules: 1 G3P (3C) is exported as net gain, while 5 G3P (15C) regenerate 3 RuBP (15C). E।",
-      "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Agronomy curriculum.",
-      "eh": "दोनों कथन Agronomy पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "ee": "Rotylenchulus reniformis (reniform = kidney-shaped) is a semi-endoparasitic nematode widely distributed in Indian cotton/pulse belts; Pratylenchus spp. are migratory root-lesion nematodes.",
+      "eh": "रोटिलेंकुलस रेनीफॉर्मिस (गुर्दाकार सूत्रकृमि) अर्ध-अंतःपरजीवी है जो कपास, अरंडी व पपीते को क्षति पहुँचाता है; प्रैटाइलेंकस रूट-लीजन सूत्रकृमि है।"
     },
     {
       "qe": "Regarding Option-Elimination Speed Rule & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
@@ -190,184 +190,184 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Thresholds)'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Thresholds)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "Which disaccharide is a NON-REDUCING sugar and the principal form in which photoassimilates are translocated long-distance through the phloem?",
+      "qh": "कौन सा डाइसैकेराइड एक गैर-अपचायक शर्करा (Non-reducing sugar) है और फ्लोएम द्वारा दीर्घ-दूरी परिवहन का प्रमुख रूप है?",
       "oe": [
-        "All Exam Exception",
-        "CONCEPT, STRUCTURE,",
-        "Integrate ICAR",
-        "Notification of"
+        "Cellobiose",
+        "Maltose",
+        "Lactose",
+        "Sucrose"
       ],
       "oh": [
-        "All Exam Exception",
-        "CONCEPT, STRUCTURE,",
-        "Integrate ICAR",
-        "Notification of"
-      ],
-      "a": 2,
-      "ee": "Verified fact: Thresholds) — Integrate ICAR",
-      "eh": "सत्यापित तथ्य: Thresholds) — Integrate ICAR",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Alligation on Profit% gives the ratio of COST PRICES\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Alligation on Profit% gives the ratio of COST PRICES\"?",
-      "oe": [
-        "Emergence",
-        "Trap 2",
-        "<b>Preamble",
-        "AGRO-ECOSYSTEMS"
-      ],
-      "oh": [
-        "Emergence",
-        "Trap 2",
-        "<b>Preamble",
-        "AGRO-ECOSYSTEMS"
-      ],
-      "a": 1,
-      "ee": "Correct answer: Trap 2 (Alligation on Profit% gives the ratio of COST PRICES).",
-      "eh": "सही उत्तर: Trap 2 (Alligation on Profit% gives the ratio of COST PRICES)।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agronomy):\nStatement I: Segmental genomes share partial homology — Segmental allopolyploids combine partially homologous genomes (forming some multivalents), whereas genomic/true allopoly.\nStatement II: Kosi — Kosi river frequently.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agronomy):\nकथन I: Segmental genomes share partial homology — Segmental allopolyploids combine partially homologous genomes (forming some multivalents), whereas genomic/true allopoly।\nकथन II: Kosi — Kosi river frequently।",
-      "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
-      ],
-      "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "सेलोबायोज़",
+        "माल्टोज़",
+        "लैक्टोज़",
+        "सुक्रोज़"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Agronomy curriculum.",
-      "eh": "दोनों कथन Agronomy पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "ee": "Sucrose (glucose alpha-1,2-beta fructose) has both anomeric carbons locked in the glycosidic bond, making it chemically inert/non-reducing and ideal for phloem transport.",
+      "eh": "सुक्रोज़ में दोनों एनोमेरिक कार्बन बंधे होने से यह गैर-अपचायक और रासायनिक रूप से स्थिर है, अतः फ्लोएम परिवहन का मुख्य रूप है।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: ✗ Wrong — Store the wheat grains properly lest moisture may not.\nStatement II: globally in — → Ans: 2023 (UN.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: ✗ Wrong — Store the wheat grains properly lest moisture may not।\nकथन II: globally in — → Ans: 2023 (UN।",
+      "sec": "Part I · Seed Science",
+      "qe": "Line connecting places of equal annual rainfall is called:",
+      "qh": "Line connecting places of equal annual rainfall is called:",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Isotherm",
+        "Isobar",
+        "Isohyet",
+        "Isohel"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "In Genetics & Breeding, which statement accurately describes '200 microns (800 gauge)'?",
-      "qh": "Genetics & Breeding के संदर्भ में '200 microns (800 gauge)' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "Standard greenhouse cladding is 200-micron (0.2 mm / 800 gauge) UV-stabilized, diffused, anti-drip LDPE film with a service life of 3–5",
-        "Zero tillage (No-till) avoids all primary tillage and opens only a narrow slit for seed placement; minimum tillage reduces passes but d",
-        "KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations (model scheme drafted by NABARD). In 2019, KCC was extende",
-        "Ctrl+J Justify,"
-      ],
-      "oh": [
-        "Standard greenhouse cladding is 200-micron (0.2 mm / 800 gauge) UV-stabilized, diffused, anti-drip LDPE film with a service life of 3–5",
-        "Zero tillage (No-till) avoids all primary tillage and opens only a narrow slit for seed placement; minimum tillage reduces passes but d",
-        "KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations (model scheme drafted by NABARD). In 2019, KCC was extende",
-        "Ctrl+J Justify,"
-      ],
-      "a": 0,
-      "ee": "Verified fact: 200 microns (800 gauge) — Standard greenhouse cladding is 200-micron (0.2 mm / 800 gauge) UV-stabilized, diffused, anti-drip LDPE film with a service life of 3–5 years.",
-      "eh": "सत्यापित तथ्य: 200 microns (800 gauge) — Standard greenhouse cladding is 200-micron (0.2 mm / 800 gauge) UV-stabilized, diffused, anti-drip LDPE film with a service life of 3–5 years.",
-      "sec": "Part I · Genetics & Breeding"
-    },
-    {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Fig 1.3'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Fig 1.3' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "→ Ans: 2023 (UN",
-        "Total radiant energy emitted by a black",
-        "ISTA Blue Blotter (TP) Germination",
-        "Integrate ICAR"
-      ],
-      "oh": [
-        "→ Ans: 2023 (UN",
-        "Total radiant energy emitted by a black",
-        "ISTA Blue Blotter (TP) Germination",
-        "Integrate ICAR"
+        "Isotherm",
+        "Isobar",
+        "Isohyet",
+        "Isohel"
       ],
       "a": 2,
-      "ee": "Verified fact: Fig 1.3 — ISTA Blue Blotter (TP) Germination",
-      "eh": "सत्यापित तथ्य: Fig 1.3 — ISTA Blue Blotter (TP) Germination",
-      "sec": "Part I · Agronomy"
+      "ee": "Isohyet joins points of equal rainfall.",
+      "eh": "Isohyet joins points of equal rainfall."
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"A-Line (Male Sterile female, [S] rfrf), B-Line (Maintainer\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"A-Line (Male Sterile female, [S] rfrf), B-Line (Maintainer\"?",
+      "sec": "Part I · Agronomy",
+      "qe": "In cytoplasmic-genetic male sterility (CGMS) used for commercial hybrid seed production of rice and pearl millet, the 'B-line' represents:",
+      "qh": "धान और बाजरा के व्यावसायिक संकर बीज उत्पादन में प्रयुक्त कोशिकाद्रव्यी-आनुवंशिक नर बंध्यता (CGMS) में 'B-लाइन' किसे दर्शाती है?",
       "oe": [
-        "of pollination (Self-pollinated",
-        "✗ Incorrect / Trap",
-        "Onion)",
-        "number series"
+        "Fertile maintainer with normal cytoplasm",
+        "Male sterile line with sterile cytoplasm",
+        "Fertility restorer with dominant Rf gene",
+        "Inbred tester with recessive rf gene"
       ],
       "oh": [
-        "of pollination (Self-pollinated",
-        "✗ Incorrect / Trap",
-        "Onion)",
-        "number series"
-      ],
-      "a": 2,
-      "ee": "Correct answer: Onion) (A-Line (Male Sterile female, [S] rfrf), B-Line (Maintainer).",
-      "eh": "सही उत्तर: Onion) (A-Line (Male Sterile female, [S] rfrf), B-Line (Maintainer)।",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Trap 3 — External angle bisector meeting angle is 90° − ∠A/2.\nStatement II: Core Principle — The subject right after the comma MUST be the.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Trap 3 — External angle bisector meeting angle is 90° − ∠A/2।\nकथन II: Core Principle — The subject right after the comma MUST be the।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "सामान्य कोशिकाद्रव्य वाली उर्वर अनुरक्षक लाइन",
+        "बंध्य कोशिकाद्रव्य वाली नर बंध्य लाइन",
+        "प्रभावी Rf जीन वाली उर्वरता पुनर्स्थापक लाइन",
+        "अप्रभावी rf जीन वाली अंतःप्रजात परीक्षक लाइन"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "In the A-B-R three-line system, A-line is S(rfrf) male sterile, B-line is N(rfrf) fertile isogenic maintainer, and R-line is N/S(RfRf) restorer.",
+      "eh": "A-B-R प्रणाली में A-लाइन नर बंध्य, B-लाइन सामान्य कोशिकाद्रव्य युक्त उर्वर अनुरक्षक (Maintainer) और R-लाइन पुनर्स्थापक होती है।"
     },
     {
-      "qe": "Regarding leached below the root zone & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "leached below the root zone और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Agronomy",
+      "qe": "Regarding High potassium and low calcium & related concepts, identify the INCORRECTly matched pair:",
+      "qh": "उच्च पोटाश और निम्न कैल्शियम एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "number series — 3, 7, 12, 18, 25, ?",
-        "of pollination (Self-pollinated — rice, wheat, barley, chickpea,",
-        "leached below the root zone — 2Na-Clay + CaSO₄ → Ca-Clay +",
-        "Emergence — rice, wheat, barley, chickpea,"
+        "A-2, B-3, C-1, D-4 — Podzolization removes sesquioxides and humus leaving a bleached silica-rich E hori",
+        "Podzolization — Podzolization removes sesquioxides and humus leaving a bleached silica-rich E hori",
+        "Paclobutrazol — Paclobutrazol (Cultar) inhibits gibberellin biosynthesis, restricting vegetative f",
+        "High potassium and low calcium — Low Ca²⁺ (or high K/Ca and Mg/Ca ratio) weakens cell membranes in apple cortex, ca"
       ],
       "oh": [
-        "number series — 3, 7, 12, 18, 25, ?",
-        "of pollination (Self-pollinated — rice, wheat, barley, chickpea,",
-        "leached below the root zone — 2Na-Clay + CaSO₄ → Ca-Clay +",
-        "Emergence — rice, wheat, barley, chickpea,"
+        "A-2, B-3, C-1, D-4 — पॉडज़ोलीकरण में सेस्क्वीऑक्साइड व ह्यूमस नीचे निक्षालित होते हैं और सिलिका शेष रहत",
+        "पॉडज़ोलीकरण — पॉडज़ोलीकरण में सेस्क्वीऑक्साइड व ह्यूमस नीचे निक्षालित होते हैं और सिलिका शेष रहत",
+        "पैक्लोब्यूट्राज़ोल — पैक्लोब्यूट्राज़ोल जिबरेलिन संश्लेषण रोककर वानस्पतिक वृद्धि सीमित करता है और आम मे",
+        "उच्च पोटाश और निम्न कैल्शियम — निम्न कैल्शियम या उच्च K/Ca अनुपात से सेब में बिटर पिट होता है; तुड़ाई पूर्व 0.5%"
+      ],
+      "a": 0,
+      "ee": "'A-2, B-3, C-1, D-4' is mismatched; its correct fact is: Planning Commission = 15 ACZs; NBSS&LUP = 20 AERs and 60 AESRs; NARP (ICAR) = 127 Agro-Climatic Zones..",
+      "eh": "'A-2, B-3, C-1, D-4' गलत सुमेलित है; सही तथ्य: योजना आयोग = 15, NBSS&LUP = 20 AER व 60 AESR, तथा NARP (ICAR) = 127 कृषि-जलवायु क्षेत्र।।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Find the average of the five numbers: 139, 142, 145, 148, and 151.",
+      "qh": "पाँच संख्याओं 139, 142, 145, 148 और 151 का औसत ज्ञात कीजिए।",
+      "oe": [
+        "142",
+        "151",
+        "148",
+        "145"
+      ],
+      "oh": [
+        "142",
+        "151",
+        "148",
+        "145"
       ],
       "a": 3,
-      "ee": "'Emergence' is mismatched; its actual specification is: Epigeal = Hypocotyl |.",
-      "eh": "'Emergence' गलत सुमेलित है; सही विवरण: Epigeal = Hypocotyl |।",
-      "sec": "Part I · Horticulture"
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 145.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 145।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Find the Simple Interest on Rs. 15000 at 12% per annum for 2 years.",
+      "qh": "Rs. 15000 पर 12% वार्षिक ब्याज की दर से 2 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "oe": [
+        "Rs. 3600",
+        "Rs. 5400",
+        "Rs. 3720",
+        "Rs. 3550"
+      ],
+      "oh": [
+        "Rs. 3600",
+        "Rs. 5400",
+        "Rs. 3720",
+        "Rs. 3550"
+      ],
+      "a": 0,
+      "ee": "SI = (P × R × T)/100 = (15000 × 12 × 2)/100 = Rs. 3600.",
+      "eh": "साधारण ब्याज = (15000 × 12 × 2)/100 = Rs. 3600।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Which cucurbit vegetable exhibits 'gynoecious' sex lines that are extensively exploited in India for economical F1 hybrid seed production without hand emasculation?",
+      "qh": "किस कद्दूवर्गीय सब्जी में 'गायनोसियस' (केवल मादा पुष्प वाली) लाइनों का उपयोग बिना हस्त-विपुंसन के सस्ते F1 संकर बीज उत्पादन में किया जाता है?",
+      "oe": [
+        "Pumpkin (Cucurbita moschata)",
+        "Watermelon (Citrullus lanatus)",
+        "Cucumber (Cucumis sativus)",
+        "Bottle gourd (Lagenaria siceraria)"
+      ],
+      "oh": [
+        "कद्दू (Cucurbita moschata)",
+        "तरबूज (Citrullus lanatus)",
+        "खीरा (Cucumis sativus)",
+        "लौकी (Lagenaria siceraria)"
+      ],
+      "a": 2,
+      "ee": "Gynoecious lines in cucumber (maintained by spraying silver nitrate or GA3 to induce staminate flowers) enable open-pollinated hybrid seed production.",
+      "eh": "खीरे में गायनोसियस लाइनों (जिन्हें AgNO3 या GA3 से नर फूल बनाकर अनुरक्षित किया जाता है) से सस्ता F1 संकर बीज तैयार होता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "In Seed Science, which statement accurately describes 'Barley and sugar beet'?",
+      "qh": "Seed Science के संदर्भ में 'Barley and sugar beet' के लिए कौन-सा कथन सही है?",
+      "oe": [
+        "NDVI = (NIR − Red) / (NIR + Red). Healthy green vegetation strongly reflects NIR and absorbs Red, giving values closer to +1.",
+        "Barley (Hordeum vulgare), sugar beet, cotton, and date palm are highly salt-tolerant; pulses (chickpea, mung, bean) and onion/strawberr",
+        "Consecutive differences",
+        "Nymphs and adults of Leptocorisa acuta suck sap exclusively from developing grains during the milky stage, emitting a characteristic fo"
+      ],
+      "oh": [
+        "NDVI = (NIR − Red) / (NIR + Red). Healthy green vegetation strongly reflects NIR and absorbs Red, giving values closer to +1.",
+        "Barley (Hordeum vulgare), sugar beet, cotton, and date palm are highly salt-tolerant; pulses (chickpea, mung, bean) and onion/strawberr",
+        "Consecutive differences",
+        "Nymphs and adults of Leptocorisa acuta suck sap exclusively from developing grains during the milky stage, emitting a characteristic fo"
+      ],
+      "a": 1,
+      "ee": "Verified fact: Barley and sugar beet — Barley (Hordeum vulgare), sugar beet, cotton, and date palm are highly salt-tolerant; pulses (chickpea, mung, bean) and onion/strawberry are salt-sensitive.",
+      "eh": "सत्यापित तथ्य: Barley and sugar beet — Barley (Hordeum vulgare), sugar beet, cotton, and date palm are highly salt-tolerant; pulses (chickpea, mung, bean) and onion/strawberry are salt-sensitive."
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "A rectangular agricultural seed plot is 95 m long and 51 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 95 मीटर और चौड़ाई 51 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
+      "oe": [
+        "4845 sq. m",
+        "4794 sq. m",
+        "4940 sq. m",
+        "292 sq. m"
+      ],
+      "oh": [
+        "4845 sq. m",
+        "4794 sq. m",
+        "4940 sq. m",
+        "292 sq. m"
+      ],
+      "a": 0,
+      "ee": "Area of rectangle = Length × Breadth = 95 × 51 = 4845 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 95 × 51 = 4845 वर्ग मीटर।"
     },
     {
       "qe": "In Agriculture & Seed Science, which statement accurately describes 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — KHARIF CEREALS'?",
@@ -390,24 +390,24 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Better Parent (BP) = 50 q/ha. Heterobeltiosis (%) = [(F₁ − BP) /\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Better Parent (BP) = 50 q/ha. Heterobeltiosis (%) = [(F₁ − BP) /\"?",
+      "sec": "Part I · Agronomy",
+      "qe": "In Agriculture & Seed Science, which statement accurately describes 'located in'?",
+      "qh": "Agriculture & Seed Science के संदर्भ में 'located in' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "ISOLATION PRINCIPLES (SPACE & TIME)",
-        "Solution",
-        "Emergence",
-        "(Apiculture)"
+        "OFFICE SUITE + E",
+        "4% = 1/25 ⇒ Factor 25→26. Equate installment",
+        "→ Ans: New Delhi",
+        "</b> <b>106 National Parks</b>"
       ],
       "oh": [
-        "ISOLATION PRINCIPLES (SPACE & TIME)",
-        "Solution",
-        "Emergence",
-        "(Apiculture)"
+        "OFFICE SUITE + E",
+        "4% = 1/25 ⇒ Factor 25→26. Equate installment",
+        "→ Ans: New Delhi",
+        "</b> <b>106 National Parks</b>"
       ],
-      "a": 1,
-      "ee": "Correct answer: Solution (Better Parent (BP) = 50 q/ha. Heterobeltiosis (%) = [(F₁ − BP) /).",
-      "eh": "सही उत्तर: Solution (Better Parent (BP) = 50 q/ha. Heterobeltiosis (%) = [(F₁ − BP) /)।",
-      "sec": "Part I · Agronomy"
+      "a": 2,
+      "ee": "Verified fact: located in — → Ans: New Delhi",
+      "eh": "सत्यापित तथ्य: located in — → Ans: New Delhi"
     },
     {
       "sec": "Part I · Horticulture",
@@ -430,84 +430,84 @@
       "eh": "लीची का रसीला खाने योग्य भाग मांसल एरिल होता है।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Switzerland — ISTA (founded 1924).\nStatement II: Voice & Direct-Indirect Speech — All Exam Exception.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Switzerland — ISTA (founded 1924)।\nकथन II: Voice & Direct-Indirect Speech — All Exam Exception।",
+      "sec": "Part I · Agronomy",
+      "qe": "Which pest category has a General Equilibrium Position (GEP) normally well below EIL, yet erupts into severe outbreaks under unusual favorable weather (e.g., red hairy caterpillar, white grub)?",
+      "qh": "किस कीट श्रेणी का GEP सामान्यतः EIL से काफी नीचे रहता है, परंतु असामान्य अनुकूल मौसम में यह अचानक भयंकर प्रकोप करता है (जैसे लाल रोएंदार सूँडी, सफेद लट)?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Key pest",
+        "Potential pest",
+        "Regular pest",
+        "Sporadic pest"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "In Agronomy, which statement accurately describes 'Aflatoxin))'?",
-      "qh": "Agronomy के संदर्भ में 'Aflatoxin))' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations (model scheme drafted by NABARD). In 2019, KCC was extende",
-        "The standard firing order for 4-cylinder inline tractor engines is 1–3–4–2 (or 1–2–4–3), ensuring even 180° firing intervals and balanc",
-        "Integrate ICAR",
-        "Functional resistance depends on physiological timing (like delayed stomatal opening) that prevents germ tubes from entering during the"
-      ],
-      "oh": [
-        "KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations (model scheme drafted by NABARD). In 2019, KCC was extende",
-        "The standard firing order for 4-cylinder inline tractor engines is 1–3–4–2 (or 1–2–4–3), ensuring even 180° firing intervals and balanc",
-        "Integrate ICAR",
-        "Functional resistance depends on physiological timing (like delayed stomatal opening) that prevents germ tubes from entering during the"
-      ],
-      "a": 2,
-      "ee": "Verified fact: Aflatoxin)) — Integrate ICAR",
-      "eh": "सत्यापित तथ्य: Aflatoxin)) — Integrate ICAR",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "Regarding AGRO-ECOSYSTEMS & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "AGRO-ECOSYSTEMS और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
-      "oe": [
-        "<b>Preamble — </b> Amended ONLY ONCE by the <b>42nd",
-        "Colchicine (C₂₂H₂₅NO₆) — Alkaloid extracted from Colchicum",
-        "AGRO-ECOSYSTEMS — CONCEPT, STRUCTURE,",
-        "=AVERAGE(A1 — </b> Amended ONLY ONCE by the <b>42nd"
-      ],
-      "oh": [
-        "<b>Preamble — </b> Amended ONLY ONCE by the <b>42nd",
-        "Colchicine (C₂₂H₂₅NO₆) — Alkaloid extracted from Colchicum",
-        "AGRO-ECOSYSTEMS — CONCEPT, STRUCTURE,",
-        "=AVERAGE(A1 — </b> Amended ONLY ONCE by the <b>42nd"
+        "मुख्य कीट",
+        "संभावित कीट",
+        "नियमित कीट",
+        "छिटपुट कीट"
       ],
       "a": 3,
-      "ee": "'=AVERAGE(A1' is mismatched; its actual specification is: A10) computes the.",
-      "eh": "'=AVERAGE(A1' गलत सुमेलित है; सही विवरण: A10) computes the।",
-      "sec": "Part I · Agronomy"
+      "ee": "Sporadic (occasional) pests cross EIL only in isolated years or localities when abiotic/biotic checks fail, e.g., Amsacta albistriga, Holotrichia, and locusts.",
+      "eh": "छिटपुट कीट (Sporadic pests) केवल विशिष्ट अनुकूल वर्षों में EIL पार करते हैं, जैसे लाल रोएंदार सूँडी और सफेद लट।"
     },
     {
-      "qe": "Evaluate the following two statements (Agronomy):\nStatement I: Gibberellic acid — GA3 substitutes for long-day and vernalization (cold) requirements in rosette plants, causing rapid sub-apical meristem .\nStatement II: 10% of Cost C2 — Cost C3 = Cost C2 + 10% of Cost C2 to account for the farmer's managerial functions (recommended by the Sen Committee on.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agronomy):\nकथन I: Gibberellic acid — GA3 substitutes for long-day and vernalization (cold) requirements in rosette plants, causing rapid sub-apical meristem ।\nकथन II: 10% of Cost C2 — Cost C3 = Cost C2 + 10% of Cost C2 to account for the farmer's managerial functions (recommended by the Sen Committee on।",
+      "sec": "Part I · Agronomy",
+      "qe": "Regarding NSC 2026-27 4-STAGE EXAM MASTERY LO & related Agronomy standards, identify the INCORRECTly matched pair:",
+      "qh": "NSC 2026-27 4-STAGE EXAM MASTERY LO और संबंधित Agronomy मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "series — Thysanoptera (thrips; 'thysano' = fringe, 'ptera' = wing) are called fringe-wing",
+        "Thysanoptera — Thysanoptera (thrips; 'thysano' = fringe, 'ptera' = wing) are called fringe-wing",
+        "Dual nutrient concentration ratios — DRIS uses dual nutrient ratios (e.g., N/P, N/K, P/K) rather than absolute concen",
+        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP —  — HIGH-ACCURACY 30"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "series — Thysanoptera (thrips; 'thysano' = fringe, 'ptera' = wing) are called fringe-wing",
+        "Thysanoptera — Thysanoptera (thrips; 'thysano' = fringe, 'ptera' = wing) are called fringe-wing",
+        "Dual nutrient concentration ratios — DRIS uses dual nutrient ratios (e.g., N/P, N/K, P/K) rather than absolute concen",
+        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP —  — HIGH-ACCURACY 30"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agronomy curriculum.",
-      "eh": "दोनों कथन Agronomy पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "a": 0,
+      "ee": "'series' is mismatched; its actual specification is: 8, 17, 27, 38, 50, ? →.",
+      "eh": "'series' गलत सुमेलित है; सही विवरण: 8, 17, 27, 38, 50, ? →।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Retting is an essential microbial post-harvest process associated with:",
+      "qh": "रेटिंग (सड़ाना) एक आवश्यक सूक्ष्मजीवी फसल-उपरांत प्रक्रिया है जो किससे संबंधित है?",
+      "oe": [
+        "Cotton",
+        "Jute",
+        "Sugarcane",
+        "Tobacco"
+      ],
+      "oh": [
+        "कपास",
+        "जूट",
+        "गन्ना",
+        "तंबाकू"
+      ],
+      "a": 1,
+      "ee": "Retting uses anaerobic bacteria to separate bast fibre cleanly from jute woody stems.",
+      "eh": "रेटिंग में सूक्ष्मजीवों द्वारा जूट के तने से रेशे को अलग किया जाता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "A rectangular agricultural seed plot is 22 m long and 55 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 22 मीटर और चौड़ाई 55 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
+      "oe": [
+        "154 sq. m",
+        "1155 sq. m",
+        "1232 sq. m",
+        "1210 sq. m"
+      ],
+      "oh": [
+        "154 sq. m",
+        "1155 sq. m",
+        "1232 sq. m",
+        "1210 sq. m"
+      ],
+      "a": 3,
+      "ee": "Area of rectangle = Length × Breadth = 22 × 55 = 1210 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 22 × 55 = 1210 वर्ग मीटर।"
     }
   ]
 }

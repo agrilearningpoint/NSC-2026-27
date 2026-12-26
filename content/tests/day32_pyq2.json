@@ -170,24 +170,24 @@
       "sec": "Part II · English"
     },
     {
-      "qe": "In MS Office & Computer, which statement accurately describes 'D₂ = P × (R / 100)² Also'?",
-      "qh": "MS Office & Computer के संदर्भ में 'D₂ = P × (R / 100)² Also' के लिए कौन-सा कथन सही है?",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Windows shortcut to permanently delete a file bypassing Recycle Bin:",
+      "qh": "Windows shortcut to permanently delete a file bypassing Recycle Bin:",
       "oe": [
-        "F5 starts from slide 1;",
-        "Ctrl + S saves the",
-        "D₂ = (1st Year SI ×",
-        "Combined rate ="
+        "Ctrl + Delete",
+        "Alt + Delete",
+        "Shift + Delete",
+        "Win + Delete"
       ],
       "oh": [
-        "F5 starts from slide 1;",
-        "Ctrl + S saves the",
-        "D₂ = (1st Year SI ×",
-        "Combined rate ="
+        "Ctrl + Delete",
+        "Alt + Delete",
+        "Shift + Delete",
+        "Win + Delete"
       ],
       "a": 2,
-      "ee": "Verified fact: D₂ = P × (R / 100)² Also — D₂ = (1st Year SI ×",
-      "eh": "सत्यापित तथ्य: D₂ = P × (R / 100)² Also — D₂ = (1st Year SI ×",
-      "sec": "Part II · MS Office & Computer"
+      "ee": "`Shift + Delete` permanently removes files without sending them to the Recycle Bin.",
+      "eh": "`Shift + Delete` permanently removes files without sending them to the Recycle Bin."
     },
     {
       "qe": "Select the related number from the given alternatives: 8 : 69 :: 26 : ?",
@@ -270,24 +270,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Consecutive Product Rule — Product of k consecutive integers.\nStatement II: number series — 5, 11, 18, 26,.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Consecutive Product Rule — Product of k consecutive integers।\nकथन II: number series — 5, 11, 18, 26,।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In MS Excel, what is the exact difference between Relative (`A1`), Absolute (`$A$1`), and Mixed (`$A1` or `A$1`) cell references when copying a formula across cells?",
+      "qh": "In MS Excel, what is the exact difference between Relative (`A1`), Absolute (`$A$1`), and Mixed (`$A1` or `A$1`) cell references when copying a formula across cells?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "Dollar signs ($) format the cell as US currency only",
+        "Relative (`A1`) adjusts both row and column; Absolute (`$A$1`) locks BOTH column and row; Mixed (`$A1` / `A$1`) locks only the prefixed column or row (toggled via F4 key)",
+        "Absolute references delete formulas when copied",
+        "Mixed references work only in MS Word"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "Dollar signs ($) format the cell as US currency only",
+        "Relative (`A1`) adjusts both row and column; Absolute (`$A$1`) locks BOTH column and row; Mixed (`$A1` / `A$1`) locks only the prefixed column or row (toggled via F4 key)",
+        "Absolute references delete formulas when copied",
+        "Mixed references work only in MS Word"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 1,
+      "ee": "Pressing F4 inside the formula bar cycles through A1 → $A$1 → A$1 → $A1.",
+      "eh": "Pressing F4 inside the formula bar cycles through A1 → $A$1 → A$1 → $A1."
     },
     {
       "qe": "Find the next number in the series: 5, 16, 38, 71, 115, ?",
@@ -330,44 +330,44 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: trading portal — e-NAM networks.\nStatement II: Core Principle — Eulogy (praise speech), Euphemism (mild term),.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: trading portal — e-NAM networks।\nकथन II: Core Principle — Eulogy (praise speech), Euphemism (mild term),।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In grapevine pathology, 'Downy Mildew' (Plasmopara viticola) — controlled historically by Millardet's accidental discovery of Bordeaux mixture in 1882 — produces diagnostic white downy fungal growth on:",
+      "qh": "1882 में मिलार्डेट द्वारा बोर्डो मिश्रण की खोज से जुड़ा अंगूर का 'मृदुरोमिल आसिता' (Plasmopara viticola) रोग सफेद रोएँदार वृद्धि किस सतह पर बनाता है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Upper (adaxial) leaf cuticle",
+        "Lower (abaxial) leaf surface",
+        "Inner woody trunk heartwood",
+        "Subterranean taproot cortex"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "पत्ती की ऊपरी उपत्वचा पर",
+        "पत्ती की निचली सतह पर",
+        "भीतरी काष्ठीय तने के मध्य में",
+        "भूमिगत मूसला जड़ वल्कुट पर"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "ee": "Downy mildew forms translucent yellow 'oil spots' on the upper leaf surface and white sporangiophores emerging through stomata strictly on the lower leaf surface.",
+      "eh": "मृदुरोमिल आसिता ऊपरी सतह पर पीले तेल जैसे धब्बे और निचली सतह (रंध्रों) पर सफेद रोएँदार कवक वृद्धि उत्पन्न करता है।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Solution — Net Return = ₹3,00,000 − ₹1,20,000 = ₹1,80,000/ha/yr. Gross.\nStatement II: gooseberry) — Aonla contains ~600.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Solution — Net Return = ₹3,00,000 − ₹1,20,000 = ₹1,80,000/ha/yr. Gross।\nकथन II: gooseberry) — Aonla contains ~600।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Under PMFME (ODOP approach), credit-linked capital subsidy for individual micro food units is:",
+      "qh": "Under PMFME (ODOP approach), credit-linked capital subsidy for individual micro food units is:",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "15% up to Rs 5L",
+        "35% up to Rs 10L",
+        "50% up to Rs 20L",
+        "60% up to Rs 25L"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "15% up to Rs 5L",
+        "35% up to Rs 10L",
+        "50% up to Rs 20L",
+        "60% up to Rs 25L"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 1,
+      "ee": "PMFME provides 35% credit-linked capital subsidy up to Rs 10 lakh per micro food-processing unit.",
+      "eh": "PMFME provides 35% credit-linked capital subsidy up to Rs 10 lakh per micro food-processing unit."
     },
     {
       "qe": "The price of a commodity increases successively by 30% and then by 20%. What is the net percentage increase?",
@@ -430,24 +430,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: blank — Good quality seeds are.\nStatement II: </b>; HQ Mumbai (1st Governor — Sir Osborne Smith; 1st.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: blank — Good quality seeds are।\nकथन II: </b>; HQ Mumbai (1st Governor — Sir Osborne Smith; 1st।",
+      "sec": "Part II · English",
+      "qe": "Choose the appropriate preposition to fill in the blank:\n\"Several trainee officers must abide _____ the official seed certification standards.\"",
+      "qh": "Choose the appropriate preposition to fill in the blank:\n\"Several trainee officers must abide _____ the official seed certification standards.\"",
       "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "by",
+        "to",
+        "with",
+        "from"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "by",
+        "to",
+        "with",
+        "from"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · English"
+      "a": 0,
+      "ee": "Fixed preposition usage: 'abide' is always followed by 'by'.",
+      "eh": "Fixed preposition usage: 'abide' is always followed by 'by'."
     },
     {
       "qe": "Find the average of the five numbers: 84, 87, 90, 93, and 96.",
@@ -470,24 +470,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Concept — Only base unit digits matter: 4169 + 3337 − 7726..\nStatement II: ✗ Wrong — The selection committee was divided in its opinions.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Concept — Only base unit digits matter: 4169 + 3337 − 7726.।\nकथन II: ✗ Wrong — The selection committee was divided in its opinions।",
+      "sec": "Part II · English",
+      "qe": "Fill in the blank with the grammatically correct verb form:\n\"Every member of the committee _____ the drip irrigation pressure gauges at the regional station.\"",
+      "qh": "Fill in the blank with the grammatically correct verb form:\n\"Every member of the committee _____ the drip irrigation pressure gauges at the regional station.\"",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "is monitoring",
+        "monitoring",
+        "are monitoring",
+        "monitored"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "is monitoring",
+        "monitoring",
+        "are monitoring",
+        "monitored"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · English"
+      "a": 0,
+      "ee": "Singular subject 'Every member of the committee' takes singular verb 'is monitoring'.",
+      "eh": "Singular subject 'Every member of the committee' takes singular verb 'is monitoring'."
     },
     {
       "qe": "Find the next number in the series: 54, 63, 81, 108, 144, ?",
@@ -510,24 +510,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Example (at BC₅, n=5) — [1 − (1/64)] × 100 = 63/64 × 100 = 98.44%.\nStatement II: ^(812 mod 4 = 0 ⇒ power 4) = 6. Multiply — 7×9=63 (3) → 3×6=18 (8) → 8×6=48.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Example (at BC₅, n=5) — [1 − (1/64)] × 100 = 63/64 × 100 = 98.44%।\nकथन II: ^(812 mod 4 = 0 ⇒ power 4) = 6. Multiply — 7×9=63 (3) → 3×6=18 (8) → 8×6=48।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Regarding Zero-Borrow Subtraction Trap & related acts standards, identify the INCORRECTly matched pair:",
+      "qh": "Zero-Borrow Subtraction Trap और संबंधित acts मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "Trap 3 — She is one of the agricultural economists who have",
+        "<b>UN Climate COP & Biodiversity — </b> Annual UNFCCC COP",
+        "✓ Correct — She is one of the agricultural economists who have",
+        "Zero-Borrow Subtraction Trap — If unit digit subtraction gives a"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "Trap 3 — She is one of the agricultural economists who have",
+        "<b>UN Climate COP & Biodiversity — </b> Annual UNFCCC COP",
+        "✓ Correct — She is one of the agricultural economists who have",
+        "Zero-Borrow Subtraction Trap — If unit digit subtraction gives a"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 0,
+      "ee": "'Trap 3' is mismatched; its actual specification is: When a train crosses a seated passenger in another.",
+      "eh": "'Trap 3' गलत सुमेलित है; सही विवरण: When a train crosses a seated passenger in another।"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 3750 and sells it at a profit of 22%. What is the selling price?",
@@ -570,24 +570,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: The 'It is high time / It is time' Rule — Always takes Simple.\nStatement II: Antibiotics for Bacterial Diseases — Streptocycline.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: The 'It is high time / It is time' Rule — Always takes Simple।\nकथन II: Antibiotics for Bacterial Diseases — Streptocycline।",
+      "sec": "Part II · Static GK",
+      "qe": "What is the 'APAAR ID' (Automated Permanent Academic Account Registry) rolled out under NEP 2020 as 'One Nation, One Student ID'?",
+      "qh": "What is the 'APAAR ID' (Automated Permanent Academic Account Registry) rolled out under NEP 2020 as 'One Nation, One Student ID'?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "A 10-digit bank account number for school principals",
+        "A unique 12-digit lifelong digital academic ID linked to DigiLocker and Academic Bank of Credits (ABC) storing every student's mark sheets, degrees, skills, and transfer records",
+        "A teacher attendance biometric badge",
+        "A hostel mess ration card"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "A 10-digit bank account number for school principals",
+        "A unique 12-digit lifelong digital academic ID linked to DigiLocker and Academic Bank of Credits (ABC) storing every student's mark sheets, degrees, skills, and transfer records",
+        "A teacher attendance biometric badge",
+        "A hostel mess ration card"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "ee": "APAAR assigns a unique 12-digit lifelong student ID integrated with ABC and DigiLocker, enabling seamless credit transfer, verification, and dropout tracking.",
+      "eh": "APAAR assigns a unique 12-digit lifelong student ID integrated with ABC and DigiLocker, enabling seamless credit transfer, verification, and dropout tracking."
     },
     {
       "qe": "A sum of Rs. 1150 is divided between Ram and Shyam in the ratio 3 : 7. Find Ram's share.",
@@ -610,24 +610,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Static GK):\nStatement I: forward — C→D, R→S, O→P, P→Q.\nStatement II: Liebig's Law of the Minimum (1840) — Crop yield is limited by.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Static GK):\nकथन I: forward — C→D, R→S, O→P, P→Q।\nकथन II: Liebig's Law of the Minimum (1840) — Crop yield is limited by।",
+      "sec": "Part II · Static GK",
+      "qe": "[Reasoning] Find the missing term: 4, 12, 36, 108, 324, ?",
+      "qh": "[Reasoning] Find the missing term: 4, 12, 36, 108, 324, ?",
       "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "648",
+        "972",
+        "962",
+        "729"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "648",
+        "972",
+        "962",
+        "729"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Static GK curriculum.",
-      "eh": "दोनों कथन Static GK पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "a": 1,
+      "ee": "Geometric progression ×3 each step: 324 × 3 = 972.",
+      "eh": "Geometric progression ×3 each step: 324 × 3 = 972."
     },
     {
       "qe": "In a row of agriculture trainees, Ravi is 45th from the left end and 18th from the right end. How many trainees are in the row?",
@@ -670,64 +670,64 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Growing Degree Days (GDD / Heat Units) — GDD = [(Tmax +.\nStatement II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE F — HIGH-ACCURACY 30.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Growing Degree Days (GDD / Heat Units) — GDD = [(Tmax +।\nकथन II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE F — HIGH-ACCURACY 30।",
+      "sec": "Part II · English",
+      "qe": "Select the correct option to complete the sentence:\n\"All regional laboratories _____ the seasonal yield report before the deadline during the kharif audit.\"",
+      "qh": "Select the correct option to complete the sentence:\n\"All regional laboratories _____ the seasonal yield report before the deadline during the kharif audit.\"",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "submitting",
+        "submitted",
+        "has submitted",
+        "have submitted"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "submitting",
+        "submitted",
+        "has submitted",
+        "have submitted"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · English"
+      "a": 3,
+      "ee": "Plural subject 'All regional laboratories' requires plural verb 'have submitted'.",
+      "eh": "Plural subject 'All regional laboratories' requires plural verb 'have submitted'."
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: to 22 — 1 ratio; air heats to ~600°C) → (3) Power (atomized diesel.\nStatement II: Negative Remainder Power — Whenever numerator is 1 or 2 less.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: to 22 — 1 ratio; air heats to ~600°C) → (3) Power (atomized diesel।\nकथन II: Negative Remainder Power — Whenever numerator is 1 or 2 less।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "[Quant] Find the missing number: 3, 8, 15, 24, 35, ?",
+      "qh": "[Quant] Find the missing number: 3, 8, 15, 24, 35, ?",
       "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "44",
+        "46",
+        "48",
+        "50"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "44",
+        "46",
+        "48",
+        "50"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "ee": "Differences are +5, +7, +9, +11, +13 (or n² − 1: 2²−1, 3²−1, ..., 7²−1 = 48).",
+      "eh": "Differences are +5, +7, +9, +11, +13 (or n² − 1: 2²−1, 3²−1, ..., 7²−1 = 48)."
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Zero-Till Drill) — Integrate ICAR.\nStatement II: ✓ Exam-Correct Usage — Eulogy = speech praising someone; Elegy.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Zero-Till Drill) — Integrate ICAR।\nकथन II: ✓ Exam-Correct Usage — Eulogy = speech praising someone; Elegy।",
+      "sec": "Part II · Static GK",
+      "qe": "The Panchayats (Extension to Scheduled Areas) Act, 1996 (PESA) — enacted on the recommendations of the Dileep Singh Bhuria Committee (1995) — extends Part IX with special tribal self-governance powers to Fifth Schedule Areas across how many Indian States?",
+      "qh": "The Panchayats (Extension to Scheduled Areas) Act, 1996 (PESA) — enacted on the recommendations of the Dileep Singh Bhuria Committee (1995) — extends Part IX with special tribal self-governance powers to Fifth Schedule Areas across how many Indian States?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "4 North-Eastern States (Assam, Meghalaya, Tripura, Mizoram)",
+        "10 Fifth Schedule States (AP, Telangana, Chhattisgarh, Gujarat, HP, Jharkhand, MP, Maharashtra, Odisha, Rajasthan)",
+        "All 28 States and 8 UTs",
+        "6 Himalayan States only"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "4 North-Eastern States (Assam, Meghalaya, Tripura, Mizoram)",
+        "10 Fifth Schedule States (AP, Telangana, Chhattisgarh, Gujarat, HP, Jharkhand, MP, Maharashtra, Odisha, Rajasthan)",
+        "All 28 States and 8 UTs",
+        "6 Himalayan States only"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "ee": "PESA 1996 applies strictly to Fifth Schedule Areas in 10 States (whereas the 4 NE states — Assam, Meghalaya, Tripura, Mizoram — are governed under the Sixth Schedule Autonomous District Councils).",
+      "eh": "PESA 1996 applies strictly to Fifth Schedule Areas in 10 States (whereas the 4 NE states — Assam, Meghalaya, Tripura, Mizoram — are governed under the Sixth Schedule Autonomous District Councils)."
     },
     {
       "qe": "Find the Simple Interest on Rs. 10500 at 12% per annum for 3 years.",
@@ -770,24 +770,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Which MS Office & Computer concept or standard is correctly defined as: \"Step 1 (8-Rule): Since 8\"?",
-      "qh": "MS Office & Computer की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Step 1 (8-Rule): Since 8\"?",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In rice cultivation, the characteristic 'dead heart' at vegetative stage and 'white earhead' at reproductive stage are caused by internal stem boring of:",
+      "qh": "धान की खेती में वानस्पतिक अवस्था पर 'डेड हार्ट' और प्रजनन अवस्था पर 'सफेद बाली (White earhead)' किस तना छेदक कीट के कारण होती है?",
       "oe": [
-        "Exam-Hall Smart Method (15–20 Sec)",
-        ", 175) = 35.  •  Q11",
-        "DSPQ — Each letter shifts +1 forward",
-        "absorbs excess liquidity.  •  Q3"
+        "Scirpophaga incertulas",
+        "Orseolia oryzae",
+        "Cnaphalocrocis medinalis",
+        "Nilaparvata lugens"
       ],
       "oh": [
-        "Exam-Hall Smart Method (15–20 Sec)",
-        ", 175) = 35.  •  Q11",
-        "DSPQ — Each letter shifts +1 forward",
-        "absorbs excess liquidity.  •  Q3"
+        "सिर्पोफैगा इंसर्टुलस",
+        "ऑर्सियोलिया ओराइज़ी",
+        "नैफैलोक्रोसिस मेडिनैलिस",
+        "निलापर्वता लुगेन्स"
       ],
       "a": 0,
-      "ee": "Correct answer: Exam-Hall Smart Method (15–20 Sec) (Step 1 (8-Rule): Since 8).",
-      "eh": "सही उत्तर: Exam-Hall Smart Method (15–20 Sec) (Step 1 (8-Rule): Since 8)।",
-      "sec": "Part II · MS Office & Computer"
+      "ee": "Yellow stem borer (Scirpophaga incertulas) causes dead hearts in vegetative stage and white ears in panicle stage; Orseolia oryzae causes silver shoot/onion leaf.",
+      "eh": "पीला तना छेदक (Scirpophaga incertulas) डेड हार्ट व सफेद बाली बनाता है, जबकि गॉल मिज (Orseolia oryzae) सिल्वर शूट पैदा करता है।"
     },
     {
       "qe": "What is 32% of 2800?",
@@ -930,44 +930,44 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Exam Shortcut — Ask: Which happened first? Dying (1st → had +.\nStatement II: Herbicide Application Timing — PPI (Pre-Plant Incorporation).",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Exam Shortcut — Ask: Which happened first? Dying (1st → had +।\nकथन II: Herbicide Application Timing — PPI (Pre-Plant Incorporation)।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In fungicide resistance management (FRAC guidelines), why do single-site systemic fungicides (e.g., strobilurins, metalaxyl, benzimidazoles) face MUCH higher resistance risk than mancozeb or copper?",
+      "qh": "कवकनाशी प्रतिरोध प्रबंधन (FRAC) में, एकल-स्थल सर्वांगी कवकनाशियों (स्ट्रोबिलुरिन, मेटालैक्सिल) में मैनकोजेब या कॉपर की तुलना में प्रतिरोध का जोखिम अधिक क्यों होता है?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "They degrade faster in soil",
+        "They lack foliar rainfastness",
+        "Single point mutation confers resistance",
+        "They stimulate spore germination"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "वे मिट्टी में तेजी से नष्ट होते हैं",
+        "उनमें वर्षा-प्रतिरोधकता कम होती है",
+        "एकल बिंदु उत्परिवर्तन से प्रतिरोध आ जाता है",
+        "वे बीजाणु अंकुरण को बढ़ाते हैं"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "ee": "Single-site fungicides target one specific enzyme/receptor, so a single target-gene point mutation renders the pathogen resistant; multi-site fungicides (mancozeb, copper) disrupt multiple enzymes simultaneously.",
+      "eh": "एकल-स्थल कवकनाशी एक ही एंजाइम पर कार्य करते हैं, अतः एकल जीन उत्परिवर्तन से प्रतिरोध उत्पन्न हो जाता है; बहु-स्थल कवकनाशी अनेक एंजाइम रोकते हैं।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: <b>Vitamins (Water vs Fat Soluble) — </b> Fat-soluble = <b>A, D,.\nStatement II: Ploidy — Embryo 2n | Endosperm 3n |.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: <b>Vitamins (Water vs Fat Soluble) — </b> Fat-soluble = <b>A, D,।\nकथन II: Ploidy — Embryo 2n | Endosperm 3n |।",
+      "sec": "Part II · English",
+      "qe": "Select the correct option to complete the sentence:\n\"Several field assistants _____ balanced integrated nutrient management for the rabi review.\"",
+      "qh": "Select the correct option to complete the sentence:\n\"Several field assistants _____ balanced integrated nutrient management for the rabi review.\"",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "has recommended",
+        "recommending",
+        "recommend",
+        "have recommended"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "has recommended",
+        "recommending",
+        "recommend",
+        "have recommended"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · English"
+      "a": 3,
+      "ee": "Plural subject 'Several field assistants' requires plural verb 'have recommended'.",
+      "eh": "Plural subject 'Several field assistants' requires plural verb 'have recommended'."
     },
     {
       "qe": "Calculate the Compound Interest on Rs. 5000 at 10% per annum compounded annually for 2 years.",

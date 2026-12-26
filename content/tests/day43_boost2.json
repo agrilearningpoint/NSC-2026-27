@@ -10,24 +10,24 @@
   "duration_seconds": 1200,
   "questions": [
     {
-      "qe": "In Agri Econ / Ext / Engg, which statement accurately describes 'Thermal conduction'?",
-      "qh": "Agri Econ / Ext / Engg के संदर्भ में 'Thermal conduction' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "In Cole crops (cabbage, cauliflower, knol-khol), which unique physiological mechanism enables commercial F1 hybrid seed production WITHOUT manual emasculation?",
+      "qh": "गोभीवर्गीय फसलों (पत्तागोभी, फूलगोभी) में कौन सी प्राकृतिक कायिकीय व्यवस्था बिना हस्त विपुंसन के व्यावसायिक F1 संकर बीज उत्पादन संभव बनाती है?",
       "oe": [
-        "Formic acid (85%, 5 mL/day on cotton pad or strips), oxalic acid, and thymol effectively control Varroa destructor mites without contam",
-        "PROFIT-LOSS, SI-",
-        "Gypsum blocks are buffered only for low salinity and are insensitive in wet range (0 to −1 bar); high soil salts alter electrical resis",
-        "Fourier's Law (q = −k · dT/dz) governs conductive heat flow through solid soil particles and water films, the primary mode of subsurfac"
+        "Apomictic seed formation",
+        "Cleistogamous flower closing",
+        "Parthenocarpic fruit setting",
+        "Sporophytic self-incompatibility"
       ],
       "oh": [
-        "Formic acid (85%, 5 mL/day on cotton pad or strips), oxalic acid, and thymol effectively control Varroa destructor mites without contam",
-        "PROFIT-LOSS, SI-",
-        "Gypsum blocks are buffered only for low salinity and are insensitive in wet range (0 to −1 bar); high soil salts alter electrical resis",
-        "Fourier's Law (q = −k · dT/dz) governs conductive heat flow through solid soil particles and water films, the primary mode of subsurfac"
+        "असंगजनन बीज निर्माण",
+        "निमीलित पुष्प संरचना",
+        "अनिषेक फलन प्रणाली",
+        "बीजाणुद्भिदी स्व-असंगति"
       ],
       "a": 3,
-      "ee": "Verified fact: Thermal conduction — Fourier's Law (q = −k · dT/dz) governs conductive heat flow through solid soil particles and water films, the primary mode of subsurface soil heat transport.",
-      "eh": "सत्यापित तथ्य: Thermal conduction — Fourier's Law (q = −k · dT/dz) governs conductive heat flow through solid soil particles and water films, the primary mode of subsurface soil heat transport.",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "ee": "Sporophytic Self-Incompatibility (SSI) and Ogura CMS are used commercially in cabbage and cauliflower for large-scale F1 hybrid seed production.",
+      "eh": "गोभीवर्गीय फसलों में बीजाणुद्भिदी स्व-असंगति (SSI) व ओगुरा CMS का उपयोग व्यावसायिक F1 संकर बीज उत्पादन में होता है।"
     },
     {
       "qe": "A sum of Rs. 1850 is divided between Ram and Shyam in the ratio 3 : 7. Find Ram's share.",
@@ -50,24 +50,24 @@
       "sec": "Part I · Plant Pathology"
     },
     {
-      "qe": "Evaluate the following two statements (Agronomy):\nStatement I: located in — → Ans: New Delhi.\nStatement II: Pink bollworm — Pink bollworm (Pectinophora gossypiella, Gelechiidae) webs flower petals into rosettes and forms double seeds inside bol.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agronomy):\nकथन I: located in — → Ans: New Delhi।\nकथन II: Pink bollworm — Pink bollworm (Pectinophora gossypiella, Gelechiidae) webs flower petals into rosettes and forms double seeds inside bol।",
+      "sec": "Part I · Agronomy",
+      "qe": "Under the Modified Interest Subvention Scheme (MISS) for short-term KCC crop loans up to Rs 3 lakh, what is the effective annual interest rate for farmers who repay promptly?",
+      "qh": "3 लाख रुपये तक के अल्पकालीन KCC फसल ऋणों के लिए संशोधित ब्याज अनुदान योजना (MISS) के तहत समय पर भुगतान करने वाले किसानों को प्रभावी वार्षिक ब्याज दर क्या पड़ती है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "7% per annum",
+        "4% per annum",
+        "5% per annum",
+        "2% per annum"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "7% प्रति वर्ष",
+        "4% प्रति वर्ष",
+        "5% प्रति वर्ष",
+        "2% प्रति वर्ष"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agronomy curriculum.",
-      "eh": "दोनों कथन Agronomy पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "a": 1,
+      "ee": "Short-term crop loans up to Rs 3 lakh carry 7% interest, with an additional 3% Prompt Repayment Incentive (PRI), reducing the effective rate to 4% per annum.",
+      "eh": "3 लाख तक के फसल ऋण पर 7% ब्याज होता है और समय पर चुकौती पर 3% अतिरिक्त छूट मिलने से प्रभावी ब्याज दर 4% प्रति वर्ष रह जाती है।"
     },
     {
       "qe": "Find the Simple Interest on Rs. 13500 at 7% per annum for 5 years.",
@@ -90,24 +90,24 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Spotted bollworm — Spotted bollworms (Earias vittella and E. insulana) bore into tender terminal shoots during pre-flowering (causing droop.\nStatement II: High atmospheric O2 concentration — High O2 (21% vs 2%) competitively stimulates the oxygenase activity of RuBisCO over carboxylation, accelerating photores.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Spotted bollworm — Spotted bollworms (Earias vittella and E. insulana) bore into tender terminal shoots during pre-flowering (causing droop।\nकथन II: High atmospheric O2 concentration — High O2 (21% vs 2%) competitively stimulates the oxygenase activity of RuBisCO over carboxylation, accelerating photores।",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Onion?",
+      "qh": "प्याज के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "75%",
+        "60%",
+        "65%",
+        "70%"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "75%",
+        "60%",
+        "65%",
+        "70%"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 3,
+      "ee": "Under IMSCS, certified Onion seed requires at least 70% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित प्याज बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 47 m long and 51 m wide. What is its area (in sq. m)?",
@@ -130,24 +130,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "In Genetics & Breeding, which statement accurately describes 'Citrus canker (Xanthomonas citri)'?",
-      "qh": "Genetics & Breeding के संदर्भ में 'Citrus canker (Xanthomonas citri)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Which molecular technique separates DNA fragments strictly by molecular weight/size across an agarose gel matrix under an applied electric field?",
+      "qh": "कौन सी आणविक तकनीक विद्युत क्षेत्र के अंतर्गत एगारोज़ जेल मैट्रिक्स में DNA खंडों को सटीक रूप से उनके आणविक भार/आकार के अनुसार पृथक करती है?",
       "oe": [
-        "-CACP: Commission for",
-        "RICE, MAIZE, SORGHUM &",
-        "SI = (5000 × 8 ×",
-        "Citrus canker (Xanthomonas citri subsp. citri) produces corky lesions with yellow halos and spreads rapidly through wounds made by citr"
+        "Gel electrophoresis",
+        "Density centrifugation",
+        "Affinity chromatography",
+        "Mass spectrometry"
       ],
       "oh": [
-        "-CACP: Commission for",
-        "RICE, MAIZE, SORGHUM &",
-        "SI = (5000 × 8 ×",
-        "Citrus canker (Xanthomonas citri subsp. citri) produces corky lesions with yellow halos and spreads rapidly through wounds made by citr"
+        "जेल इलेक्ट्रोफोरेसिस",
+        "घनत्व अपकेंद्रण",
+        "बंधुता क्रोमैटोग्राफी",
+        "द्रव्यमान स्पेक्ट्रोमेट्री"
       ],
-      "a": 3,
-      "ee": "Verified fact: Citrus canker (Xanthomonas citri) — Citrus canker (Xanthomonas citri subsp. citri) produces corky lesions with yellow halos and spreads rapidly through wounds made by citrus leaf miner (Phyllocnistis citrella).",
-      "eh": "सत्यापित तथ्य: Citrus canker (Xanthomonas citri) — Citrus canker (Xanthomonas citri subsp. citri) produces corky lesions with yellow halos and spreads rapidly through wounds made by citrus leaf miner (Phyllocnistis citrella).",
-      "sec": "Part I · Genetics & Breeding"
+      "a": 0,
+      "ee": "Negatively charged DNA phosphate backbones migrate toward the positive anode; smaller fragments move faster through agarose pores and are visualized with EtBr/SYBR Safe under UV.",
+      "eh": "जेल इलेक्ट्रोफोरेसिस में ऋणावेशित DNA खंड धनात्मक एनोड की ओर गति करते हैं और छोटे खंड बड़े खंडों से तेजी से आगे बढ़ते हैं।"
     },
     {
       "qe": "Calculate the Compound Interest on Rs. 1500 at 20% per annum compounded annually for 2 years.",
@@ -170,24 +170,24 @@
       "sec": "Part I · Agri Econ / Ext / Engg"
     },
     {
-      "qe": "Evaluate the following two statements (Agri Econ / Ext / Engg):\nStatement I: Insoluble calcium precipitates clog drip emitters — Ca²⁺ reacts with SO₄²⁻ (forming gypsum, CaSO₄) and PO₄³⁻ (forming calcium phosphate), precipitating out and clogging dri.\nStatement II: Agri Quiz World Points — -CACP: Commission for.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Econ / Ext / Engg):\nकथन I: Insoluble calcium precipitates clog drip emitters — Ca²⁺ reacts with SO₄²⁻ (forming gypsum, CaSO₄) and PO₄³⁻ (forming calcium phosphate), precipitating out and clogging dri।\nकथन II: Agri Quiz World Points — -CACP: Commission for।",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Comparing Vanderplank's Vertical Resistance (VR) versus Horizontal Resistance (HR), which statement accurately characterizes Horizontal Resistance?",
+      "qh": "वेंडरप्लैंक के ऊर्ध्वाधर प्रतिरोध (VR) और क्षैतिज प्रतिरोध (HR) की तुलना में कौन सा कथन क्षैतिज प्रतिरोध का सटीक वर्णन करता है?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "Monogenic, race-specific, delays x0",
+        "Polygenic, race-nonspecific, reduces r",
+        "Oligogenic, breaks down rapidly",
+        "Controlled by single dominant R-gene"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "एकजीनी, प्रजाति-विशिष्ट, x0 रोकता है",
+        "बहुजीनी, प्रजाति-अविशिष्ट, दर r घटाता है",
+        "अल्पजीनी, शीघ्र टूट जाता है",
+        "एकल प्रभावी R-जीन से नियंत्रित"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agri Econ / Ext / Engg curriculum.",
-      "eh": "दोनों कथन Agri Econ / Ext / Engg पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "a": 1,
+      "ee": "Horizontal Resistance (HR) is polygenic (minor genes), effective uniformly against all pathogen races, durable, and lowers apparent infection rate (r); Vertical Resistance (VR) is monogenic/race-specific and delays epidemic onset.",
+      "eh": "क्षैतिज प्रतिरोध (HR) बहुजीनी, सभी रोगजनक प्रजातियों के विरुद्ध टिकाऊ और संक्रमण दर (r) घटाने वाला होता है, जबकि VR एकजीनी व प्रजाति-विशिष्ट होता है।"
     },
     {
       "qe": "Find the Least Common Multiple (LCM) of 105 and 147.",
@@ -250,44 +250,44 @@
       "sec": "Part I · Entomology"
     },
     {
-      "qe": "Regarding Formic acid strips & related Soil Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Formic acid strips और संबंधित Soil Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Soil Science",
+      "qe": "In mango breeding, which famous seedless (stoneless) hybrid cultivar was developed by Regional Fruit Research Station, Vengurla (Maharashtra) via backcrossing Ratna × Alphonso?",
+      "qh": "क्षेत्रीय फल अनुसंधान केंद्र, वेंगुर्ला (महाराष्ट्र) द्वारा रत्ना × अल्फांसो के संकरण से विकसित आम की प्रसिद्ध बीज-रहित (गुठली-रहित) संकर किस्म कौन सी है?",
       "oe": [
-        "Formic acid strips — Formic acid (85%, 5 mL/day on cotton pad or strips), oxalic acid, and thymol eff",
-        "Hyderabad, Telangana — ICAR–IIMR is headquartered at Rajendranagar, Hyderabad (Telangana); ICAR–IIMR (M",
-        "Triple Fusion — Mass-reared males sterilized by Cobalt-60 gamma irradiation compete with wild ma",
-        "Gamma-sterilized male insects — Mass-reared males sterilized by Cobalt-60 gamma irradiation compete with wild ma"
+        "Arka Anmol",
+        "Mallika",
+        "Sindhu",
+        "Ambika"
       ],
       "oh": [
-        "Formic acid strips — Formic acid (85%, 5 mL/day on cotton pad or strips), oxalic acid, and thymol eff",
-        "Hyderabad, Telangana — ICAR–IIMR is headquartered at Rajendranagar, Hyderabad (Telangana); ICAR–IIMR (M",
-        "Triple Fusion — Mass-reared males sterilized by Cobalt-60 gamma irradiation compete with wild ma",
-        "Gamma-sterilized male insects — Mass-reared males sterilized by Cobalt-60 gamma irradiation compete with wild ma"
+        "अर्का अनमोल",
+        "मल्लिका",
+        "सिंधु",
+        "अंबिका"
       ],
       "a": 2,
-      "ee": "'Triple Fusion' is mismatched; its actual specification is: Male gamete (n).",
-      "eh": "'Triple Fusion' गलत सुमेलित है; सही विवरण: Male gamete (n)।",
-      "sec": "Part I · Soil Science"
+      "ee": "Sindhu (Ratna × Alphonso) has a paper-thin rudimentary stone (~6–7 g vs 35–45 g normal), ~83% pulp, and is free from spongy tissue (stenospermocarpy).",
+      "eh": "सिंधु (रत्ना × अल्फांसो) में अत्यंत पतली कागज जैसी गुठली (~6–7 ग्राम) होती है और यह स्पंजी ऊतक से मुक्त है।"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Near-isogenic lines with different resistance genes'?",
-      "qh": "Seed Science के संदर्भ में 'Near-isogenic lines with different resistance genes' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "High electrical conductivity (EC) of seed leachate in soybean indicates:",
+      "qh": "सोयाबीन के बीज स्राव (leachate) में उच्च विद्युत चालकता (EC) क्या दर्शाती है?",
       "oe": [
-        "Potato wart (Synchytrium endobioticum) is confined to Darjeeling hills; domestic quarantine under the DIP Act prevents its spread to th",
-        "Mass-reared males sterilized by Cobalt-60 gamma irradiation compete with wild males to mate with wild females (especially monogamous sp",
-        "Multiline varieties blend 6–10 phenotypically uniform near-isogenic lines (NILs) carrying different vertical resistance genes to buffer",
-        "Male gamete (n)"
+        "High seed vigour",
+        "Low seed vigour",
+        "High genetic purity",
+        "Physical dormancy"
       ],
       "oh": [
-        "Potato wart (Synchytrium endobioticum) is confined to Darjeeling hills; domestic quarantine under the DIP Act prevents its spread to th",
-        "Mass-reared males sterilized by Cobalt-60 gamma irradiation compete with wild males to mate with wild females (especially monogamous sp",
-        "Multiline varieties blend 6–10 phenotypically uniform near-isogenic lines (NILs) carrying different vertical resistance genes to buffer",
-        "Male gamete (n)"
+        "उच्च बीज ओज",
+        "निम्न बीज ओज",
+        "उच्च आनुवंशिक शुद्धता",
+        "भौतिक सुषुप्तावस्था"
       ],
-      "a": 2,
-      "ee": "Verified fact: Near-isogenic lines with different resistance genes — Multiline varieties blend 6–10 phenotypically uniform near-isogenic lines (NILs) carrying different vertical resistance genes to buffer against new pathogen races.",
-      "eh": "सत्यापित तथ्य: Near-isogenic lines with different resistance genes — Multiline varieties blend 6–10 phenotypically uniform near-isogenic lines (NILs) carrying different vertical resistance genes to buffer against new pathogen races.",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Aged seeds with damaged cell membranes leak electrolytes, resulting in high EC and low vigour.",
+      "eh": "क्षतिग्रस्त झिल्ली वाले पुराने बीज अधिक आयन छोड़ते हैं जिससे उच्च EC और निम्न ओज दिखता है।"
     },
     {
       "qe": "What is 75% of 1400?",
@@ -350,24 +350,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Bengaluru, Karnataka'?",
-      "qh": "Seed Science के संदर्भ में 'Bengaluru, Karnataka' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Which shifting cultivation practice in North-East India (locally called 'Jhum') causes rapid topsoil erosion and forest fragmentation when fallow cycles shorten from 20 years to 3–5 years?",
+      "qh": "Which shifting cultivation practice in North-East India (locally called 'Jhum') causes rapid topsoil erosion and forest fragmentation when fallow cycles shorten from 20 years to 3–5 years?",
       "oe": [
-        "Consecutive differences",
-        "Central Silk Board (CSB, est. 1948) is headquartered in Bengaluru, Karnataka; CSR&TI (Mulberry) is in Mysuru, CTR&TI (Tasar) in Ranchi,",
-        ".docx is Word, .xlsx",
-        "Amrapali = Dashehari × Neelum (dwarf, regular bearer, high beta-carotene); its reciprocal cross Neelum × Dashehari produced Mallika."
+        "Slash-and-burn (Swidden / Jhum) cultivation",
+        "Contour bunding",
+        "Silvopasture",
+        "Zero tillage"
       ],
       "oh": [
-        "Consecutive differences",
-        "Central Silk Board (CSB, est. 1948) is headquartered in Bengaluru, Karnataka; CSR&TI (Mulberry) is in Mysuru, CTR&TI (Tasar) in Ranchi,",
-        ".docx is Word, .xlsx",
-        "Amrapali = Dashehari × Neelum (dwarf, regular bearer, high beta-carotene); its reciprocal cross Neelum × Dashehari produced Mallika."
+        "Slash-and-burn (Swidden / Jhum) cultivation",
+        "Contour bunding",
+        "Silvopasture",
+        "Zero tillage"
       ],
-      "a": 1,
-      "ee": "Verified fact: Bengaluru, Karnataka — Central Silk Board (CSB, est. 1948) is headquartered in Bengaluru, Karnataka; CSR&TI (Mulberry) is in Mysuru, CTR&TI (Tasar) in Ranchi, and CMER&TI (Muga/Eri) in Jorhat.",
-      "eh": "सत्यापित तथ्य: Bengaluru, Karnataka — Central Silk Board (CSB, est. 1948) is headquartered in Bengaluru, Karnataka; CSR&TI (Mulberry) is in Mysuru, CTR&TI (Tasar) in Ranchi, and CMER&TI (Muga/Eri) in Jorhat.",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "Shortened Jhum cycles prevent secondary forest recovery and accelerate hillside soil erosion in NE India.",
+      "eh": "Shortened Jhum cycles prevent secondary forest recovery and accelerate hillside soil erosion in NE India."
     },
     {
       "qe": "What is the unit digit of (7)^23?",

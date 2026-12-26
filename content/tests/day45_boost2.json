@@ -10,24 +10,24 @@
   "duration_seconds": 1200,
   "questions": [
     {
-      "qe": "Evaluate the following two statements (Agri Econ / Ext / Engg):\nStatement I: Bacteria and viruses — Flacherie is a bacterial/viral complex (Infectious Flacherie Virus, Densovirus, Bacillus/Streptococcus) triggered by hig.\nStatement II: Top shoot borer — Top shoot borer (Scirpophaga excerptalis) kills the apical growing point of mature canes, triggering lateral bud sprouti.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Econ / Ext / Engg):\nकथन I: Bacteria and viruses — Flacherie is a bacterial/viral complex (Infectious Flacherie Virus, Densovirus, Bacillus/Streptococcus) triggered by hig।\nकथन II: Top shoot borer — Top shoot borer (Scirpophaga excerptalis) kills the apical growing point of mature canes, triggering lateral bud sprouti।",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Azoxystrobin, Azoxystrobin (and pyraclostrobin, trifloxystrobin) binds the Qo site of cytochrome bc1 (Complex III), blocking ATP synthesis .\nStatement II: Regarding Elytra, Elytra are rigid, non-flying protective wing covers in Coleoptera meeting in a straight middorsal suture, shielding the folde.",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: एज़ॉक्सीस्ट्रोबिन के संदर्भ में, एज़ॉक्सीस्ट्रोबिन (स्ट्रोबिल्यूरिन वर्ग) माइटोकॉन्ड्रिया के संकुल-III (साइटोक्रोम bc1) पर इलेक्ट्रॉन प्रवाह रोककर व्यापक कवक ।\nकथन II: एलिट्रा के संदर्भ में, कोलियोप्टेरा में कठोर सुरक्षात्मक अग्रपंख एलिट्रा कहलाते हैं जो पीठ के मध्य सीधी रेखा में मिलकर पश्चपंखों को ढकते हैं।।",
       "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct, Statement II is incorrect",
         "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "Statement I is incorrect, Statement II is correct"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "कथन I और कथन II दोनों गलत हैं",
+        "कथन I सही है, कथन II गलत है",
+        "कथन I और कथन II दोनों सही हैं",
+        "कथन I गलत है, कथन II सही है"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Agri Econ / Ext / Engg curriculum.",
-      "eh": "दोनों कथन Agri Econ / Ext / Engg पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "ee": "Both statements are verified: Azoxystrobin & Elytra.",
+      "eh": "दोनों कथन सत्य हैं: एज़ॉक्सीस्ट्रोबिन और एलिट्रा।"
     },
     {
       "qe": "A sum of Rs. 440 is divided between Ram and Shyam in the ratio 3 : 5. Find Ram's share.",
@@ -170,44 +170,44 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "qe": "Evaluate the following two statements (Agronomy):\nStatement I: Top shoot borer — Top shoot borer (Scirpophaga excerptalis) kills the apical growing point of mature canes, triggering lateral bud sprouti.\nStatement II: SEED TREATMENT & PACKAGING — FIR Sequence (Mandatory Order):.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agronomy):\nकथन I: Top shoot borer — Top shoot borer (Scirpophaga excerptalis) kills the apical growing point of mature canes, triggering lateral bud sprouti।\nकथन II: SEED TREATMENT & PACKAGING — FIR Sequence (Mandatory Order):।",
+      "sec": "Part I · Agronomy",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Cereals are deficient in Lysine (and tryptophan in maize) while rich in methionine; conversely, legumes/pulses are rich in lysine but limiting in sulfur am\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"अनाज लाइसिन में कमी वाले (मेथियोनीन में समृद्ध) होते हैं, जबकि दलहन लाइसिन में समृद्ध और मेथियोनीन में सीमित होते हैं।\"?",
       "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "Transmits shortwave sunlight and traps longwave heat",
+        "Bhagwa",
+        "LD50 dose",
+        "Lysine"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "लघुतरंग धूप अंदर भेजकर दीर्घतरंग ऊष्मा रोकती है",
+        "भगवा",
+        "LD50 खुराक",
+        "लाइसिन"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Agronomy curriculum.",
-      "eh": "दोनों कथन Agronomy पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "ee": "Verified concept: Lysine — Cereals are deficient in Lysine (and tryptophan in maize) while rich in methionine; conversely, legumes/pulses are rich in lysine but limiting in sulfur amino acids (methionine/cysteine).",
+      "eh": "सत्यापित तथ्य: लाइसिन — अनाज लाइसिन में कमी वाले (मेथियोनीन में समृद्ध) होते हैं, जबकि दलहन लाइसिन में समृद्ध और मेथियोनीन में सीमित होते हैं।"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Bypass girdled bark or damaged root systems — Bridge grafting bridges rodent/collar-rot bark girdling across a trunk, while inarching replaces damaged roots by grafti.\nStatement II: Downy mildew (Sclerospora) — Downy mildew caused by Sclerospora graminicola produces the characteristic 'Green Ear' symptom in pearl millet..",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Bypass girdled bark or damaged root systems — Bridge grafting bridges rodent/collar-rot bark girdling across a trunk, while inarching replaces damaged roots by grafti।\nकथन II: Downy mildew (Sclerospora) — Downy mildew caused by Sclerospora graminicola produces the characteristic 'Green Ear' symptom in pearl millet.।",
+      "sec": "Part I · Seed Science",
+      "qe": "Find the Simple Interest on Rs. 13000 at 15% per annum for 6 years.",
+      "qh": "Rs. 13000 पर 15% वार्षिक ब्याज की दर से 6 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "Rs. 13650",
+        "Rs. 11700",
+        "Rs. 11650",
+        "Rs. 11820"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "Rs. 13650",
+        "Rs. 11700",
+        "Rs. 11650",
+        "Rs. 11820"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "SI = (P × R × T)/100 = (13000 × 15 × 6)/100 = Rs. 11700.",
+      "eh": "साधारण ब्याज = (13000 × 15 × 6)/100 = Rs. 11700।"
     },
     {
       "qe": "Find the Simple Interest on Rs. 6000 at 8% per annum for 2 years.",
@@ -350,44 +350,44 @@
       "sec": "Part I · Plant Pathology"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Maternal-type F1 progenies — Because cytoplasm (mitochondria/chloroplasts) is transmitted almost exclusively via the female egg cell, reciprocal cros.\nStatement II: Boron — Boron deficiency impairs pollen tube growth and fertilization in grapes, producing uneven clusters with large ('hen') an.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Maternal-type F1 progenies — Because cytoplasm (mitochondria/chloroplasts) is transmitted almost exclusively via the female egg cell, reciprocal cros।\nकथन II: Boron — Boron deficiency impairs pollen tube growth and fertilization in grapes, producing uneven clusters with large ('hen') an।",
+      "sec": "Part I · Seed Science",
+      "qe": "If the Sodium Adsorption Ratio (SAR) of an irrigation water sample is 22, which USSL sodicity class does it belong to?",
+      "qh": "If the Sodium Adsorption Ratio (SAR) of an irrigation water sample is 22, which USSL sodicity class does it belong to?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "S1 (Low sodium hazard)",
+        "S3 (High sodium hazard)",
+        "S4 (Very high sodium hazard)",
+        "C1 (Low salinity)"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "S1 (Low sodium hazard)",
+        "S3 (High sodium hazard)",
+        "S4 (Very high sodium hazard)",
+        "C1 (Low salinity)"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "USSL SAR classes at moderate EC: S1 (<10), S2 (10–18), S3 (18–26), S4 (>26).",
+      "eh": "USSL SAR classes at moderate EC: S1 (<10), S2 (10–18), S3 (18–26), S4 (>26)."
     },
     {
-      "qe": "In Agri Current Affairs, which statement accurately describes '<b>Vitamins (Water vs Fat Soluble)'?",
-      "qh": "Agri Current Affairs के संदर्भ में '<b>Vitamins (Water vs Fat Soluble)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "[English] Fill in the blank: 'Doubling the Ni-kshay Poshan allowance has significantly ______ treatment adherence among rural TB patients.'",
+      "qh": "[English] Fill in the blank: 'Doubling the Ni-kshay Poshan allowance has significantly ______ treatment adherence among rural TB patients.'",
       "oe": [
-        "</b> Fat-soluble = <b>A, D,",
-        "</b> Added Part IX-A & <b>12th",
-        "Before multiplying large",
-        "</b> Founded by A.O. Hume in Bombay;"
+        "bolstered",
+        "undermined",
+        "impeded",
+        "obstructed"
       ],
       "oh": [
-        "</b> Fat-soluble = <b>A, D,",
-        "</b> Added Part IX-A & <b>12th",
-        "Before multiplying large",
-        "</b> Founded by A.O. Hume in Bombay;"
+        "bolstered",
+        "undermined",
+        "impeded",
+        "obstructed"
       ],
       "a": 0,
-      "ee": "Verified fact: <b>Vitamins (Water vs Fat Soluble) — </b> Fat-soluble = <b>A, D,",
-      "eh": "सत्यापित तथ्य: <b>Vitamins (Water vs Fat Soluble) — </b> Fat-soluble = <b>A, D,",
-      "sec": "Part II · Agri Current Affairs"
+      "ee": "'Bolstered' (strengthened/supported) fits the positive healthcare outcome.",
+      "eh": "'Bolstered' (strengthened/supported) fits the positive healthcare outcome."
     },
     {
       "qe": "In a certain code language, 'PADDY' is coded as 'TEHHC'. How will 'SOILS' be coded in the same language?",

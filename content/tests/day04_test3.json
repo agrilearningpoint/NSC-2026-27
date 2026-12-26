@@ -10,24 +10,24 @@
   "duration_seconds": 1620,
   "questions": [
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Despite heavy rainfall, the team discussed\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Despite heavy rainfall, the team discussed\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "Which instrument measures global shortwave solar radiation?",
+      "qh": "Which instrument measures global shortwave solar radiation?",
       "oe": [
-        "Sushruta & Charaka",
-        "✓ Exam-Correct Usage",
-        "Problem",
-        "Example (at BC₅, n=5)"
+        "Anemometer",
+        "Pyranometer",
+        "Barometer",
+        "Tensiometer"
       ],
       "oh": [
-        "Sushruta & Charaka",
-        "✓ Exam-Correct Usage",
-        "Problem",
-        "Example (at BC₅, n=5)"
+        "Anemometer",
+        "Pyranometer",
+        "Barometer",
+        "Tensiometer"
       ],
       "a": 1,
-      "ee": "Correct answer: ✓ Exam-Correct Usage (Despite heavy rainfall, the team discussed).",
-      "eh": "सही उत्तर: ✓ Exam-Correct Usage (Despite heavy rainfall, the team discussed)।",
-      "sec": "Part I · Seed Science"
+      "ee": "Pyranometer measures direct + diffuse shortwave solar radiation.",
+      "eh": "Pyranometer measures direct + diffuse shortwave solar radiation."
     },
     {
       "sec": "Part I · Agronomy",
@@ -50,24 +50,24 @@
       "eh": "स्ट्राइगा ज्वार, मक्का, बाजरा और गन्ने का अर्ध-जड़ परजीवी खरपतवार है।"
     },
     {
-      "qe": "Evaluate the following two statements (Agronomy):\nStatement I: DSPQ — Each letter shifts +1 forward — C→D, R→S, O→P, P→Q (DSPQ)..\nStatement II: Yellow rust (Puccinia striiformis) — Yellow/stripe rust (P. striiformis) forms linear lemon-yellow stripes; Brown/leaf rust (P. triticina) forms scattered or.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agronomy):\nकथन I: DSPQ — Each letter shifts +1 forward — C→D, R→S, O→P, P→Q (DSPQ).।\nकथन II: Yellow rust (Puccinia striiformis) — Yellow/stripe rust (P. striiformis) forms linear lemon-yellow stripes; Brown/leaf rust (P. triticina) forms scattered or।",
+      "sec": "Part I · Agronomy",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Emerson's red drop (>680 nm) and enhancement effect proved that two distinct pigment systems (PS-I absorbing up to 700 nm and PS-II up to 680 nm) operate i\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"इमर्सन के रेड ड्रॉप और संवर्धन प्रभाव ने सिद्ध किया कि प्रकाश-संश्लेषण में दो भिन्न प्रकाश-तंत्र (PS-I व PS-II) श्रेणीक्रम में कार्य करते हैं।\"?",
       "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "Two cooperating photosystems",
+        "Desiccation and freezing",
+        "Shoot differentiation",
+        "Apple, peach, and cherry"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "दो सहयोगी प्रकाश-तंत्रों का",
+        "शुष्कता एवं हिमीकरण",
+        "प्ररोह (शूट) विभेदन",
+        "सेब, आड़ू और चेरी"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Agronomy curriculum.",
-      "eh": "दोनों कथन Agronomy पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "a": 0,
+      "ee": "Verified concept: Two cooperating photosystems — Emerson's red drop (>680 nm) and enhancement effect proved that two distinct pigment systems (PS-I absorbing up to 700 nm and PS-II up to 680 nm) operate in series.",
+      "eh": "सत्यापित तथ्य: दो सहयोगी प्रकाश-तंत्रों का — इमर्सन के रेड ड्रॉप और संवर्धन प्रभाव ने सिद्ध किया कि प्रकाश-संश्लेषण में दो भिन्न प्रकाश-तंत्र (PS-I व PS-II) श्रेणीक्रम में कार्य करते हैं।"
     },
     {
       "sec": "Part I · Genetics & Breeding",
@@ -90,24 +90,24 @@
       "eh": "ट्रिटिकेल (गेहूँ × राई) प्रथम मानव-निर्मित अनाज फसल है।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Remainders) — Divisors a,b,c leave.\nStatement II: blank — Good quality seeds are.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Remainders) — Divisors a,b,c leave।\nकथन II: blank — Good quality seeds are।",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "What is the unit digit of (12)^83?",
+      "qh": "(12)^83 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "5",
+        "1",
+        "8",
+        "7"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "5",
+        "1",
+        "8",
+        "7"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "a": 2,
+      "ee": "Cyclicity of 2 is 4. 83 mod 4 = 3 -> unit digit = 8.",
+      "eh": "इकाई अंक चक्र 4 है -> (12)^83 का इकाई अंक = 8।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -230,24 +230,24 @@
       "eh": "चना में आधार बीज के लिए 10 m और प्रमाणित बीज के लिए 5 m पृथक्करण दूरी निर्धारित है।"
     },
     {
-      "qe": "Regarding Exam-Hall Smart Method (15–20 Sec) & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Exam-Hall Smart Method (15–20 Sec) और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Agronomy",
+      "qe": "In Agronomy, which statement accurately describes 'Recessive epistasis'?",
+      "qh": "Agronomy के संदर्भ में 'Recessive epistasis' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Problem — Drip irrigation is superior than flood irrigation.",
-        "Exam-Hall Smart Method (15–20 Sec) — ×3 in 4 yrs ⇒ ×3³ (=",
-        "^(812 mod 4 = 0 ⇒ power 4) = 6. Multiply — 7×9=63 (3) → 3×6=18 (8) → 8×6=48",
-        "✗ Incorrect / Trap — Drip irrigation is superior than flood irrigation."
+        "Yellow stem borer kills central shoots in young plants (deadheart) and severs panicle bases at flowering, leaving empty white chaffy pa",
+        "Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of allel",
+        "(30/100) × 400 =",
+        "A rotavator (rotary tiller) driven by tractor PTO pulverizes soil, incorporates crop residue/green manure, and prepares a ready seedbed"
       ],
       "oh": [
-        "Problem — Drip irrigation is superior than flood irrigation.",
-        "Exam-Hall Smart Method (15–20 Sec) — ×3 in 4 yrs ⇒ ×3³ (=",
-        "^(812 mod 4 = 0 ⇒ power 4) = 6. Multiply — 7×9=63 (3) → 3×6=18 (8) → 8×6=48",
-        "✗ Incorrect / Trap — Drip irrigation is superior than flood irrigation."
+        "Yellow stem borer kills central shoots in young plants (deadheart) and severs panicle bases at flowering, leaving empty white chaffy pa",
+        "Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of allel",
+        "(30/100) × 400 =",
+        "A rotavator (rotary tiller) driven by tractor PTO pulverizes soil, incorporates crop residue/green manure, and prepares a ready seedbed"
       ],
-      "a": 0,
-      "ee": "'Problem' is mismatched; its actual specification is: A plough exerts a draft force of 450 kgf while pulled at a speed.",
-      "eh": "'Problem' गलत सुमेलित है; सही विवरण: A plough exerts a draft force of 450 kgf while pulled at a speed।",
-      "sec": "Part I · Agronomy"
+      "a": 1,
+      "ee": "Verified fact: Recessive epistasis — Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of alleles at the second locus.",
+      "eh": "सत्यापित तथ्य: Recessive epistasis — Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of alleles at the second locus."
     },
     {
       "sec": "Part I · Entomology",
@@ -270,24 +270,24 @@
       "eh": "ट्राइकोग्रामा गन्ना छेदक व कपास बॉलवर्म के अंडों को नष्ट करने वाला जैविक मित्र कीट है।"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Grassy and ragged stunt — BPH transmits Rice Grassy Stunt Virus (RGSV) and Rice Ragged Stunt Virus (RRSV); Rice Tungro Virus is transmitted by gre.\nStatement II: Antibiosis — Painter's three mechanisms: Non-preference/Antixenosis (host avoided for feeding/oviposition), Antibiosis (adverse effec.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Grassy and ragged stunt — BPH transmits Rice Grassy Stunt Virus (RGSV) and Rice Ragged Stunt Virus (RRSV); Rice Tungro Virus is transmitted by gre।\nकथन II: Antibiosis — Painter's three mechanisms: Non-preference/Antixenosis (host avoided for feeding/oviposition), Antibiosis (adverse effec।",
+      "sec": "Part I · Seed Science",
+      "qe": "Regarding 80% & related Seed Science standards, identify the INCORRECTly matched pair:",
+      "qh": "80% और संबंधित Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Excessive nitrogen and shaded fields — Humus consists of recalcitrant, cross-linked aromatic polyphenol and quinone pol",
+        "Complex aromatic ring polymers — Humus consists of recalcitrant, cross-linked aromatic polyphenol and quinone pol",
+        "80% — WCE (%) = [(DMC - DMT) / DMC] × 100 = [(200 - 40) / 200] × 100 = 80%.",
+        "Sugarcane scale insect — Sugarcane scale (Melanaspis glomerata) thrives in waterlogged/ratoon fields; det"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Excessive nitrogen and shaded fields — Humus consists of recalcitrant, cross-linked aromatic polyphenol and quinone pol",
+        "Complex aromatic ring polymers — Humus consists of recalcitrant, cross-linked aromatic polyphenol and quinone pol",
+        "80% — WCE (%) = [(DMC - DMT) / DMC] × 100 = [(200 - 40) / 200] × 100 = 80%.",
+        "Sugarcane scale insect — Sugarcane scale (Melanaspis glomerata) thrives in waterlogged/ratoon fields; det"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "'Excessive nitrogen and shaded fields' is mismatched; its actual specification is: Excessive nitrogen fertilization produces lush succulent foliage under humid/shaded canopies that strongl.",
+      "eh": "'Excessive nitrogen and shaded fields' गलत सुमेलित है; सही विवरण: Excessive nitrogen fertilization produces lush succulent foliage under humid/shaded canopies that strongl।"
     },
     {
       "sec": "Part I · Horticulture",
@@ -310,64 +310,64 @@
       "eh": "आम के व्यावसायिक प्रवर्धन हेतु वीनियर व सॉफ्टवुड ग्राफ्टिंग प्रमुख विधियाँ हैं।"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Net efficiency = 4 + 3 −\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Net efficiency = 4 + 3 −\"?",
+      "sec": "Part I · Soil Science",
+      "qe": "What is 32% of 3500?",
+      "qh": "3500 का 32% कितना होगा?",
       "oe": [
-        "Problem",
-        "Exam-Hall Smart Method (15–20 Sec)",
-        "Since vs For",
-        "^(812 mod 4 = 0 ⇒ power 4) = 6. Multiply"
+        "1100",
+        "1155",
+        "1120",
+        "1135"
       ],
       "oh": [
-        "Problem",
-        "Exam-Hall Smart Method (15–20 Sec)",
-        "Since vs For",
-        "^(812 mod 4 = 0 ⇒ power 4) = 6. Multiply"
-      ],
-      "a": 1,
-      "ee": "Correct answer: Exam-Hall Smart Method (15–20 Sec) (Net efficiency = 4 + 3 −).",
-      "eh": "सही उत्तर: Exam-Hall Smart Method (15–20 Sec) (Net efficiency = 4 + 3 −)।",
-      "sec": "Part I · Soil Science"
-    },
-    {
-      "qe": "In Seed Science, which statement accurately describes 'Groundnut)'?",
-      "qh": "Seed Science के संदर्भ में 'Groundnut)' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "(15/100) × 1000 =",
-        "3 m (Foundation &",
-        "IBA (Indole-3-butyric acid) is the most effective rooting hormone because it resists enzymatic degradation by IAA oxidase and remains l",
-        "3 m (Foundation"
-      ],
-      "oh": [
-        "(15/100) × 1000 =",
-        "3 m (Foundation &",
-        "IBA (Indole-3-butyric acid) is the most effective rooting hormone because it resists enzymatic degradation by IAA oxidase and remains l",
-        "3 m (Foundation"
-      ],
-      "a": 3,
-      "ee": "Verified fact: Groundnut) — 3 m (Foundation",
-      "eh": "सत्यापित तथ्य: Groundnut) — 3 m (Foundation",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: mung, arhar) — Bruchids lay white.\nStatement II: Core Concept — Only base unit digits matter: 4169 + 3337 − 7726..",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: mung, arhar) — Bruchids lay white।\nकथन II: Core Concept — Only base unit digits matter: 4169 + 3337 − 7726.।",
-      "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "1100",
+        "1155",
+        "1120",
+        "1135"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Genetics & Breeding"
+      "ee": "32% of 3500 = (32/100) × 3500 = 1120.",
+      "eh": "3500 × 32/100 = 1120।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which irrigation method delivers water strictly to the root zone under low pressure via emitters/laterals, achieving the highest field application efficiency (~90–95%) and enabling fertigation?",
+      "qh": "Which irrigation method delivers water strictly to the root zone under low pressure via emitters/laterals, achieving the highest field application efficiency (~90–95%) and enabling fertigation?",
+      "oe": [
+        "Check basin irrigation",
+        "Border strip irrigation",
+        "Drip (trickle) irrigation",
+        "Wild flooding"
+      ],
+      "oh": [
+        "Check basin irrigation",
+        "Border strip irrigation",
+        "Drip (trickle) irrigation",
+        "Wild flooding"
+      ],
+      "a": 2,
+      "ee": "Drip irrigation cuts evaporation, seepage, and deep percolation losses, attaining 90–95% application efficiency and precise fertigation.",
+      "eh": "Drip irrigation cuts evaporation, seepage, and deep percolation losses, attaining 90–95% application efficiency and precise fertigation."
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "In soil physics, which soil water tension instrument—consisting of a porous ceramic cup connected to a water-filled tube and vacuum gauge—measures soil matric suction accurately in the wet range (0 to −0.85 bar)?",
+      "qh": "मृदा भौतिकी में छिद्रयुक्त सिरेमिक कप व वैक्यूम गेज वाला कौन सा उपकरण गीली मृदा परास (0 से −0.85 बार) में मृदा मैट्रिक सक्शन को सटीकता से मापता है?",
+      "oe": [
+        "Tensiometer (Irrometer)",
+        "Pressure plate apparatus",
+        "Gypsum resistance block",
+        "Neutron moisture probe"
+      ],
+      "oh": [
+        "टेन्सियोमीटर (इरोमीटर)",
+        "प्रेशर प्लेट उपकरण",
+        "जिप्सम प्रतिरोध ब्लॉक",
+        "न्यूट्रॉन नमी प्रोब"
+      ],
+      "a": 0,
+      "ee": "Tensiometers work best in sandy/loamy irrigated soils from 0 to −0.85 bar (air entry breaks water column beyond 0.85 bar); Gypsum blocks work in drier ranges (−1 to −15 bar); Pressure plate works in lab.",
+      "eh": "टेन्सियोमीटर 0 से −0.85 बार (सिंचित बलुई/दोमट मृदा) में सटीक कार्य करता है, जबकि जिप्सम ब्लॉक शुष्क परास (−1 से −15 बार) में।"
     },
     {
       "sec": "Part I · Soil Science",
@@ -390,24 +390,24 @@
       "eh": "जिप्सम घुलनशील कैल्शियम प्रदान कर मृदा से अतिरिक्त सोडियम को विस्थापित करता है।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes '— composition 5'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में '— composition 5' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "What is the unit digit of (28)^49?",
+      "qh": "(28)^49 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "5:50 (5 lb CuSO₄ : 5 lb Quick Lime : 50 gal",
-        "GDD = [(Tmax +",
-        "Soil moisture deficit directly causing crop",
-        "Sushruta (Sushruta Samhita) is hailed"
+        "9",
+        "8",
+        "3",
+        "4"
       ],
       "oh": [
-        "5:50 (5 lb CuSO₄ : 5 lb Quick Lime : 50 gal",
-        "GDD = [(Tmax +",
-        "Soil moisture deficit directly causing crop",
-        "Sushruta (Sushruta Samhita) is hailed"
+        "9",
+        "8",
+        "3",
+        "4"
       ],
-      "a": 0,
-      "ee": "Verified fact: — composition 5 — 5:50 (5 lb CuSO₄ : 5 lb Quick Lime : 50 gal",
-      "eh": "सत्यापित तथ्य: — composition 5 — 5:50 (5 lb CuSO₄ : 5 lb Quick Lime : 50 gal",
-      "sec": "Part I · Agronomy"
+      "a": 1,
+      "ee": "Cyclicity of 8 is 4. 49 mod 4 = 1 -> unit digit = 8.",
+      "eh": "इकाई अंक चक्र 4 है -> (28)^49 का इकाई अंक = 8।"
     },
     {
       "qe": "Select the correct option to complete the sentence:\n\"Many certified seed agencies _____ the isolation distance guidelines at the regional station.\"",
@@ -490,24 +490,24 @@
       "eh": "(25/100) × 850 = 212 किग्रा।"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Available N (Alkaline KMnO₄\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Available N (Alkaline KMnO₄\"?",
+      "sec": "Part II · Static GK",
+      "qe": "Regarding Jointly funded by ICAR & World Bank & related environment standards, identify the INCORRECTly matched pair:",
+      "qh": "Jointly funded by ICAR & World Bank और संबंधित environment मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Solution",
-        "Isotherm",
-        "Scientific Research",
-        "Soil Fertility Rating Limits (ICAR)"
+        "Zero-Borrow Subtraction Trap — If unit digit subtraction gives a",
+        "Core Principle — Use 'asked' + if/whether (Yes/No) or WH-word +",
+        "Exam-Hall Smart Method (15–20 Sec) — Use 'asked' + if/whether (Yes/No) or WH-word +",
+        "Jointly funded by ICAR & World Bank (50 — 50) to modernize SAU"
       ],
       "oh": [
-        "Solution",
-        "Isotherm",
-        "Scientific Research",
-        "Soil Fertility Rating Limits (ICAR)"
+        "Zero-Borrow Subtraction Trap — If unit digit subtraction gives a",
+        "Core Principle — Use 'asked' + if/whether (Yes/No) or WH-word +",
+        "Exam-Hall Smart Method (15–20 Sec) — Use 'asked' + if/whether (Yes/No) or WH-word +",
+        "Jointly funded by ICAR & World Bank (50 — 50) to modernize SAU"
       ],
-      "a": 3,
-      "ee": "Correct answer: Soil Fertility Rating Limits (ICAR) (Available N (Alkaline KMnO₄).",
-      "eh": "सही उत्तर: Soil Fertility Rating Limits (ICAR) (Available N (Alkaline KMnO₄)।",
-      "sec": "Part II · Static GK"
+      "a": 2,
+      "ee": "'Exam-Hall Smart Method (15–20 Sec)' is mismatched; its actual specification is: Step 1 (8-Rule): Since 8.",
+      "eh": "'Exam-Hall Smart Method (15–20 Sec)' गलत सुमेलित है; सही विवरण: Step 1 (8-Rule): Since 8।"
     },
     {
       "qe": "Complete the number series: 15, 35, 75, 155, 315, ?",

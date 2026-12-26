@@ -30,24 +30,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Regarding RABI CEREALS & PULSES & related Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "RABI CEREALS & PULSES और संबंधित Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Seed Science",
+      "qe": "A grain merchant buys a seed lot for Rs. 3000 and sells it at a profit of 12%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 3000 में बीज खरीदकर 12% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "RABI CEREALS & PULSES — WHEAT, BARLEY,",
-        "FR13A landrace — Sub1 QTL (Sub1A gene on chromosome 9) was introgressed from Odisha flood-toleran",
-        "Office? → Ans — Ctrl + Z (Ctrl +",
-        "Friable consistency — Sub1 QTL (Sub1A gene on chromosome 9) was introgressed from Odisha flood-toleran"
+        "Rs. 3420",
+        "Rs. 3285",
+        "Rs. 3120",
+        "Rs. 3360"
       ],
       "oh": [
-        "RABI CEREALS & PULSES — WHEAT, BARLEY,",
-        "FR13A landrace — Sub1 QTL (Sub1A gene on chromosome 9) was introgressed from Odisha flood-toleran",
-        "Office? → Ans — Ctrl + Z (Ctrl +",
-        "Friable consistency — Sub1 QTL (Sub1A gene on chromosome 9) was introgressed from Odisha flood-toleran"
+        "Rs. 3420",
+        "Rs. 3285",
+        "Rs. 3120",
+        "Rs. 3360"
       ],
       "a": 3,
-      "ee": "'Friable consistency' is mismatched; its actual specification is: Tilling clay soils in the friable consistency range (below the lower plastic limit) yields crumbly aggreg.",
-      "eh": "'Friable consistency' गलत सुमेलित है; सही विवरण: Tilling clay soils in the friable consistency range (below the lower plastic limit) yields crumbly aggreg।",
-      "sec": "Part I · Seed Science"
+      "ee": "SP = CP × (100 + 12)/100 = 3000 × 112/100 = Rs. 3360.",
+      "eh": "SP = 3000 × 112/100 = Rs. 3360।"
     },
     {
       "qe": "Find the Least Common Multiple (LCM) of 60 and 75.",
@@ -70,44 +70,44 @@
       "sec": "Part I · Horticulture"
     },
     {
-      "qe": "Which Seed Science concept or standard is correctly defined as: \"Partial budgeting analyzes minor modifications affecting only part of the farm using four components: Added returns + Reduced costs vs. Added cos\"?",
-      "qh": "Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Partial budgeting analyzes minor modifications affecting only part of the farm using four components: Added returns + Reduced costs vs. Added cos\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the unit digit of (37)^85?",
+      "qh": "(37)^85 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "Partial budgeting",
-        "Cold Test",
-        "Nonsense mutation",
-        "Higher female flower ratio"
+        "4",
+        "0",
+        "2",
+        "7"
       ],
       "oh": [
-        "Partial budgeting",
-        "Cold Test",
-        "Nonsense mutation",
-        "Higher female flower ratio"
-      ],
-      "a": 0,
-      "ee": "Correct answer: Partial budgeting (Partial budgeting analyzes minor modifications affecting only part of the farm using four components: Added returns + Reduced costs vs. Added costs + Reduced returns.).",
-      "eh": "सही उत्तर: Partial budgeting (Partial budgeting analyzes minor modifications affecting only part of the farm using four components: Added returns + Reduced costs vs. Added costs + Reduced returns.)।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agri Econ / Ext / Engg):\nStatement I: SEED MOISTURE DETERMINATION — Hot-Air Oven Method (ISTA.\nStatement II: Opportunity cost — Opportunity cost (alternative cost) is the net return sacrificed from the next best foregone enterprise when scarce reso.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Econ / Ext / Engg):\nकथन I: SEED MOISTURE DETERMINATION — Hot-Air Oven Method (ISTA।\nकथन II: Opportunity cost — Opportunity cost (alternative cost) is the net return sacrificed from the next best foregone enterprise when scarce reso।",
-      "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "4",
+        "0",
+        "2",
+        "7"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Agri Econ / Ext / Engg curriculum.",
-      "eh": "दोनों कथन Agri Econ / Ext / Engg पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "ee": "Cyclicity of 7 is 4. 85 mod 4 = 1 -> unit digit = 7.",
+      "eh": "इकाई अंक चक्र 4 है -> (37)^85 का इकाई अंक = 7।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Which non-protein organic molecule binds tightly and permanently (often covalently) to an apoenzyme to form a catalytically active holoenzyme (e.g., haem in catalase)?",
+      "qh": "कौन सा गैर-प्रोटीन कार्बनिक अणु एपोएंजाइम से मजबूती व स्थायी रूप से जुड़कर सक्रिय होलोएंजाइम बनाता है (जैसे कैटालेज़ में हीम समूह)?",
+      "oe": [
+        "Prosthetic group",
+        "Loose coenzyme",
+        "Allosteric effector",
+        "Substrate analogue"
+      ],
+      "oh": [
+        "प्रॉस्थेटिक समूह",
+        "शिथिल सह-एंजाइम",
+        "एलोस्टेरिक प्रभावक",
+        "क्रियाधार समरूप"
+      ],
+      "a": 0,
+      "ee": "Cofactors = Prosthetic groups (tightly/covalently bound, e.g., haem, FAD) + Coenzymes (loosely/transiently bound, e.g., NAD+) + Metal ions (Mg2+, Zn2+).",
+      "eh": "प्रॉस्थेटिक समूह (जैसे हीम, FAD) एपोएंजाइम से स्थायी रूप से बंधे होते हैं, जबकि सह-एंजाइम (NAD+) अस्थायी रूप से जुड़ते हैं।"
     },
     {
       "qe": "Regarding series & related Agronomy standards, identify the INCORRECTly matched pair:",
@@ -170,24 +170,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Agronomy):\nStatement I: Eichhornia crassipes — Eichhornia crassipes (water hyacinth) is controlled by Neochetina weevils; Salvinia molesta (water fern) is controlled b.\nStatement II: Scalper — Removes large trash/.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agronomy):\nकथन I: Eichhornia crassipes — Eichhornia crassipes (water hyacinth) is controlled by Neochetina weevils; Salvinia molesta (water fern) is controlled b।\nकथन II: Scalper — Removes large trash/।",
+      "sec": "Part I · Agronomy",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Berlo's SMCR model (1960) comprises Source, Message, Channel, and Receiver; Leagans' model adds Treatment of message and Audience Response (CMCTAR).\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"बर्लो के SMCR मॉडल (1960) के चार तत्व स्रोत (Source), संदेश (Message), चैनल (Channel) और ग्राही (Receiver) हैं।\"?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Source, Message, Channel, Receiver",
+        "High organic carbon",
+        "Gladiolus (Gladiolus grandiflorus)",
+        "Alkaline KMnO4"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "स्रोत, संदेश, माध्यम (चैनल), ग्राही",
+        "उच्च जैविक कार्बन",
+        "ग्लेडियोलस (Gladiolus grandiflorus)",
+        "क्षारीय KMnO4"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Agronomy curriculum.",
-      "eh": "दोनों कथन Agronomy पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "a": 0,
+      "ee": "Verified concept: Source, Message, Channel, Receiver — Berlo's SMCR model (1960) comprises Source, Message, Channel, and Receiver; Leagans' model adds Treatment of message and Audience Response (CMCTAR).",
+      "eh": "सत्यापित तथ्य: स्रोत, संदेश, माध्यम (चैनल), ग्राही — बर्लो के SMCR मॉडल (1960) के चार तत्व स्रोत (Source), संदेश (Message), चैनल (Channel) और ग्राही (Receiver) हैं।"
     },
     {
       "qe": "Regarding Saturated laminar water flow & related Agronomy standards, identify the INCORRECTly matched pair:",
@@ -230,24 +230,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Striga — Striga asiatica / S. hermonthica (Witchweed) is a partial root parasite of sorghum, bajra, maize, and sugarcane..\nStatement II: FR13A landrace — Sub1 QTL (Sub1A gene on chromosome 9) was introgressed from Odisha flood-tolerant landrace FR13A into Swarna; Pokkali is.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Striga — Striga asiatica / S. hermonthica (Witchweed) is a partial root parasite of sorghum, bajra, maize, and sugarcane.।\nकथन II: FR13A landrace — Sub1 QTL (Sub1A gene on chromosome 9) was introgressed from Odisha flood-tolerant landrace FR13A into Swarna; Pokkali is।",
+      "sec": "Part I · Seed Science",
+      "qe": "An agricultural sprayer is marked at Rs. 1600 and sold at a discount of 20%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 1600 है और इसे 20% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "Rs. 1250",
+        "Rs. 1280",
+        "Rs. 1500",
+        "Rs. 1320"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "Rs. 1250",
+        "Rs. 1280",
+        "Rs. 1500",
+        "Rs. 1320"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "SP = MP × (100 − 20)/100 = 1600 × 80/100 = Rs. 1280.",
+      "eh": "विक्रय मूल्य = 1600 × 80/100 = Rs. 1280।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 23 m long and 55 m wide. What is its area (in sq. m)?",
@@ -290,44 +290,44 @@
       "sec": "Part I · Plant Pathology"
     },
     {
-      "qe": "Which Seed Science concept or standard is correctly defined as: \"Tilling clay soils in the friable consistency range (below the lower plastic limit) yields crumbly aggregates without clod formation or smearing.\"?",
-      "qh": "Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Tilling clay soils in the friable consistency range (below the lower plastic limit) yields crumbly aggregates without clod formation or smearing.\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "In Seed Science, which statement accurately describes '12.0 cm'?",
+      "qh": "Seed Science के संदर्भ में '12.0 cm' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Friable consistency",
-        "SYNCHRONIZATION OF FLOWERING (NICKING)",
-        "Filamentous actinomycetes",
-        "Nonsense mutation"
+        "Low Constant Temp (103°C for 17 h) for oilseeds/onion;",
+        "Available Water Depth = [(FC − PWP) / 100] × BD × Depth = [(28 − 12) / 100] × 1.50 × 50 = 0.16 × 75 = 12.0 cm (120 mm).",
+        "Pericentric inversion includes the centromere (can change chromosome arm ratio/shape); Paracentric inversion lies entirely within one a",
+        "BD-500 is Horn Manure (buried in winter to stimulate root/soil humus); BD-501 is Horn Silica (buried in summer to boost photosynthesis)"
       ],
       "oh": [
-        "Friable consistency",
-        "SYNCHRONIZATION OF FLOWERING (NICKING)",
-        "Filamentous actinomycetes",
-        "Nonsense mutation"
+        "Low Constant Temp (103°C for 17 h) for oilseeds/onion;",
+        "Available Water Depth = [(FC − PWP) / 100] × BD × Depth = [(28 − 12) / 100] × 1.50 × 50 = 0.16 × 75 = 12.0 cm (120 mm).",
+        "Pericentric inversion includes the centromere (can change chromosome arm ratio/shape); Paracentric inversion lies entirely within one a",
+        "BD-500 is Horn Manure (buried in winter to stimulate root/soil humus); BD-501 is Horn Silica (buried in summer to boost photosynthesis)"
       ],
-      "a": 0,
-      "ee": "Correct answer: Friable consistency (Tilling clay soils in the friable consistency range (below the lower plastic limit) yields crumbly aggregates without clod formation or smearing.).",
-      "eh": "सही उत्तर: Friable consistency (Tilling clay soils in the friable consistency range (below the lower plastic limit) yields crumbly aggregates without clod formation or smearing.)।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Verified fact: 12.0 cm — Available Water Depth = [(FC − PWP) / 100] × BD × Depth = [(28 − 12) / 100] × 1.50 × 50 = 0.16 × 75 = 12.0 cm (120 mm).",
+      "eh": "सत्यापित तथ्य: 12.0 cm — Available Water Depth = [(FC − PWP) / 100] × BD × Depth = [(28 − 12) / 100] × 1.50 × 50 = 0.16 × 75 = 12.0 cm (120 mm)."
     },
     {
-      "qe": "Evaluate the following two statements (Genetics & Breeding):\nStatement I: Opportunity cost — Opportunity cost (alternative cost) is the net return sacrificed from the next best foregone enterprise when scarce reso.\nStatement II: Pressure plate membrane apparatus — Richards' pressure plate (0–1 bar) and pressure membrane (1–15 bar) extractors apply controlled air pressure to equilibr.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Genetics & Breeding):\nकथन I: Opportunity cost — Opportunity cost (alternative cost) is the net return sacrificed from the next best foregone enterprise when scarce reso।\nकथन II: Pressure plate membrane apparatus — Richards' pressure plate (0–1 bar) and pressure membrane (1–15 bar) extractors apply controlled air pressure to equilibr।",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "A vehicle travels at a uniform speed of 60 km/h for 3 hours. What total distance does it cover?",
+      "qh": "एक वाहन 60 किमी/घंटा की एकसमान गति से 3 घंटे चलता है। वह कुल कितनी दूरी तय करेगा?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "150 km",
+        "180 km",
+        "240 km",
+        "205 km"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "150 km",
+        "180 km",
+        "240 km",
+        "205 km"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Genetics & Breeding curriculum.",
-      "eh": "दोनों कथन Genetics & Breeding पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Genetics & Breeding"
+      "a": 1,
+      "ee": "Distance = Speed × Time = 60 × 3 = 180 km.",
+      "eh": "दूरी = चाल × समय = 60 × 3 = 180 किमी।"
     },
     {
       "qe": "A sum of Rs. 2145 is divided between Ram and Shyam in the ratio 4 : 7. Find Ram's share.",
@@ -350,24 +350,24 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Protocol — HTTP is the foundational.\nStatement II: Filamentous actinomycetes — Actinomycetes (especially Streptomyces species) produce geosmin; they are transitional filamentous bacteria thriving in .",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Protocol — HTTP is the foundational।\nकथन II: Filamentous actinomycetes — Actinomycetes (especially Streptomyces species) produce geosmin; they are transitional filamentous bacteria thriving in ।",
+      "sec": "Part I · Seed Science",
+      "qe": "Which air-breathing catfish species native to India is prized for high iron/therapeutic value and ability to survive low-oxygen marshy waters via accessory respiratory organs?",
+      "qh": "Which air-breathing catfish species native to India is prized for high iron/therapeutic value and ability to survive low-oxygen marshy waters via accessory respiratory organs?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "Magur (Clarias magur) & Singhi (Heteropneustes fossilis)",
+        "Silver Carp",
+        "Oil Sardine",
+        "Tuna"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "Magur (Clarias magur) & Singhi (Heteropneustes fossilis)",
+        "Silver Carp",
+        "Oil Sardine",
+        "Tuna"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "Magur (walking catfish), Singhi, Murrels (Channa), and Koi (Anabas) possess accessory air-breathing organs allowing survival in shallow derelict swamps.",
+      "eh": "Magur (walking catfish), Singhi, Murrels (Channa), and Koi (Anabas) possess accessory air-breathing organs allowing survival in shallow derelict swamps."
     },
     {
       "qe": "Regarding Scalper & related Genetics & Breeding standards, identify the INCORRECTly matched pair:",

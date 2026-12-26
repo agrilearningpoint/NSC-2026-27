@@ -270,44 +270,44 @@
       "sec": "Part II · MS Office & Computer"
     },
     {
-      "qe": "Evaluate the following two statements (MS Office & Computer):\nStatement I: ✗ Wrong — Store the wheat grains properly lest moisture may not.\nStatement II: a pure line is purely environmental.  •  Q7 — (B) Dehydrogenase enzymes in living.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (MS Office & Computer):\nकथन I: ✗ Wrong — Store the wheat grains properly lest moisture may not।\nकथन II: a pure line is purely environmental.  •  Q7 — (B) Dehydrogenase enzymes in living।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In relational databases, 'ACID' properties guarantee reliable banking transactions. What does 'ACID' stand for?",
+      "qh": "In relational databases, 'ACID' properties guarantee reliable banking transactions. What does 'ACID' stand for?",
       "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "Atomicity, Consistency, Isolation, Durability",
+        "Access, Control, Index, Data",
+        "Automatic, Central, Internal, Digital",
+        "Async, Concurrent, Integrated, Distributed"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "Atomicity, Consistency, Isolation, Durability",
+        "Access, Control, Index, Data",
+        "Automatic, Central, Internal, Digital",
+        "Async, Concurrent, Integrated, Distributed"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from MS Office & Computer curriculum.",
-      "eh": "दोनों कथन MS Office & Computer पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 0,
+      "ee": "ACID = Atomicity, Consistency, Isolation, Durability.",
+      "eh": "ACID = Atomicity, Consistency, Isolation, Durability."
     },
     {
-      "qe": "Regarding electrical resistance is measured i & related MS Office & Computer standards, identify the INCORRECTly matched pair:",
-      "qh": "electrical resistance is measured i और संबंधित MS Office & Computer मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In Generative AI reliability, what is an 'AI Hallucination' and how does 'RAG (Retrieval-Augmented Generation)' reduce it?",
+      "qh": "In Generative AI reliability, what is an 'AI Hallucination' and how does 'RAG (Retrieval-Augmented Generation)' reduce it?",
       "oe": [
-        "Rule 1 — 'Germination' is the",
-        "electrical resistance is measured in Ohm — (B) Article 32 empowers",
-        "(P) and degrades long-term fertility (R) — 9, 19, 30, 42,",
-        "number series — 9, 19, 30, 42,"
+        "A hardware screen flicker fixed by changing HDMI cables",
+        "Hallucination is when an LLM generates confident but factually fabricated information; RAG reduces it by retrieving verified external documents/databases and grounding the model's response in those retrieved facts",
+        "RAG increases hallucinations intentionally",
+        "Hallucination means the computer lost internet access"
       ],
       "oh": [
-        "Rule 1 — 'Germination' is the",
-        "electrical resistance is measured in Ohm — (B) Article 32 empowers",
-        "(P) and degrades long-term fertility (R) — 9, 19, 30, 42,",
-        "number series — 9, 19, 30, 42,"
+        "A hardware screen flicker fixed by changing HDMI cables",
+        "Hallucination is when an LLM generates confident but factually fabricated information; RAG reduces it by retrieving verified external documents/databases and grounding the model's response in those retrieved facts",
+        "RAG increases hallucinations intentionally",
+        "Hallucination means the computer lost internet access"
       ],
-      "a": 2,
-      "ee": "'(P) and degrades long-term fertility (R).'  •  Q19' is mismatched; its actual specification is: (A) 'Call off' means to cancel an.",
-      "eh": "'(P) and degrades long-term fertility (R).'  •  Q19' गलत सुमेलित है; सही विवरण: (A) 'Call off' means to cancel an।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 1,
+      "ee": "RAG grounds LLM outputs in authoritative retrieved knowledge bases (like RBI circulars or NABARD guidelines) to curb fabrications.",
+      "eh": "RAG grounds LLM outputs in authoritative retrieved knowledge bases (like RBI circulars or NABARD guidelines) to curb fabrications."
     },
     {
       "qe": "Select the most appropriate ANTONYM of the word 'DILIGENT' (used at the regional station):",
@@ -430,24 +430,24 @@
       "sec": "Part II · Static GK"
     },
     {
-      "qe": "Which Static GK concept or standard is correctly defined as: \"(B) For 2 years, CI − SI = P × (R/100)² = 8000 ×\"?",
-      "qh": "Static GK की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"(B) For 2 years, CI − SI = P × (R/100)² = 8000 ×\"?",
+      "sec": "Part II · Static GK",
+      "qe": "[ESI] Which flagship scheme under the Ministry of Rural Development aims to provide all-weather road connectivity to unconnected rural habitations and upgrade rural through-routes to markets/schools?",
+      "qh": "[ESI] Which flagship scheme under the Ministry of Rural Development aims to provide all-weather road connectivity to unconnected rural habitations and upgrade rural through-routes to markets/schools?",
       "oe": [
-        "Exam-Hall Smart Method (15–20 Sec)",
-        "= 75 × 200 = ₹15,000.  •  Q18",
-        "cm — Half-chord = 12 cm. By Pythagoras",
-        "guidelines.  •  Q31"
+        "Bharatmala",
+        "Pradhan Mantri Gram Sadak Yojana (PMGSY)",
+        "Sagarmala",
+        "UDAN"
       ],
       "oh": [
-        "Exam-Hall Smart Method (15–20 Sec)",
-        "= 75 × 200 = ₹15,000.  •  Q18",
-        "cm — Half-chord = 12 cm. By Pythagoras",
-        "guidelines.  •  Q31"
+        "Bharatmala",
+        "Pradhan Mantri Gram Sadak Yojana (PMGSY)",
+        "Sagarmala",
+        "UDAN"
       ],
       "a": 1,
-      "ee": "Correct answer: = 75 × 200 = ₹15,000.  •  Q18 ((B) For 2 years, CI − SI = P × (R/100)² = 8000 ×).",
-      "eh": "सही उत्तर: = 75 × 200 = ₹15,000.  •  Q18 ((B) For 2 years, CI − SI = P × (R/100)² = 8000 ×)।",
-      "sec": "Part II · Static GK"
+      "ee": "Launched in Dec 2000 (now in PMGSY-IV), PMGSY builds all-weather rural roads linking eligible habitations (500+ plains; 250+ hills/tribal/desert) to markets and services.",
+      "eh": "Launched in Dec 2000 (now in PMGSY-IV), PMGSY builds all-weather rural roads linking eligible habitations (500+ plains; 250+ hills/tribal/desert) to markets and services."
     },
     {
       "qe": "Find the Simple Interest on Rs. 4500 at 15% per annum for 6 years.",
@@ -530,44 +530,44 @@
       "sec": "Part II · Agri Current Affairs"
     },
     {
-      "qe": "Evaluate the following two statements (Agri Current Affairs):\nStatement I: shorter blue wavelengths more strongly.  •  Q13 — (B) SAARC was founded in Dhaka.\nStatement II: guidelines.  •  Q31 — (B) Mitigate means to make less severe or painful; 'alleviate'.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Current Affairs):\nकथन I: shorter blue wavelengths more strongly.  •  Q13 — (B) SAARC was founded in Dhaka।\nकथन II: guidelines.  •  Q31 — (B) Mitigate means to make less severe or painful; 'alleviate'।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "[English — Connectors] Combine the sentences using the best connector: 'The FPO lacked working capital. It still managed to aggregate 400 tonnes of turmeric.'",
+      "qh": "[English — Connectors] Combine the sentences using the best connector: 'The FPO lacked working capital. It still managed to aggregate 400 tonnes of turmeric.'",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Although the FPO lacked working capital, it managed to aggregate 400 tonnes of turmeric.",
+        "Therefore the FPO lacked working capital, it managed...",
+        "Unless the FPO lacked working capital, it managed...",
+        "Since the FPO lacked working capital, it managed..."
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Although the FPO lacked working capital, it managed to aggregate 400 tonnes of turmeric.",
+        "Therefore the FPO lacked working capital, it managed...",
+        "Unless the FPO lacked working capital, it managed...",
+        "Since the FPO lacked working capital, it managed..."
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Agri Current Affairs curriculum.",
-      "eh": "दोनों कथन Agri Current Affairs पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 0,
+      "ee": "'Although' properly expresses concession/contrast between lacking working capital and succeeding in aggregation (note: never pair 'Although' with 'but').",
+      "eh": "'Although' properly expresses concession/contrast between lacking working capital and succeeding in aggregation (note: never pair 'Although' with 'but')."
     },
     {
-      "qe": "Regarding Total Number of Factors & related Agri Current Affairs standards, identify the INCORRECTly matched pair:",
-      "qh": "Total Number of Factors और संबंधित Agri Current Affairs मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Which of the following infrastructure and regional development announcements were made in Union Budget 2026-27?",
+      "qh": "Which of the following infrastructure and regional development announcements were made in Union Budget 2026-27?",
       "oe": [
-        "Mango Malformation — Vegetative & floral panicle compact",
-        "× 100 = 25%.  •  Q27 — (C) 'The number of + Plural Noun' always takes a",
-        "Total Number of Factors — (a + 1)(b + 1)(c + 1). (For 360 = 2³",
-        "with 'should slip'.  •  Q10 — (C) 'The number of + Plural Noun' always takes a"
+        "Surat-Dankuni Dedicated Freight Corridor, 20 new National Waterways over 5 years, City Economic Regions (₹5,000 Cr per CER over 5 years), and Infrastructure Risk Guarantee Fund",
+        "Abolition of Dedicated Freight Corridors and freeze on inland waterways",
+        "Closure of Purvodaya tourism circuits",
+        "Suspension of all high-speed rail corridors until 2040"
       ],
       "oh": [
-        "Mango Malformation — Vegetative & floral panicle compact",
-        "× 100 = 25%.  •  Q27 — (C) 'The number of + Plural Noun' always takes a",
-        "Total Number of Factors — (a + 1)(b + 1)(c + 1). (For 360 = 2³",
-        "with 'should slip'.  •  Q10 — (C) 'The number of + Plural Noun' always takes a"
+        "Surat-Dankuni Dedicated Freight Corridor, 20 new National Waterways over 5 years, City Economic Regions (₹5,000 Cr per CER over 5 years), and Infrastructure Risk Guarantee Fund",
+        "Abolition of Dedicated Freight Corridors and freeze on inland waterways",
+        "Closure of Purvodaya tourism circuits",
+        "Suspension of all high-speed rail corridors until 2040"
       ],
-      "a": 1,
-      "ee": "'× 100 = 25%.  •  Q27' is mismatched; its actual specification is: (C) Half-chord = 12 cm. By Pythagoras: r = √(12² + 5²) =.",
-      "eh": "'× 100 = 25%.  •  Q27' गलत सुमेलित है; सही विवरण: (C) Half-chord = 12 cm. By Pythagoras: r = √(12² + 5²) =।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 0,
+      "ee": "Budget 2026-27 announced the Surat-Dankuni DFC, 20 new National Waterways over 5 years, an Infrastructure Risk Guarantee Fund, CERs (₹5,000 Cr/CER), and 7 high-speed rail corridors.",
+      "eh": "Budget 2026-27 announced the Surat-Dankuni DFC, 20 new National Waterways over 5 years, an Infrastructure Risk Guarantee Fund, CERs (₹5,000 Cr/CER), and 7 high-speed rail corridors."
     },
     {
       "qe": "Find the Simple Interest on Rs. 16000 at 8% per annum for 4 years.",

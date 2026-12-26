@@ -50,44 +50,44 @@
       "sec": "Part II · English"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Solution — Daily Colostrum = 1/10th (10%) of body weight = 25 / 10 = 2.5.\nStatement II: ✗ Incorrect / Trap — Despite of heavy rainfall, the team discussed.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Solution — Daily Colostrum = 1/10th (10%) of body weight = 25 / 10 = 2.5।\nकथन II: ✗ Incorrect / Trap — Despite of heavy rainfall, the team discussed।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "[GA] In the UNDP Human Development Report (HDR) 2026, what were India's Life Expectancy at Birth and GNI per capita (PPP) as India reached rank 127/193?",
+      "qh": "[GA] In the UNDP Human Development Report (HDR) 2026, what were India's Life Expectancy at Birth and GNI per capita (PPP) as India reached rank 127/193?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "72.5 years and $10,332",
+        "75.0 years and $14,200",
+        "69.4 years and $8,100",
+        "78.2 years and $18,500"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "72.5 years and $10,332",
+        "75.0 years and $14,200",
+        "69.4 years and $8,100",
+        "78.2 years and $18,500"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 0,
+      "ee": "UNDP HDR 2026 (Dec 1, 2026) recorded India's Life Expectancy at 72.5 years, GNI per capita (PPP) at $10,332, and a +18 rank gain on the Planetary Pressures-adjusted HDI (PHDI).",
+      "eh": "UNDP HDR 2026 (Dec 1, 2026) recorded India's Life Expectancy at 72.5 years, GNI per capita (PPP) at $10,332, and a +18 rank gain on the Planetary Pressures-adjusted HDI (PHDI)."
     },
     {
-      "qe": "Regarding maleness.  •  Q20 & related MS Office & Computer standards, identify the INCORRECTly matched pair:",
-      "qh": "maleness.  •  Q20 और संबंधित MS Office & Computer मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In the Krebs (TCA / Citric Acid) cycle operating in the mitochondrial matrix, which enzyme is uniquely embedded in the INNER mitochondrial membrane as Complex II of the ETC?",
+      "qh": "माइटोकॉन्ड्रियल मैट्रिक्स में चलने वाले क्रेब्स (TCA) चक्र का कौन सा एंजाइम अद्वितीय रूप से आंतरिक झिल्ली में ETC के कॉम्प्लेक्स II के रूप में धँसा होता है?",
       "oe": [
-        "maleness.  •  Q20 — (B) ICAR-IIHR is at Bengaluru; CISH (Subtropical Horticulture) =",
-        "Erosion Sequence (Water) — Podzolization (cool humid",
-        "Four Key Pedogenic Processes — Podzolization (cool humid",
-        "Protocol — HTTP is the foundational"
+        "Malate dehydrogenase",
+        "Citrate synthase",
+        "Isocitrate dehydrogenase",
+        "Succinate dehydrogenase"
       ],
       "oh": [
-        "maleness.  •  Q20 — (B) ICAR-IIHR is at Bengaluru; CISH (Subtropical Horticulture) =",
-        "Erosion Sequence (Water) — Podzolization (cool humid",
-        "Four Key Pedogenic Processes — Podzolization (cool humid",
-        "Protocol — HTTP is the foundational"
+        "मैलेट डिहाइड्रोजनेज",
+        "सिट्रेट सिंथेज़",
+        "आइसोसिट्रेट डिहाइड्रोजनेज",
+        "सक्सीनेट डिहाइड्रोजनेज"
       ],
-      "a": 1,
-      "ee": "'Erosion Sequence (Water)' is mismatched; its actual specification is: Splash → Sheet (most insidious/.",
-      "eh": "'Erosion Sequence (Water)' गलत सुमेलित है; सही विवरण: Splash → Sheet (most insidious/।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 3,
+      "ee": "Succinate dehydrogenase (catalyzing succinate -> fumarate with FADH2 generation) is the only membrane-bound TCA enzyme, functioning directly as Complex II.",
+      "eh": "सक्सीनेट डिहाइड्रोजनेज क्रेब्स चक्र का एकमात्र झिल्ली-बद्ध एंजाइम है जो सीधे इलेक्ट्रॉन परिवहन श्रृंखला के कॉम्प्लेक्स II के रूप में कार्य करता है।"
     },
     {
       "qe": "Fill in the blank with the grammatically correct verb form:\n\"Each experimental plot _____ the drip irrigation pressure gauges at the regional station.\"",
@@ -130,44 +130,44 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Which Agri Current Affairs concept or standard is correctly defined as: \"(B) Brucella abortus\"?",
-      "qh": "Agri Current Affairs की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"(B) Brucella abortus\"?",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Key used in MS Excel formula bar to toggle Absolute ($A$1) reference:",
+      "qh": "Key used in MS Excel formula bar to toggle Absolute ($A$1) reference:",
       "oe": [
-        "Passive",
-        "Four Key Pedogenic Processes",
-        "gas-filled muscle swellings that crackle on palpation.  •  Q14",
-        "located in Kathmandu, Nepal.  •  Q23"
+        "F2",
+        "F4",
+        "F7",
+        "F12"
       ],
       "oh": [
-        "Passive",
-        "Four Key Pedogenic Processes",
-        "gas-filled muscle swellings that crackle on palpation.  •  Q14",
-        "located in Kathmandu, Nepal.  •  Q23"
+        "F2",
+        "F4",
+        "F7",
+        "F12"
       ],
-      "a": 2,
-      "ee": "Correct answer: gas-filled muscle swellings that crackle on palpation.  •  Q14 ((B) Brucella abortus).",
-      "eh": "सही उत्तर: gas-filled muscle swellings that crackle on palpation.  •  Q14 ((B) Brucella abortus)।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 1,
+      "ee": "F4 cycles through relative, absolute, and mixed cell references.",
+      "eh": "F4 cycles through relative, absolute, and mixed cell references."
     },
     {
-      "qe": "Evaluate the following two statements (MS Office & Computer):\nStatement I: GHGs; Cartagena = Biosafety; Nagoya = ABS.  •  Q16 — (B) Dr. Arvind Panagariya.\nStatement II: ✓ Exam-Correct Usage — Seldom have we seen such severe.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (MS Office & Computer):\nकथन I: GHGs; Cartagena = Biosafety; Nagoya = ABS.  •  Q16 — (B) Dr. Arvind Panagariya।\nकथन II: ✓ Exam-Correct Usage — Seldom have we seen such severe।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "A manager uses the first vendor quote of Rs 50 lakh as an unchallenged mental reference point when negotiating all subsequent bids, even though market cost is Rs 32 lakh. Which bias is this?",
+      "qh": "A manager uses the first vendor quote of Rs 50 lakh as an unchallenged mental reference point when negotiating all subsequent bids, even though market cost is Rs 32 lakh. Which bias is this?",
       "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "Anchoring bias",
+        "Hindsight bias",
+        "Self-serving bias",
+        "Projection bias"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "Anchoring bias",
+        "Hindsight bias",
+        "Self-serving bias",
+        "Projection bias"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from MS Office & Computer curriculum.",
-      "eh": "दोनों कथन MS Office & Computer पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 0,
+      "ee": "Anchoring is fixating disproportionately on the initial piece of information received.",
+      "eh": "Anchoring is fixating disproportionately on the initial piece of information received."
     },
     {
       "qe": "Fill in the blank with the grammatically correct verb form:\n\"Either of the two hybrids _____ the drought-tolerant millet lines during the field trial.\"",
@@ -230,44 +230,44 @@
       "sec": "Part II · English"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Rule 1 — 'Germination' is the.\nStatement II: ✓ Exam-Correct Usage — Credible = reliable source; Credulous =.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Rule 1 — 'Germination' is the।\nकथन II: ✓ Exam-Correct Usage — Credible = reliable source; Credulous =।",
+      "sec": "Part II · Static GK",
+      "qe": "[Quant] In a cluster of 15 Van Dhan SHGs, each SHG has 20 tribal women members. If each member earns an additional Rs 4,500 per season from tamarind value addition, what is the total seasonal incremental income of the cluster?",
+      "qh": "[Quant] In a cluster of 15 Van Dhan SHGs, each SHG has 20 tribal women members. If each member earns an additional Rs 4,500 per season from tamarind value addition, what is the total seasonal incremental income of the cluster?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Rs 9,00,000",
+        "Rs 13,50,000",
+        "Rs 15,00,000",
+        "Rs 18,00,000"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Rs 9,00,000",
+        "Rs 13,50,000",
+        "Rs 15,00,000",
+        "Rs 18,00,000"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "a": 1,
+      "ee": "Total members = 15 x 20 = 300. Total incremental income = 300 x Rs 4,500 = Rs 13,50,000.",
+      "eh": "Total members = 15 x 20 = 300. Total incremental income = 300 x Rs 4,500 = Rs 13,50,000."
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Rootstock Benefits — Dwarfing rootstocks enable High Density.\nStatement II: =AVERAGE() =AVERAGE(A1 — A10) computes the.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Rootstock Benefits — Dwarfing rootstocks enable High Density।\nकथन II: =AVERAGE() =AVERAGE(A1 — A10) computes the।",
+      "sec": "Part II · English",
+      "qe": "Choose the appropriate preposition to fill in the blank:\n\"Each trainee officer must susceptible _____ stem rust and lodging under high humidity.\"",
+      "qh": "Choose the appropriate preposition to fill in the blank:\n\"Each trainee officer must susceptible _____ stem rust and lodging under high humidity.\"",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "from",
+        "to",
+        "with",
+        "for"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "from",
+        "to",
+        "with",
+        "for"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · English"
+      "a": 1,
+      "ee": "Fixed preposition usage: 'susceptible' is always followed by 'to'.",
+      "eh": "Fixed preposition usage: 'susceptible' is always followed by 'to'."
     },
     {
       "qe": "Fill in the blank with the grammatically correct verb form:\n\"The senior agronomist _____ a detailed soil health bulletin during the field trial.\"",
@@ -290,24 +290,24 @@
       "sec": "Part II · English"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Smith) — A = R × K × L × S × C × P (R = Rainfall erosivity, K.\nStatement II: Syngamy — Male gamete (n) +.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Smith) — A = R × K × L × S × C × P (R = Rainfall erosivity, K।\nकथन II: Syngamy — Male gamete (n) +।",
+      "sec": "Part II · Static GK",
+      "qe": "Who chairs the Monetary Policy Committee (MPC) of the Reserve Bank of India as RBI Governor during the December 2026 64th MPC meeting?",
+      "qh": "Who chairs the Monetary Policy Committee (MPC) of the Reserve Bank of India as RBI Governor during the December 2026 64th MPC meeting?",
       "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "Shri Shaktikanta Das",
+        "Shri Sanjay Malhotra",
+        "Dr. Michael Debabrata Patra",
+        "Dr. Urjit Patel"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "Shri Shaktikanta Das",
+        "Shri Sanjay Malhotra",
+        "Dr. Michael Debabrata Patra",
+        "Dr. Urjit Patel"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "a": 1,
+      "ee": "RBI Governor Shri Sanjay Malhotra chaired the 64th MPC meeting (Dec 2–4, 2026), with the next MPC scheduled for Feb 3–5, 2027.",
+      "eh": "RBI Governor Shri Sanjay Malhotra chaired the 64th MPC meeting (Dec 2–4, 2026), with the next MPC scheduled for Feb 3–5, 2027."
     },
     {
       "qe": "Select the most appropriate ANTONYM of the word 'EPHEMERAL' (used for the rabi review):",
@@ -330,24 +330,24 @@
       "sec": "Part II · English"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: — Subbiah & Asija) — Low <280, Medium 280–560, High >560 kg/.\nStatement II: number series — 17, 35, 54, 74,.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: — Subbiah & Asija) — Low <280, Medium 280–560, High >560 kg/।\nकथन II: number series — 17, 35, 54, 74,।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In the Delphi Technique of group decision making, which structural feature specifically eliminates dominance by senior or vocal members?",
+      "qh": "In the Delphi Technique of group decision making, which structural feature specifically eliminates dominance by senior or vocal members?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Mandatory face-to-face debate rounds",
+        "Anonymous iterative questionnaires with controlled feedback",
+        "Public show-of-hands voting in round one",
+        "Unstructured rapid-fire oral brainstorming"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Mandatory face-to-face debate rounds",
+        "Anonymous iterative questionnaires with controlled feedback",
+        "Public show-of-hands voting in round one",
+        "Unstructured rapid-fire oral brainstorming"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 1,
+      "ee": "Delphi keeps experts geographically separated and anonymous across iterative questionnaire rounds, preventing authority bias and peer pressure.",
+      "eh": "Delphi keeps experts geographically separated and anonymous across iterative questionnaire rounds, preventing authority bias and peer pressure."
     },
     {
       "qe": "Select the related number from the given alternatives: 12 : 145 :: 27 : ?",
@@ -390,24 +390,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Concept — Assume final quotient = 1 (for least positive.\nStatement II: <b>Key Indian Environmental Acts — </b> <b>Wildlife (Protection).",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Concept — Assume final quotient = 1 (for least positive।\nकथन II: <b>Key Indian Environmental Acts — </b> <b>Wildlife (Protection)।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Hydrolysis, Hydrolysis (double decomposition with H+ replacing K+/Na+/Ca2+ in crystal lattices) is the single most important chemical wea.\nStatement II: Fibre fineness and maturity is characterized as A stale seedbed prepares the field 10-15 days early, irrigates to flush out weed seeds, and kills emerged weeds with sha.",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: जल-अपघटन (हाइड्रोलिसिस) के संदर्भ में, जल-अपघटन (Hydrolysis) सर्वाधिक महत्वपूर्ण रासायनिक अपक्षय प्रक्रिया है जो प्राथमिक फेल्डस्पार को द्वितीयक क्ले खनिजों में बदल।\nकथन II: रेशे की बारीकी एवं परिपक्वता की मुख्य विशेषता स्टेल सीडबेड में बुवाई से 10-15 दिन पहले खेत तैयार कर सिंचाई से खरपतवार उगाए जाते हैं और उन्हें नष्ट कर बिना मिट्टी पलटे है।",
       "oe": [
-        "Only Statement I is correct",
+        "Statement I is correct, Statement II is incorrect",
+        "Statement I is incorrect, Statement II is correct",
         "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "Both Statement I and Statement II are incorrect"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "कथन I सही है, कथन II गलत है",
+        "कथन I गलत है, कथन II सही है",
+        "कथन I और कथन II दोनों सही हैं",
+        "कथन I और कथन II दोनों गलत हैं"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 0,
+      "ee": "Statement I is correct (Hydrolysis); Statement II mismatches Germinating and killing weeds before crop sowing onto Fibre fineness and maturity.",
+      "eh": "कथन I सही है (जल-अपघटन (हाइड्रोलिसिस)); कथन II में बुवाई पूर्व खरपतवार उगाकर नष्ट करने से की विशेषता रेशे की बारीकी एवं परिपक्वता पर गलत जोड़ी गई है।"
     }
   ]
 }

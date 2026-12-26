@@ -10,84 +10,84 @@
   "duration_seconds": 1350,
   "questions": [
     {
-      "qe": "Regarding edible & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "edible और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Plant Physiology",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Emerson's red drop (>680 nm) and enhancement effect proved that two distinct pigment systems (PS-I absorbing up to 700 nm and PS-II up to 680 nm) operate i\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"इमर्सन के रेड ड्रॉप और संवर्धन प्रभाव ने सिद्ध किया कि प्रकाश-संश्लेषण में दो भिन्न प्रकाश-तंत्र (PS-I व PS-II) श्रेणीक्रम में कार्य करते हैं।\"?",
       "oe": [
-        "Core Concept — Apply PT² = PA × PB.",
-        "Pachytene)) — Apply PT² = PA × PB.",
-        "edible — Castor, Linseed). The Yellow Revolution (Technology",
-        "Sugarcane) — C4 crops (maize,"
+        "Two cooperating photosystems",
+        "Desiccation and freezing",
+        "Shoot differentiation",
+        "Apple, peach, and cherry"
       ],
       "oh": [
-        "Core Concept — Apply PT² = PA × PB.",
-        "Pachytene)) — Apply PT² = PA × PB.",
-        "edible — Castor, Linseed). The Yellow Revolution (Technology",
-        "Sugarcane) — C4 crops (maize,"
+        "दो सहयोगी प्रकाश-तंत्रों का",
+        "शुष्कता एवं हिमीकरण",
+        "प्ररोह (शूट) विभेदन",
+        "सेब, आड़ू और चेरी"
       ],
-      "a": 1,
-      "ee": "'Pachytene))' is mismatched; its actual specification is: Integrate ICAR.",
-      "eh": "'Pachytene))' गलत सुमेलित है; सही विवरण: Integrate ICAR।",
-      "sec": "Part I · Plant Physiology"
+      "a": 0,
+      "ee": "Verified concept: Two cooperating photosystems — Emerson's red drop (>680 nm) and enhancement effect proved that two distinct pigment systems (PS-I absorbing up to 700 nm and PS-II up to 680 nm) operate in series.",
+      "eh": "सत्यापित तथ्य: दो सहयोगी प्रकाश-तंत्रों का — इमर्सन के रेड ड्रॉप और संवर्धन प्रभाव ने सिद्ध किया कि प्रकाश-संश्लेषण में दो भिन्न प्रकाश-तंत्र (PS-I व PS-II) श्रेणीक्रम में कार्य करते हैं।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Dominant Epistasis 12'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Dominant Epistasis 12' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "A vehicle travels at a uniform speed of 108 km/h for 2 hours. What total distance does it cover?",
+      "qh": "एक वाहन 108 किमी/घंटा की एकसमान गति से 2 घंटे चलता है। वह कुल कितनी दूरी तय करेगा?",
       "oe": [
-        "Integrate ICAR",
-        "For any 2-digit number ab (= 10a +",
-        "3 : 1 Summer squash (Cucurbita pepo)",
-        "Incoming solar radiation at top of atmosphere"
+        "324 km",
+        "241 km",
+        "162 km",
+        "216 km"
       ],
       "oh": [
-        "Integrate ICAR",
-        "For any 2-digit number ab (= 10a +",
-        "3 : 1 Summer squash (Cucurbita pepo)",
-        "Incoming solar radiation at top of atmosphere"
+        "324 km",
+        "241 km",
+        "162 km",
+        "216 km"
       ],
-      "a": 2,
-      "ee": "Verified fact: Dominant Epistasis 12 — 3 : 1 Summer squash (Cucurbita pepo)",
-      "eh": "सत्यापित तथ्य: Dominant Epistasis 12 — 3 : 1 Summer squash (Cucurbita pepo)",
-      "sec": "Part I · Genetics & Breeding"
+      "a": 3,
+      "ee": "Distance = Speed × Time = 108 × 2 = 216 km.",
+      "eh": "दूरी = चाल × समय = 108 × 2 = 216 किमी।"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Greatest number\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Greatest number\"?",
+      "sec": "Part I · Plant Pathology",
+      "qe": "The classic 'Nobelization of Sugarcane' (crossing noble Saccharum officinarum with wild S. spontaneum for disease resistance and adaptability) was pioneered by:",
+      "qh": "नोबल गन्ने (S. officinarum) का जंगली गन्ने (S. spontaneum) से संकरण कर 'गन्ने का नोबिलाइजेशन' किस वैज्ञानिक ने किया था?",
       "oe": [
-        "Exam Shortcut",
-        "Remainder)",
-        "Nutri-Cereals (Shree Anna / Millets)",
-        "FSSAI Minimum Standards"
+        "B.P. Pal",
+        "M.S. Swaminathan",
+        "C.T. Patel",
+        "T.S. Venkatraman"
       ],
       "oh": [
-        "Exam Shortcut",
-        "Remainder)",
-        "Nutri-Cereals (Shree Anna / Millets)",
-        "FSSAI Minimum Standards"
+        "बी.पी. पाल",
+        "एम.एस. स्वामीनाथन",
+        "सी.टी. पटेल",
+        "टी.एस. वेंकटरमण"
       ],
-      "a": 1,
-      "ee": "Correct answer: Remainder) (Greatest number).",
-      "eh": "सही उत्तर: Remainder) (Greatest number)।",
-      "sec": "Part I · Plant Pathology"
+      "a": 3,
+      "ee": "Sir T.S. Venkatraman (Sugarcane Wizard) & C.A. Barber at SBI Coimbatore bred Co-205, pioneering nobelization; C.T. Patel bred Hybrid-4 cotton.",
+      "eh": "टी.एस. वेंकटरमण (SBI कोयंबटूर) ने गन्ने का नोबिलाइजेशन किया, जबकि सी.टी. पटेल ने कपास का पहला संकर H-4 विकसित किया।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Ctrl + S — Ctrl + S saves the.\nStatement II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — RABI CEREALS & PULSES — WHEAT, BARLEY, CHIC.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Ctrl + S — Ctrl + S saves the।\nकथन II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — RABI CEREALS & PULSES — WHEAT, BARLEY, CHIC।",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the unit digit of (12)^75?",
+      "qh": "(12)^75 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "8",
+        "4",
+        "0",
+        "6"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "8",
+        "4",
+        "0",
+        "6"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "Cyclicity of 2 is 4. 75 mod 4 = 3 -> unit digit = 8.",
+      "eh": "इकाई अंक चक्र 4 है -> (12)^75 का इकाई अंक = 8।"
     },
     {
       "qe": "In Agronomy, which statement accurately describes 'One single generation'?",
@@ -110,144 +110,144 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "Regarding Fixes & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Fixes और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Regarding Complete self-fertilization & related General Agriculture standards, identify the INCORRECTly matched pair:",
+      "qh": "Complete self-fertilization और संबंधित General Agriculture मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Fixes — Hard coat → H2SO4 | Grasses",
-        "Composites) — Integrate ICAR",
-        "Pachytene)) — Apply PT² = PA × PB.",
-        "Core Concept — Apply PT² = PA × PB."
+        "Complete self-fertilization — Pureline genetic purity deteriorates via mechanical mixtures, natural outcrossin",
+        "in the Arabian Sea.  •  Q7 — (B) PM-KISAN (launched 24 Feb 2019 at Gorakhpur)",
+        "°/π -> (5π/6) × (180°/π) = 5 × 30° = 150 — (B) PM-KISAN (launched 24 Feb 2019 at Gorakhpur)",
+        "<b>Location & Extent — </b> 8°4'N to 37°6'N latitude; 68°7'E to"
       ],
       "oh": [
-        "Fixes — Hard coat → H2SO4 | Grasses",
-        "Composites) — Integrate ICAR",
-        "Pachytene)) — Apply PT² = PA × PB.",
-        "Core Concept — Apply PT² = PA × PB."
+        "Complete self-fertilization — Pureline genetic purity deteriorates via mechanical mixtures, natural outcrossin",
+        "in the Arabian Sea.  •  Q7 — (B) PM-KISAN (launched 24 Feb 2019 at Gorakhpur)",
+        "°/π -> (5π/6) × (180°/π) = 5 × 30° = 150 — (B) PM-KISAN (launched 24 Feb 2019 at Gorakhpur)",
+        "<b>Location & Extent — </b> 8°4'N to 37°6'N latitude; 68°7'E to"
       ],
       "a": 2,
-      "ee": "'Pachytene))' is mismatched; its actual specification is: Integrate ICAR.",
-      "eh": "'Pachytene))' गलत सुमेलित है; सही विवरण: Integrate ICAR।",
-      "sec": "Part I · Genetics & Breeding"
+      "ee": "'°/π -> (5π/6) × (180°/π) = 5 × 30° = 150°.  •  Q20' is mismatched; its actual specification is: (B) In a histogram.",
+      "eh": "'°/π -> (5π/6) × (180°/π) = 5 × 30° = 150°.  •  Q20' गलत सुमेलित है; सही विवरण: (B) In a histogram।"
     },
     {
-      "qe": "Evaluate the following two statements (Genetics & Breeding):\nStatement I: Monitoring uses 5/ha; mass trapping uses 15–25+/ha — Pheromone monitoring requires ~5 traps/ha to detect ETL catches, whereas mass trapping requires 15–25+ (up to 100 for br.\nStatement II: Frankia symbiosis — Frankia is a filamentous actinomycete forming N2-fixing root nodules on non-leguminous woody trees like Casuarina equise.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Genetics & Breeding):\nकथन I: Monitoring uses 5/ha; mass trapping uses 15–25+/ha — Pheromone monitoring requires ~5 traps/ha to detect ETL catches, whereas mass trapping requires 15–25+ (up to 100 for br।\nकथन II: Frankia symbiosis — Frankia is a filamentous actinomycete forming N2-fixing root nodules on non-leguminous woody trees like Casuarina equise।",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "A rectangular agricultural seed plot is 63 m long and 16 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 63 मीटर और चौड़ाई 16 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "1071 sq. m",
+        "1008 sq. m",
+        "992 sq. m",
+        "158 sq. m"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "1071 sq. m",
+        "1008 sq. m",
+        "992 sq. m",
+        "158 sq. m"
+      ],
+      "a": 1,
+      "ee": "Area of rectangle = Length × Breadth = 63 × 16 = 1008 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 63 × 16 = 1008 वर्ग मीटर।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "A rectangular agricultural seed plot is 18 m long and 14 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 18 मीटर और चौड़ाई 14 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
+      "oe": [
+        "252 sq. m",
+        "270 sq. m",
+        "238 sq. m",
+        "64 sq. m"
+      ],
+      "oh": [
+        "252 sq. m",
+        "270 sq. m",
+        "238 sq. m",
+        "64 sq. m"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Genetics & Breeding curriculum.",
-      "eh": "दोनों कथन Genetics & Breeding पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Genetics & Breeding"
+      "ee": "Area of rectangle = Length × Breadth = 18 × 14 = 252 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 18 × 14 = 252 वर्ग मीटर।"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"OFFICE SUITE +\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"OFFICE SUITE +\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "A rectangular agricultural seed plot is 25 m long and 53 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 25 मीटर और चौड़ाई 53 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "MIXED APTITUDE CAPSULE C",
-        "Formula",
-        "intent. Remember two absolute structural laws",
-        "Core Principle"
+        "1350 sq. m",
+        "156 sq. m",
+        "1272 sq. m",
+        "1325 sq. m"
       ],
       "oh": [
-        "MIXED APTITUDE CAPSULE C",
-        "Formula",
-        "intent. Remember two absolute structural laws",
-        "Core Principle"
+        "1350 sq. m",
+        "156 sq. m",
+        "1272 sq. m",
+        "1325 sq. m"
       ],
-      "a": 0,
-      "ee": "Correct answer: MIXED APTITUDE CAPSULE C (OFFICE SUITE +).",
-      "eh": "सही उत्तर: MIXED APTITUDE CAPSULE C (OFFICE SUITE +)।",
-      "sec": "Part I · Genetics & Breeding"
+      "a": 3,
+      "ee": "Area of rectangle = Length × Breadth = 25 × 53 = 1325 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 25 × 53 = 1325 वर्ग मीटर।"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'number series'?",
-      "qh": "Seed Science के संदर्भ में 'number series' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "In zero-till wheat sown into heavy paddy residue using a Happy Seeder, what is the primary microclimatic mechanism by which surface straw mulch improves grain yield?",
+      "qh": "हैप्पी सीडर से भारी धान पराली में बोई गई शून्य-जुताई गेहूँ में सतही पराली पलवार किस सूक्ष्म-जलवायुवीय तंत्र से दाना उपज बढ़ाती है?",
       "oe": [
-        "Dr. C.T. Patel",
-        "Vigorous rootstocks like Rough lemon (Citrus jambhiri) promote rapid growth, low TSS, and severe granulation; spraying 2,4-D + lime + Z",
-        "22, 45, 69, 94,",
-        "Because pH is a negative base-10 logarithmic scale (−log10[H+]), a 2-unit decrease represents a 10² = 100-fold increase in H+ activity."
+        "Accelerates nitrate leaching below root zone",
+        "Doubles soil bulk density in top layer",
+        "Moderates soil temperature and cuts evaporation",
+        "Eliminates need for basal phosphorus fertilizer"
       ],
       "oh": [
-        "Dr. C.T. Patel",
-        "Vigorous rootstocks like Rough lemon (Citrus jambhiri) promote rapid growth, low TSS, and severe granulation; spraying 2,4-D + lime + Z",
-        "22, 45, 69, 94,",
-        "Because pH is a negative base-10 logarithmic scale (−log10[H+]), a 2-unit decrease represents a 10² = 100-fold increase in H+ activity."
+        "जड़-क्षेत्र के नीचे नाइट्रेट निक्षालन बढ़ाती है",
+        "ऊपरी परत का मृदा स्थूल घनत्व दोगुना करती है",
+        "मृदा तापमान संतुलित व वाष्पीकरण कम करती है",
+        "आधारभूत फॉस्फोरस उर्वरक की जरूरत हटाती है"
       ],
       "a": 2,
-      "ee": "Verified fact: number series — 22, 45, 69, 94,",
-      "eh": "सत्यापित तथ्य: number series — 22, 45, 69, 94,",
-      "sec": "Part I · Seed Science"
+      "ee": "Paddy residue mulch lowers peak afternoon soil temperature by 2–4°C during terminal heat, suppresses Phalaris minor emergence, and conserves soil moisture.",
+      "eh": "पराली पलवार दोपहर के उच्च मृदा तापमान को 2–4°C कम करती है, वाष्पीकरण घटाती है और गेहूँसा खरपतवार का अंकुरण दबाती है।"
     },
     {
-      "qe": "Which Agronomy concept or standard is correctly defined as: \"SpCas9 recognizes the 5'-NGG-3' PAM sequence adjacent to the 20-nt guide RNA target before creating a double-strand break 3 bp upstream of PAM.\"?",
-      "qh": "Agronomy की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"SpCas9 recognizes the 5'-NGG-3' PAM sequence adjacent to the 20-nt guide RNA target before creating a double-strand break 3 bp upstream of PAM.\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "Which potassic fertilizer is preferred over Muriate of Potash (MOP) for chloride-sensitive crops such as tobacco, potato, and grapes?",
+      "qh": "Which potassic fertilizer is preferred over Muriate of Potash (MOP) for chloride-sensitive crops such as tobacco, potato, and grapes?",
       "oe": [
-        "Protospacer adjacent motif",
-        "100 times",
-        "Right Source, Rate, Time, Place",
-        "Extracellular apoplastic space"
+        "Potassium Nitrate (KNO3)",
+        "Sulphate of Potash (SOP, 50% K2O)",
+        "Ammonium Sulphate",
+        "Calcium Ammonium Nitrate"
       ],
       "oh": [
-        "Protospacer adjacent motif",
-        "100 times",
-        "Right Source, Rate, Time, Place",
-        "Extracellular apoplastic space"
+        "Potassium Nitrate (KNO3)",
+        "Sulphate of Potash (SOP, 50% K2O)",
+        "Ammonium Sulphate",
+        "Calcium Ammonium Nitrate"
       ],
-      "a": 0,
-      "ee": "Correct answer: Protospacer adjacent motif (SpCas9 recognizes the 5'-NGG-3' PAM sequence adjacent to the 20-nt guide RNA target before creating a double-strand break 3 bp upstream of PAM.).",
-      "eh": "सही उत्तर: Protospacer adjacent motif (SpCas9 recognizes the 5'-NGG-3' PAM sequence adjacent to the 20-nt guide RNA target before creating a double-strand break 3 bp upstream of PAM.)।",
-      "sec": "Part I · Agronomy"
+      "a": 1,
+      "ee": "MOP (KCl) contains ~47% Cl, which impairs burning quality of tobacco and starch content in potato. SOP (K2SO4, 50% K2O, 17.5% S) is chloride-free and preferred.",
+      "eh": "MOP (KCl) contains ~47% Cl, which impairs burning quality of tobacco and starch content in potato. SOP (K2SO4, 50% K2O, 17.5% S) is chloride-free and preferred."
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Four Key Pedogenic Processes — Podzolization (cool humid.\nStatement II: germinated. — 'Neither of + plural.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Four Key Pedogenic Processes — Podzolization (cool humid।\nकथन II: germinated. — 'Neither of + plural।",
+      "sec": "Part I · Seed Science",
+      "qe": "Evaluate the algebraic expression: (15 + 11)² − (15 − 11)².",
+      "qh": "बीजगणितीय व्यंजक (15 + 11)² − (15 − 11)² का मान ज्ञात कीजिए।",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "638",
+        "660",
+        "690",
+        "692"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "638",
+        "660",
+        "690",
+        "692"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Hypocotyl elongates\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Hypocotyl elongates\"?",
-      "oe": [
-        "Core Concept",
-        "Sugarcane)",
-        "Epigeal",
-        "Two-Digit Reversal Rule"
-      ],
-      "oh": [
-        "Core Concept",
-        "Sugarcane)",
-        "Epigeal",
-        "Two-Digit Reversal Rule"
-      ],
-      "a": 2,
-      "ee": "Correct answer: Epigeal (Hypocotyl elongates).",
-      "eh": "सही उत्तर: Epigeal (Hypocotyl elongates)।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 15 × 11 = 660.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 15 × 11 = 660।"
     },
     {
       "qe": "In Plant Pathology, which statement accurately describes 'Molecular gas diffusion'?",
@@ -270,144 +270,144 @@
       "sec": "Part I · Plant Pathology"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Erosion Sequence (Water) — Splash → Sheet (most insidious/.\nStatement II: Two-Digit Reversal Rule — For any 2-digit number ab (= 10a +.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Erosion Sequence (Water) — Splash → Sheet (most insidious/।\nकथन II: Two-Digit Reversal Rule — For any 2-digit number ab (= 10a +।",
+      "sec": "Part I · Entomology",
+      "qe": "In Tea (Camellia sinensis) processing, what is the single critical biochemical difference between 'Green Tea' and 'Black Tea' manufactured from identical fresh leaves?",
+      "qh": "एक ही ताजी चाय पत्तियों से बनने वाली 'ग्रीन टी' और 'ब्लैक टी' के प्रसंस्करण के बीच एकमात्र प्रमुख जैव-रासायनिक अंतर क्या है?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "Black tea is sun-bleached",
+        "Black tea skips withering",
+        "Green tea adds extra tannin",
+        "Green tea skips fermentation"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "ब्लैक टी को धूप में सुखाते हैं",
+        "ब्लैक टी में मुरझाना नहीं होता",
+        "ग्रीन टी में टैनिन मिलाते हैं",
+        "ग्रीन टी में किण्वन नहीं होता"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Entomology"
+      "ee": "Green tea leaves are immediately steamed/pan-fired to inactivate polyphenol oxidase (unfermented); Black tea undergoes full enzymatic oxidation/fermentation turning catechins into theaflavins/thearubigins.",
+      "eh": "ग्रीन टी में भाप द्वारा एंजाइम निष्क्रिय कर किण्वन (ऑक्सीकरण) रोका जाता है, जबकि ब्लैक टी पूर्णतः किण्वित होती है।"
     },
     {
-      "qe": "Regarding Nutri-Cereals (Shree Anna / Millets & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Nutri-Cereals (Shree Anna / Millets और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Seed Science",
+      "qe": "National Seeds Corporation (NSC) was established in which year?",
+      "qh": "राष्ट्रीय बीज निगम (NSC) की स्थापना किस वर्ष हुई थी?",
       "oe": [
-        "Composites) — Integrate ICAR",
-        "Core Concept — Downstream D = 12 km/h, Upstream U = 8 km/h.",
-        "intent. Remember two absolute structural — Integrate ICAR",
-        "Nutri-Cereals (Shree Anna / Millets) — India led UN declaration"
+        "1961",
+        "1963",
+        "1966",
+        "1969"
       ],
       "oh": [
-        "Composites) — Integrate ICAR",
-        "Core Concept — Downstream D = 12 km/h, Upstream U = 8 km/h.",
-        "intent. Remember two absolute structural — Integrate ICAR",
-        "Nutri-Cereals (Shree Anna / Millets) — India led UN declaration"
-      ],
-      "a": 2,
-      "ee": "'intent. Remember two absolute structural laws' is mismatched; its actual specification is: (1) Every pure.",
-      "eh": "'intent. Remember two absolute structural laws' गलत सुमेलित है; सही विवरण: (1) Every pure।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Shah Jahan'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Shah Jahan' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "For any 2-digit number ab (= 10a +",
-        "Taj Mahal, Red Fort, Jama",
-        "Integrate ICAR",
-        "</b> <b>Concave Mirror</b> = shaving"
-      ],
-      "oh": [
-        "For any 2-digit number ab (= 10a +",
-        "Taj Mahal, Red Fort, Jama",
-        "Integrate ICAR",
-        "</b> <b>Concave Mirror</b> = shaving"
+        "1961",
+        "1963",
+        "1966",
+        "1969"
       ],
       "a": 1,
-      "ee": "Verified fact: Shah Jahan — Taj Mahal, Red Fort, Jama",
-      "eh": "सत्यापित तथ्य: Shah Jahan — Taj Mahal, Red Fort, Jama",
-      "sec": "Part I · Genetics & Breeding"
+      "ee": "National Seeds Corporation (NSC) was established on 7 March 1963 under the Ministry of Agriculture.",
+      "eh": "राष्ट्रीय बीज निगम (NSC) की स्थापना 7 मार्च 1963 को कृषि मंत्रालय के अंतर्गत हुई थी।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — RABI CEREALS & PULSES — WHEAT, BARLEY, CHIC.\nStatement II: Solution — Biological Yield = 5,000 + 6,000 = 11,000 kg/ha ⇒ HI = (5,000 /.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — RABI CEREALS & PULSES — WHEAT, BARLEY, CHIC।\nकथन II: Solution — Biological Yield = 5,000 + 6,000 = 11,000 kg/ha ⇒ HI = (5,000 /।",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "In sugarcane, the pyralid pest Scirpophaga excerptalis (Top Borer) produces which classic diagnostic damage symptom on emerging spindle leaves?",
+      "qh": "गन्ने का चोटी छेदक कीट (Scirpophaga excerptalis) निकलती हुई गोभ की पत्तियों पर कौन सा विशिष्ट नैदानिक क्षति लक्षण उत्पन्न करता है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Parallel shot-holes and bunchy top",
+        "Webbing of apical floral tassels",
+        "White waxy woolly colonies on veins",
+        "Reddish frass mines in basal roots"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "समानांतर शॉट-होल और बंची टॉप",
+        "शीर्ष पुष्प गुच्छों का जाला बुनना",
+        "शिराओं पर सफेद मोमी ऊनी कॉलोनी",
+        "आधार जड़ों में लाल मल सुरंगें"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Genetics & Breeding"
+      "ee": "Sugarcane top borer tunnels through the central whorl, producing symmetrical parallel shot-holes across unfurling leaves, reddish-brown dead heart, and side-shooting ('bunchy top').",
+      "eh": "गन्ने का चोटी छेदक खुली पत्तियों पर समानांतर गोल छेद (शॉट-होल) और पार्श्व कल्ले निकलने से 'बंची टॉप' लक्षण बनाता है।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'below normal (Moderate'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'below normal (Moderate' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Under the Protection of Plant Varieties and Farmers' Rights (PPV&FR) Act, 2001, what is the maximum protection period for field crops vs trees/vines?",
+      "qh": "पौध किस्म एवं कृषक अधिकार संरक्षण (PPV&FR) अधिनियम, 2001 में क्षेत्र फसलों बनाम वृक्षों/लताओं की अधिकतम संरक्षण अवधि क्या है?",
       "oe": [
-        "Number must be of form N = LCM(6, 9, 15, 18) ×",
-        "Incoming solar radiation at top of atmosphere",
-        "Low Auxin → Shoot formation (Caulogenesis);",
-        "26–50% deficit; Severe: > 50% deficit)."
+        "10 years and 15 years",
+        "15 years and 18 years",
+        "12 years and 20 years",
+        "20 years and 25 years"
       ],
       "oh": [
-        "Number must be of form N = LCM(6, 9, 15, 18) ×",
-        "Incoming solar radiation at top of atmosphere",
-        "Low Auxin → Shoot formation (Caulogenesis);",
-        "26–50% deficit; Severe: > 50% deficit)."
+        "10 वर्ष और 15 वर्ष",
+        "15 वर्ष और 18 वर्ष",
+        "12 वर्ष और 20 वर्ष",
+        "20 वर्ष और 25 वर्ष"
       ],
-      "a": 3,
-      "ee": "Verified fact: below normal (Moderate — 26–50% deficit; Severe: > 50% deficit).",
-      "eh": "सत्यापित तथ्य: below normal (Moderate — 26–50% deficit; Severe: > 50% deficit).",
-      "sec": "Part I · Entomology"
+      "a": 1,
+      "ee": "PPV&FR Act 2001 grants total protection of 15 years for field crops (extant & new) and 18 years for trees and vines.",
+      "eh": "PPV&FR अधिनियम 2001 के तहत क्षेत्र फसलों को 15 वर्ष तथा वृक्षों/लताओं को 18 वर्ष का संरक्षण मिलता है।"
     },
     {
-      "qe": "Evaluate the following two statements (Genetics & Breeding):\nStatement I: Rough lemon — Vigorous rootstocks like Rough lemon (Citrus jambhiri) promote rapid growth, low TSS, and severe granulation; spraying 2.\nStatement II: Puducherry — First KVK was set.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Genetics & Breeding):\nकथन I: Rough lemon — Vigorous rootstocks like Rough lemon (Citrus jambhiri) promote rapid growth, low TSS, and severe granulation; spraying 2।\nकथन II: Puducherry — First KVK was set।",
+      "sec": "Part I · Entomology",
+      "qe": "In Entomology, which statement accurately describes 'PKVY'?",
+      "qh": "Entomology के संदर्भ में 'PKVY' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Leaky membranes.",
+        "Paramparagat Krishi Vikas Yojana (PKVY) promotes cluster-based organic farming with PGS-India certification.",
+        "IMSCS prescribes",
+        "The adjective 'proficient'"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Leaky membranes.",
+        "Paramparagat Krishi Vikas Yojana (PKVY) promotes cluster-based organic farming with PGS-India certification.",
+        "IMSCS prescribes",
+        "The adjective 'proficient'"
+      ],
+      "a": 1,
+      "ee": "Verified fact: PKVY — Paramparagat Krishi Vikas Yojana (PKVY) promotes cluster-based organic farming with PGS-India certification.",
+      "eh": "सत्यापित तथ्य: PKVY — Paramparagat Krishi Vikas Yojana (PKVY) promotes cluster-based organic farming with PGS-India certification."
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "In institutional agricultural credit appraisal, banks evaluate loan proposals using the classical '3 Rs of Credit'. Which set accurately represents the 3 Rs?",
+      "qh": "संस्थागत कृषि ऋण मूल्यांकन में बैंक ऋण प्रस्तावों की जांच हेतु शास्त्रीय 'ऋण के 3 R' (3 Rs of Credit) का उपयोग करते हैं। कौन सा समूह इन 3 R को सही दर्शाता है?",
+      "oe": [
+        "Returns, Repayment, Risk-bearing",
+        "Rate, Revenue, Reserve",
+        "Resource, Recovery, Ratio",
+        "Return, Renewal, Rebate"
+      ],
+      "oh": [
+        "प्रतिफल, पुनर्भुगतान, जोखिम-क्षमता",
+        "दर, राजस्व, आरक्षित निधि",
+        "संसाधन, वसूली, अनुपात",
+        "प्रतिफल, नवीनीकरण, छूट"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Genetics & Breeding curriculum.",
-      "eh": "दोनों कथन Genetics & Breeding पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Genetics & Breeding"
+      "ee": "The 3 Rs of Credit (economic feasibility tests) are: Returns from the investment, Repayment capacity, and Risk-bearing ability.",
+      "eh": "ऋण के 3 R हैं: निवेश से प्रतिफल (Returns), पुनर्भुगतान क्षमता (Repayment capacity) और जोखिम वहन क्षमता (Risk-bearing ability)।"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"F1=50%, F2=75%, F3=87.5%, F4=93.75%,\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"F1=50%, F2=75%, F3=87.5%, F4=93.75%,\"?",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Floral and vegetative malformation in mango—most destructive in North Indian cultivars like Chausa and Bombay Green—is managed by:",
+      "qh": "आम में पुष्पीय व वानस्पतिक विकृति (Malformation), जो चौसा व बॉम्बे ग्रीन में गंभीर है, का प्रभावी प्रबंधन किससे किया जाता है?",
       "oe": [
-        "Core Concept",
-        "Sugarcane)",
-        "Cytokinin",
-        "generation halves nondescript blood"
+        "GA3 100 ppm in May",
+        "NAA 200 ppm in October",
+        "Ethrel 500 ppm in July",
+        "CCC 1000 ppm in March"
       ],
       "oh": [
-        "Core Concept",
-        "Sugarcane)",
-        "Cytokinin",
-        "generation halves nondescript blood"
+        "मई में GA3 100 ppm",
+        "अक्टूबर में NAA 200 ppm",
+        "जुलाई में एथ्रेल 500 ppm",
+        "मार्च में CCC 1000 ppm"
       ],
-      "a": 3,
-      "ee": "Correct answer: generation halves nondescript blood (F1=50%, F2=75%, F3=87.5%, F4=93.75%,).",
-      "eh": "सही उत्तर: generation halves nondescript blood (F1=50%, F2=75%, F3=87.5%, F4=93.75%,)।",
-      "sec": "Part I · Genetics & Breeding"
+      "a": 1,
+      "ee": "Spraying NAA @ 200 ppm during October (flower bud differentiation) followed by single deblossoming at bud burst significantly reduces malformation.",
+      "eh": "अक्टूबर में पुष्प कलिका विभेदन पर 200 ppm NAA छिड़काव और कलिका फूटते समय एक बार पुष्प हटाना (डिब्लॉसमिंग) प्रभावी है।"
     },
     {
       "qe": "In Soil Science, which statement accurately describes 'Frankia symbiosis'?",
@@ -430,44 +430,44 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "qe": "Which Genetics & Breeding concept or standard is correctly defined as: \"4R Nutrient Stewardship (IPNI): Right Source, Right Rate, Right Time, and Right Place—maximizing Nutrient Use Efficiency (NUE) and minimizing env\"?",
-      "qh": "Genetics & Breeding की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"4R Nutrient Stewardship (IPNI): Right Source, Right Rate, Right Time, and Right Place—maximizing Nutrient Use Efficiency (NUE) and minimizing env\"?",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Which of the following statements accurately describes 'Genetic advance (% mean)' in CUET PG Agriculture?",
+      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'आनुवंशिक उन्नति (% माध्य)' के बारे में कौन-सा कथन सही है?",
       "oe": [
-        "Dr. C.T. Patel",
-        "Right Source, Rate, Time, Place",
-        "Cell",
-        "Atrazine"
+        "Chailakhyan (1936) proposed Florigen; modern molecular biology proved it is the mobile FT (Flowering Locus T) protein transported via phloem",
+        "Beyond 680 nm (far-red region), PS-II (P680) can no longer be excited, leaving only PS-I (P700) active and causing a sharp fall in O2 evolut",
+        "Genetic Advance as % of Mean (GAM) combined with high heritability (Johnson et al., 1955) is the most reliable indicator of additive gene ac",
+        "Danish scientist J.L. Jensen (1888) developed hot water treatment for loose smut of wheat and barley, later simplified in India by Luthra &"
       ],
       "oh": [
-        "Dr. C.T. Patel",
-        "Right Source, Rate, Time, Place",
-        "Cell",
-        "Atrazine"
+        "चाइलाख्यान (1936) द्वारा प्रस्तावित फ्लोरिजन की आधुनिक पहचान गतिशील FT (Flowering Locus T) प्रोटीन के रूप में हुई है।",
+        "680 nm से अधिक (सुदूर-लाल) तरंगदैर्ध्य पर PS-II (P680) उत्तेजित नहीं हो पाता, जिससे प्रकाश संश्लेषण अचानक गिर जाता है (रेड ड्रॉप)।",
+        "उच्च वंशागतित्व के साथ उच्च आनुवंशिक उन्नति (% माध्य) योगात्मक जीन क्रिया और प्रभावी चयन का सर्वोत्तम सूचक है।",
+        "डेनिश वैज्ञानिक जे.एल. जेनसन (1888) ने गर्म पानी बीजोपचार विकसित किया था, जिसे भारत में लूथरा व सत्तार ने सौर विधि से सरल बनाया।"
       ],
-      "a": 1,
-      "ee": "Correct answer: Right Source, Rate, Time, Place (4R Nutrient Stewardship (IPNI): Right Source, Right Rate, Right Time, and Right Place—maximizing Nutrient Use Efficiency (NUE) and minimizing environmental losses.).",
-      "eh": "सही उत्तर: Right Source, Rate, Time, Place (4R Nutrient Stewardship (IPNI): Right Source, Right Rate, Right Time, and Right Place—maximizing Nutrient Use Efficiency (NUE) and minimizing environmental losses.)।",
-      "sec": "Part I · Genetics & Breeding"
+      "a": 2,
+      "ee": "Genetic advance (% mean): Genetic Advance as % of Mean (GAM) combined with high heritability (Johnson et al., 1955) is the most reliable indicator of additive gene action.",
+      "eh": "आनुवंशिक उन्नति (% माध्य): उच्च वंशागतित्व के साथ उच्च आनुवंशिक उन्नति (% माध्य) योगात्मक जीन क्रिया और प्रभावी चयन का सर्वोत्तम सूचक है।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Scalper — Removes large trash/.\nStatement II: Gravitational Water (0 to −1/3 bar) — Drains rapidly under.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Scalper — Removes large trash/।\nकथन II: Gravitational Water (0 to −1/3 bar) — Drains rapidly under।",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Chickpea (Gram)?",
+      "qh": "चना के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "65%",
+        "60%",
+        "85%",
+        "70%"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "65%",
+        "60%",
+        "85%",
+        "70%"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 2,
+      "ee": "Under IMSCS, certified Chickpea (Gram) seed requires at least 85% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित चना बीज के लिए न्यूनतम 85% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
     },
     {
       "qe": "Regarding germinated. & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
@@ -490,24 +490,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "In Genetics & Breeding, which statement accurately describes 'High potassium and low calcium'?",
-      "qh": "Genetics & Breeding के संदर्भ में 'High potassium and low calcium' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Regarding 1 : 4 : 6 : 4 : 1 & related concepts, identify the INCORRECTly matched pair:",
+      "qh": "1 : 4 : 6 : 4 : 1 एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Low Ca²⁺ (or high K/Ca and Mg/Ca ratio) weakens cell membranes in apple cortex, causing bitter pit; pre-harvest CaCl2 sprays (0.5%) con",
-        "Consecutive differences",
-        "Poisson distribution has Mean = Variance = λ (for rare events, n large, p small); Binomial has Mean > Variance (np > npq).",
-        "The Principle of Comparative Advantage states that regions specialize in crops/enterprises where their relative net return advantage (o"
+        "1 : 4 : 6 : 4 : 1 — For 2 additive polygene pairs (4 alleles), F2 follows binomial expansion (a + b)^4",
+        "Dr. S.K. Roy and R.K. Khurdiya — Crown Root Initiation (CRI, 21 DAS) is the most critical moisture-sensitive stage",
+        "Crown root initiation — Crown Root Initiation (CRI, 21 DAS) is the most critical moisture-sensitive stage",
+        "Siphoning proboscis — Lepidoptera adults = Siphoning (coiled proboscis formed by maxillary galeae); Hemi"
       ],
       "oh": [
-        "Low Ca²⁺ (or high K/Ca and Mg/Ca ratio) weakens cell membranes in apple cortex, causing bitter pit; pre-harvest CaCl2 sprays (0.5%) con",
-        "Consecutive differences",
-        "Poisson distribution has Mean = Variance = λ (for rare events, n large, p small); Binomial has Mean > Variance (np > npq).",
-        "The Principle of Comparative Advantage states that regions specialize in crops/enterprises where their relative net return advantage (o"
+        "1 : 4 : 6 : 4 : 1 — दो योगात्मक पॉलीजीन जोड़ों (4 एलील) हेतु F2 में द्विपद विस्तार 1:4:6:4:1 (5 रंग श्",
+        "डॉ. एस.के. रॉय एवं आर.के. खुर्दिया — ताज जड़ अवस्था (CRI, बुवाई के 21 दिन बाद) गेहूँ की सर्वाधिक जल-संवेदनशील क्रांतिक",
+        "ताज जड़ बनना (CRI) — ताज जड़ अवस्था (CRI, बुवाई के 21 दिन बाद) गेहूँ की सर्वाधिक जल-संवेदनशील क्रांतिक",
+        "साइफनिंग मुखांग — तितली/पतंगे में साइफनिंग (मुड़ी शुंडिका), माहू/मच्छर में वेधन-चूषण, मक्खी में स्पं"
       ],
-      "a": 0,
-      "ee": "Verified fact: High potassium and low calcium — Low Ca²⁺ (or high K/Ca and Mg/Ca ratio) weakens cell membranes in apple cortex, causing bitter pit; pre-harvest CaCl2 sprays (0.5%) control it.",
-      "eh": "सत्यापित तथ्य: High potassium and low calcium — Low Ca²⁺ (or high K/Ca and Mg/Ca ratio) weakens cell membranes in apple cortex, causing bitter pit; pre-harvest CaCl2 sprays (0.5%) control it.",
-      "sec": "Part I · Genetics & Breeding"
+      "a": 1,
+      "ee": "'Dr. S.K. Roy and R.K. Khurdiya' is mismatched; its correct fact is: ZECC (S.K. Roy & R.K. Khurdiya, IARI) works on evaporative cooling, lowering inside temperature by 10–15°.",
+      "eh": "'डॉ. एस.के. रॉय एवं आर.के. खुर्दिया' गलत सुमेलित है; सही तथ्य: ZECC (एस.के. रॉय एवं खुर्दिया, IARI) वाष्पीकरण शीतलन पर आधारित है, जो बिजली के बिना ताप 10–15°C कम और आर्।"
     }
   ]
 }

@@ -10,24 +10,24 @@
   "duration_seconds": 1620,
   "questions": [
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: mung, arhar) — Bruchids lay white.\nStatement II: Direct assimilates to uniform large fruits — Single-stem (tomato) or 2-to-4-stem (capsicum) pruning with vertical trellising optimizes light, air circulation, fruit .",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: mung, arhar) — Bruchids lay white।\nकथन II: Direct assimilates to uniform large fruits — Single-stem (tomato) or 2-to-4-stem (capsicum) pruning with vertical trellising optimizes light, air circulation, fruit ।",
+      "sec": "Part I · Seed Science",
+      "qe": "A rectangular agricultural seed plot is 44 m long and 56 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 44 मीटर और चौड़ाई 56 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "2464 sq. m",
+        "2508 sq. m",
+        "2408 sq. m",
+        "200 sq. m"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "2464 sq. m",
+        "2508 sq. m",
+        "2408 sq. m",
+        "200 sq. m"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "Area of rectangle = Length × Breadth = 44 × 56 = 2464 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 44 × 56 = 2464 वर्ग मीटर।"
     },
     {
       "sec": "Part I · Soil Science",
@@ -70,64 +70,64 @@
       "eh": "IMSCS के अनुसार प्रमाणित अरंडी बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"In an OBTUSE triangle, both the Circumcentre (O) and\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"In an OBTUSE triangle, both the Circumcentre (O) and\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the unit digit of (2)^77?",
+      "qh": "(2)^77 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "Trap 1",
-        "Factorial Unit Digit Rule",
-        "(Dashehari most susceptible). Remedy",
-        "MIXED APTITUDE CAPSULE G"
+        "4",
+        "7",
+        "8",
+        "2"
       ],
       "oh": [
-        "Trap 1",
-        "Factorial Unit Digit Rule",
-        "(Dashehari most susceptible). Remedy",
-        "MIXED APTITUDE CAPSULE G"
-      ],
-      "a": 0,
-      "ee": "Correct answer: Trap 1 (In an OBTUSE triangle, both the Circumcentre (O) and).",
-      "eh": "सही उत्तर: Trap 1 (In an OBTUSE triangle, both the Circumcentre (O) and)।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "In Horticulture, which statement accurately describes 'Molecular chaperones preventing aggregation'?",
-      "qh": "Horticulture के संदर्भ में 'Molecular chaperones preventing aggregation' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "Bt host specificity: var. kurstaki & aizawai -> Lepidoptera; var. israelensis (Bti) -> Diptera (mosquitoes); var. tenebrionis (san dieg",
-        "F7 launches the",
-        "Consecutive differences",
-        "HSPs (such as HSP70, HSP90, and small HSPs) act as molecular chaperones that prevent irreversible denaturation and aggregation of heat-"
-      ],
-      "oh": [
-        "Bt host specificity: var. kurstaki & aizawai -> Lepidoptera; var. israelensis (Bti) -> Diptera (mosquitoes); var. tenebrionis (san dieg",
-        "F7 launches the",
-        "Consecutive differences",
-        "HSPs (such as HSP70, HSP90, and small HSPs) act as molecular chaperones that prevent irreversible denaturation and aggregation of heat-"
+        "4",
+        "7",
+        "8",
+        "2"
       ],
       "a": 3,
-      "ee": "Verified fact: Molecular chaperones preventing aggregation — HSPs (such as HSP70, HSP90, and small HSPs) act as molecular chaperones that prevent irreversible denaturation and aggregation of heat-stressed proteins.",
-      "eh": "सत्यापित तथ्य: Molecular chaperones preventing aggregation — HSPs (such as HSP70, HSP90, and small HSPs) act as molecular chaperones that prevent irreversible denaturation and aggregation of heat-stressed proteins.",
-      "sec": "Part I · Horticulture"
+      "ee": "Cyclicity of 2 is 4. 77 mod 4 = 1 -> unit digit = 2.",
+      "eh": "इकाई अंक चक्र 4 है -> (2)^77 का इकाई अंक = 2।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Trap 4 — Sum of ALL exterior angles of ANY convex polygon is.\nStatement II: Zero-Till Drill) — Integrate ICAR.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Trap 4 — Sum of ALL exterior angles of ANY convex polygon is।\nकथन II: Zero-Till Drill) — Integrate ICAR।",
+      "sec": "Part I · Horticulture",
+      "qe": "Flacherie, a major summer-season disease of silkworms characterized by lethargy, loss of appetite, vomiting of brownish fluid, and flaccid putrefying larvae, is caused by:",
+      "qh": "रेशमकीट का प्रमुख ग्रीष्मकालीन रोग 'फ्लैचेरी', जिसमें लार्वा सुस्त होकर भूरा द्रव उगलते हैं और शरीर ढीला पड़कर सड़ जाता है, किस कारण होता है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Tachinid fly maggots",
+        "Microsporidian spores",
+        "Entomopathogenic fungi",
+        "Bacteria and viruses"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "टैकिनिड मक्खी मैगट",
+        "माइक्रोस्पोरिडियन बीजाणु",
+        "कीट-रोगजनक कवक",
+        "जीवाणु और विषाणु"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 3,
+      "ee": "Flacherie is a bacterial/viral complex (Infectious Flacherie Virus, Densovirus, Bacillus/Streptococcus) triggered by high temperature, humidity, and poor mulberry leaf quality.",
+      "eh": "फ्लैचेरी जीवाणु व विषाणु संक्रमण (IFV, बैसिलस/स्ट्रेप्टोकोकस) का संयुक्त रोग है जो उच्च ताप, आर्द्रता और खराब पत्तियों से बढ़ता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which instrument measures standing tree height in forestry?",
+      "qh": "Which instrument measures standing tree height in forestry?",
+      "oe": [
+        "Calliper",
+        "Hypsometer",
+        "Pyranometer",
+        "Lactometer"
+      ],
+      "oh": [
+        "Calliper",
+        "Hypsometer",
+        "Pyranometer",
+        "Lactometer"
+      ],
+      "a": 1,
+      "ee": "Hypsometer / Abney's Level measures tree height; Calliper measures DBH.",
+      "eh": "Hypsometer / Abney's Level measures tree height; Calliper measures DBH."
     },
     {
       "qe": "In Agriculture & Seed Science, which statement accurately describes 'regional grammars'?",
@@ -150,24 +150,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Distance of chord 16 cm: √(10² − 8²) = 6 cm.\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Distance of chord 16 cm: √(10² − 8²) = 6 cm.\"?",
+      "sec": "Part I · Soil Science",
+      "qe": "Regarding Core Principle & related animal standards, identify the INCORRECTly matched pair:",
+      "qh": "Core Principle और संबंधित animal मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Sangam Age (South India)",
-        "soils; Bray-1 for acid soils)",
-        "✓ Exam-Correct Usage",
-        "Core Concept"
+        "Sodic/Alkali soil (Black alkali) — Int Sum = (n−2)180° | Ext = 360°/n |",
+        "Regular Polygon (n) — Int Sum = (n−2)180° | Ext = 360°/n |",
+        "Trap 3 — For 1st year only, CI = SI (if compounded annually);",
+        "Core Principle — Few/Little = Almost None (negative) | A few/A little"
       ],
       "oh": [
-        "Sangam Age (South India)",
-        "soils; Bray-1 for acid soils)",
-        "✓ Exam-Correct Usage",
-        "Core Concept"
+        "Sodic/Alkali soil (Black alkali) — Int Sum = (n−2)180° | Ext = 360°/n |",
+        "Regular Polygon (n) — Int Sum = (n−2)180° | Ext = 360°/n |",
+        "Trap 3 — For 1st year only, CI = SI (if compounded annually);",
+        "Core Principle — Few/Little = Almost None (negative) | A few/A little"
       ],
-      "a": 3,
-      "ee": "Correct answer: Core Concept (Distance of chord 16 cm: √(10² − 8²) = 6 cm.).",
-      "eh": "सही उत्तर: Core Concept (Distance of chord 16 cm: √(10² − 8²) = 6 cm.)।",
-      "sec": "Part I · Soil Science"
+      "a": 0,
+      "ee": "'Sodic/Alkali soil (Black alkali)' is mismatched; its actual specification is: pH >8.5, EC <4 dS/m, ESP >15 →.",
+      "eh": "'Sodic/Alkali soil (Black alkali)' गलत सुमेलित है; सही विवरण: pH >8.5, EC <4 dS/m, ESP >15 →।"
     },
     {
       "qe": "In Seed Science, which statement accurately describes 'Alkaline midgut (pH > 9)'?",
@@ -190,24 +190,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: sentence — → Ans: Neither of.\nStatement II: Even Factors — Total − Odd = 24 − 6 = 18 (or multiply a without.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: sentence — → Ans: Neither of।\nकथन II: Even Factors — Total − Odd = 24 − 6 = 18 (or multiply a without।",
+      "sec": "Part I · Seed Science",
+      "qe": "What is 55% of 300?",
+      "qh": "300 का 55% कितना होगा?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "165",
+        "200",
+        "145",
+        "180"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "165",
+        "200",
+        "145",
+        "180"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "55% of 300 = (55/100) × 300 = 165.",
+      "eh": "300 × 55/100 = 165।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -230,24 +230,24 @@
       "eh": "मिर्च में आधार बीज के लिए 400 m और प्रमाणित बीज के लिए 200 m पृथक्करण दूरी निर्धारित है।"
     },
     {
-      "qe": "Regarding Zinc (Zn) & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Zinc (Zn) और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Seed Science",
+      "qe": "In poultry nutrition, what is the standard Feed Conversion Ratio (FCR) achieved by modern commercial broilers (reaching ~2.0 kg live weight in 35–42 days)?",
+      "qh": "In poultry nutrition, what is the standard Feed Conversion Ratio (FCR) achieved by modern commercial broilers (reaching ~2.0 kg live weight in 35–42 days)?",
       "oe": [
-        "Polyploidy) — Golden age of Mughal painting;",
-        "✓ Exam-Correct Usage — By whom was this book written?",
-        "–1707 Jahangir — Golden age of Mughal painting;",
-        "Zinc (Zn) — Discovered by Y.L."
+        "0.5 to 0.8",
+        "1.6 to 1.8",
+        "3.5 to 4.5",
+        "6.0 to 7.5"
       ],
       "oh": [
-        "Polyploidy) — Golden age of Mughal painting;",
-        "✓ Exam-Correct Usage — By whom was this book written?",
-        "–1707 Jahangir — Golden age of Mughal painting;",
-        "Zinc (Zn) — Discovered by Y.L."
+        "0.5 to 0.8",
+        "1.6 to 1.8",
+        "3.5 to 4.5",
+        "6.0 to 7.5"
       ],
-      "a": 0,
-      "ee": "'Polyploidy)' is mismatched; its actual specification is: Integrate ICAR.",
-      "eh": "'Polyploidy)' गलत सुमेलित है; सही विवरण: Integrate ICAR।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Commercial broilers exhibit exceptional feed efficiency with FCR ~1.6–1.8 kg feed per kg live body weight gain.",
+      "eh": "Commercial broilers exhibit exceptional feed efficiency with FCR ~1.6–1.8 kg feed per kg live body weight gain."
     },
     {
       "sec": "Part I · Seed Science",
@@ -310,44 +310,44 @@
       "sec": "Part I · Genetics & Breeding"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Pure Seed (intact or >50% original\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Pure Seed (intact or >50% original\"?",
+      "sec": "Part I · Agronomy",
+      "qe": "Who authored 'An Agricultural Testament' (1940) and pioneered the Indore method of aerobic composting in India?",
+      "qh": "'एन एग्रीकल्चरल टेस्टामेंट' (1940) के लेखक और भारत में इंदौर वायवीय कंपोस्टिंग विधि के प्रवर्तक कौन थे?",
       "oe": [
-        "Core Concept",
-        "✓ Exam-Correct Usage",
-        "PHYSICAL PURITY ANALYSIS",
-        "SEED MOISTURE DETERMINATION"
+        "Sir Albert Howard",
+        "Rudolf Steiner",
+        "Masanobu Fukuoka",
+        "Palekar Subhash"
       ],
       "oh": [
-        "Core Concept",
-        "✓ Exam-Correct Usage",
-        "PHYSICAL PURITY ANALYSIS",
-        "SEED MOISTURE DETERMINATION"
+        "सर अल्बर्ट हॉवर्ड",
+        "रुडोल्फ स्टाइनर",
+        "मसानोबू फुकुओका",
+        "सुभाष पालेकर"
       ],
-      "a": 2,
-      "ee": "Correct answer: PHYSICAL PURITY ANALYSIS (Pure Seed (intact or >50% original).",
-      "eh": "सही उत्तर: PHYSICAL PURITY ANALYSIS (Pure Seed (intact or >50% original)।",
-      "sec": "Part I · Agronomy"
+      "a": 0,
+      "ee": "Sir Albert Howard pioneered the Indore composting method; Rudolf Steiner founded Biodynamic farming; Masanobu Fukuoka pioneered Natural Farming.",
+      "eh": "सर अल्बर्ट हॉवर्ड ने इंदौर विधि दी; रुडोल्फ स्टाइनर ने बायोडायनामिक और मसानोबू फुकुओका ने प्राकृतिक खेती की शुरुआत की।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: SAFE GODOWN STORAGE & SANITATION — Thumb Rule: Storage.\nStatement II: (Dashehari most susceptible). Remedy — Raise brick kiln chimney.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: SAFE GODOWN STORAGE & SANITATION — Thumb Rule: Storage।\nकथन II: (Dashehari most susceptible). Remedy — Raise brick kiln chimney।",
+      "sec": "Part I · Agronomy",
+      "qe": "What is the unit digit of (22)^50?",
+      "qh": "(22)^50 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "2",
+        "4",
+        "0",
+        "5"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "2",
+        "4",
+        "0",
+        "5"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "a": 1,
+      "ee": "Cyclicity of 2 is 4. 50 mod 4 = 2 -> unit digit = 4.",
+      "eh": "इकाई अंक चक्र 4 है -> (22)^50 का इकाई अंक = 4।"
     },
     {
       "sec": "Part I · Plant Pathology",
@@ -370,64 +370,64 @@
       "eh": "जैंथोमोनास ओराइजी जीवाणु धान में क्रेसेक और पत्ती झुलसा लक्षण पैदा करता है।"
     },
     {
-      "qe": "Regarding MIXED APTITUDE CAPSULE A & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "MIXED APTITUDE CAPSULE A और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Molya disease of wheat and barley—prevalent in light sandy soils of Rajasthan, Haryana, and Punjab causing patchy stunted yellow plants with bushy knotted roots—is caused by:",
+      "qh": "राजस्थान, हरियाणा और पंजाब की हल्की बलुई मिट्टी में गेहूँ व जौ का 'मोल्या रोग' (पीले बौने पौधे व झाड़ीदार जड़ें) किस सूत्रकृमि द्वारा होता है?",
       "oe": [
-        "MIXED APTITUDE CAPSULE A — ALL 6 NSC PART",
-        "SEED TREATMENT & PACKAGING — FIR Sequence (Mandatory Order):",
-        "Core Concept — She is one of the agricultural economists who have",
-        "✓ Correct — She is one of the agricultural economists who have"
+        "Anguina tritici",
+        "Pratylenchus thornei",
+        "Meloidogyne graminicola",
+        "Heterodera avenae"
       ],
       "oh": [
-        "MIXED APTITUDE CAPSULE A — ALL 6 NSC PART",
-        "SEED TREATMENT & PACKAGING — FIR Sequence (Mandatory Order):",
-        "Core Concept — She is one of the agricultural economists who have",
-        "✓ Correct — She is one of the agricultural economists who have"
+        "एंग्विना ट्रिटिसाई",
+        "प्रैटीलेन्कस थॉर्नी",
+        "मेलॉइडोगाइन ग्रैमिनिकोला",
+        "हेटेरोडेरा एविनी"
       ],
-      "a": 2,
-      "ee": "'Core Concept' is mismatched; its actual specification is: In CI, equal time intervals produce equal.",
-      "eh": "'Core Concept' गलत सुमेलित है; सही विवरण: In CI, equal time intervals produce equal।",
-      "sec": "Part I · Genetics & Breeding"
+      "a": 3,
+      "ee": "Cereal cyst nematode (Heterodera avenae) causes Molya disease (first reported by Vasudeva in 1958 from Sikar, Rajasthan); Meloidogyne graminicola causes rice root-knot.",
+      "eh": "सीरियल सिस्ट नेमाटोड (Heterodera avenae) गेहूँ व जौ का मोल्या रोग करता है, जिसकी खोज 1958 में सीकर (राजस्थान) में हुई थी।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes '(commercial form'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में '(commercial form' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "Regarding Pontecorvo and Roper & related General Agriculture standards, identify the INCORRECTly matched pair:",
+      "qh": "Pontecorvo and Roper और संबंधित General Agriculture मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Hardening/drying of juice vesicles into",
-        "Ethephon/Ethrel)",
-        "In CI, equal time intervals produce equal",
-        "Ask: Which happened first? Dying (1st → had +"
+        "altars.  •  Q3 — (C) Dholavira in the Rann of Kutch (Gujarat) is famous for its",
+        "Pontecorvo and Roper — Guido Pontecorvo and J.A. Roper (1952) discovered the parasexual cycle in Asperg",
+        "Atrazine — Maize and sorghum possess high levels of benzoxazinone (DIMBOA) and GST enzymes",
+        "shorter blue wavelengths more strongly.  — Maize and sorghum possess high levels of benzoxazinone (DIMBOA) and GST enzymes"
       ],
       "oh": [
-        "Hardening/drying of juice vesicles into",
-        "Ethephon/Ethrel)",
-        "In CI, equal time intervals produce equal",
-        "Ask: Which happened first? Dying (1st → had +"
+        "altars.  •  Q3 — (C) Dholavira in the Rann of Kutch (Gujarat) is famous for its",
+        "Pontecorvo and Roper — Guido Pontecorvo and J.A. Roper (1952) discovered the parasexual cycle in Asperg",
+        "Atrazine — Maize and sorghum possess high levels of benzoxazinone (DIMBOA) and GST enzymes",
+        "shorter blue wavelengths more strongly.  — Maize and sorghum possess high levels of benzoxazinone (DIMBOA) and GST enzymes"
       ],
-      "a": 1,
-      "ee": "Verified fact: (commercial form — Ethephon/Ethrel)",
-      "eh": "सत्यापित तथ्य: (commercial form — Ethephon/Ethrel)",
-      "sec": "Part I · Agronomy"
+      "a": 3,
+      "ee": "'shorter blue wavelengths more strongly.  •  Q13' is mismatched; its actual specification is: (B) SAARC was founded in Dhaka.",
+      "eh": "'shorter blue wavelengths more strongly.  •  Q13' गलत सुमेलित है; सही विवरण: (B) SAARC was founded in Dhaka।"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Exclude the item from its own group using 'other' in\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Exclude the item from its own group using 'other' in\"?",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In wheat agronomy, the 'FIRB (Furrow Irrigated Raised Bed)' planting system saves 25-30% irrigation water and reduces lodging mainly because:",
+      "qh": "गेहूँ शस्य विज्ञान में 'FIRB (नाली सिंचित उठी क्यारी)' बुवाई प्रणाली 25-30% सिंचाई जल बचाती है और फसल गिरना रोकती है क्योंकि:",
       "oe": [
-        "✓ Correct",
-        "Core Principle",
-        "soils; Bray-1 for acid soils)",
-        "Exam-Hall Smart Method (15–20 Sec)"
+        "Water flows only in narrow furrows between beds",
+        "Seeds are sown 12 cm deep inside wet furrows",
+        "Surface soil is puddled tightly before sowing",
+        "Row spacing is widened to 60 cm uniformly"
       ],
       "oh": [
-        "✓ Correct",
-        "Core Principle",
-        "soils; Bray-1 for acid soils)",
-        "Exam-Hall Smart Method (15–20 Sec)"
+        "जल केवल क्यारियों के बीच संकरी नालियों में बहता है",
+        "बीज गीली नालियों में 12 सेमी गहरे बोए जाते हैं",
+        "बुवाई से पहले ऊपरी मृदा की सख्त पडलिंग होती है",
+        "कतार दूरी एक समान 60 सेमी रखी जाती है"
       ],
-      "a": 1,
-      "ee": "Correct answer: Core Principle (Exclude the item from its own group using 'other' in).",
-      "eh": "सही उत्तर: Core Principle (Exclude the item from its own group using 'other' in)।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 0,
+      "ee": "FIRB sows 2-3 rows of wheat atop 37-40 cm raised beds while irrigation runs solely in furrows, reducing evaporative surface, crusting, and Phalaris minor infestation.",
+      "eh": "FIRB में 2-3 कतारें उठी क्यारियों पर बोई जाती हैं और सिंचाई केवल नालियों में होती है, जिससे जल बचत, कम पपड़ी और कम फसल गिरना मिलता है।"
     },
     {
       "qe": "Complete the number series: 3, 7, 15, 31, 63, ?",
@@ -450,24 +450,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Zero-Till Drill) — Integrate ICAR.\nStatement II: (Dashehari most susceptible). Remedy — Raise brick kiln chimney.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Zero-Till Drill) — Integrate ICAR।\nकथन II: (Dashehari most susceptible). Remedy — Raise brick kiln chimney।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Match the official ASRB syllabus crop disease with its causal pathogen: 'Kresek' symptom in Rice is caused by:",
+      "qh": "धान में 'क्रेसेक (Kresek)' लक्षण किस रोगजनक के कारण उत्पन्न होता है?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "Magnaporthe oryzae (Fungus)",
+        "Xanthomonas oryzae pv. oryzae (Bacterium)",
+        "Bipolaris oryzae (Fungus)",
+        "Rice Tungro Virus"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "Magnaporthe oryzae (कवक)",
+        "Xanthomonas oryzae pv. oryzae (जीवाणु)",
+        "Bipolaris oryzae (कवक)",
+        "राइस टुंग्रो वायरस"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 1,
+      "ee": "Kresek (acute seedling wilting) is the most destructive phase of Bacterial Leaf Blight (BLB) caused by Xanthomonas oryzae pv. oryzae.",
+      "eh": "क्रेसेक धान के जीवाणु पत्ती झुलसा (BLB) रोग की सर्वाधिक विनाशकारी अवस्था है, जो X. oryzae pv. oryzae से होती है।"
     },
     {
       "qe": "Select the most appropriate SYNONYM of the word 'METICULOUS' (used during the field trial):",
@@ -550,24 +550,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Regarding Factorial Unit Digit Rule & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Factorial Unit Digit Rule और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "An agricultural sprayer is marked at Rs. 4000 and sold at a discount of 30%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 4000 है और इसे 30% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "Factorial Unit Digit Rule — For every integer n ≥ 5, n! always",
-        "SEED MOISTURE DETERMINATION — Hot-Air Oven Method (ISTA",
-        "<b>74th Amendment (1992) — </b> Added Part IX-A & <b>12th",
-        "✓ Correct — Hot-Air Oven Method (ISTA"
+        "Rs. 2800",
+        "Rs. 3850",
+        "Rs. 2770",
+        "Rs. 2840"
       ],
       "oh": [
-        "Factorial Unit Digit Rule — For every integer n ≥ 5, n! always",
-        "SEED MOISTURE DETERMINATION — Hot-Air Oven Method (ISTA",
-        "<b>74th Amendment (1992) — </b> Added Part IX-A & <b>12th",
-        "✓ Correct — Hot-Air Oven Method (ISTA"
+        "Rs. 2800",
+        "Rs. 3850",
+        "Rs. 2770",
+        "Rs. 2840"
       ],
-      "a": 3,
-      "ee": "'✓ Correct' is mismatched; its actual specification is: If he had worked hard, he would have secured Rank 1..",
-      "eh": "'✓ Correct' गलत सुमेलित है; सही विवरण: If he had worked hard, he would have secured Rank 1.।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 0,
+      "ee": "SP = MP × (100 − 30)/100 = 4000 × 70/100 = Rs. 2800.",
+      "eh": "विक्रय मूल्य = 4000 × 70/100 = Rs. 2800।"
     },
     {
       "qe": "Complete the number series: 11, 31, 71, 151, 311, ?",

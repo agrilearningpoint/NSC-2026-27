@@ -30,44 +30,44 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Top shoot borer — Top shoot borer (Scirpophaga excerptalis) kills the apical growing point of mature canes, triggering lateral bud sprouti.\nStatement II: Autotriploidy — Autotriploids (3x) form irregular trivalents/univalents during meiosis, producing unbalanced sterile gametes and seedles.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Top shoot borer — Top shoot borer (Scirpophaga excerptalis) kills the apical growing point of mature canes, triggering lateral bud sprouti।\nकथन II: Autotriploidy — Autotriploids (3x) form irregular trivalents/univalents during meiosis, producing unbalanced sterile gametes and seedles।",
+      "sec": "Part I · Seed Science",
+      "qe": "Which primary tillage implement is specifically designed with a disc angle of 42-45 degrees and a tilt angle of 15-25 degrees to work efficiently in sticky, stony, or hardpan soils where a mouldboard plough fails to scour?",
+      "qh": "Which primary tillage implement is specifically designed with a disc angle of 42-45 degrees and a tilt angle of 15-25 degrees to work efficiently in sticky, stony, or hardpan soils where a mouldboard plough fails to scour?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Indigenous wooden plough",
+        "Standard Disc Plough",
+        "Spike-tooth peg harrow",
+        "Spring-tine cultivator"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Indigenous wooden plough",
+        "Standard Disc Plough",
+        "Spike-tooth peg harrow",
+        "Spring-tine cultivator"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "A standard disc plough rolls over stones/roots and scours cleanly in sticky soils using a 42-45 degree disc angle (width of cut) and 15-25 degree tilt angle (penetration).",
+      "eh": "A standard disc plough rolls over stones/roots and scours cleanly in sticky soils using a 42-45 degree disc angle (width of cut) and 15-25 degree tilt angle (penetration)."
     },
     {
-      "qe": "Regarding Hypopharyngeal glands & related Plant Pathology standards, identify the INCORRECTly matched pair:",
-      "qh": "Hypopharyngeal glands और संबंधित Plant Pathology मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Plant Pathology",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Azoxystrobin, Azoxystrobin (and pyraclostrobin, trifloxystrobin) binds the Qo site of cytochrome bc1 (Complex III), blocking ATP synthesis .\nStatement II: Regarding Elytra, Elytra are rigid, non-flying protective wing covers in Coleoptera meeting in a straight middorsal suture, shielding the folde.",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: एज़ॉक्सीस्ट्रोबिन के संदर्भ में, एज़ॉक्सीस्ट्रोबिन (स्ट्रोबिल्यूरिन वर्ग) माइटोकॉन्ड्रिया के संकुल-III (साइटोक्रोम bc1) पर इलेक्ट्रॉन प्रवाह रोककर व्यापक कवक ।\nकथन II: एलिट्रा के संदर्भ में, कोलियोप्टेरा में कठोर सुरक्षात्मक अग्रपंख एलिट्रा कहलाते हैं जो पीठ के मध्य सीधी रेखा में मिलकर पश्चपंखों को ढकते हैं।।",
       "oe": [
-        "Hypopharyngeal glands — Hypopharyngeal (brood food) glands in the head of young nurse workers (6–12 days",
-        "Male drones — Reciprocal translocation exchanges segments between non-homologues (forming quad",
-        "30 cm alleyways every 2 m — Leaving 30 cm wide alleyways after every 2 meters of rice rows lowers canopy hum",
-        "Translocation — Reciprocal translocation exchanges segments between non-homologues (forming quad"
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct, Statement II is incorrect",
+        "Both Statement I and Statement II are correct",
+        "Statement I is incorrect, Statement II is correct"
       ],
       "oh": [
-        "Hypopharyngeal glands — Hypopharyngeal (brood food) glands in the head of young nurse workers (6–12 days",
-        "Male drones — Reciprocal translocation exchanges segments between non-homologues (forming quad",
-        "30 cm alleyways every 2 m — Leaving 30 cm wide alleyways after every 2 meters of rice rows lowers canopy hum",
-        "Translocation — Reciprocal translocation exchanges segments between non-homologues (forming quad"
+        "कथन I और कथन II दोनों गलत हैं",
+        "कथन I सही है, कथन II गलत है",
+        "कथन I और कथन II दोनों सही हैं",
+        "कथन I गलत है, कथन II सही है"
       ],
-      "a": 1,
-      "ee": "'Male drones' is mismatched; its actual specification is: Unfertilized eggs develop parthenogenetically into haploid males (drones, n=16); fertilized diploid eggs .",
-      "eh": "'Male drones' गलत सुमेलित है; सही विवरण: Unfertilized eggs develop parthenogenetically into haploid males (drones, n=16); fertilized diploid eggs ।",
-      "sec": "Part I · Plant Pathology"
+      "a": 2,
+      "ee": "Both statements are verified: Azoxystrobin & Elytra.",
+      "eh": "दोनों कथन सत्य हैं: एज़ॉक्सीस्ट्रोबिन और एलिट्रा।"
     },
     {
       "qe": "What is 35% of 500?",
@@ -130,24 +130,24 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: 15 months to 5 years — Tenure classification: Short-term (crop loans) <= 15–18 months; Medium-term = 15 months to 5 years; Long-term (tractors,.\nStatement II: Coordinate District Credit Plans — Under the Service Area Approach / Lead Bank Scheme, the Lead Bank coordinates all financial institutions in the district.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: 15 months to 5 years — Tenure classification: Short-term (crop loans) <= 15–18 months; Medium-term = 15 months to 5 years; Long-term (tractors,।\nकथन II: Coordinate District Credit Plans — Under the Service Area Approach / Lead Bank Scheme, the Lead Bank coordinates all financial institutions in the district।",
+      "sec": "Part I · Seed Science",
+      "qe": "In Seed Science, which statement accurately describes 'Aonla and bael'?",
+      "qh": "Seed Science के संदर्भ में 'Aonla and bael' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "IMSCS prescribes 3 m",
+        "Olsen's method uses 0.5 M NaHCO3 (pH 8.5) for neutral/alkaline/calcareous soils; Bray & Kurtz No. 1 (0.03 N NH4F + 0.025 N HCl) is used",
+        "Stooling (mound layering) is the cheapest, fastest commercial method for guava (standardized by Majumdar & Mukherjee) and clonal apple",
+        "Patch budding is commercial for thick-barked fruits like aonla, bael, jackfruit, walnut, and pecan; T-budding (shield budding) is stand"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "IMSCS prescribes 3 m",
+        "Olsen's method uses 0.5 M NaHCO3 (pH 8.5) for neutral/alkaline/calcareous soils; Bray & Kurtz No. 1 (0.03 N NH4F + 0.025 N HCl) is used",
+        "Stooling (mound layering) is the cheapest, fastest commercial method for guava (standardized by Majumdar & Mukherjee) and clonal apple",
+        "Patch budding is commercial for thick-barked fruits like aonla, bael, jackfruit, walnut, and pecan; T-budding (shield budding) is stand"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "Verified fact: Aonla and bael — Patch budding is commercial for thick-barked fruits like aonla, bael, jackfruit, walnut, and pecan; T-budding (shield budding) is standard for citrus, rose, ber, peach, and plum.",
+      "eh": "सत्यापित तथ्य: Aonla and bael — Patch budding is commercial for thick-barked fruits like aonla, bael, jackfruit, walnut, and pecan; T-budding (shield budding) is standard for citrus, rose, ber, peach, and plum."
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 3000 and sold at a discount of 20%. Find its selling price.",
@@ -190,64 +190,64 @@
       "sec": "Part I · Entomology"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'SEED TREATMENT & PACKAGING'?",
-      "qh": "Seed Science के संदर्भ में 'SEED TREATMENT & PACKAGING' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "A rectangular agricultural seed plot is 36 m long and 40 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 36 मीटर और चौड़ाई 40 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "FIR Sequence (Mandatory Order):",
-        "Ctrl + S saves",
-        "5, 11, 18, 26,",
-        "'Once in a blue"
+        "1400 sq. m",
+        "1440 sq. m",
+        "152 sq. m",
+        "1476 sq. m"
       ],
       "oh": [
-        "FIR Sequence (Mandatory Order):",
-        "Ctrl + S saves",
-        "5, 11, 18, 26,",
-        "'Once in a blue"
-      ],
-      "a": 0,
-      "ee": "Verified fact: SEED TREATMENT & PACKAGING — FIR Sequence (Mandatory Order):",
-      "eh": "सत्यापित तथ्य: SEED TREATMENT & PACKAGING — FIR Sequence (Mandatory Order):",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Which Agronomy concept or standard is correctly defined as: \"Slow-emerging crops like sugarcane and potato benefit from blind hoeing after planting but before emergence to break surface crust and uproot ear\"?",
-      "qh": "Agronomy की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Slow-emerging crops like sugarcane and potato benefit from blind hoeing after planting but before emergence to break surface crust and uproot ear\"?",
-      "oe": [
-        "Intercepts raindrop kinetic energy",
-        "Vernalization)",
-        "2.53 and 4.18",
-        "Sugarcane and Potato"
-      ],
-      "oh": [
-        "Intercepts raindrop kinetic energy",
-        "Vernalization)",
-        "2.53 and 4.18",
-        "Sugarcane and Potato"
-      ],
-      "a": 3,
-      "ee": "Correct answer: Sugarcane and Potato (Slow-emerging crops like sugarcane and potato benefit from blind hoeing after planting but before emergence to break surface crust and uproot early weeds.).",
-      "eh": "सही उत्तर: Sugarcane and Potato (Slow-emerging crops like sugarcane and potato benefit from blind hoeing after planting but before emergence to break surface crust and uproot early weeds.)।",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agri Econ / Ext / Engg):\nStatement I: Downy mildew (Sclerospora) — Downy mildew caused by Sclerospora graminicola produces the characteristic 'Green Ear' symptom in pearl millet..\nStatement II: Vernalization) — Integrate ICAR.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Econ / Ext / Engg):\nकथन I: Downy mildew (Sclerospora) — Downy mildew caused by Sclerospora graminicola produces the characteristic 'Green Ear' symptom in pearl millet.।\nकथन II: Vernalization) — Integrate ICAR।",
-      "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "1400 sq. m",
+        "1440 sq. m",
+        "152 sq. m",
+        "1476 sq. m"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agri Econ / Ext / Engg curriculum.",
-      "eh": "दोनों कथन Agri Econ / Ext / Engg पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "ee": "Area of rectangle = Length × Breadth = 36 × 40 = 1440 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 36 × 40 = 1440 वर्ग मीटर।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "In Agronomy, which statement accurately describes 'Synthesized de novo after infection'?",
+      "qh": "Agronomy के संदर्भ में 'Synthesized de novo after infection' के लिए कौन-सा कथन सही है?",
+      "oe": [
+        "Integrate ICAR",
+        "Phytoalexins (e.g., pisatin in pea, phaseollin in bean, rishitin in potato) are post-infectional defense metabolites synthesized de nov",
+        "(30/100) × 900 =",
+        "Epigeal Bean (Left) vs. Hypogeal Maize"
+      ],
+      "oh": [
+        "Integrate ICAR",
+        "Phytoalexins (e.g., pisatin in pea, phaseollin in bean, rishitin in potato) are post-infectional defense metabolites synthesized de nov",
+        "(30/100) × 900 =",
+        "Epigeal Bean (Left) vs. Hypogeal Maize"
+      ],
+      "a": 1,
+      "ee": "Verified fact: Synthesized de novo after infection — Phytoalexins (e.g., pisatin in pea, phaseollin in bean, rishitin in potato) are post-infectional defense metabolites synthesized de novo upon pathogen attack.",
+      "eh": "सत्यापित तथ्य: Synthesized de novo after infection — Phytoalexins (e.g., pisatin in pea, phaseollin in bean, rishitin in potato) are post-infectional defense metabolites synthesized de novo upon pathogen attack."
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Delay pest resistance, Refugia (non-Bt plants) maintain susceptible bollworm populations that mate with any rare resistant moths, delaying evolution.\nStatement II: Regulate flowering to one profitable season is characterized as Mitochondria and plastids (chloroplasts) contain circular prokaryotic-like DNA and 70S ribosomes (Endosymbiotic theory)..",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: कीट प्रतिरोधकता रोकना के संदर्भ में, रेफ्यूजिया (गैर-बीटी कपास) संवेदनशील कीटों की संख्या बनाए रखकर बीटी के प्रति कीट प्रतिरोधकता के विकास को रोकता है।।\nकथन II: पुष्पन को एक लाभदायक मौसम में नियंत्रित करना की मुख्य विशेषता माइटोकॉन्ड्रिया और क्लोरोप्लास्ट (लवक) में अपना वृत्ताकार DNA और 70S राइबोसोम होने से वे अर्ध-स्वायत्त कहलाते हैं। है।",
+      "oe": [
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is incorrect, Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Statement I is correct, Statement II is incorrect"
+      ],
+      "oh": [
+        "कथन I और कथन II दोनों गलत हैं",
+        "कथन I गलत है, कथन II सही है",
+        "कथन I और कथन II दोनों सही हैं",
+        "कथन I सही है, कथन II गलत है"
+      ],
+      "a": 3,
+      "ee": "Statement I is correct (Delay pest resistance); Statement II mismatches Mitochondria and Plastids onto Regulate flowering to one profitable season.",
+      "eh": "कथन I सही है (कीट प्रतिरोधकता रोकना); कथन II में माइटोकॉन्ड्रिया व लवक की विशेषता पुष्पन को एक लाभदायक मौसम में नियंत्रित करना पर गलत जोड़ी गई है।"
     },
     {
       "qe": "Find the average of the five numbers: 203, 204, 205, 206, and 207.",
@@ -350,24 +350,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Maternal-type F1 progenies — Because cytoplasm (mitochondria/chloroplasts) is transmitted almost exclusively via the female egg cell, reciprocal cros.\nStatement II: Maintain photosynthetic canopy (lung) for basal breaks — Bending non-productive shoots creates a horizontal 'photosynthetic lung' that feeds the root system and stimulates thick.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Maternal-type F1 progenies — Because cytoplasm (mitochondria/chloroplasts) is transmitted almost exclusively via the female egg cell, reciprocal cros।\nकथन II: Maintain photosynthetic canopy (lung) for basal breaks — Bending non-productive shoots creates a horizontal 'photosynthetic lung' that feeds the root system and stimulates thick।",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the approximate protein and oil content of Soybean (Glycine max), earning it the title 'Wonder Crop'?",
+      "qh": "What is the approximate protein and oil content of Soybean (Glycine max), earning it the title 'Wonder Crop'?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "20% protein and 40% oil",
+        "40–42% protein and 18–20% oil",
+        "10% protein and 50% oil",
+        "25% protein and 25% oil"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "20% protein and 40% oil",
+        "40–42% protein and 18–20% oil",
+        "10% protein and 50% oil",
+        "25% protein and 25% oil"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "Soybean contains ~40–42% high-quality protein and ~18–20% oil. Groundnut reverses this (~26% protein, ~45–48% oil).",
+      "eh": "Soybean contains ~40–42% high-quality protein and ~18–20% oil. Groundnut reverses this (~26% protein, ~45–48% oil)."
     },
     {
       "qe": "Find the average of the five numbers: 48, 51, 54, 57, and 60.",

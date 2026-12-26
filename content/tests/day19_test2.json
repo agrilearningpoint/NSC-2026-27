@@ -10,44 +10,44 @@
   "duration_seconds": 1200,
   "questions": [
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Trap 2 — Always check whether parallel chords are on the SAME.\nStatement II: Deep Litter vs Battery Cage — Deep Litter uses 15 cm built-up.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Trap 2 — Always check whether parallel chords are on the SAME।\nकथन II: Deep Litter vs Battery Cage — Deep Litter uses 15 cm built-up।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Which two agencies compile India's headline Consumer Price Index (CPI-Combined) and Wholesale Price Index (WPI) respectively, and what is the major structural exclusion in WPI?",
+      "qh": "Which two agencies compile India's headline Consumer Price Index (CPI-Combined) and Wholesale Price Index (WPI) respectively, and what is the major structural exclusion in WPI?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "CPI-C: NSO (MoSPI, base 2012) | WPI: Office of the Economic Adviser (DPIIT, Ministry of Commerce & Industry, base 2011-12); WPI excludes SERVICES",
+        "CPI-C: Labour Bureau (Shimla) | WPI: RBI; WPI excludes manufactured goods",
+        "CPI-C: Ministry of Finance | WPI: NITI Aayog; WPI excludes fuel & power",
+        "Both CPI-C and WPI are compiled by the Labour Bureau and both include housing rent"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "CPI-C: NSO (MoSPI, base 2012) | WPI: Office of the Economic Adviser (DPIIT, Ministry of Commerce & Industry, base 2011-12); WPI excludes SERVICES",
+        "CPI-C: Labour Bureau (Shimla) | WPI: RBI; WPI excludes manufactured goods",
+        "CPI-C: Ministry of Finance | WPI: NITI Aayog; WPI excludes fuel & power",
+        "Both CPI-C and WPI are compiled by the Labour Bureau and both include housing rent"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "ee": "NSO compiles CPI-Combined (Rural+Urban, base 2012, includes goods + services; Food & Beverages ~45.86% weight), whereas OEA (DPIIT) compiles WPI (base 2011-12, goods only — Manufactured Products 64.23%, Primary Articles 22.62%, Fuel & Power 13.15%; excludes services).",
+      "eh": "NSO compiles CPI-Combined (Rural+Urban, base 2012, includes goods + services; Food & Beverages ~45.86% weight), whereas OEA (DPIIT) compiles WPI (base 2011-12, goods only — Manufactured Products 64.23%, Primary Articles 22.62%, Fuel & Power 13.15%; excludes services)."
     },
     {
-      "qe": "Regarding <b>INC Founding (1885) & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "<b>INC Founding (1885) और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which farm implement features two mouldboards attached back-to-back on a common share to throw soil simultaneously to both sides for making ridges and furrows?",
+      "qh": "किस कृषि उपकरण में एक साझा फाल पर पीठ से पीठ सटाकर दो मोल्डबोर्ड लगे होते हैं, जो मेड़ और नाली (Ridges & Furrows) बनाने हेतु दोनों ओर मिट्टी फेंकते हैं?",
       "oe": [
-        "number series — 7, 15, 24, 34,",
-        "<b>INC Founding (1885) — </b> Founded by A.O. Hume in Bombay;",
-        "from the tens place — Target 33% for self-",
-        "(SRR) — Target 33% for self-"
+        "Turn-wrest plough",
+        "Chisel plough",
+        "Ridger plough",
+        "Rotary plough"
       ],
       "oh": [
-        "number series — 7, 15, 24, 34,",
-        "<b>INC Founding (1885) — </b> Founded by A.O. Hume in Bombay;",
-        "from the tens place — Target 33% for self-",
-        "(SRR) — Target 33% for self-"
+        "टर्न-रेस्ट हल",
+        "चिसेल हल",
+        "रिजर हल",
+        "रोटरी हल"
       ],
       "a": 2,
-      "ee": "'from the tens place' is mismatched; its actual specification is: 10 + (−2) = 8!.",
-      "eh": "'from the tens place' गलत सुमेलित है; सही विवरण: 10 + (−2) = 8!।",
-      "sec": "Part II · MS Office & Computer"
+      "ee": "A ridger (double mouldboard) plough throws soil equally to both left and right sides to form ridges and furrows; turn-wrest plough is a one-way reversible plough.",
+      "eh": "रिजर हल (डबल मोल्डबोर्ड) दोनों ओर मिट्टी फेंककर मेड़ और नालियाँ बनाता है; टर्न-रेस्ट हल एक-तरफा पलट हल है।"
     },
     {
       "qe": "Select the related number from the given alternatives: 11 : 124 :: 14 : ?",
@@ -110,64 +110,64 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Which Static GK concept or standard is correctly defined as: \"(B) Speed = 72 × (5/18) = 20 m/s.\"?",
-      "qh": "Static GK की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"(B) Speed = 72 × (5/18) = 20 m/s.\"?",
+      "sec": "Part II · Static GK",
+      "qe": "[Quant] The average of 6 numbers is 20. If one number is excluded, the average becomes 18. What is the excluded number?",
+      "qh": "[Quant] The average of 6 numbers is 20. If one number is excluded, the average becomes 18. What is the excluded number?",
       "oe": [
-        "intent. Remember two absolute structural laws",
-        "MIXED APTITUDE CAPSULE A",
-        "× (10/100)² = 8000 × 0.01 = ₹80.  •  Q7",
-        "ICAR Institutes to Remember"
+        "24",
+        "28",
+        "30",
+        "32"
       ],
       "oh": [
-        "intent. Remember two absolute structural laws",
-        "MIXED APTITUDE CAPSULE A",
-        "× (10/100)² = 8000 × 0.01 = ₹80.  •  Q7",
-        "ICAR Institutes to Remember"
+        "24",
+        "28",
+        "30",
+        "32"
       ],
       "a": 2,
-      "ee": "Correct answer: × (10/100)² = 8000 × 0.01 = ₹80.  •  Q7 ((B) Speed = 72 × (5/18) = 20 m/s.).",
-      "eh": "सही उत्तर: × (10/100)² = 8000 × 0.01 = ₹80.  •  Q7 ((B) Speed = 72 × (5/18) = 20 m/s.)।",
-      "sec": "Part II · Static GK"
+      "ee": "Sum of 6 numbers = 120 and sum of remaining 5 = 90; hence excluded number = 120 − 90 = 30.",
+      "eh": "Sum of 6 numbers = 120 and sum of remaining 5 = 90; hence excluded number = 120 − 90 = 30."
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Favourite!)'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Favourite!)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "The Electronic National Agriculture Market (e-NAM), a pan-India electronic trading portal networking existing APMC mandis to create a unified national market, was launched on 14 April 2016 and is implemented by:",
+      "qh": "मौजूदा APMC मंडियों को जोड़कर एकीकृत राष्ट्रीय बाजार बनाने हेतु 14 अप्रैल 2016 को प्रारंभ 'ई-नाम' (e-NAM) पोर्टल का क्रियान्वयन किस एजेंसी द्वारा किया जाता है?",
       "oe": [
-        "Mixing up 'Credible' (trustworthy) and",
-        "Subject + used to + V1 (past habit) | Subject + is/",
-        "Zeros in 125! = ⌊125/5⌋ +",
-        "Drop If and start with Had: Had he studied"
+        "SFAC",
+        "NAFED",
+        "APEDA",
+        "FCI"
       ],
       "oh": [
-        "Mixing up 'Credible' (trustworthy) and",
-        "Subject + used to + V1 (past habit) | Subject + is/",
-        "Zeros in 125! = ⌊125/5⌋ +",
-        "Drop If and start with Had: Had he studied"
+        "एसएफएसी (SFAC)",
+        "नेफेड (NAFED)",
+        "एपीडा (APEDA)",
+        "एफसीआई (FCI)"
       ],
-      "a": 3,
-      "ee": "Verified fact: Favourite!) — Drop If and start with Had: Had he studied",
-      "eh": "सत्यापित तथ्य: Favourite!) — Drop If and start with Had: Had he studied",
-      "sec": "Part II · MS Office & Computer"
+      "a": 0,
+      "ee": "e-NAM is implemented by the Small Farmers' Agribusiness Consortium (SFAC) under the Ministry of Agriculture & Farmers Welfare.",
+      "eh": "ई-नाम (e-NAM) का क्रियान्वयन कृषि एवं किसान कल्याण मंत्रालय के अधीन लघु कृषक कृषि-व्यापार संघ (SFAC) द्वारा किया जाता है।"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"The 3 medians divide a triangle into 6 smaller\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"The 3 medians divide a triangle into 6 smaller\"?",
+      "sec": "Part II · Static GK",
+      "qe": "Which group decision-making technique collects independent written opinions from geographically dispersed experts over multiple anonymous rounds with controlled statistical feedback until consensus emerges, eliminating dominant-personality bias?",
+      "qh": "Which group decision-making technique collects independent written opinions from geographically dispersed experts over multiple anonymous rounds with controlled statistical feedback until consensus emerges, eliminating dominant-personality bias?",
       "oe": [
-        "Granulation))",
-        "Exam-Hall Smart Method (15–20 Sec)",
-        "Core Concept",
-        "(SRR)"
+        "Brainstorming",
+        "Delphi Technique",
+        "Nominal Group Technique (face-to-face)",
+        "Majority Voice Vote"
       ],
       "oh": [
-        "Granulation))",
-        "Exam-Hall Smart Method (15–20 Sec)",
-        "Core Concept",
-        "(SRR)"
+        "Brainstorming",
+        "Delphi Technique",
+        "Nominal Group Technique (face-to-face)",
+        "Majority Voice Vote"
       ],
-      "a": 2,
-      "ee": "Correct answer: Core Concept (The 3 medians divide a triangle into 6 smaller).",
-      "eh": "सही उत्तर: Core Concept (The 3 medians divide a triangle into 6 smaller)।",
-      "sec": "Part II · Static GK"
+      "a": 1,
+      "ee": "The Delphi Technique uses iterative, anonymous questionnaires among remote experts with aggregated feedback, preventing groupthink and vocal dominance.",
+      "eh": "The Delphi Technique uses iterative, anonymous questionnaires among remote experts with aggregated feedback, preventing groupthink and vocal dominance."
     },
     {
       "qe": "A farmer walks 9 m towards West, then turns and walks 12 m towards South. What is the shortest distance from the starting point?",
@@ -230,24 +230,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: </b> — 5 Writs — Habeas Corpus, Mandamus, Prohibition,.\nStatement II: Key national institutes — ICAR–CIRG (Central Institute for Research on.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: </b> — 5 Writs — Habeas Corpus, Mandamus, Prohibition,।\nकथन II: Key national institutes — ICAR–CIRG (Central Institute for Research on।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In DBMS transaction processing (essential for Core Banking Solutions), what does the 'ACID' acronym stand for?",
+      "qh": "In DBMS transaction processing (essential for Core Banking Solutions), what does the 'ACID' acronym stand for?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Access, Control, Index, Data",
+        "Atomicity (all-or-nothing), Consistency (valid state), Isolation (concurrent transactions don't interfere), and Durability (committed data survives crashes)",
+        "Authentication, Compression, Integrity, Delivery",
+        "Algorithm, Cache, Input, Disk"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Access, Control, Index, Data",
+        "Atomicity (all-or-nothing), Consistency (valid state), Isolation (concurrent transactions don't interfere), and Durability (committed data survives crashes)",
+        "Authentication, Compression, Integrity, Delivery",
+        "Algorithm, Cache, Input, Disk"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "ee": "ACID guarantees that a bank fund transfer never debits one account without crediting the other, even during power failure.",
+      "eh": "ACID guarantees that a bank fund transfer never debits one account without crediting the other, even during power failure."
     },
     {
       "qe": "Select the most appropriate SYNONYM of the word 'ALACRITY' (used in the annual symposium):",
@@ -370,24 +370,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Regarding Trap 3 & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Trap 3 और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part II · English",
+      "qe": "Choose the appropriate preposition to fill in the blank:\n\"All experimental plots must cope _____ erratic monsoon dry spells effectively.\"",
+      "qh": "Choose the appropriate preposition to fill in the blank:\n\"All experimental plots must cope _____ erratic monsoon dry spells effectively.\"",
       "oe": [
-        "Inspections — 2 for self-pollinated cereals (wheat, rice); 3 for cross-",
-        "Trap 3 — For 1st year only, CI = SI (if compounded annually);",
-        "Granulation)) — Collect 15–20 V-shaped furrow",
-        "Composite Sample Preparation — Collect 15–20 V-shaped furrow"
+        "from",
+        "by",
+        "up",
+        "with"
       ],
       "oh": [
-        "Inspections — 2 for self-pollinated cereals (wheat, rice); 3 for cross-",
-        "Trap 3 — For 1st year only, CI = SI (if compounded annually);",
-        "Granulation)) — Collect 15–20 V-shaped furrow",
-        "Composite Sample Preparation — Collect 15–20 V-shaped furrow"
+        "from",
+        "by",
+        "up",
+        "with"
       ],
-      "a": 2,
-      "ee": "'Granulation))' is mismatched; its actual specification is: Integrate ICAR.",
-      "eh": "'Granulation))' गलत सुमेलित है; सही विवरण: Integrate ICAR।",
-      "sec": "Part II · English"
+      "a": 3,
+      "ee": "Fixed preposition usage: 'cope' is always followed by 'with'.",
+      "eh": "Fixed preposition usage: 'cope' is always followed by 'with'."
     },
     {
       "qe": "Select the related number from the given alternatives: 24 : 577 :: 28 : ?",

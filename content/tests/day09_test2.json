@@ -10,44 +10,44 @@
   "duration_seconds": 1200,
   "questions": [
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Role of Pink Leghaemoglobin — The oxygen-sensitive.\nStatement II: <b>Ecological Pyramids — </b> Pyramid of <b>Energy is ALWAYS.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Role of Pink Leghaemoglobin — The oxygen-sensitive।\nकथन II: <b>Ecological Pyramids — </b> Pyramid of <b>Energy is ALWAYS।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which experimental design utilizes ONLY Replication and Randomization—omitting Local Control—and is therefore restricted to homogeneous lab or pot studies?",
+      "qh": "कौन सा प्रयोगात्मक अभिकल्प स्थानीय नियंत्रण (Local Control) को छोड़कर केवल पुनरावृत्ति व यादृच्छिकीकरण का उपयोग करता है और समरूप प्रयोगशाला/गमला प्रयोगों तक सीमित है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "Randomized Complete Block Design",
+        "Completely Randomized Design",
+        "Latin Square Experimental Design",
+        "Split-Plot Experimental Design"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
-    },
-    {
-      "qe": "In Agri Current Affairs, which statement accurately describes 'Problem'?",
-      "qh": "Agri Current Affairs के संदर्भ में 'Problem' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "Ctrl + Z (Ctrl +",
-        "Recommended fertilizer dose for wheat is 120:60:40 kg",
-        "Each letter shifts +1",
-        "Low Cytokinin → Root formation"
-      ],
-      "oh": [
-        "Ctrl + Z (Ctrl +",
-        "Recommended fertilizer dose for wheat is 120:60:40 kg",
-        "Each letter shifts +1",
-        "Low Cytokinin → Root formation"
+        "यादृच्छिक ब्लॉक अभिकल्प (RBD)",
+        "पूर्णतः यादृच्छिक अभिकल्प (CRD)",
+        "लैटिन वर्ग अभिकल्प (LSD)",
+        "स्प्लिट-प्लॉट अभिकल्प (SPD)"
       ],
       "a": 1,
-      "ee": "Verified fact: Problem — Recommended fertilizer dose for wheat is 120:60:40 kg",
-      "eh": "सत्यापित तथ्य: Problem — Recommended fertilizer dose for wheat is 120:60:40 kg",
-      "sec": "Part II · Agri Current Affairs"
+      "ee": "CRD omits local control (blocking), maximizing error degrees of freedom when experimental units are completely uniform; RBD adds 1-way blocking.",
+      "eh": "CRD में स्थानीय नियंत्रण नहीं होता, अतः यह केवल पूर्णतः समरूप प्रयोगशाला या गमला प्रयोगों में ही उपयुक्त होता है।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Which group decision-making technique collects independent written opinions from geographically dispersed experts over multiple anonymous rounds with controlled statistical feedback until consensus emerges, eliminating dominant-personality bias?",
+      "qh": "Which group decision-making technique collects independent written opinions from geographically dispersed experts over multiple anonymous rounds with controlled statistical feedback until consensus emerges, eliminating dominant-personality bias?",
+      "oe": [
+        "Brainstorming",
+        "Delphi Technique",
+        "Nominal Group Technique (face-to-face)",
+        "Majority Voice Vote"
+      ],
+      "oh": [
+        "Brainstorming",
+        "Delphi Technique",
+        "Nominal Group Technique (face-to-face)",
+        "Majority Voice Vote"
+      ],
+      "a": 1,
+      "ee": "The Delphi Technique uses iterative, anonymous questionnaires among remote experts with aggregated feedback, preventing groupthink and vocal dominance.",
+      "eh": "The Delphi Technique uses iterative, anonymous questionnaires among remote experts with aggregated feedback, preventing groupthink and vocal dominance."
     },
     {
       "qe": "Fill in the blank with the grammatically correct verb form:\n\"The senior agronomist _____ a detailed soil health bulletin for the rabi review.\"",
@@ -110,24 +110,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Calibration of Seed Drill'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Calibration of Seed Drill' के लिए कौन-सा कथन सही है?",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Find the Simple Interest on Rs. 1000 at 15% per annum for 4 years.",
+      "qh": "Rs. 1000 पर 15% वार्षिक ब्याज की दर से 4 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
-        "identify the TRUE grammatical subject —",
-        "</b> <b>Champaran (1917)</b> (Indigo",
-        "Ensures exact kg/ha seed rate before",
-        "A-Line (Male Sterile female, [S] rfrf), B-Line (Maintainer"
+        "Rs. 550",
+        "Rs. 750",
+        "Rs. 720",
+        "Rs. 600"
       ],
       "oh": [
-        "identify the TRUE grammatical subject —",
-        "</b> <b>Champaran (1917)</b> (Indigo",
-        "Ensures exact kg/ha seed rate before",
-        "A-Line (Male Sterile female, [S] rfrf), B-Line (Maintainer"
+        "Rs. 550",
+        "Rs. 750",
+        "Rs. 720",
+        "Rs. 600"
       ],
-      "a": 2,
-      "ee": "Verified fact: Calibration of Seed Drill — Ensures exact kg/ha seed rate before",
-      "eh": "सत्यापित तथ्य: Calibration of Seed Drill — Ensures exact kg/ha seed rate before",
-      "sec": "Part II · MS Office & Computer"
+      "a": 3,
+      "ee": "SI = (P × R × T)/100 = (1000 × 15 × 4)/100 = Rs. 600.",
+      "eh": "साधारण ब्याज = (1000 × 15 × 4)/100 = Rs. 600।"
     },
     {
       "qe": "Select the correct option to complete the sentence:\n\"Most seed inspectors _____ the germination percentage in the lab during the field trial.\"",
@@ -150,24 +150,24 @@
       "sec": "Part II · English"
     },
     {
-      "qe": "Evaluate the following two statements (Static GK):\nStatement I: Stale Seedbed Technique — Irrigating the prepared field.\nStatement II: Solution — Better Parent (BP) = 50 q/ha. Heterobeltiosis (%) = [(F₁ − BP) /.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Static GK):\nकथन I: Stale Seedbed Technique — Irrigating the prepared field।\nकथन II: Solution — Better Parent (BP) = 50 q/ha. Heterobeltiosis (%) = [(F₁ − BP) /।",
+      "sec": "Part II · Static GK",
+      "qe": "Which Indian women's hockey player and Olympian became the FIRST sportsperson from Mizoram to receive the Arjuna Award at the November 13, 2026 ceremony?",
+      "qh": "Which Indian women's hockey player and Olympian became the FIRST sportsperson from Mizoram to receive the Arjuna Award at the November 13, 2026 ceremony?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "Savita Punia",
+        "Vandana Katariya",
+        "Lalremsiami Hmar",
+        "Salima Tete"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "Savita Punia",
+        "Vandana Katariya",
+        "Lalremsiami Hmar",
+        "Salima Tete"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Static GK curriculum.",
-      "eh": "दोनों कथन Static GK पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "a": 2,
+      "ee": "Lalremsiami Hmar (from Kolasib, Mizoram) became the first sportsperson from Mizoram to receive the Arjuna Award.",
+      "eh": "Lalremsiami Hmar (from Kolasib, Mizoram) became the first sportsperson from Mizoram to receive the Arjuna Award."
     },
     {
       "qe": "Calculate the Compound Interest on Rs. 6000 at 5% per annum compounded annually for 2 years.",
@@ -190,24 +190,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Regarding for Averages and the CP & related MS Office & Computer standards, identify the INCORRECTly matched pair:",
-      "qh": "for Averages and the CP और संबंधित MS Office & Computer मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "A synthetic variety in cross-pollinated crops such as maize or pearl millet is developed by inter-mating inbred lines selected specifically for:",
+      "qh": "मक्का या बाजरा जैसी पर-परागित फसलों में संश्लेषित किस्म (Synthetic variety) किन अंतःप्रजात वंशक्रमों के परस्पर संकरण से बनाई जाती है?",
       "oe": [
-        "Office? → Ans — (B) Taungya ('hill cultivation') originated in Burma (Myanmar) in 1856",
-        "for Averages and the CP — MP golden ratio eliminates messy decimals",
-        "soil.  •  Q15 — (B) Taungya ('hill cultivation') originated in Burma (Myanmar) in 1856",
-        "<b>Reform Movements — </b> <b>Brahmo Samaj (1828)</b> —"
+        "Specific combining ability",
+        "General combining ability",
+        "Phenotypic mass uniformity",
+        "Cytoplasmic male sterility"
       ],
       "oh": [
-        "Office? → Ans — (B) Taungya ('hill cultivation') originated in Burma (Myanmar) in 1856",
-        "for Averages and the CP — MP golden ratio eliminates messy decimals",
-        "soil.  •  Q15 — (B) Taungya ('hill cultivation') originated in Burma (Myanmar) in 1856",
-        "<b>Reform Movements — </b> <b>Brahmo Samaj (1828)</b> —"
+        "विशिष्ट संयोजन क्षमता (SCA)",
+        "सामान्य संयोजन क्षमता (GCA)",
+        "दृश्यप्ररूप समूह एकरूपता",
+        "कोशिकाद्रव्यी नर बंध्यता"
       ],
-      "a": 0,
-      "ee": "'Office? → Ans' is mismatched; its actual specification is: Ctrl + Z (Ctrl +.",
-      "eh": "'Office? → Ans' गलत सुमेलित है; सही विवरण: Ctrl + Z (Ctrl +।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 1,
+      "ee": "Synthetic varieties are constituted from lines tested for high General Combining Ability (GCA), whereas hybrids exploit Specific Combining Ability (SCA).",
+      "eh": "संश्लेषित किस्में उच्च सामान्य संयोजन क्षमता (GCA) वाली लाइनों से बनाई जाती हैं, जबकि संकर किस्में SCA का उपयोग करती हैं।"
     },
     {
       "qe": "Choose the appropriate preposition to fill in the blank:\n\"Each trainee officer must abstain _____ excessive nitrogen application after 120 days.\"",
@@ -310,24 +310,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"50% pore space).\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"50% pore space).\"?",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "[Quant — Number Series] Find the missing term: 12, 18, 30, 48, 72, ?",
+      "qh": "[Quant — Number Series] Find the missing term: 12, 18, 30, 48, 72, ?",
       "oe": [
-        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP — KHARIF CEREALS",
-        "soil water, and 25% soil air (50% solids",
-        "Lac Culture",
-        "Solution"
+        "96",
+        "100",
+        "102",
+        "112"
       ],
       "oh": [
-        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP — KHARIF CEREALS",
-        "soil water, and 25% soil air (50% solids",
-        "Lac Culture",
-        "Solution"
+        "96",
+        "100",
+        "102",
+        "112"
       ],
-      "a": 1,
-      "ee": "Correct answer: soil water, and 25% soil air (50% solids (50% pore space).).",
-      "eh": "सही उत्तर: soil water, and 25% soil air (50% solids (50% pore space).)।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 2,
+      "ee": "Differences increase by +6 each step: +6, +12, +18, +24, so next difference is +30 ⇒ 72 + 30 = 102.",
+      "eh": "Differences increase by +6 each step: +6, +12, +18, +24, so next difference is +30 ⇒ 72 + 30 = 102."
     },
     {
       "qe": "Choose the appropriate preposition to fill in the blank:\n\"Either of the two hybrids must insist _____ strict roguing prior to anthesis.\"",

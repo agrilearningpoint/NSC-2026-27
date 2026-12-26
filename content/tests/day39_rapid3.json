@@ -90,24 +90,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Mallika — Mallika (Neelum × Dashehari) is a semi-vigorous, late-maturing hybrid with large firm fruits, high TSS (~24°B), and very.\nStatement II: Bench terracing — Bench terracing is used on steep slopes (16–33%); contour bunding is suited to <6% slope in low-rainfall (<600 mm) perme.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Mallika — Mallika (Neelum × Dashehari) is a semi-vigorous, late-maturing hybrid with large firm fruits, high TSS (~24°B), and very।\nकथन II: Bench terracing — Bench terracing is used on steep slopes (16–33%); contour bunding is suited to <6% slope in low-rainfall (<600 mm) perme।",
+      "sec": "Part I · Seed Science",
+      "qe": "An agricultural sprayer is marked at Rs. 1600 and sold at a discount of 30%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 1600 है और इसे 30% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Rs. 1450",
+        "Rs. 1160",
+        "Rs. 1090",
+        "Rs. 1120"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Rs. 1450",
+        "Rs. 1160",
+        "Rs. 1090",
+        "Rs. 1120"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 3,
+      "ee": "SP = MP × (100 − 30)/100 = 1600 × 70/100 = Rs. 1120.",
+      "eh": "विक्रय मूल्य = 1600 × 70/100 = Rs. 1120।"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 1600 and sells it at a profit of 25%. What is the selling price?",
@@ -210,24 +210,24 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Exchangeable reserve acidity'?",
-      "qh": "Seed Science के संदर्भ में 'Exchangeable reserve acidity' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Which essential thermal pre-treatment immerses cut vegetables briefly in boiling water or steam (2–5 min) before freezing or canning to inactivate oxidative enzymes (peroxidase/catalase) and preserve colour?",
+      "qh": "Which essential thermal pre-treatment immerses cut vegetables briefly in boiling water or steam (2–5 min) before freezing or canning to inactivate oxidative enzymes (peroxidase/catalase) and preserve colour?",
       "oe": [
-        "(15/100) × 500 = 75",
-        "Germination ::",
-        "Ctrl+J Justify, Ctrl+E",
-        "1 N KCl displaces adsorbed H+ and Al3+ ions from the clay-humus exchange complex into solution, measuring active plus exchangeable (res"
+        "Exhausting",
+        "Blanching",
+        "Pasteurization",
+        "Curing"
       ],
       "oh": [
-        "(15/100) × 500 = 75",
-        "Germination ::",
-        "Ctrl+J Justify, Ctrl+E",
-        "1 N KCl displaces adsorbed H+ and Al3+ ions from the clay-humus exchange complex into solution, measuring active plus exchangeable (res"
+        "Exhausting",
+        "Blanching",
+        "Pasteurization",
+        "Curing"
       ],
-      "a": 3,
-      "ee": "Verified fact: Exchangeable reserve acidity — 1 N KCl displaces adsorbed H+ and Al3+ ions from the clay-humus exchange complex into solution, measuring active plus exchangeable (reserve) acidity.",
-      "eh": "सत्यापित तथ्य: Exchangeable reserve acidity — 1 N KCl displaces adsorbed H+ and Al3+ ions from the clay-humus exchange complex into solution, measuring active plus exchangeable (reserve) acidity.",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Blanching inactivates browning enzymes (polyphenol oxidase, peroxidase), expels intercellular air, and softens tissue before canning/freezing.",
+      "eh": "Blanching inactivates browning enzymes (polyphenol oxidase, peroxidase), expels intercellular air, and softens tissue before canning/freezing."
     },
     {
       "qe": "Find the Least Common Multiple (LCM) of 30 and 75.",
@@ -450,24 +450,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Evaluate the following two statements (Agri Current Affairs):\nStatement I: Urease Inhibitor — NBPT (Agrotain)..\nStatement II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE E — ICAR INSTITUTES.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Current Affairs):\nकथन I: Urease Inhibitor — NBPT (Agrotain).।\nकथन II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE E — ICAR INSTITUTES।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "A grain merchant buys a seed lot for Rs. 200 and sells it at a profit of 10%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 200 में बीज खरीदकर 10% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Rs. 300",
+        "Rs. 195",
+        "Rs. 220",
+        "Rs. 260"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Rs. 300",
+        "Rs. 195",
+        "Rs. 220",
+        "Rs. 260"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Agri Current Affairs curriculum.",
-      "eh": "दोनों कथन Agri Current Affairs पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "ee": "SP = CP × (100 + 10)/100 = 200 × 110/100 = Rs. 220.",
+      "eh": "SP = 200 × 110/100 = Rs. 220।"
     },
     {
       "qe": "Find the next number in the series: 10, 14, 22, 34, 50, ?",

@@ -110,24 +110,24 @@
       "sec": "Part I · Agri Econ / Ext / Engg"
     },
     {
-      "qe": "Evaluate the following two statements (Soil Science):\nStatement I: Ovule Fate — Outer integument.\nStatement II: DSPQ — Each letter shifts +1.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Soil Science):\nकथन I: Ovule Fate — Outer integument।\nकथन II: DSPQ — Each letter shifts +1।",
+      "sec": "Part I · Soil Science",
+      "qe": "What is the unit digit of (37)^30?",
+      "qh": "(37)^30 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "5",
+        "2",
+        "4",
+        "9"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "5",
+        "2",
+        "4",
+        "9"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Soil Science curriculum.",
-      "eh": "दोनों कथन Soil Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Soil Science"
+      "a": 3,
+      "ee": "Cyclicity of 7 is 4. 30 mod 4 = 2 -> unit digit = 9.",
+      "eh": "इकाई अंक चक्र 4 है -> (37)^30 का इकाई अंक = 9।"
     },
     {
       "qe": "Find the average of the five numbers: 144, 145, 146, 147, and 148.",
@@ -370,24 +370,24 @@
       "sec": "Part I · Genetics & Breeding"
     },
     {
-      "qe": "Evaluate the following two statements (MS Office & Computer):\nStatement I: h / 30 -> √3 = h / 30 -> h = 30√3 m.  •  Q27 — (B) Factor 12 = 4 × 3 (consecutive)..\nStatement II: Problem — On a February day, Tmax = 28°C and Tmin = 12°C. Calculate.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (MS Office & Computer):\nकथन I: h / 30 -> √3 = h / 30 -> h = 30√3 m.  •  Q27 — (B) Factor 12 = 4 × 3 (consecutive).।\nकथन II: Problem — On a February day, Tmax = 28°C and Tmin = 12°C. Calculate।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which viral disease of papaya causes concentric rings on fruits, mosaic mottling and shoestring distortion of leaves, and is transmitted non-persistently by aphids?",
+      "qh": "पपीते का कौन सा विषाणु रोग फलों पर संकेंद्रित छल्ले तथा पत्तियों में मोज़ेक व शूस्ट्रिंग विकृति पैदा करता है और माहूँ द्वारा अस्थायी रूप से फैलता है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Cucumber Mosaic Cucumovirus",
+        "Papaya Leaf Curl Begomovirus",
+        "Tobacco Mosaic Tobamovirus",
+        "Papaya Ringspot Virus (PRSV)"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "खीरा मोज़ेक कुकुमोवायरस",
+        "पपीता पर्ण कुंचन बेगोमोवायरस",
+        "तंबाकू मोज़ेक टोबैमोवायरस",
+        "पपीता रिंगस्पॉट वायरस (PRSV)"
       ],
       "a": 3,
-      "ee": "Both statements are verified from MS Office & Computer curriculum.",
-      "eh": "दोनों कथन MS Office & Computer पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "ee": "PRSV (Potyvirus) is transmitted non-persistently by Aphis gossypii and Myzus persicae; Rainbow papaya in Hawaii was the first commercial virus-resistant transgenic fruit.",
+      "eh": "पपीता रिंगस्पॉट वायरस (PRSV, पॉटीवायरस) माहूँ द्वारा अस्थायी रूप से फैलता है और फलों पर छल्ले व पत्तियों को धागेनुमा (शूस्ट्रिंग) बना देता है।"
     },
     {
       "qe": "In a row of agriculture trainees, Ravi is 48th from the left end and 14th from the right end. How many trainees are in the row?",

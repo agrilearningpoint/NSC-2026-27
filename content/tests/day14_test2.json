@@ -90,24 +90,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Trap 3 — Profit% is ALWAYS on CP unless explicitly stated.\nStatement II: number series — 11, 23, 36, 50,.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Trap 3 — Profit% is ALWAYS on CP unless explicitly stated।\nकथन II: number series — 11, 23, 36, 50,।",
+      "sec": "Part II · English",
+      "qe": "Select the most appropriate ANTONYM of the word 'ARID' (used in the annual symposium):",
+      "qh": "Select the most appropriate ANTONYM of the word 'ARID' (used in the annual symposium):",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "Extremely dry with little rainfall",
+        "Damp",
+        "Fertile",
+        "Lush and humid"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "Extremely dry with little rainfall",
+        "Damp",
+        "Fertile",
+        "Lush and humid"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · English"
+      "ee": "The opposite (antonym) of 'ARID' is 'Lush and humid'.",
+      "eh": "The opposite (antonym) of 'ARID' is 'Lush and humid'."
     },
     {
       "qe": "A vehicle travels at a uniform speed of 108 km/h for 8 hours. What total distance does it cover?",
@@ -210,24 +210,24 @@
       "sec": "Part II · English"
     },
     {
-      "qe": "Regarding Ethylene Ethylene (commercial form & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Ethylene Ethylene (commercial form और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part II · English",
+      "qe": "Select the correct option to complete the sentence:\n\"The newly released cultivars _____ the isolation distance guidelines during the kharif audit.\"",
+      "qh": "Select the correct option to complete the sentence:\n\"The newly released cultivars _____ the isolation distance guidelines during the kharif audit.\"",
       "oe": [
-        "series — Ethephon/Ethrel) ripens",
-        "Ethylene — Ethylene (commercial form — Ethephon/Ethrel) ripens",
-        "Dapog Nursery (Philippines) — Soil-less mat nursery on",
-        "Ethylene Ethylene (commercial form — Ethephon/Ethrel)"
+        "is reviewing",
+        "reviewing",
+        "are reviewing",
+        "reviewed"
       ],
       "oh": [
-        "series — Ethephon/Ethrel) ripens",
-        "Ethylene — Ethylene (commercial form — Ethephon/Ethrel) ripens",
-        "Dapog Nursery (Philippines) — Soil-less mat nursery on",
-        "Ethylene Ethylene (commercial form — Ethephon/Ethrel)"
+        "is reviewing",
+        "reviewing",
+        "are reviewing",
+        "reviewed"
       ],
-      "a": 0,
-      "ee": "'series' is mismatched; its actual specification is: 5, 11, 18, 26, 35, ? →.",
-      "eh": "'series' गलत सुमेलित है; सही विवरण: 5, 11, 18, 26, 35, ? →।",
-      "sec": "Part II · English"
+      "a": 2,
+      "ee": "Plural subject 'The newly released cultivars' requires plural verb 'are reviewing'.",
+      "eh": "Plural subject 'The newly released cultivars' requires plural verb 'are reviewing'."
     },
     {
       "qe": "In a row of agriculture trainees, Ravi is 8th from the left end and 19th from the right end. How many trainees are in the row?",
@@ -390,24 +390,24 @@
       "sec": "Part II · English"
     },
     {
-      "qe": "Which Static GK concept or standard is correctly defined as: \"Being a rainy day, we stayed inside the hostel.\"?",
-      "qh": "Static GK की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Being a rainy day, we stayed inside the hostel.\"?",
+      "sec": "Part II · Static GK",
+      "qe": "[Computer Awareness] What is the binary equivalent of the decimal number `25`?",
+      "qh": "[Computer Awareness] What is the binary equivalent of the decimal number `25`?",
       "oe": [
-        "over blind chemical spraying. Always remember",
-        "deceptively simple",
-        "✗ Incorrect / Trap",
-        "Cotton Leaf Curl, and Tomato Leaf Curl.  •  Q7"
+        "10101",
+        "11001",
+        "11011",
+        "11101"
       ],
       "oh": [
-        "over blind chemical spraying. Always remember",
-        "deceptively simple",
-        "✗ Incorrect / Trap",
-        "Cotton Leaf Curl, and Tomato Leaf Curl.  •  Q7"
+        "10101",
+        "11001",
+        "11011",
+        "11101"
       ],
-      "a": 2,
-      "ee": "Correct answer: ✗ Incorrect / Trap (Being a rainy day, we stayed inside the hostel.).",
-      "eh": "सही उत्तर: ✗ Incorrect / Trap (Being a rainy day, we stayed inside the hostel.)।",
-      "sec": "Part II · Static GK"
+      "a": 1,
+      "ee": "25 = 16 + 8 + 1 = 1*2^4 + 1*2^3 + 0*2^2 + 0*2^1 + 1*2^0 = 11001.",
+      "eh": "25 = 16 + 8 + 1 = 1*2^4 + 1*2^3 + 0*2^2 + 0*2^1 + 1*2^0 = 11001."
     }
   ]
 }

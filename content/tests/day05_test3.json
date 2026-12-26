@@ -10,104 +10,104 @@
   "duration_seconds": 1620,
   "questions": [
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"7×9=63 (3) → 3×6=18 (8) → 8×6=48\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"7×9=63 (3) → 3×6=18 (8) → 8×6=48\"?",
+      "sec": "Part I · Plant Physiology",
+      "qe": "In the Krebs (TCA / Citric Acid) cycle operating in the mitochondrial matrix, which enzyme is uniquely embedded in the INNER mitochondrial membrane as Complex II of the ETC?",
+      "qh": "माइटोकॉन्ड्रियल मैट्रिक्स में चलने वाले क्रेब्स (TCA) चक्र का कौन सा एंजाइम अद्वितीय रूप से आंतरिक झिल्ली में ETC के कॉम्प्लेक्स II के रूप में धँसा होता है?",
       "oe": [
-        "groundnut; Cross-pollinated",
-        "^(812 mod 4 = 0 ⇒ power 4) = 6. Multiply",
-        "Problem",
-        "Exam-Hall Smart Method (15–20 Sec)"
+        "Malate dehydrogenase",
+        "Citrate synthase",
+        "Isocitrate dehydrogenase",
+        "Succinate dehydrogenase"
       ],
       "oh": [
-        "groundnut; Cross-pollinated",
-        "^(812 mod 4 = 0 ⇒ power 4) = 6. Multiply",
-        "Problem",
-        "Exam-Hall Smart Method (15–20 Sec)"
+        "मैलेट डिहाइड्रोजनेज",
+        "सिट्रेट सिंथेज़",
+        "आइसोसिट्रेट डिहाइड्रोजनेज",
+        "सक्सीनेट डिहाइड्रोजनेज"
       ],
-      "a": 1,
-      "ee": "Correct answer: ^(812 mod 4 = 0 ⇒ power 4) = 6. Multiply (7×9=63 (3) → 3×6=18 (8) → 8×6=48).",
-      "eh": "सही उत्तर: ^(812 mod 4 = 0 ⇒ power 4) = 6. Multiply (7×9=63 (3) → 3×6=18 (8) → 8×6=48)।",
-      "sec": "Part I · Plant Physiology"
+      "a": 3,
+      "ee": "Succinate dehydrogenase (catalyzing succinate -> fumarate with FADH2 generation) is the only membrane-bound TCA enzyme, functioning directly as Complex II.",
+      "eh": "सक्सीनेट डिहाइड्रोजनेज क्रेब्स चक्र का एकमात्र झिल्ली-बद्ध एंजाइम है जो सीधे इलेक्ट्रॉन परिवहन श्रृंखला के कॉम्प्लेक्स II के रूप में कार्य करता है।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: The 'It is high time / It is time' Rule — Always takes Simple.\nStatement II: C₃, C₄ & CAM Crop Physiology — C₃ crops (Rice, Wheat, Barley,.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: The 'It is high time / It is time' Rule — Always takes Simple।\nकथन II: C₃, C₄ & CAM Crop Physiology — C₃ crops (Rice, Wheat, Barley,।",
+      "sec": "Part I · Horticulture",
+      "qe": "In Horticulture, which statement accurately describes '98.44 percent'?",
+      "qh": "Horticulture के संदर्भ में '98.44 percent' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Incomplete dominance (Carl Correns) produces an intermediate phenotype (pink) with identical 1:2:1 phenotypic and genotypic ratios.",
+        "Southern blot (E.M. Southern, 1975) detects DNA; Northern blot detects RNA (mRNA expression); Western blot detects specific proteins us",
+        "'Essential for' expresses",
+        "Recurrent parent genome recovery after n backcrosses = [1 - (1/2)^(n+1)] × 100. For BC5 (n=5): [1 - 1/64] × 100 = 63/64 × 100 = 98.44%."
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Incomplete dominance (Carl Correns) produces an intermediate phenotype (pink) with identical 1:2:1 phenotypic and genotypic ratios.",
+        "Southern blot (E.M. Southern, 1975) detects DNA; Northern blot detects RNA (mRNA expression); Western blot detects specific proteins us",
+        "'Essential for' expresses",
+        "Recurrent parent genome recovery after n backcrosses = [1 - (1/2)^(n+1)] × 100. For BC5 (n=5): [1 - 1/64] × 100 = 63/64 × 100 = 98.44%."
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Horticulture"
+      "a": 3,
+      "ee": "Verified fact: 98.44 percent — Recurrent parent genome recovery after n backcrosses = [1 - (1/2)^(n+1)] × 100. For BC5 (n=5): [1 - 1/64] × 100 = 63/64 × 100 = 98.44%.",
+      "eh": "सत्यापित तथ्य: 98.44 percent — Recurrent parent genome recovery after n backcrosses = [1 - (1/2)^(n+1)] × 100. For BC5 (n=5): [1 - 1/64] × 100 = 63/64 × 100 = 98.44%."
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"22, 45, 69, 94,\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"22, 45, 69, 94,\"?",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Which parasitic weed of sorghum and pearl millet is stimulated to germinate ONLY by strigolactone exudates released from host cereal roots?",
+      "qh": "ज्वार और बाजरे का कौन सा परजीवी खरपतवार केवल पोषी अनाज की जड़ों से निकलने वाले स्ट्राइगोलैक्टोन रसायनों से ही अंकुरित होता है?",
       "oe": [
-        "number series",
-        "Core Concept",
-        "to 22",
-        "Exam-Hall Smart Method (15–20 Sec)"
+        "Striga asiatica",
+        "Cuscuta chinensis",
+        "Orobanche aegyptiaca",
+        "Eichhornia crassipes"
       ],
       "oh": [
-        "number series",
-        "Core Concept",
-        "to 22",
-        "Exam-Hall Smart Method (15–20 Sec)"
+        "स्ट्राइगा एशियाटिका",
+        "कस्कुटा चाइनेंसिस",
+        "ओरोबैंकी इजिप्टियाका",
+        "आइकोर्निया क्रैसिपस"
       ],
       "a": 0,
-      "ee": "Correct answer: number series (22, 45, 69, 94,).",
-      "eh": "सही उत्तर: number series (22, 45, 69, 94,)।",
-      "sec": "Part I · Genetics & Breeding"
+      "ee": "Striga (witchweed, partial root parasite) requires host-derived strigolactones to break dormancy; trap crops like cotton, soybean, or Desmodium induce suicidal germination.",
+      "eh": "स्ट्राइगा (आंशिक जड़ परजीवी) पोषी जड़ों के स्ट्राइगोलैक्टोन से अंकुरित होता है; कपास या डेस्मोडियम जैसी ट्रैप फसलें इसका आत्मघाती अंकुरण कराती हैं।"
     },
     {
-      "qe": "Evaluate the following two statements (Entomology):\nStatement I: Very rarely — 'Once in a blue.\nStatement II: Rogue out off-types and bulk true plants — For variety purification (maintenance breeding), mass selection removes off-types and bulks phenotypically true-to-type .",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Entomology):\nकथन I: Very rarely — 'Once in a blue।\nकथन II: Rogue out off-types and bulk true plants — For variety purification (maintenance breeding), mass selection removes off-types and bulks phenotypically true-to-type ।",
+      "sec": "Part I · Entomology",
+      "qe": "The point on the Total Physical Product (TPP) curve where Marginal Physical Product (MPP) reaches its maximum and TPP shifts from increasing at an increasing rate to increasing at a diminishing rate is called the:",
+      "qh": "कुल भौतिक उत्पाद (TPP) वक्र का वह बिंदु जहाँ सीमांत भौतिक उत्पाद (MPP) अधिकतम होता है और TPP बढ़ती दर के बजाय घटती दर से बढ़ना शुरू करता है, क्या कहलाता है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "Point of satiety",
+        "Break-even point",
+        "Point of inflection",
+        "Ridge line point"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Entomology curriculum.",
-      "eh": "दोनों कथन Entomology पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Entomology"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Growing Degree Days (GDD / Heat Units) — GDD = [(Tmax +.\nStatement II: Exam-Hall Smart Method (15–20 Sec) — Bottom-up 3 steps: (6×1.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Growing Degree Days (GDD / Heat Units) — GDD = [(Tmax +।\nकथन II: Exam-Hall Smart Method (15–20 Sec) — Bottom-up 3 steps: (6×1।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "तृप्ति बिंदु",
+        "सम-विच्छेद बिंदु",
+        "नति-परिवर्तन बिंदु",
+        "रिज लाइन बिंदु"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "At the Point of Inflection (inside Stage I), TPP changes curvature from concave upward to concave downward and MPP attains its maximum.",
+      "eh": "नति-परिवर्तन बिंदु (अवस्था I के भीतर) पर MPP अधिकतम होता है और TPP की ढाल बढ़ती दर से घटती दर में बदलती है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "A sum of Rs. 2250 is divided between Ram and Shyam in the ratio 3 : 7. Find Ram's share.",
+      "qh": "Rs. 2250 की राशि को राम और श्याम के बीच 3 : 7 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
+      "oe": [
+        "Rs. 1575",
+        "Rs. 450",
+        "Rs. 675",
+        "Rs. 900"
+      ],
+      "oh": [
+        "Rs. 1575",
+        "Rs. 450",
+        "Rs. 675",
+        "Rs. 900"
+      ],
+      "a": 2,
+      "ee": "Ram's share = (3/(3+7)) × 2250 = Rs. 675.",
+      "eh": "राम का हिस्सा = (3/10) × 2250 = Rs. 675।"
     },
     {
       "qe": "In Agronomy, which statement accurately describes 'Indole-3-butyric acid'?",
@@ -210,24 +210,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Least number divisible\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Least number divisible\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "With reference to nutrient mobility inside plants, which pair of elements exhibits IMMOBILITY in the plant tissue, causing deficiency symptoms to appear first on young terminal leaves and growing buds?",
+      "qh": "With reference to nutrient mobility inside plants, which pair of elements exhibits IMMOBILITY in the plant tissue, causing deficiency symptoms to appear first on young terminal leaves and growing buds?",
       "oe": [
-        "Poplar (Populus deltoides)",
-        "Divisible)",
-        "Exam Shortcut",
-        "Exam-Hall Smart Method (15–20 Sec)"
+        "Phosphorus and Potassium",
+        "Calcium and Boron",
+        "Molybdenum and Nitrogen",
+        "Magnesium and Potassium"
       ],
       "oh": [
-        "Poplar (Populus deltoides)",
-        "Divisible)",
-        "Exam Shortcut",
-        "Exam-Hall Smart Method (15–20 Sec)"
+        "Phosphorus and Potassium",
+        "Calcium and Boron",
+        "Molybdenum and Nitrogen",
+        "Magnesium and Potassium"
       ],
       "a": 1,
-      "ee": "Correct answer: Divisible) (Least number divisible).",
-      "eh": "सही उत्तर: Divisible) (Least number divisible)।",
-      "sec": "Part I · Seed Science"
+      "ee": "Calcium (Ca) and Boron (B) are immobile in the phloem, so deficiency symptoms appear first on meristematic tips and young emerging leaves (e.g., blossom-end rot in tomato, heart rot in sugarbeet).",
+      "eh": "Calcium (Ca) and Boron (B) are immobile in the phloem, so deficiency symptoms appear first on meristematic tips and young emerging leaves (e.g., blossom-end rot in tomato, heart rot in sugarbeet)."
     },
     {
       "sec": "Part I · Seed Science",
@@ -250,24 +250,24 @@
       "eh": "श्वसन डिहाइड्रोजनेज एंजाइम रंगहीन TTC को लाल रंग के फॉर्मैजान में परिवर्तित करता है।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Mango Malformation — Vegetative & floral panicle compact.\nStatement II: Akbar — 2nd Panipat (1556), Mansabdari,.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Mango Malformation — Vegetative & floral panicle compact।\nकथन II: Akbar — 2nd Panipat (1556), Mansabdari,।",
+      "sec": "Part I · Seed Science",
+      "qe": "Evaluate the algebraic expression: (9 + 16)² − (9 − 16)².",
+      "qh": "बीजगणितीय व्यंजक (9 + 16)² − (9 − 16)² का मान ज्ञात कीजिए।",
       "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "544",
+        "576",
+        "594",
+        "674"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "544",
+        "576",
+        "594",
+        "674"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 9 × 16 = 576.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 9 × 16 = 576।"
     },
     {
       "qe": "Regarding groundnut; Cross-pollinated & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
@@ -350,24 +350,24 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'PKVY'?",
-      "qh": "Agronomy के संदर्भ में 'PKVY' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "In the HRAC mode-of-action classification, 2,4-D selectively controls broad-leaved weeds in cereal crops primarily by acting as a:",
+      "qh": "HRAC क्रिया-विधि वर्गीकरण में, 2,4-D अनाज की फसलों में चौड़ी पत्ती वाले खरपतवारों को मुख्यतः किस रूप में कार्य करके नियंत्रित करता है?",
       "oe": [
-        "The adjective 'proficient'",
-        "In humus and kaolinite, deprotonation of phenolic/carboxyl (–COOH, –OH) and broken-edge silanol groups at higher pH creates pH-dependen",
-        "Paramparagat Krishi Vikas Yojana (PKVY) promotes cluster-based organic farming with PGS-India certification.",
-        "21, 43, 66, 90,"
+        "Photosystem II inhibitor",
+        "ALS enzyme inhibitor",
+        "Synthetic auxin mimic",
+        "EPSPS pathway blocker"
       ],
       "oh": [
-        "The adjective 'proficient'",
-        "In humus and kaolinite, deprotonation of phenolic/carboxyl (–COOH, –OH) and broken-edge silanol groups at higher pH creates pH-dependen",
-        "Paramparagat Krishi Vikas Yojana (PKVY) promotes cluster-based organic farming with PGS-India certification.",
-        "21, 43, 66, 90,"
+        "फोटोसिस्टम II अवरोधक",
+        "ALS एंजाइम अवरोधक",
+        "कृत्रिम ऑक्सिन अनुकारी",
+        "EPSPS मार्ग अवरोधक"
       ],
       "a": 2,
-      "ee": "Verified fact: PKVY — Paramparagat Krishi Vikas Yojana (PKVY) promotes cluster-based organic farming with PGS-India certification.",
-      "eh": "सत्यापित तथ्य: PKVY — Paramparagat Krishi Vikas Yojana (PKVY) promotes cluster-based organic farming with PGS-India certification.",
-      "sec": "Part I · Agronomy"
+      "ee": "2,4-D is a phenoxy synthetic auxin causing uncontrolled meristematic growth in dicots; Atrazine inhibits PS-II, Sulfosulfuron inhibits ALS, and Glyphosate blocks EPSPS.",
+      "eh": "2,4-D कृत्रिम ऑक्सिन है जो द्विबीजपत्री में अनियंत्रित वृद्धि से मृत्यु करता है; एट्राज़ीन PS-II और ग्लाइफोसेट EPSPS को रोकता है।"
     },
     {
       "sec": "Part I · Agri Econ / Ext / Engg",
@@ -390,24 +390,24 @@
       "eh": "मोहन सिंह मेहता समिति की सिफारिश पर प्रथम KVK 1974 में पुडुचेरी में स्थापित हुआ।"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Streptocycline\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Streptocycline\"?",
+      "sec": "Part I · Plant Physiology",
+      "qe": "In pomegranate (Punica granatum) cultivation in Maharashtra, 'Mrig bahar' flowering (June-July) is regulated to harvest fruits in winter by withholding irrigation during:",
+      "qh": "महाराष्ट्र में अनार की खेती में शीतकालीन फसल हेतु 'मृग बहार' पुष्पन (जून-जुलाई) नियंत्रित करने के लिए किस अवधि में सिंचाई रोकी जाती है?",
       "oe": [
-        "Core Concept",
-        "Core Principle",
-        "Problem",
-        "Antibiotics for Bacterial Diseases"
+        "December and January",
+        "August and September",
+        "April and May",
+        "October and November"
       ],
       "oh": [
-        "Core Concept",
-        "Core Principle",
-        "Problem",
-        "Antibiotics for Bacterial Diseases"
+        "दिसंबर और जनवरी में",
+        "अगस्त और सितंबर में",
+        "अप्रैल और मई में",
+        "अक्टूबर और नवंबर में"
       ],
-      "a": 3,
-      "ee": "Correct answer: Antibiotics for Bacterial Diseases (Streptocycline).",
-      "eh": "सही उत्तर: Antibiotics for Bacterial Diseases (Streptocycline)।",
-      "sec": "Part I · Plant Physiology"
+      "a": 2,
+      "ee": "To induce Mrig bahar (flowering June-July, harvest Nov-Jan), water stress (bahar treatment) is imposed in April-May followed by pruning, manuring, and irrigation.",
+      "eh": "मृग बहार (जून-जुलाई पुष्पन) के लिए अप्रैल-मई में सिंचाई रोककर विश्राम (बहार उपचार) दिया जाता है, जिससे शीतकाल में उच्च गुणवत्ता के फल मिलते हैं।"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 3300 and sells it at a profit of 22%. What is the selling price?",
@@ -450,24 +450,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: C₃, C₄ & CAM Crop Physiology — C₃ crops (Rice, Wheat, Barley,.\nStatement II: theorem — sqrt(4² + 3²) = sqrt(25) = 5.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: C₃, C₄ & CAM Crop Physiology — C₃ crops (Rice, Wheat, Barley,।\nकथन II: theorem — sqrt(4² + 3²) = sqrt(25) = 5।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Find the Simple Interest on Rs. 10500 at 8% per annum for 2 years.",
+      "qh": "Rs. 10500 पर 8% वार्षिक ब्याज की दर से 2 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Rs. 1680",
+        "Rs. 2520",
+        "Rs. 1800",
+        "Rs. 1630"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Rs. 1680",
+        "Rs. 2520",
+        "Rs. 1800",
+        "Rs. 1630"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 0,
+      "ee": "SI = (P × R × T)/100 = (10500 × 8 × 2)/100 = Rs. 1680.",
+      "eh": "साधारण ब्याज = (10500 × 8 × 2)/100 = Rs. 1680।"
     },
     {
       "sec": "Part II · Reasoning",

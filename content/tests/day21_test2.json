@@ -10,24 +10,24 @@
   "duration_seconds": 1200,
   "questions": [
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Reduce each base modulo 18 before applying the\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Reduce each base modulo 18 before applying the\"?",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which physiological disorder of citrus (especially mandarin and sweet orange) causes gum-like amber exudation from bark and twig dieback, linked to Copper deficiency?",
+      "qh": "नींबूवर्गीय फलों (संतरा व मौसंबी) का कौन सा कायिकीय विकार छाल से गोंद-जैसे स्राव और टहनियों के सूखने से जुड़ा है तथा ताँबे (Cu) की कमी से होता है?",
       "oe": [
-        "series",
-        "Core Concept",
-        "to + V1",
-        "✓ Exam-Correct Usage"
+        "Yellow leaf spot",
+        "Little leaf disorder",
+        "Granulation disorder",
+        "Exanthema disorder"
       ],
       "oh": [
-        "series",
-        "Core Concept",
-        "to + V1",
-        "✓ Exam-Correct Usage"
+        "येलो लीफ स्पॉट",
+        "लिटिल लीफ विकार",
+        "ग्रैनुलेशन विकार",
+        "एक्सैंथेमा विकार"
       ],
-      "a": 1,
-      "ee": "Correct answer: Core Concept (Reduce each base modulo 18 before applying the).",
-      "eh": "सही उत्तर: Core Concept (Reduce each base modulo 18 before applying the)।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 3,
+      "ee": "Citrus Exanthema (Dieback/Ammoniation) = Copper deficiency; Little leaf / Mottle leaf = Zinc deficiency; Yellow spot = Molybdenum deficiency.",
+      "eh": "ताँबे (Cu) की कमी से नींबू में एक्सैंथेमा/डाइबैक, जिंक से लिटिल लीफ (मॉटल लीफ) और मोलिब्डेनम से येलो स्पॉट होता है।"
     },
     {
       "qe": "Select the related number from the given alternatives: 15 : 229 :: 19 : ?",
@@ -130,24 +130,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Caryopsis — Pericarp fused with.\nStatement II: Solution — Mean Temp = (28 + 12) / 2 = 20°C. Daily GDD = 20 − 5 =.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Caryopsis — Pericarp fused with।\nकथन II: Solution — Mean Temp = (28 + 12) / 2 = 20°C. Daily GDD = 20 − 5 =।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "What is the headquarters location of the Small Industries Development Bank of India (SIDBI)?",
+      "qh": "What is the headquarters location of the Small Industries Development Bank of India (SIDBI)?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Mumbai",
+        "New Delhi",
+        "Lucknow",
+        "Hyderabad"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Mumbai",
+        "New Delhi",
+        "Lucknow",
+        "Hyderabad"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "ee": "SIDBI (established April 2, 1990) is headquartered in Lucknow, Uttar Pradesh.",
+      "eh": "SIDBI (established April 2, 1990) is headquartered in Lucknow, Uttar Pradesh."
     },
     {
       "qe": "In a certain code language, 'FLORA' is coded as 'HNQTC'. How will 'BREED' be coded in the same language?",
@@ -170,24 +170,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Regarding <b>Coastline (7,516.6 km) & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "<b>Coastline (7,516.6 km) और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part II · Static GK",
+      "qe": "[Quant] Find the missing number in the series: 8, 17, 35, 71, 143, ?",
+      "qh": "[Quant] Find the missing number in the series: 8, 17, 35, 71, 143, ?",
       "oe": [
-        "temperature (Cool-season crops — Opt 20–25°C; Warm-season",
-        "<b>Coastline (7,516.6 km) — </b> 9 coastal states + 4 UTs; longest",
-        "Diagram 3 — BOTANY, OIL % &",
-        "MAJOR OILSEED CROPS OF INDIA — BOTANY, OIL % &"
+        "267",
+        "285",
+        "287",
+        "289"
       ],
       "oh": [
-        "temperature (Cool-season crops — Opt 20–25°C; Warm-season",
-        "<b>Coastline (7,516.6 km) — </b> 9 coastal states + 4 UTs; longest",
-        "Diagram 3 — BOTANY, OIL % &",
-        "MAJOR OILSEED CROPS OF INDIA — BOTANY, OIL % &"
+        "267",
+        "285",
+        "287",
+        "289"
       ],
       "a": 2,
-      "ee": "'Diagram 3' is mismatched; its actual specification is: Interactive 4-Stage Mastery Loop — NSC_P1_02 (PART I · SEED SCIENCE II).",
-      "eh": "'Diagram 3' गलत सुमेलित है; सही विवरण: Interactive 4-Stage Mastery Loop — NSC_P1_02 (PART I · SEED SCIENCE II)।",
-      "sec": "Part II · Static GK"
+      "ee": "Pattern: (Term x 2) + 1 -> 8x2+1=17, 17x2+1=35, 35x2+1=71, 71x2+1=143, 143x2+1=287.",
+      "eh": "Pattern: (Term x 2) + 1 -> 8x2+1=17, 17x2+1=35, 35x2+1=71, 71x2+1=143, 143x2+1=287."
     },
     {
       "qe": "Select the most appropriate SYNONYM of the word 'CONCISE' (used in the national workshop):",
@@ -210,24 +210,24 @@
       "sec": "Part II · English"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Panchayati Raj Day)'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Panchayati Raj Day)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part II · Static GK",
+      "qe": "What is India's CPI flexible inflation targeting band?",
+      "qh": "What is India's CPI flexible inflation targeting band?",
       "oe": [
-        "✗ I have passed my graduation in 2022. → ✓ I passed",
-        "BOTANY, OIL % &",
-        "</b> Added Part IX & <b>11th Schedule (29",
-        "87 kg ((25/100)"
+        "3% ± 1%",
+        "4% ± 2%",
+        "5% ± 2%",
+        "4% ± 1%"
       ],
       "oh": [
-        "✗ I have passed my graduation in 2022. → ✓ I passed",
-        "BOTANY, OIL % &",
-        "</b> Added Part IX & <b>11th Schedule (29",
-        "87 kg ((25/100)"
+        "3% ± 1%",
+        "4% ± 2%",
+        "5% ± 2%",
+        "4% ± 1%"
       ],
-      "a": 2,
-      "ee": "Verified fact: Panchayati Raj Day) — </b> Added Part IX & <b>11th Schedule (29",
-      "eh": "सत्यापित तथ्य: Panchayati Raj Day) — </b> Added Part IX & <b>11th Schedule (29",
-      "sec": "Part II · Static GK"
+      "a": 1,
+      "ee": "The target is 4% CPI headline inflation with a ±2% tolerance band (2%–6%).",
+      "eh": "The target is 4% CPI headline inflation with a ±2% tolerance band (2%–6%)."
     },
     {
       "qe": "Find the next number in the series: 49, 58, 76, 103, 139, ?",
@@ -290,24 +290,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"SSR (Microsatellites) and\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"SSR (Microsatellites) and\"?",
+      "sec": "Part II · English",
+      "qe": "Select the most appropriate ANTONYM of the word 'NOVICE' (used for the certification board):",
+      "qh": "Select the most appropriate ANTONYM of the word 'NOVICE' (used for the certification board):",
       "oe": [
-        "Vernalization)",
-        "Molecular Markers for MAS",
-        "Core Principle",
-        "located in"
+        "Specialist",
+        "A person new to a field",
+        "Veteran and expert",
+        "Master"
       ],
       "oh": [
-        "Vernalization)",
-        "Molecular Markers for MAS",
-        "Core Principle",
-        "located in"
+        "Specialist",
+        "A person new to a field",
+        "Veteran and expert",
+        "Master"
       ],
-      "a": 1,
-      "ee": "Correct answer: Molecular Markers for MAS (SSR (Microsatellites) and).",
-      "eh": "सही उत्तर: Molecular Markers for MAS (SSR (Microsatellites) and)।",
-      "sec": "Part II · English"
+      "a": 2,
+      "ee": "The opposite (antonym) of 'NOVICE' is 'Veteran and expert'.",
+      "eh": "The opposite (antonym) of 'NOVICE' is 'Veteran and expert'."
     },
     {
       "qe": "Find the next number in the series: 5, 15, 35, 65, 105, ?",
@@ -350,24 +350,24 @@
       "sec": "Part II · MS Office & Computer"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Class II Chemical Preservatives — KMS (Potassium.\nStatement II: Potato (1 — 4), Soybean (1:16),.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Class II Chemical Preservatives — KMS (Potassium।\nकथन II: Potato (1 — 4), Soybean (1:16),।",
+      "sec": "Part II · Static GK",
+      "qe": "Which sub-sector is highlighted by Economic Survey 2025-26 as a 'bright spot' contributing approximately 33% of Agricultural GVA with production reaching 367.72 million tonnes in 2024-25 (surpassing foodgrains)?",
+      "qh": "Which sub-sector is highlighted by Economic Survey 2025-26 as a 'bright spot' contributing approximately 33% of Agricultural GVA with production reaching 367.72 million tonnes in 2024-25 (surpassing foodgrains)?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "Plantation spices alone",
+        "Horticulture sector (up from 280.70 MT in 2013-14 to 367.72 MT in 2024-25)",
+        "Marine capture fisheries",
+        "Jute and cotton fibre crops"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "Plantation spices alone",
+        "Horticulture sector (up from 280.70 MT in 2013-14 to 367.72 MT in 2024-25)",
+        "Marine capture fisheries",
+        "Jute and cotton fibre crops"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "ee": "Horticulture accounts for ~33% of Agricultural GVA and reached 367.72 MT in 2024-25 (117.65 MT fruits, 217.80 MT vegetables, 35.29 MT other horticulture crops per PIB estimates).",
+      "eh": "Horticulture accounts for ~33% of Agricultural GVA and reached 367.72 MT in 2024-25 (117.65 MT fruits, 217.80 MT vegetables, 35.29 MT other horticulture crops per PIB estimates)."
     },
     {
       "qe": "Complete the number series: 8, 17, 35, 71, 143, ?",

@@ -50,64 +50,64 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Evaluate the following two statements (Agri Current Affairs):\nStatement I: = (1/3) × (6 × 6) × 10 = 120 cm³.  •  Q18 — (B) Amount = (75° / 360°) × 72,000 =.\nStatement II: Core Concept — Recognize 15625 = 125² (12×13 = 156, ends in 25)..",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Current Affairs):\nकथन I: = (1/3) × (6 × 6) × 10 = 120 cm³.  •  Q18 — (B) Amount = (75° / 360°) × 72,000 =।\nकथन II: Core Concept — Recognize 15625 = 125² (12×13 = 156, ends in 25).।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "[Quant] If 10 men finish a work in 12 days, in how many days will 15 men finish the same work?",
+      "qh": "[Quant] If 10 men finish a work in 12 days, in how many days will 15 men finish the same work?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "7 days",
+        "8 days",
+        "9 days",
+        "10 days"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "a": 3,
-      "ee": "Both statements are verified from Agri Current Affairs curriculum.",
-      "eh": "दोनों कथन Agri Current Affairs पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Area(ΔADE) — Area(Trapezium DBCE)..\nStatement II: ✓ Exam-Correct Usage — Despite heavy rainfall, the team discussed.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Area(ΔADE) — Area(Trapezium DBCE).।\nकथन II: ✓ Exam-Correct Usage — Despite heavy rainfall, the team discussed।",
-      "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
-    },
-    {
-      "qe": "Which Agri Current Affairs concept or standard is correctly defined as: \"2, 3, 5 ⇒ 3). Total prime factors (with\"?",
-      "qh": "Agri Current Affairs की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"2, 3, 5 ⇒ 3). Total prime factors (with\"?",
-      "oe": [
-        "Thimphu and currency is Ngultrum (pegged 1",
-        "bases (for 360",
-        "number series",
-        "− 46)"
-      ],
-      "oh": [
-        "Thimphu and currency is Ngultrum (pegged 1",
-        "bases (for 360",
-        "number series",
-        "− 46)"
+        "7 days",
+        "8 days",
+        "9 days",
+        "10 days"
       ],
       "a": 1,
-      "ee": "Correct answer: bases (for 360 (2, 3, 5 ⇒ 3). Total prime factors (with).",
-      "eh": "सही उत्तर: bases (for 360 (2, 3, 5 ⇒ 3). Total prime factors (with)।",
-      "sec": "Part II · Agri Current Affairs"
+      "ee": "M₁D₁ = M₂D₂ ⇒ 10 × 12 = 15 × D₂ ⇒ D₂ = 8 days.",
+      "eh": "M₁D₁ = M₂D₂ ⇒ 10 × 12 = 15 × D₂ ⇒ D₂ = 8 days."
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "A rectangular agricultural seed plot is 68 m long and 44 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 68 मीटर और चौड़ाई 44 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
+      "oe": [
+        "2948 sq. m",
+        "3060 sq. m",
+        "224 sq. m",
+        "2992 sq. m"
+      ],
+      "oh": [
+        "2948 sq. m",
+        "3060 sq. m",
+        "224 sq. m",
+        "2992 sq. m"
+      ],
+      "a": 3,
+      "ee": "Area of rectangle = Length × Breadth = 68 × 44 = 2992 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 68 × 44 = 2992 वर्ग मीटर।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Regarding installments directly via DBT.  •   & related General Knowledge & Science standards, identify the INCORRECTly matched pair:",
+      "qh": "installments directly via DBT.  •   और संबंधित General Knowledge & Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "oe": [
+        "Trap 4 — Circumcentre of a right triangle lies strictly at the",
+        "installments directly via DBT.  •  Q3 — (B) Bhutan's capital is Thimphu and currency",
+        "soils, bioclimate, and Length of Growing — Circumcentre of a right triangle lies strictly at the",
+        "<b>3 Land Revenue Systems — </b> <b>Permanent Settlement"
+      ],
+      "oh": [
+        "Trap 4 — Circumcentre of a right triangle lies strictly at the",
+        "installments directly via DBT.  •  Q3 — (B) Bhutan's capital is Thimphu and currency",
+        "soils, bioclimate, and Length of Growing — Circumcentre of a right triangle lies strictly at the",
+        "<b>3 Land Revenue Systems — </b> <b>Permanent Settlement"
+      ],
+      "a": 2,
+      "ee": "'soils, bioclimate, and Length of Growing Period (LGP).  •  Q2' is mismatched; its actual specification is: (C) LER = (32/40) +.",
+      "eh": "'soils, bioclimate, and Length of Growing Period (LGP).  •  Q2' गलत सुमेलित है; सही विवरण: (C) LER = (32/40) +।"
     },
     {
       "qe": "Person A can complete a field survey in 112 days and Person B can complete it in 336 days. In how many days will they complete it working together?",
@@ -130,24 +130,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: mung, arhar) — Bruchids lay white.\nStatement II: Core Concept — Verify 9² + 12² = 15² (3-4-5 triplet ×3)..",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: mung, arhar) — Bruchids lay white।\nकथन II: Core Concept — Verify 9² + 12² = 15² (3-4-5 triplet ×3).।",
+      "sec": "Part II · English",
+      "qe": "Select the correct option to complete the sentence:\n\"Several field assistants _____ balanced integrated nutrient management in the annual symposium.\"",
+      "qh": "Select the correct option to complete the sentence:\n\"Several field assistants _____ balanced integrated nutrient management in the annual symposium.\"",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "has recommended",
+        "recommending",
+        "have recommended",
+        "recommend"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "has recommended",
+        "recommending",
+        "have recommended",
+        "recommend"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · English"
+      "a": 2,
+      "ee": "Plural subject 'Several field assistants' requires plural verb 'have recommended'.",
+      "eh": "Plural subject 'Several field assistants' requires plural verb 'have recommended'."
     },
     {
       "qe": "A rectangular agricultural seed plot is 61 m long and 32 m wide. What is its area (in sq. m)?",
@@ -290,24 +290,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Concept — Only base unit digits matter: 4169 + 3337 − 7726..\nStatement II: Isotherm — Equal temperature  |  Isohel: Equal bright sunshine.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Concept — Only base unit digits matter: 4169 + 3337 − 7726.।\nकथन II: Isotherm — Equal temperature  |  Isohel: Equal bright sunshine।",
+      "sec": "Part II · Static GK",
+      "qe": "Regarding Problem (b) & related General Knowledge & Science standards, identify the INCORRECTly matched pair:",
+      "qh": "Problem (b) और संबंधित General Knowledge & Science मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "Problem (b) — If a farmer sells tomatoes at ₹24/kg and the city consumer",
+        "means working or studying late into the  — Low Cytokinin → Root formation",
+        "Trap 1 — In SI, 'doubles in 5 years' means triples in 10 years",
+        "High Auxin — Low Cytokinin → Root formation"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "Problem (b) — If a farmer sells tomatoes at ₹24/kg and the city consumer",
+        "means working or studying late into the  — Low Cytokinin → Root formation",
+        "Trap 1 — In SI, 'doubles in 5 years' means triples in 10 years",
+        "High Auxin — Low Cytokinin → Root formation"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "a": 1,
+      "ee": "'means working or studying late into the night.  •  Q15' is mismatched; its actual specification is: (B) Millennium has double.",
+      "eh": "'means working or studying late into the night.  •  Q15' गलत सुमेलित है; सही विवरण: (B) Millennium has double।"
     },
     {
       "qe": "Select the correct option to complete the sentence:\n\"The two hybrid varieties _____ a detailed soil health bulletin for the rabi review.\"",
@@ -390,24 +390,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Regarding </b> — 5 Writs & related MS Office & Computer standards, identify the INCORRECTly matched pair:",
-      "qh": "</b> — 5 Writs और संबंधित MS Office & Computer मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In breeding, which statement accurately describes 'Isopleth'?",
+      "qh": "breeding के संदर्भ में 'Isopleth' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "recommendation.  •  Q10 — 2 pairs (27, 189) & (81, 135)",
-        "Final Answer — 2 pairs (27, 189) & (81, 135)",
-        "</b> — 5 Writs — Habeas Corpus, Mandamus, Prohibition,",
-        "Exam-Hall Smart Method (15–20 Sec) — 108 km/h = 108 × 5/18 ="
+        "Equal depth/value (e.g., water table)  |",
+        "Art 21 Life, Art 21A Free Education 6–",
+        "How many grams of Carbendazim 50% WP are needed to",
+        "r = a/(2√3), R"
       ],
       "oh": [
-        "recommendation.  •  Q10 — 2 pairs (27, 189) & (81, 135)",
-        "Final Answer — 2 pairs (27, 189) & (81, 135)",
-        "</b> — 5 Writs — Habeas Corpus, Mandamus, Prohibition,",
-        "Exam-Hall Smart Method (15–20 Sec) — 108 km/h = 108 × 5/18 ="
+        "Equal depth/value (e.g., water table)  |",
+        "Art 21 Life, Art 21A Free Education 6–",
+        "How many grams of Carbendazim 50% WP are needed to",
+        "r = a/(2√3), R"
       ],
       "a": 0,
-      "ee": "'recommendation.  •  Q10' is mismatched; its actual specification is: (B) Lord Cornwallis introduced the Permanent.",
-      "eh": "'recommendation.  •  Q10' गलत सुमेलित है; सही विवरण: (B) Lord Cornwallis introduced the Permanent।",
-      "sec": "Part II · MS Office & Computer"
+      "ee": "Verified fact: Isopleth — Equal depth/value (e.g., water table)  |",
+      "eh": "सत्यापित तथ्य: Isopleth — Equal depth/value (e.g., water table)  |"
     },
     {
       "qe": "Find the Least Common Multiple (LCM) of 105 and 126.",
@@ -490,24 +490,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Which Static GK concept or standard is correctly defined as: \"Mass of dry soil solids per unit volume of\"?",
-      "qh": "Static GK की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Mass of dry soil solids per unit volume of\"?",
+      "sec": "Part II · Static GK",
+      "qe": "What is the unit digit of (32)^29?",
+      "qh": "(32)^29 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "%.  •  Q10",
-        "number series",
-        "Particle Density (PD)",
-        "visit.  •  Q20"
+        "6",
+        "7",
+        "2",
+        "0"
       ],
       "oh": [
-        "%.  •  Q10",
-        "number series",
-        "Particle Density (PD)",
-        "visit.  •  Q20"
+        "6",
+        "7",
+        "2",
+        "0"
       ],
       "a": 2,
-      "ee": "Correct answer: Particle Density (PD) (Mass of dry soil solids per unit volume of).",
-      "eh": "सही उत्तर: Particle Density (PD) (Mass of dry soil solids per unit volume of)।",
-      "sec": "Part II · Static GK"
+      "ee": "Cyclicity of 2 is 4. 29 mod 4 = 1 -> unit digit = 2.",
+      "eh": "इकाई अंक चक्र 4 है -> (32)^29 का इकाई अंक = 2।"
     },
     {
       "qe": "In a certain code language, 'SOILS' is coded as 'VRLOV'. How will 'FRUIT' be coded in the same language?",
@@ -650,24 +650,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agri Current Affairs):\nStatement I: Gravitational Water (0 to −1/3 bar) — Drains rapidly under.\nStatement II: rancidity.  •  Q11 — (B) Canola ('00') standards require <2% erucic acid in oil and.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Current Affairs):\nकथन I: Gravitational Water (0 to −1/3 bar) — Drains rapidly under।\nकथन II: rancidity.  •  Q11 — (B) Canola ('00') standards require <2% erucic acid in oil and।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Find the average of the five numbers: 52, 57, 62, 67, and 72.",
+      "qh": "पाँच संख्याओं 52, 57, 62, 67 और 72 का औसत ज्ञात कीजिए।",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "67",
+        "72",
+        "62",
+        "57"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "67",
+        "72",
+        "62",
+        "57"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Agri Current Affairs curriculum.",
-      "eh": "दोनों कथन Agri Current Affairs पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 2,
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 62.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 62।"
     },
     {
       "qe": "Choose the appropriate preposition to fill in the blank:\n\"One of the research fellows must deficient _____ available zinc and organic carbon.\"",
@@ -690,24 +690,24 @@
       "sec": "Part II · English"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: The 'It is high time / It is time' Rule — Always takes Simple.\nStatement II: Core Concept — Use ∠BOC = 2∠A and ∠BIC = 90° + ∠A/2..",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: The 'It is high time / It is time' Rule — Always takes Simple।\nकथन II: Core Concept — Use ∠BOC = 2∠A and ∠BIC = 90° + ∠A/2.।",
+      "sec": "Part II · Static GK",
+      "qe": "[GA] Which bank is the apex national cooperative development body headquartered in New Delhi that implements FPO and cooperative infrastructure schemes?",
+      "qh": "[GA] Which bank is the apex national cooperative development body headquartered in New Delhi that implements FPO and cooperative infrastructure schemes?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "NCDC (National Cooperative Development Corporation)",
+        "SIDBI",
+        "NHB",
+        "EXIM Bank"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "NCDC (National Cooperative Development Corporation)",
+        "SIDBI",
+        "NHB",
+        "EXIM Bank"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "a": 0,
+      "ee": "NCDC (statutory corporation under Ministry of Cooperation, HQ New Delhi) finances agricultural and rural cooperatives.",
+      "eh": "NCDC (statutory corporation under Ministry of Cooperation, HQ New Delhi) finances agricultural and rural cooperatives."
     },
     {
       "qe": "In a row of agriculture trainees, Ravi is 35th from the left end and 22th from the right end. How many trainees are in the row?",
@@ -850,44 +850,44 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Static GK):\nStatement I: Starter Dose of Nitrogen — Pulses still require a small basal.\nStatement II: Final Answer — 2 pairs (27, 189) & (81, 135).",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Static GK):\nकथन I: Starter Dose of Nitrogen — Pulses still require a small basal।\nकथन II: Final Answer — 2 pairs (27, 189) & (81, 135)।",
+      "sec": "Part II · Static GK",
+      "qe": "Under the 'GOBARdhan (Galvanizing Organic Bio-Agro Resources Dhan)' umbrella initiative coordinated by the Department of Drinking Water & Sanitation (MoJS), what is the core economic-environmental objective?",
+      "qh": "Under the 'GOBARdhan (Galvanizing Organic Bio-Agro Resources Dhan)' umbrella initiative coordinated by the Department of Drinking Water & Sanitation (MoJS), what is the core economic-environmental objective?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "Exporting raw cattle dung overseas as dry fuel",
+        "Converting biodegradable organic waste (cattle dung, agri-residue, municipal organic waste) into Compressed Biogas (CBG), biogas, and organic bio-slurry/fertilizer under a circular Waste-to-Wealth economy",
+        "Replacing all chemical urea factories by 2026",
+        "Providing free diesel tractors to dairy cooperatives"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Static GK curriculum.",
-      "eh": "दोनों कथन Static GK पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Concept — Let Initial Price = 100, Qty = 100 ⇒ Exp = 10,000..\nStatement II: ✗ Incorrect / Trap — He said, 'I visited IARI.' → He said that he visited.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Concept — Let Initial Price = 100, Qty = 100 ⇒ Exp = 10,000.।\nकथन II: ✗ Incorrect / Trap — He said, 'I visited IARI.' → He said that he visited।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Exporting raw cattle dung overseas as dry fuel",
+        "Converting biodegradable organic waste (cattle dung, agri-residue, municipal organic waste) into Compressed Biogas (CBG), biogas, and organic bio-slurry/fertilizer under a circular Waste-to-Wealth economy",
+        "Replacing all chemical urea factories by 2026",
+        "Providing free diesel tractors to dairy cooperatives"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "ee": "GOBARdhan drives India's Waste-to-Wealth circular economy by converting livestock dung and agri-waste into biogas/CBG and fermented organic manure (FOM), generating rural income and clean energy.",
+      "eh": "GOBARdhan drives India's Waste-to-Wealth circular economy by converting livestock dung and agri-waste into biogas/CBG and fermented organic manure (FOM), generating rural income and clean energy."
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Match List-I with List-II:\nList-I: A. Azadirachtin | B. Curbing ammonia volatilization and denit | C. Drip (Trickle) irrigation | D. Maintain iron in insoluble ferric form\nList-II: I. Placing USG 5-7 cm deep keeps NH4+ in the reduced zone awa | II. Under oxidized aerobic conditions, iron stays as insoluble | III. Azadirachtin (a limonoid triterpenoid from neem) disrupts  | IV. Drip irrigation delivers water directly to the root zone a",
+      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. एज़ाडिरेक्टिन | B. अमोनिया वाष्पीकरण और विनाइट्रीकरण घटाकर | C. टपक (Drip) सिंचाई | D. लौह को अघुलनशील फेरिक रूप में रखते हैं\nसूची-II: I. अपचयित क्षेत्र में 5-7 सेमी गहराई पर यूरिया रखने से NH4+ ऑ | II. वायवीय ऑक्सीकृत मृदा में लौह अघुलनशील Fe3+ (फेरिक) रूप में | III. नीम से प्राप्त एज़ाडिरेक्टिन निर्मोचन हार्मोन को बाधित करत | IV. टपक (ड्रिप) सिंचाई सीधे जड़ क्षेत्र में बूंद-बूंद जल देती",
+      "oe": [
+        "A-II, B-IV, C-I, D-III",
+        "A-III, B-I, C-IV, D-II",
+        "A-IV, B-III, C-II, D-I",
+        "A-I, B-II, C-III, D-IV"
+      ],
+      "oh": [
+        "A-II, B-IV, C-I, D-III",
+        "A-III, B-I, C-IV, D-II",
+        "A-IV, B-III, C-II, D-I",
+        "A-I, B-II, C-III, D-IV"
+      ],
+      "a": 1,
+      "ee": "Correct match: A-III (Azadirachtin), B-I (Curbing ammonia volatilization and denitrification), C-IV (Drip (Trickle) irrigation), D-II (Maintain iron in insoluble ferric form).",
+      "eh": "सही मिलान: A-III (एज़ाडिरेक्टिन), B-I (अमोनिया वाष्पीकरण और विनाइट्रीकरण घटाकर), C-IV (टपक (Drip) सिंचाई), D-II (लौह को अघुलनशील फेरिक रूप में रखते हैं)।"
     },
     {
       "qe": "Calculate the Compound Interest on Rs. 8500 at 10% per annum compounded annually for 2 years.",

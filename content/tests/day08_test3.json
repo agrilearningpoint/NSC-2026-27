@@ -30,44 +30,44 @@
       "sec": "Part I · Entomology"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Isopleth'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Isopleth' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Horticulture",
+      "qe": "For an inferior agricultural commodity (such as coarse millet replaced by wheat/rice as household earnings rise), the Income Elasticity of Demand (Ey) is strictly:",
+      "qh": "किसी निम्नस्तरीय (Inferior) कृषि वस्तु के लिए—जिसे आय बढ़ने पर उपभोक्ता बेहतर अनाज से प्रतिस्थापित कर देते हैं—मांग की आय लोच (Ey) कैसी होती है?",
       "oe": [
-        "Bread Wheat (Triticum",
-        "Integrate ICAR",
-        "Mrigal 20% : Common Carp 15%). Find exact fingerling",
-        "Equal depth/value (e.g., water table)  |"
+        "Greater than one",
+        "Equal to zero",
+        "Less than zero",
+        "Between zero and one"
       ],
       "oh": [
-        "Bread Wheat (Triticum",
-        "Integrate ICAR",
-        "Mrigal 20% : Common Carp 15%). Find exact fingerling",
-        "Equal depth/value (e.g., water table)  |"
+        "एक से अधिक",
+        "शून्य के बराबर",
+        "शून्य से कम",
+        "शून्य और एक के बीच"
       ],
-      "a": 3,
-      "ee": "Verified fact: Isopleth — Equal depth/value (e.g., water table)  |",
-      "eh": "सत्यापित तथ्य: Isopleth — Equal depth/value (e.g., water table)  |",
-      "sec": "Part I · Horticulture"
+      "a": 2,
+      "ee": "Income elasticity Ey < 0 for inferior goods (demand falls as income rises), 0 < Ey < 1 for necessities, and Ey > 1 for luxury goods.",
+      "eh": "निम्नस्तरीय वस्तुओं के लिए आय लोच ऋणात्मक (Ey < 0), आवश्यक वस्तुओं के लिए 0 से 1 के बीच और विलासिता वस्तुओं के लिए Ey > 1 होती है।"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Excessive nitrogen and shaded fields — Excessive nitrogen fertilization produces lush succulent foliage under humid/shaded canopies that strongly favors rice l.\nStatement II: Early blight (Alternaria solani) — Early blight (Alternaria solani) produces dry necrotic lesions with concentric ridges (target-board effect) on senescing.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Excessive nitrogen and shaded fields — Excessive nitrogen fertilization produces lush succulent foliage under humid/shaded canopies that strongly favors rice l।\nकथन II: Early blight (Alternaria solani) — Early blight (Alternaria solani) produces dry necrotic lesions with concentric ridges (target-board effect) on senescing।",
+      "sec": "Part I · Seed Science",
+      "qe": "Find the Least Common Multiple (LCM) of 24 and 56.",
+      "qh": "24 और 56 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "8",
+        "84",
+        "168",
+        "192"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "8",
+        "84",
+        "168",
+        "192"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 2,
+      "ee": "HCF(24, 56) = 8; LCM = (24 × 56) / 8 = 168.",
+      "eh": "LCM = (24 × 56) / 8 = 168।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -90,44 +90,44 @@
       "eh": "IMSCS के अनुसार प्रमाणित संकर कपास बीज के लिए न्यूनतम 75% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"TZ Test (Left) & Rolled Towel BP Assay\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"TZ Test (Left) & Rolled Towel BP Assay\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "Find the average of the five numbers: 53, 56, 59, 62, and 65.",
+      "qh": "पाँच संख्याओं 53, 56, 59, 62 और 65 का औसत ज्ञात कीजिए।",
       "oe": [
-        "Allopolyploidy & Crop Evolution",
-        "Fig 1.4",
-        "Essentiality",
-        "Solution"
+        "59",
+        "62",
+        "56",
+        "65"
       ],
       "oh": [
-        "Allopolyploidy & Crop Evolution",
-        "Fig 1.4",
-        "Essentiality",
-        "Solution"
+        "59",
+        "62",
+        "56",
+        "65"
       ],
-      "a": 1,
-      "ee": "Correct answer: Fig 1.4 (TZ Test (Left) & Rolled Towel BP Assay).",
-      "eh": "सही उत्तर: Fig 1.4 (TZ Test (Left) & Rolled Towel BP Assay)।",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 59.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 59।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Isotach — Equal wind speed  |  Isoneph: Equal cloud cover  |.\nStatement II: Core Principle — Few/Little = Almost None (negative) | A few/A little.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Isotach — Equal wind speed  |  Isoneph: Equal cloud cover  |।\nकथन II: Core Principle — Few/Little = Almost None (negative) | A few/A little।",
+      "sec": "Part I · Soil Science",
+      "qe": "In protected cultivation, a naturally ventilated polyhouse maintains cooling during hot Indian summers mainly through top/side roll-up insect-net vents and:",
+      "qh": "संरक्षित खेती में प्राकृतिक रूप से हवादार पॉलीहाउस गर्म भारतीय गर्मियों में शीर्ष/पार्श्व वेंट के साथ मुख्यतः किसके द्वारा तापमान नियंत्रित करता है?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Direct geothermal pipes",
+        "Mechanical ammonia chillers",
+        "Thermal buoyancy stack effect",
+        "Liquid nitrogen misting"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "प्रत्यक्ष भू-तापीय पाइप",
+        "यांत्रिक अमोनिया चिलर",
+        "ऊष्मीय उत्प्लावन स्टैक प्रभाव",
+        "द्रव नाइट्रोजन मिस्टिंग"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Soil Science"
+      "a": 2,
+      "ee": "Naturally ventilated polyhouses rely on the stack (chimney) effect—hot air rises and exits ridge vents while cooler air enters side vents—supplemented by shade nets and foggers.",
+      "eh": "प्राकृतिक हवादार पॉलीहाउस में गर्म हवा ऊपर उठकर शीर्ष वेंट से बाहर निकलती है (स्टैक प्रभाव) और पार्श्व वेंट से ठंडी हवा प्रवेश करती है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -150,84 +150,84 @@
       "eh": "वास्तविक मान = (शुद्धता % × अंकुरण %) / 100 = (96 × 85) / 100 = 81.6%।"
     },
     {
-      "qe": "Regarding Three Subspecies of Rice & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Three Subspecies of Rice और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Agronomy",
+      "qe": "In Everett M. Rogers' classical 5-stage Innovation Adoption Process, which exact sequence do farmers follow from first hearing of a technology to full use?",
+      "qh": "एवरेट एम. रोजर्स की क्लासिक 5-चरणीय नवाचार अंगीकरण प्रक्रिया में किसान किसी तकनीक को सुनने से लेकर पूर्ण उपयोग तक किस क्रम का पालन करते हैं?",
       "oe": [
-        "<b>Parliament & President — </b> Parliament = President + Rajya",
-        "Three Subspecies of Rice — Indica (tropical India, tall, awnless),",
-        "<b>Alloys — </b> Brass = Cu + Zn; Bronze = Cu + Sn; Solder = Pb",
-        "Core Concept — </b> Brass = Cu + Zn; Bronze = Cu + Sn; Solder = Pb"
+        "Evaluation, Awareness, Interest, Trial, Adoption",
+        "Interest, Awareness, Trial, Evaluation, Adoption",
+        "Awareness, Trial, Interest, Adoption, Evaluation",
+        "Awareness, Interest, Evaluation, Trial, Adoption"
       ],
       "oh": [
-        "<b>Parliament & President — </b> Parliament = President + Rajya",
-        "Three Subspecies of Rice — Indica (tropical India, tall, awnless),",
-        "<b>Alloys — </b> Brass = Cu + Zn; Bronze = Cu + Sn; Solder = Pb",
-        "Core Concept — </b> Brass = Cu + Zn; Bronze = Cu + Sn; Solder = Pb"
+        "मूल्यांकन, जागरूकता, रुचि, परीक्षण, अंगीकरण",
+        "रुचि, जागरूकता, परीक्षण, मूल्यांकन, अंगीकरण",
+        "जागरूकता, परीक्षण, रुचि, अंगीकरण, मूल्यांकन",
+        "जागरूकता, रुचि, मूल्यांकन, परीक्षण, अंगीकरण"
       ],
       "a": 3,
-      "ee": "'Core Concept' is mismatched; its actual specification is: 72 = 8 × 9 (co-prime). Last 3 digits 87y must be.",
-      "eh": "'Core Concept' गलत सुमेलित है; सही विवरण: 72 = 8 × 9 (co-prime). Last 3 digits 87y must be।",
-      "sec": "Part I · Agronomy"
+      "ee": "Rogers' 5 adoption stages follow the mnemonic AIETA: Awareness → Interest → Evaluation → Trial → Adoption.",
+      "eh": "रोजर्स के 5 अंगीकरण चरण (AIETA): जागरूकता → रुचि → मूल्यांकन → परीक्षण → अंगीकरण।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Organic Matter & C'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Organic Matter & C' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Consider the following pairs of Indian Seed Certification classes and their mandatory tag colours under the Seeds Act, 1966:\nI. Breeder Seed — Golden Yellow (12 × 6 cm)\nII. Foundation Seed — White (15 × 7.5 cm)\nIII. Certified Seed — Azur Blue (15 × 7.5 cm)\nIV. Truthfully Labelled (TL) Seed — Opal Green\nWhich of the pairs given above are correctly matched?",
+      "qh": "Consider the following pairs of Indian Seed Certification classes and their mandatory tag colours under the Seeds Act, 1966:\nI. Breeder Seed — Golden Yellow (12 × 6 cm)\nII. Foundation Seed — White (15 × 7.5 cm)\nIII. Certified Seed — Azur Blue (15 × 7.5 cm)\nIV. Truthfully Labelled (TL) Seed — Opal Green\nWhich of the pairs given above are correctly matched?",
       "oe": [
-        "Bread Wheat (Triticum",
-        "N Ratio: Soil Organic Matter (%) = Organic",
-        "</b> Brass = Cu + Zn; Bronze = Cu + Sn; Solder = Pb",
-        "Shortcut: CP/MP ="
+        "Only I and II",
+        "Only II and III",
+        "Only I, III and IV",
+        "All I, II, III and IV"
       ],
       "oh": [
-        "Bread Wheat (Triticum",
-        "N Ratio: Soil Organic Matter (%) = Organic",
-        "</b> Brass = Cu + Zn; Bronze = Cu + Sn; Solder = Pb",
-        "Shortcut: CP/MP ="
+        "Only I and II",
+        "Only II and III",
+        "Only I, III and IV",
+        "All I, II, III and IV"
       ],
-      "a": 1,
-      "ee": "Verified fact: Organic Matter & C — N Ratio: Soil Organic Matter (%) = Organic",
-      "eh": "सत्यापित तथ्य: Organic Matter & C — N Ratio: Soil Organic Matter (%) = Organic",
-      "sec": "Part I · Seed Science"
+      "a": 3,
+      "ee": "All four seed tag colour pairings are standard Indian Minimum Seed Certification Standards (IMSCS): Breeder = Golden Yellow, Foundation = White, Certified = Azur Blue, Truthfully Labelled = Opal Green (Registered = Purple).",
+      "eh": "All four seed tag colour pairings are standard Indian Minimum Seed Certification Standards (IMSCS): Breeder = Golden Yellow, Foundation = White, Certified = Azur Blue, Truthfully Labelled = Opal Green (Registered = Purple)."
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Mandatory for hybrid cotton, castor, musk melon, and\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Mandatory for hybrid cotton, castor, musk melon, and\"?",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Which dwarfing rootstock is the cornerstone of modern high-density apple orcharding worldwide, reducing tree vigor to about 25–30% of standard seedling size?",
+      "qh": "कौन सा बौना मूलवृंत विश्वभर में आधुनिक सघन सेब बागवानी का आधार है, जो वृक्ष का आकार मानक बीजू पौधे का लगभग 25–30% रखता है?",
       "oe": [
-        "Pasteurization Standards",
-        "Core Concept",
-        "Test (GOT)",
-        "Exam-Hall Smart Method (15–20 Sec)"
+        "M-9 (Malling 9)",
+        "M-25 (Malling 25)",
+        "Antonovka seedling",
+        "Crab apple stock"
       ],
       "oh": [
-        "Pasteurization Standards",
-        "Core Concept",
-        "Test (GOT)",
-        "Exam-Hall Smart Method (15–20 Sec)"
-      ],
-      "a": 2,
-      "ee": "Correct answer: Test (GOT) (Mandatory for hybrid cotton, castor, musk melon, and).",
-      "eh": "सही उत्तर: Test (GOT) (Mandatory for hybrid cotton, castor, musk melon, and)।",
-      "sec": "Part I · Genetics & Breeding"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Mango Spongy Tissue — Major export menace in Alphonso.\nStatement II: <b>Key Dates — </b> Constituent Assembly 1st meeting = 9 Dec.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Mango Spongy Tissue — Major export menace in Alphonso।\nकथन II: <b>Key Dates — </b> Constituent Assembly 1st meeting = 9 Dec।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "M-9 (मॉलिंग 9)",
+        "M-25 (मॉलिंग 25)",
+        "एंटोनोव्का बीजू",
+        "क्रैब एप्पल स्टॉक"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Entomology"
+      "ee": "M-9 (and M-27 ultra-dwarf) are classic dwarfing apple rootstocks enabling 1,000–3,000 trees/ha on trellis support; M-25 and Antonovka are vigorous rootstocks.",
+      "eh": "M-9 (और अति-बौना M-27) सेब के प्रमुख बौने मूलवृंत हैं जो सघन बागवानी में प्रयुक्त होते हैं; M-25 व एंटोनोव्का प्रबल मूलवृंत हैं।"
+    },
+    {
+      "sec": "Part I · Entomology",
+      "qe": "In Entomology, which statement accurately describes 'Section 5'?",
+      "qh": "Entomology के संदर्भ में 'Section 5' के लिए कौन-सा कथन सही है?",
+      "oe": [
+        "IMSCS prescribes 3 m",
+        "Single-stem (tomato) or 2-to-4-stem (capsicum) pruning with vertical trellising optimizes light, air circulation, fruit size, and verti",
+        "Notification of",
+        "9, 19, 30, 42, 55, ? →"
+      ],
+      "oh": [
+        "IMSCS prescribes 3 m",
+        "Single-stem (tomato) or 2-to-4-stem (capsicum) pruning with vertical trellising optimizes light, air circulation, fruit size, and verti",
+        "Notification of",
+        "9, 19, 30, 42, 55, ? →"
+      ],
+      "a": 2,
+      "ee": "Verified fact: Section 5 — Notification of",
+      "eh": "सत्यापित तथ्य: Section 5 — Notification of"
     },
     {
       "qe": "Regarding Dr. C.T. Patel & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
@@ -250,44 +250,44 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Exam Questions)'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Exam Questions)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Which statutory agency established in 1963 is the nodal Government of India undertaking responsible for nationwide production and distribution of Foundation and Certified seeds?",
+      "qh": "Which statutory agency established in 1963 is the nodal Government of India undertaking responsible for nationwide production and distribution of Foundation and Certified seeds?",
       "oe": [
-        "N-Serve (Nitrapyrin), DCD",
-        "Mrigal 20% : Common Carp 15%). Find exact fingerling",
-        "Samrupa (Feb 2009 — world's 1st cloned",
-        "Soil pH (coined by S.P.L."
+        "National Seeds Corporation (NSC)",
+        "Food Corporation of India (FCI)",
+        "CWC",
+        "APEDA"
       ],
       "oh": [
-        "N-Serve (Nitrapyrin), DCD",
-        "Mrigal 20% : Common Carp 15%). Find exact fingerling",
-        "Samrupa (Feb 2009 — world's 1st cloned",
-        "Soil pH (coined by S.P.L."
+        "National Seeds Corporation (NSC)",
+        "Food Corporation of India (FCI)",
+        "CWC",
+        "APEDA"
       ],
-      "a": 2,
-      "ee": "Verified fact: Exam Questions) — Samrupa (Feb 2009 — world's 1st cloned",
-      "eh": "सत्यापित तथ्य: Exam Questions) — Samrupa (Feb 2009 — world's 1st cloned",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "National Seeds Corporation (NSC) was established in 1963 under MoA&FW to develop India's organized seed industry.",
+      "eh": "National Seeds Corporation (NSC) was established in 1963 under MoA&FW to develop India's organized seed industry."
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"</b> Vienna Convention (1985) →\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"</b> Vienna Convention (1985) →\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "Find the Simple Interest on Rs. 2000 at 15% per annum for 5 years.",
+      "qh": "Rs. 2000 पर 15% वार्षिक ब्याज की दर से 5 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
-        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP — PLANT BREEDING METHODS",
-        "<b>Ozone Protection",
-        "Rule 1",
-        "Multi-Storey / Multi-Tier Cropping"
+        "Rs. 1800",
+        "Rs. 1500",
+        "Rs. 1620",
+        "Rs. 1450"
       ],
       "oh": [
-        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP — PLANT BREEDING METHODS",
-        "<b>Ozone Protection",
-        "Rule 1",
-        "Multi-Storey / Multi-Tier Cropping"
+        "Rs. 1800",
+        "Rs. 1500",
+        "Rs. 1620",
+        "Rs. 1450"
       ],
       "a": 1,
-      "ee": "Correct answer: <b>Ozone Protection (</b> Vienna Convention (1985) →).",
-      "eh": "सही उत्तर: <b>Ozone Protection (</b> Vienna Convention (1985) →)।",
-      "sec": "Part I · Seed Science"
+      "ee": "SI = (P × R × T)/100 = (2000 × 15 × 5)/100 = Rs. 1500.",
+      "eh": "साधारण ब्याज = (2000 × 15 × 5)/100 = Rs. 1500।"
     },
     {
       "qe": "In Seed Science, which statement accurately describes 'Potassium (K⁺)'?",
@@ -310,64 +310,64 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Exam-Hall Smart Method (15–20 Sec) — Area(ΔADE) : Area(ΔABC).\nStatement II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — PLANT BREEDING METHODS — SELF & CROSS-POLLI.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Exam-Hall Smart Method (15–20 Sec) — Area(ΔADE) : Area(ΔABC)।\nकथन II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — PLANT BREEDING METHODS — SELF & CROSS-POLLI।",
+      "sec": "Part I · Seed Science",
+      "qe": "What is 15% of 1200?",
+      "qh": "1200 का 15% कितना होगा?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "215",
+        "180",
+        "195",
+        "160"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "215",
+        "180",
+        "195",
+        "160"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "15% of 1200 = (15/100) × 1200 = 180.",
+      "eh": "1200 × 15/100 = 180।"
     },
     {
-      "qe": "Evaluate the following two statements (Agronomy):\nStatement I: Complex aromatic ring polymers — Humus consists of recalcitrant, cross-linked aromatic polyphenol and quinone polymers tightly complexed with clay minera.\nStatement II: J.L. Jensen (1888) — Danish scientist J.L. Jensen (1888) developed hot water treatment for loose smut of wheat and barley, later simplified i.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agronomy):\nकथन I: Complex aromatic ring polymers — Humus consists of recalcitrant, cross-linked aromatic polyphenol and quinone polymers tightly complexed with clay minera।\nकथन II: J.L. Jensen (1888) — Danish scientist J.L. Jensen (1888) developed hot water treatment for loose smut of wheat and barley, later simplified i।",
+      "sec": "Part I · Agronomy",
+      "qe": "What is 18% of 300?",
+      "qh": "300 का 18% कितना होगा?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "34",
+        "89",
+        "69",
+        "54"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Agronomy curriculum.",
-      "eh": "दोनों कथन Agronomy पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "Regarding Acid Soil Reclamation & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Acid Soil Reclamation और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
-      "oe": [
-        "Colchicine — Colchicine (from",
-        "Rule 1 — All Excel formulas start",
-        "Acid Soil Reclamation — Agricultural Lime (CaCO₃) neutralizes",
-        "Trap 3 — All Excel formulas start"
-      ],
-      "oh": [
-        "Colchicine — Colchicine (from",
-        "Rule 1 — All Excel formulas start",
-        "Acid Soil Reclamation — Agricultural Lime (CaCO₃) neutralizes",
-        "Trap 3 — All Excel formulas start"
+        "34",
+        "89",
+        "69",
+        "54"
       ],
       "a": 3,
-      "ee": "'Trap 3' is mismatched; its actual specification is: Every rectangle inscribed in a circle is cyclic, and its.",
-      "eh": "'Trap 3' गलत सुमेलित है; सही विवरण: Every rectangle inscribed in a circle is cyclic, and its।",
-      "sec": "Part I · Seed Science"
+      "ee": "18% of 300 = (18/100) × 300 = 54.",
+      "eh": "300 × 18/100 = 54।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "An agricultural sprayer is marked at Rs. 4400 and sold at a discount of 12%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 4400 है और इसे 12% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
+      "oe": [
+        "Rs. 3872",
+        "Rs. 3842",
+        "Rs. 3912",
+        "Rs. 4340"
+      ],
+      "oh": [
+        "Rs. 3872",
+        "Rs. 3842",
+        "Rs. 3912",
+        "Rs. 4340"
+      ],
+      "a": 0,
+      "ee": "SP = MP × (100 − 12)/100 = 4400 × 88/100 = Rs. 3872.",
+      "eh": "विक्रय मूल्य = 4400 × 88/100 = Rs. 3872।"
     },
     {
       "qe": "In Entomology, which statement accurately describes 'Early blight (Alternaria solani)'?",
@@ -390,24 +390,24 @@
       "sec": "Part I · Entomology"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"</b> Battle of Buxar (Hector\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"</b> Battle of Buxar (Hector\"?",
+      "sec": "Part I · Agronomy",
+      "qe": "In Agronomy, which statement accurately describes 'Hypersensitive response'?",
+      "qh": "Agronomy के संदर्भ में 'Hypersensitive response' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "<b>Parliament & President",
-        "<b>Plassey (1757) & Buxar (1764)",
-        "✓ Exam-Correct Usage",
-        "Ctrl + Z"
+        "Sardar (Lucknow-49 / L-49) was selected by Dr. G.S. Cheema from Allahabad Safeda seedlings in Pune (1927) and is India's most widely gr",
+        "Hypersensitive Response (HR) sacrifices a few host cells at the entry point via programmed cell death, starving obligate biotrophs like",
+        "AIF offers 3% p.a. interest subvention on loans up to Rs 2 crore for a maximum period of 7 years, plus CGTMSE credit guarantee coverage",
+        "Dicer cleaves dsRNA into short interfering RNAs (siRNAs), which guide the RISC complex to degrade complementary target mRNA molecules."
       ],
       "oh": [
-        "<b>Parliament & President",
-        "<b>Plassey (1757) & Buxar (1764)",
-        "✓ Exam-Correct Usage",
-        "Ctrl + Z"
+        "Sardar (Lucknow-49 / L-49) was selected by Dr. G.S. Cheema from Allahabad Safeda seedlings in Pune (1927) and is India's most widely gr",
+        "Hypersensitive Response (HR) sacrifices a few host cells at the entry point via programmed cell death, starving obligate biotrophs like",
+        "AIF offers 3% p.a. interest subvention on loans up to Rs 2 crore for a maximum period of 7 years, plus CGTMSE credit guarantee coverage",
+        "Dicer cleaves dsRNA into short interfering RNAs (siRNAs), which guide the RISC complex to degrade complementary target mRNA molecules."
       ],
       "a": 1,
-      "ee": "Correct answer: <b>Plassey (1757) & Buxar (1764) (</b> Battle of Buxar (Hector).",
-      "eh": "सही उत्तर: <b>Plassey (1757) & Buxar (1764) (</b> Battle of Buxar (Hector)।",
-      "sec": "Part I · Agronomy"
+      "ee": "Verified fact: Hypersensitive response — Hypersensitive Response (HR) sacrifices a few host cells at the entry point via programmed cell death, starving obligate biotrophs like rusts and powdery mildews.",
+      "eh": "सत्यापित तथ्य: Hypersensitive response — Hypersensitive Response (HR) sacrifices a few host cells at the entry point via programmed cell death, starving obligate biotrophs like rusts and powdery mildews."
     },
     {
       "qe": "Person A can complete a field survey in 24 days and Person B can complete it in 48 days. In how many days will they complete it working together?",
@@ -490,24 +490,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Allopolyploidy & Crop Evolution — Bread Wheat (Triticum.\nStatement II: Primary Macronutrients (3) — N, P, K | Secondary.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Allopolyploidy & Crop Evolution — Bread Wheat (Triticum।\nकथन II: Primary Macronutrients (3) — N, P, K | Secondary।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Which seed class carries a Golden Yellow tag issued directly by the breeder?",
+      "qh": "Which seed class carries a Golden Yellow tag issued directly by the breeder?",
       "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "Foundation Seed",
+        "Breeder Seed",
+        "Truthful Seed",
+        "Nucleus Seed"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "Foundation Seed",
+        "Breeder Seed",
+        "Truthful Seed",
+        "Nucleus Seed"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 1,
+      "ee": "Breeder Seed carries a Golden Yellow tag signed by the producing breeder/institution rather than an SSCA certification tag.",
+      "eh": "Breeder Seed carries a Golden Yellow tag signed by the producing breeder/institution rather than an SSCA certification tag."
     },
     {
       "qe": "A farmer walks 30 m towards East, then turns and walks 40 m towards North. What is the shortest distance from the starting point?",
@@ -590,24 +590,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Regarding agricultural statistics & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "agricultural statistics और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part II · Static GK",
+      "qe": "[ARD] Which meteorological instrument measures Relative Humidity (RH) using wet-bulb and dry-bulb thermometers?",
+      "qh": "[ARD] Which meteorological instrument measures Relative Humidity (RH) using wet-bulb and dry-bulb thermometers?",
       "oe": [
-        "Primary Macronutrients (3) — 50% pore space).",
-        "agricultural statistics — 1 Cotton bale = 170 kg lint; 1 Jute/Mesta bale = 180 kg fibre.",
-        "soil water, and 25% soil air (50% solids — 50% pore space).",
-        "oryzae — Xanthomonas oryzae"
+        "Anemometer",
+        "Psychrometer / Hygrometer",
+        "Barometer",
+        "Lysimeter"
       ],
       "oh": [
-        "Primary Macronutrients (3) — 50% pore space).",
-        "agricultural statistics — 1 Cotton bale = 170 kg lint; 1 Jute/Mesta bale = 180 kg fibre.",
-        "soil water, and 25% soil air (50% solids — 50% pore space).",
-        "oryzae — Xanthomonas oryzae"
+        "Anemometer",
+        "Psychrometer / Hygrometer",
+        "Barometer",
+        "Lysimeter"
       ],
-      "a": 0,
-      "ee": "'Primary Macronutrients (3)' is mismatched; its actual specification is: N, P, K | Secondary.",
-      "eh": "'Primary Macronutrients (3)' गलत सुमेलित है; सही विवरण: N, P, K | Secondary।",
-      "sec": "Part II · Static GK"
+      "a": 1,
+      "ee": "A Psychrometer (Assmann/Sling) measures dry- and wet-bulb temperatures to compute Relative Humidity; a Lysimeter measures evapotranspiration.",
+      "eh": "A Psychrometer (Assmann/Sling) measures dry- and wet-bulb temperatures to compute Relative Humidity; a Lysimeter measures evapotranspiration."
     }
   ]
 }

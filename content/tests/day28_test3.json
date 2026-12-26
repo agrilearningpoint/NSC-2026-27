@@ -10,104 +10,104 @@
   "duration_seconds": 1620,
   "questions": [
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Composites) — Integrate ICAR.\nStatement II: Artificial Insemination (AI) Exact Specs — Frozen semen straws.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Composites) — Integrate ICAR।\nकथन II: Artificial Insemination (AI) Exact Specs — Frozen semen straws।",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "In plant disease epidemiology (Vanderplank, 1963), a 'Compound Interest Disease' (polycyclic epidemic such as late blight of potato or wheat stem rust) is characterized by:",
+      "qh": "पादप रोग महामारी विज्ञान (वैंडरप्लैंक, 1963) में 'चक्रवृद्धि ब्याज रोग' (बहुचक्रीय महामारी, जैसे आलू का पछेती झुलसा) की प्रमुख विशेषता क्या है?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Single cycle per season",
+        "Linear progress curve",
+        "Soil-borne inoculum only",
+        "Multiple secondary cycles"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: <b>Mirrors & Lenses — </b> <b>Concave Mirror</b> = shaving.\nStatement II: → Ans — Cuttack, Odisha (ICAR-.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: <b>Mirrors & Lenses — </b> <b>Concave Mirror</b> = shaving।\nकथन II: → Ans — Cuttack, Odisha (ICAR-।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "प्रति मौसम एकल चक्र",
+        "रैखिक रोग प्रगति वक्र",
+        "केवल मृदा-जनित इनोकुलम",
+        "अनेक द्वितीयक संक्रमण चक्र"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "ee": "Polycyclic (compound interest) diseases undergo multiple repeating generations within one season (sigmoid progress curve), whereas monocyclic (simple interest, e.g., smuts, vascular wilts) complete one cycle.",
+      "eh": "बहुचक्रीय (चक्रवृद्धि ब्याज) रोगों में एक ही मौसम में अनेक द्वितीयक संक्रमण चक्र चलते हैं, जबकि एकचक्रीय रोगों (कंडुआ, उकठा) में केवल एक चक्र होता है।"
     },
     {
-      "qe": "Which Agronomy concept or standard is correctly defined as: \"Available K ratings (as elemental K): Low < 108 kg/ha (or < 118/120 kg K2O/ha), Medium 108–280 kg K/ha, High > 280 kg K/ha. Available P (elementa\"?",
-      "qh": "Agronomy की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Available K ratings (as elemental K): Low < 108 kg/ha (or < 118/120 kg K2O/ha), Medium 108–280 kg K/ha, High > 280 kg K/ha. Available P (elementa\"?",
+      "sec": "Part I · Agronomy",
+      "qe": "Find the Simple Interest on Rs. 14000 at 5% per annum for 3 years.",
+      "qh": "Rs. 14000 पर 5% वार्षिक ब्याज की दर से 3 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
-        "Average Variable Cost",
-        "Complete life cycle at high salinity",
-        "108 to 280 kg K/ha",
-        "It combined radish tops with cabbage roots"
+        "Rs. 2220",
+        "Rs. 2800",
+        "Rs. 2100",
+        "Rs. 2050"
       ],
       "oh": [
-        "Average Variable Cost",
-        "Complete life cycle at high salinity",
-        "108 to 280 kg K/ha",
-        "It combined radish tops with cabbage roots"
+        "Rs. 2220",
+        "Rs. 2800",
+        "Rs. 2100",
+        "Rs. 2050"
       ],
       "a": 2,
-      "ee": "Correct answer: 108 to 280 kg K/ha (Available K ratings (as elemental K): Low < 108 kg/ha (or < 118/120 kg K2O/ha), Medium 108–280 kg K/ha, High > 280 kg K/ha. Available P (elemental): Low < 10, Medium 10–25, High > 25 kg/ha.).",
-      "eh": "सही उत्तर: 108 to 280 kg K/ha (Available K ratings (as elemental K): Low < 108 kg/ha (or < 118/120 kg K2O/ha), Medium 108–280 kg K/ha, High > 280 kg K/ha. Available P (elemental): Low < 10, Medium 10–25, High > 25 kg/ha.)।",
-      "sec": "Part I · Agronomy"
+      "ee": "SI = (P × R × T)/100 = (14000 × 5 × 3)/100 = Rs. 2100.",
+      "eh": "साधारण ब्याज = (14000 × 5 × 3)/100 = Rs. 2100।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Cytokinin — Low Auxin → Shoot formation (Caulogenesis);.\nStatement II: <b>INC Founding (1885) — </b> Founded by A.O. Hume in Bombay;.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Cytokinin — Low Auxin → Shoot formation (Caulogenesis);।\nकथन II: <b>INC Founding (1885) — </b> Founded by A.O. Hume in Bombay;।",
+      "sec": "Part I · Agronomy",
+      "qe": "A rectangular agricultural seed plot is 42 m long and 46 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 42 मीटर और चौड़ाई 46 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "1886 sq. m",
+        "1974 sq. m",
+        "1932 sq. m",
+        "176 sq. m"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: series — 7, 15, 24, 34, 45, ? →.\nStatement II: Countries Geography — Physiography, Rivers, Climate.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: series — 7, 15, 24, 34, 45, ? →।\nकथन II: Countries Geography — Physiography, Rivers, Climate।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "1886 sq. m",
+        "1974 sq. m",
+        "1932 sq. m",
+        "176 sq. m"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "Area of rectangle = Length × Breadth = 42 × 46 = 1932 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 42 × 46 = 1932 वर्ग मीटर।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the primary operational difference between a Hydraulic Knapsack Sprayer and an Ultra-Low Volume (ULV) Sprayer?",
+      "qh": "What is the primary operational difference between a Hydraulic Knapsack Sprayer and an Ultra-Low Volume (ULV) Sprayer?",
+      "oe": [
+        "ULV sprayers apply more than 1,000 litres/ha of water whereas knapsack sprayers apply under 2 litres/ha",
+        "ULV sprayers deliver concentrated oil-based droplets at <5 litres/ha using a rotary atomizer, whereas hydraulic knapsack sprayers apply high-volume sprays (200-500 litres/ha)",
+        "ULV sprayers operate strictly by bullock traction while knapsack sprayers require 540 rpm PTO",
+        "Both sprayers use identical droplet sizes (>500 microns) and identical water volumes"
+      ],
+      "oh": [
+        "ULV sprayers apply more than 1,000 litres/ha of water whereas knapsack sprayers apply under 2 litres/ha",
+        "ULV sprayers deliver concentrated oil-based droplets at <5 litres/ha using a rotary atomizer, whereas hydraulic knapsack sprayers apply high-volume sprays (200-500 litres/ha)",
+        "ULV sprayers operate strictly by bullock traction while knapsack sprayers require 540 rpm PTO",
+        "Both sprayers use identical droplet sizes (>500 microns) and identical water volumes"
+      ],
+      "a": 1,
+      "ee": "ULV sprayers produce very fine uniform droplets (50-100 microns) at <5 L/ha (ideal for water-scarce regions/locust control), whereas high-volume hydraulic knapsack sprayers apply 200-500 L/ha.",
+      "eh": "ULV sprayers produce very fine uniform droplets (50-100 microns) at <5 L/ha (ideal for water-scarce regions/locust control), whereas high-volume hydraulic knapsack sprayers apply 200-500 L/ha."
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Find the Least Common Multiple (LCM) of 90 and 126.",
+      "qh": "90 और 126 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
+      "oe": [
+        "18",
+        "315",
+        "720",
+        "630"
+      ],
+      "oh": [
+        "18",
+        "315",
+        "720",
+        "630"
+      ],
+      "a": 3,
+      "ee": "HCF(90, 126) = 18; LCM = (90 × 126) / 18 = 630.",
+      "eh": "LCM = (90 × 126) / 18 = 630।"
     },
     {
       "qe": "In Seed Science, which statement accurately describes 'Seed'?",
@@ -130,304 +130,304 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: losses — Puddling destroys soil.\nStatement II: Alauddin Khilji — strict Market Control,.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: losses — Puddling destroys soil।\nकथन II: Alauddin Khilji — strict Market Control,।",
+      "sec": "Part I · Seed Science",
+      "qe": "RSC above what limit makes irrigation water unsuitable?",
+      "qh": "RSC above what limit makes irrigation water unsuitable?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "0.5 meq/L",
+        "1.25 meq/L",
+        "2.0 meq/L",
+        "2.5 meq/L"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Trap 2 — Always check whether parallel chords are on the SAME.\nStatement II: (PMA) — PMA and ABA close stomata;.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Trap 2 — Always check whether parallel chords are on the SAME।\nकथन II: (PMA) — PMA and ABA close stomata;।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "0.5 meq/L",
+        "1.25 meq/L",
+        "2.0 meq/L",
+        "2.5 meq/L"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Plant Physiology"
+      "ee": "RSC > 2.5 meq/L is unsuitable due to high sodicity risk.",
+      "eh": "RSC > 2.5 meq/L is unsuitable due to high sodicity risk."
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — SEED TESTING — SAMPLING, PURITY, MOISTURE,.\nStatement II: Remainder r) — Leaves remainder r.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — SEED TESTING — SAMPLING, PURITY, MOISTURE,।\nकथन II: Remainder r) — Leaves remainder r।",
+      "sec": "Part I · Plant Physiology",
+      "qe": "A grain merchant buys a seed lot for Rs. 2050 and sells it at a profit of 40%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 2050 में बीज खरीदकर 40% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Rs. 2825",
+        "Rs. 2870",
+        "Rs. 2930",
+        "Rs. 2450"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Genetics & Breeding"
-    },
-    {
-      "qe": "In Horticulture, which statement accurately describes 'Protects nitrogenase from free O2'?",
-      "qh": "Horticulture के संदर्भ में 'Protects nitrogenase from free O2' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "Nitrogenase (Mo–Fe protein complex) is irreversibly inactivated by free O2; leghaemoglobin acts as an oxygen scavenger/buffer, keeping ",
-        "Banana Bunchy Top Virus (BBTV) is persistently transmitted by banana aphid (Pentalonia nigronervosa) and causes classic Morse-code stre",
-        "13, 27, 42, 58,",
-        "PMA and ABA close stomata;"
-      ],
-      "oh": [
-        "Nitrogenase (Mo–Fe protein complex) is irreversibly inactivated by free O2; leghaemoglobin acts as an oxygen scavenger/buffer, keeping ",
-        "Banana Bunchy Top Virus (BBTV) is persistently transmitted by banana aphid (Pentalonia nigronervosa) and causes classic Morse-code stre",
-        "13, 27, 42, 58,",
-        "PMA and ABA close stomata;"
-      ],
-      "a": 0,
-      "ee": "Verified fact: Protects nitrogenase from free O2 — Nitrogenase (Mo–Fe protein complex) is irreversibly inactivated by free O2; leghaemoglobin acts as an oxygen scavenger/buffer, keeping free O2 ultra-low while delivering O2 for respiration.",
-      "eh": "सत्यापित तथ्य: Protects nitrogenase from free O2 — Nitrogenase (Mo–Fe protein complex) is irreversibly inactivated by free O2; leghaemoglobin acts as an oxygen scavenger/buffer, keeping free O2 ultra-low while delivering O2 for respiration.",
-      "sec": "Part I · Horticulture"
-    },
-    {
-      "qe": "Which Genetics & Breeding concept or standard is correctly defined as: \"Azadirachtin acts as a potent antifeedant, repellent, oviposition deterrent, and insect growth regulator (IGR) that disrupts ecdysone release and\"?",
-      "qh": "Genetics & Breeding की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Azadirachtin acts as a potent antifeedant, repellent, oviposition deterrent, and insect growth regulator (IGR) that disrupts ecdysone release and\"?",
-      "oe": [
-        "Zinc deficiency",
-        "Dry warm days with cool nights",
-        "Whiteflies, aphids, and leafminers",
-        "Antifeedant and ecdysone antagonist"
-      ],
-      "oh": [
-        "Zinc deficiency",
-        "Dry warm days with cool nights",
-        "Whiteflies, aphids, and leafminers",
-        "Antifeedant and ecdysone antagonist"
-      ],
-      "a": 3,
-      "ee": "Correct answer: Antifeedant and ecdysone antagonist (Azadirachtin acts as a potent antifeedant, repellent, oviposition deterrent, and insect growth regulator (IGR) that disrupts ecdysone release and moulting without harming most predators.).",
-      "eh": "सही उत्तर: Antifeedant and ecdysone antagonist (Azadirachtin acts as a potent antifeedant, repellent, oviposition deterrent, and insect growth regulator (IGR) that disrupts ecdysone release and moulting without harming most predators.)।",
-      "sec": "Part I · Genetics & Breeding"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: ✗ Incorrect / Trap — Mixing up 'Credible' (trustworthy) and.\nStatement II: Past (V2) when followed by a subject! Example — It is high time.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: ✗ Incorrect / Trap — Mixing up 'Credible' (trustworthy) and।\nकथन II: Past (V2) when followed by a subject! Example — It is high time।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Plant Pathology"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Composite Sample Preparation — Collect 15–20 V-shaped furrow.\nStatement II: Exam-Hall Smart Method (15–20 Sec) — Zeros in 125! = ⌊125/5⌋ +.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Composite Sample Preparation — Collect 15–20 V-shaped furrow।\nकथन II: Exam-Hall Smart Method (15–20 Sec) — Zeros in 125! = ⌊125/5⌋ +।",
-      "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "Rs. 2825",
+        "Rs. 2870",
+        "Rs. 2930",
+        "Rs. 2450"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "SP = CP × (100 + 40)/100 = 2050 × 140/100 = Rs. 2870.",
+      "eh": "SP = 2050 × 140/100 = Rs. 2870।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Trap 3 — When a train crosses a seated passenger in another.\nStatement II: Tmin)/2] − Tbase. Base temperature (Tbase) — Wheat/Barley = 4.5–.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Trap 3 — When a train crosses a seated passenger in another।\nकथन II: Tmin)/2] − Tbase. Base temperature (Tbase) — Wheat/Barley = 4.5–।",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Which of the following statements accurately describes 'Oryctes Nudivirus (OrNV)' in CUET PG Agriculture?",
+      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'ओराइक्टिस न्यूडीवायरस (OrNV)' के बारे में कौन-सा कथन सही है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Main plots receive hard-to-change/bulky factors (tillage, irrigation) tested with lower precision; Sub-plots receive factors requiring highe",
+        "Biotic potential (intrinsic rate of natural increase, r) represents maximum reproductive capacity; realized growth is bounded by environment",
+        "Oryctes rhinoceros Nudivirus (formerly Baculovirus oryctes) released via infected adult beetles + Metarhizium anisopliae applied in manure p",
+        "Imbibition is the first essential step of seed germination (proteins imbibe most water > starch > cellulose), generating enormous imbibition"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Genetics & Breeding"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: km — By Pythagoras theorem — sqrt(4² + 3²) = sqrt(25) = 5 km..\nStatement II: <b>Recent Landmark Amendments — </b> <b>101st</b> (GST,.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: km — By Pythagoras theorem — sqrt(4² + 3²) = sqrt(25) = 5 km.।\nकथन II: <b>Recent Landmark Amendments — </b> <b>101st</b> (GST,।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "Evaluate the following two statements (Genetics & Breeding):\nStatement I: Average Variable Cost — Shut-down point in the short run occurs where Price = minimum Average Variable Cost (AVC). Fixed costs are sunk in the s.\nStatement II: Mouthparts) — Integrate ICAR.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Genetics & Breeding):\nकथन I: Average Variable Cost — Shut-down point in the short run occurs where Price = minimum Average Variable Cost (AVC). Fixed costs are sunk in the s।\nकथन II: Mouthparts) — Integrate ICAR।",
-      "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Genetics & Breeding curriculum.",
-      "eh": "दोनों कथन Genetics & Breeding पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Genetics & Breeding"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: number series — 20, 41, 63, 86,.\nStatement II: Burma) — Vavilov identified the Indo-.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: number series — 20, 41, 63, 86,।\nकथन II: Burma) — Vavilov identified the Indo-।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Genetics & Breeding"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Stale Seedbed Technique — Irrigating the prepared field.\nStatement II: SOIL CHEMISTRY — CLAY MINERALS, CEC, SOIL pH &.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Stale Seedbed Technique — Irrigating the prepared field।\nकथन II: SOIL CHEMISTRY — CLAY MINERALS, CEC, SOIL pH &।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Exam-Hall Smart Method (15–20 Sec) — Ratio Shortcut: Qty Ratio.\nStatement II: Western Disturbances (Dec – Feb) — Extra-tropical.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Exam-Hall Smart Method (15–20 Sec) — Ratio Shortcut: Qty Ratio।\nकथन II: Western Disturbances (Dec – Feb) — Extra-tropical।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: ✗ Incorrect / Trap — She gave me an useful advice about the exam..\nStatement II: Wilting Point — Available water.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: ✗ Incorrect / Trap — She gave me an useful advice about the exam.।\nकथन II: Wilting Point — Available water।",
-      "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "मुख्य प्लॉट में जुताई/सिंचाई जैसे स्थूल कारक तथा उप-प्लॉट में अधिक सटीकता चाहने वाले कारक (किस्में/उर्वरक) रखे जाते हैं।",
+        "जैविक क्षमता (r) आदर्श परिस्थितियों में अधिकतम प्रजनन दर दर्शाती है, जबकि वास्तविक वृद्धि पर्यावरणीय प्रतिरोध व वहन क्षमता (K) से सीमित होती",
+        "ओराइक्टिस न्यूडीवायरस (पूर्व नाम बैकुलोवायरस ओराइक्टिस), खाद गड्ढों में मेटाराइज़ियम और राइनोल्योर ट्रैप इसका प्रमुख जैव-प्रबंधन है।",
+        "अंतःशोषण (Imbibition) बीज अंकुरण का पहला चरण है; इसमें प्रोटीन सर्वाधिक और सेल्यूलोज सबसे कम जल सोखता है।"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "Oryctes Nudivirus (OrNV): Oryctes rhinoceros Nudivirus (formerly Baculovirus oryctes) released via infected adult beetles + Metarhizium anisopliae applied in manure pits + Rhinollure pheromone traps form the core IPM package.",
+      "eh": "ओराइक्टिस न्यूडीवायरस (OrNV): ओराइक्टिस न्यूडीवायरस (पूर्व नाम बैकुलोवायरस ओराइक्टिस), खाद गड्ढों में मेटाराइज़ियम और राइनोल्योर ट्रैप इसका प्रमुख जैव-प्रबंधन है।"
     },
     {
-      "qe": "Which Static GK concept or standard is correctly defined as: \"Yield of BOTH crops equals their\"?",
-      "qh": "Static GK की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Yield of BOTH crops equals their\"?",
+      "sec": "Part I · Horticulture",
+      "qe": "Evaluate the algebraic expression: (41 + 12)² − (41 − 12)².",
+      "qh": "बीजगणितीय व्यंजक (41 + 12)² − (41 − 12)² का मान ज्ञात कीजिए।",
       "oe": [
-        "Net discount = 20 + 10 − (20×10)/100 = 30 − 2 = 28%.  •  Q4",
-        "Sushruta & Charaka",
-        "Companion Cropping",
-        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE G"
+        "3650",
+        "1968",
+        "1944",
+        "2050"
       ],
       "oh": [
-        "Net discount = 20 + 10 − (20×10)/100 = 30 − 2 = 28%.  •  Q4",
-        "Sushruta & Charaka",
-        "Companion Cropping",
-        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE G"
+        "3650",
+        "1968",
+        "1944",
+        "2050"
       ],
-      "a": 2,
-      "ee": "Correct answer: Companion Cropping (Yield of BOTH crops equals their).",
-      "eh": "सही उत्तर: Companion Cropping (Yield of BOTH crops equals their)।",
-      "sec": "Part II · Static GK"
+      "a": 1,
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 41 × 12 = 1968.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 41 × 12 = 1968।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Which mango hybrids were specifically bred to combine Alphonso's fruit quality with complete freedom from spongy tissue disorder?",
+      "qh": "अल्फांसो की फल गुणवत्ता को स्पंजी ऊतक विकार से पूर्ण मुक्ति के साथ जोड़ने हेतु कौन से आम संकर विशेष रूप से विकसित किए गए?",
+      "oe": [
+        "Amrapali and Mallika",
+        "Kesar and Totapuri",
+        "Langra and Chausa",
+        "Ratna and Arka Anmol"
+      ],
+      "oh": [
+        "आम्रपाली और मल्लिका",
+        "केसर और तोतापुरी",
+        "लंगड़ा और चौसा",
+        "रत्ना और अर्का अनमोल"
+      ],
+      "a": 3,
+      "ee": "Ratna (Neelum × Alphonso), Arka Anmol (Alphonso × Janardhan Pasand), and Arka Puneet (Alphonso × Banganapalli) are free from spongy tissue.",
+      "eh": "रत्ना (नीलम × अल्फांसो), अर्का अनमोल और अर्का पुनीत स्पंजी ऊतक विकार से मुक्त उत्कृष्ट संकर किस्में हैं।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "In C3 plants, what is the primary physiological reason for the rapid decline in net photosynthesis above 30–35°C?",
+      "qh": "C3 पौधों में 30–35°C से अधिक तापमान पर शुद्ध प्रकाश-संश्लेषण में तीव्र गिरावट का प्रमुख दैहिक कारण क्या है?",
+      "oe": [
+        "Stomata stay locked wide open",
+        "Chlorophyll freezes in stroma",
+        "PEP carboxylase denatures at 30°C",
+        "CO2 solubility drops more than O2"
+      ],
+      "oh": [
+        "रंध्र पूर्णतः खुले रह जाते हैं",
+        "स्ट्रोमा में क्लोरोफिल जम जाता है",
+        "PEP कार्बोक्सिलेस 30°C पर नष्ट होता है",
+        "O2 की तुलना में CO2 घुलनशीलता अधिक घटती है"
+      ],
+      "a": 3,
+      "ee": "As temperature rises, the dissolved CO2/O2 ratio declines and RuBisCO's relative affinity for O2 rises, dramatically increasing photorespiratory carbon loss in C3 species.",
+      "eh": "तापमान बढ़ने पर जल में O2 की अपेक्षा CO2 की घुलनशीलता अधिक घटती है और RuBisCO की O2 बंधुता बढ़ती है, जिससे प्रकाश-श्वसन तेजी से बढ़ता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Find the average of the five numbers: 213, 216, 219, 222, and 225.",
+      "qh": "पाँच संख्याओं 213, 216, 219, 222 और 225 का औसत ज्ञात कीजिए।",
+      "oe": [
+        "219",
+        "216",
+        "225",
+        "222"
+      ],
+      "oh": [
+        "219",
+        "216",
+        "225",
+        "222"
+      ],
+      "a": 0,
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 219.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 219।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "The genetic distance between two closely linked genes is routinely underestimated in two-point test crosses unless corrected by mapping functions because of undetected:",
+      "qh": "दो-बिंदु परीक्षण क्रॉस में दो सहलग्न जीनों के बीच की आनुवंशिक दूरी सामान्यतः वास्तविक से कम आंकी जाती है क्योंकि इसमें कौन सी घटना अनदेखी रह जाती है?",
+      "oe": [
+        "Somatic deletions",
+        "Single crossovers",
+        "Point mutations",
+        "Double crossovers"
+      ],
+      "oh": [
+        "कायिक विलोपन",
+        "एकल क्रॉसओवर",
+        "बिंदु उत्परिवर्तन",
+        "दोहरे क्रॉसओवर"
+      ],
+      "a": 3,
+      "ee": "An even number of crossovers (double crossovers) between two markers restores parental allele combinations, masking recombination unless an intermediate marker is scored.",
+      "eh": "दो जीनों के बीच दोहरा क्रॉसओवर (Double crossover) पुनः पैतृक संयोजन बना देता है, जिससे दूरी कम आंकी जाती है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "A rectangular agricultural seed plot is 47 m long and 38 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 47 मीटर और चौड़ाई 38 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
+      "oe": [
+        "1833 sq. m",
+        "170 sq. m",
+        "1748 sq. m",
+        "1786 sq. m"
+      ],
+      "oh": [
+        "1833 sq. m",
+        "170 sq. m",
+        "1748 sq. m",
+        "1786 sq. m"
+      ],
+      "a": 3,
+      "ee": "Area of rectangle = Length × Breadth = 47 × 38 = 1786 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 47 × 38 = 1786 वर्ग मीटर।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Regarding Problem & related soil standards, identify the INCORRECTly matched pair:",
+      "qh": "Problem और संबंधित soil मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "oe": [
+        "Problem — A wheat crop produces 5,000 kg/ha grain and 6,000 kg/ha straw",
+        "Core Principle — </b> CCEA approves minimum",
+        "Plastic Film Mulch — Black polythene completely blocks sunlight",
+        "<b>Kharif & Rabi MSP 2026–27 — </b> CCEA approves minimum"
+      ],
+      "oh": [
+        "Problem — A wheat crop produces 5,000 kg/ha grain and 6,000 kg/ha straw",
+        "Core Principle — </b> CCEA approves minimum",
+        "Plastic Film Mulch — Black polythene completely blocks sunlight",
+        "<b>Kharif & Rabi MSP 2026–27 — </b> CCEA approves minimum"
+      ],
+      "a": 1,
+      "ee": "'Core Principle' is mismatched; its actual specification is: Use 'asked' + if/whether (Yes/No) or WH-word +.",
+      "eh": "'Core Principle' गलत सुमेलित है; सही विवरण: Use 'asked' + if/whether (Yes/No) or WH-word +।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Find the Simple Interest on Rs. 7000 at 4% per annum for 5 years.",
+      "qh": "Rs. 7000 पर 4% वार्षिक ब्याज की दर से 5 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "oe": [
+        "Rs. 1520",
+        "Rs. 1680",
+        "Rs. 1350",
+        "Rs. 1400"
+      ],
+      "oh": [
+        "Rs. 1520",
+        "Rs. 1680",
+        "Rs. 1350",
+        "Rs. 1400"
+      ],
+      "a": 3,
+      "ee": "SI = (P × R × T)/100 = (7000 × 4 × 5)/100 = Rs. 1400.",
+      "eh": "साधारण ब्याज = (7000 × 4 × 5)/100 = Rs. 1400।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Mango and rubber seeds that cannot withstand drying/freezing are:",
+      "qh": "Mango and rubber seeds that cannot withstand drying/freezing are:",
+      "oe": [
+        "Recalcitrant",
+        "Dormant",
+        "Hybrid",
+        "Breeder"
+      ],
+      "oh": [
+        "Recalcitrant",
+        "Dormant",
+        "Hybrid",
+        "Breeder"
+      ],
+      "a": 0,
+      "ee": "Recalcitrant seeds lose viability if dried below ~20–30% moisture.",
+      "eh": "Recalcitrant seeds lose viability if dried below ~20–30% moisture."
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "In hybrid seed production using Cytoplasmic Genetic Male Sterility (CGMS), what are the exact roles of A-line, B-line, and R-line?",
+      "qh": "In hybrid seed production using Cytoplasmic Genetic Male Sterility (CGMS), what are the exact roles of A-line, B-line, and R-line?",
+      "oe": [
+        "A-line = Male sterile female; B-line = Maintainer; R-line = Restorer of fertility",
+        "A-line = Maintainer; B-line = Restorer; R-line = Female parent",
+        "All three are identical inbred clones",
+        "A-line = Pollinator; B-line = Weed check; R-line = Rootstock"
+      ],
+      "oh": [
+        "A-line = Male sterile female; B-line = Maintainer; R-line = Restorer of fertility",
+        "A-line = Maintainer; B-line = Restorer; R-line = Female parent",
+        "All three are identical inbred clones",
+        "A-line = Pollinator; B-line = Weed check; R-line = Rootstock"
+      ],
+      "a": 0,
+      "ee": "Three-line hybrid seed system: A-line (CMS female) × B-line (isogenic maintainer) multiplies A-line; A-line × R-line (fertility restorer) produces commercial fertile F1 hybrid seed.",
+      "eh": "Three-line hybrid seed system: A-line (CMS female) × B-line (isogenic maintainer) multiplies A-line; A-line × R-line (fertility restorer) produces commercial fertile F1 hybrid seed."
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which apex cooperative marketing federation (established 2 October 1958) serves as the central nodal agency for procuring pulses, oilseeds, and copra under the Price Support Scheme (PSS) and managing the Price Stabilisation Fund (PSF)?",
+      "qh": "Which apex cooperative marketing federation (established 2 October 1958) serves as the central nodal agency for procuring pulses, oilseeds, and copra under the Price Support Scheme (PSS) and managing the Price Stabilisation Fund (PSF)?",
+      "oe": [
+        "IFFCO",
+        "NAFED (National Agricultural Cooperative Marketing Federation of India)",
+        "KRIBHCO",
+        "CWC"
+      ],
+      "oh": [
+        "IFFCO",
+        "NAFED (National Agricultural Cooperative Marketing Federation of India)",
+        "KRIBHCO",
+        "CWC"
+      ],
+      "a": 1,
+      "ee": "NAFED (est. 2 Oct 1958, HQ New Delhi) is the primary central agency under PM-AASHA's Price Support Scheme (PSS) for pulses/oilseeds/copra and buffer operations under PSF.",
+      "eh": "NAFED (est. 2 Oct 1958, HQ New Delhi) is the primary central agency under PM-AASHA's Price Support Scheme (PSS) for pulses/oilseeds/copra and buffer operations under PSF."
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "NABARD was established on 12 July 1982 on the recommendation of which committee?",
+      "qh": "नाबार्ड (NABARD) की स्थापना 12 जुलाई 1982 को किस समिति की सिफारिश पर की गई थी?",
+      "oe": [
+        "Narasimham Committee",
+        "B. Sivaraman Committee (CRAFICARD)",
+        "Kelkar Committee",
+        "Urjit Patel Committee"
+      ],
+      "oh": [
+        "नरसिंहम समिति",
+        "बी. शिवरामन समिति (CRAFICARD)",
+        "केलकर समिति",
+        "उर्जित पटेल समिति"
+      ],
+      "a": 1,
+      "ee": "NABARD (HQ: Mumbai) was created on 12 July 1982 following the B. Sivaraman Committee (1979) recommendation.",
+      "eh": "नाबार्ड की स्थापना बी. शिवरामन समिति की सिफारिश पर 12 जुलाई 1982 को हुई।"
     },
     {
       "qe": "A farmer walks 8 m towards West, then turns and walks 15 m towards South. What is the shortest distance from the starting point?",
@@ -570,44 +570,44 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agri Current Affairs):\nStatement I: × 180° = (8 − 2) × 180° = 1080°.  •  Q17 — (C) Standard identity: when a + b + c.\nStatement II: power of 5 — Zeros = ⌊n/5⌋ + ⌊n/25⌋ + ⌊n/125⌋ + ... (e.g., in.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Current Affairs):\nकथन I: × 180° = (8 − 2) × 180° = 1080°.  •  Q17 — (C) Standard identity: when a + b + c।\nकथन II: power of 5 — Zeros = ⌊n/5⌋ + ⌊n/25⌋ + ⌊n/125⌋ + ... (e.g., in।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "[Computer] In MS Excel, what error code appears when a formula attempts to divide a number by zero or an empty cell?",
+      "qh": "[Computer] In MS Excel, what error code appears when a formula attempts to divide a number by zero or an empty cell?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "#NAME?",
+        "#VALUE!",
+        "#DIV/0!",
+        "#N/A"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "#NAME?",
+        "#VALUE!",
+        "#DIV/0!",
+        "#N/A"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Agri Current Affairs curriculum.",
-      "eh": "दोनों कथन Agri Current Affairs पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 2,
+      "ee": "Excel returns #DIV/0! on division by zero; #REF! marks deleted cell references, #NAME? unrecognized function names, and #N/A missing lookup matches.",
+      "eh": "Excel returns #DIV/0! on division by zero; #REF! marks deleted cell references, #NAME? unrecognized function names, and #N/A missing lookup matches."
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: ₹12,000 — Investment ratio = 45 — 60 = 3:4. B's share = (4/7) ×.\nStatement II: number series — 4, 9, 15, 22, 30, ?.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: ₹12,000 — Investment ratio = 45 — 60 = 3:4. B's share = (4/7) ×।\nकथन II: number series — 4, 9, 15, 22, 30, ?।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "A sum of Rs. 1920 is divided between Ram and Shyam in the ratio 5 : 7. Find Ram's share.",
+      "qh": "Rs. 1920 की राशि को राम और श्याम के बीच 5 : 7 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Rs. 640",
+        "Rs. 960",
+        "Rs. 1120",
+        "Rs. 800"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Rs. 640",
+        "Rs. 960",
+        "Rs. 1120",
+        "Rs. 800"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 3,
+      "ee": "Ram's share = (5/(5+7)) × 1920 = Rs. 800.",
+      "eh": "राम का हिस्सा = (5/12) × 1920 = Rs. 800।"
     }
   ]
 }

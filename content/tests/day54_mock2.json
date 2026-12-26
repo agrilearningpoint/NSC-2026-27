@@ -30,24 +30,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: 2 revolutions and 4 strokes — A 4-stroke engine completes suction, compression, power, and exhaust in 4 piston strokes = 2 crankshaft revolutions (720.\nStatement II: 98.44 percent — Recurrent parent genome recovery after n backcrosses = [1 - (1/2)^(n+1)] × 100. For BC5 (n=5): [1 - 1/64] × 100 = 63/64 .",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: 2 revolutions and 4 strokes — A 4-stroke engine completes suction, compression, power, and exhaust in 4 piston strokes = 2 crankshaft revolutions (720।\nकथन II: 98.44 percent — Recurrent parent genome recovery after n backcrosses = [1 - (1/2)^(n+1)] × 100. For BC5 (n=5): [1 - 1/64] × 100 = 63/64 ।",
+      "sec": "Part I · Seed Science",
+      "qe": "A sum of Rs. 1750 is divided between Ram and Shyam in the ratio 3 : 7. Find Ram's share.",
+      "qh": "Rs. 1750 की राशि को राम और श्याम के बीच 3 : 7 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Rs. 700",
+        "Rs. 525",
+        "Rs. 350",
+        "Rs. 1225"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Rs. 700",
+        "Rs. 525",
+        "Rs. 350",
+        "Rs. 1225"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Ram's share = (3/(3+7)) × 1750 = Rs. 525.",
+      "eh": "राम का हिस्सा = (3/10) × 1750 = Rs. 525।"
     },
     {
       "qe": "Find the Simple Interest on Rs. 4500 at 12% per annum for 6 years.",
@@ -130,24 +130,24 @@
       "sec": "Part I · Entomology"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'Khirnee (Manilkara hexandra)'?",
-      "qh": "Soil Science के संदर्भ में 'Khirnee (Manilkara hexandra)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "Why should wide-angled scaffold crotches (45°–60° from the main trunk) be selected over narrow-angled crotches (<30°) during tree training?",
+      "qh": "वृक्ष सधाई के दौरान संकीर्ण कोण (<30°) वाली शाखाओं की अपेक्षा चौड़े कोण (45°–60°) वाली मुख्य शाखाओं का चयन क्यों किया जाता है?",
       "oe": [
-        "PM-KISAN provides",
-        "All Excel formulas start",
-        "Ph1 (Pairing homoeologous 1 on 5BL) suppresses pairing between related A, B, and D chromosomes so bread wheat forms 21 regular bivalent",
-        "Khirnee/Rayan (Manilkara hexandra) gives long-lived, productive sapota trees; Z. rotundifolia is rootstock for ber; Pyrus pashia (Kaint"
+        "Narrow crotches block xylem water flow completely",
+        "Wide crotches resist splitting under heavy fruit load",
+        "Wide crotches prevent all leaf photosynthesis",
+        "Narrow crotches cannot produce any flower buds"
       ],
       "oh": [
-        "PM-KISAN provides",
-        "All Excel formulas start",
-        "Ph1 (Pairing homoeologous 1 on 5BL) suppresses pairing between related A, B, and D chromosomes so bread wheat forms 21 regular bivalent",
-        "Khirnee/Rayan (Manilkara hexandra) gives long-lived, productive sapota trees; Z. rotundifolia is rootstock for ber; Pyrus pashia (Kaint"
+        "संकीर्ण कोण जाइलम जल प्रवाह पूर्णतः रोकते हैं",
+        "चौड़े कोण भारी फल भार में फटने से बचाते हैं",
+        "चौड़े कोण सभी पत्ती प्रकाश-संश्लेषण रोकते हैं",
+        "संकीर्ण कोण कोई पुष्प कलिका नहीं बना सकते"
       ],
-      "a": 3,
-      "ee": "Verified fact: Khirnee (Manilkara hexandra) — Khirnee/Rayan (Manilkara hexandra) gives long-lived, productive sapota trees; Z. rotundifolia is rootstock for ber; Pyrus pashia (Kainth) is rootstock for pear.",
-      "eh": "सत्यापित तथ्य: Khirnee (Manilkara hexandra) — Khirnee/Rayan (Manilkara hexandra) gives long-lived, productive sapota trees; Z. rotundifolia is rootstock for ber; Pyrus pashia (Kainth) is rootstock for pear.",
-      "sec": "Part I · Soil Science"
+      "a": 1,
+      "ee": "Narrow crotches (<30°) trap included bark between trunk and limb, creating structurally weak unions prone to splitting under heavy crop loads or storms.",
+      "eh": "संकीर्ण कोण (<30°) में छाल दबने से जोड़ कमजोर होता है और भारी फल भार या आँधी में शाखा फट जाती है, जबकि 45°–60° का जोड़ मजबूत होता है।"
     },
     {
       "qe": "Evaluate the algebraic expression: (9 + 19)² − (9 − 19)².",
@@ -170,24 +170,24 @@
       "sec": "Part I · Plant Pathology"
     },
     {
-      "qe": "Evaluate the following two statements (Horticulture):\nStatement I: Jasmonic acid and ethylene pathway — Unlike SA-dependent SAR, ISR induced by root-colonizing PGPR relies on Jasmonic Acid (JA) and Ethylene (ET) signaling wi.\nStatement II: PPV&FR ACT 2001 & FARMERS' RIGHTS — DUS Testing: Distinctness,.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Horticulture):\nकथन I: Jasmonic acid and ethylene pathway — Unlike SA-dependent SAR, ISR induced by root-colonizing PGPR relies on Jasmonic Acid (JA) and Ethylene (ET) signaling wi।\nकथन II: PPV&FR ACT 2001 & FARMERS' RIGHTS — DUS Testing: Distinctness,।",
+      "sec": "Part I · Horticulture",
+      "qe": "A rectangular agricultural seed plot is 34 m long and 61 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 34 मीटर और चौड़ाई 61 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "2108 sq. m",
+        "2013 sq. m",
+        "190 sq. m",
+        "2074 sq. m"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "2108 sq. m",
+        "2013 sq. m",
+        "190 sq. m",
+        "2074 sq. m"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Horticulture curriculum.",
-      "eh": "दोनों कथन Horticulture पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Horticulture"
+      "a": 3,
+      "ee": "Area of rectangle = Length × Breadth = 34 × 61 = 2074 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 34 × 61 = 2074 वर्ग मीटर।"
     },
     {
       "qe": "A sum of Rs. 175 is divided between Ram and Shyam in the ratio 2 : 5. Find Ram's share.",
@@ -250,44 +250,44 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Ovule Fate — Outer integument.\nStatement II: DSPQ — Each letter shifts +1.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Ovule Fate — Outer integument।\nकथन II: DSPQ — Each letter shifts +1।",
+      "sec": "Part I · Seed Science",
+      "qe": "An agricultural sprayer is marked at Rs. 4400 and sold at a discount of 5%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 4400 है और इसे 5% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "Rs. 4375",
+        "Rs. 4180",
+        "Rs. 4150",
+        "Rs. 4220"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "Rs. 4375",
+        "Rs. 4180",
+        "Rs. 4150",
+        "Rs. 4220"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "SP = MP × (100 − 5)/100 = 4400 × 95/100 = Rs. 4180.",
+      "eh": "विक्रय मूल्य = 4400 × 95/100 = Rs. 4180।"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: 10:1 to 12:1 — Humus in cultivated mineral soils stabilizes at a C:N ratio of 10:1 to 12:1, whereas bacteria are ~5:1, fungi ~10:1, leg.\nStatement II: Male) — Hybrid Rice 8:2 or 6:2;.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: 10:1 to 12:1 — Humus in cultivated mineral soils stabilizes at a C:N ratio of 10:1 to 12:1, whereas bacteria are ~5:1, fungi ~10:1, leg।\nकथन II: Male) — Hybrid Rice 8:2 or 6:2;।",
+      "sec": "Part I · Seed Science",
+      "qe": "In Seed Science, which statement accurately describes 'Transmits shortwave sunlight and traps longwave heat'?",
+      "qh": "Seed Science के संदर्भ में 'Transmits shortwave sunlight and traps longwave heat' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Clear polyethylene creates a greenhouse effect by transmitting shortwave solar radiation directly to the soil surface while trapping ou",
+        "Excess CO3²⁻ and HCO3⁻ precipitate Ca2+ and Mg2+ as insoluble carbonates, increasing the relative proportion of Na+ (SAR) and inducing",
+        "SELF & CROSS-POLLI",
+        "Current Ratio = Current Assets / Current Liabilities (measures short-term liquidity); Net Capital Ratio = Total Assets / Total Liabilit"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Clear polyethylene creates a greenhouse effect by transmitting shortwave solar radiation directly to the soil surface while trapping ou",
+        "Excess CO3²⁻ and HCO3⁻ precipitate Ca2+ and Mg2+ as insoluble carbonates, increasing the relative proportion of Na+ (SAR) and inducing",
+        "SELF & CROSS-POLLI",
+        "Current Ratio = Current Assets / Current Liabilities (measures short-term liquidity); Net Capital Ratio = Total Assets / Total Liabilit"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "Verified fact: Transmits shortwave sunlight and traps longwave heat — Clear polyethylene creates a greenhouse effect by transmitting shortwave solar radiation directly to the soil surface while trapping outgoing longwave heat and moisture.",
+      "eh": "सत्यापित तथ्य: Transmits shortwave sunlight and traps longwave heat — Clear polyethylene creates a greenhouse effect by transmitting shortwave solar radiation directly to the soil surface while trapping outgoing longwave heat and moisture."
     },
     {
       "qe": "Evaluate the algebraic expression: (14 + 4)² − (14 − 4)².",
@@ -450,24 +450,24 @@
       "sec": "Part I · Plant Pathology"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: 77 percent — Walkley-Black oxidizes about 77% of total organic carbon using heat of dilution alone, so a recovery correction factor o.\nStatement II: Chytridiomycota — Chytridiomycota (chytrids like Synchytrium endobioticum and Olpidium) are true fungi (chitin walls) uniquely retaining a.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: 77 percent — Walkley-Black oxidizes about 77% of total organic carbon using heat of dilution alone, so a recovery correction factor o।\nकथन II: Chytridiomycota — Chytridiomycota (chytrids like Synchytrium endobioticum and Olpidium) are true fungi (chitin walls) uniquely retaining a।",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the unit digit of (23)^98?",
+      "qh": "(23)^98 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "1",
+        "2",
+        "0",
+        "9"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "1",
+        "2",
+        "0",
+        "9"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 3,
+      "ee": "Cyclicity of 3 is 4. 98 mod 4 = 2 -> unit digit = 9.",
+      "eh": "इकाई अंक चक्र 4 है -> (23)^98 का इकाई अंक = 9।"
     },
     {
       "qe": "Find the average of the five numbers: 187, 190, 193, 196, and 199.",
@@ -510,24 +510,24 @@
       "sec": "Part I · Plant Physiology"
     },
     {
-      "qe": "Evaluate the following two statements (Agronomy):\nStatement I: LD50 dose — LD50 (Lethal Dose 50%) balances maximum mutation frequency against acceptable survival and fertility in M1 plants..\nStatement II: Two cooperating photosystems — Emerson's red drop (>680 nm) and enhancement effect proved that two distinct pigment systems (PS-I absorbing up to 700 n.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agronomy):\nकथन I: LD50 dose — LD50 (Lethal Dose 50%) balances maximum mutation frequency against acceptable survival and fertility in M1 plants.।\nकथन II: Two cooperating photosystems — Emerson's red drop (>680 nm) and enhancement effect proved that two distinct pigment systems (PS-I absorbing up to 700 n।",
+      "sec": "Part I · Agronomy",
+      "qe": "Regarding Dr. C.T. Patel & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
+      "qh": "Dr. C.T. Patel और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "✓ Exam-Correct Usage — You, Ravi and I will attend the seminar",
+        "soil water, and 25% soil air (50% solids — 50% pore space).",
+        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP —  — You, Ravi and I will attend the seminar",
+        "Dr. C.T. Patel — Dr. C.T. Patel"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "✓ Exam-Correct Usage — You, Ravi and I will attend the seminar",
+        "soil water, and 25% soil air (50% solids — 50% pore space).",
+        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP —  — You, Ravi and I will attend the seminar",
+        "Dr. C.T. Patel — Dr. C.T. Patel"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Agronomy curriculum.",
-      "eh": "दोनों कथन Agronomy पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "a": 2,
+      "ee": "'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — PLANT BREEDING METHODS' is mismatched; its actual specification is: SELF & CROSS-POLLI.",
+      "eh": "'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — PLANT BREEDING METHODS' गलत सुमेलित है; सही विवरण: SELF & CROSS-POLLI।"
     },
     {
       "qe": "Find the Simple Interest on Rs. 12000 at 5% per annum for 6 years.",
@@ -610,44 +610,44 @@
       "sec": "Part I · Horticulture"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Duplicate dominant — 15:1 = Duplicate dominant epistasis; 13:3 = Inhibitory epistasis; 9:6:1 = Polymeric/additive gene action; 9:3:4 = Recess.\nStatement II: Brother — Grandfather's only.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Duplicate dominant — 15:1 = Duplicate dominant epistasis; 13:3 = Inhibitory epistasis; 9:6:1 = Polymeric/additive gene action; 9:3:4 = Recess।\nकथन II: Brother — Grandfather's only।",
+      "sec": "Part I · Seed Science",
+      "qe": "In Controlled Atmosphere (CA) cold storage of apples and pears to extend shelf life by 6–9 months, how is the internal gas composition modified relative to ambient air?",
+      "qh": "In Controlled Atmosphere (CA) cold storage of apples and pears to extend shelf life by 6–9 months, how is the internal gas composition modified relative to ambient air?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "O2 reduced to 1–3% and CO2 elevated to 2–5% at low temperature (0–2°C)",
+        "O2 raised to 50% and CO2 reduced to 0% at 25°C",
+        "100% pure Ethylene gas pumped continuously",
+        "Vacuum sealing with zero humidity"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "O2 reduced to 1–3% and CO2 elevated to 2–5% at low temperature (0–2°C)",
+        "O2 raised to 50% and CO2 reduced to 0% at 25°C",
+        "100% pure Ethylene gas pumped continuously",
+        "Vacuum sealing with zero humidity"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "Low O2 (1–3%) and elevated CO2 (2–5%) at near-freezing temperatures suppress aerobic respiration and ethylene action without triggering anaerobic fermentation.",
+      "eh": "Low O2 (1–3%) and elevated CO2 (2–5%) at near-freezing temperatures suppress aerobic respiration and ethylene action without triggering anaerobic fermentation."
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: 0.80 ha/h — Theoretical Field Capacity TFC = (W × S) / 10 = (2.0 × 5.0) / 10 = 1.00 ha/h; Effective Field Capacity EFC = TFC × 0.80 .\nStatement II: Trichoderma viride — Trichoderma viride / T. harzianum are fungal antagonists against soil-borne plant pathogens; Beauveria and Metarhizium a.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: 0.80 ha/h — Theoretical Field Capacity TFC = (W × S) / 10 = (2.0 × 5.0) / 10 = 1.00 ha/h; Effective Field Capacity EFC = TFC × 0.80 ।\nकथन II: Trichoderma viride — Trichoderma viride / T. harzianum are fungal antagonists against soil-borne plant pathogens; Beauveria and Metarhizium a।",
+      "sec": "Part I · Seed Science",
+      "qe": "An agricultural sprayer is marked at Rs. 3300 and sold at a discount of 12%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 3300 है और इसे 12% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "Rs. 2944",
+        "Rs. 3240",
+        "Rs. 2874",
+        "Rs. 2904"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "Rs. 2944",
+        "Rs. 3240",
+        "Rs. 2874",
+        "Rs. 2904"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 3,
+      "ee": "SP = MP × (100 − 12)/100 = 3300 × 88/100 = Rs. 2904.",
+      "eh": "विक्रय मूल्य = 3300 × 88/100 = Rs. 2904।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 85 m long and 64 m wide. What is its area (in sq. m)?",
@@ -710,24 +710,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Regarding Minus 196 degrees Celsius & related Genetics & Breeding standards, identify the INCORRECTly matched pair:",
-      "qh": "Minus 196 degrees Celsius और संबंधित Genetics & Breeding मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "A grain merchant buys a seed lot for Rs. 3200 and sells it at a profit of 40%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 3200 में बीज खरीदकर 40% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "Yellow rust (Puccinia striiformis) — 3 m (Foundation &",
-        "(Wheat, Rice, Barley, Oats, Soybean, Gro — 3 m (Foundation &",
-        "Minus 196 degrees Celsius — Liquid nitrogen cryopreservation at −196°C halts all metabolic and enzymatic det",
-        "Very rarely — 'Once in a blue"
+        "Rs. 4480",
+        "Rs. 3600",
+        "Rs. 4455",
+        "Rs. 4520"
       ],
       "oh": [
-        "Yellow rust (Puccinia striiformis) — 3 m (Foundation &",
-        "(Wheat, Rice, Barley, Oats, Soybean, Gro — 3 m (Foundation &",
-        "Minus 196 degrees Celsius — Liquid nitrogen cryopreservation at −196°C halts all metabolic and enzymatic det",
-        "Very rarely — 'Once in a blue"
+        "Rs. 4480",
+        "Rs. 3600",
+        "Rs. 4455",
+        "Rs. 4520"
       ],
       "a": 0,
-      "ee": "'Yellow rust (Puccinia striiformis)' is mismatched; its actual specification is: Yellow/stripe rust (P. striiformis) forms linear lemon-yellow stripes; Brown/leaf rust (P. triticina) for.",
-      "eh": "'Yellow rust (Puccinia striiformis)' गलत सुमेलित है; सही विवरण: Yellow/stripe rust (P. striiformis) forms linear lemon-yellow stripes; Brown/leaf rust (P. triticina) for।",
-      "sec": "Part I · Genetics & Breeding"
+      "ee": "SP = CP × (100 + 40)/100 = 3200 × 140/100 = Rs. 4480.",
+      "eh": "SP = 3200 × 140/100 = Rs. 4480।"
     },
     {
       "qe": "Calculate the Compound Interest on Rs. 12500 at 10% per annum compounded annually for 2 years.",
@@ -810,24 +810,24 @@
       "sec": "Part I · Plant Physiology"
     },
     {
-      "qe": "Evaluate the following two statements (Plant Pathology):\nStatement I: Yellow rust (Puccinia striiformis) — Yellow/stripe rust (P. striiformis) forms linear lemon-yellow stripes; Brown/leaf rust (P. triticina) forms scattered or.\nStatement II: Naphthalene acetic acid — NAA (Planofix @ 10–20 ppm) prevents abscission layer formation at the pedicel base, reducing flower and young fruit drop.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Plant Pathology):\nकथन I: Yellow rust (Puccinia striiformis) — Yellow/stripe rust (P. striiformis) forms linear lemon-yellow stripes; Brown/leaf rust (P. triticina) forms scattered or।\nकथन II: Naphthalene acetic acid — NAA (Planofix @ 10–20 ppm) prevents abscission layer formation at the pedicel base, reducing flower and young fruit drop।",
+      "sec": "Part I · Plant Pathology",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Bar-eye in Drosophila results from tandem duplication of the 16A region on the X-chromosome (position effect).\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ड्रोसोफिला में बार-आई लक्षण X-गुणसूत्र के 16A खंड के टैंडम द्विगुणन (Tandem Duplication) का परिणाम है।\"?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Tandem duplication",
+        "Photosystem II (P680)",
+        "Molybdenum",
+        "1 January 1995"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "टैंडम द्विगुणन",
+        "फोटोसिस्टम II (P680)",
+        "मोलिब्डेनम",
+        "1 जनवरी 1995"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Plant Pathology curriculum.",
-      "eh": "दोनों कथन Plant Pathology पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Plant Pathology"
+      "a": 0,
+      "ee": "Verified concept: Tandem duplication — Bar-eye in Drosophila results from tandem duplication of the 16A region on the X-chromosome (position effect).",
+      "eh": "सत्यापित तथ्य: टैंडम द्विगुणन — ड्रोसोफिला में बार-आई लक्षण X-गुणसूत्र के 16A खंड के टैंडम द्विगुणन (Tandem Duplication) का परिणाम है।"
     },
     {
       "qe": "What is the unit digit of (2)^60?",
@@ -850,24 +850,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Very rarely — 'Once in a blue.\nStatement II: Physiology) — Integrate ICAR.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Very rarely — 'Once in a blue।\nकथन II: Physiology) — Integrate ICAR।",
+      "sec": "Part I · Seed Science",
+      "qe": "State with the largest total Forest Cover by area (ISFR 2023) is:",
+      "qh": "State with the largest total Forest Cover by area (ISFR 2023) is:",
       "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "Arunachal Pradesh",
+        "Madhya Pradesh",
+        "Chhattisgarh",
+        "Maharashtra"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "Arunachal Pradesh",
+        "Madhya Pradesh",
+        "Chhattisgarh",
+        "Maharashtra"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Madhya Pradesh ranks 1st in total forest area.",
+      "eh": "Madhya Pradesh ranks 1st in total forest area."
     },
     {
       "qe": "In Agri Econ / Ext / Engg, which statement accurately describes 'Indole-3-butyric acid'?",
@@ -930,24 +930,24 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Slipped onto a debarked stock of equal diameter — Ring budding removes a full 2–3 cm ring of bark from the stock and replaces it with an identical ring bearing a bud from.\nStatement II: A.F. Blakeslee — A.F. Blakeslee (1904) discovered heterothallism in Mucorales; Pontecorvo & Roper (1952) discovered the parasexual cycle .",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Slipped onto a debarked stock of equal diameter — Ring budding removes a full 2–3 cm ring of bark from the stock and replaces it with an identical ring bearing a bud from।\nकथन II: A.F. Blakeslee — A.F. Blakeslee (1904) discovered heterothallism in Mucorales; Pontecorvo & Roper (1952) discovered the parasexual cycle ।",
+      "sec": "Part I · Seed Science",
+      "qe": "In ruminant feed conservation, what is the critical moisture range and anaerobic microbial fermentation principle required to make high-quality 'Silage' vs. 'Hay'?",
+      "qh": "In ruminant feed conservation, what is the critical moisture range and anaerobic microbial fermentation principle required to make high-quality 'Silage' vs. 'Hay'?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Silage: 65–70% moisture (anaerobic lactic acid fermentation, pH 3.8–4.2) | Hay: <15% moisture (sun-dried)",
+        "Silage: <10% moisture | Hay: 75% moisture",
+        "Silage: Aerobic alkaline fermentation (pH 9.0) | Hay: 50% moisture",
+        "Both require 40% moisture in open sunlight"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Silage: 65–70% moisture (anaerobic lactic acid fermentation, pH 3.8–4.2) | Hay: <15% moisture (sun-dried)",
+        "Silage: <10% moisture | Hay: 75% moisture",
+        "Silage: Aerobic alkaline fermentation (pH 9.0) | Hay: 50% moisture",
+        "Both require 40% moisture in open sunlight"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "Silage preserves green carbohydrate-rich crops (maize, sorghum, oats) anaerobically via Lactobacillus producing lactic acid (pH 3.8–4.2) at 65–70% moisture. Hay is dried to <15% moisture (best from thin-stemmed legumes like berseem/lucerne).",
+      "eh": "Silage preserves green carbohydrate-rich crops (maize, sorghum, oats) anaerobically via Lactobacillus producing lactic acid (pH 3.8–4.2) at 65–70% moisture. Hay is dried to <15% moisture (best from thin-stemmed legumes like berseem/lucerne)."
     },
     {
       "qe": "Find the Simple Interest on Rs. 8000 at 8% per annum for 4 years.",
@@ -1050,64 +1050,64 @@
       "sec": "Part I · Entomology"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Sikkim — Sikkim was officially declared India's and the world's first 100% organic state in January 2016, covering ~75,000 ha of .\nStatement II: Molecular chaperones preventing aggregation — HSPs (such as HSP70, HSP90, and small HSPs) act as molecular chaperones that prevent irreversible denaturation and aggre.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Sikkim — Sikkim was officially declared India's and the world's first 100% organic state in January 2016, covering ~75,000 ha of ।\nकथन II: Molecular chaperones preventing aggregation — HSPs (such as HSP70, HSP90, and small HSPs) act as molecular chaperones that prevent irreversible denaturation and aggre।",
+      "sec": "Part I · Seed Science",
+      "qe": "What is 55% of 2600?",
+      "qh": "2600 का 55% कितना होगा?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "1445",
+        "1430",
+        "1465",
+        "1410"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Sardar L-49 — Sardar (Lucknow-49 / L-49) was selected by Dr. G.S. Cheema from Allahabad Safeda seedlings in Pune (1927) and is India's.\nStatement II: 3% up to Rs 2 crore — AIF offers 3% p.a. interest subvention on loans up to Rs 2 crore for a maximum period of 7 years, plus CGTMSE credit gua.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Sardar L-49 — Sardar (Lucknow-49 / L-49) was selected by Dr. G.S. Cheema from Allahabad Safeda seedlings in Pune (1927) and is India's।\nकथन II: 3% up to Rs 2 crore — AIF offers 3% p.a. interest subvention on loans up to Rs 2 crore for a maximum period of 7 years, plus CGTMSE credit gua।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "1445",
+        "1430",
+        "1465",
+        "1410"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "55% of 2600 = (55/100) × 2600 = 1430.",
+      "eh": "2600 × 55/100 = 1430।"
     },
     {
-      "qe": "Regarding 7 pairs; 2n = 14 & related Genetics & Breeding standards, identify the INCORRECTly matched pair:",
-      "qh": "7 pairs; 2n = 14 और संबंधित Genetics & Breeding मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Seed Science",
+      "qe": "An agricultural sprayer is marked at Rs. 1100 and sold at a discount of 5%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 1100 है और इसे 5% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "Cost C2 — Dicer cleaves dsRNA into short interfering RNAs (siRNAs), which guide the RISC c",
-        "Dicer enzyme — Dicer cleaves dsRNA into short interfering RNAs (siRNAs), which guide the RISC c",
-        "Inhibiting gibberellin biosynthesis — Paclobutrazol blocks ent-kaurene oxidase in the gibberellin pathway, curbing veg",
-        "7 pairs; 2n = 14 — Mendel studied 7 contrasting traits in Pisum sativum (2n = 14, haploid n = 7; lo"
+        "Rs. 1015",
+        "Rs. 1045",
+        "Rs. 1075",
+        "Rs. 1085"
       ],
       "oh": [
-        "Cost C2 — Dicer cleaves dsRNA into short interfering RNAs (siRNAs), which guide the RISC c",
-        "Dicer enzyme — Dicer cleaves dsRNA into short interfering RNAs (siRNAs), which guide the RISC c",
-        "Inhibiting gibberellin biosynthesis — Paclobutrazol blocks ent-kaurene oxidase in the gibberellin pathway, curbing veg",
-        "7 pairs; 2n = 14 — Mendel studied 7 contrasting traits in Pisum sativum (2n = 14, haploid n = 7; lo"
+        "Rs. 1015",
+        "Rs. 1045",
+        "Rs. 1075",
+        "Rs. 1085"
       ],
-      "a": 0,
-      "ee": "'Cost C2' is mismatched; its actual specification is: Cost C2 = Cost B2 + imputed value of family labour (i.e., A2 + FL + rental value of owned land + interest.",
-      "eh": "'Cost C2' गलत सुमेलित है; सही विवरण: Cost C2 = Cost B2 + imputed value of family labour (i.e., A2 + FL + rental value of owned land + interest।",
-      "sec": "Part I · Genetics & Breeding"
+      "a": 1,
+      "ee": "SP = MP × (100 − 5)/100 = 1100 × 95/100 = Rs. 1045.",
+      "eh": "विक्रय मूल्य = 1100 × 95/100 = Rs. 1045।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "In genetics and agricultural statistics, Karl Pearson's Chi-square (χ²) test is specifically applied to test:",
+      "qh": "आनुवंशिकी और कृषि सांख्यिकी में कार्ल पियर्सन का काई-वर्ग (χ²) परीक्षण विशेष रूप से किसकी जांच हेतु प्रयुक्त किया जाता है?",
+      "oe": [
+        "Equality of two means",
+        "Homogeneity of three slopes",
+        "Linearity of regression",
+        "Goodness of fit of ratios"
+      ],
+      "oh": [
+        "दो माध्यों की समानता",
+        "तीन ढालों की समरूपता",
+        "प्रतिगमन की रैखिकता",
+        "अनुपातों की समंजन सुष्ठुता"
+      ],
+      "a": 3,
+      "ee": "Chi-square tests goodness of fit (e.g., Mendelian 9:3:3:1 segregation ratios) and independence of attributes in contingency tables (df = (r−1)(c−1)).",
+      "eh": "काई-वर्ग (χ²) परीक्षण मेंडेलियन अनुपातों की समंजन सुष्ठुता (Goodness of fit) और गुणों की स्वतंत्रता की जांच करता है।"
     },
     {
       "qe": "Evaluate the algebraic expression: (29 + 20)² − (29 − 20)².",
@@ -1150,24 +1150,24 @@
       "sec": "Part I · Plant Physiology"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Linkage drag — Linkage drag refers to tightly linked deleterious chromosomal segments from the donor parent co-inherited with the targe.\nStatement II: Temporary microbial immobilization — When residue C:N ratio exceeds 30:1, soil heterotrophs immobilize available mineral N (NH4+/NO3-) from soil solution to .",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Linkage drag — Linkage drag refers to tightly linked deleterious chromosomal segments from the donor parent co-inherited with the targe।\nकथन II: Temporary microbial immobilization — When residue C:N ratio exceeds 30:1, soil heterotrophs immobilize available mineral N (NH4+/NO3-) from soil solution to ।",
+      "sec": "Part I · Seed Science",
+      "qe": "FSSAI minimum Fat & SNF standard for Toned Milk is:",
+      "qh": "FSSAI minimum Fat & SNF standard for Toned Milk is:",
       "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "4.5% / 8.5%",
+        "3.0% / 8.5%",
+        "1.5% / 9.0%",
+        "0.5% / 8.7%"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "4.5% / 8.5%",
+        "3.0% / 8.5%",
+        "1.5% / 9.0%",
+        "0.5% / 8.7%"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Toned = 3.0% Fat, 8.5% SNF; Double Toned = 1.5% Fat, 9.0% SNF.",
+      "eh": "Toned = 3.0% Fat, 8.5% SNF; Double Toned = 1.5% Fat, 9.0% SNF."
     },
     {
       "qe": "A sum of Rs. 2000 is divided between Ram and Shyam in the ratio 3 : 7. Find Ram's share.",
@@ -1210,24 +1210,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Temporary microbial immobilization — When residue C:N ratio exceeds 30:1, soil heterotrophs immobilize available mineral N (NH4+/NO3-) from soil solution to .\nStatement II: Clipping seedling leaf tips — Yellow stem borer females lay buff-colored hair-covered egg masses near leaf tips; clipping 2–3 cm of nursery seedling t.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Temporary microbial immobilization — When residue C:N ratio exceeds 30:1, soil heterotrophs immobilize available mineral N (NH4+/NO3-) from soil solution to ।\nकथन II: Clipping seedling leaf tips — Yellow stem borer females lay buff-colored hair-covered egg masses near leaf tips; clipping 2–3 cm of nursery seedling t।",
+      "sec": "Part I · Seed Science",
+      "qe": "Consider the following pairs of fruit crops and their standard commercial vegetative propagation methods in India:\nI. Mango — Veneer grafting / Softwood grafting\nII. Guava — Stooling (Mound layering) / Air layering\nIII. Citrus — T-budding (Shield budding)\nIV. Banana — Sword suckers / Tissue culture\nWhich of the pairs given above are correctly matched?",
+      "qh": "Consider the following pairs of fruit crops and their standard commercial vegetative propagation methods in India:\nI. Mango — Veneer grafting / Softwood grafting\nII. Guava — Stooling (Mound layering) / Air layering\nIII. Citrus — T-budding (Shield budding)\nIV. Banana — Sword suckers / Tissue culture\nWhich of the pairs given above are correctly matched?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "Only I and II",
+        "Only II and III",
+        "Only I, III and IV",
+        "All I, II, III and IV"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "Only I and II",
+        "Only II and III",
+        "Only I, III and IV",
+        "All I, II, III and IV"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 3,
+      "ee": "All four commercial horticultural propagation methods are classic ICAR/NABARD anchors (Litchi = Air layering/Gootee; Grape = Hardwood stem cutting; Apple = Tongue/Whip grafting).",
+      "eh": "All four commercial horticultural propagation methods are classic ICAR/NABARD anchors (Litchi = Air layering/Gootee; Grape = Hardwood stem cutting; Apple = Tongue/Whip grafting)."
     },
     {
       "qe": "A sum of Rs. 935 is divided between Ram and Shyam in the ratio 3 : 8. Find Ram's share.",
@@ -1250,44 +1250,44 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Agronomy):\nStatement I: Desmodium — Desmodium intercrop emits repellent volatiles ('push') and allelopathic root exudates causing suicidal germination of St.\nStatement II: Only ATP (no NADPH or O2) — Cyclic electron flow (P700 -> FRS -> Fd -> Cyt b6f -> PC -> P700) generates a proton gradient for ATP synthesis only; ne.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agronomy):\nकथन I: Desmodium — Desmodium intercrop emits repellent volatiles ('push') and allelopathic root exudates causing suicidal germination of St।\nकथन II: Only ATP (no NADPH or O2) — Cyclic electron flow (P700 -> FRS -> Fd -> Cyt b6f -> PC -> P700) generates a proton gradient for ATP synthesis only; ne।",
+      "sec": "Part I · Agronomy",
+      "qe": "The System of Rice Intensification (SRI) was first developed in which country?",
+      "qh": "धान सघनीकरण प्रणाली (SRI) का विकास सर्वप्रथम किस देश में हुआ था?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "Philippines",
+        "Madagascar",
+        "Japan",
+        "India"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "फिलीपींस",
+        "मेडागास्कर",
+        "जापान",
+        "भारत"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agronomy curriculum.",
-      "eh": "दोनों कथन Agronomy पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "ee": "SRI was developed in Madagascar in the 1980s by Fr. Henri de Laulanie.",
+      "eh": "SRI का विकास 1980 के दशक में मेडागास्कर में फादर हेनरी डी लौलानी द्वारा किया गया।"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Nematospora gossypii — Red cotton bug punctures seeds and injects Nematospora gossypii fungus, which stains lint yellowish-brown and lowers see.\nStatement II: 56.25 percent — Proportion of complete homozygotes in Fn = [(2^(n-1) - 1) / 2^(n-1)]^m. For n=3 (F3) and m=2 genes: (3/4)^2 = 9/16 = 56..",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Nematospora gossypii — Red cotton bug punctures seeds and injects Nematospora gossypii fungus, which stains lint yellowish-brown and lowers see।\nकथन II: 56.25 percent — Proportion of complete homozygotes in Fn = [(2^(n-1) - 1) / 2^(n-1)]^m. For n=3 (F3) and m=2 genes: (3/4)^2 = 9/16 = 56.।",
+      "sec": "Part I · Seed Science",
+      "qe": "An agricultural sprayer is marked at Rs. 600 and sold at a discount of 5%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 600 है और इसे 5% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "Rs. 570",
+        "Rs. 540",
+        "Rs. 610",
+        "Rs. 575"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "Rs. 570",
+        "Rs. 540",
+        "Rs. 610",
+        "Rs. 575"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "SP = MP × (100 − 5)/100 = 600 × 95/100 = Rs. 570.",
+      "eh": "विक्रय मूल्य = 600 × 95/100 = Rs. 570।"
     },
     {
       "qe": "Find the average of the five numbers: 240, 242, 244, 246, and 248.",
@@ -1370,24 +1370,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "In Entomology, which statement accurately describes 'Micronaire value'?",
-      "qh": "Entomology के संदर्भ में 'Micronaire value' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Entomology",
+      "qe": "The dwarf mango hybrid 'Amrapali', developed at IARI for high-density planting (2.5 m × 2.5 m, 1600 plants/ha), is a cross between:",
+      "qh": "IARI द्वारा सघन रोपण (2.5 मी × 2.5 मी, 1600 पौधे/हेक्टेयर) हेतु विकसित बौनी आम संकर 'आम्रपाली' किसका संकरण है?",
       "oe": [
-        "(20/100) × 800 =",
-        "Micronaire value (measured by air-flow Micronaire instrument) expresses cotton fibre fineness and maturity (ideal range 3.5–4.9 µg/inch",
-        "Critical ODR for most upland crop roots is 20 × 10⁻⁸ g cm⁻² min⁻¹ (0.20 µg cm⁻² min⁻¹); optimal aeration occurs above 40 × 10⁻⁸ g cm⁻² ",
-        "Dipteran larvae (Cyclorrhapha) are acephalous, apodous maggots bearing anterior mouth hooks; Coleopteran larvae are grubs, and Lepidopt"
+        "Dashehari × Neelum",
+        "Neelum × Dashehari",
+        "Neelum × Alphonso",
+        "Ratna × Alphonso"
       ],
       "oh": [
-        "(20/100) × 800 =",
-        "Micronaire value (measured by air-flow Micronaire instrument) expresses cotton fibre fineness and maturity (ideal range 3.5–4.9 µg/inch",
-        "Critical ODR for most upland crop roots is 20 × 10⁻⁸ g cm⁻² min⁻¹ (0.20 µg cm⁻² min⁻¹); optimal aeration occurs above 40 × 10⁻⁸ g cm⁻² ",
-        "Dipteran larvae (Cyclorrhapha) are acephalous, apodous maggots bearing anterior mouth hooks; Coleopteran larvae are grubs, and Lepidopt"
+        "दशहरी × नीलम",
+        "नीलम × दशहरी",
+        "नीलम × अल्फांसो",
+        "रत्ना × अल्फांसो"
       ],
-      "a": 1,
-      "ee": "Verified fact: Micronaire value — Micronaire value (measured by air-flow Micronaire instrument) expresses cotton fibre fineness and maturity (ideal range 3.5–4.9 µg/inch).",
-      "eh": "सत्यापित तथ्य: Micronaire value — Micronaire value (measured by air-flow Micronaire instrument) expresses cotton fibre fineness and maturity (ideal range 3.5–4.9 µg/inch).",
-      "sec": "Part I · Entomology"
+      "a": 0,
+      "ee": "Amrapali = Dashehari × Neelum (dwarf, regular bearer, high beta-carotene); its reciprocal cross Neelum × Dashehari produced Mallika.",
+      "eh": "आम्रपाली = दशहरी × नीलम (बौनी, नियमित फलन); इसके व्युत्क्रम संकरण नीलम × दशहरी से मल्लिका विकसित हुई।"
     },
     {
       "qe": "Find the Simple Interest on Rs. 15000 at 10% per annum for 4 years.",
@@ -1670,24 +1670,24 @@
       "sec": "Part II · MS Office & Computer"
     },
     {
-      "qe": "Evaluate the following two statements (MS Office & Computer):\nStatement I: utilize residual soil moisture.  •  Q14 — (C) IMD defines a Rainy Day as ≥ 2.5 mm of.\nStatement II: Core Concept — Total Distance = 140 + 160 = 300 m. Relative.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (MS Office & Computer):\nकथन I: utilize residual soil moisture.  •  Q14 — (C) IMD defines a Rainy Day as ≥ 2.5 mm of।\nकथन II: Core Concept — Total Distance = 140 + 160 = 300 m. Relative।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "What is the ideal orientation of the ridge line of a single-span freestanding greenhouse in India (Northern Hemisphere) to ensure uniform sunlight distribution and wind resistance?",
+      "qh": "उत्तरी गोलार्ध (भारत) में एकल-स्पैन ग्रीनहाउस की रिज रेखा का आदर्श अभिविन्यास (Orientation) एकसमान धूप व पवन प्रतिरोध हेतु क्या होना चाहिए?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "Strictly facing South-East",
+        "East–West orientation",
+        "North-East to South-West",
+        "North–South orientation"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "केवल दक्षिण-पूर्व की ओर",
+        "पूर्व–पश्चिम दिशा",
+        "उत्तर-पूर्व से दक्षिण-पश्चिम",
+        "उत्तर–दक्षिण दिशा"
       ],
       "a": 3,
-      "ee": "Both statements are verified from MS Office & Computer curriculum.",
-      "eh": "दोनों कथन MS Office & Computer पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "ee": "North–South ridge orientation allows the sun's shadow from structural gutters/trusses to sweep uniformly across crops from morning to evening, preventing fixed shade bands (except very high latitudes >40°N where E–W is used).",
+      "eh": "उत्तर–दक्षिण अभिविन्यास से सूर्य के साथ छाया दिनभर घूमती रहती है, जिससे सभी पौधों को एकसमान प्रकाश मिलता है।"
     },
     {
       "qe": "Find the average of the five numbers: 180, 181, 182, 183, and 184.",
@@ -1850,84 +1850,84 @@
       "sec": "Part II · Static GK"
     },
     {
-      "qe": "Evaluate the following two statements (Static GK):\nStatement I: Solution — BD = Mass / Volume = 132.5 / 100 = 1.325 g/cm³. Porosity (%).\nStatement II: commercial standard for Litchi.  •  Q3 — (B) Sword suckers (narrow sword-like.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Static GK):\nकथन I: Solution — BD = Mass / Volume = 132.5 / 100 = 1.325 g/cm³. Porosity (%)।\nकथन II: commercial standard for Litchi.  •  Q3 — (B) Sword suckers (narrow sword-like।",
+      "sec": "Part II · Static GK",
+      "qe": "[English — Antonym] Choose the best antonym of 'CANDID':",
+      "qh": "[English — Antonym] Choose the best antonym of 'CANDID':",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Frank",
+        "Blunt",
+        "Evasive / Deceptive",
+        "Forthright"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "a": 3,
-      "ee": "Both statements are verified from Static GK curriculum.",
-      "eh": "दोनों कथन Static GK पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
-    },
-    {
-      "qe": "Regarding AgI or Dry Ice.  •  Q6 & related Static GK standards, identify the INCORRECTly matched pair:",
-      "qh": "AgI or Dry Ice.  •  Q6 और संबंधित Static GK मानकों में से गलत सुमेलित युग्म पहचानें:",
-      "oe": [
-        "commercial standard for Litchi.  •  Q3 — (B) Stratosphere (18–50 km) houses the",
-        "AgI or Dry Ice.  •  Q6 — (C) DALR is 9.8°C/km; Normal Environmental Lapse Rate is",
-        "Fraction Rule — if all proper fractions have the same gap",
-        "%) > Dark wet soil (8–12%).  •  Q8 — (B) Stratosphere (18–50 km) houses the"
-      ],
-      "oh": [
-        "commercial standard for Litchi.  •  Q3 — (B) Stratosphere (18–50 km) houses the",
-        "AgI or Dry Ice.  •  Q6 — (C) DALR is 9.8°C/km; Normal Environmental Lapse Rate is",
-        "Fraction Rule — if all proper fractions have the same gap",
-        "%) > Dark wet soil (8–12%).  •  Q8 — (B) Stratosphere (18–50 km) houses the"
-      ],
-      "a": 0,
-      "ee": "'commercial standard for Litchi.  •  Q3' is mismatched; its actual specification is: (B) Sword suckers (narrow sword-like.",
-      "eh": "'commercial standard for Litchi.  •  Q3' गलत सुमेलित है; सही विवरण: (B) Sword suckers (narrow sword-like।",
-      "sec": "Part II · Static GK"
-    },
-    {
-      "qe": "Which Static GK concept or standard is correctly defined as: \"C RATIO) IN IFS\"?",
-      "qh": "Static GK की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"C RATIO) IN IFS\"?",
-      "oe": [
-        "× (180°/π) = 5 × 30° = 150°.  •  Q28",
-        "NUMERICAL 3 · BENEFIT-COST RATIO (B",
-        "Fraction Rule",
-        "fruit colour (White"
-      ],
-      "oh": [
-        "× (180°/π) = 5 × 30° = 150°.  •  Q28",
-        "NUMERICAL 3 · BENEFIT-COST RATIO (B",
-        "Fraction Rule",
-        "fruit colour (White"
-      ],
-      "a": 1,
-      "ee": "Correct answer: NUMERICAL 3 · BENEFIT-COST RATIO (B (C RATIO) IN IFS).",
-      "eh": "सही उत्तर: NUMERICAL 3 · BENEFIT-COST RATIO (B (C RATIO) IN IFS)।",
-      "sec": "Part II · Static GK"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agri Current Affairs):\nStatement I: ✓ Correct — The Principal, as well as the faculty members, was.\nStatement II: × (180°/π) = 5 × 30° = 150°.  •  Q28 — (B) Using (x + 1/x)² = x² + 1/x² + 2 -> x² +.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Current Affairs):\nकथन I: ✓ Correct — The Principal, as well as the faculty members, was।\nकथन II: × (180°/π) = 5 × 30° = 150°.  •  Q28 — (B) Using (x + 1/x)² = x² + 1/x² + 2 -> x² +।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Frank",
+        "Blunt",
+        "Evasive / Deceptive",
+        "Forthright"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Agri Current Affairs curriculum.",
-      "eh": "दोनों कथन Agri Current Affairs पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "ee": "'Candid' means truthful and straightforward; its opposite is 'Evasive / Deceptive'.",
+      "eh": "'Candid' means truthful and straightforward; its opposite is 'Evasive / Deceptive'."
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Regarding regional grammars & related General Knowledge & Science standards, identify the INCORRECTly matched pair:",
+      "qh": "regional grammars और संबंधित General Knowledge & Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "oe": [
+        "regional grammars — the curvilinear towered Nagara style of North",
+        "hours.  •  Q9 — (B) Net discount = 20 + 10 − (20×10)/100 = 30 − 2 = 28%.  •",
+        "conserve groundwater.  •  Q28 — (B) Because the main verb 'ring' is in base form (V1), 'did' is",
+        "to visit.  •  Q13 — (B) Because the main verb 'ring' is in base form (V1), 'did' is"
+      ],
+      "oh": [
+        "regional grammars — the curvilinear towered Nagara style of North",
+        "hours.  •  Q9 — (B) Net discount = 20 + 10 − (20×10)/100 = 30 − 2 = 28%.  •",
+        "conserve groundwater.  •  Q28 — (B) Because the main verb 'ring' is in base form (V1), 'did' is",
+        "to visit.  •  Q13 — (B) Because the main verb 'ring' is in base form (V1), 'did' is"
+      ],
+      "a": 2,
+      "ee": "'conserve groundwater.  •  Q28' is mismatched; its actual specification is: (B) Third conditional inversion ('Had + S + V3').",
+      "eh": "'conserve groundwater.  •  Q28' गलत सुमेलित है; सही विवरण: (B) Third conditional inversion ('Had + S + V3')।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "Following the creation of the dedicated Ministry of Cooperation (July 2021 — 'Sahkar-se-Samriddhi'), which THREE new National-Level Multi-State Cooperative Societies were established in 2023 to transform farmer exports, organic marketing, and certified seed production?",
+      "qh": "Following the creation of the dedicated Ministry of Cooperation (July 2021 — 'Sahkar-se-Samriddhi'), which THREE new National-Level Multi-State Cooperative Societies were established in 2023 to transform farmer exports, organic marketing, and certified seed production?",
+      "oe": [
+        "NAFED, IFFCO, and KRIBHCO",
+        "NCEL (National Cooperative Exports Ltd), NCOL (National Cooperative Organics Ltd — 'Bharat Organics'), and BBSSL (Bharatiya Beej Sahkari Samiti Ltd)",
+        "SFAC, APEDA, and MPEDA",
+        "NCDC, NDDB, and NABARD"
+      ],
+      "oh": [
+        "NAFED, IFFCO, and KRIBHCO",
+        "NCEL (National Cooperative Exports Ltd), NCOL (National Cooperative Organics Ltd — 'Bharat Organics'), and BBSSL (Bharatiya Beej Sahkari Samiti Ltd)",
+        "SFAC, APEDA, and MPEDA",
+        "NCDC, NDDB, and NABARD"
+      ],
+      "a": 1,
+      "ee": "NCEL (exports), NCOL (organic products under 'Bharat Organics' brand), and BBSSL (quality certified seeds under 'Bharat Beej') were registered under MSCS Act, 2002 to link village PACS to national/global value chains.",
+      "eh": "NCEL (exports), NCOL (organic products under 'Bharat Organics' brand), and BBSSL (quality certified seeds under 'Bharat Beej') were registered under MSCS Act, 2002 to link village PACS to national/global value chains."
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "[ESI] What is the structural difference between 'Cost-Push Inflation' and 'Demand-Pull Inflation'?",
+      "qh": "[ESI] What is the structural difference between 'Cost-Push Inflation' and 'Demand-Pull Inflation'?",
+      "oe": [
+        "Cost-Push arises from excess aggregate demand; Demand-Pull arises from rising crude oil prices",
+        "Cost-Push stems from supply-side input/wage/commodity shocks shifting AS left; Demand-Pull stems from excess aggregate demand shifting AD right",
+        "Both occur only during economic deflation",
+        "Demand-Pull occurs only in agricultural commodities"
+      ],
+      "oh": [
+        "Cost-Push arises from excess aggregate demand; Demand-Pull arises from rising crude oil prices",
+        "Cost-Push stems from supply-side input/wage/commodity shocks shifting AS left; Demand-Pull stems from excess aggregate demand shifting AD right",
+        "Both occur only during economic deflation",
+        "Demand-Pull occurs only in agricultural commodities"
+      ],
+      "a": 1,
+      "ee": "Cost-push inflation originates from higher production/supply costs (energy, wages, crop failures), whereas demand-pull reflects too much spending chasing limited output.",
+      "eh": "Cost-push inflation originates from higher production/supply costs (energy, wages, crop failures), whereas demand-pull reflects too much spending chasing limited output."
     },
     {
       "qe": "What is 18% of 3300?",
@@ -1990,24 +1990,24 @@
       "sec": "Part II · Agri Current Affairs"
     },
     {
-      "qe": "Evaluate the following two statements (Agri Current Affairs):\nStatement I: Rome, Italy.  •  Q19 — (B) Dr. Arvind Panagariya (former Vice-Chairman, NITI Aayog).\nStatement II: <30 µmol/g glucosinolates in defatted seed meal.  •  Q12 — (B) Finger millet (Ragi).",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Current Affairs):\nकथन I: Rome, Italy.  •  Q19 — (B) Dr. Arvind Panagariya (former Vice-Chairman, NITI Aayog)।\nकथन II: <30 µmol/g glucosinolates in defatted seed meal.  •  Q12 — (B) Finger millet (Ragi)।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Regarding a universal cure-all for all proble & related General Knowledge & Science standards, identify the INCORRECTly matched pair:",
+      "qh": "a universal cure-all for all proble और संबंधित General Knowledge & Science मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Solution — TFC = (Width in m × Speed in km/hr) / 10 = (2.0 × 5.0) / 10 =",
+        "= (1/3) × (6 × 6) × 10 = 120 cm³.  •  Q1 — TFC = (Width in m × Speed in km/hr) / 10 = (2.0 × 5.0) / 10 =",
+        "a universal cure-all for all problems or — (B) Pragmatic means",
+        "√(169 − 25) = √144 = 12 cm.  •  Q29 — (C) Sum of interior angles = (n − 2) × 180°"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Solution — TFC = (Width in m × Speed in km/hr) / 10 = (2.0 × 5.0) / 10 =",
+        "= (1/3) × (6 × 6) × 10 = 120 cm³.  •  Q1 — TFC = (Width in m × Speed in km/hr) / 10 = (2.0 × 5.0) / 10 =",
+        "a universal cure-all for all problems or — (B) Pragmatic means",
+        "√(169 − 25) = √144 = 12 cm.  •  Q29 — (C) Sum of interior angles = (n − 2) × 180°"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agri Current Affairs curriculum.",
-      "eh": "दोनों कथन Agri Current Affairs पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "ee": "'= (1/3) × (6 × 6) × 10 = 120 cm³.  •  Q18' is mismatched; its actual specification is: (B) Amount = (75° / 360°) × 72,000 =.",
+      "eh": "'= (1/3) × (6 × 6) × 10 = 120 cm³.  •  Q18' गलत सुमेलित है; सही विवरण: (B) Amount = (75° / 360°) × 72,000 =।"
     }
   ]
 }

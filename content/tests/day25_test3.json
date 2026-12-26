@@ -10,64 +10,64 @@
   "duration_seconds": 1620,
   "questions": [
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Principle — No 'a/an' before advice, information, luggage,.\nStatement II: Core Concept — CP1 = 4,95,000/1.1 = 4.5L; CP2 = 4,95,000/0.9 =.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Principle — No 'a/an' before advice, information, luggage,।\nकथन II: Core Concept — CP1 = 4,95,000/1.1 = 4.5L; CP2 = 4,95,000/0.9 =।",
+      "sec": "Part I · Seed Science",
+      "qe": "Find the average of the five numbers: 19, 20, 21, 22, and 23.",
+      "qh": "पाँच संख्याओं 19, 20, 21, 22 और 23 का औसत ज्ञात कीजिए।",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "20",
+        "22",
+        "23",
+        "21"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Wilting Point — Available water.\nStatement II: ✓ Exam-Correct Usage — She gave me useful advice (or a piece of.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Wilting Point — Available water।\nकथन II: ✓ Exam-Correct Usage — She gave me useful advice (or a piece of।",
-      "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "20",
+        "22",
+        "23",
+        "21"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 21.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 21।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: number series — 4, 9, 15, 22, 30, ?.\nStatement II: ✓ Exam-Correct Usage — She gave me useful advice (or a piece of.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: number series — 4, 9, 15, 22, 30, ?।\nकथन II: ✓ Exam-Correct Usage — She gave me useful advice (or a piece of।",
+      "sec": "Part I · Seed Science",
+      "qe": "Which earthworm species is most widely used in Indian vermicomposting?",
+      "qh": "Which earthworm species is most widely used in Indian vermicomposting?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "Eisenia fetida",
+        "Lumbricus",
+        "Hirudinaria",
+        "Nereis"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "Eisenia fetida",
+        "Lumbricus",
+        "Hirudinaria",
+        "Nereis"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "a": 0,
+      "ee": "Eisenia fetida (Red Wiggler) is the premier epigeic vermicomposting species.",
+      "eh": "Eisenia fetida (Red Wiggler) is the premier epigeic vermicomposting species."
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Which combination of filler crop and intercrop is agronomically best suited for the initial 4–5 pre-bearing years of a newly planted mango orchard?",
+      "qh": "नव-रोपित आम के बाग के प्रारंभिक 4–5 अफलन वर्षों हेतु कौन सा पूरक फसल और अंतःफसल संयोजन कृषि-वैज्ञानिक रूप से सर्वाधिक उपयुक्त है?",
+      "oe": [
+        "Bamboo filler + flooded paddy intercrop",
+        "Eucalyptus filler + sugarcane intercrop",
+        "Teak wood filler + tall sorghum intercrop",
+        "Papaya filler + legume vegetable intercrop"
+      ],
+      "oh": [
+        "बाँस पूरक + जलभराव धान अंतःफसल",
+        "यूकेलिप्टस पूरक + गन्ना अंतःफसल",
+        "सागौन पूरक + ऊँची ज्वार अंतःफसल",
+        "पपीता पूरक + दलहनी सब्जी अंतःफसल"
+      ],
+      "a": 3,
+      "ee": "Short-statured, precocious fillers (papaya, phalsa, dwarf banana) and shallow-rooted nitrogen-fixing legume vegetables (cowpea, pea, gram) generate income without competing with mango roots.",
+      "eh": "पपीता/फालसा जैसे पूरक और लोबिया/मटर जैसी दलहनी अंतःफसलें नाइट्रोजन स्थिरीकरण व अतिरिक्त आय देती हैं तथा आम से प्रतिस्पर्धा नहीं करतीं।"
     },
     {
       "qe": "In Soil Science, which statement accurately describes 'F4–F5 replicated progeny testing'?",
@@ -90,324 +90,324 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Concept — Put y=0 ⇒ x=6; put x=0 ⇒ y=8. Right triangle with.\nStatement II: Core Principle — Use 'an' before vowel sounds (a, e, i, o, u sound);.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Concept — Put y=0 ⇒ x=6; put x=0 ⇒ y=8. Right triangle with।\nकथन II: Core Principle — Use 'an' before vowel sounds (a, e, i, o, u sound);।",
+      "sec": "Part I · Seed Science",
+      "qe": "A rectangular agricultural seed plot is 56 m long and 22 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 56 मीटर और चौड़ाई 22 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "156 sq. m",
+        "1288 sq. m",
+        "1232 sq. m",
+        "1210 sq. m"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "156 sq. m",
+        "1288 sq. m",
+        "1232 sq. m",
+        "1210 sq. m"
+      ],
+      "a": 2,
+      "ee": "Area of rectangle = Length × Breadth = 56 × 22 = 1232 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 56 × 22 = 1232 वर्ग मीटर।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "A sandy loam soil has a measured Bulk Density of 1.59 g/cm3 and a standard Particle Density of 2.65 g/cm3. What is its total porosity percentage?",
+      "qh": "A sandy loam soil has a measured Bulk Density of 1.59 g/cm3 and a standard Particle Density of 2.65 g/cm3. What is its total porosity percentage?",
+      "oe": [
+        "30.0%",
+        "40.0%",
+        "45.0%",
+        "50.0%"
+      ],
+      "oh": [
+        "30.0%",
+        "40.0%",
+        "45.0%",
+        "50.0%"
+      ],
+      "a": 1,
+      "ee": "Porosity (%) = [1 - (BD / PD)] x 100 = [1 - (1.59 / 2.65)] x 100 = [1 - 0.60] x 100 = 40.0%.",
+      "eh": "Porosity (%) = [1 - (BD / PD)] x 100 = [1 - (1.59 / 2.65)] x 100 = [1 - 0.60] x 100 = 40.0%."
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Cytological proof that genetic crossing over is accompanied by physical exchange of homologous chromosome segments in Maize (1931) was provided by:",
+      "qh": "मक्का में (1931) यह कोशिकीय प्रमाण किसने दिया कि आनुवंशिक क्रॉसिंग ओवर के साथ समजात गुणसूत्र खंडों का भौतिक विनिमय होता है?",
+      "oe": [
+        "Creighton and McClintock",
+        "Stern and Bridges",
+        "Sutton and Boveri",
+        "Beadle and Tatum"
+      ],
+      "oh": [
+        "क्रेइटन और मैकक्लिंटॉक",
+        "स्टर्न और ब्रिजेस",
+        "सटन और बोवेरी",
+        "बीडल और टैटम"
+      ],
+      "a": 0,
+      "ee": "Harriet Creighton & Barbara McClintock (1931) proved cytological crossing over in Maize (using knobbed chromosome 9); Curt Stern proved it in Drosophila the same year.",
+      "eh": "क्रेइटन व मैकक्लिंटॉक (1931) ने मक्का में और कर्ट स्टर्न ने ड्रोसोफिला में क्रॉसिंग ओवर का कोशिकीय प्रमाण दिया।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "An agricultural sprayer is marked at Rs. 1900 and sold at a discount of 5%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 1900 है और इसे 5% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
+      "oe": [
+        "Rs. 1775",
+        "Rs. 1845",
+        "Rs. 1875",
+        "Rs. 1805"
+      ],
+      "oh": [
+        "Rs. 1775",
+        "Rs. 1845",
+        "Rs. 1875",
+        "Rs. 1805"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "SP = MP × (100 − 5)/100 = 1900 × 95/100 = Rs. 1805.",
+      "eh": "विक्रय मूल्य = 1900 × 95/100 = Rs. 1805।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: series — 6, 13, 21, 30, 40, ? →.\nStatement II: number series — 10, 21, 33, 46,.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: series — 6, 13, 21, 30, 40, ? →।\nकथन II: number series — 10, 21, 33, 46,।",
+      "sec": "Part I · Plant Pathology",
+      "qe": "Find the Simple Interest on Rs. 3000 at 7% per annum for 5 years.",
+      "qh": "Rs. 3000 पर 7% वार्षिक ब्याज की दर से 5 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Rs. 1170",
+        "Rs. 1260",
+        "Rs. 1050",
+        "Rs. 1000"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Caryopsis — Pericarp fused with.\nStatement II: seed? → Ans — 87 kg ((25/100).",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Caryopsis — Pericarp fused with।\nकथन II: seed? → Ans — 87 kg ((25/100)।",
-      "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "Rs. 1170",
+        "Rs. 1260",
+        "Rs. 1050",
+        "Rs. 1000"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Genetics & Breeding"
+      "ee": "SI = (P × R × T)/100 = (3000 × 7 × 5)/100 = Rs. 1050.",
+      "eh": "साधारण ब्याज = (3000 × 7 × 5)/100 = Rs. 1050।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Class II Chemical Preservatives — KMS (Potassium.\nStatement II: Core Principle — Order: Let + Obj + be + V3 | Who + Verb → By.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Class II Chemical Preservatives — KMS (Potassium।\nकथन II: Core Principle — Order: Let + Obj + be + V3 | Who + Verb → By।",
+      "sec": "Part I · Seed Science",
+      "qe": "In Agriculture & Seed Science, which statement accurately describes 'South-West Monsoon (June – September)'?",
+      "qh": "Agriculture & Seed Science के संदर्भ में 'South-West Monsoon (June – September)' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Release of biochemical",
+        "N Ratio: Soil Organic Matter (%) = Organic",
+        "Few/Little = Almost None (negative) | A few/A little",
+        "Contributes ~75%"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Which Plant Pathology concept or standard is correctly defined as: \"Sharbati Sonora (developed by M.S. Swaminathan at IARI) was an amber-grained gamma-ray mutant of Sonora-64; Pusa Lerma was a mutant of Lerma Rojo\"?",
-      "qh": "Plant Pathology की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Sharbati Sonora (developed by M.S. Swaminathan at IARI) was an amber-grained gamma-ray mutant of Sonora-64; Pusa Lerma was a mutant of Lerma Rojo\"?",
-      "oe": [
-        "Specialized farming",
-        "Sharbati Sonora",
-        "Asian citrus psylla (Diaphorina citri)",
-        "number series"
-      ],
-      "oh": [
-        "Specialized farming",
-        "Sharbati Sonora",
-        "Asian citrus psylla (Diaphorina citri)",
-        "number series"
-      ],
-      "a": 1,
-      "ee": "Correct answer: Sharbati Sonora (Sharbati Sonora (developed by M.S. Swaminathan at IARI) was an amber-grained gamma-ray mutant of Sonora-64; Pusa Lerma was a mutant of Lerma Rojo-64A.).",
-      "eh": "सही उत्तर: Sharbati Sonora (Sharbati Sonora (developed by M.S. Swaminathan at IARI) was an amber-grained gamma-ray mutant of Sonora-64; Pusa Lerma was a mutant of Lerma Rojo-64A.)।",
-      "sec": "Part I · Plant Pathology"
-    },
-    {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Convergent improvement — Convergent improvement (or simultaneous backcrossing followed by intercrossing the two improved lines) pyramids multiple.\nStatement II: (SRR) — Target 33% for self-.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Convergent improvement — Convergent improvement (or simultaneous backcrossing followed by intercrossing the two improved lines) pyramids multiple।\nकथन II: (SRR) — Target 33% for self-।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: parts — maternal seed coat (2n),.\nStatement II: ✓ Exam-Correct Usage — He said that he had visited IARI..",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: parts — maternal seed coat (2n),।\nकथन II: ✓ Exam-Correct Usage — He said that he had visited IARI.।",
-      "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: seed? → Ans — 87 kg ((25/100).\nStatement II: Solution — 1 ppm = 1 mg per litre ⇒ 50 ppm = 50 mg/L. For 10 litres = 50.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: seed? → Ans — 87 kg ((25/100)।\nकथन II: Solution — 1 ppm = 1 mg per litre ⇒ 50 ppm = 50 mg/L. For 10 litres = 50।",
-      "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "Release of biochemical",
+        "N Ratio: Soil Organic Matter (%) = Organic",
+        "Few/Little = Almost None (negative) | A few/A little",
+        "Contributes ~75%"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Genetics & Breeding"
+      "ee": "Verified fact: South-West Monsoon (June – September) — Contributes ~75%",
+      "eh": "सत्यापित तथ्य: South-West Monsoon (June – September) — Contributes ~75%"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Exam-Hall Smart Method (15–20 Sec) — ½(25+26+27)[(−1)² +.\nStatement II: to + V1 — It is time to start.).",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Exam-Hall Smart Method (15–20 Sec) — ½(25+26+27)[(−1)² +।\nकथन II: to + V1 — It is time to start.)।",
+      "sec": "Part I · Seed Science",
+      "qe": "Which of the following is NOT one of the four recognized global Biodiversity Hotspots covering parts of India?",
+      "qh": "Which of the following is NOT one of the four recognized global Biodiversity Hotspots covering parts of India?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "The Himalayas",
+        "Western Ghats and Sri Lanka",
+        "Sundaland (covering Nicobar Islands)",
+        "Thar Desert and Indo-Gangetic Plains"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Solution — 1 ppm = 1 mg per litre ⇒ 50 ppm = 50 mg/L. For 10 litres = 50.\nStatement II: ✓ Exam-Correct Usage — He has a little knowledge of genetics, so.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Solution — 1 ppm = 1 mg per litre ⇒ 50 ppm = 50 mg/L. For 10 litres = 50।\nकथन II: ✓ Exam-Correct Usage — He has a little knowledge of genetics, so।",
-      "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Problem — A lined dryland farm pond stores 1,500 m³ of harvested.\nStatement II: D₂ = P × (R / 100)² Also — D₂ = (1st Year SI ×.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Problem — A lined dryland farm pond stores 1,500 m³ of harvested।\nकथन II: D₂ = P × (R / 100)² Also — D₂ = (1st Year SI ×।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Azide) created landmark Indian mutants — Sharbati Sonora.\nStatement II: number series — 14, 29, 45, 62,.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Azide) created landmark Indian mutants — Sharbati Sonora।\nकथन II: number series — 14, 29, 45, 62,।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: ✓ Exam-Correct Usage — He has a little knowledge of genetics, so.\nStatement II: Urease Inhibitor — NBPT (Agrotain)..",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: ✓ Exam-Correct Usage — He has a little knowledge of genetics, so।\nकथन II: Urease Inhibitor — NBPT (Agrotain).।",
-      "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Soil Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Dehydrogenase activity — Soil dehydrogenase activity and microbial biomass carbon respond rapidly to organic matter retention and reduced disturb.\nStatement II: Molybdenum deficiency — Molybdenum becomes unavailable below pH 5.5, causing nitrate accumulation and whiptail in cauliflower; liming or 1–1.5 k.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Dehydrogenase activity — Soil dehydrogenase activity and microbial biomass carbon respond rapidly to organic matter retention and reduced disturb।\nकथन II: Molybdenum deficiency — Molybdenum becomes unavailable below pH 5.5, causing nitrate accumulation and whiptail in cauliflower; liming or 1–1.5 k।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE C — OFFICE SUITE + E.\nStatement II: <b>Indian Monsoon — </b> SW Monsoon (June–Sept) brings ~75%.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE C — OFFICE SUITE + E।\nकथन II: <b>Indian Monsoon — </b> SW Monsoon (June–Sept) brings ~75%।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "The Himalayas",
+        "Western Ghats and Sri Lanka",
+        "Sundaland (covering Nicobar Islands)",
+        "Thar Desert and Indo-Gangetic Plains"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Entomology"
+      "ee": "India spans 4 of the world's 36 biodiversity hotspots: Himalayas, Western Ghats & Sri Lanka, Indo-Burma, and Sundaland (Nicobar Islands). The Thar Desert and Indo-Gangetic Plains are not hotspots.",
+      "eh": "India spans 4 of the world's 36 biodiversity hotspots: Himalayas, Western Ghats & Sri Lanka, Indo-Burma, and Sundaland (Nicobar Islands). The Thar Desert and Indo-Gangetic Plains are not hotspots."
     },
     {
-      "qe": "In Soil Science, which statement accurately describes '(SRR)'?",
-      "qh": "Soil Science के संदर्भ में '(SRR)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Find the average of the five numbers: 137, 138, 139, 140, and 141.",
+      "qh": "पाँच संख्याओं 137, 138, 139, 140 और 141 का औसत ज्ञात कीजिए।",
       "oe": [
-        "Eublemma amabilis (white lac predator) and Holcocera pulverea (black lac predator) are the two major lepidopteran predators of lac; Gal",
-        "Target 33% for self-",
-        "Arrhenotoky is parthenogenesis producing exclusively haploid males (drones) from unfertilized eggs; Thelytoky produces only females (e.",
-        "20, 41, 63, 86,"
+        "138",
+        "140",
+        "141",
+        "139"
       ],
       "oh": [
-        "Eublemma amabilis (white lac predator) and Holcocera pulverea (black lac predator) are the two major lepidopteran predators of lac; Gal",
-        "Target 33% for self-",
-        "Arrhenotoky is parthenogenesis producing exclusively haploid males (drones) from unfertilized eggs; Thelytoky produces only females (e.",
-        "20, 41, 63, 86,"
+        "138",
+        "140",
+        "141",
+        "139"
+      ],
+      "a": 3,
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 139.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 139।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "What is the recommended seed rate for normal timely-sown irrigated wheat per hectare?",
+      "qh": "सामान्य समय पर बोए जाने वाले सिंचित गेहूँ की अनुशंसित बीज दर प्रति हेक्टेयर कितनी है?",
+      "oe": [
+        "60 kg/ha",
+        "100 kg/ha",
+        "150 kg/ha",
+        "180 kg/ha"
+      ],
+      "oh": [
+        "60 किग्रा/हे.",
+        "100 किग्रा/हे.",
+        "150 किग्रा/हे.",
+        "180 किग्रा/हे."
       ],
       "a": 1,
-      "ee": "Verified fact: (SRR) — Target 33% for self-",
-      "eh": "सत्यापित तथ्य: (SRR) — Target 33% for self-",
-      "sec": "Part I · Soil Science"
+      "ee": "Timely sown irrigated wheat requires 100 kg/ha; late sown or zero-till uses 125 kg/ha.",
+      "eh": "समय पर बोए गए सिंचित गेहूँ के लिए 100 किग्रा/हे. तथा देरी से बुवाई हेतु 125 किग्रा/हे. बीज दर है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "A sum of Rs. 1800 is divided between Ram and Shyam in the ratio 5 : 7. Find Ram's share.",
+      "qh": "Rs. 1800 की राशि को राम और श्याम के बीच 5 : 7 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
+      "oe": [
+        "Rs. 1050",
+        "Rs. 900",
+        "Rs. 600",
+        "Rs. 750"
+      ],
+      "oh": [
+        "Rs. 1050",
+        "Rs. 900",
+        "Rs. 600",
+        "Rs. 750"
+      ],
+      "a": 3,
+      "ee": "Ram's share = (5/(5+7)) × 1800 = Rs. 750.",
+      "eh": "राम का हिस्सा = (5/12) × 1800 = Rs. 750।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Find the Simple Interest on Rs. 15500 at 4% per annum for 6 years.",
+      "qh": "Rs. 15500 पर 4% वार्षिक ब्याज की दर से 6 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "oe": [
+        "Rs. 3840",
+        "Rs. 3720",
+        "Rs. 3670",
+        "Rs. 4340"
+      ],
+      "oh": [
+        "Rs. 3840",
+        "Rs. 3720",
+        "Rs. 3670",
+        "Rs. 4340"
+      ],
+      "a": 1,
+      "ee": "SI = (P × R × T)/100 = (15500 × 4 × 6)/100 = Rs. 3720.",
+      "eh": "साधारण ब्याज = (15500 × 4 × 6)/100 = Rs. 3720।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Find the Least Common Multiple (LCM) of 16 and 40.",
+      "qh": "16 और 40 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
+      "oe": [
+        "80",
+        "96",
+        "8",
+        "40"
+      ],
+      "oh": [
+        "80",
+        "96",
+        "8",
+        "40"
+      ],
+      "a": 0,
+      "ee": "HCF(16, 40) = 8; LCM = (16 × 40) / 8 = 80.",
+      "eh": "LCM = (16 × 40) / 8 = 80।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "A grain merchant buys a seed lot for Rs. 4450 and sells it at a profit of 22%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 4450 में बीज खरीदकर 22% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
+      "oe": [
+        "Rs. 5429",
+        "Rs. 5469",
+        "Rs. 4670",
+        "Rs. 5384"
+      ],
+      "oh": [
+        "Rs. 5429",
+        "Rs. 5469",
+        "Rs. 4670",
+        "Rs. 5384"
+      ],
+      "a": 0,
+      "ee": "SP = CP × (100 + 22)/100 = 4450 × 122/100 = Rs. 5429.",
+      "eh": "SP = 4450 × 122/100 = Rs. 5429।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Under RBI's Lead Bank Scheme (1969, Gadgil Study Group / Nariman Committee), what is the primary institutional role of a 'Lead Bank' designated in each rural district?",
+      "qh": "Under RBI's Lead Bank Scheme (1969, Gadgil Study Group / Nariman Committee), what is the primary institutional role of a 'Lead Bank' designated in each rural district?",
+      "oe": [
+        "To act as a consortium leader coordinating all financial institutions, preparing District Credit Plans (DCPs), and convening District Consultative Committees (DCCs)",
+        "To directly set MSPs for local horticultural crops",
+        "To audit the financial statements of the State Government",
+        "To issue currency notes for rural ATMs"
+      ],
+      "oh": [
+        "To act as a consortium leader coordinating all financial institutions, preparing District Credit Plans (DCPs), and convening District Consultative Committees (DCCs)",
+        "To directly set MSPs for local horticultural crops",
+        "To audit the financial statements of the State Government",
+        "To issue currency notes for rural ATMs"
+      ],
+      "a": 0,
+      "ee": "Under the Lead Bank Scheme (1969), a designated Lead Bank coordinates credit flow across banks and line departments via District Credit Plans (DCPs), working closely with NABARD's Potential Linked Credit Plans (PLPs).",
+      "eh": "Under the Lead Bank Scheme (1969), a designated Lead Bank coordinates credit flow across banks and line departments via District Credit Plans (DCPs), working closely with NABARD's Potential Linked Credit Plans (PLPs)."
+    },
+    {
+      "sec": "Part I · Entomology",
+      "qe": "Regarding Aestivation & related concepts, identify the INCORRECTly matched pair:",
+      "qh": "ग्रीष्म निष्क्रियता (Aestivation) एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "oe": [
+        "Aestivation — Aestivation is summer dormancy triggered by high temperature and desiccation; hibe",
+        "Type II Restriction endonucleases — Type II restriction endonucleases cleave DNA reproducibly within or right next to",
+        "Delaying chlorophyll breakdown and senesce — Placing USG 5-7 cm deep keeps NH4+ in the reduced zone away from the oxidized surf",
+        "Curbing ammonia volatilization and denitri — Placing USG 5-7 cm deep keeps NH4+ in the reduced zone away from the oxidized surf"
+      ],
+      "oh": [
+        "ग्रीष्म निष्क्रियता (Aestivation) — अत्यधिक गर्मी व सूखे से बचने की निष्क्रियता ग्रीष्म निष्क्रियता (एस्टिवेशन) और सर्",
+        "टाइप-II प्रतिबंध एंडोन्यूक्लिएज़ — टाइप-II प्रतिबंध एंडोन्यूक्लिएज़ (जैसे EcoRI, HindIII) विशिष्ट पैलिंड्रोमिक अनुक्र",
+        "क्लोरोफिल क्षय व पर्ण जीर्णता को टालकर — अपचयित क्षेत्र में 5-7 सेमी गहराई पर यूरिया रखने से NH4+ ऑक्सीकृत परत के संपर्क मे",
+        "अमोनिया वाष्पीकरण और विनाइट्रीकरण घटाकर — अपचयित क्षेत्र में 5-7 सेमी गहराई पर यूरिया रखने से NH4+ ऑक्सीकृत परत के संपर्क मे"
+      ],
+      "a": 2,
+      "ee": "'Delaying chlorophyll breakdown and senescence' is mismatched; its correct fact is: Stay-green genotypes retain functional green leaf area and photosynthetic capacity longer during grain fi.",
+      "eh": "'क्लोरोफिल क्षय व पर्ण जीर्णता को टालकर' गलत सुमेलित है; सही तथ्य: स्टे-ग्रीन किस्में दाना भराव के दौरान क्लोरोफिल व प्रकाश-संश्लेषण को लंबे समय तक बनाए रखती हैं जिससे दाने।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "In pigeonpea (Cajanus cajan), the world's first commercial CMS-based pigeonpea hybrid developed by ICRISAT in collaboration with ICAR is:",
+      "qh": "अरहर (Cajanus cajan) में ICAR के सहयोग से ICRISAT द्वारा विकसित विश्व का प्रथम व्यावसायिक CMS-आधारित अरहर संकर कौन सा है?",
+      "oe": [
+        "ICPH 2671",
+        "ICPH 8",
+        "Pusa Arhar 16",
+        "UPAS 120"
+      ],
+      "oh": [
+        "ICPH 2671",
+        "ICPH 8",
+        "पूसा अरहर 16",
+        "यूपीएएस 120"
+      ],
+      "a": 0,
+      "ee": "ICPH 2671 is the world's first CMS-based pigeonpea hybrid (released in MP, 2010); ICPH 8 (1991) was the world's first GMS-based pigeonpea hybrid.",
+      "eh": "ICPH 2671 विश्व का पहला CMS-आधारित अरहर संकर है, जबकि ICPH 8 (1991) पहला GMS-आधारित संकर था।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 64 m long and 45 m wide. What is its area (in sq. m)?",
@@ -490,24 +490,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Evaluate the following two statements (Agri Current Affairs):\nStatement I: Core Concept — Let Initial Price = 100, Qty = 100 ⇒ Exp = 10,000..\nStatement II: south pole (Shiv Shakti Point) on 23 August 2023.  •  Q19 — (B) Rayleigh scattering.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Current Affairs):\nकथन I: Core Concept — Let Initial Price = 100, Qty = 100 ⇒ Exp = 10,000.।\nकथन II: south pole (Shiv Shakti Point) on 23 August 2023.  •  Q19 — (B) Rayleigh scattering।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "What is the unit digit of (2)^81?",
+      "qh": "(2)^81 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "3",
+        "7",
+        "2",
+        "4"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "3",
+        "7",
+        "2",
+        "4"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Agri Current Affairs curriculum.",
-      "eh": "दोनों कथन Agri Current Affairs पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 2,
+      "ee": "Cyclicity of 2 is 4. 81 mod 4 = 1 -> unit digit = 2.",
+      "eh": "इकाई अंक चक्र 4 है -> (2)^81 का इकाई अंक = 2।"
     },
     {
       "qe": "Fill in the blank with the grammatically correct verb form:\n\"The principal scientist _____ the foundation seed plot carefully for the rabi review.\"",

@@ -10,104 +10,104 @@
   "duration_seconds": 1500,
   "questions": [
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: =AVERAGE() =AVERAGE(A1 — A10) computes the.\nStatement II: Pink bollworm — Pink bollworm (Pectinophora gossypiella, Gelechiidae) webs flower petals into rosettes and forms double seeds inside bol.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: =AVERAGE() =AVERAGE(A1 — A10) computes the।\nकथन II: Pink bollworm — Pink bollworm (Pectinophora gossypiella, Gelechiidae) webs flower petals into rosettes and forms double seeds inside bol।",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the primary operational distinction between Rill erosion and Gully erosion in watershed engineering?",
+      "qh": "What is the primary operational distinction between Rill erosion and Gully erosion in watershed engineering?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "Rill channels (<30 cm deep) can be obliterated by normal tillage, whereas gullies (>30 cm) cannot.",
+        "Rill erosion is caused by wind velocity whereas gully erosion is caused by raindrop splash.",
+        "Gullies are restricted to slopes under 1% whereas rills require slopes above 16%.",
+        "Rills form only on black soils whereas gullies form only on alluvial soils."
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "a": 3,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Storage — Orthodox (5–7%) |.\nStatement II: regional grammars — the curvilinear towered Nagara style of North.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Storage — Orthodox (5–7%) |।\nकथन II: regional grammars — the curvilinear towered Nagara style of North।",
-      "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Genetics & Breeding"
-    },
-    {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: located in — → Ans: New Delhi.\nStatement II: Pink bollworm — Pink bollworm (Pectinophora gossypiella, Gelechiidae) webs flower petals into rosettes and forms double seeds inside bol.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: located in — → Ans: New Delhi।\nकथन II: Pink bollworm — Pink bollworm (Pectinophora gossypiella, Gelechiidae) webs flower petals into rosettes and forms double seeds inside bol।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "a": 3,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "In Seed Science, which statement accurately describes 'Law of Diminishing Returns'?",
-      "qh": "Seed Science के संदर्भ में 'Law of Diminishing Returns' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "PROFIT-LOSS, SI-",
-        "Mitscherlich's Law of Diminishing Returns: dy/dx = (A − y)c, introducing Baule units (1 Baule = 50% of maximum yield; 2 = 75%; 3 = 87.5",
-        "for ('Essential",
-        "Red rot ('cancer of sugarcane', Colletotrichum falcatum) is uniquely diagnosed by red pith interrupted by white transverse bands and al"
-      ],
-      "oh": [
-        "PROFIT-LOSS, SI-",
-        "Mitscherlich's Law of Diminishing Returns: dy/dx = (A − y)c, introducing Baule units (1 Baule = 50% of maximum yield; 2 = 75%; 3 = 87.5",
-        "for ('Essential",
-        "Red rot ('cancer of sugarcane', Colletotrichum falcatum) is uniquely diagnosed by red pith interrupted by white transverse bands and al"
-      ],
-      "a": 1,
-      "ee": "Verified fact: Law of Diminishing Returns — Mitscherlich's Law of Diminishing Returns: dy/dx = (A − y)c, introducing Baule units (1 Baule = 50% of maximum yield; 2 = 75%; 3 = 87.5%). Liebig gave the Law of the Minimum.",
-      "eh": "सत्यापित तथ्य: Law of Diminishing Returns — Mitscherlich's Law of Diminishing Returns: dy/dx = (A − y)c, introducing Baule units (1 Baule = 50% of maximum yield; 2 = 75%; 3 = 87.5%). Liebig gave the Law of the Minimum.",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: sentence — → Ans: Neither of.\nStatement II: Loose Smut)) — Integrate ICAR.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: sentence — → Ans: Neither of।\nकथन II: Loose Smut)) — Integrate ICAR।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Rill channels (<30 cm deep) can be obliterated by normal tillage, whereas gullies (>30 cm) cannot.",
+        "Rill erosion is caused by wind velocity whereas gully erosion is caused by raindrop splash.",
+        "Gullies are restricted to slopes under 1% whereas rills require slopes above 16%.",
+        "Rills form only on black soils whereas gullies form only on alluvial soils."
       ],
       "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "Rills are small finger-like channels smoothed out by routine ploughing; once they deepen beyond ~30 cm into permanent channels uncrossable by farm implements, they become gullies.",
+      "eh": "Rills are small finger-like channels smoothed out by routine ploughing; once they deepen beyond ~30 cm into permanent channels uncrossable by farm implements, they become gullies."
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "In salt-affected soils, halophytes differ from glycophytes primarily by their ability to:",
+      "qh": "लवण-प्रभावित मृदाओं में लवणोद्भिद (Halophytes) सामान्य पादपों (Glycophytes) से मुख्यतः किस क्षमता के कारण भिन्न होते हैं?",
+      "oe": [
+        "Avoid all sodium ion uptake totally",
+        "Grow strictly in acidic peat bogs",
+        "Fix atmospheric nitrogen in leaves",
+        "Complete life cycle at high salinity"
+      ],
+      "oh": [
+        "सोडियम अवशोषण को पूर्णतः रोकना",
+        "केवल अम्लीय पीट दलदल में उगना",
+        "पत्तियों में वायुमंडलीय नाइट्रोजन स्थिरीकरण",
+        "उच्च लवणता में जीवन चक्र पूर्ण करना"
+      ],
+      "a": 3,
+      "ee": "Halophytes (e.g., Atriplex, Salicornia, mangroves) complete their life cycle at >=200 mM NaCl via vacuolar Na⁺ sequestration (NHX antiporters) and salt glands; most crops are glycophytes.",
+      "eh": "लवणोद्भिद उच्च लवणता में रसधानी में Na⁺ संचय व लवण ग्रंथियों द्वारा जीवन चक्र पूर्ण करते हैं; अधिकांश फसलें ग्लाइकोफाइट हैं।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "A sum of Rs. 1760 is divided between Ram and Shyam in the ratio 3 : 5. Find Ram's share.",
+      "qh": "Rs. 1760 की राशि को राम और श्याम के बीच 3 : 5 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
+      "oe": [
+        "Rs. 880",
+        "Rs. 1100",
+        "Rs. 440",
+        "Rs. 660"
+      ],
+      "oh": [
+        "Rs. 880",
+        "Rs. 1100",
+        "Rs. 440",
+        "Rs. 660"
+      ],
+      "a": 3,
+      "ee": "Ram's share = (3/(3+5)) × 1760 = Rs. 660.",
+      "eh": "राम का हिस्सा = (3/8) × 1760 = Rs. 660।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Find the Simple Interest on Rs. 3500 at 6% per annum for 2 years.",
+      "qh": "Rs. 3500 पर 6% वार्षिक ब्याज की दर से 2 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "oe": [
+        "Rs. 370",
+        "Rs. 540",
+        "Rs. 630",
+        "Rs. 420"
+      ],
+      "oh": [
+        "Rs. 370",
+        "Rs. 540",
+        "Rs. 630",
+        "Rs. 420"
+      ],
+      "a": 3,
+      "ee": "SI = (P × R × T)/100 = (3500 × 6 × 2)/100 = Rs. 420.",
+      "eh": "साधारण ब्याज = (3500 × 6 × 2)/100 = Rs. 420।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Under the 'Lakhpati Didi' national initiative (aligned with DAY-NRLM), what is the enhanced national target and annual household income threshold defining a Lakhpati Didi?",
+      "qh": "Under the 'Lakhpati Didi' national initiative (aligned with DAY-NRLM), what is the enhanced national target and annual household income threshold defining a Lakhpati Didi?",
+      "oe": [
+        "1 crore SHG women earning at least Rs 50,000 per year",
+        "3 crore SHG women earning a sustainable annual household income of at least Rs 1 lakh (Rs 10,000+ monthly across 4+ agricultural/business cycles)",
+        "5 crore urban entrepreneurs earning Rs 5 lakh per year",
+        "2 crore bank correspondents earning Rs 3 lakh per year"
+      ],
+      "oh": [
+        "1 crore SHG women earning at least Rs 50,000 per year",
+        "3 crore SHG women earning a sustainable annual household income of at least Rs 1 lakh (Rs 10,000+ monthly across 4+ agricultural/business cycles)",
+        "5 crore urban entrepreneurs earning Rs 5 lakh per year",
+        "2 crore bank correspondents earning Rs 3 lakh per year"
+      ],
+      "a": 1,
+      "ee": "Union Budget 2024-25 raised the Lakhpati Didi target from 2 crore to 3 crore SHG women earning a sustainable annual household income of at least Rs 1 lakh.",
+      "eh": "Union Budget 2024-25 raised the Lakhpati Didi target from 2 crore to 3 crore SHG women earning a sustainable annual household income of at least Rs 1 lakh."
     },
     {
       "qe": "In Agronomy, which statement accurately describes 'Citrus canker (Xanthomonas citri)'?",
@@ -130,64 +130,64 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: SAFE GODOWN STORAGE & SANITATION — Thumb Rule: Storage.\nStatement II: Core Concept — In CI, equal time intervals produce equal.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: SAFE GODOWN STORAGE & SANITATION — Thumb Rule: Storage।\nकथन II: Core Concept — In CI, equal time intervals produce equal।",
+      "sec": "Part I · Seed Science",
+      "qe": "An agricultural sprayer is marked at Rs. 4000 and sold at a discount of 25%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 4000 है और इसे 25% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "Rs. 3875",
+        "Rs. 3000",
+        "Rs. 3040",
+        "Rs. 2970"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: ✓ Correct — If he had worked hard, he would have secured Rank 1..\nStatement II: number series — 8, 17, 27, 38,.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: ✓ Correct — If he had worked hard, he would have secured Rank 1.।\nकथन II: number series — 8, 17, 27, 38,।",
-      "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "Rs. 3875",
+        "Rs. 3000",
+        "Rs. 3040",
+        "Rs. 2970"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "SP = MP × (100 − 25)/100 = 4000 × 75/100 = Rs. 3000.",
+      "eh": "विक्रय मूल्य = 4000 × 75/100 = Rs. 3000।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Exam Shortcut — Ask: Which happened first? Dying (1st → had +.\nStatement II: Master Soil Horizons — O Horizon (organic litter/humus,.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Exam Shortcut — Ask: Which happened first? Dying (1st → had +।\nकथन II: Master Soil Horizons — O Horizon (organic litter/humus,।",
+      "sec": "Part I · Seed Science",
+      "qe": "An agricultural sprayer is marked at Rs. 2200 and sold at a discount of 10%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 2200 है और इसे 10% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "Rs. 1980",
+        "Rs. 2150",
+        "Rs. 1950",
+        "Rs. 2020"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "Rs. 1980",
+        "Rs. 2150",
+        "Rs. 1950",
+        "Rs. 2020"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "SP = MP × (100 − 10)/100 = 2200 × 90/100 = Rs. 1980.",
+      "eh": "विक्रय मूल्य = 2200 × 90/100 = Rs. 1980।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "A sum of Rs. 1440 is divided between Ram and Shyam in the ratio 3 : 5. Find Ram's share.",
+      "qh": "Rs. 1440 की राशि को राम और श्याम के बीच 3 : 5 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
+      "oe": [
+        "Rs. 540",
+        "Rs. 720",
+        "Rs. 900",
+        "Rs. 360"
+      ],
+      "oh": [
+        "Rs. 540",
+        "Rs. 720",
+        "Rs. 900",
+        "Rs. 360"
+      ],
+      "a": 0,
+      "ee": "Ram's share = (3/(3+5)) × 1440 = Rs. 540.",
+      "eh": "राम का हिस्सा = (3/8) × 1440 = Rs. 540।"
     },
     {
       "qe": "In Seed Science, which statement accurately describes 'Pink bollworm'?",
@@ -210,84 +210,84 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Herbicide Application Timing — PPI (Pre-Plant Incorporation).\nStatement II: Parallel Cropping — Two crops of different growth habits with zero.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Herbicide Application Timing — PPI (Pre-Plant Incorporation)।\nकथन II: Parallel Cropping — Two crops of different growth habits with zero।",
+      "sec": "Part I · Entomology",
+      "qe": "Specific Leaf Area (SLA) is defined as leaf area per unit leaf dry weight (cm² g⁻¹); therefore, leaves with a lower SLA value are characteristically:",
+      "qh": "विशिष्ट पत्ती क्षेत्रफल (SLA) प्रति इकाई पत्ती शुष्क भार पर पत्ती क्षेत्रफल (cm² g⁻¹) है; अतः कम SLA वाली पत्तियाँ मुख्यतः कैसी होती हैं?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "Thicker and more drought-adapted",
+        "Thinner and more shade-adapted",
+        "Larger and more senescence-prone",
+        "Softer and lower in chlorophyll"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "अधिक मोटी एवं सूखा-अनुकूलित",
+        "अधिक पतली एवं छाया-अनुकूलित",
+        "अधिक बड़ी एवं शीघ्र जीर्णशील",
+        "अधिक कोमल एवं कम क्लोरोफिलयुक्त"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Entomology"
+      "ee": "Lower SLA (= higher SLW, Specific Leaf Weight) means denser, thicker leaves with higher mesophyll thickness and better water-use efficiency under drought/high light.",
+      "eh": "कम SLA (अर्थात् उच्च SLW) मोटी, सघन और सूखा-सहिष्णु पत्तियों का संकेत है जिनकी जल-उपयोग दक्षता बेहतर होती है।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Optimal Pond Water Quality — Dissolved Oxygen (DO) > 5 mg/.\nStatement II: Exam-Hall Smart Method (15–20 Sec) — ∠BOC = 2(64°) = 128°;.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Optimal Pond Water Quality — Dissolved Oxygen (DO) > 5 mg/।\nकथन II: Exam-Hall Smart Method (15–20 Sec) — ∠BOC = 2(64°) = 128°;।",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the average Particle Density of normal mineral agricultural soils?",
+      "qh": "What is the average Particle Density of normal mineral agricultural soils?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "1.33 g/cm³",
+        "2.65 g/cm³",
+        "3.20 g/cm³",
+        "0.95 g/cm³"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Entomology):\nStatement I: Red rot (Colletotrichum falcatum) — Red rot ('cancer of sugarcane', Colletotrichum falcatum) is uniquely diagnosed by red pith interrupted by white transver.\nStatement II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE G — PROFIT-LOSS, SI-.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Entomology):\nकथन I: Red rot (Colletotrichum falcatum) — Red rot ('cancer of sugarcane', Colletotrichum falcatum) is uniquely diagnosed by red pith interrupted by white transver।\nकथन II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE G — PROFIT-LOSS, SI-।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Entomology curriculum.",
-      "eh": "दोनों कथन Entomology पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Entomology"
-    },
-    {
-      "qe": "Regarding Formic acid strips & related Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Formic acid strips और संबंधित Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
-      "oe": [
-        "Hyderabad, Telangana — ICAR–IIMR is headquartered at Rajendranagar, Hyderabad (Telangana); ICAR–IIMR (M",
-        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP —  — A pureline is the progeny of a single homozygous self-pollinated plant; all indi",
-        "Formic acid strips — Formic acid (85%, 5 mL/day on cotton pad or strips), oxalic acid, and thymol eff",
-        "All variation within it is environmental — A pureline is the progeny of a single homozygous self-pollinated plant; all indi"
-      ],
-      "oh": [
-        "Hyderabad, Telangana — ICAR–IIMR is headquartered at Rajendranagar, Hyderabad (Telangana); ICAR–IIMR (M",
-        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP —  — A pureline is the progeny of a single homozygous self-pollinated plant; all indi",
-        "Formic acid strips — Formic acid (85%, 5 mL/day on cotton pad or strips), oxalic acid, and thymol eff",
-        "All variation within it is environmental — A pureline is the progeny of a single homozygous self-pollinated plant; all indi"
+        "1.33 g/cm³",
+        "2.65 g/cm³",
+        "3.20 g/cm³",
+        "0.95 g/cm³"
       ],
       "a": 1,
-      "ee": "'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE G' is mismatched; its actual specification is: PROFIT-LOSS, SI-.",
-      "eh": "'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE G' गलत सुमेलित है; सही विवरण: PROFIT-LOSS, SI-।",
-      "sec": "Part I · Seed Science"
+      "ee": "Mineral soil particle density averages ~2.65 g/cm³ (bulk density ~1.33 g/cm³).",
+      "eh": "Mineral soil particle density averages ~2.65 g/cm³ (bulk density ~1.33 g/cm³)."
+    },
+    {
+      "sec": "Part I · Entomology",
+      "qe": "A farm has a Net Sown Area (NSA) of 4.0 hectares. During one agricultural year, the farmer cultivates 4.0 ha in Kharif, 3.0 ha in Rabi, and 1.0 ha in Zaid. What is the Cropping Intensity (CI)?",
+      "qh": "एक फार्म का शुद्ध बोया गया क्षेत्र (NSA) 4.0 हेक्टेयर है। एक कृषि वर्ष में किसान खरीफ में 4.0 हेक्टेयर, रबी में 3.0 हेक्टेयर और जायद में 1.0 हेक्टेयर खेती करता है। फसल सघनता (CI) क्या होगी?",
+      "oe": [
+        "200%",
+        "175%",
+        "150%",
+        "225%"
+      ],
+      "oh": [
+        "200%",
+        "175%",
+        "150%",
+        "225%"
+      ],
+      "a": 0,
+      "ee": "Gross Cropped Area (GCA) = 4.0 + 3.0 + 1.0 = 8.0 ha. CI = (GCA / NSA) × 100 = (8.0 / 4.0) × 100 = 200%.",
+      "eh": "सकल बोया गया क्षेत्र (GCA) = 4 + 3 + 1 = 8 हेक्टेयर। फसल सघनता = (8 / 4) × 100 = 200%।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Evaluate the algebraic expression: (13 + 8)² − (13 − 8)².",
+      "qh": "बीजगणितीय व्यंजक (13 + 8)² − (13 − 8)² का मान ज्ञात कीजिए।",
+      "oe": [
+        "400",
+        "416",
+        "466",
+        "442"
+      ],
+      "oh": [
+        "400",
+        "416",
+        "466",
+        "442"
+      ],
+      "a": 1,
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 13 × 8 = 416.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 13 × 8 = 416।"
     },
     {
       "qe": "In Horticulture, which statement accurately describes 'Near-isogenic lines with different resistance genes'?",
@@ -310,124 +310,124 @@
       "sec": "Part I · Horticulture"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: number series — 16, 33, 51, 70,.\nStatement II: Organic Matter & C — N Ratio: Soil Organic Matter (%) = Organic.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: number series — 16, 33, 51, 70,।\nकथन II: Organic Matter & C — N Ratio: Soil Organic Matter (%) = Organic।",
+      "sec": "Part I · Seed Science",
+      "qe": "Find the average of the five numbers: 183, 186, 189, 192, and 195.",
+      "qh": "पाँच संख्याओं 183, 186, 189, 192 और 195 का औसत ज्ञात कीजिए।",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "186",
+        "195",
+        "192",
+        "189"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "186",
+        "195",
+        "192",
+        "189"
+      ],
+      "a": 3,
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 189.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 189।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which irrigation method is best suited for closely spaced row crops like potato, sugarcane, and cotton where water flows between ridges without flooding the crop crown?",
+      "qh": "Which irrigation method is best suited for closely spaced row crops like potato, sugarcane, and cotton where water flows between ridges without flooding the crop crown?",
+      "oe": [
+        "Corrugation method",
+        "Furrow irrigation",
+        "Surge drip",
+        "Subsurface pitcher"
+      ],
+      "oh": [
+        "Corrugation method",
+        "Furrow irrigation",
+        "Surge drip",
+        "Subsurface pitcher"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "Furrow irrigation channels water in trenches between raised ridges, keeping stems/crowns dry and reducing crusting and soil-borne collar rots.",
+      "eh": "Furrow irrigation channels water in trenches between raised ridges, keeping stems/crowns dry and reducing crusting and soil-borne collar rots."
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Agri Quiz World Points — -CACP: Commission for.\nStatement II: Triple Fusion — Male gamete (n).",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Agri Quiz World Points — -CACP: Commission for।\nकथन II: Triple Fusion — Male gamete (n)।",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Which multi-site protectant dithiocarbamate fungicide (combining manganese and zinc ions) is the world's most widely applied broad-spectrum foliar protectant against early/late blights and leaf spots?",
+      "qh": "मैंगनीज और जिंक आयनों से युक्त कौन सा बहु-स्थल संरक्षी डाइथायोकार्बामेट कवकनाशी झुलसा और पर्ण धब्बों के विरुद्ध विश्व में सर्वाधिक प्रयुक्त होता है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Tricyclazole (Beam)",
+        "Carbendazim (Bavistin)",
+        "Mancozeb (Dithane M-45)",
+        "Thiophanate-methyl (Topsin)"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Regarding yield. → Ans & related Agri Econ / Ext / Engg standards, identify the INCORRECTly matched pair:",
-      "qh": "yield. → Ans और संबंधित Agri Econ / Ext / Engg मानकों में से गलत सुमेलित युग्म पहचानें:",
-      "oe": [
-        "Induced mutation breeding — Jagannath (semi-dwarf rice mutant from tall T141 via X-rays) and TAU-1 (BARC bla",
-        "yield. → Ans — for ('Essential",
-        "Dashehari × Neelum — Amrapali = Dashehari × Neelum (dwarf, regular bearer, high beta-carotene); its r",
-        "NABARD — Amrapali = Dashehari × Neelum (dwarf, regular bearer, high beta-carotene); its r"
-      ],
-      "oh": [
-        "Induced mutation breeding — Jagannath (semi-dwarf rice mutant from tall T141 via X-rays) and TAU-1 (BARC bla",
-        "yield. → Ans — for ('Essential",
-        "Dashehari × Neelum — Amrapali = Dashehari × Neelum (dwarf, regular bearer, high beta-carotene); its r",
-        "NABARD — Amrapali = Dashehari × Neelum (dwarf, regular bearer, high beta-carotene); its r"
-      ],
-      "a": 3,
-      "ee": "'NABARD' is mismatched; its actual specification is: NABARD launched the SHG–Bank Linkage Pilot Project in 1992 (linking 500 SHGs initially) to extend collate.",
-      "eh": "'NABARD' गलत सुमेलित है; सही विवरण: NABARD launched the SHG–Bank Linkage Pilot Project in 1992 (linking 500 SHGs initially) to extend collate।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
-    },
-    {
-      "qe": "In Genetics & Breeding, which statement accurately describes 'Bengaluru, Karnataka'?",
-      "qh": "Genetics & Breeding के संदर्भ में 'Bengaluru, Karnataka' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        ".docx is Word, .xlsx",
-        "IMSCS prescribes 3 m",
-        "Jagannath (semi-dwarf rice mutant from tall T141 via X-rays) and TAU-1 (BARC blackgram mutant) are iconic Indian induced-mutation varie",
-        "Central Silk Board (CSB, est. 1948) is headquartered in Bengaluru, Karnataka; CSR&TI (Mulberry) is in Mysuru, CTR&TI (Tasar) in Ranchi,"
-      ],
-      "oh": [
-        ".docx is Word, .xlsx",
-        "IMSCS prescribes 3 m",
-        "Jagannath (semi-dwarf rice mutant from tall T141 via X-rays) and TAU-1 (BARC blackgram mutant) are iconic Indian induced-mutation varie",
-        "Central Silk Board (CSB, est. 1948) is headquartered in Bengaluru, Karnataka; CSR&TI (Mulberry) is in Mysuru, CTR&TI (Tasar) in Ranchi,"
-      ],
-      "a": 3,
-      "ee": "Verified fact: Bengaluru, Karnataka — Central Silk Board (CSB, est. 1948) is headquartered in Bengaluru, Karnataka; CSR&TI (Mulberry) is in Mysuru, CTR&TI (Tasar) in Ranchi, and CMER&TI (Muga/Eri) in Jorhat.",
-      "eh": "सत्यापित तथ्य: Bengaluru, Karnataka — Central Silk Board (CSB, est. 1948) is headquartered in Bengaluru, Karnataka; CSR&TI (Mulberry) is in Mysuru, CTR&TI (Tasar) in Ranchi, and CMER&TI (Muga/Eri) in Jorhat.",
-      "sec": "Part I · Genetics & Breeding"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agronomy):\nStatement I: number series — 9, 19, 30, 42,.\nStatement II: Gamma-sterilized male insects — Mass-reared males sterilized by Cobalt-60 gamma irradiation compete with wild males to mate with wild females (especiall.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agronomy):\nकथन I: number series — 9, 19, 30, 42,।\nकथन II: Gamma-sterilized male insects — Mass-reared males sterilized by Cobalt-60 gamma irradiation compete with wild males to mate with wild females (especiall।",
-      "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "ट्राइसाइक्लाज़ोल (बीम)",
+        "कार्बेन्डाजिम (बाविस्टिन)",
+        "मैंकोज़ेब (डाइथेन M-45)",
+        "थायोफैनेट-मिथाइल (टॉप्सिन)"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Agronomy curriculum.",
-      "eh": "दोनों कथन Agronomy पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "ee": "Mancozeb (EBDC group) acts at multiple biochemical sites in fungi, preventing resistance buildup; tricyclazole is specific for rice blast (melanin biosynthesis inhibitor).",
+      "eh": "मैंकोज़ेब (डाइथेन M-45) बहु-स्थल संरक्षी कवकनाशी है जिसमें कवक प्रतिरोध विकसित नहीं होता; ट्राइसाइक्लाज़ोल विशेष रूप से धान ब्लास्ट हेतु है।"
     },
     {
-      "qe": "Regarding Sword suckers & related Agri Econ / Ext / Engg standards, identify the INCORRECTly matched pair:",
-      "qh": "Sword suckers और संबंधित Agri Econ / Ext / Engg मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "In Genetics & Breeding, which statement accurately describes 'Adsali'?",
+      "qh": "Genetics & Breeding के संदर्भ में 'Adsali' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Heterozygote Rr plants cannot be identif — Crossing Rr × RR yields 50% RR and 50% Rr—both phenotypically susceptible. Selfi",
-        "Gamma-sterilized male insects — ICAR–IIMR is headquartered at Rajendranagar, Hyderabad (Telangana); ICAR–IIMR (M",
-        "Sword suckers — Sword suckers have narrow sword-shaped leaves and a well-developed vigorous rhiz",
-        "Hyderabad, Telangana — ICAR–IIMR is headquartered at Rajendranagar, Hyderabad (Telangana); ICAR–IIMR (M"
+        "Particle bombardment / Biolistics (Sanford & Klein, 1987) shoots DNA-coated gold/tungsten particles directly into intact plant cells or",
+        "Ruben, Randall, Kamen & Hyde (1941) used H2¹⁸O in Chlorella to prove O2 comes from H2O (confirming Van Niel's hypothesis); Robert Hill",
+        "Adsali (July–Aug, 15–18 months) gives the highest yield; Pre-seasonal is Oct–Nov (14–15 months); Eksali/Suru is Jan–Feb (12 months).",
+        "Integrate ICAR"
       ],
       "oh": [
-        "Heterozygote Rr plants cannot be identif — Crossing Rr × RR yields 50% RR and 50% Rr—both phenotypically susceptible. Selfi",
-        "Gamma-sterilized male insects — ICAR–IIMR is headquartered at Rajendranagar, Hyderabad (Telangana); ICAR–IIMR (M",
-        "Sword suckers — Sword suckers have narrow sword-shaped leaves and a well-developed vigorous rhiz",
-        "Hyderabad, Telangana — ICAR–IIMR is headquartered at Rajendranagar, Hyderabad (Telangana); ICAR–IIMR (M"
+        "Particle bombardment / Biolistics (Sanford & Klein, 1987) shoots DNA-coated gold/tungsten particles directly into intact plant cells or",
+        "Ruben, Randall, Kamen & Hyde (1941) used H2¹⁸O in Chlorella to prove O2 comes from H2O (confirming Van Niel's hypothesis); Robert Hill",
+        "Adsali (July–Aug, 15–18 months) gives the highest yield; Pre-seasonal is Oct–Nov (14–15 months); Eksali/Suru is Jan–Feb (12 months).",
+        "Integrate ICAR"
       ],
-      "a": 1,
-      "ee": "'Gamma-sterilized male insects' is mismatched; its actual specification is: Mass-reared males sterilized by Cobalt-60 gamma irradiation compete with wild males to mate with wild fem.",
-      "eh": "'Gamma-sterilized male insects' गलत सुमेलित है; सही विवरण: Mass-reared males sterilized by Cobalt-60 gamma irradiation compete with wild males to mate with wild fem।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "a": 2,
+      "ee": "Verified fact: Adsali — Adsali (July–Aug, 15–18 months) gives the highest yield; Pre-seasonal is Oct–Nov (14–15 months); Eksali/Suru is Jan–Feb (12 months).",
+      "eh": "सत्यापित तथ्य: Adsali — Adsali (July–Aug, 15–18 months) gives the highest yield; Pre-seasonal is Oct–Nov (14–15 months); Eksali/Suru is Jan–Feb (12 months)."
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "What is the unit digit of (18)^75?",
+      "qh": "(18)^75 का इकाई अंक (Unit Digit) क्या होगा?",
+      "oe": [
+        "3",
+        "8",
+        "2",
+        "6"
+      ],
+      "oh": [
+        "3",
+        "8",
+        "2",
+        "6"
+      ],
+      "a": 2,
+      "ee": "Cyclicity of 8 is 4. 75 mod 4 = 3 -> unit digit = 2.",
+      "eh": "इकाई अंक चक्र 4 है -> (18)^75 का इकाई अंक = 2।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "A rectangular agricultural seed plot is 80 m long and 17 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 80 मीटर और चौड़ाई 17 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
+      "oe": [
+        "1343 sq. m",
+        "194 sq. m",
+        "1440 sq. m",
+        "1360 sq. m"
+      ],
+      "oh": [
+        "1343 sq. m",
+        "194 sq. m",
+        "1440 sq. m",
+        "1360 sq. m"
+      ],
+      "a": 3,
+      "ee": "Area of rectangle = Length × Breadth = 80 × 17 = 1360 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 80 × 17 = 1360 वर्ग मीटर।"
     },
     {
       "qe": "Find the Least Common Multiple (LCM) of 18 and 42.",
@@ -450,24 +450,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Isotach — Equal wind speed  |  Isoneph: Equal cloud cover  |.\nStatement II: Allopolyploidy & Crop Evolution — Bread Wheat (Triticum.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Isotach — Equal wind speed  |  Isoneph: Equal cloud cover  |।\nकथन II: Allopolyploidy & Crop Evolution — Bread Wheat (Triticum।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "What does 'Two-Factor Authentication (2FA)' require to verify user identity?",
+      "qh": "What does 'Two-Factor Authentication (2FA)' require to verify user identity?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "Two identical passwords",
+        "Two independent authentication factors (e.g., password + OTP/biometric)",
+        "Two different browsers",
+        "Two separate email accounts"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "Two identical passwords",
+        "Two independent authentication factors (e.g., password + OTP/biometric)",
+        "Two different browsers",
+        "Two separate email accounts"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 1,
+      "ee": "2FA combines two distinct categories: something you know (password), have (OTP/token), or are (biometric).",
+      "eh": "2FA combines two distinct categories: something you know (password), have (OTP/token), or are (biometric)."
     },
     {
       "qe": "In a certain code language, 'WHEAT' is coded as 'ALIEX'. How will 'GRAIN' be coded in the same language?",
@@ -510,24 +510,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Role of Pink Leghaemoglobin — The oxygen-sensitive.\nStatement II: Present (V1) → will/can/may + V1. TRAP — NEVER use will/would.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Role of Pink Leghaemoglobin — The oxygen-sensitive।\nकथन II: Present (V1) → will/can/may + V1. TRAP — NEVER use will/would।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Which aggregate is officially known as 'National Income'?",
+      "qh": "Which aggregate is officially known as 'National Income'?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "GDP_MP",
+        "NNP at Factor Cost",
+        "NDP_MP",
+        "Personal Income"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "GDP_MP",
+        "NNP at Factor Cost",
+        "NDP_MP",
+        "Personal Income"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "ee": "National Income is formally Net National Product at Factor Cost (NNP_FC).",
+      "eh": "National Income is formally Net National Product at Factor Cost (NNP_FC)."
     },
     {
       "qe": "A farmer walks 14 m towards West, then turns and walks 48 m towards South. What is the shortest distance from the starting point?",

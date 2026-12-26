@@ -10,124 +10,124 @@
   "duration_seconds": 1350,
   "questions": [
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Optimal Pond Water Quality — Dissolved Oxygen (DO) > 5 mg/.\nStatement II: power of 5 — Zeros = ⌊n/5⌋ + ⌊n/25⌋ + ⌊n/125⌋ + ... (e.g., in.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Optimal Pond Water Quality — Dissolved Oxygen (DO) > 5 mg/।\nकथन II: power of 5 — Zeros = ⌊n/5⌋ + ⌊n/25⌋ + ⌊n/125⌋ + ... (e.g., in।",
+      "sec": "Part I · Agronomy",
+      "qe": "Find the Simple Interest on Rs. 15000 at 15% per annum for 4 years.",
+      "qh": "Rs. 15000 पर 15% वार्षिक ब्याज की दर से 4 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Rs. 8950",
+        "Rs. 9000",
+        "Rs. 11250",
+        "Rs. 9120"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Rs. 8950",
+        "Rs. 9000",
+        "Rs. 11250",
+        "Rs. 9120"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "ee": "SI = (P × R × T)/100 = (15000 × 15 × 4)/100 = Rs. 9000.",
+      "eh": "साधारण ब्याज = (15000 × 15 × 4)/100 = Rs. 9000।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Parallel Cropping'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Parallel Cropping' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "Find the Simple Interest on Rs. 9500 at 7% per annum for 4 years.",
+      "qh": "Rs. 9500 पर 7% वार्षिक ब्याज की दर से 4 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
-        "</b> 8°4'N to 37°6'N latitude; 68°7'E to",
-        "16, 33, 51, 70,",
-        "Two crops of different growth habits with zero",
-        "Dr. C.T. Patel"
+        "Rs. 2780",
+        "Rs. 2610",
+        "Rs. 2660",
+        "Rs. 3325"
       ],
       "oh": [
-        "</b> 8°4'N to 37°6'N latitude; 68°7'E to",
-        "16, 33, 51, 70,",
-        "Two crops of different growth habits with zero",
-        "Dr. C.T. Patel"
+        "Rs. 2780",
+        "Rs. 2610",
+        "Rs. 2660",
+        "Rs. 3325"
       ],
       "a": 2,
-      "ee": "Verified fact: Parallel Cropping — Two crops of different growth habits with zero",
-      "eh": "सत्यापित तथ्य: Parallel Cropping — Two crops of different growth habits with zero",
-      "sec": "Part I · Agronomy"
+      "ee": "SI = (P × R × T)/100 = (9500 × 7 × 4)/100 = Rs. 2660.",
+      "eh": "साधारण ब्याज = (9500 × 7 × 4)/100 = Rs. 2660।"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Step 1 (DAP for 60 kg P₂O₅) = (60 × 100) / 46 = 130.4 kg DAP/\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Step 1 (DAP for 60 kg P₂O₅) = (60 × 100) / 46 = 130.4 kg DAP/\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "A sum of Rs. 2200 is divided between Ram and Shyam in the ratio 4 : 7. Find Ram's share.",
+      "qh": "Rs. 2200 की राशि को राम और श्याम के बीच 4 : 7 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
       "oe": [
-        "Solution",
-        "Allelopathy (Hans Molisch, 1937)",
-        "power of 5",
-        "Dr. C.T. Patel"
+        "Rs. 1400",
+        "Rs. 800",
+        "Rs. 600",
+        "Rs. 1000"
       ],
       "oh": [
-        "Solution",
-        "Allelopathy (Hans Molisch, 1937)",
-        "power of 5",
-        "Dr. C.T. Patel"
+        "Rs. 1400",
+        "Rs. 800",
+        "Rs. 600",
+        "Rs. 1000"
       ],
-      "a": 0,
-      "ee": "Correct answer: Solution (Step 1 (DAP for 60 kg P₂O₅) = (60 × 100) / 46 = 130.4 kg DAP/).",
-      "eh": "सही उत्तर: Solution (Step 1 (DAP for 60 kg P₂O₅) = (60 × 100) / 46 = 130.4 kg DAP/)।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Ram's share = (4/(4+7)) × 2200 = Rs. 800.",
+      "eh": "राम का हिस्सा = (4/11) × 2200 = Rs. 800।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Chola Imperial Zenith (9th–13th c.) — Rajaraja Chola I built.\nStatement II: number series — 16, 33, 51, 70,.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Chola Imperial Zenith (9th–13th c.) — Rajaraja Chola I built।\nकथन II: number series — 16, 33, 51, 70,।",
+      "sec": "Part I · Agronomy",
+      "qe": "In Agriculture & Seed Science, which statement accurately describes 'NATIONAL SEED POLICY 2002 & SATHI PORTAL'?",
+      "qh": "Agriculture & Seed Science के संदर्भ में 'NATIONAL SEED POLICY 2002 & SATHI PORTAL' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "She is one of the agricultural economists who has advised",
+        "Farmers in arid zones are used to facing",
+        "</b> <b>Stockholm Convention (2001)</b>",
+        "National Seeds"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Nematospora gossypii — Red cotton bug punctures seeds and injects Nematospora gossypii fungus, which stains lint yellowish-brown and lowers see.\nStatement II: Micronaire value — Micronaire value (measured by air-flow Micronaire instrument) expresses cotton fibre fineness and maturity (ideal range .",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Nematospora gossypii — Red cotton bug punctures seeds and injects Nematospora gossypii fungus, which stains lint yellowish-brown and lowers see।\nकथन II: Micronaire value — Micronaire value (measured by air-flow Micronaire instrument) expresses cotton fibre fineness and maturity (ideal range ।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Regarding Indian Governor & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Indian Governor और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
-      "oe": [
-        "Indian Governor — C.D. Deshmukh).",
-        "Allelopathy (Hans Molisch, 1937) — Release of biochemical",
-        "Acid Soil Reclamation — Agricultural Lime (CaCO₃) neutralizes",
-        "Induced Breeding (Hypophysation) — Release of biochemical"
-      ],
-      "oh": [
-        "Indian Governor — C.D. Deshmukh).",
-        "Allelopathy (Hans Molisch, 1937) — Release of biochemical",
-        "Acid Soil Reclamation — Agricultural Lime (CaCO₃) neutralizes",
-        "Induced Breeding (Hypophysation) — Release of biochemical"
+        "She is one of the agricultural economists who has advised",
+        "Farmers in arid zones are used to facing",
+        "</b> <b>Stockholm Convention (2001)</b>",
+        "National Seeds"
       ],
       "a": 3,
-      "ee": "'Induced Breeding (Hypophysation)' is mismatched; its actual specification is: Pioneered by Dr. Hiralal.",
-      "eh": "'Induced Breeding (Hypophysation)' गलत सुमेलित है; सही विवरण: Pioneered by Dr. Hiralal।",
-      "sec": "Part I · Agronomy"
+      "ee": "Verified fact: NATIONAL SEED POLICY 2002 & SATHI PORTAL — National Seeds",
+      "eh": "सत्यापित तथ्य: NATIONAL SEED POLICY 2002 & SATHI PORTAL — National Seeds"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Find the average of the five numbers: 128, 129, 130, 131, and 132.",
+      "qh": "पाँच संख्याओं 128, 129, 130, 131 और 132 का औसत ज्ञात कीजिए।",
+      "oe": [
+        "131",
+        "129",
+        "130",
+        "132"
+      ],
+      "oh": [
+        "131",
+        "129",
+        "130",
+        "132"
+      ],
+      "a": 2,
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 130.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 130।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Who first demonstrated artificial induction of mutations using X-rays in Drosophila (1927), winning the 1946 Nobel Prize?",
+      "qh": "1927 में ड्रोसोफिला में X-किरणों द्वारा कृत्रिम उत्परिवर्तन का प्रथम प्रदर्शन किसने किया था (1946 नोबेल पुरस्कार)?",
+      "oe": [
+        "L.J. Stadler",
+        "C. Auerbach",
+        "Hugo de Vries",
+        "H.J. Muller"
+      ],
+      "oh": [
+        "एल.जे. स्टैडलर",
+        "सी. ऑएरबैक",
+        "ह्यूगो डी व्रीज़",
+        "एच.जे. मुलर"
+      ],
+      "a": 3,
+      "ee": "H.J. Muller (1927) induced X-ray mutations in Drosophila; L.J. Stadler (1928) did the same in barley & maize; Auerbach discovered chemical mutagenesis (mustard gas).",
+      "eh": "एच.जे. मुलर (1927) ने ड्रोसोफिला में, स्टैडलर (1928) ने जौ/मक्का में X-किरण उत्परिवर्तन और ऑएरबैक ने रासायनिक उत्परिवर्तन खोजा।"
     },
     {
       "qe": "In Agronomy, which statement accurately describes 'Al3+ > Ca2+ > Mg2+ > K+ > Na+'?",
@@ -150,64 +150,64 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Bhavan)'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Bhavan)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "Find the Least Common Multiple (LCM) of 125 and 175.",
+      "qh": "125 और 175 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
       "oe": [
-        "</b> Vienna Convention (1985) →",
-        "Indica (tropical India, tall, awnless),",
-        "NSC head office is at Beej",
-        "pull out 12 = 2²×3¹ ⇒ 720 = 12 × (2²×3¹×5¹) ⇒"
+        "875",
+        "1000",
+        "900",
+        "25"
       ],
       "oh": [
-        "</b> Vienna Convention (1985) →",
-        "Indica (tropical India, tall, awnless),",
-        "NSC head office is at Beej",
-        "pull out 12 = 2²×3¹ ⇒ 720 = 12 × (2²×3¹×5¹) ⇒"
+        "875",
+        "1000",
+        "900",
+        "25"
       ],
-      "a": 2,
-      "ee": "Verified fact: Bhavan) — NSC head office is at Beej",
-      "eh": "सत्यापित तथ्य: Bhavan) — NSC head office is at Beej",
-      "sec": "Part I · Agronomy"
+      "a": 0,
+      "ee": "HCF(125, 175) = 25; LCM = (125 × 175) / 25 = 875.",
+      "eh": "LCM = (125 × 175) / 25 = 875।"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"In Alternate-Day pipe problems (fill + empty), NEVER\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"In Alternate-Day pipe problems (fill + empty), NEVER\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "A rectangular agricultural seed plot is 51 m long and 10 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 51 मीटर और चौड़ाई 10 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Isopleth",
-        "Exam-Hall Smart Method (15–20 Sec)",
-        "Core Principle",
-        "Trap 1"
+        "510 sq. m",
+        "122 sq. m",
+        "561 sq. m",
+        "500 sq. m"
       ],
       "oh": [
-        "Isopleth",
-        "Exam-Hall Smart Method (15–20 Sec)",
-        "Core Principle",
-        "Trap 1"
+        "510 sq. m",
+        "122 sq. m",
+        "561 sq. m",
+        "500 sq. m"
+      ],
+      "a": 0,
+      "ee": "Area of rectangle = Length × Breadth = 51 × 10 = 510 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 51 × 10 = 510 वर्ग मीटर।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Which mechanical soil conservation measure is specifically recommended on steep hill slopes (16% to 33%) to convert long slopes into a series of level cultivation steps?",
+      "qh": "तीव्र पहाड़ी ढलानों (16% से 33%) पर लंबे ढाल को समतल खेती योग्य सीढ़ियों की श्रृंखला में बदलने हेतु कौन सा यांत्रिक मृदा संरक्षण उपाय अनुशंसित है?",
+      "oe": [
+        "Contour bunding",
+        "Graded bunding",
+        "Broad-bed furrow",
+        "Bench terracing"
+      ],
+      "oh": [
+        "समोच्च मेड़बंदी",
+        "श्रेणीबद्ध मेड़बंदी",
+        "चौड़ी क्यारी-नाली विधि",
+        "सीढ़ीदार वेदिका निर्माण"
       ],
       "a": 3,
-      "ee": "Correct answer: Trap 1 (In Alternate-Day pipe problems (fill + empty), NEVER).",
-      "eh": "सही उत्तर: Trap 1 (In Alternate-Day pipe problems (fill + empty), NEVER)।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Principle — Only the helping verb + V3 changes; Present stays.\nStatement II: Induced Breeding (Hypophysation) — Pioneered by Dr. Hiralal.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Principle — Only the helping verb + V3 changes; Present stays।\nकथन II: Induced Breeding (Hypophysation) — Pioneered by Dr. Hiralal।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "ee": "Bench terracing is used on steep slopes (16–33%); contour bunding is suited to <6% slope in low-rainfall (<600 mm) permeable soils; graded bunding is for 600–1000 mm rainfall.",
+      "eh": "बेंच टेरेसिंग 16–33% तीव्र ढाल पर अपनाई जाती है; समोच्च मेड़बंदी <6% ढाल व <600 मिमी वर्षा वाले क्षेत्रों हेतु उपयुक्त है।"
     },
     {
       "qe": "In Agronomy, which statement accurately describes 'Only ATP (no NADPH or O2)'?",
@@ -230,24 +230,24 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "Regarding Premier ICAR Fisheries Institutes & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Premier ICAR Fisheries Institutes और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Agronomy",
+      "qe": "Which nematicidal cultural practice incorporates chopped leaves/cake of Neem, Pongamia, or grows African Marigold (Tagetes erecta) in soil to suppress Meloidogyne root-knot nematodes via α-terthienyl?",
+      "qh": "मृदा में मेलॉइडोगाइन जड़-गाँठ सूत्रकृमि को दबाने हेतु किस फूल फसल की जड़ें α-टरथिएनिल नामक सूत्रकृमिनाशी रसायन स्रावित करती हैं?",
       "oe": [
-        "Core Principle — Equal wind speed  |  Isoneph: Equal cloud cover  |",
-        "Allopolyploidy & Crop Evolution — Bread Wheat (Triticum",
-        "Premier ICAR Fisheries Institutes — ICAR–CIFA (Freshwater",
-        "Isotach — Equal wind speed  |  Isoneph: Equal cloud cover  |"
+        "Rose (Rosa hybrida)",
+        "Sunflower (Helianthus)",
+        "Marigold (Tagetes erecta)",
+        "Jasmine (Jasminum)"
       ],
       "oh": [
-        "Core Principle — Equal wind speed  |  Isoneph: Equal cloud cover  |",
-        "Allopolyploidy & Crop Evolution — Bread Wheat (Triticum",
-        "Premier ICAR Fisheries Institutes — ICAR–CIFA (Freshwater",
-        "Isotach — Equal wind speed  |  Isoneph: Equal cloud cover  |"
+        "गुलाब (रोज़ा हाइब्रिडा)",
+        "सूरजमुखी (हेलिएंथस)",
+        "गेंदा (टैजेट्स इरेक्टा)",
+        "चमेली (जैस्मिनम)"
       ],
-      "a": 0,
-      "ee": "'Core Principle' is mismatched; its actual specification is: Use 'asked' + if/whether (Yes/No) or WH-word +.",
-      "eh": "'Core Principle' गलत सुमेलित है; सही विवरण: Use 'asked' + if/whether (Yes/No) or WH-word +।",
-      "sec": "Part I · Agronomy"
+      "a": 2,
+      "ee": "Marigold roots exude α-terthienyl (a nematicidal thiophene) that kills Meloidogyne juveniles; intercropping marigold with tomato/brinjal/chilli significantly cuts root-knot galling.",
+      "eh": "गेंदे (Tagetes erecta) की जड़ों से स्रावित α-टरथिएनिल रसायन मृदा के जड़-गाँठ सूत्रकृमि को प्रभावी ढंग से नष्ट करता है।"
     },
     {
       "qe": "In Agriculture & Seed Science, which statement accurately describes 'South-West Monsoon (June – September)'?",
@@ -270,24 +270,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"V × (9/10) × (9/10) ×\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"V × (9/10) × (9/10) ×\"?",
+      "sec": "Part I · Agronomy",
+      "qe": "A rectangular agricultural seed plot is 80 m long and 41 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 80 मीटर और चौड़ाई 41 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Problem",
-        "<b>Key Dates",
-        "Exam Questions)",
-        "Exam-Hall Smart Method (15–20 Sec)"
+        "242 sq. m",
+        "3239 sq. m",
+        "3360 sq. m",
+        "3280 sq. m"
       ],
       "oh": [
-        "Problem",
-        "<b>Key Dates",
-        "Exam Questions)",
-        "Exam-Hall Smart Method (15–20 Sec)"
+        "242 sq. m",
+        "3239 sq. m",
+        "3360 sq. m",
+        "3280 sq. m"
       ],
       "a": 3,
-      "ee": "Correct answer: Exam-Hall Smart Method (15–20 Sec) (V × (9/10) × (9/10) ×).",
-      "eh": "सही उत्तर: Exam-Hall Smart Method (15–20 Sec) (V × (9/10) × (9/10) ×)।",
-      "sec": "Part I · Agronomy"
+      "ee": "Area of rectangle = Length × Breadth = 80 × 41 = 3280 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 80 × 41 = 3280 वर्ग मीटर।"
     },
     {
       "qe": "In Agronomy, which statement accurately describes 'Kusum; Aghani & Jethwi'?",
@@ -330,124 +330,124 @@
       "eh": "वसंतीकरण (शीत उपचार) शीतकालीन गेहूँ, पत्तागोभी आदि में पुष्पन को प्रेरित करता है।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Exam-Hall Smart Method (15–20 Sec) — ∠BOC = 2(64°) = 128°;.\nStatement II: Allelopathy (Hans Molisch, 1937) — Release of biochemical.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Exam-Hall Smart Method (15–20 Sec) — ∠BOC = 2(64°) = 128°;।\nकथन II: Allelopathy (Hans Molisch, 1937) — Release of biochemical।",
+      "sec": "Part I · Agronomy",
+      "qe": "To induce off-season flowering and regulate biennial bearing in commercial mango orchards (e.g., Dashehari, Alphonso), soil drenching is practiced with:",
+      "qh": "व्यावसायिक आम के बागों में एकांतर फलन नियंत्रित करने और नियमित पुष्पन प्रेरित करने हेतु मृदा में किस वृद्धि नियामक का प्रयोग किया जाता है?",
       "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "Paclobutrazol",
+        "Naphthalene acetic acid",
+        "Gibberellic acid",
+        "2,4-Dichlorophenoxyacetic acid"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
-      ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "Regarding power of 5 & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "power of 5 और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
-      "oe": [
-        "<b>Location & Extent — Major export menace in Alphonso",
-        "power of 5 — Zeros = ⌊n/5⌋ + ⌊n/25⌋ + ⌊n/125⌋ + ... (e.g., in",
-        "<b>Key Dates — </b> Constituent Assembly 1st meeting = 9 Dec",
-        "Mango Spongy Tissue — Major export menace in Alphonso"
-      ],
-      "oh": [
-        "<b>Location & Extent — Major export menace in Alphonso",
-        "power of 5 — Zeros = ⌊n/5⌋ + ⌊n/25⌋ + ⌊n/125⌋ + ... (e.g., in",
-        "<b>Key Dates — </b> Constituent Assembly 1st meeting = 9 Dec",
-        "Mango Spongy Tissue — Major export menace in Alphonso"
+        "पैक्लोब्यूट्राज़ोल",
+        "नेफ्थलीन एसिटिक अम्ल",
+        "जिबरेलिक अम्ल",
+        "2,4-डाइक्लोरोफेनॉक्सीएसिटिक अम्ल"
       ],
       "a": 0,
-      "ee": "'<b>Location & Extent' is mismatched; its actual specification is: </b> 8°4'N to 37°6'N latitude; 68°7'E to.",
-      "eh": "'<b>Location & Extent' गलत सुमेलित है; सही विवरण: </b> 8°4'N to 37°6'N latitude; 68°7'E to।",
-      "sec": "Part I · Agronomy"
+      "ee": "Paclobutrazol (Cultar) inhibits gibberellin biosynthesis, restricting vegetative flush and promoting uniform floral induction in alternate-bearing mangoes.",
+      "eh": "पैक्लोब्यूट्राज़ोल जिबरेलिन संश्लेषण रोककर वानस्पतिक वृद्धि सीमित करता है और आम में नियमित पुष्पन प्रेरित करता है।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'bases (for 360'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'bases (for 360' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "A 50 cm deep root-zone soil layer has a Field Capacity of 28%, Permanent Wilting Point of 12% (gravimetric basis), and a Bulk Density of 1.50 g/cm³. Calculate its Available Water Capacity in cm:",
+      "qh": "50 सेमी गहरी जड़-क्षेत्र मृदा परत की क्षेत्र क्षमता 28%, स्थायी म्लानि बिंदु 12% (भार आधार पर) और स्थूल घनत्व 1.50 g/cm³ है। उपलब्ध जल क्षमता (सेमी में) ज्ञात करें:",
       "oe": [
-        "Samrupa (Feb 2009 — world's 1st cloned",
-        "Triticale (Triticum ×",
-        "TZ Test (Left) & Rolled Towel BP Assay",
-        "2, 3, 5 ⇒ 3). Total prime factors (with"
+        "8.0 cm",
+        "12.0 cm",
+        "16.0 cm",
+        "21.0 cm"
       ],
       "oh": [
-        "Samrupa (Feb 2009 — world's 1st cloned",
-        "Triticale (Triticum ×",
-        "TZ Test (Left) & Rolled Towel BP Assay",
-        "2, 3, 5 ⇒ 3). Total prime factors (with"
+        "8.0 सेमी",
+        "12.0 सेमी",
+        "16.0 सेमी",
+        "21.0 सेमी"
       ],
-      "a": 3,
-      "ee": "Verified fact: bases (for 360 — 2, 3, 5 ⇒ 3). Total prime factors (with",
-      "eh": "सत्यापित तथ्य: bases (for 360 — 2, 3, 5 ⇒ 3). Total prime factors (with",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "a": 1,
+      "ee": "Available Water Depth = [(FC − PWP) / 100] × BD × Depth = [(28 − 12) / 100] × 1.50 × 50 = 0.16 × 75 = 12.0 cm (120 mm).",
+      "eh": "उपलब्ध जल गहराई = [(FC − PWP) / 100] × BD × गहराई = (16 / 100) × 1.50 × 50 = 12.0 सेमी (120 मिमी)।"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Micronaire value'?",
-      "qh": "Agronomy के संदर्भ में 'Micronaire value' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Sorghum is known to cause 'Sorghum Sickness' (temporary nitrogen immobilization) in the succeeding crop primarily because of its:",
+      "qh": "ज्वार की कटाई के बाद अगली फसल में 'ज्वार प्रभाव' (अस्थायी नाइट्रोजन स्थिरीकरण) मुख्यतः किस कारण से होता है?",
       "oe": [
-        "Micronaire value (measured by air-flow Micronaire instrument) expresses cotton fibre fineness and maturity (ideal range 3.5–4.9 µg/inch",
-        "Each letter shifts +1",
-        "IMSCS prescribes",
-        "Early blight (Alternaria solani) produces dry necrotic lesions with concentric ridges (target-board effect) on senescing lower foliage "
+        "High C:N ratio stubbles",
+        "Low C:N ratio stubbles",
+        "High root exudate acidity",
+        "Deep taproot compaction"
       ],
       "oh": [
-        "Micronaire value (measured by air-flow Micronaire instrument) expresses cotton fibre fineness and maturity (ideal range 3.5–4.9 µg/inch",
-        "Each letter shifts +1",
-        "IMSCS prescribes",
-        "Early blight (Alternaria solani) produces dry necrotic lesions with concentric ridges (target-board effect) on senescing lower foliage "
+        "उच्च C:N अनुपात ठूंठ",
+        "कम C:N अनुपात ठूंठ",
+        "अम्लीय जड़ स्राव",
+        "गहरी मूसला जड़ जमाव"
       ],
       "a": 0,
-      "ee": "Verified fact: Micronaire value — Micronaire value (measured by air-flow Micronaire instrument) expresses cotton fibre fineness and maturity (ideal range 3.5–4.9 µg/inch).",
-      "eh": "सत्यापित तथ्य: Micronaire value — Micronaire value (measured by air-flow Micronaire instrument) expresses cotton fibre fineness and maturity (ideal range 3.5–4.9 µg/inch).",
-      "sec": "Part I · Agronomy"
+      "ee": "Sorghum stubbles have a wide C:N ratio (~60–80:1), causing soil microbes to immobilize available N during decomposition (needs +25% extra N for next crop).",
+      "eh": "ज्वार के ठूंठों का C:N अनुपात उच्च होता है, जिससे अपघटन के समय सूक्ष्मजीव मिट्टी का उपलब्ध N बाँध लेते हैं।"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Equal dew point temperature.\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Equal dew point temperature.\"?",
+      "sec": "Part I · Agronomy",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Noise (physical, semantic/jargon, or psychological) reduces communication fidelity; feedback allows the communicator to verify comprehension and correct di\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"शोर (Noise—भौतिक, भाषायी या मनोवैज्ञानिक) संचार की स्पष्टता को घटाता है, जबकि फीडबैक से संदेश की समझ सत्यापित होती है।\"?",
       "oe": [
-        "Core Principle",
-        "<b>Location & Extent",
-        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP — PLANT BREEDING METHODS",
-        "Isodrosotherm"
+        "Xiphinema index",
+        "Noise",
+        "Centrifugal suction lift caps near 6.5 m",
+        "C3 (High salinity)"
       ],
       "oh": [
-        "Core Principle",
-        "<b>Location & Extent",
-        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP — PLANT BREEDING METHODS",
-        "Isodrosotherm"
+        "जिफीनेमा इंडेक्स",
+        "शोर (नॉइज़)",
+        "अपकेंद्री चूषण सीमा लगभग 6.5 मी. है",
+        "C3 (उच्च लवणता)"
       ],
-      "a": 3,
-      "ee": "Correct answer: Isodrosotherm (Equal dew point temperature.).",
-      "eh": "सही उत्तर: Isodrosotherm (Equal dew point temperature.)।",
-      "sec": "Part I · Agronomy"
+      "a": 1,
+      "ee": "Verified concept: Noise — Noise (physical, semantic/jargon, or psychological) reduces communication fidelity; feedback allows the communicator to verify comprehension and correct distortion.",
+      "eh": "सत्यापित तथ्य: शोर (नॉइज़) — शोर (Noise—भौतिक, भाषायी या मनोवैज्ञानिक) संचार की स्पष्टता को घटाता है, जबकि फीडबैक से संदेश की समझ सत्यापित होती है।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: number series — 16, 33, 51, 70,.\nStatement II: Isotach — Equal wind speed  |  Isoneph: Equal cloud cover  |.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: number series — 16, 33, 51, 70,।\nकथन II: Isotach — Equal wind speed  |  Isoneph: Equal cloud cover  |।",
+      "sec": "Part I · Agronomy",
+      "qe": "A rectangular agricultural seed plot is 73 m long and 18 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 73 मीटर और चौड़ाई 18 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "182 sq. m",
+        "1296 sq. m",
+        "1314 sq. m",
+        "1387 sq. m"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "182 sq. m",
+        "1296 sq. m",
+        "1314 sq. m",
+        "1387 sq. m"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Genetics & Breeding"
+      "a": 2,
+      "ee": "Area of rectangle = Length × Breadth = 73 × 18 = 1314 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 73 × 18 = 1314 वर्ग मीटर।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "A rectangular agricultural seed plot is 33 m long and 50 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 33 मीटर और चौड़ाई 50 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
+      "oe": [
+        "166 sq. m",
+        "1683 sq. m",
+        "1650 sq. m",
+        "1600 sq. m"
+      ],
+      "oh": [
+        "166 sq. m",
+        "1683 sq. m",
+        "1650 sq. m",
+        "1600 sq. m"
+      ],
+      "a": 2,
+      "ee": "Area of rectangle = Length × Breadth = 33 × 50 = 1650 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 33 × 50 = 1650 वर्ग मीटर।"
     },
     {
       "sec": "Part I · Entomology",
@@ -490,24 +490,24 @@
       "eh": "बैंगन में आधार बीज के लिए 200 m और प्रमाणित बीज के लिए 100 m पृथक्करण दूरी निर्धारित है।"
     },
     {
-      "qe": "Regarding ripening enzymes inside the pulp. R & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "ripening enzymes inside the pulp. R और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which persistent toxic compound found in cottonseed cake restricts its feeding to non-ruminants (poultry and swine)?",
+      "qh": "बिनौले की खली (Cottonseed cake) में पाया जाने वाला कौन सा विषाक्त यौगिक इसे मुर्गी व सूअर (गैर-जुगाली पशुओं) को खिलाने से रोकता है?",
       "oe": [
-        "Allopolyploidy & Crop Evolution — Bread Wheat (Triticum",
-        "ripening enzymes inside the pulp. Remedy — Sod culture / mulching",
-        "<b>Alloys — </b> Brass = Cu + Zn; Bronze = Cu + Sn; Solder = Pb",
-        "Fig 1.4 — Bread Wheat (Triticum"
+        "Gossypol",
+        "Dhurrin",
+        "Mimosine",
+        "Saponin"
       ],
       "oh": [
-        "Allopolyploidy & Crop Evolution — Bread Wheat (Triticum",
-        "ripening enzymes inside the pulp. Remedy — Sod culture / mulching",
-        "<b>Alloys — </b> Brass = Cu + Zn; Bronze = Cu + Sn; Solder = Pb",
-        "Fig 1.4 — Bread Wheat (Triticum"
+        "गॉसिपॉल",
+        "धुर्रिन",
+        "मिमोसिन",
+        "सैपोनिन"
       ],
-      "a": 3,
-      "ee": "'Fig 1.4' is mismatched; its actual specification is: TZ Test (Left) & Rolled Towel BP Assay.",
-      "eh": "'Fig 1.4' गलत सुमेलित है; सही विवरण: TZ Test (Left) & Rolled Towel BP Assay।",
-      "sec": "Part I · Plant Physiology"
+      "a": 0,
+      "ee": "Gossypol (polyphenolic pigment in cottonseed glands) is toxic to monogastrics; Mimosine is in Subabul; Saponin is in Lucerne.",
+      "eh": "बिनौले में गॉसिपॉल होता है; सुबबूल में मिमोसिन और रिजका में सैपोनिन पाया जाता है।"
     }
   ]
 }

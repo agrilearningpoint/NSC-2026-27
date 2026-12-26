@@ -10,24 +10,24 @@
   "duration_seconds": 3600,
   "questions": [
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: FR13A landrace — Sub1 QTL (Sub1A gene on chromosome 9) was introgressed from Odisha flood-tolerant landrace FR13A into Swarna; Pokkali is.\nStatement II: Higher female flower ratio — Ethylene/Ethephon promotes femaleness (pistillate flowers) in cucurbits, thereby increasing fruit yield, whereas GA3 and.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: FR13A landrace — Sub1 QTL (Sub1A gene on chromosome 9) was introgressed from Odisha flood-tolerant landrace FR13A into Swarna; Pokkali is।\nकथन II: Higher female flower ratio — Ethylene/Ethephon promotes femaleness (pistillate flowers) in cucurbits, thereby increasing fruit yield, whereas GA3 and।",
+      "sec": "Part I · Seed Science",
+      "qe": "In Seed Science, which statement accurately describes '0.005 M DTPA (pH 7.3)'?",
+      "qh": "Seed Science के संदर्भ में '0.005 M DTPA (pH 7.3)' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "Integrate ICAR",
+        "Nitrogenase (Mo–Fe protein complex) is irreversibly inactivated by free O2; leghaemoglobin acts as an oxygen scavenger/buffer, keeping",
+        "PGS-India Green denotes produce under the conversion period, whereas PGS-India Organic denotes fully certified organic produce.",
+        "DTPA (0.005 M DTPA + 0.01 M CaCl2 + 0.1 M TEA, pH 7.3) extracts Zn, Fe, Cu, Mn; hot water extracts B; 0.15% CaCl2 extracts S; acid ammo"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "Integrate ICAR",
+        "Nitrogenase (Mo–Fe protein complex) is irreversibly inactivated by free O2; leghaemoglobin acts as an oxygen scavenger/buffer, keeping",
+        "PGS-India Green denotes produce under the conversion period, whereas PGS-India Organic denotes fully certified organic produce.",
+        "DTPA (0.005 M DTPA + 0.01 M CaCl2 + 0.1 M TEA, pH 7.3) extracts Zn, Fe, Cu, Mn; hot water extracts B; 0.15% CaCl2 extracts S; acid ammo"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 3,
+      "ee": "Verified fact: 0.005 M DTPA (pH 7.3) — DTPA (0.005 M DTPA + 0.01 M CaCl2 + 0.1 M TEA, pH 7.3) extracts Zn, Fe, Cu, Mn; hot water extracts B; 0.15% CaCl2 extracts S; acid ammonium oxalate extracts Mo.",
+      "eh": "सत्यापित तथ्य: 0.005 M DTPA (pH 7.3) — DTPA (0.005 M DTPA + 0.01 M CaCl2 + 0.1 M TEA, pH 7.3) extracts Zn, Fe, Cu, Mn; hot water extracts B; 0.15% CaCl2 extracts S; acid ammonium oxalate extracts Mo."
     },
     {
       "qe": "Evaluate the algebraic expression: (11 + 35)² − (11 − 35)².",
@@ -90,24 +90,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Pressure plate membrane apparatus — Richards' pressure plate (0–1 bar) and pressure membrane (1–15 bar) extractors apply controlled air pressure to equilibr.\nStatement II: Sorghum — Sorghum (Jowar) is universally called the 'Camel Crop' of dryland agriculture because of its motor cells (bulliform cell.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Pressure plate membrane apparatus — Richards' pressure plate (0–1 bar) and pressure membrane (1–15 bar) extractors apply controlled air pressure to equilibr।\nकथन II: Sorghum — Sorghum (Jowar) is universally called the 'Camel Crop' of dryland agriculture because of its motor cells (bulliform cell।",
+      "sec": "Part I · Seed Science",
+      "qe": "Evaluate the algebraic expression: (34 + 15)² − (34 − 15)².",
+      "qh": "बीजगणितीय व्यंजक (34 + 15)² − (34 − 15)² का मान ज्ञात कीजिए।",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "2040",
+        "2108",
+        "2762",
+        "2010"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "2040",
+        "2108",
+        "2762",
+        "2010"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 34 × 15 = 2040.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 34 × 15 = 2040।"
     },
     {
       "qe": "A sum of Rs. 1120 is divided between Ram and Shyam in the ratio 5 : 9. Find Ram's share.",
@@ -170,24 +170,24 @@
       "sec": "Part I · Horticulture"
     },
     {
-      "qe": "Evaluate the following two statements (Plant Physiology):\nStatement I: Eri silkworm — Eri silkworm (Samia ricini) is domesticated, feeds on castor/kesseru leaves, spins an open-ended cocoon (spun rather tha.\nStatement II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — PLANT BREEDING METHODS — SELF & CROSS-POLLI.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Plant Physiology):\nकथन I: Eri silkworm — Eri silkworm (Samia ricini) is domesticated, feeds on castor/kesseru leaves, spins an open-ended cocoon (spun rather tha।\nकथन II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — PLANT BREEDING METHODS — SELF & CROSS-POLLI।",
+      "sec": "Part I · Plant Physiology",
+      "qe": "Regarding 1 : 4 : 6 : 4 : 1 & related concepts, identify the INCORRECTly matched pair:",
+      "qh": "1 : 4 : 6 : 4 : 1 एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "1 : 4 : 6 : 4 : 1 — For 2 additive polygene pairs (4 alleles), F2 follows binomial expansion (a + b)^4",
+        "Dr. S.K. Roy and R.K. Khurdiya — Crown Root Initiation (CRI, 21 DAS) is the most critical moisture-sensitive stage",
+        "Crown root initiation — Crown Root Initiation (CRI, 21 DAS) is the most critical moisture-sensitive stage",
+        "Siphoning proboscis — Lepidoptera adults = Siphoning (coiled proboscis formed by maxillary galeae); Hemi"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "1 : 4 : 6 : 4 : 1 — दो योगात्मक पॉलीजीन जोड़ों (4 एलील) हेतु F2 में द्विपद विस्तार 1:4:6:4:1 (5 रंग श्",
+        "डॉ. एस.के. रॉय एवं आर.के. खुर्दिया — ताज जड़ अवस्था (CRI, बुवाई के 21 दिन बाद) गेहूँ की सर्वाधिक जल-संवेदनशील क्रांतिक",
+        "ताज जड़ बनना (CRI) — ताज जड़ अवस्था (CRI, बुवाई के 21 दिन बाद) गेहूँ की सर्वाधिक जल-संवेदनशील क्रांतिक",
+        "साइफनिंग मुखांग — तितली/पतंगे में साइफनिंग (मुड़ी शुंडिका), माहू/मच्छर में वेधन-चूषण, मक्खी में स्पं"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Plant Physiology curriculum.",
-      "eh": "दोनों कथन Plant Physiology पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Plant Physiology"
+      "ee": "'Dr. S.K. Roy and R.K. Khurdiya' is mismatched; its correct fact is: ZECC (S.K. Roy & R.K. Khurdiya, IARI) works on evaporative cooling, lowering inside temperature by 10–15°.",
+      "eh": "'डॉ. एस.के. रॉय एवं आर.के. खुर्दिया' गलत सुमेलित है; सही तथ्य: ZECC (एस.के. रॉय एवं खुर्दिया, IARI) वाष्पीकरण शीतलन पर आधारित है, जो बिजली के बिना ताप 10–15°C कम और आर्।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 64 m long and 49 m wide. What is its area (in sq. m)?",
@@ -250,24 +250,24 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Current ratio — Current Ratio = Current Assets / Current Liabilities (measures short-term liquidity); Net Capital Ratio = Total Assets /.\nStatement II: About 10 to 100 times higher — Root and microbial respiration elevate soil air CO2 to ~0.3–3.0% (roughly 10–100× higher than ~0.04% in atmosphere), whi.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Current ratio — Current Ratio = Current Assets / Current Liabilities (measures short-term liquidity); Net Capital Ratio = Total Assets /।\nकथन II: About 10 to 100 times higher — Root and microbial respiration elevate soil air CO2 to ~0.3–3.0% (roughly 10–100× higher than ~0.04% in atmosphere), whi।",
+      "sec": "Part I · Seed Science",
+      "qe": "A grain merchant buys a seed lot for Rs. 2600 and sells it at a profit of 10%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 2600 में बीज खरीदकर 10% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "Rs. 2860",
+        "Rs. 2810",
+        "Rs. 2900",
+        "Rs. 2700"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "Rs. 2860",
+        "Rs. 2810",
+        "Rs. 2900",
+        "Rs. 2700"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "SP = CP × (100 + 10)/100 = 2600 × 110/100 = Rs. 2860.",
+      "eh": "SP = 2600 × 110/100 = Rs. 2860।"
     },
     {
       "qe": "Person A can complete a field survey in 48 days and Person B can complete it in 240 days. In how many days will they complete it working together?",
@@ -510,24 +510,24 @@
       "sec": "Part I · Agri Econ / Ext / Engg"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Lowest SMR — Groundnut (1:8),.\nStatement II: APEDA — APEDA (Ministry of Commerce & Industry) implements NPOP (launched 2001) and regulates the 'India Organic' trademark..",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Lowest SMR — Groundnut (1:8),।\nकथन II: APEDA — APEDA (Ministry of Commerce & Industry) implements NPOP (launched 2001) and regulates the 'India Organic' trademark.।",
+      "sec": "Part I · Seed Science",
+      "qe": "In Seed Science, which statement accurately describes 'Treatment Mean Square / Error Mean Square'?",
+      "qh": "Seed Science के संदर्भ में 'Treatment Mean Square / Error Mean Square' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "Wounded dicot tissues release acetosyringone (and hydroxy-acetosyringone), which binds the VirA sensor kinase and activates the vir reg",
+        "F-ratio = Treatment Mean Square (MST) / Error Mean Square (MSE); if F_calculated exceeds F_table, at least one treatment mean differs s",
+        "(30/100) × 900 =",
+        "Single Seed Descent (SSD) maintains equal representation of F2 lineages without field selection, enabling rapid generation advance in g"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "Wounded dicot tissues release acetosyringone (and hydroxy-acetosyringone), which binds the VirA sensor kinase and activates the vir reg",
+        "F-ratio = Treatment Mean Square (MST) / Error Mean Square (MSE); if F_calculated exceeds F_table, at least one treatment mean differs s",
+        "(30/100) × 900 =",
+        "Single Seed Descent (SSD) maintains equal representation of F2 lineages without field selection, enabling rapid generation advance in g"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Verified fact: Treatment Mean Square / Error Mean Square — F-ratio = Treatment Mean Square (MST) / Error Mean Square (MSE); if F_calculated exceeds F_table, at least one treatment mean differs significantly.",
+      "eh": "सत्यापित तथ्य: Treatment Mean Square / Error Mean Square — F-ratio = Treatment Mean Square (MST) / Error Mean Square (MSE); if F_calculated exceeds F_table, at least one treatment mean differs significantly."
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 2300 and sells it at a profit of 30%. What is the selling price?",
@@ -810,44 +810,44 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Agronomic Efficiency'?",
-      "qh": "Agronomy के संदर्भ में 'Agronomic Efficiency' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "What is 20% of 3300?",
+      "qh": "3300 का 20% कितना होगा?",
       "oe": [
-        "ICAR (established 16",
-        "Bacteria are highest in population numbers, whereas Fungi have the highest total biomass (especially in forest/acidic soils pH < 5.5) a",
-        "Ctrl + Z undoes",
-        "Agronomic Efficiency (AE) = (Yield_fertilized − Yield_control) / Nutrient_applied (kg grain per kg nutrient). PFP = Yield_fertilized / "
+        "675",
+        "695",
+        "640",
+        "660"
       ],
       "oh": [
-        "ICAR (established 16",
-        "Bacteria are highest in population numbers, whereas Fungi have the highest total biomass (especially in forest/acidic soils pH < 5.5) a",
-        "Ctrl + Z undoes",
-        "Agronomic Efficiency (AE) = (Yield_fertilized − Yield_control) / Nutrient_applied (kg grain per kg nutrient). PFP = Yield_fertilized / "
+        "675",
+        "695",
+        "640",
+        "660"
       ],
       "a": 3,
-      "ee": "Verified fact: Agronomic Efficiency — Agronomic Efficiency (AE) = (Yield_fertilized − Yield_control) / Nutrient_applied (kg grain per kg nutrient). PFP = Yield_fertilized / Nutrient_applied.",
-      "eh": "सत्यापित तथ्य: Agronomic Efficiency — Agronomic Efficiency (AE) = (Yield_fertilized − Yield_control) / Nutrient_applied (kg grain per kg nutrient). PFP = Yield_fertilized / Nutrient_applied.",
-      "sec": "Part I · Agronomy"
+      "ee": "20% of 3300 = (20/100) × 3300 = 660.",
+      "eh": "3300 × 20/100 = 660।"
     },
     {
-      "qe": "Which Agronomy concept or standard is correctly defined as: \"In polymeric/additive gene action (9:6:1), either dominant gene alone gives the same intermediate phenotype (sphere), while both together intensi\"?",
-      "qh": "Agronomy की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"In polymeric/additive gene action (9:6:1), either dominant gene alone gives the same intermediate phenotype (sphere), while both together intensi\"?",
+      "sec": "Part I · Agronomy",
+      "qe": "Match List-I with List-II:\nList-I: A. Silver shoot | B. Campoletis chlorideae | C. cry1Ac and cry2Ab | D. Marketed surplus\nList-II: I. Campoletis chlorideae parasitizes 2nd–3rd instar Helicover | II. Marketable surplus = Total production − On-farm requiremen | III. Gall midge maggot feeding induces hypertrophy of the leaf  | IV. Bollgard-I contained single-gene cry1Ac; Bollgard-II pyram",
+      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. सिल्वर शूट | B. कैम्पोलेटिस क्लोरिडी | C. cry1Ac और cry2Ab | D. विपणित अधिशेष\nसूची-II: I. कैम्पोलेटिस क्लोरिडी चने में हेलिकोवर्पा के छोटे लार्वा पर | II. विपणन योग्य अधिशेष = कुल उत्पादन − खेत की आवश्यकता; विपणित | III. गॉल मिज मैगट के भक्षण से पर्ण आच्छद खोखले 'सिल्वर शूट' या  | IV. बोलगार्ड-I में केवल cry1Ac था, जबकि बोलगार्ड-II में cry1Ac",
       "oe": [
-        "Polymeric (Additive)",
-        "Mango",
-        "Fungi",
-        "Echinochloa crus-galli"
+        "A-I, B-II, C-III, D-IV",
+        "A-III, B-I, C-IV, D-II",
+        "A-IV, B-III, C-II, D-I",
+        "A-II, B-IV, C-I, D-III"
       ],
       "oh": [
-        "Polymeric (Additive)",
-        "Mango",
-        "Fungi",
-        "Echinochloa crus-galli"
+        "A-I, B-II, C-III, D-IV",
+        "A-III, B-I, C-IV, D-II",
+        "A-IV, B-III, C-II, D-I",
+        "A-II, B-IV, C-I, D-III"
       ],
-      "a": 0,
-      "ee": "Correct answer: Polymeric (Additive) (In polymeric/additive gene action (9:6:1), either dominant gene alone gives the same intermediate phenotype (sphere), while both together intensify it (disc).).",
-      "eh": "सही उत्तर: Polymeric (Additive) (In polymeric/additive gene action (9:6:1), either dominant gene alone gives the same intermediate phenotype (sphere), while both together intensify it (disc).)।",
-      "sec": "Part I · Agronomy"
+      "a": 1,
+      "ee": "Correct match: A-III (Silver shoot), B-I (Campoletis chlorideae), C-IV (cry1Ac and cry2Ab), D-II (Marketed surplus).",
+      "eh": "सही मिलान: A-III (सिल्वर शूट), B-I (कैम्पोलेटिस क्लोरिडी), C-IV (cry1Ac और cry2Ab), D-II (विपणित अधिशेष)।"
     },
     {
       "qe": "What is 25% of 2500?",
@@ -930,24 +930,24 @@
       "sec": "Part I · Genetics & Breeding"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Composites) — Integrate ICAR.\nStatement II: Echinochloa crus-galli — Echinochloa crus-galli (barnyard grass) mimics rice seedlings; Phalaris minor and Avena fatua are mimicry weeds of wheat.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Composites) — Integrate ICAR।\nकथन II: Echinochloa crus-galli — Echinochloa crus-galli (barnyard grass) mimics rice seedlings; Phalaris minor and Avena fatua are mimicry weeds of wheat।",
+      "sec": "Part I · Seed Science",
+      "qe": "Find the Simple Interest on Rs. 13500 at 7% per annum for 4 years.",
+      "qh": "Rs. 13500 पर 7% वार्षिक ब्याज की दर से 4 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "Rs. 3780",
+        "Rs. 3730",
+        "Rs. 3900",
+        "Rs. 4725"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "Rs. 3780",
+        "Rs. 3730",
+        "Rs. 3900",
+        "Rs. 4725"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "SI = (P × R × T)/100 = (13500 × 7 × 4)/100 = Rs. 3780.",
+      "eh": "साधारण ब्याज = (13500 × 7 × 4)/100 = Rs. 3780।"
     },
     {
       "qe": "Person A can complete a field survey in 40 days and Person B can complete it in 120 days. In how many days will they complete it working together?",
@@ -970,24 +970,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: number series — 6, 13, 21, 30,.\nStatement II: Direct cross between two species fails — When species A cannot cross directly with species C due to ploidy/incompatibility barriers, a compatible intermediate sp.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: number series — 6, 13, 21, 30,।\nकथन II: Direct cross between two species fails — When species A cannot cross directly with species C due to ploidy/incompatibility barriers, a compatible intermediate sp।",
+      "sec": "Part I · Seed Science",
+      "qe": "Find the average of the five numbers: 128, 132, 136, 140, and 144.",
+      "qh": "पाँच संख्याओं 128, 132, 136, 140 और 144 का औसत ज्ञात कीजिए।",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "136",
+        "132",
+        "144",
+        "140"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "136",
+        "132",
+        "144",
+        "140"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 136.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 136।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 43 m long and 30 m wide. What is its area (in sq. m)?",
@@ -1090,24 +1090,24 @@
       "sec": "Part I · Genetics & Breeding"
     },
     {
-      "qe": "Which Seed Science concept or standard is correctly defined as: \"Hemipteran piercing-sucking mouthparts contain 4 stylets (2 outer mandibular + 2 inner maxillary forming food and salivary canals) sheathed by th\"?",
-      "qh": "Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Hemipteran piercing-sucking mouthparts contain 4 stylets (2 outer mandibular + 2 inner maxillary forming food and salivary canals) sheathed by th\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the unit digit of (18)^87?",
+      "qh": "(18)^87 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "Two mandibles and two maxillae",
-        "Over 96 percent of loci reach homozygosity",
-        "Agri Quiz World Points",
-        "Diagram 1.3"
+        "9",
+        "3",
+        "7",
+        "2"
       ],
       "oh": [
-        "Two mandibles and two maxillae",
-        "Over 96 percent of loci reach homozygosity",
-        "Agri Quiz World Points",
-        "Diagram 1.3"
+        "9",
+        "3",
+        "7",
+        "2"
       ],
-      "a": 0,
-      "ee": "Correct answer: Two mandibles and two maxillae (Hemipteran piercing-sucking mouthparts contain 4 stylets (2 outer mandibular + 2 inner maxillary forming food and salivary canals) sheathed by the segmented labium.).",
-      "eh": "सही उत्तर: Two mandibles and two maxillae (Hemipteran piercing-sucking mouthparts contain 4 stylets (2 outer mandibular + 2 inner maxillary forming food and salivary canals) sheathed by the segmented labium.)।",
-      "sec": "Part I · Seed Science"
+      "a": 3,
+      "ee": "Cyclicity of 8 is 4. 87 mod 4 = 3 -> unit digit = 2.",
+      "eh": "इकाई अंक चक्र 4 है -> (18)^87 का इकाई अंक = 2।"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 3700 and sells it at a profit of 20%. What is the selling price?",
@@ -1130,44 +1130,44 @@
       "sec": "Part I · Genetics & Breeding"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Echinochloa crus-galli'?",
-      "qh": "Seed Science के संदर्भ में 'Echinochloa crus-galli' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "In Seed Science, which statement accurately describes 'They set seedless fruits without insect pollination'?",
+      "qh": "Seed Science के संदर्भ में 'They set seedless fruits without insect pollination' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Striga is a semi-",
-        "Germination ::",
-        "0.2% breaks dormancy.",
-        "Echinochloa crus-galli (barnyard grass) mimics rice seedlings; Phalaris minor and Avena fatua are mimicry weeds of wheat."
+        "Insect-proof netting (40–50 mesh) excludes pollinators like bees; gynoecious parthenocarpic cucumbers bear 100% female flowers and set",
+        "'Essential for' expresses",
+        "Integrate ICAR",
+        "Sand-silt-clay percentage is soil texture—an inherent, permanent property unaffected by tillage. All other statements accurately descri"
       ],
       "oh": [
-        "Striga is a semi-",
-        "Germination ::",
-        "0.2% breaks dormancy.",
-        "Echinochloa crus-galli (barnyard grass) mimics rice seedlings; Phalaris minor and Avena fatua are mimicry weeds of wheat."
-      ],
-      "a": 3,
-      "ee": "Verified fact: Echinochloa crus-galli — Echinochloa crus-galli (barnyard grass) mimics rice seedlings; Phalaris minor and Avena fatua are mimicry weeds of wheat.",
-      "eh": "सत्यापित तथ्य: Echinochloa crus-galli — Echinochloa crus-galli (barnyard grass) mimics rice seedlings; Phalaris minor and Avena fatua are mimicry weeds of wheat.",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Entomology):\nStatement I: Direct cross between two species fails — When species A cannot cross directly with species C due to ploidy/incompatibility barriers, a compatible intermediate sp.\nStatement II: Fungi — Bacteria are highest in population numbers, whereas Fungi have the highest total biomass (especially in forest/acidic so.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Entomology):\nकथन I: Direct cross between two species fails — When species A cannot cross directly with species C due to ploidy/incompatibility barriers, a compatible intermediate sp।\nकथन II: Fungi — Bacteria are highest in population numbers, whereas Fungi have the highest total biomass (especially in forest/acidic so।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Insect-proof netting (40–50 mesh) excludes pollinators like bees; gynoecious parthenocarpic cucumbers bear 100% female flowers and set",
+        "'Essential for' expresses",
+        "Integrate ICAR",
+        "Sand-silt-clay percentage is soil texture—an inherent, permanent property unaffected by tillage. All other statements accurately descri"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Entomology curriculum.",
-      "eh": "दोनों कथन Entomology पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Entomology"
+      "ee": "Verified fact: They set seedless fruits without insect pollination — Insect-proof netting (40–50 mesh) excludes pollinators like bees; gynoecious parthenocarpic cucumbers bear 100% female flowers and set uniform seedless fruits without pollination.",
+      "eh": "सत्यापित तथ्य: They set seedless fruits without insect pollination — Insect-proof netting (40–50 mesh) excludes pollinators like bees; gynoecious parthenocarpic cucumbers bear 100% female flowers and set uniform seedless fruits without pollination."
+    },
+    {
+      "sec": "Part I · Entomology",
+      "qe": "Which biofertilizer is a filamentous vesicular-arbuscular mycorrhizal (VAM / AM) fungus that extends root absorptive surface to enhance uptake of immobile Phosphorus and Zinc?",
+      "qh": "कौन सा जैव-उर्वरक एक कवक-मूल (VAM / AM) कवक है जो जड़ों की अवशोषण सतह बढ़ाकर अगतिशील फास्फोरस और जिंक के अवशोषण को बढ़ाता है?",
+      "oe": [
+        "Azospirillum brasilense",
+        "Glomus fasciculatum",
+        "Bacillus megaterium",
+        "Pseudomonas striata"
+      ],
+      "oh": [
+        "एज़ोस्पाइरिलम ब्रैसिलेंस",
+        "ग्लोमस फैसीकुलेटम",
+        "बैसिलस मेगाटेरियम",
+        "स्यूडोमोनास स्ट्राइएटा"
+      ],
+      "a": 1,
+      "ee": "Arbuscular mycorrhizal fungi (Glomus spp.) form symbiotic hyphae extending beyond root P-depletion zones; Bacillus megaterium and Pseudomonas striata are phosphate-solubilizing bacteria (PSB).",
+      "eh": "ग्लोमस (VAM/AM कवक) सहजीवी कवकजाल द्वारा फास्फोरस और जिंक अवशोषण बढ़ाता है; बैसिलस व स्यूडोमोनास फास्फेट घोलक जीवाणु (PSB) हैं।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 64 m long and 16 m wide. What is its area (in sq. m)?",
@@ -1190,64 +1190,64 @@
       "sec": "Part I · Plant Pathology"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'Rye seedlings'?",
-      "qh": "Soil Science के संदर्भ में 'Rye seedlings' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "A grain merchant buys a seed lot for Rs. 1900 and sells it at a profit of 18%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 1900 में बीज खरीदकर 18% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "Coined by G.H.",
-        "Ovule-to-Seed Development & Ploidy Map — Maize vs. Arabidopsis (Integuments 2n,",
-        "Under IMSCS, certified",
-        "Neubauer seedling method grows 100 rye (Secale cereale) seedlings in 100 g soil for 17 days to exhaustively extract available P and K; "
+        "Rs. 2080",
+        "Rs. 2292",
+        "Rs. 2192",
+        "Rs. 2242"
       ],
       "oh": [
-        "Coined by G.H.",
-        "Ovule-to-Seed Development & Ploidy Map — Maize vs. Arabidopsis (Integuments 2n,",
-        "Under IMSCS, certified",
-        "Neubauer seedling method grows 100 rye (Secale cereale) seedlings in 100 g soil for 17 days to exhaustively extract available P and K; "
+        "Rs. 2080",
+        "Rs. 2292",
+        "Rs. 2192",
+        "Rs. 2242"
       ],
       "a": 3,
-      "ee": "Verified fact: Rye seedlings — Neubauer seedling method grows 100 rye (Secale cereale) seedlings in 100 g soil for 17 days to exhaustively extract available P and K; Aspergillus niger is used in biological K/P/Mg assays.",
-      "eh": "सत्यापित तथ्य: Rye seedlings — Neubauer seedling method grows 100 rye (Secale cereale) seedlings in 100 g soil for 17 days to exhaustively extract available P and K; Aspergillus niger is used in biological K/P/Mg assays.",
-      "sec": "Part I · Soil Science"
+      "ee": "SP = CP × (100 + 18)/100 = 1900 × 118/100 = Rs. 2242.",
+      "eh": "SP = 1900 × 118/100 = Rs. 2242।"
     },
     {
-      "qe": "Which Genetics & Breeding concept or standard is correctly defined as: \"Richmond and Lang (1957) showed that kinetin (cytokinin) delays chlorophyll breakdown and protein loss in detached Xanthium leaves by mobilizing \"?",
-      "qh": "Genetics & Breeding की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Richmond and Lang (1957) showed that kinetin (cytokinin) delays chlorophyll breakdown and protein loss in detached Xanthium leaves by mobilizing \"?",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding 200%, Total crops = 4 (Maize, Potato, Onion, Sugarcane) grown over 2 years. Rotation Intensity = (4 / 2) × 100 = 200%..\nStatement II: Dumping is characterized as Xanthomonas citri pv. malvacearum (formerly X. axonopodis pv. malvacearum) causes angular leaf spot/black arm; seed deli.",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: 200% के संदर्भ में, 2 वर्षों में कुल 4 फसलें उगाई गईं। फसल चक्र सघनता = (4 / 2) × 100 = 200%।।\nकथन II: डंपिंग की मुख्य विशेषता ज़ैंथोमोनास माल्वेसिएरम कपास में कोणीय पर्ण धब्बा (ब्लैक आर्म) रोग करता है; बीज का अम्ल-डिलिंटिंग व स्ट्रेप्टोसाइक्लिन छ है।",
       "oe": [
-        "Diagram 1.3",
-        "Cytokinin",
-        "Diagram 1.1",
-        "Inhibiting mitotic spindle microtubule formation"
+        "Statement I is correct, Statement II is incorrect",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is incorrect, Statement II is correct"
       ],
       "oh": [
-        "Diagram 1.3",
-        "Cytokinin",
-        "Diagram 1.1",
-        "Inhibiting mitotic spindle microtubule formation"
+        "कथन I सही है, कथन II गलत है",
+        "कथन I और कथन II दोनों सही हैं",
+        "कथन I और कथन II दोनों गलत हैं",
+        "कथन I गलत है, कथन II सही है"
       ],
-      "a": 1,
-      "ee": "Correct answer: Cytokinin (Richmond and Lang (1957) showed that kinetin (cytokinin) delays chlorophyll breakdown and protein loss in detached Xanthium leaves by mobilizing nutrients.).",
-      "eh": "सही उत्तर: Cytokinin (Richmond and Lang (1957) showed that kinetin (cytokinin) delays chlorophyll breakdown and protein loss in detached Xanthium leaves by mobilizing nutrients.)।",
-      "sec": "Part I · Genetics & Breeding"
+      "a": 0,
+      "ee": "Statement I is correct (200%); Statement II mismatches Xanthomonas citri pv. malvacearum onto Dumping.",
+      "eh": "कथन I सही है (200%); कथन II में ज़ैंथोमोनास सिट्राई pv. माल्वेसिएरम की विशेषता डंपिंग पर गलत जोड़ी गई है।"
     },
     {
-      "qe": "Evaluate the following two statements (Soil Science):\nStatement I: T.S. Venkatraman — Sir T.S. Venkatraman (Sugarcane Wizard) & C.A. Barber at SBI Coimbatore bred Co-205, pioneering nobelization; C.T. Patel.\nStatement II: Diagram 1.3 — Circular Seed Dormancy, Breaking Trigger, Germination & Reproductive Cycle..",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Soil Science):\nकथन I: T.S. Venkatraman — Sir T.S. Venkatraman (Sugarcane Wizard) & C.A. Barber at SBI Coimbatore bred Co-205, pioneering nobelization; C.T. Patel।\nकथन II: Diagram 1.3 — Circular Seed Dormancy, Breaking Trigger, Germination & Reproductive Cycle.।",
+      "sec": "Part I · Soil Science",
+      "qe": "A rectangular agricultural seed plot is 76 m long and 22 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 76 मीटर और चौड़ाई 22 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "1672 sq. m",
+        "1650 sq. m",
+        "1748 sq. m",
+        "196 sq. m"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "1672 sq. m",
+        "1650 sq. m",
+        "1748 sq. m",
+        "196 sq. m"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Soil Science curriculum.",
-      "eh": "दोनों कथन Soil Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Soil Science"
+      "a": 0,
+      "ee": "Area of rectangle = Length × Breadth = 76 × 22 = 1672 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 76 × 22 = 1672 वर्ग मीटर।"
     },
     {
       "qe": "Find the Simple Interest on Rs. 8500 at 10% per annum for 2 years.",

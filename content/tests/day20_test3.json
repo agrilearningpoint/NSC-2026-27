@@ -10,64 +10,64 @@
   "duration_seconds": 1620,
   "questions": [
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes '<b>Recent Landmark Amendments'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में '<b>Recent Landmark Amendments' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Find the average of the five numbers: 34, 35, 36, 37, and 38.",
+      "qh": "पाँच संख्याओं 34, 35, 36, 37 और 38 का औसत ज्ञात कीजिए।",
       "oe": [
-        "Upper limit of plant-",
-        "SEED SCIENCE · NOTE 01",
-        "A Windbreak is 1–2 rows of trees",
-        "</b> <b>101st</b> (GST,"
+        "35",
+        "36",
+        "37",
+        "38"
       ],
       "oh": [
-        "Upper limit of plant-",
-        "SEED SCIENCE · NOTE 01",
-        "A Windbreak is 1–2 rows of trees",
-        "</b> <b>101st</b> (GST,"
+        "35",
+        "36",
+        "37",
+        "38"
+      ],
+      "a": 1,
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 36.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 36।"
+    },
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "In transplanted lowland rice cultivation, puddling is performed in standing water primarily to induce which soil physical change?",
+      "qh": "रोपाई वाले निचले धान की खेती में खड़े पानी में पडलिंग (कद्दू करना) मुख्य रूप से किस मृदा भौतिक परिवर्तन को प्रेरित करने के लिए की जाती है?",
+      "oe": [
+        "Macropore expansion and deep leaching",
+        "Aggregate stabilization and faster drainage",
+        "Bulk density reduction and higher aeration",
+        "Aggregate breakdown and reduced percolation"
+      ],
+      "oh": [
+        "स्थूल रंध्र विस्तार और गहरा निक्षालन",
+        "मृदा समुच्चय स्थिरीकरण और तेज जल निकास",
+        "स्थूल घनत्व घटना और उच्च वायु संचार",
+        "मृदा समुच्चय टूटना और कम रिसाव"
       ],
       "a": 3,
-      "ee": "Verified fact: <b>Recent Landmark Amendments — </b> <b>101st</b> (GST,",
-      "eh": "सत्यापित तथ्य: <b>Recent Landmark Amendments — </b> <b>101st</b> (GST,",
-      "sec": "Part I · Seed Science"
+      "ee": "Puddling destroys soil aggregates under saturated conditions, lowering hydraulic conductivity and creating an impervious plough pan that cuts percolation losses.",
+      "eh": "पडलिंग संतृप्त अवस्था में मृदा समुच्चय तोड़कर नीचे एक अभेद्य परत बनाती है, जिससे जल रिसाव (Percolation) कम होता है।"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Sentences starting with Seldom, Never, Hardly, No\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Sentences starting with Seldom, Never, Hardly, No\"?",
+      "sec": "Part I · Agronomy",
+      "qe": "Strobilurin (QoI) fungicides such as Azoxystrobin were originally derived from natural antifungal metabolites of which wood-rotting mushroom?",
+      "qh": "एजोक्सीस्ट्रोबिन जैसे स्ट्रोबिल्यूरिन (QoI) कवकनाशी मूलतः किस काष्ठ-सड़न मशरूम के प्राकृतिक कवकनाशी यौगिकों से प्राप्त किए गए?",
       "oe": [
-        "Enacted",
-        "Exam Shortcut",
-        "Core Principle",
-        "Harvest Index (HI — C.M. Donald, 1962)"
+        "Volvariella volvacea",
+        "Agaricus bisporus",
+        "Pleurotus ostreatus",
+        "Strobilurus tenacellus"
       ],
       "oh": [
-        "Enacted",
-        "Exam Shortcut",
-        "Core Principle",
-        "Harvest Index (HI — C.M. Donald, 1962)"
+        "वॉल्वेरिएला वॉल्वेसिया",
+        "एगैरिकस बाइस्पोरस",
+        "प्ल्यूरोटस ऑस्ट्रिएटस",
+        "स्ट्रोबिल्यूरस टेनासेलस"
       ],
-      "a": 2,
-      "ee": "Correct answer: Core Principle (Sentences starting with Seldom, Never, Hardly, No).",
-      "eh": "सही उत्तर: Core Principle (Sentences starting with Seldom, Never, Hardly, No)।",
-      "sec": "Part I · Plant Physiology"
-    },
-    {
-      "qe": "Regarding Maintain photosynthetic canopy (lun & related Agronomy standards, identify the INCORRECTly matched pair:",
-      "qh": "Maintain photosynthetic canopy (lun और संबंधित Agronomy मानकों में से गलत सुमेलित युग्म पहचानें:",
-      "oe": [
-        "losses — Horizontal resistance is governed by multiple minor genes (polygenic), acts unif",
-        "Polygenic, race-nonspecific, durable — Horizontal resistance is governed by multiple minor genes (polygenic), acts unif",
-        "Maintain photosynthetic canopy (lung) fo — Bending non-productive shoots creates a horizontal 'photosynthetic lung' that fe",
-        "3.33 litres — Commercial dose = (Recommended a.i. × 100) / % a.i. = (1.0 × 100) / 30 = 3.33 li"
-      ],
-      "oh": [
-        "losses — Horizontal resistance is governed by multiple minor genes (polygenic), acts unif",
-        "Polygenic, race-nonspecific, durable — Horizontal resistance is governed by multiple minor genes (polygenic), acts unif",
-        "Maintain photosynthetic canopy (lung) fo — Bending non-productive shoots creates a horizontal 'photosynthetic lung' that fe",
-        "3.33 litres — Commercial dose = (Recommended a.i. × 100) / % a.i. = (1.0 × 100) / 30 = 3.33 li"
-      ],
-      "a": 0,
-      "ee": "'losses' is mismatched; its actual specification is: Puddling destroys soil.",
-      "eh": "'losses' गलत सुमेलित है; सही विवरण: Puddling destroys soil।",
-      "sec": "Part I · Agronomy"
+      "a": 3,
+      "ee": "Strobilurins (from Strobilurus tenacellus) block mitochondrial electron transport at the Qo site of Complex III, arresting fungal ATP generation.",
+      "eh": "स्ट्रोबिल्यूरिन (Strobilurus tenacellus से व्युत्पन्न) माइटोकॉन्ड्रियल कॉम्प्लेक्स-III में इलेक्ट्रॉन परिवहन रोककर ATP निर्माण बंद कर देते हैं।"
     },
     {
       "qe": "In Soil Science, which statement accurately describes 'Boron'?",
@@ -90,24 +90,24 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: ✓ Exam-Correct Usage — Wheat is more nutritious than any other.\nStatement II: Micronutrients (8) — Fe, Mn, Zn, Cu, B, Mo, Cl, Ni (required < 100.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: ✓ Exam-Correct Usage — Wheat is more nutritious than any other।\nकथन II: Micronutrients (8) — Fe, Mn, Zn, Cu, B, Mo, Cl, Ni (required < 100।",
+      "sec": "Part I · Plant Pathology",
+      "qe": "In wheat agronomy, the 'FIRB (Furrow Irrigated Raised Bed)' planting system saves 25-30% irrigation water and reduces lodging mainly because:",
+      "qh": "गेहूँ शस्य विज्ञान में 'FIRB (नाली सिंचित उठी क्यारी)' बुवाई प्रणाली 25-30% सिंचाई जल बचाती है और फसल गिरना रोकती है क्योंकि:",
       "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "Water flows only in narrow furrows between beds",
+        "Seeds are sown 12 cm deep inside wet furrows",
+        "Surface soil is puddled tightly before sowing",
+        "Row spacing is widened to 60 cm uniformly"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "जल केवल क्यारियों के बीच संकरी नालियों में बहता है",
+        "बीज गीली नालियों में 12 सेमी गहरे बोए जाते हैं",
+        "बुवाई से पहले ऊपरी मृदा की सख्त पडलिंग होती है",
+        "कतार दूरी एक समान 60 सेमी रखी जाती है"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Plant Pathology"
+      "a": 0,
+      "ee": "FIRB sows 2-3 rows of wheat atop 37-40 cm raised beds while irrigation runs solely in furrows, reducing evaporative surface, crusting, and Phalaris minor infestation.",
+      "eh": "FIRB में 2-3 कतारें उठी क्यारियों पर बोई जाती हैं और सिंचाई केवल नालियों में होती है, जिससे जल बचत, कम पपड़ी और कम फसल गिरना मिलता है।"
     },
     {
       "qe": "Regarding Grammar II & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
@@ -130,84 +130,84 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Burma)'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Burma)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "In Seed Science, which statement accurately describes 'Fixes'?",
+      "qh": "Seed Science के संदर्भ में 'Fixes' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "60 = 3:4. B's share = (4/7) ×",
-        "If 3rd-last digit is",
-        "Vavilov identified the Indo-",
-        "r = √(12² + 5²) ="
+        "Hard coat → H2SO4 | Grasses",
+        "F7 launches the Spelling",
+        "Student's t-test (W.S. Gosset, 1908) applies to small samples (n < 30) with unknown population σ; Z-test applies when n >= 30 or σ is k",
+        "4 × 100 pure seeds."
       ],
       "oh": [
-        "60 = 3:4. B's share = (4/7) ×",
-        "If 3rd-last digit is",
-        "Vavilov identified the Indo-",
-        "r = √(12² + 5²) ="
+        "Hard coat → H2SO4 | Grasses",
+        "F7 launches the Spelling",
+        "Student's t-test (W.S. Gosset, 1908) applies to small samples (n < 30) with unknown population σ; Z-test applies when n >= 30 or σ is k",
+        "4 × 100 pure seeds."
+      ],
+      "a": 0,
+      "ee": "Verified fact: Fixes — Hard coat → H2SO4 | Grasses",
+      "eh": "सत्यापित तथ्य: Fixes — Hard coat → H2SO4 | Grasses"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "Red colour in ripe tomato fruit is attributed to which carotenoid pigment?",
+      "qh": "पके टमाटर के लाल रंग के लिए कौन सा कैरोटीनॉयड वर्णक उत्तरदायी है?",
+      "oe": [
+        "Lycopene",
+        "Anthocyanin",
+        "Beta-carotene",
+        "Xanthophyll"
+      ],
+      "oh": [
+        "लाइकोपीन",
+        "एंथोसाइनिन",
+        "बीटा-कैरोटीन",
+        "जैंथोफिल"
+      ],
+      "a": 0,
+      "ee": "Lycopene synthesis peaks at 21–24°C and stops above 30°C.",
+      "eh": "टमाटर का लाल रंग लाइकोपीन वर्णक के कारण होता है जो 21–24°C पर सर्वाधिक बनता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the enhanced PMMVY 2.0 maternity cash benefit for a 2nd child if GIRL?",
+      "qh": "What is the enhanced PMMVY 2.0 maternity cash benefit for a 2nd child if GIRL?",
+      "oe": [
+        "₹2,000",
+        "₹5,000",
+        "₹6,000",
+        "₹10,000"
+      ],
+      "oh": [
+        "₹2,000",
+        "₹5,000",
+        "₹6,000",
+        "₹10,000"
       ],
       "a": 2,
-      "ee": "Verified fact: Burma) — Vavilov identified the Indo-",
-      "eh": "सत्यापित तथ्य: Burma) — Vavilov identified the Indo-",
-      "sec": "Part I · Seed Science"
+      "ee": "PMMVY 2.0 pays ₹5,000 for the 1st child and ₹6,000 (single instalment) for a 2nd child if female.",
+      "eh": "PMMVY 2.0 pays ₹5,000 for the 1st child and ₹6,000 (single instalment) for a 2nd child if female."
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"In election problems, always verify whether winner's %\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"In election problems, always verify whether winner's %\"?",
+      "sec": "Part I · Soil Science",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Higher light saturation, lower CO2 compensation, C4 plants have a very low CO2 compensation point (0-10 ppm vs 40-100 ppm in C3) due to negligible photorespiration, and rarel.\nStatement II: Reciprocal translocation is characterized as Inundative release acts like a biotic pesticide (control by released individuals themselves, e.g., Trichogramma); inocul.",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: उच्च प्रकाश संतृप्ति, निम्न CO2 क्षतिपूर्ति के संदर्भ में, प्रकाश-श्वसन न होने से C4 पौधों का CO2 क्षतिपूर्ति बिंदु बहुत कम (0-10 ppm) और प्रकाश-संतृप्ति बिंदु C3 की तुलना में काफी उच्।\nकथन II: पारस्परिक स्थानांतरण की मुख्य विशेषता इनोकुलेटिव विमोचन में मौसम की शुरुआत में कम संख्या में परभक्षी छोड़े जाते हैं जो पीढ़ी-दर-पीढ़ी बढ़कर कीट रोकते हैं; इनं है।",
       "oe": [
-        "Systemic vs Contact Fungicides",
-        "Trap 3",
-        "cm — Half-chord = 12 cm. By Pythagoras",
-        "<b>Sectoral Contribution"
-      ],
-      "oh": [
-        "Systemic vs Contact Fungicides",
-        "Trap 3",
-        "cm — Half-chord = 12 cm. By Pythagoras",
-        "<b>Sectoral Contribution"
-      ],
-      "a": 1,
-      "ee": "Correct answer: Trap 3 (In election problems, always verify whether winner's %).",
-      "eh": "सही उत्तर: Trap 3 (In election problems, always verify whether winner's %)।",
-      "sec": "Part I · Horticulture"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Exam-Hall Smart Method (15–20 Sec) — Ratio Shortcut: Qty Ratio.\nStatement II: object flow — 'Continuous burning of crop residue (Q) severely depletes (S) soil.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Exam-Hall Smart Method (15–20 Sec) — Ratio Shortcut: Qty Ratio।\nकथन II: object flow — 'Continuous burning of crop residue (Q) severely depletes (S) soil।",
-      "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
+        "Statement I is correct, Statement II is incorrect",
+        "Statement I is incorrect, Statement II is correct",
         "Both Statement I and Statement II are correct",
         "Both Statement I and Statement II are incorrect"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "कथन I सही है, कथन II गलत है",
+        "कथन I गलत है, कथन II सही है",
+        "कथन I और कथन II दोनों सही हैं",
+        "कथन I और कथन II दोनों गलत हैं"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Regarding <b>Revolt of 1857 & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "<b>Revolt of 1857 और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
-      "oe": [
-        "cm — Half-chord = 12 cm. By Pythagoras — r = √(12² + 5²) =",
-        "Exam Shortcut — r = √(12² + 5²) =",
-        "Rule Shortcut — If 3rd-last digit is",
-        "<b>Revolt of 1857 — </b> Sparked at Meerut (10 May 1857, Mangal"
-      ],
-      "oh": [
-        "cm — Half-chord = 12 cm. By Pythagoras — r = √(12² + 5²) =",
-        "Exam Shortcut — r = √(12² + 5²) =",
-        "Rule Shortcut — If 3rd-last digit is",
-        "<b>Revolt of 1857 — </b> Sparked at Meerut (10 May 1857, Mangal"
-      ],
-      "a": 1,
-      "ee": "'Exam Shortcut' is mismatched; its actual specification is: Spot 'If ... would have' → instant 2-second error.",
-      "eh": "'Exam Shortcut' गलत सुमेलित है; सही विवरण: Spot 'If ... would have' → instant 2-second error।",
-      "sec": "Part I · Soil Science"
+      "a": 0,
+      "ee": "Statement I is correct (Higher light saturation, lower CO2 compensation); Statement II mismatches Multiplication of progeny over several generations onto Reciprocal translocation.",
+      "eh": "कथन I सही है (उच्च प्रकाश संतृप्ति, निम्न CO2 क्षतिपूर्ति); कथन II में कई पीढ़ियों तक संतति गुणन द्वारा नियंत्रण की विशेषता पारस्परिक स्थानांतरण पर गलत जोड़ी गई है।"
     },
     {
       "qe": "Regarding Co-dominance & related Agronomy standards, identify the INCORRECTly matched pair:",
@@ -270,144 +270,144 @@
       "sec": "Part I · Entomology"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Xanthomonas oryzae pv.\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Xanthomonas oryzae pv.\"?",
+      "sec": "Part I · Plant Physiology",
+      "qe": "In Crassulacean Acid Metabolism (CAM) plants such as pineapple, Agave, and Opuntia, stomatal opening and nocturnal CO2 fixation by PEP carboxylase produce malic acid that is stored overnight in:",
+      "qh": "अनानास, एगेव और नागफनी जैसे CAM पौधों में रात को रंध्र खुलने पर PEP कार्बोक्सिलेस द्वारा बना मैलिक अम्ल रात्रि में कहाँ संचित किया जाता है?",
       "oe": [
-        "Core Principle",
-        "Exam Shortcut",
-        "oryzae",
-        "Core Concept"
+        "Chloroplast stroma",
+        "Peroxisomal lumen",
+        "Mitochondrial matrix",
+        "Large central vacuole"
       ],
       "oh": [
-        "Core Principle",
-        "Exam Shortcut",
-        "oryzae",
-        "Core Concept"
-      ],
-      "a": 2,
-      "ee": "Correct answer: oryzae (Xanthomonas oryzae pv.).",
-      "eh": "सही उत्तर: oryzae (Xanthomonas oryzae pv.)।",
-      "sec": "Part I · Plant Physiology"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: ✗ Incorrect / Trap — She gave me an useful advice about the exam..\nStatement II: Exam-Hall Smart Method (15–20 Sec) — Chain Factor = (110/100).",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: ✗ Incorrect / Trap — She gave me an useful advice about the exam.।\nकथन II: Exam-Hall Smart Method (15–20 Sec) — Chain Factor = (110/100)।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "In Seed Science, which statement accurately describes 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE C'?",
-      "qh": "Seed Science के संदर्भ में 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE C' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "OFFICE SUITE + E",
-        "Striga is a semi-root",
-        "LCC (IRRI) and SPAD meter track leaf greenness (strongly correlated with leaf N content) to time split urea top-dressings in rice, whea",
-        "Triticale = Triticum (Wheat) × Secale cereale (Rye), first crossed by Rimpu (1890); Raphanobrassica = Radish × Cabbage (Karpechenko, 19"
-      ],
-      "oh": [
-        "OFFICE SUITE + E",
-        "Striga is a semi-root",
-        "LCC (IRRI) and SPAD meter track leaf greenness (strongly correlated with leaf N content) to time split urea top-dressings in rice, whea",
-        "Triticale = Triticum (Wheat) × Secale cereale (Rye), first crossed by Rimpu (1890); Raphanobrassica = Radish × Cabbage (Karpechenko, 19"
-      ],
-      "a": 0,
-      "ee": "Verified fact: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE C — OFFICE SUITE + E",
-      "eh": "सत्यापित तथ्य: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE C — OFFICE SUITE + E",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Regarding Windbreaks vs Shelterbelts & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Windbreaks vs Shelterbelts और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
-      "oe": [
-        "<b>Reform Movements — </b> <b>Brahmo Samaj (1828)</b> —",
-        "Caryopsis — Pericarp fused with",
-        "Windbreaks vs Shelterbelts — A Windbreak is 1–2 rows of trees",
-        "SYNCHRONIZATION OF FLOWERING (NICKING) — </b> <b>Brahmo Samaj (1828)</b> —"
-      ],
-      "oh": [
-        "<b>Reform Movements — </b> <b>Brahmo Samaj (1828)</b> —",
-        "Caryopsis — Pericarp fused with",
-        "Windbreaks vs Shelterbelts — A Windbreak is 1–2 rows of trees",
-        "SYNCHRONIZATION OF FLOWERING (NICKING) — </b> <b>Brahmo Samaj (1828)</b> —"
+        "हरितलवक स्ट्रोमा में",
+        "परॉक्सीसोम ल्यूमेन में",
+        "माइटोकॉन्ड्रियल मैट्रिक्स में",
+        "विशाल केंद्रीय रिक्तिका में"
       ],
       "a": 3,
-      "ee": "'SYNCHRONIZATION OF FLOWERING (NICKING)' is mismatched; its actual specification is: Staggered Sowing:.",
-      "eh": "'SYNCHRONIZATION OF FLOWERING (NICKING)' गलत सुमेलित है; सही विवरण: Staggered Sowing:।",
-      "sec": "Part I · Plant Physiology"
+      "ee": "CAM plants temporally separate fixation: stomata open at night (scotoactive), PEP carboxylase forms malic acid stored in vacuoles; during the day stomata close and malate is decarboxylated for Calvin cycle.",
+      "eh": "CAM पौधों में रात में रंध्र खुलते हैं और मैलिक अम्ल केंद्रीय रिक्तिका (Vacuole) में संचित होता है; दिन में रंध्र बंद रहकर इसी CO2 से कैल्विन चक्र चलता है।"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Pooling F2 seeds of many crosses in bulk — Composite Cross pools F2 seeds from numerous diallel crosses and advances the bulk over many generations under natural s.\nStatement II: germinated. — 'Neither of + plural.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Pooling F2 seeds of many crosses in bulk — Composite Cross pools F2 seeds from numerous diallel crosses and advances the bulk over many generations under natural s।\nकथन II: germinated. — 'Neither of + plural।",
+      "sec": "Part I · Seed Science",
+      "qe": "A grain merchant buys a seed lot for Rs. 4400 and sells it at a profit of 40%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 4400 में बीज खरीदकर 40% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Rs. 4800",
+        "Rs. 6115",
+        "Rs. 6160",
+        "Rs. 6200"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Harvest Index (HI — C.M. Donald, 1962)'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Harvest Index (HI — C.M. Donald, 1962)' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "6, 13, 21, 30, 40, ? →",
-        "</b> Added Part IX & <b>11th Schedule (29",
-        "HI (%) = (Economic",
-        "4, 9, 15, 22, 30, ?"
-      ],
-      "oh": [
-        "6, 13, 21, 30, 40, ? →",
-        "</b> Added Part IX & <b>11th Schedule (29",
-        "HI (%) = (Economic",
-        "4, 9, 15, 22, 30, ?"
+        "Rs. 4800",
+        "Rs. 6115",
+        "Rs. 6160",
+        "Rs. 6200"
       ],
       "a": 2,
-      "ee": "Verified fact: Harvest Index (HI — C.M. Donald, 1962) — HI (%) = (Economic",
-      "eh": "सत्यापित तथ्य: Harvest Index (HI — C.M. Donald, 1962) — HI (%) = (Economic",
-      "sec": "Part I · Seed Science"
+      "ee": "SP = CP × (100 + 40)/100 = 4400 × 140/100 = Rs. 6160.",
+      "eh": "SP = 4400 × 140/100 = Rs. 6160।"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Who wrote this book? → By whom this book was\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Who wrote this book? → By whom this book was\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the main advantage of 'Venturi injector' over a simple fertilizer tank in drip fertigation?",
+      "qh": "What is the main advantage of 'Venturi injector' over a simple fertilizer tank in drip fertigation?",
       "oe": [
-        "✗ Incorrect / Trap",
-        "number series",
-        "Core Concept",
-        "Molecular Markers for MAS"
+        "Requires zero pressure differential across the unit",
+        "Maintains constant fertilizer injection concentration throughout",
+        "Filters coarse sand and algae automatically",
+        "Prevents all biological clogging permanently"
       ],
       "oh": [
-        "✗ Incorrect / Trap",
-        "number series",
-        "Core Concept",
-        "Molecular Markers for MAS"
+        "Requires zero pressure differential across the unit",
+        "Maintains constant fertilizer injection concentration throughout",
+        "Filters coarse sand and algae automatically",
+        "Prevents all biological clogging permanently"
+      ],
+      "a": 1,
+      "ee": "A venturi uses pressure differential to suck fertilizer steadily at a constant concentration, unlike simple bypass tanks where concentration declines over time.",
+      "eh": "A venturi uses pressure differential to suck fertilizer steadily at a constant concentration, unlike simple bypass tanks where concentration declines over time."
+    },
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "In coconut and arecanut high-density multi-species cropping systems (HDMSCS) developed by CPCRI Kasaragod, black pepper, banana, and cocoa are intercropped primarily to:",
+      "qh": "CPCRI कासरगोड द्वारा विकसित नारियल-सुपारी की सघन बहु-फसली प्रणाली (HDMSCS) में काली मिर्च, केला व कोको की अंतःखेती मुख्यतः किसलिए की जाती है?",
+      "oe": [
+        "Replace coconut palms completely",
+        "Eliminate all tree roots",
+        "Harvest multi-tier solar energy",
+        "Prevent monsoon rainfall"
+      ],
+      "oh": [
+        "नारियल पूर्णतः बदलने हेतु",
+        "सभी वृक्ष जड़ें हटाने हेतु",
+        "बहु-स्तरीय सौर ऊर्जा उपयोग हेतु",
+        "मानसून वर्षा रोकने हेतु"
+      ],
+      "a": 2,
+      "ee": "Multi-tier/multi-storey cropping utilizes vertical space, sunlight at different canopy heights, and distinct soil root zones, tripling net farm income per hectare.",
+      "eh": "बहु-स्तरीय (Multi-tier) प्रणाली विभिन्न ऊँचाइयों पर सूर्यप्रकाश और अलग जड़ गहराइयों का उपयोग कर प्रति हेक्टेयर आय बढ़ाती है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "A rectangular agricultural seed plot is 51 m long and 49 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 51 मीटर और चौड़ाई 49 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
+      "oe": [
+        "2499 sq. m",
+        "2550 sq. m",
+        "2450 sq. m",
+        "200 sq. m"
+      ],
+      "oh": [
+        "2499 sq. m",
+        "2550 sq. m",
+        "2450 sq. m",
+        "200 sq. m"
       ],
       "a": 0,
-      "ee": "Correct answer: ✗ Incorrect / Trap (Who wrote this book? → By whom this book was).",
-      "eh": "सही उत्तर: ✗ Incorrect / Trap (Who wrote this book? → By whom this book was)।",
-      "sec": "Part I · Soil Science"
+      "ee": "Area of rectangle = Length × Breadth = 51 × 49 = 2499 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 51 × 49 = 2499 वर्ग मीटर।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Under the Forest Survey of India (FSI) canopy density classification, what defines a 'Very Dense Forest (VDF)', 'Moderately Dense Forest (MDF)', and 'Open Forest (OF)'?",
+      "qh": "Under the Forest Survey of India (FSI) canopy density classification, what defines a 'Very Dense Forest (VDF)', 'Moderately Dense Forest (MDF)', and 'Open Forest (OF)'?",
+      "oe": [
+        "VDF: >=70% | MDF: 40% to <70% | OF: 10% to <40% canopy density (minimum 1 ha patch)",
+        "VDF: >=90% | MDF: 60–90% | OF: 30–60%",
+        "VDF: >=50% | MDF: 25–50% | OF: 5–25%",
+        "VDF: 100% only | MDF: 50% | OF: 20%"
+      ],
+      "oh": [
+        "VDF: >=70% | MDF: 40% to <70% | OF: 10% to <40% canopy density (minimum 1 ha patch)",
+        "VDF: >=90% | MDF: 60–90% | OF: 30–60%",
+        "VDF: >=50% | MDF: 25–50% | OF: 5–25%",
+        "VDF: 100% only | MDF: 50% | OF: 20%"
+      ],
+      "a": 0,
+      "ee": "FSI standards (patch >=1 ha): VDF >=70%, MDF 40–70%, Open Forest 10–40%, Scrub <10% canopy density.",
+      "eh": "FSI standards (patch >=1 ha): VDF >=70%, MDF 40–70%, Open Forest 10–40%, Scrub <10% canopy density."
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "Cultivating Blackgram (Urdbean) between rows of Maize represents which type of intercropping interaction, owing to completely non-overlapping peak nutrient demand periods?",
+      "qh": "मक्का की पंक्तियों के बीच उड़द की खेती, पोषक तत्व माँग के चरम समय के अलग-अलग होने के कारण, किस प्रकार की अंतरफसल प्रणाली का उदाहरण है?",
+      "oe": [
+        "Companion cropping",
+        "Parallel cropping",
+        "Synergistic cropping",
+        "Multi-storeyed cropping"
+      ],
+      "oh": [
+        "सहचर फसल (Companion)",
+        "समानांतर फसल (Parallel)",
+        "सहक्रियात्मक फसल (Synergistic)",
+        "बहु-मंजिला फसल (Multi-storeyed)"
+      ],
+      "a": 1,
+      "ee": "In parallel cropping (e.g., Maize + Urdbean/Moongbean), two crops of dissimilar growth habits have zero mutual competition because their peak demand periods do not coincide.",
+      "eh": "समानांतर फसल (मक्का + उड़द/मूँग) में दोनों फसलों की चरम पोषक माँग का समय अलग होने से प्रतिस्पर्धा शून्य रहती है।"
     },
     {
       "qe": "In a certain code language, 'SEEDS' is coded as 'XJJIX'. How will 'FRUIT' be coded in the same language?",
@@ -450,24 +450,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: ₹12,000 — Investment ratio = 45 — 60 = 3:4. B's share = (4/7) ×.\nStatement II: object flow — 'Continuous burning of crop residue (Q) severely depletes (S) soil.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: ₹12,000 — Investment ratio = 45 — 60 = 3:4. B's share = (4/7) ×।\nकथन II: object flow — 'Continuous burning of crop residue (Q) severely depletes (S) soil।",
+      "sec": "Part II · Static GK",
+      "qe": "Regarding Jointly funded by ICAR & World Bank & related ca standards, identify the INCORRECTly matched pair:",
+      "qh": "Jointly funded by ICAR & World Bank और संबंधित ca मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Jointly funded by ICAR & World Bank (50 — 50) to modernize SAU",
+        "Compendium 7 — Agri Acts (1966–2023), ICAR/KVK/NEP",
+        "Compendium 2 — Agri Acts (1966–2023), ICAR/KVK/NEP",
+        "<b>Kharif & Rabi MSP 2026–27 — </b> CCEA approves minimum"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Jointly funded by ICAR & World Bank (50 — 50) to modernize SAU",
+        "Compendium 7 — Agri Acts (1966–2023), ICAR/KVK/NEP",
+        "Compendium 2 — Agri Acts (1966–2023), ICAR/KVK/NEP",
+        "<b>Kharif & Rabi MSP 2026–27 — </b> CCEA approves minimum"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "a": 1,
+      "ee": "'Compendium 7' is mismatched; its actual specification is: Static GK Super-Tables (History,.",
+      "eh": "'Compendium 7' गलत सुमेलित है; सही विवरण: Static GK Super-Tables (History,।"
     },
     {
       "qe": "Complete the number series: 15, 31, 63, 127, 255, ?",
@@ -550,24 +550,24 @@
       "sec": "Part II · English"
     },
     {
-      "qe": "Regarding <b>Sectoral Contribution & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "<b>Sectoral Contribution और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Which distinction between 'Programmed Decisions' and 'Non-Programmed Decisions' is CORRECT?",
+      "qh": "Which distinction between 'Programmed Decisions' and 'Non-Programmed Decisions' is CORRECT?",
       "oe": [
-        "Field Capacity (FC, −1/3 bar or −33 kPa) — Credulous (easily fooled), Credible (believable),",
-        "Class II Chemical Preservatives — KMS (Potassium",
-        "<b>Sectoral Contribution — </b> Services (~54% GVA) > Industry",
-        "Core Principle — Credulous (easily fooled), Credible (believable),"
+        "Programmed decisions are routine, repetitive, and governed by established SOPs/rules, whereas non-programmed decisions are novel, complex, and require custom judgment",
+        "Non-programmed decisions can always be automated via a simple checklist",
+        "Loan sanction for a routine ₹50,000 KCC renewal is a non-programmed strategic decision",
+        "Responding to an unprecedented multi-state cyclone relief restructuring is a programmed decision"
       ],
       "oh": [
-        "Field Capacity (FC, −1/3 bar or −33 kPa) — Credulous (easily fooled), Credible (believable),",
-        "Class II Chemical Preservatives — KMS (Potassium",
-        "<b>Sectoral Contribution — </b> Services (~54% GVA) > Industry",
-        "Core Principle — Credulous (easily fooled), Credible (believable),"
+        "Programmed decisions are routine, repetitive, and governed by established SOPs/rules, whereas non-programmed decisions are novel, complex, and require custom judgment",
+        "Non-programmed decisions can always be automated via a simple checklist",
+        "Loan sanction for a routine ₹50,000 KCC renewal is a non-programmed strategic decision",
+        "Responding to an unprecedented multi-state cyclone relief restructuring is a programmed decision"
       ],
       "a": 0,
-      "ee": "'Field Capacity (FC, −1/3 bar or −33 kPa)' is mismatched; its actual specification is: Upper limit of plant-.",
-      "eh": "'Field Capacity (FC, −1/3 bar or −33 kPa)' गलत सुमेलित है; सही विवरण: Upper limit of plant-।",
-      "sec": "Part II · Agri Current Affairs"
+      "ee": "Programmed decisions handle recurring structured situations via SOPs (e.g., routine KCC renewal); non-programmed decisions tackle unique unstructured challenges.",
+      "eh": "Programmed decisions handle recurring structured situations via SOPs (e.g., routine KCC renewal); non-programmed decisions tackle unique unstructured challenges."
     },
     {
       "qe": "Find the next number in the series: 54, 57, 63, 72, 84, ?",
@@ -590,24 +590,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Micronutrients (8)'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Micronutrients (8)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part II · Static GK",
+      "qe": "A rectangular agricultural seed plot is 33 m long and 23 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 33 मीटर और चौड़ाई 23 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Fe, Mn, Zn, Cu, B, Mo, Cl, Ni (required < 100",
-        "She gave me useful advice (or a piece of",
-        "Put y=0 ⇒ x=6; put x=0 ⇒ y=8. Right triangle with",
-        "KMS (Potassium"
+        "112 sq. m",
+        "792 sq. m",
+        "736 sq. m",
+        "759 sq. m"
       ],
       "oh": [
-        "Fe, Mn, Zn, Cu, B, Mo, Cl, Ni (required < 100",
-        "She gave me useful advice (or a piece of",
-        "Put y=0 ⇒ x=6; put x=0 ⇒ y=8. Right triangle with",
-        "KMS (Potassium"
+        "112 sq. m",
+        "792 sq. m",
+        "736 sq. m",
+        "759 sq. m"
       ],
-      "a": 0,
-      "ee": "Verified fact: Micronutrients (8) — Fe, Mn, Zn, Cu, B, Mo, Cl, Ni (required < 100",
-      "eh": "सत्यापित तथ्य: Micronutrients (8) — Fe, Mn, Zn, Cu, B, Mo, Cl, Ni (required < 100",
-      "sec": "Part II · Static GK"
+      "a": 3,
+      "ee": "Area of rectangle = Length × Breadth = 33 × 23 = 759 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 33 × 23 = 759 वर्ग मीटर।"
     }
   ]
 }

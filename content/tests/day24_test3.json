@@ -10,204 +10,204 @@
   "duration_seconds": 1620,
   "questions": [
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: (60–80 — 1) triggers temporary nitrogen immobilization when.\nStatement II: <b>Quantitative Tools — </b> <b>Repo Rate</b> (RBI lends short-.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: (60–80 — 1) triggers temporary nitrogen immobilization when।\nकथन II: <b>Quantitative Tools — </b> <b>Repo Rate</b> (RBI lends short-।",
+      "sec": "Part I · Seed Science",
+      "qe": "Evaluate the algebraic expression: (39 + 13)² − (39 − 13)².",
+      "qh": "बीजगणितीय व्यंजक (39 + 13)² − (39 − 13)² का मान ज्ञात कीजिए।",
       "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "3380",
+        "2028",
+        "2106",
+        "2002"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "3380",
+        "2028",
+        "2106",
+        "2002"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 39 × 13 = 2028.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 39 × 13 = 2028।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Soil Health Card (SHC) Scheme — Launched by Govt. of India on.\nStatement II: ✗ Incorrect / Trap — She asked me that where was I going..",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Soil Health Card (SHC) Scheme — Launched by Govt. of India on।\nकथन II: ✗ Incorrect / Trap — She asked me that where was I going.।",
+      "sec": "Part I · Seed Science",
+      "qe": "Evaluate the algebraic expression: (13 + 30)² − (13 − 30)².",
+      "qh": "बीजगणितीय व्यंजक (13 + 30)² − (13 − 30)² का मान ज्ञात कीजिए।",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "1560",
+        "1586",
+        "2138",
+        "1500"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "1560",
+        "1586",
+        "2138",
+        "1500"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 13 × 30 = 1560.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 13 × 30 = 1560।"
     },
     {
-      "qe": "In Entomology, which statement accurately describes 'Rye seedlings'?",
-      "qh": "Entomology के संदर्भ में 'Rye seedlings' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Entomology",
+      "qe": "In insect physiology, the endocrine gland located in the thorax that secretes the moulting hormone Ecdysone (20-hydroxyecdysone precursor) in response to PTTH is the:",
+      "qh": "कीट कार्यिकी में वक्ष में स्थित कौन सी अंतःस्रावी ग्रंथि PTTH के संकेत पर निर्मोचन हार्मोन एक्डाइसोन (Ecdysone) का स्राव करती है?",
       "oe": [
-        "-200%: Cropping Intensity = (Gross Cropped Area / Net",
-        "Neubauer seedling method grows 100 rye (Secale cereale) seedlings in 100 g soil for 17 days to exhaustively extract available P and K; ",
-        "Retting (microbial decomposition of pectin by Clostridium/Bacillus spp. at 34 °C for 8–20 days) separates bast fibres cleanly from jute",
-        "IMSCS prescribes 50"
+        "Corpora allata",
+        "Prothoracic gland",
+        "Corpora cardiaca",
+        "Suboesophageal ganglion"
       ],
       "oh": [
-        "-200%: Cropping Intensity = (Gross Cropped Area / Net",
-        "Neubauer seedling method grows 100 rye (Secale cereale) seedlings in 100 g soil for 17 days to exhaustively extract available P and K; ",
-        "Retting (microbial decomposition of pectin by Clostridium/Bacillus spp. at 34 °C for 8–20 days) separates bast fibres cleanly from jute",
-        "IMSCS prescribes 50"
+        "कॉर्पोरा एलाटा",
+        "प्रोथोरेसिक ग्रंथि",
+        "कॉर्पोरा कार्डियाका",
+        "सब-ईसोफेजियल गैंग्लियन"
       ],
       "a": 1,
-      "ee": "Verified fact: Rye seedlings — Neubauer seedling method grows 100 rye (Secale cereale) seedlings in 100 g soil for 17 days to exhaustively extract available P and K; Aspergillus niger is used in biological K/P/Mg assays.",
-      "eh": "सत्यापित तथ्य: Rye seedlings — Neubauer seedling method grows 100 rye (Secale cereale) seedlings in 100 g soil for 17 days to exhaustively extract available P and K; Aspergillus niger is used in biological K/P/Mg assays.",
-      "sec": "Part I · Entomology"
+      "ee": "Brain neurosecretory cells -> PTTH (via corpora cardiaca) -> stimulates Prothoracic gland to secrete Ecdysone; Corpora allata secretes Juvenile Hormone.",
+      "eh": "मस्तिष्क का PTTH प्रोथोरेसिक ग्रंथि को एक्डाइसोन स्रावित करने हेतु प्रेरित करता है, जबकि कॉर्पोरा एलाटा जुवेनाइल हार्मोन बनाती है।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Solution — BD = Mass / Volume = 132.5 / 100 = 1.325 g/cm³. Porosity (%).\nStatement II: Trap 4 — Discount is ALWAYS calculated on Marked Price (MP),.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Solution — BD = Mass / Volume = 132.5 / 100 = 1.325 g/cm³. Porosity (%)।\nकथन II: Trap 4 — Discount is ALWAYS calculated on Marked Price (MP),।",
+      "sec": "Part I · Plant Pathology",
+      "qe": "In potato (Solanum tuberosum), which processing-grade variety developed by ICAR-CPRI Shimla possesses >20% dry matter and low reducing sugars (<0.1%), making it ideal for French fries and chips?",
+      "qh": "ICAR-CPRI शिमला द्वारा विकसित किस प्रसंस्करण-ग्रेड आलू किस्म में >20% शुष्क पदार्थ और कम अपचायक शर्करा (<0.1%) होती है, जो चिप्स हेतु सर्वोत्तम है?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "Kufri Chipsona-1",
+        "Kufri Chandramukhi",
+        "Kufri Sinduri",
+        "Kufri Jyoti"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "कुफरी चिप्सोना-1",
+        "कुफरी चंद्रमुखी",
+        "कुफरी सिंदूरी",
+        "कुफरी ज्योति"
+      ],
+      "a": 0,
+      "ee": "Kufri Chipsona-1, Chipsona-3, and Kufri Frysona (CPRI) are specialized processing cultivars with high dry matter and low reducing sugars (preventing dark Maillard browning when fried).",
+      "eh": "कुफरी चिप्सोना-1 में उच्च शुष्क पदार्थ (>20%) व कम अपचायक शर्करा होने से तलने पर चिप्स काले नहीं पड़ते।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Find the average of the five numbers: 240, 242, 244, 246, and 248.",
+      "qh": "पाँच संख्याओं 240, 242, 244, 246 और 248 का औसत ज्ञात कीजिए।",
+      "oe": [
+        "248",
+        "244",
+        "242",
+        "246"
+      ],
+      "oh": [
+        "248",
+        "244",
+        "242",
+        "246"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Plant Pathology"
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 244.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 244।"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: T.S. Venkatraman — Sir T.S. Venkatraman (Sugarcane Wizard) & C.A. Barber at SBI Coimbatore bred Co-205, pioneering nobelization; C.T. Patel.\nStatement II: seed? → Ans — 75 kg ((15/100).",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: T.S. Venkatraman — Sir T.S. Venkatraman (Sugarcane Wizard) & C.A. Barber at SBI Coimbatore bred Co-205, pioneering nobelization; C.T. Patel।\nकथन II: seed? → Ans — 75 kg ((15/100)।",
+      "sec": "Part I · Plant Pathology",
+      "qe": "Under neutral to alkaline soil pH (6.5-8.0), which ionic form of inorganic orthophosphate is predominantly absorbed by plant roots?",
+      "qh": "उदासीन से क्षारीय मृदा pH (6.5-8.0) की स्थिति में पादप जड़ों द्वारा अकार्बनिक ऑर्थोफॉस्फेट का कौन सा आयनिक रूप मुख्यतः अवशोषित होता है?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "H3PO4 molecule",
+        "PO4³⁻ ion",
+        "HPO4²⁻ ion",
+        "P2O5 anhydride"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Fraction Rule — if all proper fractions have the same gap.\nStatement II: ✓ Correct — The selection committee were divided in their opinions.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Fraction Rule — if all proper fractions have the same gap।\nकथन II: ✓ Correct — The selection committee were divided in their opinions।",
-      "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "H3PO4 अणु",
+        "PO4³⁻ आयन",
+        "HPO4²⁻ आयन",
+        "P2O5 एनहाइड्राइड"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Plant Pathology"
+      "ee": "Below pH 7.2, H2PO4- dominates; above pH 7.2 (neutral-alkaline soils), HPO4^2- becomes the predominant plant-available orthophosphate species.",
+      "eh": "pH 7.2 से कम पर H2PO4⁻ और pH 7.2 से अधिक (उदासीन-क्षारीय मृदा) पर HPO4²⁻ प्रमुख पादप-उपलब्ध रूप होता है।"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'Gossypium hirsutum'?",
-      "qh": "Soil Science के संदर्भ में 'Gossypium hirsutum' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "Which international organization headquartered in Wallisellen (Zurich), Switzerland sets globally uniform rules for seed sampling, purity, germination, and vigor testing?",
+      "qh": "वालिसेलेन (ज्यूरिख), स्विट्ज़रलैंड में मुख्यालय वाला कौन सा अंतर्राष्ट्रीय संगठन बीज नमूनाकरण, शुद्धता, अंकुरण और ओज परीक्षण हेतु वैश्विक नियम बनाता है?",
       "oe": [
-        "(25/100) × 600 =",
-        "G. hirsutum (American/Upland cotton, 2n=52) and G. barbadense (Egyptian, 2n=52) are New World tetraploids; G. arboreum and G. herbaceum",
-        "Germination ::",
-        "Retting (microbial decomposition of pectin by Clostridium/Bacillus spp. at 34 °C for 8–20 days) separates bast fibres cleanly from jute"
+        "OECD (Seed Schemes Body)",
+        "UPOV (Plant Variety Union)",
+        "ISTA (Int. Seed Testing Assoc.)",
+        "IPGRI (Germplasm Institute)"
       ],
       "oh": [
-        "(25/100) × 600 =",
-        "G. hirsutum (American/Upland cotton, 2n=52) and G. barbadense (Egyptian, 2n=52) are New World tetraploids; G. arboreum and G. herbaceum",
-        "Germination ::",
-        "Retting (microbial decomposition of pectin by Clostridium/Bacillus spp. at 34 °C for 8–20 days) separates bast fibres cleanly from jute"
-      ],
-      "a": 1,
-      "ee": "Verified fact: Gossypium hirsutum — G. hirsutum (American/Upland cotton, 2n=52) and G. barbadense (Egyptian, 2n=52) are New World tetraploids; G. arboreum and G. herbaceum (2n=26) are Old World diploids.",
-      "eh": "सत्यापित तथ्य: Gossypium hirsutum — G. hirsutum (American/Upland cotton, 2n=52) and G. barbadense (Egyptian, 2n=52) are New World tetraploids; G. arboreum and G. herbaceum (2n=26) are Old World diploids.",
-      "sec": "Part I · Soil Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Trap 4 — Discount is ALWAYS calculated on Marked Price (MP),.\nStatement II: Mango Black Tip — Caused by toxic SO₂, CO, and Ethylene.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Trap 4 — Discount is ALWAYS calculated on Marked Price (MP),।\nकथन II: Mango Black Tip — Caused by toxic SO₂, CO, and Ethylene।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "OECD (आर्थिक सहयोग बीज योजना)",
+        "UPOV (पादप किस्म संरक्षण संघ)",
+        "ISTA (अंतर्राष्ट्रीय बीज परीक्षण संघ)",
+        "IPGRI (जननद्रव्य अनुसंधान संस्थान)"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "ISTA (International Seed Testing Association, founded 1924, HQ Zurich) publishes the International Rules for Seed Testing and issues Orange/Blue International Certificates.",
+      "eh": "ISTA (अंतर्राष्ट्रीय बीज परीक्षण संघ, स्थापना 1924, ज्यूरिख) बीज परीक्षण के अंतर्राष्ट्रीय नियम और ऑरेंज/ब्लू प्रमाणपत्र जारी करता है।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Puddling & Reduced Zone — Wet tillage in standing water breaks.\nStatement II: Core Principle — is/am/are/was/were + V-ing ➜ is/am/are/was/were +.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Puddling & Reduced Zone — Wet tillage in standing water breaks।\nकथन II: Core Principle — is/am/are/was/were + V-ing ➜ is/am/are/was/were +।",
+      "sec": "Part I · Seed Science",
+      "qe": "Which seed metering mechanism in a seed-cum-fertilizer drill is most widely used for precision metering of small free-flowing cereal grains like wheat and barley?",
+      "qh": "Which seed metering mechanism in a seed-cum-fertilizer drill is most widely used for precision metering of small free-flowing cereal grains like wheat and barley?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Fluted roller feed mechanism",
+        "Horizontal gravity chute without agitator",
+        "Reciprocating piston pump",
+        "Pneumatic air-blast blower"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Fluted roller feed mechanism",
+        "Horizontal gravity chute without agitator",
+        "Reciprocating piston pump",
+        "Pneumatic air-blast blower"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "a": 0,
+      "ee": "The fluted roller mechanism gives positive, uniform, adjustable metering for wheat, barley, and oats by changing the exposed length of the fluted wheel inside the feed cup.",
+      "eh": "The fluted roller mechanism gives positive, uniform, adjustable metering for wheat, barley, and oats by changing the exposed length of the fluted wheel inside the feed cup."
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: PPV&FR ACT 2001 & FARMERS' RIGHTS — DUS Testing: Distinctness,.\nStatement II: Dominant Epistasis 12 — 3 : 1 Summer squash (Cucurbita pepo).",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: PPV&FR ACT 2001 & FARMERS' RIGHTS — DUS Testing: Distinctness,।\nकथन II: Dominant Epistasis 12 — 3 : 1 Summer squash (Cucurbita pepo)।",
+      "sec": "Part I · Agronomy",
+      "qe": "A grain merchant buys a seed lot for Rs. 2000 and sells it at a profit of 30%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 2000 में बीज खरीदकर 30% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Rs. 2300",
+        "Rs. 2640",
+        "Rs. 2550",
+        "Rs. 2600"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Rs. 2300",
+        "Rs. 2640",
+        "Rs. 2550",
+        "Rs. 2600"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "SP = CP × (100 + 30)/100 = 2000 × 130/100 = Rs. 2600.",
+      "eh": "SP = 2000 × 130/100 = Rs. 2600।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Find the average of the five numbers: 211, 216, 221, 226, and 231.",
+      "qh": "पाँच संख्याओं 211, 216, 221, 226 और 231 का औसत ज्ञात कीजिए।",
+      "oe": [
+        "231",
+        "216",
+        "221",
+        "226"
+      ],
+      "oh": [
+        "231",
+        "216",
+        "221",
+        "226"
+      ],
+      "a": 2,
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 221.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 221।"
     },
     {
       "qe": "In Seed Science, which statement accurately describes 'Fungi'?",
@@ -230,204 +230,204 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: SOIL PHYSICAL PROPERTIES — TEXTURE, STRUCTURE,.\nStatement II: Dominant Epistasis 12 — 3 : 1 Summer squash (Cucurbita pepo).",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: SOIL PHYSICAL PROPERTIES — TEXTURE, STRUCTURE,।\nकथन II: Dominant Epistasis 12 — 3 : 1 Summer squash (Cucurbita pepo)।",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Find the average of the five numbers: 92, 93, 94, 95, and 96.",
+      "qh": "पाँच संख्याओं 92, 93, 94, 95 और 96 का औसत ज्ञात कीजिए।",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "95",
+        "96",
+        "94",
+        "93"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "95",
+        "96",
+        "94",
+        "93"
+      ],
+      "a": 2,
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 94.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 94।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"ISSS scale: Clay <0.002 mm; Silt 0.002–0.02 mm; Fine sand 0.02–0.2 mm; Coarse sand 0.2–2.0 mm. (USDA Silt is 0.002–0.05 mm).\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ISSS पैमाने में क्ले <0.002 मिमी, सिल्ट 0.002–0.02 मिमी, महीन बालू 0.02–0.2 मिमी तथा मोटी बालू 0.2–2.0 मिमी होती है।\"?",
+      "oe": [
+        "0.002 to 0.02 mm",
+        "Protectant seed dressing (Thiram/Sulphur)",
+        "Cybrid has one nucleus and mixed cytoplasm",
+        "Montmorillonite"
+      ],
+      "oh": [
+        "0.002 से 0.02 मिमी",
+        "संरक्षी बीजोपचार (थायरम/गंधक) द्वारा",
+        "साइब्रिड में एक केंद्रक व मिश्रित कोशिकाद्रव्य",
+        "मॉन्टमोरिलोनाइट"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Genetics & Breeding"
+      "ee": "Verified concept: 0.002 to 0.02 mm — ISSS scale: Clay <0.002 mm; Silt 0.002–0.02 mm; Fine sand 0.02–0.2 mm; Coarse sand 0.2–2.0 mm. (USDA Silt is 0.002–0.05 mm).",
+      "eh": "सत्यापित तथ्य: 0.002 से 0.02 मिमी — ISSS पैमाने में क्ले <0.002 मिमी, सिल्ट 0.002–0.02 मिमी, महीन बालू 0.02–0.2 मिमी तथा मोटी बालू 0.2–2.0 मिमी होती है।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: resistance — Backcrossing cleanly.\nStatement II: number series — 6, 13, 21, 30,.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: resistance — Backcrossing cleanly।\nकथन II: number series — 6, 13, 21, 30,।",
+      "sec": "Part I · Seed Science",
+      "qe": "Gestation period of a Buffalo is approximately:",
+      "qh": "Gestation period of a Buffalo is approximately:",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "150 days",
+        "210 days",
+        "310 days",
+        "365 days"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "150 days",
+        "210 days",
+        "310 days",
+        "365 days"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "ee": "Buffalo gestation = ~310 days; Cow = ~282 days.",
+      "eh": "Buffalo gestation = ~310 days; Cow = ~282 days."
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Concept — Apply replacement formula with V = 60, x = 6.\nStatement II: Shah Jahan — Taj Mahal, Red Fort, Jama.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Concept — Apply replacement formula with V = 60, x = 6।\nकथन II: Shah Jahan — Taj Mahal, Red Fort, Jama।",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "A sum of Rs. 2160 is divided between Ram and Shyam in the ratio 5 : 7. Find Ram's share.",
+      "qh": "Rs. 2160 की राशि को राम और श्याम के बीच 5 : 7 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Rs. 1260",
+        "Rs. 1080",
+        "Rs. 900",
+        "Rs. 720"
       ],
       "oh": [
-        "Only Statement I is correct",
+        "Rs. 1260",
+        "Rs. 1080",
+        "Rs. 900",
+        "Rs. 720"
+      ],
+      "a": 2,
+      "ee": "Ram's share = (5/(5+7)) × 2160 = Rs. 900.",
+      "eh": "राम का हिस्सा = (5/12) × 2160 = Rs. 900।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "In the order Thysanoptera (thrips), the feeding apparatus is uniquely asymmetrical rasping-sucking because which specific mouthpart structure is completely absent?",
+      "qh": "थाइसैनोप्टेरा गण (थ्रिप्स) में मुखांग अनोखे रूप से असममित रेतन-चूषक (Rasping-sucking) होते हैं क्योंकि उनमें कौन सा अंग पूर्णतः अनुपस्थित होता है?",
+      "oe": [
+        "Left mandible",
+        "Right mandible",
+        "Labrum",
+        "Hypopharynx"
+      ],
+      "oh": [
+        "बायाँ मैंडिबल",
+        "दायाँ मैंडिबल",
+        "लेब्रम",
+        "हाइपोफैरिंक्स"
+      ],
+      "a": 1,
+      "ee": "Thrips possess only three piercing stylets—the left mandible and two maxillary laciniae—as the right mandible is completely absent; they also have fringed wings.",
+      "eh": "थ्रिप्स में दायाँ मैंडिबल पूर्णतः अनुपस्थित होता है और केवल बायाँ मैंडिबल व दो मैक्सिलरी स्टाइलेट भोजन खुरचकर रस चूसते हैं।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Azadirachtin, Azadirachtin (limonoid from neem kernels) disrupts ecdysone/moulting and deters feeding; Pyrethrum comes from Chrysanthemum c.\nStatement II: Soil microbial biomass is characterized as Electronic National Agriculture Market (e-NAM), implemented by SFAC (Small Farmers' Agribusiness Consortium), integrates.",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: एज़ाडिरेक्टिन के संदर्भ में, एज़ाडिरेक्टिन (नीम बीज से) कीटों में निर्मोचन (एक्डाइसोन) व भक्षण रोकता है; पाइरेथ्रम गुलदाउदी फूलों से प्राप्त होता है।।\nकथन II: मृदा सूक्ष्मजीवी बायोमास की मुख्य विशेषता राष्ट्रीय कृषि बाजार (e-NAM), SFAC द्वारा संचालित एक ऑनलाइन ट्रेडिंग पोर्टल है जो APMC मंडियों को एकीकृत करता है। है।",
+      "oe": [
+        "Both Statement I and Statement II are correct",
+        "Statement I is incorrect, Statement II is correct",
         "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Statement I is correct, Statement II is incorrect"
+      ],
+      "oh": [
+        "कथन I और कथन II दोनों सही हैं",
+        "कथन I गलत है, कथन II सही है",
+        "कथन I और कथन II दोनों गलत हैं",
+        "कथन I सही है, कथन II गलत है"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "Statement I is correct (Azadirachtin); Statement II mismatches e-NAM onto Soil microbial biomass.",
+      "eh": "कथन I सही है (एज़ाडिरेक्टिन); कथन II में ई-नाम (e-NAM) की विशेषता मृदा सूक्ष्मजीवी बायोमास पर गलत जोड़ी गई है।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Ctrl + S — Ctrl + S saves the.\nStatement II: below normal (Moderate — 26–50% deficit; Severe: > 50% deficit)..",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Ctrl + S — Ctrl + S saves the।\nकथन II: below normal (Moderate — 26–50% deficit; Severe: > 50% deficit).।",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Regarding Ustilaginoidea virens (False smut) & related Genetics & Breeding standards, identify the INCORRECTly matched pair:",
+      "qh": "Ustilaginoidea virens (False smut) और संबंधित Genetics & Breeding मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "Two mandibles and two maxillae — G. hirsutum (American/Upland cotton, 2n=52) and G. barbadense (Egyptian, 2n=52)",
+        "Ustilaginoidea virens (False smut) — False smut (Ustilaginoidea virens) transforms individual spikelets into spore ba",
+        "Gossypium hirsutum — G. hirsutum (American/Upland cotton, 2n=52) and G. barbadense (Egyptian, 2n=52)",
+        "Diagram 1.3 — Circular Seed Dormancy, Breaking Trigger, Germination & Reproductive Cycle."
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Four Key Pedogenic Processes — Podzolization (cool humid.\nStatement II: below normal (Moderate — 26–50% deficit; Severe: > 50% deficit)..",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Four Key Pedogenic Processes — Podzolization (cool humid।\nकथन II: below normal (Moderate — 26–50% deficit; Severe: > 50% deficit).।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Horticulture"
-    },
-    {
-      "qe": "Evaluate the following two statements (Plant Pathology):\nStatement I: Retting — Retting (microbial decomposition of pectin by Clostridium/Bacillus spp. at 34 °C for 8–20 days) separates bast fibres cl.\nStatement II: number series — 3, 7, 12, 18, 25, ?.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Plant Pathology):\nकथन I: Retting — Retting (microbial decomposition of pectin by Clostridium/Bacillus spp. at 34 °C for 8–20 days) separates bast fibres cl।\nकथन II: number series — 3, 7, 12, 18, 25, ?।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "a": 3,
-      "ee": "Both statements are verified from Plant Pathology curriculum.",
-      "eh": "दोनों कथन Plant Pathology पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Plant Pathology"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — RABI CEREALS & PULSES — WHEAT, BARLEY, CHIC.\nStatement II: intent. Remember two absolute structural laws — (1) Every pure.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — RABI CEREALS & PULSES — WHEAT, BARLEY, CHIC।\nकथन II: intent. Remember two absolute structural laws — (1) Every pure।",
-      "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Genetics & Breeding"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Concept — Apply PT² = PA × PB..\nStatement II: Gravitational Water (0 to −1/3 bar) — Drains rapidly under.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Concept — Apply PT² = PA × PB.।\nकथन II: Gravitational Water (0 to −1/3 bar) — Drains rapidly under।",
-      "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Forecasting Scales (IMD / NCMRWF) — Short-Range (1–3.\nStatement II: Core Concept — Exterior angle = 180° − 144° = 36° ⇒ n = 360° /.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Forecasting Scales (IMD / NCMRWF) — Short-Range (1–3।\nकथन II: Core Concept — Exterior angle = 180° − 144° = 36° ⇒ n = 360° /।",
-      "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
-    },
-    {
-      "qe": "Which MS Office & Computer concept or standard is correctly defined as: \"By whom was this book written?\"?",
-      "qh": "MS Office & Computer की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"By whom was this book written?\"?",
-      "oe": [
-        "✓ Exam-Correct Usage",
-        "Core Concept",
-        "THE 12 ENGLISH TENSES",
-        "modern beekeeping; A. dorsata is the wild rock bee.  •  Q33"
-      ],
-      "oh": [
-        "✓ Exam-Correct Usage",
-        "Core Concept",
-        "THE 12 ENGLISH TENSES",
-        "modern beekeeping; A. dorsata is the wild rock bee.  •  Q33"
+        "Two mandibles and two maxillae — G. hirsutum (American/Upland cotton, 2n=52) and G. barbadense (Egyptian, 2n=52)",
+        "Ustilaginoidea virens (False smut) — False smut (Ustilaginoidea virens) transforms individual spikelets into spore ba",
+        "Gossypium hirsutum — G. hirsutum (American/Upland cotton, 2n=52) and G. barbadense (Egyptian, 2n=52)",
+        "Diagram 1.3 — Circular Seed Dormancy, Breaking Trigger, Germination & Reproductive Cycle."
       ],
       "a": 0,
-      "ee": "Correct answer: ✓ Exam-Correct Usage (By whom was this book written?).",
-      "eh": "सही उत्तर: ✓ Exam-Correct Usage (By whom was this book written?)।",
-      "sec": "Part II · MS Office & Computer"
+      "ee": "'Two mandibles and two maxillae' is mismatched; its actual specification is: Hemipteran piercing-sucking mouthparts contain 4 stylets (2 outer mandibular + 2 inner maxillary forming .",
+      "eh": "'Two mandibles and two maxillae' गलत सुमेलित है; सही विवरण: Hemipteran piercing-sucking mouthparts contain 4 stylets (2 outer mandibular + 2 inner maxillary forming ।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is 45% of 2100?",
+      "qh": "2100 का 45% कितना होगा?",
+      "oe": [
+        "945",
+        "960",
+        "925",
+        "980"
+      ],
+      "oh": [
+        "945",
+        "960",
+        "925",
+        "980"
+      ],
+      "a": 0,
+      "ee": "45% of 2100 = (45/100) × 2100 = 945.",
+      "eh": "2100 × 45/100 = 945।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Among the major soil microbial groups, which group has the highest total biomass per hectare in arable soils and dominates organic matter decomposition under acidic conditions (pH < 5.5)?",
+      "qh": "प्रमुख मृदा सूक्ष्मजीव समूहों में से किस समूह का प्रति हेक्टेयर कुल जैवभार सर्वाधिक होता है और अम्लीय मृदाओं (pH < 5.5) में अपघटन पर वर्चस्व रहता है?",
+      "oe": [
+        "Bacteria",
+        "Fungi",
+        "Actinomycetes",
+        "Protozoa"
+      ],
+      "oh": [
+        "जीवाणु (बैक्टीरिया)",
+        "कवक (फंजाई)",
+        "एक्टिनोमाइसीट्स",
+        "प्रोटोजोआ"
+      ],
+      "a": 1,
+      "ee": "Bacteria are highest in population numbers, whereas Fungi have the highest total biomass (especially in forest/acidic soils pH < 5.5) and degrade recalcitrant lignin/cellulose.",
+      "eh": "संख्या में जीवाणु सर्वाधिक होते हैं, परंतु कुल जैवभार (Biomass) में कवक सर्वाधिक होते हैं और अम्लीय मृदाओं (pH < 5.5) में अपघटन में प्रमुख भूमिका निभाते हैं।"
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "A committee falls prey to 'Social Loafing' during a group decision project when:",
+      "qh": "A committee falls prey to 'Social Loafing' during a group decision project when:",
+      "oe": [
+        "Individual members exert less effort in a group than when accountable alone",
+        "Members debate fiercely over facts",
+        "The leader delegates strictly one task per person",
+        "Anonymous voting is mandated"
+      ],
+      "oh": [
+        "Individual members exert less effort in a group than when accountable alone",
+        "Members debate fiercely over facts",
+        "The leader delegates strictly one task per person",
+        "Anonymous voting is mandated"
+      ],
+      "a": 0,
+      "ee": "Social loafing (Ringelmann effect) is reduced individual effort due to diffused accountability in groups.",
+      "eh": "Social loafing (Ringelmann effect) is reduced individual effort due to diffused accountability in groups."
     },
     {
       "qe": "Select the related number from the given alternatives: 13 : 173 :: 5 : ?",
@@ -450,24 +450,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Solar Constant — Incoming solar radiation at top of atmosphere.\nStatement II: Land Equivalent Ratio (LER — Willey, 1979) — LER = (Yab/Yaa).",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Solar Constant — Incoming solar radiation at top of atmosphere।\nकथन II: Land Equivalent Ratio (LER — Willey, 1979) — LER = (Yab/Yaa)।",
+      "sec": "Part II · English",
+      "qe": "Select the most appropriate SYNONYM of the word 'UBIQUITOUS' (used during the kharif audit):",
+      "qh": "Select the most appropriate SYNONYM of the word 'UBIQUITOUS' (used during the kharif audit):",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "Rare and scarce",
+        "Isolated",
+        "Obsolete",
+        "Present everywhere"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "Rare and scarce",
+        "Isolated",
+        "Obsolete",
+        "Present everywhere"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · English"
+      "a": 3,
+      "ee": "'UBIQUITOUS' means 'Present everywhere'.",
+      "eh": "'UBIQUITOUS' means 'Present everywhere'."
     },
     {
       "qe": "In a row of agriculture trainees, Ravi is 22th from the left end and 46th from the right end. How many trainees are in the row?",
@@ -490,24 +490,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Evaluate the following two statements (Static GK):\nStatement I: Four Key Pedogenic Processes — Podzolization (cool humid.\nStatement II: Right Prism = Base Area × Height = 24 × 15 = 360 cm³.  •  Q26 — (C) V_cylinder =.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Static GK):\nकथन I: Four Key Pedogenic Processes — Podzolization (cool humid।\nकथन II: Right Prism = Base Area × Height = 24 × 15 = 360 cm³.  •  Q26 — (C) V_cylinder =।",
+      "sec": "Part II · Static GK",
+      "qe": "Which banking entity in India is NOT permitted to lend loans or issue credit cards?",
+      "qh": "Which banking entity in India is NOT permitted to lend loans or issue credit cards?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "Regional Rural Banks",
+        "Small Finance Banks",
+        "Payments Banks",
+        "District Cooperative Banks"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "Regional Rural Banks",
+        "Small Finance Banks",
+        "Payments Banks",
+        "District Cooperative Banks"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Static GK curriculum.",
-      "eh": "दोनों कथन Static GK पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "ee": "Payments Banks can accept demand deposits up to Rs 2 lakh and offer payments/remittances, but cannot lend.",
+      "eh": "Payments Banks can accept demand deposits up to Rs 2 lakh and offer payments/remittances, but cannot lend."
     },
     {
       "qe": "Find the average of the five numbers: 112, 117, 122, 127, and 132.",

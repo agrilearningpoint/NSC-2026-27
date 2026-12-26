@@ -10,44 +10,44 @@
   "duration_seconds": 5400,
   "questions": [
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: number series — 13, 27, 42, 58,.\nStatement II: 15H to 20H distance — A moderately permeable shelterbelt reduces wind velocity up to 2–5H on the windward side and 15–20H (up to 25–30H under .",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: number series — 13, 27, 42, 58,।\nकथन II: 15H to 20H distance — A moderately permeable shelterbelt reduces wind velocity up to 2–5H on the windward side and 15–20H (up to 25–30H under ।",
+      "sec": "Part I · Seed Science",
+      "qe": "Calculate the Real Value (Utility Percentage) of a wheat seed lot that has 95% physical purity and 80% germination percentage.",
+      "qh": "Calculate the Real Value (Utility Percentage) of a wheat seed lot that has 95% physical purity and 80% germination percentage.",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "76%",
+        "80%",
+        "85%",
+        "87.5%"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "76%",
+        "80%",
+        "85%",
+        "87.5%"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "Real Value (%) = (Purity % × Germination %) / 100 = (95 × 80) / 100 = 76%. Minimum acceptable Real Value is generally 75%.",
+      "eh": "Real Value (%) = (Purity % × Germination %) / 100 = (95 × 80) / 100 = 76%. Minimum acceptable Real Value is generally 75%."
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Weather parameter deviations — RWBCIS uses objective weather-station triggers (rainfall, temperature, humidity, wind speed deviations) for rapid payout.\nStatement II: -mycota and -aceae — Standard fungal rank suffixes: Division = -mycota; Subdivision = -mycotina; Class = -mycetes; Order = -ales; Family = -a.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Weather parameter deviations — RWBCIS uses objective weather-station triggers (rainfall, temperature, humidity, wind speed deviations) for rapid payout।\nकथन II: -mycota and -aceae — Standard fungal rank suffixes: Division = -mycota; Subdivision = -mycotina; Class = -mycetes; Order = -ales; Family = -a।",
+      "sec": "Part I · Seed Science",
+      "qe": "Which law states that food's share in household budget falls as income rises?",
+      "qh": "Which law states that food's share in household budget falls as income rises?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Engel's Law",
+        "Gresham's Law",
+        "Okun's Law",
+        "Say's Law"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Engel's Law",
+        "Gresham's Law",
+        "Okun's Law",
+        "Say's Law"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "Engel's Law states that the proportion of income spent on food declines as household income rises.",
+      "eh": "Engel's Law states that the proportion of income spent on food declines as household income rises."
     },
     {
       "qe": "Find the average of the five numbers: 226, 229, 232, 235, and 238.",
@@ -130,24 +130,24 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: cry1Ac and cry2Ab — Bollgard-I contained single-gene cry1Ac; Bollgard-II pyramids cry1Ac + cry2Ab, whose protoxins activate in the alkaline .\nStatement II: 98.44 percent — Recurrent parent genome recovery after n backcrosses = [1 - (1/2)^(n+1)] × 100. For BC5 (n=5): [1 - 1/64] × 100 = 63/64 .",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: cry1Ac and cry2Ab — Bollgard-I contained single-gene cry1Ac; Bollgard-II pyramids cry1Ac + cry2Ab, whose protoxins activate in the alkaline ।\nकथन II: 98.44 percent — Recurrent parent genome recovery after n backcrosses = [1 - (1/2)^(n+1)] × 100. For BC5 (n=5): [1 - 1/64] × 100 = 63/64 ।",
+      "sec": "Part I · Seed Science",
+      "qe": "A grain merchant buys a seed lot for Rs. 2200 and sells it at a profit of 10%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 2200 में बीज खरीदकर 10% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "Rs. 2420",
+        "Rs. 2395",
+        "Rs. 2300",
+        "Rs. 2440"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "Rs. 2420",
+        "Rs. 2395",
+        "Rs. 2300",
+        "Rs. 2440"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "SP = CP × (100 + 10)/100 = 2200 × 110/100 = Rs. 2420.",
+      "eh": "SP = 2200 × 110/100 = Rs. 2420।"
     },
     {
       "qe": "In Entomology, which statement accurately describes 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE H'?",
@@ -190,44 +190,44 @@
       "sec": "Part I · Horticulture"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Jasmonic acid and ethylene pathway — Unlike SA-dependent SAR, ISR induced by root-colonizing PGPR relies on Jasmonic Acid (JA) and Ethylene (ET) signaling wi.\nStatement II: PPV&FR ACT 2001 & FARMERS' RIGHTS — DUS Testing: Distinctness,.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Jasmonic acid and ethylene pathway — Unlike SA-dependent SAR, ISR induced by root-colonizing PGPR relies on Jasmonic Acid (JA) and Ethylene (ET) signaling wi।\nकथन II: PPV&FR ACT 2001 & FARMERS' RIGHTS — DUS Testing: Distinctness,।",
+      "sec": "Part I · Seed Science",
+      "qe": "What does 'Stale Seedbed' technique mean in integrated weed management?",
+      "qh": "What does 'Stale Seedbed' technique mean in integrated weed management?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Flooding a field continuously for 60 days before sowing",
+        "Encouraging weed seeds to germinate before crop sowing and killing them via light tillage/herbicide",
+        "Burning crop residues after harvest to sterilize topsoil",
+        "Sowing expired seeds at high density to smother weeds"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Flooding a field continuously for 60 days before sowing",
+        "Encouraging weed seeds to germinate before crop sowing and killing them via light tillage/herbicide",
+        "Burning crop residues after harvest to sterilize topsoil",
+        "Sowing expired seeds at high density to smother weeds"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Stale seedbed prepares the field 2–3 weeks early, allows the first flush of weeds to emerge via light rain/irrigation, and destroys them prior to sowing the main crop.",
+      "eh": "Stale seedbed prepares the field 2–3 weeks early, allows the first flush of weeds to emerge via light rain/irrigation, and destroys them prior to sowing the main crop."
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: PPV&FR ACT 2001 & FARMERS' RIGHTS — DUS Testing: Distinctness,.\nStatement II: Prevents homoeologous chromosome pairing — Ph1 (Pairing homoeologous 1 on 5BL) suppresses pairing between related A, B, and D chromosomes so bread wheat forms 21 r.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: PPV&FR ACT 2001 & FARMERS' RIGHTS — DUS Testing: Distinctness,।\nकथन II: Prevents homoeologous chromosome pairing — Ph1 (Pairing homoeologous 1 on 5BL) suppresses pairing between related A, B, and D chromosomes so bread wheat forms 21 r।",
+      "sec": "Part I · Seed Science",
+      "qe": "Find the Least Common Multiple (LCM) of 80 and 96.",
+      "qh": "80 और 96 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "560",
+        "480",
+        "240",
+        "16"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "560",
+        "480",
+        "240",
+        "16"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "HCF(80, 96) = 16; LCM = (80 × 96) / 16 = 480.",
+      "eh": "LCM = (80 × 96) / 16 = 480।"
     },
     {
       "qe": "Find the Simple Interest on Rs. 11000 at 8% per annum for 4 years.",
@@ -290,24 +290,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: globally in — → Ans: 2023 (UN.\nStatement II: 35,000–40,000 setts — Standard furrow planting uses 35,000–40,000 three-budded setts/ha (~7–8 tonnes cane); 2-budded setts require ~50,000–60,.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: globally in — → Ans: 2023 (UN।\nकथन II: 35,000–40,000 setts — Standard furrow planting uses 35,000–40,000 three-budded setts/ha (~7–8 tonnes cane); 2-budded setts require ~50,000–60,।",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the official tag color prescribed under Indian Seed Certification for Nucleus Seed?",
+      "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत केंद्रक बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Golden Yellow",
+        "No Official Tag",
+        "White",
+        "Azure Blue"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "सुनहरा पीला",
+        "कोई आधिकारिक टैग नहीं",
+        "सफेद",
+        "आसमानी नीला"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Initial genetically 100% pure seed maintained directly by the originating breeder.",
+      "eh": "केंद्रक बीज का आधिकारिक टैग रंग कोई आधिकारिक टैग नहीं होता है।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 88 m long and 52 m wide. What is its area (in sq. m)?",
@@ -330,24 +330,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: LD50 dose — LD50 (Lethal Dose 50%) balances maximum mutation frequency against acceptable survival and fertility in M1 plants..\nStatement II: Two cooperating photosystems — Emerson's red drop (>680 nm) and enhancement effect proved that two distinct pigment systems (PS-I absorbing up to 700 n.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: LD50 dose — LD50 (Lethal Dose 50%) balances maximum mutation frequency against acceptable survival and fertility in M1 plants.।\nकथन II: Two cooperating photosystems — Emerson's red drop (>680 nm) and enhancement effect proved that two distinct pigment systems (PS-I absorbing up to 700 n।",
+      "sec": "Part I · Seed Science",
+      "qe": "Regarding Passive & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
+      "qh": "Passive और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "✓ Exam-Correct Usage — Drip irrigation is superior to flood",
+        "Core Concept — Compute Capital × Months for each segment",
+        "Passive — A hybrid has been developed.",
+        "Puducherry — Drip irrigation is superior to flood"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "✓ Exam-Correct Usage — Drip irrigation is superior to flood",
+        "Core Concept — Compute Capital × Months for each segment",
+        "Passive — A hybrid has been developed.",
+        "Puducherry — Drip irrigation is superior to flood"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 3,
+      "ee": "'Puducherry' is mismatched; its actual specification is: First KVK was set.",
+      "eh": "'Puducherry' गलत सुमेलित है; सही विवरण: First KVK was set।"
     },
     {
       "qe": "Find the Simple Interest on Rs. 16500 at 6% per annum for 3 years.",
@@ -610,84 +610,84 @@
       "sec": "Part I · Agri Econ / Ext / Engg"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Brassica rapa × Brassica nigra — U's triangle amphidiploids: B. juncea (AABB, 36) = B. rapa (AA, 20) × B. nigra (BB, 16); B. napus (AACC, 38) = AA × CC; .\nStatement II: Section 5 — Notification of.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Brassica rapa × Brassica nigra — U's triangle amphidiploids: B. juncea (AABB, 36) = B. rapa (AA, 20) × B. nigra (BB, 16); B. napus (AACC, 38) = AA × CC; ।\nकथन II: Section 5 — Notification of।",
+      "sec": "Part I · Seed Science",
+      "qe": "In Seed Science, which statement accurately describes 'Cow horn ash'?",
+      "qh": "Seed Science के संदर्भ में 'Cow horn ash' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "3:3:1: Independent",
+        "Panchagavya consists of cow dung, cow urine, milk, curd, and ghee—cow horn ash is NOT part of Panchagavya.",
+        "PMFBY caps farmer",
+        "The donor parent need NOT be high-yielding or agronomically superior (it can even be a wild relative), because its background genome is"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
-      ],
-      "a": 3,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Sikkim — Sikkim was officially declared India's and the world's first 100% organic state in January 2016, covering ~75,000 ha of .\nStatement II: Alkaline midgut (pH > 9) — Bt Cry protoxins dissolve in the alkaline midgut (pH 9–11) of susceptible larvae, bind to brush-border receptors, form p.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Sikkim — Sikkim was officially declared India's and the world's first 100% organic state in January 2016, covering ~75,000 ha of ।\nकथन II: Alkaline midgut (pH > 9) — Bt Cry protoxins dissolve in the alkaline midgut (pH 9–11) of susceptible larvae, bind to brush-border receptors, form p।",
-      "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "3:3:1: Independent",
+        "Panchagavya consists of cow dung, cow urine, milk, curd, and ghee—cow horn ash is NOT part of Panchagavya.",
+        "PMFBY caps farmer",
+        "The donor parent need NOT be high-yielding or agronomically superior (it can even be a wild relative), because its background genome is"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "Verified fact: Cow horn ash — Panchagavya consists of cow dung, cow urine, milk, curd, and ghee—cow horn ash is NOT part of Panchagavya.",
+      "eh": "सत्यापित तथ्य: Cow horn ash — Panchagavya consists of cow dung, cow urine, milk, curd, and ghee—cow horn ash is NOT part of Panchagavya."
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: mung, arhar) — Bruchids lay white.\nStatement II: Bt var. israelensis — Bt host specificity: var. kurstaki & aizawai -> Lepidoptera; var. israelensis (Bti) -> Diptera (mosquitoes); var. tenebr.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: mung, arhar) — Bruchids lay white।\nकथन II: Bt var. israelensis — Bt host specificity: var. kurstaki & aizawai -> Lepidoptera; var. israelensis (Bti) -> Diptera (mosquitoes); var. tenebr।",
+      "sec": "Part I · Seed Science",
+      "qe": "A grain merchant buys a seed lot for Rs. 4350 and sells it at a profit of 16%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 4350 में बीज खरीदकर 16% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Rs. 4510",
+        "Rs. 5106",
+        "Rs. 5046",
+        "Rs. 4971"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Rs. 4510",
+        "Rs. 5106",
+        "Rs. 5046",
+        "Rs. 4971"
+      ],
+      "a": 2,
+      "ee": "SP = CP × (100 + 16)/100 = 4350 × 116/100 = Rs. 5046.",
+      "eh": "SP = 4350 × 116/100 = Rs. 5046।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "An agricultural sprayer is marked at Rs. 2000 and sold at a discount of 30%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 2000 है और इसे 30% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
+      "oe": [
+        "Rs. 1440",
+        "Rs. 1370",
+        "Rs. 1400",
+        "Rs. 1850"
+      ],
+      "oh": [
+        "Rs. 1440",
+        "Rs. 1370",
+        "Rs. 1400",
+        "Rs. 1850"
+      ],
+      "a": 2,
+      "ee": "SP = MP × (100 − 30)/100 = 2000 × 70/100 = Rs. 1400.",
+      "eh": "विक्रय मूल्य = 2000 × 70/100 = Rs. 1400।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which statutory regulator, established under an Act of 2007, accredits warehouses in India and regulates the issuance of Electronic Negotiable Warehouse Receipts (e-NWRs) to help farmers avail pledge finance?",
+      "qh": "Which statutory regulator, established under an Act of 2007, accredits warehouses in India and regulates the issuance of Electronic Negotiable Warehouse Receipts (e-NWRs) to help farmers avail pledge finance?",
+      "oe": [
+        "Warehousing Development and Regulatory Authority (WDRA)",
+        "Agricultural and Processed Food Products Export Development Authority (APEDA)",
+        "Commission for Agricultural Costs and Prices (CACP)",
+        "Small Farmers' Agribusiness Consortium (SFAC)"
+      ],
+      "oh": [
+        "Warehousing Development and Regulatory Authority (WDRA)",
+        "Agricultural and Processed Food Products Export Development Authority (APEDA)",
+        "Commission for Agricultural Costs and Prices (CACP)",
+        "Small Farmers' Agribusiness Consortium (SFAC)"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Percolation — Infiltration = entry at soil surface; Percolation = vertical downward flow through saturated soil layers; Seepage = late.\nStatement II: Dicer enzyme — Dicer cleaves dsRNA into short interfering RNAs (siRNAs), which guide the RISC complex to degrade complementary target m.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Percolation — Infiltration = entry at soil surface; Percolation = vertical downward flow through saturated soil layers; Seepage = late।\nकथन II: Dicer enzyme — Dicer cleaves dsRNA into short interfering RNAs (siRNAs), which guide the RISC complex to degrade complementary target m।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "WDRA (operational since Oct 2010 under the Warehousing (Development and Regulation) Act, 2007) regulates registered warehouses and e-NWRs to prevent distress sales via post-harvest pledge loans.",
+      "eh": "WDRA (operational since Oct 2010 under the Warehousing (Development and Regulation) Act, 2007) regulates registered warehouses and e-NWRs to prevent distress sales via post-harvest pledge loans."
     },
     {
       "qe": "Evaluate the algebraic expression: (45 + 25)² − (45 − 25)².",
@@ -830,24 +830,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Agronomy):\nStatement I: Nematospora gossypii — Red cotton bug punctures seeds and injects Nematospora gossypii fungus, which stains lint yellowish-brown and lowers see.\nStatement II: Micronaire value — Micronaire value (measured by air-flow Micronaire instrument) expresses cotton fibre fineness and maturity (ideal range .",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agronomy):\nकथन I: Nematospora gossypii — Red cotton bug punctures seeds and injects Nematospora gossypii fungus, which stains lint yellowish-brown and lowers see।\nकथन II: Micronaire value — Micronaire value (measured by air-flow Micronaire instrument) expresses cotton fibre fineness and maturity (ideal range ।",
+      "sec": "Part I · Agronomy",
+      "qe": "Find the Least Common Multiple (LCM) of 8 and 20.",
+      "qh": "8 और 20 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "4",
+        "48",
+        "20",
+        "40"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "4",
+        "48",
+        "20",
+        "40"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Agronomy curriculum.",
-      "eh": "दोनों कथन Agronomy पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "a": 3,
+      "ee": "HCF(8, 20) = 4; LCM = (8 × 20) / 4 = 40.",
+      "eh": "LCM = (8 × 20) / 4 = 40।"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 2000 and sells it at a profit of 25%. What is the selling price?",
@@ -870,44 +870,44 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Glossa — The glossa (part of the labium) forms a hairy retractable tongue tipped by a spoon-like flabellum that laps nectar insid.\nStatement II: Latin Square Design (LSD) — Latin Square Design (LSD) uses two-way local control (rows and columns), requiring number of rows = columns = treatments.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Glossa — The glossa (part of the labium) forms a hairy retractable tongue tipped by a spoon-like flabellum that laps nectar insid।\nकथन II: Latin Square Design (LSD) — Latin Square Design (LSD) uses two-way local control (rows and columns), requiring number of rows = columns = treatments।",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Jute?",
+      "qh": "जूट के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
       "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "60%",
+        "80%",
+        "65%",
+        "70%"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "60%",
+        "80%",
+        "65%",
+        "70%"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Under IMSCS, certified Jute seed requires at least 80% germination and 97% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित जूट बीज के लिए न्यूनतम 80% अंकुरण और 97% भौतिक शुद्धता आवश्यक है।"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: 800 to 1,000 ppm — Raising CO₂ to 800–1,000 ppm boosts C3 crop photosynthesis (tomato, cucumber, rose, gerbera) by 20–30% while remaining s.\nStatement II: Maize — Maize (C4 crop with high photosynthetic efficiency) is called the Queen of Cereals; Wheat is called the King of Cereals..",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: 800 to 1,000 ppm — Raising CO₂ to 800–1,000 ppm boosts C3 crop photosynthesis (tomato, cucumber, rose, gerbera) by 20–30% while remaining s।\nकथन II: Maize — Maize (C4 crop with high photosynthetic efficiency) is called the Queen of Cereals; Wheat is called the King of Cereals.।",
+      "sec": "Part I · Seed Science",
+      "qe": "Person A can complete a field survey in 21 days and Person B can complete it in 42 days. In how many days will they complete it working together?",
+      "qh": "व्यक्ति A एक कार्य को 21 दिनों में और B उसे 42 दिनों में पूरा करता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "16 days",
+        "12 days",
+        "14 days",
+        "18 days"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "16 days",
+        "12 days",
+        "14 days",
+        "18 days"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "Combined time = (A × B)/(A + B) = (21 × 42)/(21 + 42) = 14 days.",
+      "eh": "कुल समय = (21 × 42)/(21 + 42) = 14 दिन।"
     },
     {
       "qe": "Find the average of the five numbers: 172, 176, 180, 184, and 188.",
@@ -950,44 +950,44 @@
       "sec": "Part I · Agri Econ / Ext / Engg"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Segmental genomes share partial homology — Segmental allopolyploids combine partially homologous genomes (forming some multivalents), whereas genomic/true allopoly.\nStatement II: Aflatoxin)) — Integrate ICAR.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Segmental genomes share partial homology — Segmental allopolyploids combine partially homologous genomes (forming some multivalents), whereas genomic/true allopoly।\nकथन II: Aflatoxin)) — Integrate ICAR।",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the unit digit of (12)^68?",
+      "qh": "(12)^68 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "7",
+        "1",
+        "6",
+        "4"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "7",
+        "1",
+        "6",
+        "4"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 2,
+      "ee": "Cyclicity of 2 is 4. 68 mod 4 = 4 -> unit digit = 6.",
+      "eh": "इकाई अंक चक्र 4 है -> (12)^68 का इकाई अंक = 6।"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes '200 microns (800 gauge)'?",
-      "qh": "Agronomy के संदर्भ में '200 microns (800 gauge)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "What is the unit digit of (28)^76?",
+      "qh": "(28)^76 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "(25/100) × 600 =",
-        "Standard greenhouse cladding is 200-micron (0.2 mm / 800 gauge) UV-stabilized, diffused, anti-drip LDPE film with a service life of 3–5",
-        "GA3 substitutes for long-day and vernalization (cold) requirements in rosette plants, causing rapid sub-apical meristem elongation (bol",
-        "Norin-10 (Rht1/"
+        "3",
+        "1",
+        "6",
+        "0"
       ],
       "oh": [
-        "(25/100) × 600 =",
-        "Standard greenhouse cladding is 200-micron (0.2 mm / 800 gauge) UV-stabilized, diffused, anti-drip LDPE film with a service life of 3–5",
-        "GA3 substitutes for long-day and vernalization (cold) requirements in rosette plants, causing rapid sub-apical meristem elongation (bol",
-        "Norin-10 (Rht1/"
+        "3",
+        "1",
+        "6",
+        "0"
       ],
-      "a": 1,
-      "ee": "Verified fact: 200 microns (800 gauge) — Standard greenhouse cladding is 200-micron (0.2 mm / 800 gauge) UV-stabilized, diffused, anti-drip LDPE film with a service life of 3–5 years.",
-      "eh": "सत्यापित तथ्य: 200 microns (800 gauge) — Standard greenhouse cladding is 200-micron (0.2 mm / 800 gauge) UV-stabilized, diffused, anti-drip LDPE film with a service life of 3–5 years.",
-      "sec": "Part I · Agronomy"
+      "a": 2,
+      "ee": "Cyclicity of 8 is 4. 76 mod 4 = 4 -> unit digit = 6.",
+      "eh": "इकाई अंक चक्र 4 है -> (28)^76 का इकाई अंक = 6।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 69 m long and 50 m wide. What is its area (in sq. m)?",
@@ -1030,44 +1030,44 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Shellac'?",
-      "qh": "Agronomy के संदर्भ में 'Shellac' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "Evaluate the algebraic expression: (22 + 26)² − (22 − 26)².",
+      "qh": "बीजगणितीय व्यंजक (22 + 26)² − (22 − 26)² का मान ज्ञात कीजिए।",
       "oe": [
-        "Processing sequence: Stick lac (raw scraped) -> Seed lac (crushed & washed) -> Shellac (melted, filtered, and stretched into thin orang",
-        "Under NPOP, annual crops require a 24-month (2-year) conversion period prior to sowing, while perennial crops require 36 months (3 year",
-        "Mehlich's Aspergillus niger method estimates available K, Mg, and P by weighing fungal mycelium; Sackett-Stewart uses Azotobacter plaqu",
-        "4, 9, 15, 22, 30, ?"
+        "2236",
+        "2320",
+        "2332",
+        "2288"
       ],
       "oh": [
-        "Processing sequence: Stick lac (raw scraped) -> Seed lac (crushed & washed) -> Shellac (melted, filtered, and stretched into thin orang",
-        "Under NPOP, annual crops require a 24-month (2-year) conversion period prior to sowing, while perennial crops require 36 months (3 year",
-        "Mehlich's Aspergillus niger method estimates available K, Mg, and P by weighing fungal mycelium; Sackett-Stewart uses Azotobacter plaqu",
-        "4, 9, 15, 22, 30, ?"
+        "2236",
+        "2320",
+        "2332",
+        "2288"
       ],
-      "a": 0,
-      "ee": "Verified fact: Shellac — Processing sequence: Stick lac (raw scraped) -> Seed lac (crushed & washed) -> Shellac (melted, filtered, and stretched into thin orange-amber flakes).",
-      "eh": "सत्यापित तथ्य: Shellac — Processing sequence: Stick lac (raw scraped) -> Seed lac (crushed & washed) -> Shellac (melted, filtered, and stretched into thin orange-amber flakes).",
-      "sec": "Part I · Agronomy"
+      "a": 3,
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 22 × 26 = 2288.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 22 × 26 = 2288।"
     },
     {
-      "qe": "Which Horticulture concept or standard is correctly defined as: \"19, 39, 60, 82,\"?",
-      "qh": "Horticulture की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"19, 39, 60, 82,\"?",
+      "sec": "Part I · Horticulture",
+      "qe": "The phenomenon where a single gene simultaneously influences two or more seemingly unrelated phenotypic traits (e.g., sickle-cell allele or pea flower/seed coat colour) is:",
+      "qh": "वह घटना जिसमें एक ही जीन एक साथ दो या अधिक असंबद्ध लक्षणप्ररूप गुणों को प्रभावित करता है, क्या कहलाती है?",
       "oe": [
-        "number series",
-        "Suspended roots are misted with nutrient fog",
-        "Temp",
-        "Sub-soiler plough"
+        "Epistasis",
+        "Pleiotropy",
+        "Polygeny",
+        "Penetrance"
       ],
       "oh": [
-        "number series",
-        "Suspended roots are misted with nutrient fog",
-        "Temp",
-        "Sub-soiler plough"
+        "एपिस्टैसिस",
+        "प्लियोट्रॉपी",
+        "पॉलीजेनी",
+        "पेनेट्रेंस"
       ],
-      "a": 0,
-      "ee": "Correct answer: number series (19, 39, 60, 82,).",
-      "eh": "सही उत्तर: number series (19, 39, 60, 82,)।",
-      "sec": "Part I · Horticulture"
+      "a": 1,
+      "ee": "Pleiotropy = 1 gene controlling multiple traits; Polygeny = multiple genes controlling 1 quantitative trait; Epistasis = non-allelic gene masking.",
+      "eh": "प्लियोट्रॉपी में 1 जीन अनेक लक्षण नियंत्रित करता है, जबकि पॉलीजेनी में अनेक जीन 1 मात्रात्मक लक्षण नियंत्रित करते हैं।"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 1950 and sells it at a profit of 20%. What is the selling price?",
@@ -1110,24 +1110,24 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "qe": "Evaluate the following two statements (Agronomy):\nStatement I: Functional resistance — Functional resistance depends on physiological timing (like delayed stomatal opening) that prevents germ tubes from ente.\nStatement II: Suspended roots are misted with nutrient fog — In aeroponics (widely used by CPRI for virus-free potato minitubers), bare roots hang in air inside dark chambers and ar.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agronomy):\nकथन I: Functional resistance — Functional resistance depends on physiological timing (like delayed stomatal opening) that prevents germ tubes from ente।\nकथन II: Suspended roots are misted with nutrient fog — In aeroponics (widely used by CPRI for virus-free potato minitubers), bare roots hang in air inside dark chambers and ar।",
+      "sec": "Part I · Agronomy",
+      "qe": "Regarding series & related Agronomy standards, identify the INCORRECTly matched pair:",
+      "qh": "series और संबंधित Agronomy मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Coleoptera — Clear polyethylene creates a greenhouse effect by transmitting shortwave solar r",
+        "Transmits shortwave sunlight and traps l — Clear polyethylene creates a greenhouse effect by transmitting shortwave solar r",
+        "series — 5, 11, 18, 26, 35, ? →",
+        "Emergence — Epigeal = Hypocotyl |"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Coleoptera — Clear polyethylene creates a greenhouse effect by transmitting shortwave solar r",
+        "Transmits shortwave sunlight and traps l — Clear polyethylene creates a greenhouse effect by transmitting shortwave solar r",
+        "series — 5, 11, 18, 26, 35, ? →",
+        "Emergence — Epigeal = Hypocotyl |"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Agronomy curriculum.",
-      "eh": "दोनों कथन Agronomy पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "a": 0,
+      "ee": "'Coleoptera' is mismatched; its actual specification is: Coleoptera is the.",
+      "eh": "'Coleoptera' गलत सुमेलित है; सही विवरण: Coleoptera is the।"
     },
     {
       "qe": "Evaluate the algebraic expression: (29 + 7)² − (29 − 7)².",
@@ -1210,24 +1210,24 @@
       "sec": "Part I · Entomology"
     },
     {
-      "qe": "Evaluate the following two statements (Agri Econ / Ext / Engg):\nStatement I: Mehlich biological method — Mehlich's Aspergillus niger method estimates available K, Mg, and P by weighing fungal mycelium; Sackett-Stewart uses Az.\nStatement II: Nitrosomonas and Nitrobacter — Nitrosomonas (and Nitrosospira) oxidizes NH4+ to NO2−; Nitrobacter (and Nitrospira) oxidizes NO2− to NO3−. Both require .",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Econ / Ext / Engg):\nकथन I: Mehlich biological method — Mehlich's Aspergillus niger method estimates available K, Mg, and P by weighing fungal mycelium; Sackett-Stewart uses Az।\nकथन II: Nitrosomonas and Nitrobacter — Nitrosomonas (and Nitrosospira) oxidizes NH4+ to NO2−; Nitrobacter (and Nitrospira) oxidizes NO2− to NO3−. Both require ।",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Regarding Problem & related soil standards, identify the INCORRECTly matched pair:",
+      "qh": "Problem और संबंधित soil मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "Problem — A wheat crop produces 5,000 kg/ha grain and 6,000 kg/ha straw",
+        "Core Principle — </b> CCEA approves minimum",
+        "Plastic Film Mulch — Black polythene completely blocks sunlight",
+        "<b>Kharif & Rabi MSP 2026–27 — </b> CCEA approves minimum"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "Problem — A wheat crop produces 5,000 kg/ha grain and 6,000 kg/ha straw",
+        "Core Principle — </b> CCEA approves minimum",
+        "Plastic Film Mulch — Black polythene completely blocks sunlight",
+        "<b>Kharif & Rabi MSP 2026–27 — </b> CCEA approves minimum"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agri Econ / Ext / Engg curriculum.",
-      "eh": "दोनों कथन Agri Econ / Ext / Engg पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "a": 1,
+      "ee": "'Core Principle' is mismatched; its actual specification is: Use 'asked' + if/whether (Yes/No) or WH-word +.",
+      "eh": "'Core Principle' गलत सुमेलित है; सही विवरण: Use 'asked' + if/whether (Yes/No) or WH-word +।"
     },
     {
       "qe": "What is 25% of 2200?",
@@ -1250,44 +1250,44 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "qe": "Evaluate the following two statements (Agronomy):\nStatement I: 30–35% — Ginning % = (Weight of lint / Weight of seed cotton) × 100, typically 30–35% in G. hirsutum (up to 38–42% in some desi t.\nStatement II: Nitrosomonas and Nitrobacter — Nitrosomonas (and Nitrosospira) oxidizes NH4+ to NO2−; Nitrobacter (and Nitrospira) oxidizes NO2− to NO3−. Both require .",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agronomy):\nकथन I: 30–35% — Ginning % = (Weight of lint / Weight of seed cotton) × 100, typically 30–35% in G. hirsutum (up to 38–42% in some desi t।\nकथन II: Nitrosomonas and Nitrobacter — Nitrosomonas (and Nitrosospira) oxidizes NH4+ to NO2−; Nitrobacter (and Nitrospira) oxidizes NO2− to NO3−. Both require ।",
+      "sec": "Part I · Agronomy",
+      "qe": "Find the Simple Interest on Rs. 13000 at 8% per annum for 3 years.",
+      "qh": "Rs. 13000 पर 8% वार्षिक ब्याज की दर से 3 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Rs. 3120",
+        "Rs. 4160",
+        "Rs. 3240",
+        "Rs. 3070"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Rs. 3120",
+        "Rs. 4160",
+        "Rs. 3240",
+        "Rs. 3070"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Agronomy curriculum.",
-      "eh": "दोनों कथन Agronomy पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "ee": "SI = (P × R × T)/100 = (13000 × 8 × 3)/100 = Rs. 3120.",
+      "eh": "साधारण ब्याज = (13000 × 8 × 3)/100 = Rs. 3120।"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Linear programming — Linear Programming (developed by George Dantzig, 1947; Simplex method) optimizes a linear objective function (e.g., max .\nStatement II: parts — maternal seed coat (2n),.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Linear programming — Linear Programming (developed by George Dantzig, 1947; Simplex method) optimizes a linear objective function (e.g., max ।\nकथन II: parts — maternal seed coat (2n),।",
+      "sec": "Part I · Seed Science",
+      "qe": "Which simple barn-side field test detects sub-clinical Mastitis by mixing milk with a detergent reagent that forms a viscous gel when Somatic Cell Count (SCC) is elevated?",
+      "qh": "Which simple barn-side field test detects sub-clinical Mastitis by mixing milk with a detergent reagent that forms a viscous gel when Somatic Cell Count (SCC) is elevated?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "California Mastitis Test (CMT)",
+        "Gerber Test",
+        "Hansa Test",
+        "Alcohol Test"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "California Mastitis Test (CMT)",
+        "Gerber Test",
+        "Hansa Test",
+        "Alcohol Test"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "CMT gels in proportion to DNA released from high somatic/leukocyte cells in mastitic milk. Hansa Test detects buffalo milk adulteration in cow milk.",
+      "eh": "CMT gels in proportion to DNA released from high somatic/leukocyte cells in mastitic milk. Hansa Test detects buffalo milk adulteration in cow milk."
     },
     {
       "qe": "A rectangular agricultural seed plot is 38 m long and 37 m wide. What is its area (in sq. m)?",
@@ -1370,24 +1370,24 @@
       "sec": "Part I · Plant Pathology"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: =AVERAGE() =AVERAGE(A1 — A10) computes the.\nStatement II: Citrus canker (Xanthomonas citri) — Citrus canker (Xanthomonas citri subsp. citri) produces corky lesions with yellow halos and spreads rapidly through woun.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: =AVERAGE() =AVERAGE(A1 — A10) computes the।\nकथन II: Citrus canker (Xanthomonas citri) — Citrus canker (Xanthomonas citri subsp. citri) produces corky lesions with yellow halos and spreads rapidly through woun।",
+      "sec": "Part I · Seed Science",
+      "qe": "A rectangular agricultural seed plot is 26 m long and 10 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 26 मीटर और चौड़ाई 10 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "260 sq. m",
+        "72 sq. m",
+        "286 sq. m",
+        "250 sq. m"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "260 sq. m",
+        "72 sq. m",
+        "286 sq. m",
+        "250 sq. m"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "Area of rectangle = Length × Breadth = 26 × 10 = 260 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 26 × 10 = 260 वर्ग मीटर।"
     },
     {
       "qe": "Find the Least Common Multiple (LCM) of 28 and 70.",
@@ -1670,24 +1670,24 @@
       "sec": "Part II · MS Office & Computer"
     },
     {
-      "qe": "Evaluate the following two statements (MS Office & Computer):\nStatement I: × Base Area × h = (1/3) × (6 × 6) × 10 = 120 cm³.  •  Q17 — (C) Incentre =.\nStatement II: Core Concept — 72 = 8 × 9 (co-prime). Last 3 digits 87y must be.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (MS Office & Computer):\nकथन I: × Base Area × h = (1/3) × (6 × 6) × 10 = 120 cm³.  •  Q17 — (C) Incentre =।\nकथन II: Core Concept — 72 = 8 × 9 (co-prime). Last 3 digits 87y must be।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In Koch's Postulates used to establish causal proof of a plant disease, which step is IMPOSSIBLE to fulfill directly for obligate biotrophic pathogens such as rusts, powdery mildews, and viruses?",
+      "qh": "पादप रोग का कारक सिद्ध करने हेतु कोच के अभिगृहीतों (Koch's Postulates) का कौन सा चरण रस्ट, चूर्णिल आसिता व विषाणु जैसे अविकल्पी परजीवियों पर सीधे लागू नहीं हो सकता?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Constant host association",
+        "Host symptom reproduction",
+        "Axenic pure culturing",
+        "Pathogen re-isolation"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "पोषी से स्थायी संबद्धता",
+        "पोषी में लक्षण पुनरुत्पादन",
+        "शुद्ध संवर्धन माध्यम में उगाना",
+        "रोगजनक का पुनः पृथक्करण"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from MS Office & Computer curriculum.",
-      "eh": "दोनों कथन MS Office & Computer पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 2,
+      "ee": "Obligate biotrophs (viruses, viroids, phytoplasmas, rusts, powdery mildews, downy mildews) cannot be cultured on synthetic cell-free agar media (Step 2).",
+      "eh": "अविकल्पी परजीवी (विषाणु, फाइटोप्लाज्मा, रस्ट, चूर्णिल आसिता) कृत्रिम अकोशिकीय संवर्धन माध्यम (शुद्ध कल्चर) पर नहीं उगाए जा सकते।"
     },
     {
       "qe": "Find the Simple Interest on Rs. 7000 at 7% per annum for 6 years.",
@@ -1830,44 +1830,44 @@
       "sec": "Part II · Static GK"
     },
     {
-      "qe": "Which Static GK concept or standard is correctly defined as: \"Ctrl + Z undoes the\"?",
-      "qh": "Static GK की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Ctrl + Z undoes the\"?",
+      "sec": "Part II · Static GK",
+      "qe": "Which digital education platforms under 'PM e-VIDYA' deliver (i) national school curriculum e-content/QR-coded textbooks and (ii) free MOOCs (Massive Open Online Courses) from Class 9 to Post-Graduation respectively?",
+      "qh": "Which digital education platforms under 'PM e-VIDYA' deliver (i) national school curriculum e-content/QR-coded textbooks and (ii) free MOOCs (Massive Open Online Courses) from Class 9 to Post-Graduation respectively?",
       "oe": [
-        "Right Δ",
-        "Glucagon (alpha cells) raises it.  •  Q4",
-        "Example",
-        "Ctrl + Z"
+        "DIKSHA (school QR-coded e-content) and SWAYAM (free MOOCs with credit transfer)",
+        "BHIM and DigiYatra",
+        "Bhu-Naksha and NGDRS",
+        "U-WIN and e-Sanjeevani"
       ],
       "oh": [
-        "Right Δ",
-        "Glucagon (alpha cells) raises it.  •  Q4",
-        "Example",
-        "Ctrl + Z"
+        "DIKSHA (school QR-coded e-content) and SWAYAM (free MOOCs with credit transfer)",
+        "BHIM and DigiYatra",
+        "Bhu-Naksha and NGDRS",
+        "U-WIN and e-Sanjeevani"
       ],
-      "a": 3,
-      "ee": "Correct answer: Ctrl + Z (Ctrl + Z undoes the).",
-      "eh": "सही उत्तर: Ctrl + Z (Ctrl + Z undoes the)।",
-      "sec": "Part II · Static GK"
+      "a": 0,
+      "ee": "DIKSHA is India's national digital infrastructure for school teachers/students; SWAYAM hosts free interactive MOOCs (up to 40% credit transfer allowed under UGC); SWAYAM Prabha broadcasts 24x7 DTH educational TV channels.",
+      "eh": "DIKSHA is India's national digital infrastructure for school teachers/students; SWAYAM hosts free interactive MOOCs (up to 40% credit transfer allowed under UGC); SWAYAM Prabha broadcasts 24x7 DTH educational TV channels."
     },
     {
-      "qe": "Evaluate the following two statements (Static GK):\nStatement I: Core Concept — LCM(12,18) = 36 units ⇒ Eff(A) = 3, Eff(B) = 2..\nStatement II: Formula — Proportion of Recurrent Parent genome after n backcrosses = [1.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Static GK):\nकथन I: Core Concept — LCM(12,18) = 36 units ⇒ Eff(A) = 3, Eff(B) = 2.।\nकथन II: Formula — Proportion of Recurrent Parent genome after n backcrosses = [1।",
+      "sec": "Part II · Static GK",
+      "qe": "[Quant — Time & Work] 15 workers can harvest a farm block in 8 days. How many workers are needed to finish the same harvest in 6 days?",
+      "qh": "[Quant — Time & Work] 15 workers can harvest a farm block in 8 days. How many workers are needed to finish the same harvest in 6 days?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "18",
+        "20",
+        "24",
+        "25"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "18",
+        "20",
+        "24",
+        "25"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Static GK curriculum.",
-      "eh": "दोनों कथन Static GK पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "a": 1,
+      "ee": "Total work = 15 × 8 = 120 worker-days; workers required for 6 days = 120 / 6 = 20 workers.",
+      "eh": "Total work = 15 × 8 = 120 worker-days; workers required for 6 days = 120 / 6 = 20 workers."
     },
     {
       "qe": "A rectangular agricultural seed plot is 40 m long and 56 m wide. What is its area (in sq. m)?",

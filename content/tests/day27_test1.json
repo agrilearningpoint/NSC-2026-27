@@ -10,44 +10,44 @@
   "duration_seconds": 1350,
   "questions": [
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: 12 parameters — Soil Health Card tests 12 parameters: pH, EC, OC (3 physical/chemical); N, P, K (3 macro); S (1 secondary); Zn, Fe, Cu, .\nStatement II: Normal male — Bridges X/A ratios: >=1.0 = Female (>1.0 metafemale), 0.5–1.0 = Intersex, 0.5 = Normal male, <0.5 = Metamale..",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: 12 parameters — Soil Health Card tests 12 parameters: pH, EC, OC (3 physical/chemical); N, P, K (3 macro); S (1 secondary); Zn, Fe, Cu, ।\nकथन II: Normal male — Bridges X/A ratios: >=1.0 = Female (>1.0 metafemale), 0.5–1.0 = Intersex, 0.5 = Normal male, <0.5 = Metamale.।",
+      "sec": "Part I · Seed Science",
+      "qe": "In Seed Science, which statement accurately describes '2.53 and 4.18'?",
+      "qh": "Seed Science के संदर्भ में '2.53 and 4.18' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "pF = log10(cm of water column). Saturation = 0; Field Capacity (~340 cm) = 2.53; PWP (~15,300 cm) = 4.18; Hygroscopic (−31 bar) = 4.5;",
+        "ISTA (founded 1924)",
+        "Hymenoptera (bees, wasps, ants, sawflies) are the most beneficial insect order (pollinators + parasitoids) with hamuli and haplodiploid",
+        "Sum of parts = 7; P"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "pF = log10(cm of water column). Saturation = 0; Field Capacity (~340 cm) = 2.53; PWP (~15,300 cm) = 4.18; Hygroscopic (−31 bar) = 4.5;",
+        "ISTA (founded 1924)",
+        "Hymenoptera (bees, wasps, ants, sawflies) are the most beneficial insect order (pollinators + parasitoids) with hamuli and haplodiploid",
+        "Sum of parts = 7; P"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "Verified fact: 2.53 and 4.18 — pF = log10(cm of water column). Saturation = 0; Field Capacity (~340 cm) = 2.53; PWP (~15,300 cm) = 4.18; Hygroscopic (−31 bar) = 4.5; Oven-dry = 7.0.",
+      "eh": "सत्यापित तथ्य: 2.53 and 4.18 — pF = log10(cm of water column). Saturation = 0; Field Capacity (~340 cm) = 2.53; PWP (~15,300 cm) = 4.18; Hygroscopic (−31 bar) = 4.5; Oven-dry = 7.0."
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: number series — 16, 33, 51, 70,.\nStatement II: Isopleth — Equal depth/value (e.g., water table)  |.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: number series — 16, 33, 51, 70,।\nकथन II: Isopleth — Equal depth/value (e.g., water table)  |।",
+      "sec": "Part I · Seed Science",
+      "qe": "Optimal pH of good-quality anaerobic Silage is:",
+      "qh": "Optimal pH of good-quality anaerobic Silage is:",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "2.0–2.5",
+        "3.8–4.2",
+        "6.5–7.0",
+        "9.0–9.5"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "2.0–2.5",
+        "3.8–4.2",
+        "6.5–7.0",
+        "9.0–9.5"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Lactic acid fermentation stabilizes good silage at pH 3.8–4.2.",
+      "eh": "Lactic acid fermentation stabilizes good silage at pH 3.8–4.2."
     },
     {
       "qe": "In Seed Science, which statement accurately describes 'Mango'?",
@@ -70,64 +70,64 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Divisible by 12 — pull out 12 = 2²×3¹ ⇒ 720 = 12 × (2²×3¹×5¹) ⇒.\nStatement II: Mango Spongy Tissue — Major export menace in Alphonso.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Divisible by 12 — pull out 12 = 2²×3¹ ⇒ 720 = 12 × (2²×3¹×5¹) ⇒।\nकथन II: Mango Spongy Tissue — Major export menace in Alphonso।",
+      "sec": "Part I · Horticulture",
+      "qe": "In transplanted lowland rice cultivation, puddling is performed in standing water primarily to induce which soil physical change?",
+      "qh": "रोपाई वाले निचले धान की खेती में खड़े पानी में पडलिंग (कद्दू करना) मुख्य रूप से किस मृदा भौतिक परिवर्तन को प्रेरित करने के लिए की जाती है?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "Macropore expansion and deep leaching",
+        "Aggregate stabilization and faster drainage",
+        "Bulk density reduction and higher aeration",
+        "Aggregate breakdown and reduced percolation"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "स्थूल रंध्र विस्तार और गहरा निक्षालन",
+        "मृदा समुच्चय स्थिरीकरण और तेज जल निकास",
+        "स्थूल घनत्व घटना और उच्च वायु संचार",
+        "मृदा समुच्चय टूटना और कम रिसाव"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Horticulture"
+      "a": 3,
+      "ee": "Puddling destroys soil aggregates under saturated conditions, lowering hydraulic conductivity and creating an impervious plough pan that cuts percolation losses.",
+      "eh": "पडलिंग संतृप्त अवस्था में मृदा समुच्चय तोड़कर नीचे एक अभेद्य परत बनाती है, जिससे जल रिसाव (Percolation) कम होता है।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Allelopathy (Hans Molisch, 1937) — Release of biochemical.\nStatement II: Exam Questions) — Samrupa (Feb 2009 — world's 1st cloned.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Allelopathy (Hans Molisch, 1937) — Release of biochemical।\nकथन II: Exam Questions) — Samrupa (Feb 2009 — world's 1st cloned।",
+      "sec": "Part I · Horticulture",
+      "qe": "Which soil horizon is designated as the master zone of maximum illuviation (accumulation of leached clay, iron, aluminium, or humus from upper layers)?",
+      "qh": "किस मुख्य मृदा संस्तर (Master horizon) को ऊपरी परतों से निक्षालित क्ले, लोहा, एल्यूमिनियम या ह्यूमस के अधिकतम संचयन (इलुविएशन) क्षेत्र के रूप में जाना जाता है?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "A horizon",
+        "B horizon",
+        "E horizon",
+        "C horizon"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "A संस्तर",
+        "B संस्तर",
+        "E संस्तर",
+        "C संस्तर"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Horticulture"
+      "ee": "E horizon = zone of Eluviation (Exit/washing out); B horizon = zone of Illuviation (In/washing in and accumulation); A + B = Solum; A + B + C = Regolith.",
+      "eh": "E संस्तर निक्षालन (Eluviation) और B संस्तर संचयन (Illuviation) का क्षेत्र है; A + B मिलकर सोलम (Solum) बनाते हैं।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Isotach — Equal wind speed  |  Isoneph: Equal cloud cover  |.\nStatement II: <b>Plassey (1757) & Buxar (1764) — </b> Battle of Buxar (Hector.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Isotach — Equal wind speed  |  Isoneph: Equal cloud cover  |।\nकथन II: <b>Plassey (1757) & Buxar (1764) — </b> Battle of Buxar (Hector।",
+      "sec": "Part I · Agronomy",
+      "qe": "Induced Systemic Resistance (ISR), triggered by beneficial rhizobacteria such as Pseudomonas fluorescens, operates mainly through:",
+      "qh": "स्यूडोमोनास फ्लोरेसेंस जैसे लाभकारी राइजोबैक्टीरिया द्वारा प्रेरित प्रणालीगत प्रतिरोध (ISR) मुख्यतः किस मार्ग से संचालित होता है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "Auxin and cytokinin pathway",
+        "Salicylic acid and PR-1 pathway",
+        "Jasmonic acid and ethylene pathway",
+        "Brassinosteroid and nitric pathway"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "ऑक्सिन व साइटोकाइनिन मार्ग",
+        "सैलिसिलिक अम्ल व PR-1 मार्ग",
+        "जैस्मोनिक अम्ल व एथिलीन मार्ग",
+        "ब्रैसिनोस्टेरॉइड व नाइट्रिक मार्ग"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "a": 2,
+      "ee": "Unlike SA-dependent SAR, ISR induced by root-colonizing PGPR relies on Jasmonic Acid (JA) and Ethylene (ET) signaling without major PR protein accumulation.",
+      "eh": "SAR के विपरीत, लाभकारी राइजोबैक्टीरिया द्वारा प्रेरित ISR जैस्मोनिक अम्ल (JA) और एथिलीन (ET) संकेत मार्ग पर आधारित होता है।"
     },
     {
       "qe": "In Horticulture, which statement accurately describes 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE A'?",
@@ -150,64 +150,64 @@
       "sec": "Part I · Horticulture"
     },
     {
-      "qe": "Which Seed Science concept or standard is correctly defined as: \"Gossypol (polyphenolic pigment in cottonseed glands) is toxic to monogastrics; Mimosine is in Subabul; Saponin is in Lucerne.\"?",
-      "qh": "Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Gossypol (polyphenolic pigment in cottonseed glands) is toxic to monogastrics; Mimosine is in Subabul; Saponin is in Lucerne.\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "A grain merchant buys a seed lot for Rs. 4000 and sells it at a profit of 20%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 4000 में बीज खरीदकर 20% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "weevil)",
-        "Gossypol",
-        "Cobalt-60 (60Co)",
-        "Orthoptera"
+        "Rs. 4775",
+        "Rs. 4820",
+        "Rs. 4200",
+        "Rs. 4800"
       ],
       "oh": [
-        "weevil)",
-        "Gossypol",
-        "Cobalt-60 (60Co)",
-        "Orthoptera"
-      ],
-      "a": 1,
-      "ee": "Correct answer: Gossypol (Gossypol (polyphenolic pigment in cottonseed glands) is toxic to monogastrics; Mimosine is in Subabul; Saponin is in Lucerne.).",
-      "eh": "सही उत्तर: Gossypol (Gossypol (polyphenolic pigment in cottonseed glands) is toxic to monogastrics; Mimosine is in Subabul; Saponin is in Lucerne.)।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Dhurrin — Young sorghum leaves (<45 DAS) accumulate Dhurrin, which hydrolyzes to toxic HCN (prussic acid) in the rumen; danger dec.\nStatement II: Cobalt-60 (60Co) — Cobalt-60 (60Co) and Cesium-137 (137Cs) are primary ionizing gamma-ray sources used for seed and plant irradiation in mu.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Dhurrin — Young sorghum leaves (<45 DAS) accumulate Dhurrin, which hydrolyzes to toxic HCN (prussic acid) in the rumen; danger dec।\nकथन II: Cobalt-60 (60Co) — Cobalt-60 (60Co) and Cesium-137 (137Cs) are primary ionizing gamma-ray sources used for seed and plant irradiation in mu।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Mango Spongy Tissue — Major export menace in Alphonso.\nStatement II: Triticale — Triticale (Triticum ×.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Mango Spongy Tissue — Major export menace in Alphonso।\nकथन II: Triticale — Triticale (Triticum ×।",
-      "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "Rs. 4775",
+        "Rs. 4820",
+        "Rs. 4200",
+        "Rs. 4800"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Soil Science"
+      "ee": "SP = CP × (100 + 20)/100 = 4000 × 120/100 = Rs. 4800.",
+      "eh": "SP = 4000 × 120/100 = Rs. 4800।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Calculate the Compound Interest on Rs. 9500 at 10% per annum compounded annually for 2 years.",
+      "qh": "Rs. 9500 पर 10% वार्षिक चक्रवृद्धि ब्याज दर से 2 वर्षों का चक्रवृद्धि ब्याज (CI) ज्ञात कीजिए।",
+      "oe": [
+        "Rs. 1995",
+        "Rs. 1900",
+        "Rs. 1970",
+        "Rs. 2045"
+      ],
+      "oh": [
+        "Rs. 1995",
+        "Rs. 1900",
+        "Rs. 1970",
+        "Rs. 2045"
+      ],
+      "a": 0,
+      "ee": "A = 9500 × (1 + 10/100)^2 = Rs. 11495; CI = A − P = Rs. 1995.",
+      "eh": "मिश्रधन = Rs. 11495; चक्रवृद्धि ब्याज = 11495 − 9500 = Rs. 1995।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "Which biodynamic preparation (BD-500) is prepared by filling cow horns with cow dung and burying them during winter for humus activation?",
+      "qh": "ह्यूमस सक्रियण हेतु सर्दियों में गाय के सींग में गोबर भरकर मिट्टी में दबाकर कौन सी बायोडायनामिक तैयारी (BD-500) बनाई जाती है?",
+      "oe": [
+        "Horn manure",
+        "Horn silica",
+        "Yarrow prep",
+        "Valerian prep"
+      ],
+      "oh": [
+        "हॉर्न मैन्योर",
+        "हॉर्न सिलिका",
+        "यारो तैयारी",
+        "वेलेरियन तैयारी"
+      ],
+      "a": 0,
+      "ee": "BD-500 is Horn Manure (buried in winter to stimulate root/soil humus); BD-501 is Horn Silica (buried in summer to boost photosynthesis).",
+      "eh": "BD-500 हॉर्न मैन्योर है (सर्दियों में जड़/ह्यूमस हेतु), जबकि BD-501 हॉर्न सिलिका है (गर्मियों में प्रकाश संश्लेषण हेतु)।"
     },
     {
       "qe": "In Horticulture, which statement accurately describes 'Tasseling and silking'?",
@@ -230,144 +230,144 @@
       "sec": "Part I · Horticulture"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Allopolyploidy & Crop Evolution — Bread Wheat (Triticum.\nStatement II: ✓ Exam-Correct Usage — You, Ravi and I will attend the seminar.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Allopolyploidy & Crop Evolution — Bread Wheat (Triticum।\nकथन II: ✓ Exam-Correct Usage — You, Ravi and I will attend the seminar।",
+      "sec": "Part I · Agronomy",
+      "qe": "Which phosphatic fertilizer contains water-soluble phosphorus (16% P2O5) along with ~12% Sulphur and ~19% Calcium, making it superior to DAP for oilseeds and pulses on S-deficient soils?",
+      "qh": "किस फास्फेटिक उर्वरक में 16% जल-घुलनशील P2O5 के साथ ~12% सल्फर और ~19% कैल्शियम होता है, जो सल्फर-कमी वाली मृदाओं में तिलहन व दलहन हेतु DAP से श्रेष्ठ है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "Diammonium Phosphate (DAP)",
+        "Triple Super Phosphate (TSP)",
+        "Single Super Phosphate (SSP)",
+        "Monoammonium Phosphate (MAP)"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Soil pH & Nutrient Availability — Soil pH (coined by S.P.L..\nStatement II: Pasteurization Standards — LTLT (Holder method) = 63°C for.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Soil pH & Nutrient Availability — Soil pH (coined by S.P.L.।\nकथन II: Pasteurization Standards — LTLT (Holder method) = 63°C for।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: <b>Ecological Pyramids — </b> Pyramid of <b>Energy is ALWAYS.\nStatement II: Lac Culture — Natural resin secreted by scale insect Kerria.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: <b>Ecological Pyramids — </b> Pyramid of <b>Energy is ALWAYS।\nकथन II: Lac Culture — Natural resin secreted by scale insect Kerria।",
-      "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "डाइअमोनियम फॉस्फेट (DAP)",
+        "ट्रिपल सुपर फॉस्फेट (TSP)",
+        "सिंगल सुपर फॉस्फेट (SSP)",
+        "मोनोअमोनियम फॉस्फेट (MAP)"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Entomology"
+      "ee": "SSP is manufactured by treating rock phosphate with H2SO4, yielding monocalcium phosphate (16% P2O5) + gypsum (~12% S, ~19-21% Ca) — ideal for groundnut, mustard, and soybean.",
+      "eh": "रॉक फॉस्फेट पर H2SO4 की क्रिया से बना सिंगल सुपर फॉस्फेट (SSP) 16% P2O5 के साथ 12% सल्फर व 19% कैल्शियम देता है, जो तिलहन हेतु श्रेष्ठ है।"
     },
     {
-      "qe": "In Horticulture, which statement accurately describes 'Normal male'?",
-      "qh": "Horticulture के संदर्भ में 'Normal male' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Find the average of the five numbers: 228, 232, 236, 240, and 244.",
+      "qh": "पाँच संख्याओं 228, 232, 236, 240 और 244 का औसत ज्ञात कीजिए।",
       "oe": [
-        "Bridges X/A ratios: >=1.0 = Female (>1.0 metafemale), 0.5–1.0 = Intersex, 0.5 = Normal male, <0.5 = Metamale.",
-        "1 N KCl displaces adsorbed H+ and Al3+ ions from the clay-humus exchange complex into solution, measuring active plus exchangeable (res",
-        "4 × 100 pure seeds.",
-        "Sorghum stubbles have a wide C:N ratio (~60–80:1), causing soil microbes to immobilize available N during decomposition (needs +25% ext"
+        "240",
+        "244",
+        "236",
+        "232"
       ],
       "oh": [
-        "Bridges X/A ratios: >=1.0 = Female (>1.0 metafemale), 0.5–1.0 = Intersex, 0.5 = Normal male, <0.5 = Metamale.",
-        "1 N KCl displaces adsorbed H+ and Al3+ ions from the clay-humus exchange complex into solution, measuring active plus exchangeable (res",
-        "4 × 100 pure seeds.",
-        "Sorghum stubbles have a wide C:N ratio (~60–80:1), causing soil microbes to immobilize available N during decomposition (needs +25% ext"
+        "240",
+        "244",
+        "236",
+        "232"
       ],
-      "a": 0,
-      "ee": "Verified fact: Normal male — Bridges X/A ratios: >=1.0 = Female (>1.0 metafemale), 0.5–1.0 = Intersex, 0.5 = Normal male, <0.5 = Metamale.",
-      "eh": "सत्यापित तथ्य: Normal male — Bridges X/A ratios: >=1.0 = Female (>1.0 metafemale), 0.5–1.0 = Intersex, 0.5 = Normal male, <0.5 = Metamale.",
-      "sec": "Part I · Horticulture"
+      "a": 2,
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 236.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 236।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: <b>Gandhian Era — </b> <b>Champaran (1917)</b> (Indigo.\nStatement II: Trap 2 — Alligation on Profit% gives the ratio of COST PRICES.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: <b>Gandhian Era — </b> <b>Champaran (1917)</b> (Indigo।\nकथन II: Trap 2 — Alligation on Profit% gives the ratio of COST PRICES।",
+      "sec": "Part I · Entomology",
+      "qe": "The phenomenon where a single gene simultaneously influences two or more seemingly unrelated phenotypic traits (e.g., sickle-cell allele or pea flower/seed coat colour) is:",
+      "qh": "वह घटना जिसमें एक ही जीन एक साथ दो या अधिक असंबद्ध लक्षणप्ररूप गुणों को प्रभावित करता है, क्या कहलाती है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "Epistasis",
+        "Pleiotropy",
+        "Polygeny",
+        "Penetrance"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Horticulture"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Exam-Hall Smart Method (15–20 Sec) — Ratio 20³ → 21³ = 8000 →.\nStatement II: leached below the root zone — 2Na-Clay + CaSO₄ → Ca-Clay +.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Exam-Hall Smart Method (15–20 Sec) — Ratio 20³ → 21³ = 8000 →।\nकथन II: leached below the root zone — 2Na-Clay + CaSO₄ → Ca-Clay +।",
-      "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "एपिस्टैसिस",
+        "प्लियोट्रॉपी",
+        "पॉलीजेनी",
+        "पेनेट्रेंस"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "Pleiotropy = 1 gene controlling multiple traits; Polygeny = multiple genes controlling 1 quantitative trait; Epistasis = non-allelic gene masking.",
+      "eh": "प्लियोट्रॉपी में 1 जीन अनेक लक्षण नियंत्रित करता है, जबकि पॉलीजेनी में अनेक जीन 1 मात्रात्मक लक्षण नियंत्रित करते हैं।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Trap 3 — External angle bisector meeting angle is 90° − ∠A/2.\nStatement II: ✗ Incorrect / Trap — He likes reading journals, to analyze data, and.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Trap 3 — External angle bisector meeting angle is 90° − ∠A/2।\nकथन II: ✗ Incorrect / Trap — He likes reading journals, to analyze data, and।",
+      "sec": "Part I · Horticulture",
+      "qe": "In root water transport, the suberized Casparian strip in the endodermis forces water and dissolved minerals moving through the apoplast to cross plasma membranes into the:",
+      "qh": "जड़ जल परिवहन में अंतस्त्वचा (Endodermis) की सुबेरिन-युक्त कैस्पेरियन पट्टी एपोप्लास्ट से आते जल व खनिजों को झिल्ली पार कर किस पथ में जाने को बाध्य करती है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Vacuolar pathway",
+        "Symplast pathway",
+        "Phloem pathway",
+        "Cuticular pathway"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "रिक्तिका पथ",
+        "सिम्प्लास्ट पथ",
+        "फ्लोएम पथ",
+        "क्यूटिकुलर पथ"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Horticulture"
+      "a": 1,
+      "ee": "The waxy suberin Casparian strip blocks apoplastic flow at the endodermis, acting as a selective checkpoint forcing water/ions into the living symplast.",
+      "eh": "कैस्पेरियन पट्टी अंतस्त्वचा पर एपोप्लास्ट मार्ग को रोकती है, जिससे जल व आयन चयनात्मक रूप से जीवित सिम्प्लास्ट पथ में प्रवेश करते हैं।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "Which training system is commercially preferred for high-density vineyards of Thompson Seedless grapes in Maharashtra to maximize light interception and yield?",
+      "qh": "महाराष्ट्र में थॉम्पसन सीडलेस अंगूर की उच्च-घनत्व खेती में प्रकाश ग्रहण और उपज बढ़ाने हेतु कौन सी सधाई प्रणाली सर्वाधिक प्रचलित है?",
+      "oe": [
+        "Head training system",
+        "Y-trellis or Bower system",
+        "Central leader system",
+        "Open center vase system"
+      ],
+      "oh": [
+        "हेड सधाई प्रणाली",
+        "वाई-ट्रेलिस या बावर प्रणाली",
+        "केंद्रीय अग्रणी प्रणाली",
+        "खुला केंद्र कलश प्रणाली"
+      ],
+      "a": 1,
+      "ee": "Bower (pandal) and Y-trellis systems maximize canopy exposure and bunch ventilation in vigorous seedless grapes under tropical Indian viticulture.",
+      "eh": "अंगूर की व्यावसायिक खेती में बावर (पंडाल) और वाई-ट्रेलिस प्रणालियाँ अधिकतम प्रकाश और उपज प्रदान करती हैं।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "An agricultural sprayer is marked at Rs. 3000 and sold at a discount of 15%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 3000 है और इसे 15% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
+      "oe": [
+        "Rs. 2590",
+        "Rs. 2925",
+        "Rs. 2520",
+        "Rs. 2550"
+      ],
+      "oh": [
+        "Rs. 2590",
+        "Rs. 2925",
+        "Rs. 2520",
+        "Rs. 2550"
+      ],
+      "a": 3,
+      "ee": "SP = MP × (100 − 15)/100 = 3000 × 85/100 = Rs. 2550.",
+      "eh": "विक्रय मूल्य = 3000 × 85/100 = Rs. 2550।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "Harlan and Martini (1929) developed the 'Composite Cross' (evolutionary breeding) method in barley by:",
+      "qh": "हार्लन और मार्टिनी (1929) ने जौ में 'कम्पोजिट क्रॉस' (विकासवादी प्रजनन) विधि का विकास किस प्रकार किया?",
+      "oe": [
+        "Repeatedly backcrossing one donor line",
+        "Pooling F2 seeds of many crosses in bulk",
+        "Selecting single ears without pollination",
+        "Crossing only two homozygous purelines"
+      ],
+      "oh": [
+        "एक दाता वंश का बार-बार प्रतीप संकरण करके",
+        "अनेक संकरणों के F2 बीजों को बल्क में मिलाकर",
+        "बिना परागण के एकल बालियों का चयन करके",
+        "केवल दो समयुग्मजी शुद्धवंशों के संकरण से"
+      ],
+      "a": 1,
+      "ee": "Composite Cross pools F2 seeds from numerous diallel crosses and advances the bulk over many generations under natural selection to evolve locally adapted genotypes.",
+      "eh": "कम्पोजिट क्रॉस में अनेक संकरणों के F2 बीजों को मिलाकर कई पीढ़ियों तक प्राकृतिक चयन के अंतर्गत बल्क में उगाया जाता है।"
     },
     {
       "qe": "In Genetics & Breeding, which statement accurately describes 'Reducing initial effective inoculum'?",
@@ -390,64 +390,64 @@
       "sec": "Part I · Genetics & Breeding"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Switzerland — ISTA (founded 1924).\nStatement II: Emergence — Epigeal = Hypocotyl |.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Switzerland — ISTA (founded 1924)।\nकथन II: Emergence — Epigeal = Hypocotyl |।",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the official tag color prescribed under Indian Seed Certification for Truthfully Labeled (TL) Seed?",
+      "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत सत्य लेबल वाला बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?",
       "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "Opal Green",
+        "Golden Yellow",
+        "White",
+        "Azure Blue"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "ओपल हरा",
+        "सुनहरा पीला",
+        "सफेद",
+        "आसमानी नीला"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "Voluntary quality label; producer guarantees purity and germination standards.",
+      "eh": "सत्य लेबल वाला बीज का आधिकारिक टैग रंग ओपल हरा होता है।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Liebig's Law of the Minimum (1840) — Crop yield is limited by.\nStatement II: Core Concept — Convert each recurring decimal to p/q form using.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Liebig's Law of the Minimum (1840) — Crop yield is limited by।\nकथन II: Core Concept — Convert each recurring decimal to p/q form using।",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Find the Least Common Multiple (LCM) of 36 and 60.",
+      "qh": "36 और 60 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
       "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "12",
+        "90",
+        "180",
+        "216"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "12",
+        "90",
+        "180",
+        "216"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Genetics & Breeding"
+      "ee": "HCF(36, 60) = 12; LCM = (36 × 60) / 12 = 180.",
+      "eh": "LCM = (36 × 60) / 12 = 180।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: of pollination (Self-pollinated — rice, wheat, barley, chickpea,.\nStatement II: Aflatoxin)) — Integrate ICAR.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: of pollination (Self-pollinated — rice, wheat, barley, chickpea,।\nकथन II: Aflatoxin)) — Integrate ICAR।",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Which single micronutrient increases in plant availability as soil pH rises from acidic (5.0) to mildly alkaline (7.5), opposite to Fe, Mn, Zn, and Cu?",
+      "qh": "कौन सा एकमात्र सूक्ष्म पोषक तत्व मृदा pH के अम्लीय (5.0) से हल्का क्षारीय (7.5) होने पर अधिक उपलब्ध होता है, जो Fe, Mn, Zn व Cu के विपरीत है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "Boron",
+        "Manganese",
+        "Copper",
+        "Molybdenum"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "बोरॉन",
+        "मैंगनीज",
+        "कॉपर",
+        "मोलिब्डेनम"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "a": 3,
+      "ee": "Molybdenum exists as the molybdate anion (MoO4²⁻), which is strongly adsorbed by Fe/Al oxides at low pH and becomes more soluble as pH increases.",
+      "eh": "मोलिब्डेनम (MoO4²⁻) अम्लीय मृदा में Fe/Al ऑक्साइड से बंध जाता है और pH बढ़ने (चूना डालने) पर इसकी उपलब्धता बढ़ती है।"
     },
     {
       "qe": "In Horticulture, which statement accurately describes 'Fixes'?",
@@ -470,44 +470,44 @@
       "sec": "Part I · Horticulture"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: <b>Preamble — </b> Amended ONLY ONCE by the <b>42nd.\nStatement II: Groundnut Pegging & Pops Disorder — After aerial self-.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: <b>Preamble — </b> Amended ONLY ONCE by the <b>42nd।\nकथन II: Groundnut Pegging & Pops Disorder — After aerial self-।",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Regarding Concentrated H2SO4 & related concepts, identify the INCORRECTly matched pair:",
+      "qh": "सांद्र सल्फ्यूरिक अम्ल एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "Zero (Ψw = Ψs) — At incipient plasmolysis (flaccid state), Ψp = 0, so Ψw = Ψs. At full turgidity, Ψ",
+        "Concentrated H2SO4 — Kjeldahl 3 steps: (1) Digestion with conc. H2SO4 + K2SO4/CuSO4 catalyst -> (NH4)2S",
+        "Bemisia tabaci (Whitefly) — April (Foundation/Back) pruning builds fruitful canes and promotes fruit-bud diffe",
+        "Fruit-bud differentiation vs fruiting harv — April (Foundation/Back) pruning builds fruitful canes and promotes fruit-bud diffe"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "शून्य (Ψw = Ψs) — प्रारंभिक जीवद्रव्यकुंचन (श्लथ अवस्था) में Ψp = 0 होता है, अतः Ψw = Ψs; पूर्ण स्फी",
+        "सांद्र सल्फ्यूरिक अम्ल — केल्डाल विधि में सांद्र H2SO4 व उत्प्रेरक के साथ पाचन कर जैविक नाइट्रोजन को अमोनिय",
+        "बेमिसिया टैबैसी (सफेद मक्खी) — अप्रैल (बैक) छंटाई फल-कलिका विभेदन व टहनी विकास हेतु और अक्टूबर (फॉरवर्ड) छंटाई व्",
+        "फल-कलिका निर्माण बनाम फलन कटाई — अप्रैल (बैक) छंटाई फल-कलिका विभेदन व टहनी विकास हेतु और अक्टूबर (फॉरवर्ड) छंटाई व्"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Genetics & Breeding"
+      "a": 2,
+      "ee": "'Bemisia tabaci (Whitefly)' is mismatched; its correct fact is: ToLCV is transmitted by whitefly (Bemisia tabaci); managed by raising seedlings under 40-mesh nylon insec.",
+      "eh": "'बेमिसिया टैबैसी (सफेद मक्खी)' गलत सुमेलित है; सही तथ्य: टमाटर पर्ण कुंचन विषाणु सफेद मक्खी (Bemisia tabaci) से फैलता है; 40-मेश कीट-रोधी जाल में नर्सरी व अर्का र।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Solution — Daily Colostrum = 1/10th (10%) of body weight = 25 / 10 = 2.5.\nStatement II: MIXED APTITUDE CAPSULE I — ERROR SPOTTING.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Solution — Daily Colostrum = 1/10th (10%) of body weight = 25 / 10 = 2.5।\nकथन II: MIXED APTITUDE CAPSULE I — ERROR SPOTTING।",
+      "sec": "Part I · Seed Science",
+      "qe": "Which weed is classified as an 'Objectionable Weed' in Indian mustard (Brassica juncea) because its seeds resemble mustard seeds closely and cause epidemic dropsy upon adulteration?",
+      "qh": "Which weed is classified as an 'Objectionable Weed' in Indian mustard (Brassica juncea) because its seeds resemble mustard seeds closely and cause epidemic dropsy upon adulteration?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "Argemone mexicana (Mexican prickly poppy)",
+        "Cyperus rotundus",
+        "Echinochloa crus-galli",
+        "Chenopodium album"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "Argemone mexicana (Mexican prickly poppy)",
+        "Cyperus rotundus",
+        "Echinochloa crus-galli",
+        "Chenopodium album"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "Argemone mexicana seeds contain sanguinarine alkaloid causing dropsy when mixed with mustard oil.",
+      "eh": "Argemone mexicana seeds contain sanguinarine alkaloid causing dropsy when mixed with mustard oil."
     }
   ]
 }

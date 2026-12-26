@@ -10,84 +10,84 @@
   "duration_seconds": 1620,
   "questions": [
     {
-      "qe": "Regarding Agri Quiz World Points & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Agri Quiz World Points और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Seed Science",
+      "qe": "Evaluate the algebraic expression: (24 + 22)² − (24 − 22)².",
+      "qh": "बीजगणितीय व्यंजक (24 + 22)² − (24 − 22)² का मान ज्ञात कीजिए।",
       "oe": [
-        "Agri Quiz World Points — -200%: Cropping Intensity = (Gross Cropped Area / Net",
-        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP —  — ICAR INSTITUTES",
-        "NATIONAL SEED POLICY 2002 & SATHI PORTAL — National Seeds",
-        "dry paddy husk/sawdust (floor space — National Seeds"
+        "2120",
+        "2068",
+        "2160",
+        "2112"
       ],
       "oh": [
-        "Agri Quiz World Points — -200%: Cropping Intensity = (Gross Cropped Area / Net",
-        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP —  — ICAR INSTITUTES",
-        "NATIONAL SEED POLICY 2002 & SATHI PORTAL — National Seeds",
-        "dry paddy husk/sawdust (floor space — National Seeds"
+        "2120",
+        "2068",
+        "2160",
+        "2112"
       ],
       "a": 3,
-      "ee": "'dry paddy husk/sawdust (floor space' is mismatched; its actual specification is: 1 sq.ft/broiler, 2 sq.ft/layer;.",
-      "eh": "'dry paddy husk/sawdust (floor space' गलत सुमेलित है; सही विवरण: 1 sq.ft/broiler, 2 sq.ft/layer;।",
-      "sec": "Part I · Seed Science"
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 24 × 22 = 2112.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 24 × 22 = 2112।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE G'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE G' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "What is 30% of 1500?",
+      "qh": "1500 का 30% कितना होगा?",
       "oe": [
-        "A trailing zero comes from each 2 × 5 pair.",
-        "PROFIT-LOSS, SI-",
-        "Farmers in arid zones are used to facing",
-        "Glyphosate (systemic/translocated"
+        "485",
+        "465",
+        "430",
+        "450"
       ],
       "oh": [
-        "A trailing zero comes from each 2 × 5 pair.",
-        "PROFIT-LOSS, SI-",
-        "Farmers in arid zones are used to facing",
-        "Glyphosate (systemic/translocated"
+        "485",
+        "465",
+        "430",
+        "450"
       ],
-      "a": 1,
-      "ee": "Verified fact: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE G — PROFIT-LOSS, SI-",
-      "eh": "सत्यापित तथ्य: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE G — PROFIT-LOSS, SI-",
-      "sec": "Part I · Agronomy"
+      "a": 3,
+      "ee": "30% of 1500 = (30/100) × 1500 = 450.",
+      "eh": "1500 × 30/100 = 450।"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"C→D, R→S, O→P, P→Q\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"C→D, R→S, O→P, P→Q\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is 32% of 1100?",
+      "qh": "1100 का 32% कितना होगा?",
       "oe": [
-        "Non-Selective Herbicides",
-        "yield. → Ans",
-        "forward",
-        "✗ Wrong"
+        "332",
+        "387",
+        "367",
+        "352"
       ],
       "oh": [
-        "Non-Selective Herbicides",
-        "yield. → Ans",
-        "forward",
-        "✗ Wrong"
+        "332",
+        "387",
+        "367",
+        "352"
+      ],
+      "a": 3,
+      "ee": "32% of 1100 = (32/100) × 1100 = 352.",
+      "eh": "1100 × 32/100 = 352।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "In Soil Science, which statement accurately describes 'NAA 200 ppm in October'?",
+      "qh": "Soil Science के संदर्भ में 'NAA 200 ppm in October' के लिए कौन-सा कथन सही है?",
+      "oe": [
+        "A seed develops",
+        "Water splitting and plastoquinone (PQ) translocation pump H+ into the thylakoid lumen (acidifying it to pH ~5); H+ efflux back to the s",
+        "Spraying NAA @ 200 ppm during October (flower bud differentiation) followed by single deblossoming at bud burst significantly reduces m",
+        "BD-500 is Horn Manure (buried in winter to stimulate root/soil humus); BD-501 is Horn Silica (buried in summer to boost photosynthesis)"
+      ],
+      "oh": [
+        "A seed develops",
+        "Water splitting and plastoquinone (PQ) translocation pump H+ into the thylakoid lumen (acidifying it to pH ~5); H+ efflux back to the s",
+        "Spraying NAA @ 200 ppm during October (flower bud differentiation) followed by single deblossoming at bud burst significantly reduces m",
+        "BD-500 is Horn Manure (buried in winter to stimulate root/soil humus); BD-501 is Horn Silica (buried in summer to boost photosynthesis)"
       ],
       "a": 2,
-      "ee": "Correct answer: forward (C→D, R→S, O→P, P→Q).",
-      "eh": "सही उत्तर: forward (C→D, R→S, O→P, P→Q)।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: <b>Light Phenomena — </b> Blue sky & red sunset = <b>Rayleigh.\nStatement II: Problem — On a February day, Tmax = 28°C and Tmin = 12°C. Calculate.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: <b>Light Phenomena — </b> Blue sky & red sunset = <b>Rayleigh।\nकथन II: Problem — On a February day, Tmax = 28°C and Tmin = 12°C. Calculate।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Soil Science"
+      "ee": "Verified fact: NAA 200 ppm in October — Spraying NAA @ 200 ppm during October (flower bud differentiation) followed by single deblossoming at bud burst significantly reduces malformation.",
+      "eh": "सत्यापित तथ्य: NAA 200 ppm in October — Spraying NAA @ 200 ppm during October (flower bud differentiation) followed by single deblossoming at bud burst significantly reduces malformation."
     },
     {
       "qe": "Regarding Net Worth = Assets − Liabilities & related Horticulture standards, identify the INCORRECTly matched pair:",
@@ -110,64 +110,64 @@
       "sec": "Part I · Horticulture"
     },
     {
-      "qe": "Regarding Bulk Density (BD) & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Bulk Density (BD) और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Seed Science",
+      "qe": "Consider the following statements regarding the Mouldboard (MB) Plough:\n1. Vertical suction enables the plough to penetrate into the soil to the desired depth.\n2. Horizontal (side) suction helps the plough maintain a uniform width of cut.\n3. The landside absorbs the side thrust created by the turning furrow slice against the furrow wall.\nWhich of the statements given above are correct?",
+      "qh": "Consider the following statements regarding the Mouldboard (MB) Plough:\n1. Vertical suction enables the plough to penetrate into the soil to the desired depth.\n2. Horizontal (side) suction helps the plough maintain a uniform width of cut.\n3. The landside absorbs the side thrust created by the turning furrow slice against the furrow wall.\nWhich of the statements given above are correct?",
       "oe": [
-        "Lowest SMR — Groundnut (1:8),",
-        "Bulk Density (BD) — Mass of oven-dry soil per unit total bulk",
-        "HIGH-FREQUENCY TENSE TRAPS — STATIVE VERBS,",
-        "GKMS (Gramin Krishi Mausam Sewa) — Groundnut (1:8),"
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "3 only"
       ],
       "oh": [
-        "Lowest SMR — Groundnut (1:8),",
-        "Bulk Density (BD) — Mass of oven-dry soil per unit total bulk",
-        "HIGH-FREQUENCY TENSE TRAPS — STATIVE VERBS,",
-        "GKMS (Gramin Krishi Mausam Sewa) — Groundnut (1:8),"
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "3 only"
+      ],
+      "a": 2,
+      "ee": "All three are core functional features of an MB plough: vertical suction controls depth of cut, horizontal suction maintains width of cut, and the landside counters lateral soil thrust.",
+      "eh": "All three are core functional features of an MB plough: vertical suction controls depth of cut, horizontal suction maintains width of cut, and the landside counters lateral soil thrust."
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Regarding RTS: 10% TSS, 10% juice; Squash: 40% & related concepts, identify the INCORRECTly matched pair:",
+      "qh": "RTS: 10% TSS, 10% रस; स्क्वैश: 40% T एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "oe": [
+        "RTS: 10% TSS, 10% juice; Squash: 40% TSS,  — RTS beverage = >=10% TSS and >=10% fruit juice (5% for lime); Fruit Squash = >=40%",
+        "N.I. Vavilov — Nikolai Vavilov proposed 8 main centers (and 3 sub-centers) of origin of cultivate",
+        "Phosphofructokinase — Phosphofructokinase-1 (PFK-1) is the committed, rate-limiting pacemaker enzyme of",
+        "Beyond 100 meters with sun direction — Nikolai Vavilov proposed 8 main centers (and 3 sub-centers) of origin of cultivate"
+      ],
+      "oh": [
+        "RTS: 10% TSS, 10% रस; स्क्वैश: 40% TSS, 25 — RTS पेय में न्यूनतम 10% TSS व 10% रस तथा स्क्वैश में न्यूनतम 40% TSS व 25% फल रस ह",
+        "एन.आई. वैविलोव — एन.आई. वैविलोव ने जंगली संबंधियों व स्थानीय किस्मों की अधिकतम विविधता के आधार पर 8",
+        "फॉस्फोफ्रक्टोकाइनेज़ — फॉस्फोफ्रक्टोकाइनेज़ (PFK-1) ग्लाइकोलिसिस का प्रमुख गति-नियामक (Pacemaker) एंजाइम",
+        "100 मीटर से दूर सूर्य की दिशा सहित — एन.आई. वैविलोव ने जंगली संबंधियों व स्थानीय किस्मों की अधिकतम विविधता के आधार पर 8"
       ],
       "a": 3,
-      "ee": "'GKMS (Gramin Krishi Mausam Sewa)' is mismatched; its actual specification is: Joint IMD + ICAR.",
-      "eh": "'GKMS (Gramin Krishi Mausam Sewa)' गलत सुमेलित है; सही विवरण: Joint IMD + ICAR।",
-      "sec": "Part I · Seed Science"
+      "ee": "'Beyond 100 meters with sun direction' is mismatched; its correct fact is: Round dance signals food within ~50-100 m (no direction); Waggle dance signals food beyond ~100 m, encodi.",
+      "eh": "'100 मीटर से दूर सूर्य की दिशा सहित' गलत सुमेलित है; सही तथ्य: राउंड डांस ~50-100 मी के भीतर भोजन बताता है, जबकि वैगल नृत्य >100 मी दूर भोजन की दूरी और सूर्य के सापेक्ष।"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"He is known by everyone in the campus.\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"He is known by everyone in the campus.\"?",
+      "sec": "Part I · Soil Science",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Hot water treatment (42–48°C for 1–10 minutes) kills pollen grains without injuring the more heat-tolerant gynoecium in rice and sorghum.\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"गर्म जल उपचार (42–48°C, 1–10 मिनट) धान और ज्वार में अंडाशय को क्षति पहुँचाए बिना परागकणों को निष्क्रिय कर देता है।\"?",
       "oe": [
-        "Odd Factors",
-        "✗ Incorrect / Trap",
-        "Aridity Index (Thornthwaite)",
-        "Problem"
+        "Open irrigation channels and waterways",
+        "Hot water treatment method",
+        "Moisture Availability Index",
+        "Nucellar embryos yield uniform true-to-type stocks"
       ],
       "oh": [
-        "Odd Factors",
-        "✗ Incorrect / Trap",
-        "Aridity Index (Thornthwaite)",
-        "Problem"
+        "खुली सिंचाई नालियों व जलमार्गों में",
+        "गर्म जल उपचार विधि",
+        "नमी उपलब्धता सूचकांक (MAI)",
+        "बीजांडकाय भ्रूण एकसमान मातृ-सदृश मूलवृंत देते हैं"
       ],
       "a": 1,
-      "ee": "Correct answer: ✗ Incorrect / Trap (He is known by everyone in the campus.).",
-      "eh": "सही उत्तर: ✗ Incorrect / Trap (He is known by everyone in the campus.)।",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: <b>Key Indian Environmental Acts — </b> <b>Wildlife (Protection).\nStatement II: for Averages and the CP — MP golden ratio eliminates messy decimals.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: <b>Key Indian Environmental Acts — </b> <b>Wildlife (Protection)।\nकथन II: for Averages and the CP — MP golden ratio eliminates messy decimals।",
-      "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Soil Science"
+      "ee": "Verified concept: Hot water treatment method — Hot water treatment (42–48°C for 1–10 minutes) kills pollen grains without injuring the more heat-tolerant gynoecium in rice and sorghum.",
+      "eh": "सत्यापित तथ्य: गर्म जल उपचार विधि — गर्म जल उपचार (42–48°C, 1–10 मिनट) धान और ज्वार में अंडाशय को क्षति पहुँचाए बिना परागकणों को निष्क्रिय कर देता है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -190,24 +190,24 @@
       "eh": "टमाटर में आधार बीज के लिए 50 m और प्रमाणित बीज के लिए 25 m पृथक्करण दूरी निर्धारित है।"
     },
     {
-      "qe": "Regarding ✗ Wrong & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "✗ Wrong और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "What is the unit digit of (7)^32?",
+      "qh": "(7)^32 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "✗ Wrong — The patient died before the doctor had arrived.",
-        "NATIONAL SEED POLICY 2002 & SATHI PORTAL — 200 g of raw seed cotton (kapas) yields 72 g of clean lint fibre",
-        "Problem — 200 g of raw seed cotton (kapas) yields 72 g of clean lint fibre",
-        "<b>Monetary Policy Committee (MPC, 2016) — </b> 6 members (3"
+        "5",
+        "1",
+        "3",
+        "7"
       ],
       "oh": [
-        "✗ Wrong — The patient died before the doctor had arrived.",
-        "NATIONAL SEED POLICY 2002 & SATHI PORTAL — 200 g of raw seed cotton (kapas) yields 72 g of clean lint fibre",
-        "Problem — 200 g of raw seed cotton (kapas) yields 72 g of clean lint fibre",
-        "<b>Monetary Policy Committee (MPC, 2016) — </b> 6 members (3"
+        "5",
+        "1",
+        "3",
+        "7"
       ],
       "a": 1,
-      "ee": "'NATIONAL SEED POLICY 2002 & SATHI PORTAL' is mismatched; its actual specification is: National Seeds.",
-      "eh": "'NATIONAL SEED POLICY 2002 & SATHI PORTAL' गलत सुमेलित है; सही विवरण: National Seeds।",
-      "sec": "Part I · Genetics & Breeding"
+      "ee": "Cyclicity of 7 is 4. 32 mod 4 = 4 -> unit digit = 1.",
+      "eh": "इकाई अंक चक्र 4 है -> (7)^32 का इकाई अंक = 1।"
     },
     {
       "qe": "In Seed Science, which statement accurately describes 'Short-term cooperative credit'?",
@@ -230,124 +230,124 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Which Seed Science concept or standard is correctly defined as: \"Hugo de Vries (Holland), Carl Correns (Germany), and Erich von Tschermak (Austria) independently rediscovered Mendel's work in 1900.\"?",
-      "qh": "Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Hugo de Vries (Holland), Carl Correns (Germany), and Erich von Tschermak (Austria) independently rediscovered Mendel's work in 1900.\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "In Agriculture & Seed Science, which statement accurately describes 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE H'?",
+      "qh": "Agriculture & Seed Science के संदर्भ में 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE H' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Storage",
-        "Formic acid strips",
-        "KHARIF CEREALS",
-        "De Vries, Correns, Tschermak"
+        "→ Ans: New Delhi",
+        "EXCEL FUNCTIONS",
+        "Art 21 Life, Art 21A Free Education 6–",
+        "A 1-ha freshwater pond is stocked with 5,000 carp fingerlings in"
       ],
       "oh": [
-        "Storage",
-        "Formic acid strips",
-        "KHARIF CEREALS",
-        "De Vries, Correns, Tschermak"
-      ],
-      "a": 3,
-      "ee": "Correct answer: De Vries, Correns, Tschermak (Hugo de Vries (Holland), Carl Correns (Germany), and Erich von Tschermak (Austria) independently rediscovered Mendel's work in 1900.).",
-      "eh": "सही उत्तर: De Vries, Correns, Tschermak (Hugo de Vries (Holland), Carl Correns (Germany), and Erich von Tschermak (Austria) independently rediscovered Mendel's work in 1900.)।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Plant Physiology):\nStatement I: =AVERAGE() =AVERAGE(A1 — A10) computes the.\nStatement II: Soluble salts distort electrical conductivity readings — Gypsum blocks are buffered only for low salinity and are insensitive in wet range (0 to −1 bar); high soil salts alter e.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Plant Physiology):\nकथन I: =AVERAGE() =AVERAGE(A1 — A10) computes the।\nकथन II: Soluble salts distort electrical conductivity readings — Gypsum blocks are buffered only for low salinity and are insensitive in wet range (0 to −1 bar); high soil salts alter e।",
-      "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Plant Physiology curriculum.",
-      "eh": "दोनों कथन Plant Physiology पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Plant Physiology"
-    },
-    {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Rule 1'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Rule 1' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "Glyphosate (systemic/translocated",
-        "(15/100) × 250 = 37",
-        "Only switch to singular if the word 'only' appears",
-        "when a + b + c = 0, a³ + b³ + c³ = 3abc,"
-      ],
-      "oh": [
-        "Glyphosate (systemic/translocated",
-        "(15/100) × 250 = 37",
-        "Only switch to singular if the word 'only' appears",
-        "when a + b + c = 0, a³ + b³ + c³ = 3abc,"
+        "→ Ans: New Delhi",
+        "EXCEL FUNCTIONS",
+        "Art 21 Life, Art 21A Free Education 6–",
+        "A 1-ha freshwater pond is stocked with 5,000 carp fingerlings in"
       ],
       "a": 1,
-      "ee": "Verified fact: Rule 1 — (15/100) × 250 = 37",
-      "eh": "सत्यापित तथ्य: Rule 1 — (15/100) × 250 = 37",
-      "sec": "Part I · Seed Science"
+      "ee": "Verified fact: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE H — EXCEL FUNCTIONS",
+      "eh": "सत्यापित तथ्य: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE H — EXCEL FUNCTIONS"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Thermal conduction'?",
-      "qh": "Seed Science के संदर्भ में 'Thermal conduction' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Plant Physiology",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Hemelytra, Hemelytra (corium + clavus + membrane) are diagnostic of Heteroptera; tegmina occur in Orthoptera/Dictyoptera, elytra in Cole.\nStatement II: Regarding Protects nitrogenase from free O2, Nitrogenase (Mo–Fe protein complex) is irreversibly inactivated by free O2; leghaemoglobin acts as an oxygen scavenger/buffer.",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: हेमीएलिट्रा के संदर्भ में, हेमीएलिट्रा हेटेरोप्टेरा की पहचान है; टेग्मिना ऑर्थोप्टेरा में, एलिट्रा कोलियोप्टेरा में और हॉल्टियर्स डिप्टेरा में मिलते हैं।\nकथन II: नाइट्रोजिनेस को मुक्त O2 से बचाता है के संदर्भ में, नाइट्रोजिनेस (Mo–Fe एंजाइम) मुक्त ऑक्सीजन से निष्क्रिय हो जाता है; लेगहीमोग्लोबिन ऑक्सीजन स्कैवेंजर बनकर इसकी रक्षा करता है।।",
       "oe": [
-        "for ('Essential",
-        "e-NAM networks",
-        "Ca²⁺ reacts with SO₄²⁻ (forming gypsum, CaSO₄) and PO₄³⁻ (forming calcium phosphate), precipitating out and clogging drippers; hence se",
-        "Fourier's Law (q = −k · dT/dz) governs conductive heat flow through solid soil particles and water films, the primary mode of subsurfac"
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is incorrect, Statement II is correct",
+        "Statement I is correct, Statement II is incorrect",
+        "Both Statement I and Statement II are correct"
       ],
       "oh": [
-        "for ('Essential",
-        "e-NAM networks",
-        "Ca²⁺ reacts with SO₄²⁻ (forming gypsum, CaSO₄) and PO₄³⁻ (forming calcium phosphate), precipitating out and clogging drippers; hence se",
-        "Fourier's Law (q = −k · dT/dz) governs conductive heat flow through solid soil particles and water films, the primary mode of subsurfac"
+        "कथन I और कथन II दोनों गलत हैं",
+        "कथन I गलत है, कथन II सही है",
+        "कथन I सही है, कथन II गलत है",
+        "कथन I और कथन II दोनों सही हैं"
       ],
       "a": 3,
-      "ee": "Verified fact: Thermal conduction — Fourier's Law (q = −k · dT/dz) governs conductive heat flow through solid soil particles and water films, the primary mode of subsurface soil heat transport.",
-      "eh": "सत्यापित तथ्य: Thermal conduction — Fourier's Law (q = −k · dT/dz) governs conductive heat flow through solid soil particles and water films, the primary mode of subsurface soil heat transport.",
-      "sec": "Part I · Seed Science"
+      "ee": "Both statements are verified: Hemelytra & Protects nitrogenase from free O2.",
+      "eh": "दोनों कथन सत्य हैं: हेमीएलिट्रा और नाइट्रोजिनेस को मुक्त O2 से बचाता है।"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"1 sq.ft/broiler, 2 sq.ft/layer;\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"1 sq.ft/broiler, 2 sq.ft/layer;\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "Tallest mutton-type indigenous sheep breed of India is:",
+      "qh": "Tallest mutton-type indigenous sheep breed of India is:",
       "oe": [
-        "yield. → Ans",
-        "<b>Monetary Policy Committee (MPC, 2016)",
-        "dry paddy husk/sawdust (floor space",
-        "Non-Selective Herbicides"
+        "Nellore",
+        "Chokla",
+        "Gaddi",
+        "Marwari"
       ],
       "oh": [
-        "yield. → Ans",
-        "<b>Monetary Policy Committee (MPC, 2016)",
-        "dry paddy husk/sawdust (floor space",
-        "Non-Selective Herbicides"
-      ],
-      "a": 2,
-      "ee": "Correct answer: dry paddy husk/sawdust (floor space (1 sq.ft/broiler, 2 sq.ft/layer;).",
-      "eh": "सही उत्तर: dry paddy husk/sawdust (floor space (1 sq.ft/broiler, 2 sq.ft/layer;)।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Soil Science):\nStatement I: located in — → Ans: New Delhi.\nStatement II: Pink bollworm — Pink bollworm (Pectinophora gossypiella, Gelechiidae) webs flower petals into rosettes and forms double seeds inside bol.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Soil Science):\nकथन I: located in — → Ans: New Delhi।\nकथन II: Pink bollworm — Pink bollworm (Pectinophora gossypiella, Gelechiidae) webs flower petals into rosettes and forms double seeds inside bol।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "Nellore",
+        "Chokla",
+        "Gaddi",
+        "Marwari"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Soil Science curriculum.",
-      "eh": "दोनों कथन Soil Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Soil Science"
+      "ee": "Nellore (Andhra Pradesh) is India's tallest sheep breed.",
+      "eh": "Nellore (Andhra Pradesh) is India's tallest sheep breed."
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "HTST pasteurization of milk uses which exact temperature and time?",
+      "qh": "HTST pasteurization of milk uses which exact temperature and time?",
+      "oe": [
+        "72°C / 15 sec",
+        "100°C / 5 min",
+        "135°C / 2 sec",
+        "55°C / 60 sec"
+      ],
+      "oh": [
+        "72°C / 15 sec",
+        "100°C / 5 min",
+        "135°C / 2 sec",
+        "55°C / 60 sec"
+      ],
+      "a": 0,
+      "ee": "HTST = 72°C for 15 seconds; LTLT = 63°C for 30 min.",
+      "eh": "HTST = 72°C for 15 seconds; LTLT = 63°C for 30 min."
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "A grain merchant buys a seed lot for Rs. 1100 and sells it at a profit of 30%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 1100 में बीज खरीदकर 30% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
+      "oe": [
+        "Rs. 1470",
+        "Rs. 1355",
+        "Rs. 1430",
+        "Rs. 1400"
+      ],
+      "oh": [
+        "Rs. 1470",
+        "Rs. 1355",
+        "Rs. 1430",
+        "Rs. 1400"
+      ],
+      "a": 2,
+      "ee": "SP = CP × (100 + 30)/100 = 1100 × 130/100 = Rs. 1430.",
+      "eh": "SP = 1100 × 130/100 = Rs. 1430।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "Regarding steep mountain slopes of 16–33%.  • & related General Agriculture standards, identify the INCORRECTly matched pair:",
+      "qh": "steep mountain slopes of 16–33%.  • और संबंधित General Agriculture मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "oe": [
+        "+ 2 -> x² + 1/x² = 5² − 2 = 23.  •  Q7 — (B) Volume of pyramid = (1/3) × Base Area",
+        "steep mountain slopes of 16–33%.  •  Q6 — (B) In USLE: R = Rainfall erosivity, K =",
+        "Insoluble calcium precipitates clog drip — (B) Volume of pyramid = (1/3) × Base Area",
+        "high ratios (14 — 1–22:1), heating air to ~600°C so injected diesel auto-ignites"
+      ],
+      "oh": [
+        "+ 2 -> x² + 1/x² = 5² − 2 = 23.  •  Q7 — (B) Volume of pyramid = (1/3) × Base Area",
+        "steep mountain slopes of 16–33%.  •  Q6 — (B) In USLE: R = Rainfall erosivity, K =",
+        "Insoluble calcium precipitates clog drip — (B) Volume of pyramid = (1/3) × Base Area",
+        "high ratios (14 — 1–22:1), heating air to ~600°C so injected diesel auto-ignites"
+      ],
+      "a": 2,
+      "ee": "'Insoluble calcium precipitates clog drip emitters' is mismatched; its actual specification is: Ca²⁺ reacts with SO₄²⁻ (forming gypsum, CaSO₄) and PO₄³⁻ (forming calcium phosphate), precipitating out a.",
+      "eh": "'Insoluble calcium precipitates clog drip emitters' गलत सुमेलित है; सही विवरण: Ca²⁺ reacts with SO₄²⁻ (forming gypsum, CaSO₄) and PO₄³⁻ (forming calcium phosphate), precipitating out a।"
     },
     {
       "sec": "Part I · Plant Pathology",
@@ -370,64 +370,64 @@
       "eh": "नियोवोसिया इंडिका संक्रमित दानों में मछली जैसी (ट्राइमेथिलएमीन) गंध पैदा करता है।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: RABI CEREALS & PULSES — WHEAT, BARLEY,.\nStatement II: identity — when a + b + c = 0, a³ + b³ + c³ = 3abc, so the ratio equals 3.  •  Q23:.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: RABI CEREALS & PULSES — WHEAT, BARLEY,।\nकथन II: identity — when a + b + c = 0, a³ + b³ + c³ = 3abc, so the ratio equals 3.  •  Q23:।",
+      "sec": "Part I · Seed Science",
+      "qe": "Which portal hosts RBI's Priority Sector Lending Certificate (PSLC) trading?",
+      "qh": "Which portal hosts RBI's Priority Sector Lending Certificate (PSLC) trading?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "e-NAM",
+        "e-Kuber",
+        "e-Shram",
+        "AGMARKNET"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "In Agronomy, which statement accurately describes 'Law of Diminishing Returns'?",
-      "qh": "Agronomy के संदर्भ में 'Law of Diminishing Returns' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "9, 19, 30, 42,",
-        ".docx is Word, .xlsx",
-        "IMSCS prescribes",
-        "Mitscherlich's Law of Diminishing Returns: dy/dx = (A − y)c, introducing Baule units (1 Baule = 50% of maximum yield; 2 = 75%; 3 = 87.5"
-      ],
-      "oh": [
-        "9, 19, 30, 42,",
-        ".docx is Word, .xlsx",
-        "IMSCS prescribes",
-        "Mitscherlich's Law of Diminishing Returns: dy/dx = (A − y)c, introducing Baule units (1 Baule = 50% of maximum yield; 2 = 75%; 3 = 87.5"
-      ],
-      "a": 3,
-      "ee": "Verified fact: Law of Diminishing Returns — Mitscherlich's Law of Diminishing Returns: dy/dx = (A − y)c, introducing Baule units (1 Baule = 50% of maximum yield; 2 = 75%; 3 = 87.5%). Liebig gave the Law of the Minimum.",
-      "eh": "सत्यापित तथ्य: Law of Diminishing Returns — Mitscherlich's Law of Diminishing Returns: dy/dx = (A − y)c, introducing Baule units (1 Baule = 50% of maximum yield; 2 = 75%; 3 = 87.5%). Liebig gave the Law of the Minimum.",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"A trailing zero comes from each 2 × 5 pair.\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"A trailing zero comes from each 2 × 5 pair.\"?",
-      "oe": [
-        "Lowest SMR",
-        "Trailing Zeros in n!",
-        "Humid",
-        "Solution"
-      ],
-      "oh": [
-        "Lowest SMR",
-        "Trailing Zeros in n!",
-        "Humid",
-        "Solution"
+        "e-NAM",
+        "e-Kuber",
+        "e-Shram",
+        "AGMARKNET"
       ],
       "a": 1,
-      "ee": "Correct answer: Trailing Zeros in n! (A trailing zero comes from each 2 × 5 pair.).",
-      "eh": "सही उत्तर: Trailing Zeros in n! (A trailing zero comes from each 2 × 5 pair.)।",
-      "sec": "Part II · English"
+      "ee": "All four categories of PSLCs (Agri, SF/MF, Micro, General) trade on RBI's e-Kuber portal.",
+      "eh": "All four categories of PSLCs (Agri, SF/MF, Micro, General) trade on RBI's e-Kuber portal."
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "During water-deficit and salinity stress, which amino acid accumulates rapidly in plant cytoplasm as a compatible osmolyte and membrane stabilizer?",
+      "qh": "जल-अभाव और लवणता तनाव के दौरान कौन सा अमीनो अम्ल पादप कोशिकाद्रव्य में संगत परासरण-रक्षक और झिल्ली स्थायीकारक के रूप में तेजी से संचित होता है?",
+      "oe": [
+        "Proline",
+        "Tyrosine",
+        "Histidine",
+        "Methionine"
+      ],
+      "oh": [
+        "प्रोलीन",
+        "टायरोसीन",
+        "हिस्टिडीन",
+        "मेथियोनीन"
+      ],
+      "a": 0,
+      "ee": "Proline accumulates up to 100-fold under drought/salinity stress, lowering cellular osmotic potential, scavenging ROS, and stabilizing proteins and membranes.",
+      "eh": "सूखा व लवणता तनाव में प्रोलीन का तीव्र संचय होता है जो परासरण समायोजन, ROS निष्क्रियण और झिल्ली सुरक्षा करता है।"
+    },
+    {
+      "sec": "Part II · English",
+      "qe": "Fill in the blank with the grammatically correct verb form:\n\"The newly appointed inspector _____ balanced integrated nutrient management in the national workshop.\"",
+      "qh": "Fill in the blank with the grammatically correct verb form:\n\"The newly appointed inspector _____ balanced integrated nutrient management in the national workshop.\"",
+      "oe": [
+        "recommend",
+        "has recommended",
+        "recommending",
+        "have recommended"
+      ],
+      "oh": [
+        "recommend",
+        "has recommended",
+        "recommending",
+        "have recommended"
+      ],
+      "a": 1,
+      "ee": "Singular subject 'The newly appointed inspector' takes singular verb 'has recommended'.",
+      "eh": "Singular subject 'The newly appointed inspector' takes singular verb 'has recommended'."
     },
     {
       "qe": "In a row of agriculture trainees, Ravi is 10th from the left end and 45th from the right end. How many trainees are in the row?",
@@ -470,24 +470,24 @@
       "sec": "Part II · English"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: GKMS (Gramin Krishi Mausam Sewa) — Joint IMD + ICAR.\nStatement II: Problem — 200 g of raw seed cotton (kapas) yields 72 g of clean lint fibre.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: GKMS (Gramin Krishi Mausam Sewa) — Joint IMD + ICAR।\nकथन II: Problem — 200 g of raw seed cotton (kapas) yields 72 g of clean lint fibre।",
+      "sec": "Part II · Static GK",
+      "qe": "A rectangular agricultural seed plot is 89 m long and 12 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 89 मीटर और चौड़ाई 12 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "1056 sq. m",
+        "1157 sq. m",
+        "202 sq. m",
+        "1068 sq. m"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "1056 sq. m",
+        "1157 sq. m",
+        "202 sq. m",
+        "1068 sq. m"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "a": 3,
+      "ee": "Area of rectangle = Length × Breadth = 89 × 12 = 1068 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 89 × 12 = 1068 वर्ग मीटर।"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 650 and sells it at a profit of 30%. What is the selling price?",
@@ -550,24 +550,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Regarding Aridity Index (Thornthwaite) & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Aridity Index (Thornthwaite) और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Find the Simple Interest on Rs. 8000 at 9% per annum for 6 years.",
+      "qh": "Rs. 8000 पर 9% वार्षिक ब्याज की दर से 6 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
-        "<b>Monetary Policy Committee (MPC, 2016) — </b> 6 members (3",
-        "Humid — Arid means extremely",
-        "Aridity Index (Thornthwaite) — AI = [(Water Deficit) / PET] ×",
-        "Problem — </b> 6 members (3"
+        "Rs. 5040",
+        "Rs. 4320",
+        "Rs. 4440",
+        "Rs. 4270"
       ],
       "oh": [
-        "<b>Monetary Policy Committee (MPC, 2016) — </b> 6 members (3",
-        "Humid — Arid means extremely",
-        "Aridity Index (Thornthwaite) — AI = [(Water Deficit) / PET] ×",
-        "Problem — </b> 6 members (3"
+        "Rs. 5040",
+        "Rs. 4320",
+        "Rs. 4440",
+        "Rs. 4270"
       ],
-      "a": 3,
-      "ee": "'Problem' is mismatched; its actual specification is: 200 g of raw seed cotton (kapas) yields 72 g of clean lint fibre.",
-      "eh": "'Problem' गलत सुमेलित है; सही विवरण: 200 g of raw seed cotton (kapas) yields 72 g of clean lint fibre।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 1,
+      "ee": "SI = (P × R × T)/100 = (8000 × 9 × 6)/100 = Rs. 4320.",
+      "eh": "साधारण ब्याज = (8000 × 9 × 6)/100 = Rs. 4320।"
     },
     {
       "qe": "Complete the number series: 2, 11, 29, 65, 137, ?",

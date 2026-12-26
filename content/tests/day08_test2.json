@@ -30,24 +30,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (MS Office & Computer):\nStatement I: Allelopathy (Hans Molisch, 1937) — Release of biochemical.\nStatement II: Problem — Recommended fertilizer dose for wheat is 120:60:40 kg.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (MS Office & Computer):\nकथन I: Allelopathy (Hans Molisch, 1937) — Release of biochemical।\nकथन II: Problem — Recommended fertilizer dose for wheat is 120:60:40 kg।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In Operating Systems, what is a 'Deadlock'?",
+      "qh": "In Operating Systems, what is a 'Deadlock'?",
       "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "Locking the screen with Windows + L",
+        "A state where two or more processes are permanently blocked because each holds a resource needed by the other and waits indefinitely for the other to release it",
+        "Shutting down Windows normally",
+        "A fast SSD read cycle"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "Locking the screen with Windows + L",
+        "A state where two or more processes are permanently blocked because each holds a resource needed by the other and waits indefinitely for the other to release it",
+        "Shutting down Windows normally",
+        "A fast SSD read cycle"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from MS Office & Computer curriculum.",
-      "eh": "दोनों कथन MS Office & Computer पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 1,
+      "ee": "Deadlock occurs under Coffman's 4 conditions: Mutual Exclusion, Hold & Wait, No Preemption, and Circular Wait.",
+      "eh": "Deadlock occurs under Coffman's 4 conditions: Mutual Exclusion, Hold & Wait, No Preemption, and Circular Wait."
     },
     {
       "qe": "A farmer walks 15 m towards South, then turns and walks 20 m towards West. What is the shortest distance from the starting point?",
@@ -70,84 +70,84 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Zero-Borrow Subtraction Trap'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Zero-Borrow Subtraction Trap' के लिए कौन-सा कथन सही है?",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Find the Least Common Multiple (LCM) of 36 and 84.",
+      "qh": "36 और 84 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
       "oe": [
-        "If unit digit subtraction gives a",
-        "Few/Little = Almost None (negative) | A few/A little",
-        "Indica (tropical India, tall, awnless),",
-        "SELF & CROSS-POLLI"
+        "252",
+        "12",
+        "126",
+        "288"
       ],
       "oh": [
-        "If unit digit subtraction gives a",
-        "Few/Little = Almost None (negative) | A few/A little",
-        "Indica (tropical India, tall, awnless),",
-        "SELF & CROSS-POLLI"
+        "252",
+        "12",
+        "126",
+        "288"
       ],
       "a": 0,
-      "ee": "Verified fact: Zero-Borrow Subtraction Trap — If unit digit subtraction gives a",
-      "eh": "सत्यापित तथ्य: Zero-Borrow Subtraction Trap — If unit digit subtraction gives a",
-      "sec": "Part II · MS Office & Computer"
+      "ee": "HCF(36, 84) = 12; LCM = (36 × 84) / 12 = 252.",
+      "eh": "LCM = (36 × 84) / 12 = 252।"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Pioneered by Dr. Hiralal\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Pioneered by Dr. Hiralal\"?",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Regarding Flywheel & related concepts, identify the INCORRECTly matched pair:",
+      "qh": "फ्लाईव्हील (गतिपालक चक्र) एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Three Subspecies of Rice",
-        "Solution",
-        "Core Principle",
-        "Induced Breeding (Hypophysation)"
+        "Porometer — Porometer measures stomatal conductance/aperture; Ganong's Potometer measures rate",
+        "Prevents denitrification and leaching — In flooded soil, NO3− placed in the anaerobic reduced zone is rapidly lost as N2/N",
+        "Flywheel — The heavy cast-iron flywheel smooths cyclic torque pulses across the four strokes;",
+        "Meteorological drought — Porometer measures stomatal conductance/aperture; Ganong's Potometer measures rate"
       ],
       "oh": [
-        "Three Subspecies of Rice",
-        "Solution",
-        "Core Principle",
-        "Induced Breeding (Hypophysation)"
+        "पोरोमीटर — पोरोमीटर रंध्र चालकता, पोटोमीटर जल अवशोषण दर, ऑक्सैनोमीटर पादप वृद्धि और लाइसीमीटर",
+        "विनाइट्रीकरण व निक्षालन से बचाव — जलमग्न अपचयित परत में नाइट्रेट विनाइट्रीकरण (N2/N2O गैस) व निक्षालन से नष्ट हो जात",
+        "फ्लाईव्हील (गतिपालक चक्र) — भारी फ्लाईव्हील पावर स्ट्रोक की ऊर्जा संचित कर शेष तीन स्ट्रोक में क्रैंकशाफ्ट को",
+        "मौसम संबंधी सूखा — पोरोमीटर रंध्र चालकता, पोटोमीटर जल अवशोषण दर, ऑक्सैनोमीटर पादप वृद्धि और लाइसीमीटर"
       ],
       "a": 3,
-      "ee": "Correct answer: Induced Breeding (Hypophysation) (Pioneered by Dr. Hiralal).",
-      "eh": "सही उत्तर: Induced Breeding (Hypophysation) (Pioneered by Dr. Hiralal)।",
-      "sec": "Part II · MS Office & Computer"
+      "ee": "'Meteorological drought' is mismatched; its correct fact is: IMD defines Meteorological drought when seasonal rainfall is <75% of normal (deficit >25%); severe drough.",
+      "eh": "'मौसम संबंधी सूखा' गलत सुमेलित है; सही तथ्य: IMD के अनुसार सामान्य वर्षा से 25% से अधिक की कमी 'मौसम संबंधी सूखा' (Meteorological drought) तथा >50% कम।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Divisible by 12 — pull out 12 = 2²×3¹ ⇒ 720 = 12 × (2²×3¹×5¹) ⇒.\nStatement II: Exam Questions) — Samrupa (Feb 2009 — world's 1st cloned.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Divisible by 12 — pull out 12 = 2²×3¹ ⇒ 720 = 12 × (2²×3¹×5¹) ⇒।\nकथन II: Exam Questions) — Samrupa (Feb 2009 — world's 1st cloned।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Number of point-to-point links in a Full Mesh network of 6 nodes:",
+      "qh": "Number of point-to-point links in a Full Mesh network of 6 nodes:",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "10",
+        "12",
+        "15",
+        "18"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
-    },
-    {
-      "qe": "Evaluate the following two statements (MS Office & Computer):\nStatement I: = 8/4 = 2.0.  •  Q8 — (C) Doubles (+100%) in 8 yrs -> 4 times (+300%) takes 3 × 8.\nStatement II: Stale Seedbed Technique — Irrigating the prepared field.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (MS Office & Computer):\nकथन I: = 8/4 = 2.0.  •  Q8 — (C) Doubles (+100%) in 8 yrs -> 4 times (+300%) takes 3 × 8।\nकथन II: Stale Seedbed Technique — Irrigating the prepared field।",
-      "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "10",
+        "12",
+        "15",
+        "18"
       ],
       "a": 2,
-      "ee": "Both statements are verified from MS Office & Computer curriculum.",
-      "eh": "दोनों कथन MS Office & Computer पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "ee": "Full Mesh links = n(n−1)/2 = 6×5/2 = 15 links.",
+      "eh": "Full Mesh links = n(n−1)/2 = 6×5/2 = 15 links."
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which shortcut key is used to save a document in MS Word?",
+      "qh": "MS Word में दस्तावेज़ सेव करने की शॉर्टकट कुंजी क्या है?",
+      "oe": [
+        "Ctrl + S",
+        "Ctrl + P",
+        "Ctrl + V",
+        "Ctrl + Z"
+      ],
+      "oh": [
+        "Ctrl + S",
+        "Ctrl + P",
+        "Ctrl + V",
+        "Ctrl + Z"
+      ],
+      "a": 0,
+      "ee": "Ctrl + S saves the active file; Ctrl + P prints; Ctrl + Z undoes.",
+      "eh": "Ctrl + S से फाइल सेव होती है।"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 2250 and sells it at a profit of 40%. What is the selling price?",
@@ -210,44 +210,44 @@
       "sec": "Part II · MS Office & Computer"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"A pyramidal multi-row shelterbelt has a central tall tree height\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"A pyramidal multi-row shelterbelt has a central tall tree height\"?",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Which Indian state shares the longest international border with Bangladesh, and which river forms the India–Nepal western boundary?",
+      "qh": "कौन सा भारतीय राज्य बांग्लादेश के साथ सबसे लंबी सीमा साझा करता है और भारत-नेपाल पश्चिमी सीमा कौन सी नदी बनाती है?",
       "oe": [
-        "Exam Questions)",
-        "<b>Key Dates",
-        "Primary Macronutrients (3)",
-        "Problem"
+        "Assam; Gandak",
+        "West Bengal; Kali (Sharda)",
+        "Tripura; Kosi",
+        "Meghalaya; Teesta"
       ],
       "oh": [
-        "Exam Questions)",
-        "<b>Key Dates",
-        "Primary Macronutrients (3)",
-        "Problem"
+        "असम; गंडक",
+        "पश्चिम बंगाल; काली (शारदा)",
+        "त्रिपुरा; कोसी",
+        "मेघालय; तीस्ता"
       ],
-      "a": 3,
-      "ee": "Correct answer: Problem (A pyramidal multi-row shelterbelt has a central tall tree height).",
-      "eh": "सही उत्तर: Problem (A pyramidal multi-row shelterbelt has a central tall tree height)।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 1,
+      "ee": "West Bengal shares the longest border (~2,217 km) with Bangladesh; the Kali (Sharda/Mahakali) river forms India's western border with Nepal.",
+      "eh": "पश्चिम बंगाल बांग्लादेश से सबसे लंबी सीमा (~2,217 किमी) बनाता है तथा काली (शारदा) नदी भारत-नेपाल पश्चिमी सीमा बनाती है।"
     },
     {
-      "qe": "Which MS Office & Computer concept or standard is correctly defined as: \"d/12 + d/8 = 5 ⇒ 5d/24 =\"?",
-      "qh": "MS Office & Computer की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"d/12 + d/8 = 5 ⇒ 5d/24 =\"?",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In a 'DDoS (Distributed Denial of Service)' attack against an online banking portal, what is the attacker's primary objective and mechanism?",
+      "qh": "In a 'DDoS (Distributed Denial of Service)' attack against an online banking portal, what is the attacker's primary objective and mechanism?",
       "oe": [
-        "soil.  •  Q15",
-        "Rule 1",
-        "Exam-Hall Smart Method (15–20 Sec)",
-        "(74th Amendment) lists 18 subjects for Municipalities.  •  Q10"
+        "Secretly reading encrypted SQL records without slowing the site",
+        "Overwhelming the target server's bandwidth or CPU using thousands of hijacked devices (a Botnet) so legitimate customers cannot access the service (attacking Availability)",
+        "Installing a free OS update",
+        "Cracking SHA-256 hashes offline"
       ],
       "oh": [
-        "soil.  •  Q15",
-        "Rule 1",
-        "Exam-Hall Smart Method (15–20 Sec)",
-        "(74th Amendment) lists 18 subjects for Municipalities.  •  Q10"
+        "Secretly reading encrypted SQL records without slowing the site",
+        "Overwhelming the target server's bandwidth or CPU using thousands of hijacked devices (a Botnet) so legitimate customers cannot access the service (attacking Availability)",
+        "Installing a free OS update",
+        "Cracking SHA-256 hashes offline"
       ],
-      "a": 2,
-      "ee": "Correct answer: Exam-Hall Smart Method (15–20 Sec) (d/12 + d/8 = 5 ⇒ 5d/24 =).",
-      "eh": "सही उत्तर: Exam-Hall Smart Method (15–20 Sec) (d/12 + d/8 = 5 ⇒ 5d/24 =)।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 1,
+      "ee": "DDoS leverages a distributed Botnet of zombie machines to exhaust server/network capacity, violating the Availability pillar of the CIA triad.",
+      "eh": "DDoS leverages a distributed Botnet of zombie machines to exhaust server/network capacity, violating the Availability pillar of the CIA triad."
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 3400 and sold at a discount of 12%. Find its selling price.",
@@ -270,44 +270,44 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (MS Office & Computer):\nStatement I: main clause.  •  Q29 — (A) Interrogative simple past ('Who + V2') converts to 'By.\nStatement II: (74th Amendment) lists 18 subjects for Municipalities.  •  Q10 — (B) Narmada and.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (MS Office & Computer):\nकथन I: main clause.  •  Q29 — (A) Interrogative simple past ('Who + V2') converts to 'By।\nकथन II: (74th Amendment) lists 18 subjects for Municipalities.  •  Q10 — (B) Narmada and।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"NAR = [(W2 - W1)/(t2 - t1)] x [(ln L2 - ln L1)/(L2 - L1)] measures dry matter gain per unit leaf area; CGR = NAR x LAI measures gain per unit ground area.\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"शुद्ध स्वांगीकरण दर (NAR) प्रति इकाई पर्ण क्षेत्र शुष्क पदार्थ संचयन मापती है, जबकि फसल वृद्धि दर (CGR = NAR × LAI) प्रति इकाई भूमि क्षेत्र मापती है।\"?",
       "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "Net Assimilation Rate (NAR)",
+        "Intact seed coat and Thiram treatment",
+        "Thermal buoyancy stack effect",
+        "Campbell–Stokes recorder"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "शुद्ध स्वांगीकरण दर (NAR)",
+        "सुरक्षित बीज आवरण व थायरम उपचार",
+        "ऊष्मीय उत्प्लावन स्टैक प्रभाव",
+        "कैंपबेल–स्टोक्स रिकॉर्डर"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from MS Office & Computer curriculum.",
-      "eh": "दोनों कथन MS Office & Computer पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 0,
+      "ee": "Verified concept: Net Assimilation Rate (NAR) — NAR = [(W2 - W1)/(t2 - t1)] x [(ln L2 - ln L1)/(L2 - L1)] measures dry matter gain per unit leaf area; CGR = NAR x LAI measures gain per unit ground area.",
+      "eh": "सत्यापित तथ्य: शुद्ध स्वांगीकरण दर (NAR) — शुद्ध स्वांगीकरण दर (NAR) प्रति इकाई पर्ण क्षेत्र शुष्क पदार्थ संचयन मापती है, जबकि फसल वृद्धि दर (CGR = NAR × LAI) प्रति इकाई भूमि क्षेत्र मापती है।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Allelopathy (Hans Molisch, 1937) — Release of biochemical.\nStatement II: <b>Ozone Protection — </b> Vienna Convention (1985) →.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Allelopathy (Hans Molisch, 1937) — Release of biochemical।\nकथन II: <b>Ozone Protection — </b> Vienna Convention (1985) →।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Evaluate the algebraic expression: (14 + 21)² − (14 − 21)².",
+      "qh": "बीजगणितीय व्यंजक (14 + 21)² − (14 − 21)² का मान ज्ञात कीजिए।",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "1134",
+        "1176",
+        "1274",
+        "1204"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "1134",
+        "1176",
+        "1274",
+        "1204"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 1,
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 14 × 21 = 1176.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 14 × 21 = 1176।"
     },
     {
       "qe": "Select the related number from the given alternatives: 5 : 29 :: 10 : ?",
@@ -330,24 +330,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Regarding <b>Location & Extent & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "<b>Location & Extent और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In MS Word, what do the keyboard shortcuts `Ctrl + Enter`, `Ctrl + Shift + C`, and `Shift + F3` perform respectively?",
+      "qh": "In MS Word, what do the keyboard shortcuts `Ctrl + Enter`, `Ctrl + Shift + C`, and `Shift + F3` perform respectively?",
       "oe": [
-        "<b>Location & Extent — </b> 8°4'N to 37°6'N latitude; 68°7'E to",
-        "Soil pH & Nutrient Availability — Soil pH (coined by S.P.L.",
-        "Essentiality — (1) the plant cannot complete its vegetative or",
-        "<b>Plassey (1757) & Buxar (1764) — Soil pH (coined by S.P.L."
+        "Save, Close, and Print",
+        "Insert Page Break (`Ctrl + Enter`) | Copy Formatting (`Ctrl + Shift + C`) | Toggle Text Case — UPPER/lower/Title (`Shift + F3`)",
+        "Insert Table, Bold, and Spell Check",
+        "Zoom In, Center Align, and Track Changes"
       ],
       "oh": [
-        "<b>Location & Extent — </b> 8°4'N to 37°6'N latitude; 68°7'E to",
-        "Soil pH & Nutrient Availability — Soil pH (coined by S.P.L.",
-        "Essentiality — (1) the plant cannot complete its vegetative or",
-        "<b>Plassey (1757) & Buxar (1764) — Soil pH (coined by S.P.L."
+        "Save, Close, and Print",
+        "Insert Page Break (`Ctrl + Enter`) | Copy Formatting (`Ctrl + Shift + C`) | Toggle Text Case — UPPER/lower/Title (`Shift + F3`)",
+        "Insert Table, Bold, and Spell Check",
+        "Zoom In, Center Align, and Track Changes"
       ],
-      "a": 3,
-      "ee": "'<b>Plassey (1757) & Buxar (1764)' is mismatched; its actual specification is: </b> Battle of Buxar (Hector.",
-      "eh": "'<b>Plassey (1757) & Buxar (1764)' गलत सुमेलित है; सही विवरण: </b> Battle of Buxar (Hector।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 1,
+      "ee": "`Ctrl+Enter` = Page Break; `Ctrl+Shift+C` / `V` = Copy/Paste Format Painter; `Shift+F3` = Change Case.",
+      "eh": "`Ctrl+Enter` = Page Break; `Ctrl+Shift+C` / `V` = Copy/Paste Format Painter; `Shift+F3` = Change Case."
     },
     {
       "qe": "Choose the appropriate preposition to fill in the blank:\n\"The newly appointed inspector must susceptible _____ stem rust and lodging under high humidity.\"",

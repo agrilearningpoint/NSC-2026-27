@@ -30,44 +30,44 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Which Plant Physiology concept or standard is correctly defined as: \"Leaving 30 cm wide alleyways after every 2 meters of rice rows lowers canopy humidity, lets sunlight reach the plant base where BPH feeds, and al\"?",
-      "qh": "Plant Physiology की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Leaving 30 cm wide alleyways after every 2 meters of rice rows lowers canopy humidity, lets sunlight reach the plant base where BPH feeds, and al\"?",
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which breeding method in self-pollinated crops relies on natural selection during F2-F5 generations by harvesting seeds together in mass, delaying artificial selection until F6?",
+      "qh": "स्व-परागित फसलों की कौन सी प्रजनन विधि F2-F5 पीढ़ियों में बीजों को सामूहिक रूप से काटकर प्राकृतिक चयन पर निर्भर करती है और F6 में कृत्रिम चयन करती है?",
       "oe": [
-        "30 cm alleyways every 2 m",
-        "Co-dominance",
-        "Wheat × Rye",
-        "They are immortal homozygous true-breeding populations"
+        "Pedigree breeding method",
+        "Bulk population method",
+        "Backcross breeding method",
+        "Pure line selection method"
       ],
       "oh": [
-        "30 cm alleyways every 2 m",
-        "Co-dominance",
-        "Wheat × Rye",
-        "They are immortal homozygous true-breeding populations"
-      ],
-      "a": 0,
-      "ee": "Correct answer: 30 cm alleyways every 2 m (Leaving 30 cm wide alleyways after every 2 meters of rice rows lowers canopy humidity, lets sunlight reach the plant base where BPH feeds, and allows targeted spraying.).",
-      "eh": "सही उत्तर: 30 cm alleyways every 2 m (Leaving 30 cm wide alleyways after every 2 meters of rice rows lowers canopy humidity, lets sunlight reach the plant base where BPH feeds, and allows targeted spraying.)।",
-      "sec": "Part I · Plant Physiology"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agronomy):\nStatement I: Flower — A seed develops by.\nStatement II: 2.53 and 4.18 — pF = log10(cm of water column). Saturation = 0; Field Capacity (~340 cm) = 2.53; PWP (~15,300 cm) = 4.18; Hygroscopic (−.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agronomy):\nकथन I: Flower — A seed develops by।\nकथन II: 2.53 and 4.18 — pF = log10(cm of water column). Saturation = 0; Field Capacity (~340 cm) = 2.53; PWP (~15,300 cm) = 4.18; Hygroscopic (−।",
-      "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "वंशावली (पेडिग्री) विधि",
+        "पुंज समष्टि (बल्क) विधि",
+        "प्रतीप संकरण (बैकक्रॉस) विधि",
+        "शुद्ध वंशक्रम चयन विधि"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agronomy curriculum.",
-      "eh": "दोनों कथन Agronomy पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "ee": "The Bulk method (Nilsson-Ehle, 1908) is inexpensive and exploits natural selection for winter hardiness or disease survival before single-plant selection at F5-F6.",
+      "eh": "पुंज समष्टि (Bulk) विधि सस्ती है और F2-F5 तक प्राकृतिक चयन का लाभ उठाकर F6 में समयुग्मजी पौधों का चयन करती है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "Regarding Zero-Borrow Subtraction Trap & related acts standards, identify the INCORRECTly matched pair:",
+      "qh": "Zero-Borrow Subtraction Trap और संबंधित acts मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "oe": [
+        "Trap 3 — She is one of the agricultural economists who have",
+        "<b>UN Climate COP & Biodiversity — </b> Annual UNFCCC COP",
+        "✓ Correct — She is one of the agricultural economists who have",
+        "Zero-Borrow Subtraction Trap — If unit digit subtraction gives a"
+      ],
+      "oh": [
+        "Trap 3 — She is one of the agricultural economists who have",
+        "<b>UN Climate COP & Biodiversity — </b> Annual UNFCCC COP",
+        "✓ Correct — She is one of the agricultural economists who have",
+        "Zero-Borrow Subtraction Trap — If unit digit subtraction gives a"
+      ],
+      "a": 0,
+      "ee": "'Trap 3' is mismatched; its actual specification is: When a train crosses a seated passenger in another.",
+      "eh": "'Trap 3' गलत सुमेलित है; सही विवरण: When a train crosses a seated passenger in another।"
     },
     {
       "qe": "Find the average of the five numbers: 78, 80, 82, 84, and 86.",
@@ -230,24 +230,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Simple interest diseases — Monocyclic diseases lack significant secondary spread within the same season and behave mathematically like simple inter.\nStatement II: Polygenic, race-nonspecific, durable — Horizontal resistance is governed by multiple minor genes (polygenic), acts uniformly against all pathogen races (race-n.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Simple interest diseases — Monocyclic diseases lack significant secondary spread within the same season and behave mathematically like simple inter।\nकथन II: Polygenic, race-nonspecific, durable — Horizontal resistance is governed by multiple minor genes (polygenic), acts uniformly against all pathogen races (race-n।",
+      "sec": "Part I · Seed Science",
+      "qe": "According to the India State of Forest Report (ISFR 2023, published Dec 2024 by Forest Survey of India, Dehradun), India's combined Total Forest and Tree Cover reached approximately:",
+      "qh": "According to the India State of Forest Report (ISFR 2023, published Dec 2024 by Forest Survey of India, Dehradun), India's combined Total Forest and Tree Cover reached approximately:",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "18.50% of geographical area",
+        "25.17% of geographical area (8,27,357 sq km: 21.76% forest + 3.41% tree cover)",
+        "33.00% of geographical area",
+        "41.20% of geographical area"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "18.50% of geographical area",
+        "25.17% of geographical area (8,27,357 sq km: 21.76% forest + 3.41% tree cover)",
+        "33.00% of geographical area",
+        "41.20% of geographical area"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "ISFR 2023 (18th biennial report) recorded 25.17% combined Forest + Tree Cover (21.76% Forest Cover + 3.41% Tree Cover), up 1,445 sq km over ISFR 2021.",
+      "eh": "ISFR 2023 (18th biennial report) recorded 25.17% combined Forest + Tree Cover (21.76% Forest Cover + 3.41% Tree Cover), up 1,445 sq km over ISFR 2021."
     },
     {
       "qe": "A sum of Rs. 1760 is divided between Ram and Shyam in the ratio 3 : 5. Find Ram's share.",
@@ -370,24 +370,24 @@
       "sec": "Part I · Agri Econ / Ext / Engg"
     },
     {
-      "qe": "Evaluate the following two statements (Soil Science):\nStatement I: Pooling F2 seeds of many crosses in bulk — Composite Cross pools F2 seeds from numerous diallel crosses and advances the bulk over many generations under natural s.\nStatement II: Adults scrape chlorophyll and grubs mine — Spiny blue-black adult beetles scrape upper leaf chlorophyll leaving parallel white streaks, while grubs mine between ep.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Soil Science):\nकथन I: Pooling F2 seeds of many crosses in bulk — Composite Cross pools F2 seeds from numerous diallel crosses and advances the bulk over many generations under natural s।\nकथन II: Adults scrape chlorophyll and grubs mine — Spiny blue-black adult beetles scrape upper leaf chlorophyll leaving parallel white streaks, while grubs mine between ep।",
+      "sec": "Part I · Soil Science",
+      "qe": "The biochemical Tetrazolium (TZ) test assesses seed viability rapidly by detecting dehydrogenase enzyme activity, which reduces colorless 2,3,5-TTC into red:",
+      "qh": "टेट्राज़ोलियम (TZ) जैव-रासायनिक परीक्षण जीवित बीजों में डिहाइड्रोजिनेज एंजाइम की सक्रियता मापता है, जो रंगहीन 2,3,5-TTC को किस लाल यौगिक में अपचयित करता है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Indophenol acetate",
+        "Methylene blue dye",
+        "Triphenyl formazan",
+        "Anthocyanin chloride"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "इंडोफिनॉल एसिटेट",
+        "मेथिलीन ब्लू रंजक",
+        "ट्राइफेनिल फॉर्मेज़न",
+        "एंथोसायनिन क्लोराइड"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Soil Science curriculum.",
-      "eh": "दोनों कथन Soil Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Soil Science"
+      "a": 2,
+      "ee": "Living respiring embryo tissues contain active dehydrogenases that reduce 2,3,5-triphenyl tetrazolium chloride (colorless) to insoluble red triphenyl formazan.",
+      "eh": "जीवित भ्रूण ऊतकों का डिहाइड्रोजिनेज एंजाइम रंगहीन TTC को लाल अघुलनशील ट्राइफेनिल फॉर्मेज़न में बदल देता है।"
     },
     {
       "qe": "Evaluate the algebraic expression: (45 + 34)² − (45 − 34)².",
@@ -430,24 +430,24 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "Evaluate the following two statements (Agri Econ / Ext / Engg):\nStatement I: Polygenic, race-nonspecific, durable — Horizontal resistance is governed by multiple minor genes (polygenic), acts uniformly against all pathogen races (race-n.\nStatement II: Switzerland — ISTA (founded 1924).",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Econ / Ext / Engg):\nकथन I: Polygenic, race-nonspecific, durable — Horizontal resistance is governed by multiple minor genes (polygenic), acts uniformly against all pathogen races (race-n।\nकथन II: Switzerland — ISTA (founded 1924)।",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Which antibiotic is commercially recommended in India for controlling bacterial plant diseases such as citrus canker, bacterial blight of rice, and black arm of cotton?",
+      "qh": "भारत में सिट्रस कैंकर, धान के जीवाणु झुलसा और कपास के ब्लैक आर्म जैसे जीवाणु रोगों के नियंत्रण हेतु कौन सा प्रतिजैविक (Antibiotic) अनुशंसित है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Validamycin fungal inhibitor",
+        "Aureofungin antifungal spray",
+        "Streptocycline bactericide",
+        "Kasugamycin blast fungicide"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "वैलिडामाइसिन कवक अवरोधक",
+        "ऑरियोफंगिन कवकनाशी छिड़काव",
+        "स्ट्रेप्टोसाइक्लिन जीवाणुनाशी",
+        "कासुगामाइसिन ब्लास्ट कवकनाशी"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Agri Econ / Ext / Engg curriculum.",
-      "eh": "दोनों कथन Agri Econ / Ext / Engg पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "a": 2,
+      "ee": "Streptocycline (90% streptomycin sulphate + 10% tetracycline) inhibits bacterial protein synthesis; validamycin targets Rhizoctonia sheath blight and kasugamycin targets rice blast.",
+      "eh": "स्ट्रेप्टोसाइक्लिन (स्ट्रेप्टोमाइसिन + टेट्रासाइक्लिन) जीवाणु रोगों हेतु प्रयुक्त होता है; वैलिडामाइसिन शीथ ब्लाइट व कासुगामाइसिन ब्लास्ट हेतु है।"
     },
     {
       "qe": "What is 30% of 3000?",
@@ -570,24 +570,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Host R-gene meets pathogen Avr-gene'?",
-      "qh": "Seed Science के संदर्भ में 'Host R-gene meets pathogen Avr-gene' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "A sum of Rs. 1260 is divided between Ram and Shyam in the ratio 5 : 9. Find Ram's share.",
+      "qh": "Rs. 1260 की राशि को राम और श्याम के बीच 5 : 9 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
       "oe": [
-        "SEED SCIENCE · NOTE 01",
-        "Hypothecation: movable asset (standing crop, tractor, cattle) stays in borrower's possession; Pledge: movable asset (gold, warehouse re",
-        "Ethephon/Ethrel)",
-        "In Flor's gene-for-gene model, resistance (incompatibility) requires a matching dominant resistance gene (R) in the host and dominant a"
+        "Rs. 810",
+        "Rs. 360",
+        "Rs. 450",
+        "Rs. 540"
       ],
       "oh": [
-        "SEED SCIENCE · NOTE 01",
-        "Hypothecation: movable asset (standing crop, tractor, cattle) stays in borrower's possession; Pledge: movable asset (gold, warehouse re",
-        "Ethephon/Ethrel)",
-        "In Flor's gene-for-gene model, resistance (incompatibility) requires a matching dominant resistance gene (R) in the host and dominant a"
+        "Rs. 810",
+        "Rs. 360",
+        "Rs. 450",
+        "Rs. 540"
       ],
-      "a": 3,
-      "ee": "Verified fact: Host R-gene meets pathogen Avr-gene — In Flor's gene-for-gene model, resistance (incompatibility) requires a matching dominant resistance gene (R) in the host and dominant avirulence gene (Avr) in the pathogen.",
-      "eh": "सत्यापित तथ्य: Host R-gene meets pathogen Avr-gene — In Flor's gene-for-gene model, resistance (incompatibility) requires a matching dominant resistance gene (R) in the host and dominant avirulence gene (Avr) in the pathogen.",
-      "sec": "Part I · Seed Science"
+      "a": 2,
+      "ee": "Ram's share = (5/(5+9)) × 1260 = Rs. 450.",
+      "eh": "राम का हिस्सा = (5/14) × 1260 = Rs. 450।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 39 m long and 65 m wide. What is its area (in sq. m)?",
@@ -750,24 +750,24 @@
       "sec": "Part I · Horticulture"
     },
     {
-      "qe": "In Genetics & Breeding, which statement accurately describes 'Destructive Insects and Pests Act, 1914'?",
-      "qh": "Genetics & Breeding के संदर्भ में 'Destructive Insects and Pests Act, 1914' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "An agricultural sprayer is marked at Rs. 900 and sold at a discount of 5%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 900 है और इसे 5% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "The Destructive Insects and Pests (DIP) Act, 1914 is the statutory foundation for domestic and international plant quarantine in India.",
-        "Albuminous caryopsis,",
-        "Infective juveniles (IJs) enter insect spiracles/anus and release Xenorhabdus (Steinernema) or Photorhabdus (Heterorhabditis), causing ",
-        "Alfalfa leafcutter bee (Megachile rotundata) and Alkali bee (Nomia melanderi) efficiently trip alfalfa flowers; Blastophaga psenes poll"
+        "Rs. 855",
+        "Rs. 825",
+        "Rs. 895",
+        "Rs. 875"
       ],
       "oh": [
-        "The Destructive Insects and Pests (DIP) Act, 1914 is the statutory foundation for domestic and international plant quarantine in India.",
-        "Albuminous caryopsis,",
-        "Infective juveniles (IJs) enter insect spiracles/anus and release Xenorhabdus (Steinernema) or Photorhabdus (Heterorhabditis), causing ",
-        "Alfalfa leafcutter bee (Megachile rotundata) and Alkali bee (Nomia melanderi) efficiently trip alfalfa flowers; Blastophaga psenes poll"
+        "Rs. 855",
+        "Rs. 825",
+        "Rs. 895",
+        "Rs. 875"
       ],
       "a": 0,
-      "ee": "Verified fact: Destructive Insects and Pests Act, 1914 — The Destructive Insects and Pests (DIP) Act, 1914 is the statutory foundation for domestic and international plant quarantine in India.",
-      "eh": "सत्यापित तथ्य: Destructive Insects and Pests Act, 1914 — The Destructive Insects and Pests (DIP) Act, 1914 is the statutory foundation for domestic and international plant quarantine in India.",
-      "sec": "Part I · Genetics & Breeding"
+      "ee": "SP = MP × (100 − 5)/100 = 900 × 95/100 = Rs. 855.",
+      "eh": "विक्रय मूल्य = 900 × 95/100 = Rs. 855।"
     },
     {
       "qe": "What is the unit digit of (22)^62?",
@@ -870,24 +870,24 @@
       "sec": "Part I · Genetics & Breeding"
     },
     {
-      "qe": "In Horticulture, which statement accurately describes 'Hypothecation'?",
-      "qh": "Horticulture के संदर्भ में 'Hypothecation' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Horticulture",
+      "qe": "Find the average of the five numbers: 55, 58, 61, 64, and 67.",
+      "qh": "पाँच संख्याओं 55, 58, 61, 64 और 67 का औसत ज्ञात कीजिए।",
       "oe": [
-        "15, 31, 48, 66,",
-        "Hypothecation: movable asset (standing crop, tractor, cattle) stays in borrower's possession; Pledge: movable asset (gold, warehouse re",
-        "CCC (Cycocel) is an anti-gibberellin growth retardant that reduces internode length, thickens culms, and prevents lodging in high-input",
-        "PMA, ABA, and atrazine (low dose) are metabolic stomata-closing antitranspirants; Mobileaf/hexadecanol/silicone are film-forming; Kaoli"
+        "58",
+        "67",
+        "61",
+        "64"
       ],
       "oh": [
-        "15, 31, 48, 66,",
-        "Hypothecation: movable asset (standing crop, tractor, cattle) stays in borrower's possession; Pledge: movable asset (gold, warehouse re",
-        "CCC (Cycocel) is an anti-gibberellin growth retardant that reduces internode length, thickens culms, and prevents lodging in high-input",
-        "PMA, ABA, and atrazine (low dose) are metabolic stomata-closing antitranspirants; Mobileaf/hexadecanol/silicone are film-forming; Kaoli"
+        "58",
+        "67",
+        "61",
+        "64"
       ],
-      "a": 1,
-      "ee": "Verified fact: Hypothecation — Hypothecation: movable asset (standing crop, tractor, cattle) stays in borrower's possession; Pledge: movable asset (gold, warehouse receipt) is handed to lender; Mortgage: immovable property (land).",
-      "eh": "सत्यापित तथ्य: Hypothecation — Hypothecation: movable asset (standing crop, tractor, cattle) stays in borrower's possession; Pledge: movable asset (gold, warehouse receipt) is handed to lender; Mortgage: immovable property (land).",
-      "sec": "Part I · Horticulture"
+      "a": 2,
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 61.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 61।"
     },
     {
       "qe": "Find the average of the five numbers: 57, 59, 61, 63, and 65.",
@@ -1030,24 +1030,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "In Genetics & Breeding, which statement accurately describes '(commercial form'?",
-      "qh": "Genetics & Breeding के संदर्भ में '(commercial form' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Which of the following statements accurately describes 'Mallika' in CUET PG Agriculture?",
+      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'मल्लिका' के बारे में कौन-सा कथन सही है?",
       "oe": [
-        "IMSCS prescribes",
-        "SOS3 (Ca²⁺ sensor) activates SOS2 (kinase), which phosphorylates SOS1 (plasma membrane Na⁺/H⁺ antiporter) to efflux Na⁺; NHX1 sequester",
-        "Hot-Air Oven Method (ISTA",
-        "Ethephon/Ethrel)"
+        "Famous mango crosses: Amrapali = Dashehari × Neelum (DNA); Mallika = Neelum × Dashehari (NDM); Ratna = Neelum × Alphonso; Sindhu = Ratna × A",
+        "Mrig bahar (flowering June–July, harvest Nov–Jan) avoids summer drought and fruit-fly peaks; Ambe bahar flowers Jan–Feb; Hasta bahar flowers",
+        "Karl Pearson's empirical relation: Mode = 3 Median − 2 Mean (or Mean − Mode = 3(Mean − Median)).",
+        "Ethylene (synthesized from methionine via SAM -> ACC -> C2H4) mediates triple response, fruit ripening, leaf abscission, and female flowerin"
       ],
       "oh": [
-        "IMSCS prescribes",
-        "SOS3 (Ca²⁺ sensor) activates SOS2 (kinase), which phosphorylates SOS1 (plasma membrane Na⁺/H⁺ antiporter) to efflux Na⁺; NHX1 sequester",
-        "Hot-Air Oven Method (ISTA",
-        "Ethephon/Ethrel)"
+        "आम्रपाली = दशहरी × नीलम, मल्लिका = नीलम × दशहरी (उच्च विटामिन A), रत्ना = नीलम × अल्फांसो तथा सिंधु = रत्ना × अल्फांसो (बीज-रहित)।",
+        "मृग बहार (पुष्पन जून–जुलाई, तुड़ाई नवंबर–जनवरी) में सर्वोत्तम गुणवत्ता व न्यूनतम फल मक्खी प्रकोप होता है।",
+        "कार्ल पियर्सन का आनुभविक संबंध: बहुलक (Mode) = 3 माध्यिका − 2 माध्य।",
+        "एथिलीन (मेथियोनीन -> SAM -> ACC पथ) गैसीय हार्मोन है जो ट्रिपल रिस्पॉन्स, फल पकने व विलगन को नियंत्रित करता है।"
       ],
-      "a": 3,
-      "ee": "Verified fact: (commercial form — Ethephon/Ethrel)",
-      "eh": "सत्यापित तथ्य: (commercial form — Ethephon/Ethrel)",
-      "sec": "Part I · Genetics & Breeding"
+      "a": 0,
+      "ee": "Mallika: Famous mango crosses: Amrapali = Dashehari × Neelum (DNA); Mallika = Neelum × Dashehari (NDM); Ratna = Neelum × Alphonso; Sindhu = Ratna × Alphonso (seedless).",
+      "eh": "मल्लिका: आम्रपाली = दशहरी × नीलम, मल्लिका = नीलम × दशहरी (उच्च विटामिन A), रत्ना = नीलम × अल्फांसो तथा सिंधु = रत्ना × अल्फांसो (बीज-रहित)।"
     },
     {
       "qe": "What is 18% of 2300?",
@@ -1090,24 +1090,24 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "In Plant Physiology, which statement accurately describes '(Epistasis))'?",
-      "qh": "Plant Physiology के संदर्भ में '(Epistasis))' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which insect order is strictly carnivorous in both aquatic naiad (with an extensible prehensile labial mask) and aerial adult stages, acting as valuable crop-field predators?",
+      "qh": "कौन सा कीट गण जलीय नैयैड (प्रसारणीय लेबियल मास्क युक्त) और वयस्क दोनों अवस्थाओं में पूर्णतः मांसाहारी व फसल-क्षेत्र का उपयोगी परभक्षी है?",
       "oe": [
-        "Integrate ICAR",
-        "(25/100) × 350 =",
-        "(10/100) × 950 =",
-        "F7 launches the"
+        "Ephemeroptera",
+        "Odonata",
+        "Plecoptera",
+        "Trichoptera"
       ],
       "oh": [
-        "Integrate ICAR",
-        "(25/100) × 350 =",
-        "(10/100) × 950 =",
-        "F7 launches the"
+        "एफिमेरोप्टेरा",
+        "ओडोनेटा",
+        "प्लेकोप्टेरा",
+        "ट्राइकोप्टेरा"
       ],
-      "a": 0,
-      "ee": "Verified fact: (Epistasis)) — Integrate ICAR",
-      "eh": "सत्यापित तथ्य: (Epistasis)) — Integrate ICAR",
-      "sec": "Part I · Plant Physiology"
+      "a": 1,
+      "ee": "Odonata (dragonflies and damselflies) have large compound eyes, nodus in wings, and predatory aquatic naiads with a hinged labial mask.",
+      "eh": "ओडोनेटा (ड्रैगनफ्लाई व डैम्सलफ्लाई) के नैयैड में शिकार पकड़ने हेतु लेबियल मास्क होता है और वयस्क उड़ते कीटों के उत्कृष्ट परभक्षी हैं।"
     },
     {
       "qe": "Find the average of the five numbers: 66, 68, 70, 72, and 74.",
@@ -1130,24 +1130,24 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "qe": "Evaluate the following two statements (Agronomy):\nStatement I: Rachis elongation and berry enlargement — GA3 elongates grape clusters (reducing compactness and rot) and enlarges seedless berries via cell elongation and divisi.\nStatement II: Jabalpur, Madhya Pradesh — ICAR–DWR is located at Jabalpur (MP); CIAE is at Bhopal (MP), CRIDA at Hyderabad, and CSSRI/IIWBR at Karnal..",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agronomy):\nकथन I: Rachis elongation and berry enlargement — GA3 elongates grape clusters (reducing compactness and rot) and enlarges seedless berries via cell elongation and divisi।\nकथन II: Jabalpur, Madhya Pradesh — ICAR–DWR is located at Jabalpur (MP); CIAE is at Bhopal (MP), CRIDA at Hyderabad, and CSSRI/IIWBR at Karnal.।",
+      "sec": "Part I · Agronomy",
+      "qe": "In Agronomy, which statement accurately describes 'Potassium and chloride ions'?",
+      "qh": "Agronomy के संदर्भ में 'Potassium and chloride ions' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Humus has the highest CEC (150–300 cmol(p+)/kg), followed by vermiculite (100–150), montmorillonite (80–100), illite (15–40), and kaoli",
+        "Convergent improvement (or simultaneous backcrossing followed by intercrossing the two improved lines) pyramids multiple traits into th",
+        "ABA raises cytosolic Ca²⁺ in guard cells, opening anion (Cl⁻/malate) and outward K⁺ channels; solute efflux lowers turgor and closes th",
+        "Genomic Selection fits all genome-wide SNPs simultaneously in a prediction model trained on a phenotyped training population to estimat"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Humus has the highest CEC (150–300 cmol(p+)/kg), followed by vermiculite (100–150), montmorillonite (80–100), illite (15–40), and kaoli",
+        "Convergent improvement (or simultaneous backcrossing followed by intercrossing the two improved lines) pyramids multiple traits into th",
+        "ABA raises cytosolic Ca²⁺ in guard cells, opening anion (Cl⁻/malate) and outward K⁺ channels; solute efflux lowers turgor and closes th",
+        "Genomic Selection fits all genome-wide SNPs simultaneously in a prediction model trained on a phenotyped training population to estimat"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Agronomy curriculum.",
-      "eh": "दोनों कथन Agronomy पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "a": 2,
+      "ee": "Verified fact: Potassium and chloride ions — ABA raises cytosolic Ca²⁺ in guard cells, opening anion (Cl⁻/malate) and outward K⁺ channels; solute efflux lowers turgor and closes the stomatal pore.",
+      "eh": "सत्यापित तथ्य: Potassium and chloride ions — ABA raises cytosolic Ca²⁺ in guard cells, opening anion (Cl⁻/malate) and outward K⁺ channels; solute efflux lowers turgor and closes the stomatal pore."
     },
     {
       "qe": "Evaluate the algebraic expression: (39 + 6)² − (39 − 6)².",
@@ -1170,24 +1170,24 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes '18–20 kg/ha; 60×20 cm'?",
-      "qh": "Soil Science के संदर्भ में '18–20 kg/ha; 60×20 cm' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "In fungicide resistance management (FRAC guidelines), why do single-site systemic fungicides (e.g., strobilurins, metalaxyl, benzimidazoles) face MUCH higher resistance risk than mancozeb or copper?",
+      "qh": "कवकनाशी प्रतिरोध प्रबंधन (FRAC) में, एकल-स्थल सर्वांगी कवकनाशियों (स्ट्रोबिलुरिन, मेटालैक्सिल) में मैनकोजेब या कॉपर की तुलना में प्रतिरोध का जोखिम अधिक क्यों होता है?",
       "oe": [
-        "F7 launches the",
-        "Integrate ICAR",
-        "Grain maize requires 18–20 kg/ha seed at 60×20 cm (~83,333 plants/ha); fodder maize requires 40–50 kg/ha.",
-        "WHEAT, BARLEY,"
+        "They degrade faster in soil",
+        "They lack foliar rainfastness",
+        "Single point mutation confers resistance",
+        "They stimulate spore germination"
       ],
       "oh": [
-        "F7 launches the",
-        "Integrate ICAR",
-        "Grain maize requires 18–20 kg/ha seed at 60×20 cm (~83,333 plants/ha); fodder maize requires 40–50 kg/ha.",
-        "WHEAT, BARLEY,"
+        "वे मिट्टी में तेजी से नष्ट होते हैं",
+        "उनमें वर्षा-प्रतिरोधकता कम होती है",
+        "एकल बिंदु उत्परिवर्तन से प्रतिरोध आ जाता है",
+        "वे बीजाणु अंकुरण को बढ़ाते हैं"
       ],
       "a": 2,
-      "ee": "Verified fact: 18–20 kg/ha; 60×20 cm — Grain maize requires 18–20 kg/ha seed at 60×20 cm (~83,333 plants/ha); fodder maize requires 40–50 kg/ha.",
-      "eh": "सत्यापित तथ्य: 18–20 kg/ha; 60×20 cm — Grain maize requires 18–20 kg/ha seed at 60×20 cm (~83,333 plants/ha); fodder maize requires 40–50 kg/ha.",
-      "sec": "Part I · Soil Science"
+      "ee": "Single-site fungicides target one specific enzyme/receptor, so a single target-gene point mutation renders the pathogen resistant; multi-site fungicides (mancozeb, copper) disrupt multiple enzymes simultaneously.",
+      "eh": "एकल-स्थल कवकनाशी एक ही एंजाइम पर कार्य करते हैं, अतः एकल जीन उत्परिवर्तन से प्रतिरोध उत्पन्न हो जाता है; बहु-स्थल कवकनाशी अनेक एंजाइम रोकते हैं।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 77 m long and 18 m wide. What is its area (in sq. m)?",
@@ -1310,24 +1310,24 @@
       "sec": "Part I · Entomology"
     },
     {
-      "qe": "Which Seed Science concept or standard is correctly defined as: \"Thumb Rule: Storage\"?",
-      "qh": "Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Thumb Rule: Storage\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "Find the Simple Interest on Rs. 14000 at 8% per annum for 6 years.",
+      "qh": "Rs. 14000 पर 8% वार्षिक ब्याज की दर से 6 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
-        "RABI CEREALS & PULSES",
-        "SAFE GODOWN STORAGE & SANITATION",
-        "Coleoptera",
-        "Lower capital cost and zero power dependence"
+        "Rs. 7840",
+        "Rs. 6840",
+        "Rs. 6670",
+        "Rs. 6720"
       ],
       "oh": [
-        "RABI CEREALS & PULSES",
-        "SAFE GODOWN STORAGE & SANITATION",
-        "Coleoptera",
-        "Lower capital cost and zero power dependence"
+        "Rs. 7840",
+        "Rs. 6840",
+        "Rs. 6670",
+        "Rs. 6720"
       ],
-      "a": 1,
-      "ee": "Correct answer: SAFE GODOWN STORAGE & SANITATION (Thumb Rule: Storage).",
-      "eh": "सही उत्तर: SAFE GODOWN STORAGE & SANITATION (Thumb Rule: Storage)।",
-      "sec": "Part I · Seed Science"
+      "a": 3,
+      "ee": "SI = (P × R × T)/100 = (14000 × 8 × 6)/100 = Rs. 6720.",
+      "eh": "साधारण ब्याज = (14000 × 8 × 6)/100 = Rs. 6720।"
     },
     {
       "qe": "A sum of Rs. 1400 is divided between Ram and Shyam in the ratio 3 : 5. Find Ram's share.",
@@ -1350,24 +1350,24 @@
       "sec": "Part I · Horticulture"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Competition) — Integrate ICAR.\nStatement II: Gerbera (Gerbera jamesonii) — Gerbera is harvested by pulling (not cutting) stems when 2 outer whorls of disc florets show pollen; its crown must sit .",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Competition) — Integrate ICAR।\nकथन II: Gerbera (Gerbera jamesonii) — Gerbera is harvested by pulling (not cutting) stems when 2 outer whorls of disc florets show pollen; its crown must sit ।",
+      "sec": "Part I · Seed Science",
+      "qe": "A rectangular agricultural seed plot is 81 m long and 29 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 81 मीटर और चौड़ाई 29 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "2430 sq. m",
+        "2349 sq. m",
+        "2320 sq. m",
+        "220 sq. m"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "2430 sq. m",
+        "2349 sq. m",
+        "2320 sq. m",
+        "220 sq. m"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "Area of rectangle = Length × Breadth = 81 × 29 = 2349 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 81 × 29 = 2349 वर्ग मीटर।"
     },
     {
       "qe": "Find the average of the five numbers: 186, 187, 188, 189, and 190.",

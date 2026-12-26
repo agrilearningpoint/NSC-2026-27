@@ -90,24 +90,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Which Seed Science concept or standard is correctly defined as: \"Trichogramma spp. (Hymenoptera: Trichogrammatidae) are tiny wasp egg parasitoids mass-reared on Corcyra cephalonica eggs and distributed as Trich\"?",
-      "qh": "Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Trichogramma spp. (Hymenoptera: Trichogrammatidae) are tiny wasp egg parasitoids mass-reared on Corcyra cephalonica eggs and distributed as Trich\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "Person A can complete a field survey in 10 days and Person B can complete it in 40 days. In how many days will they complete it working together?",
+      "qh": "व्यक्ति A एक कार्य को 10 दिनों में और B उसे 40 दिनों में पूरा करता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
       "oe": [
-        "F4–F5 replicated progeny testing",
-        "sentence",
-        "number series",
-        "Egg endoparasitoids"
+        "12 days",
+        "6 days",
+        "10 days",
+        "8 days"
       ],
       "oh": [
-        "F4–F5 replicated progeny testing",
-        "sentence",
-        "number series",
-        "Egg endoparasitoids"
+        "12 days",
+        "6 days",
+        "10 days",
+        "8 days"
       ],
       "a": 3,
-      "ee": "Correct answer: Egg endoparasitoids (Trichogramma spp. (Hymenoptera: Trichogrammatidae) are tiny wasp egg parasitoids mass-reared on Corcyra cephalonica eggs and distributed as Tricho-cards.).",
-      "eh": "सही उत्तर: Egg endoparasitoids (Trichogramma spp. (Hymenoptera: Trichogrammatidae) are tiny wasp egg parasitoids mass-reared on Corcyra cephalonica eggs and distributed as Tricho-cards.)।",
-      "sec": "Part I · Seed Science"
+      "ee": "Combined time = (A × B)/(A + B) = (10 × 40)/(10 + 40) = 8 days.",
+      "eh": "कुल समय = (10 × 40)/(10 + 40) = 8 दिन।"
     },
     {
       "qe": "Find the average of the five numbers: 73, 74, 75, 76, and 77.",
@@ -170,24 +170,24 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "Which Plant Physiology concept or standard is correctly defined as: \"-200%: Cropping Intensity = (Gross Cropped Area / Net\"?",
-      "qh": "Plant Physiology की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"-200%: Cropping Intensity = (Gross Cropped Area / Net\"?",
+      "sec": "Part I · Plant Physiology",
+      "qe": "The Emerson Enhancement Effect (1957)—where simultaneous illumination with red light (650 nm) and far-red light (>680 nm) yields a higher photosynthetic rate than the sum of both wavelengths separately—provided the first direct proof of:",
+      "qh": "इमर्सन संवर्धन प्रभाव (1957)—जिसमें लाल (650 nm) व सुदूर-लाल (>680 nm) प्रकाश एक साथ देने पर प्रकाश-संश्लेषण दर उनके अलग योग से अधिक होती है—ने किसका प्रथम प्रमाण दिया?",
       "oe": [
-        "Agri Quiz World Points",
-        "Diagram 1.1",
-        "Superoxide dismutase (SOD)",
-        "Adventitious shoot formation"
+        "Dark reaction Calvin cycle",
+        "Two cooperating photosystems",
+        "C4 Kranz leaf anatomy",
+        "Photorespiratory CO2 release"
       ],
       "oh": [
-        "Agri Quiz World Points",
-        "Diagram 1.1",
-        "Superoxide dismutase (SOD)",
-        "Adventitious shoot formation"
+        "अप्रकाशीय कैल्विन चक्र का",
+        "दो सहयोगी प्रकाश-तंत्रों का",
+        "C4 क्रैंज पर्ण शारीरिकी का",
+        "प्रकाश-श्वसन CO2 निष्कासन का"
       ],
-      "a": 0,
-      "ee": "Correct answer: Agri Quiz World Points (-200%: Cropping Intensity = (Gross Cropped Area / Net).",
-      "eh": "सही उत्तर: Agri Quiz World Points (-200%: Cropping Intensity = (Gross Cropped Area / Net)।",
-      "sec": "Part I · Plant Physiology"
+      "a": 1,
+      "ee": "Emerson's red drop (>680 nm) and enhancement effect proved that two distinct pigment systems (PS-I absorbing up to 700 nm and PS-II up to 680 nm) operate in series.",
+      "eh": "इमर्सन के रेड ड्रॉप और संवर्धन प्रभाव ने सिद्ध किया कि प्रकाश-संश्लेषण में दो भिन्न प्रकाश-तंत्र (PS-I व PS-II) श्रेणीक्रम में कार्य करते हैं।"
     },
     {
       "qe": "What is the unit digit of (13)^23?",
@@ -290,24 +290,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Saltation movement — Wind erosion modes: Saltation (0.1–0.5 mm, 50–75% of loss, triggers both suspension and creep), Surface creep (>0.5 mm, .\nStatement II: Adventitious shoot formation — High cytokinin:auxin induces caulogenesis (shoot differentiation); high auxin:cytokinin induces rhizogenesis (rooting); .",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Saltation movement — Wind erosion modes: Saltation (0.1–0.5 mm, 50–75% of loss, triggers both suspension and creep), Surface creep (>0.5 mm, ।\nकथन II: Adventitious shoot formation — High cytokinin:auxin induces caulogenesis (shoot differentiation); high auxin:cytokinin induces rhizogenesis (rooting); ।",
+      "sec": "Part I · Seed Science",
+      "qe": "Under the Mission for Integrated Development of Horticulture (MIDH), what is the Centre:State funding ratio for General States vs. North-Eastern & Himalayan States?",
+      "qh": "Under the Mission for Integrated Development of Horticulture (MIDH), what is the Centre:State funding ratio for General States vs. North-Eastern & Himalayan States?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "60:40 for General States | 90:10 for NE & Himalayan States (100% UTs)",
+        "50:50 for General States | 75:25 for NE States",
+        "85:15 for all states uniformly",
+        "40:60 for General States | 60:40 for NE States"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "60:40 for General States | 90:10 for NE & Himalayan States (100% UTs)",
+        "50:50 for General States | 75:25 for NE States",
+        "85:15 for all states uniformly",
+        "40:60 for General States | 60:40 for NE States"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "MIDH (incorporating NHM, HMNEH, NHB, CDB, CIH) follows 60:40 (General), 90:10 (NE & Himalayan), and 100% (UTs & national agencies like NHB/CDB).",
+      "eh": "MIDH (incorporating NHM, HMNEH, NHB, CDB, CIH) follows 60:40 (General), 90:10 (NE & Himalayan), and 100% (UTs & national agencies like NHB/CDB)."
     },
     {
       "qe": "Find the average of the five numbers: 39, 42, 45, 48, and 51.",
@@ -330,24 +330,24 @@
       "sec": "Part I · Agri Econ / Ext / Engg"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'Diagram 1.1'?",
-      "qh": "Soil Science के संदर्भ में 'Diagram 1.1' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "Which parasitic weed of sorghum and pearl millet is stimulated to germinate ONLY by strigolactone exudates released from host cereal roots?",
+      "qh": "ज्वार और बाजरे का कौन सा परजीवी खरपतवार केवल पोषी अनाज की जड़ों से निकलने वाले स्ट्राइगोलैक्टोन रसायनों से ही अंकुरित होता है?",
       "oe": [
-        "Ovule-to-Seed Development & Ploidy Map — Maize vs. Arabidopsis (Integuments 2n,",
-        "In Split-Plot Design, sub-plot treatments and Main × Sub interactions are tested against a smaller Error (b) with higher df, giving hig",
-        ".docx is Word, .xlsx is",
-        "UN declared 2023 as"
+        "Striga asiatica",
+        "Cuscuta chinensis",
+        "Orobanche aegyptiaca",
+        "Eichhornia crassipes"
       ],
       "oh": [
-        "Ovule-to-Seed Development & Ploidy Map — Maize vs. Arabidopsis (Integuments 2n,",
-        "In Split-Plot Design, sub-plot treatments and Main × Sub interactions are tested against a smaller Error (b) with higher df, giving hig",
-        ".docx is Word, .xlsx is",
-        "UN declared 2023 as"
+        "स्ट्राइगा एशियाटिका",
+        "कस्कुटा चाइनेंसिस",
+        "ओरोबैंकी इजिप्टियाका",
+        "आइकोर्निया क्रैसिपस"
       ],
       "a": 0,
-      "ee": "Verified fact: Diagram 1.1 — Ovule-to-Seed Development & Ploidy Map — Maize vs. Arabidopsis (Integuments 2n,",
-      "eh": "सत्यापित तथ्य: Diagram 1.1 — Ovule-to-Seed Development & Ploidy Map — Maize vs. Arabidopsis (Integuments 2n,",
-      "sec": "Part I · Soil Science"
+      "ee": "Striga (witchweed, partial root parasite) requires host-derived strigolactones to break dormancy; trap crops like cotton, soybean, or Desmodium induce suicidal germination.",
+      "eh": "स्ट्राइगा (आंशिक जड़ परजीवी) पोषी जड़ों के स्ट्राइगोलैक्टोन से अंकुरित होता है; कपास या डेस्मोडियम जैसी ट्रैप फसलें इसका आत्मघाती अंकुरण कराती हैं।"
     },
     {
       "qe": "Find the average of the five numbers: 17, 19, 21, 23, and 25.",
@@ -370,24 +370,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Genetics & Breeding):\nStatement I: docx — .docx is Word, .xlsx is.\nStatement II: Sub-plot and interaction effects — In Split-Plot Design, sub-plot treatments and Main × Sub interactions are tested against a smaller Error (b) with higher.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Genetics & Breeding):\nकथन I: docx — .docx is Word, .xlsx is।\nकथन II: Sub-plot and interaction effects — In Split-Plot Design, sub-plot treatments and Main × Sub interactions are tested against a smaller Error (b) with higher।",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Engel's Law of family expenditure, widely tested in agricultural economics, states that as household income increases, the percentage (proportion) of total income spent on food:",
+      "qh": "कृषि अर्थशास्त्र में प्रसिद्ध 'एंजेल का नियम' बताता है कि जैसे-जैसे पारिवारिक आय बढ़ती है, कुल आय में से भोजन पर व्यय होने वाला प्रतिशत (अनुपात):",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Increases proportionally",
+        "Decreases progressively",
+        "Remains strictly constant",
+        "First falls then rises"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "आनुपातिक रूप से बढ़ता है",
+        "क्रमशः घटता जाता है",
+        "बिल्कुल स्थिर रहता है",
+        "पहले घटकर फिर बढ़ता है"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Genetics & Breeding curriculum.",
-      "eh": "दोनों कथन Genetics & Breeding पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Genetics & Breeding"
+      "a": 1,
+      "ee": "Engel's Law (Ernst Engel, 1857): absolute food spending may rise, but the proportion (%) of income spent on food decreases as income rises because food has income elasticity < 1.",
+      "eh": "एंजेल के नियम के अनुसार आय बढ़ने पर भोजन पर कुल खर्च बढ़ सकता है, किंतु कुल आय का प्रतिशत हिस्सा घटता जाता है क्योंकि भोजन की आय लोच < 1 होती है।"
     },
     {
       "qe": "In Entomology, which statement accurately describes 'sentence'?",
@@ -510,24 +510,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Evaluate the following two statements (Static GK):\nStatement I: Pradesh).  •  Q18 — (B) Proline is the classic compatible osmolyte accumulated in.\nStatement II: hours.  •  Q9 — (B) Net discount = 20 + 10 − (20×10)/100 = 30 − 2 = 28%.  •.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Static GK):\nकथन I: Pradesh).  •  Q18 — (B) Proline is the classic compatible osmolyte accumulated in।\nकथन II: hours.  •  Q9 — (B) Net discount = 20 + 10 − (20×10)/100 = 30 − 2 = 28%.  •।",
+      "sec": "Part II · Static GK",
+      "qe": "Which body regulates India's National Pension System (NPS)?",
+      "qh": "Which body regulates India's National Pension System (NPS)?",
       "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "RBI",
+        "IRDAI",
+        "PFRDA",
+        "NABARD"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "RBI",
+        "IRDAI",
+        "PFRDA",
+        "NABARD"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Static GK curriculum.",
-      "eh": "दोनों कथन Static GK पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "a": 2,
+      "ee": "PFRDA is the statutory regulator for NPS and Atal Pension Yojana.",
+      "eh": "PFRDA is the statutory regulator for NPS and Atal Pension Yojana."
     },
     {
       "qe": "Evaluate the algebraic expression: (27 + 4)² − (27 − 4)².",

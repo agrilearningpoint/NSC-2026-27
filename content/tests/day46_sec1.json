@@ -170,24 +170,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Which Seed Science concept or standard is correctly defined as: \"Sequential anaerobic reduction follows standard redox potentials: O2 (~+400 mV) -> NO3- (+220 mV) -> Mn4+ (+200 mV) -> Fe3+ (+120 mV) -> SO4^2- (\"?",
-      "qh": "Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Sequential anaerobic reduction follows standard redox potentials: O2 (~+400 mV) -> NO3- (+220 mV) -> Mn4+ (+200 mV) -> Fe3+ (+120 mV) -> SO4^2- (\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is 16% of 3200?",
+      "qh": "3200 का 16% कितना होगा?",
       "oe": [
-        "Eublemma and Holcocera",
-        "number series",
-        "Burned lime (CaO)",
-        "O₂ → NO₃⁻ → Mn⁴⁺ → Fe³⁺ → SO₄²⁻"
+        "527",
+        "512",
+        "492",
+        "547"
       ],
       "oh": [
-        "Eublemma and Holcocera",
-        "number series",
-        "Burned lime (CaO)",
-        "O₂ → NO₃⁻ → Mn⁴⁺ → Fe³⁺ → SO₄²⁻"
+        "527",
+        "512",
+        "492",
+        "547"
       ],
-      "a": 3,
-      "ee": "Correct answer: O₂ → NO₃⁻ → Mn⁴⁺ → Fe³⁺ → SO₄²⁻ (Sequential anaerobic reduction follows standard redox potentials: O2 (~+400 mV) -> NO3- (+220 mV) -> Mn4+ (+200 mV) -> Fe3+ (+120 mV) -> SO4^2- (−150 mV) -> CO2/CH4 (−250 mV).).",
-      "eh": "सही उत्तर: O₂ → NO₃⁻ → Mn⁴⁺ → Fe³⁺ → SO₄²⁻ (Sequential anaerobic reduction follows standard redox potentials: O2 (~+400 mV) -> NO3- (+220 mV) -> Mn4+ (+200 mV) -> Fe3+ (+120 mV) -> SO4^2- (−150 mV) -> CO2/CH4 (−250 mV).)।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "16% of 3200 = (16/100) × 3200 = 512.",
+      "eh": "3200 × 16/100 = 512।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 22 m long and 44 m wide. What is its area (in sq. m)?",
@@ -210,24 +210,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Dehydrogenase activity — Soil dehydrogenase activity and microbial biomass carbon respond rapidly to organic matter retention and reduced disturb.\nStatement II: number series — 14, 29, 45, 62,.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Dehydrogenase activity — Soil dehydrogenase activity and microbial biomass carbon respond rapidly to organic matter retention and reduced disturb।\nकथन II: number series — 14, 29, 45, 62,।",
+      "sec": "Part I · Seed Science",
+      "qe": "On standard Indian (AISLUS/SLUSI) Land Capability maps, which colour coding correctly matches Class I, Class III, and Class VII lands respectively?",
+      "qh": "On standard Indian (AISLUS/SLUSI) Land Capability maps, which colour coding correctly matches Class I, Class III, and Class VII lands respectively?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Dark Green, Yellow, and Red",
+        "Dark Green, Light Grey, and Black",
+        "Yellow, Brown, and Dark Red",
+        "Light Green, Yellow, and Light Grey"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Dark Green, Yellow, and Red",
+        "Dark Green, Light Grey, and Black",
+        "Yellow, Brown, and Dark Red",
+        "Light Green, Yellow, and Light Grey"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "Standard Indian LCC map colours: Class I = Dark Green, Class II = Light Green, Class III = Yellow, Class IV = Brown, Class V = Light Grey, Class VI = Dark Grey, Class VII = Red, Class VIII = Dark Red/Black.",
+      "eh": "Standard Indian LCC map colours: Class I = Dark Green, Class II = Light Green, Class III = Yellow, Class IV = Brown, Class V = Light Grey, Class VI = Dark Grey, Class VII = Red, Class VIII = Dark Red/Black."
     },
     {
       "qe": "Calculate the Compound Interest on Rs. 11500 at 20% per annum compounded annually for 2 years.",
@@ -250,44 +250,44 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes '(SRR)'?",
-      "qh": "Seed Science के संदर्भ में '(SRR)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the formula used to compute Residual Sodium Carbonate (RSC) in irrigation water (concentrations in meq/L)?",
+      "qh": "What is the formula used to compute Residual Sodium Carbonate (RSC) in irrigation water (concentrations in meq/L)?",
       "oe": [
-        "2,4-D is a phenoxy synthetic auxin causing uncontrolled meristematic growth in dicots; Atrazine inhibits PS-II, Sulfosulfuron inhibits ",
-        "ICAR-IINRG (now ICAR-National Institute of Secondary Agriculture, NISA) is located at Namkum, Ranchi (Jharkhand); Central Bee Research ",
-        "Target 33% for self-",
-        "IMSCS prescribes"
+        "(CO3-- + HCO3-) - (Ca++ + Mg++)",
+        "Na+ / sqrt((Ca++ + Mg++) / 2)",
+        "(Cl- + SO4--) / EC",
+        "(Na+ / CEC) × 100"
       ],
       "oh": [
-        "2,4-D is a phenoxy synthetic auxin causing uncontrolled meristematic growth in dicots; Atrazine inhibits PS-II, Sulfosulfuron inhibits ",
-        "ICAR-IINRG (now ICAR-National Institute of Secondary Agriculture, NISA) is located at Namkum, Ranchi (Jharkhand); Central Bee Research ",
-        "Target 33% for self-",
-        "IMSCS prescribes"
+        "(CO3-- + HCO3-) - (Ca++ + Mg++)",
+        "Na+ / sqrt((Ca++ + Mg++) / 2)",
+        "(Cl- + SO4--) / EC",
+        "(Na+ / CEC) × 100"
       ],
-      "a": 2,
-      "ee": "Verified fact: (SRR) — Target 33% for self-",
-      "eh": "सत्यापित तथ्य: (SRR) — Target 33% for self-",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "RSC = (CO3 + HCO3) - (Ca + Mg) in meq/L. Safe < 1.25; Marginal 1.25–2.5; Unsuitable > 2.5 meq/L.",
+      "eh": "RSC = (CO3 + HCO3) - (Ca + Mg) in meq/L. Safe < 1.25; Marginal 1.25–2.5; Unsuitable > 2.5 meq/L."
     },
     {
-      "qe": "Evaluate the following two statements (Agri Econ / Ext / Engg):\nStatement I: Specialized farming — Specialized farming = single enterprise contributes >=50% of gross farm income; Diversified farming = no single enterpri.\nStatement II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE F — HIGH-ACCURACY 30.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Econ / Ext / Engg):\nकथन I: Specialized farming — Specialized farming = single enterprise contributes >=50% of gross farm income; Diversified farming = no single enterpri।\nकथन II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE F — HIGH-ACCURACY 30।",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Which specific phase of Meiosis is truly 'Reductional' because homologous chromosomes separate to opposite poles while centromeres do NOT divide?",
+      "qh": "अर्धसूत्री विभाजन की कौन सी अवस्था वास्तव में 'न्यूनकारी' (Reductional) है क्योंकि इसमें सेंट्रोमियर विभाजित हुए बिना समजात गुणसूत्र विपरीत ध्रुवों पर जाते हैं?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Anaphase I",
+        "Anaphase II",
+        "Metaphase II",
+        "Telophase II"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "एनाफेज़-I",
+        "एनाफेज़-II",
+        "मेटाफेज़-II",
+        "टीलोफेज़-II"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agri Econ / Ext / Engg curriculum.",
-      "eh": "दोनों कथन Agri Econ / Ext / Engg पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "a": 0,
+      "ee": "In Anaphase I, homologous chromosomes segregate without centromere splitting (halving chromosome number 2n -> n); Anaphase II splits centromeres like mitosis.",
+      "eh": "एनाफेज़-I में सेंट्रोमियर टूटे बिना समजात गुणसूत्र अलग होकर संख्या आधी (2n से n) कर देते हैं।"
     },
     {
       "qe": "In Seed Science, which statement accurately describes 'Stale seedbed'?",
@@ -310,24 +310,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Gross Income − Cost A1/A2 — Farm Business Income = Gross Income − Cost A1 (or A2 for tenant farmers); Family Labour Income = Gross Income − Cost B2;.\nStatement II: Soil bacteria — The rhizosphere effect (R:S ratio, Hiltner 1904) is highest for Gram-negative non-spore-forming bacteria (often 10:1 to .",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Gross Income − Cost A1/A2 — Farm Business Income = Gross Income − Cost A1 (or A2 for tenant farmers); Family Labour Income = Gross Income − Cost B2;।\nकथन II: Soil bacteria — The rhizosphere effect (R:S ratio, Hiltner 1904) is highest for Gram-negative non-spore-forming bacteria (often 10:1 to ।",
+      "sec": "Part I · Seed Science",
+      "qe": "Single Super Phosphate (SSP) supplies how much Sulphur?",
+      "qh": "Single Super Phosphate (SSP) supplies how much Sulphur?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "4–5%",
+        "11–12%",
+        "20–24%",
+        "30–32%"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "4–5%",
+        "11–12%",
+        "20–24%",
+        "30–32%"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "SSP supplies 16% P2O5, 11–12% S, and 18–21% Ca.",
+      "eh": "SSP supplies 16% P2O5, 11–12% S, and 18–21% Ca."
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 2300 and sold at a discount of 5%. Find its selling price.",
@@ -350,24 +350,24 @@
       "sec": "Part I · Plant Physiology"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Ranchi, Jharkhand — ICAR-IINRG (now ICAR-National Institute of Secondary Agriculture, NISA) is located at Namkum, Ranchi (Jharkhand); Centra.\nStatement II: Beauveria bassiana — Beauveria bassiana produces white powdery conidia on cadavers (white muscardine); Metarhizium anisopliae produces olive-.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Ranchi, Jharkhand — ICAR-IINRG (now ICAR-National Institute of Secondary Agriculture, NISA) is located at Namkum, Ranchi (Jharkhand); Centra।\nकथन II: Beauveria bassiana — Beauveria bassiana produces white powdery conidia on cadavers (white muscardine); Metarhizium anisopliae produces olive-।",
+      "sec": "Part I · Seed Science",
+      "qe": "Consider the following pairs of indigenous Indian Cattle breeds and their primary utility classification:\nI. Sahiwal, Gir, Red Sindhi — Milch (Dairy) breeds\nII. Hariana, Ongole, Tharparkar, Kankrej — Dual-purpose breeds\nIII. Amritmahal, Hallikar, Kangayam, Khillari — Draught breeds\nWhich of the pairs given above are correctly matched?",
+      "qh": "Consider the following pairs of indigenous Indian Cattle breeds and their primary utility classification:\nI. Sahiwal, Gir, Red Sindhi — Milch (Dairy) breeds\nII. Hariana, Ongole, Tharparkar, Kankrej — Dual-purpose breeds\nIII. Amritmahal, Hallikar, Kangayam, Khillari — Draught breeds\nWhich of the pairs given above are correctly matched?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "Only I and II",
+        "Only II and III",
+        "Only I",
+        "All I, II and III"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "Only I and II",
+        "Only II and III",
+        "Only I",
+        "All I, II and III"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 3,
+      "ee": "All three ICAR-NBAGR cattle breed utility classifications are exact. Sahiwal is the highest milk-yielding indigenous cow; Kankrej is famous for 'Sawai Chal'; Hallikar/Amritmahal are elite Mysore draught breeds.",
+      "eh": "All three ICAR-NBAGR cattle breed utility classifications are exact. Sahiwal is the highest milk-yielding indigenous cow; Kankrej is famous for 'Sawai Chal'; Hallikar/Amritmahal are elite Mysore draught breeds."
     },
     {
       "qe": "What is 30% of 2300?",
@@ -410,44 +410,44 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Completely Randomized Design'?",
-      "qh": "Seed Science के संदर्भ में 'Completely Randomized Design' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "National Forest Policy 1988 target for forest cover in India is:",
+      "qh": "National Forest Policy 1988 target for forest cover in India is:",
       "oe": [
-        "17, 35, 54, 74,",
-        "CRD omits local control (blocking), maximizing error degrees of freedom when experimental units are completely uniform; RBD adds 1-way ",
-        "Flat fan and flood jet nozzles produce coarser droplets in a uniform fan pattern ideal for herbicides, whereas hollow cone nozzles give",
-        "Gossypol (polyphenolic pigment in cottonseed glands) is toxic to monogastrics; Mimosine is in Subabul; Saponin is in Lucerne."
+        "20%",
+        "33%",
+        "50%",
+        "66%"
       ],
       "oh": [
-        "17, 35, 54, 74,",
-        "CRD omits local control (blocking), maximizing error degrees of freedom when experimental units are completely uniform; RBD adds 1-way ",
-        "Flat fan and flood jet nozzles produce coarser droplets in a uniform fan pattern ideal for herbicides, whereas hollow cone nozzles give",
-        "Gossypol (polyphenolic pigment in cottonseed glands) is toxic to monogastrics; Mimosine is in Subabul; Saponin is in Lucerne."
+        "20%",
+        "33%",
+        "50%",
+        "66%"
       ],
       "a": 1,
-      "ee": "Verified fact: Completely Randomized Design — CRD omits local control (blocking), maximizing error degrees of freedom when experimental units are completely uniform; RBD adds 1-way blocking.",
-      "eh": "सत्यापित तथ्य: Completely Randomized Design — CRD omits local control (blocking), maximizing error degrees of freedom when experimental units are completely uniform; RBD adds 1-way blocking.",
-      "sec": "Part I · Seed Science"
+      "ee": "33% overall nationally and 66% in hilly/mountainous regions.",
+      "eh": "33% overall nationally and 66% in hilly/mountainous regions."
     },
     {
-      "qe": "Which Genetics & Breeding concept or standard is correctly defined as: \"The rhizosphere effect (R:S ratio, Hiltner 1904) is highest for Gram-negative non-spore-forming bacteria (often 10:1 to 50:1) responding rapidly \"?",
-      "qh": "Genetics & Breeding की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"The rhizosphere effect (R:S ratio, Hiltner 1904) is highest for Gram-negative non-spore-forming bacteria (often 10:1 to 50:1) responding rapidly \"?",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "What is the unit digit of (8)^50?",
+      "qh": "(8)^50 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "seed? → Ans",
-        "NavIC",
-        "number series",
-        "Soil bacteria"
+        "8",
+        "0",
+        "2",
+        "4"
       ],
       "oh": [
-        "seed? → Ans",
-        "NavIC",
-        "number series",
-        "Soil bacteria"
+        "8",
+        "0",
+        "2",
+        "4"
       ],
       "a": 3,
-      "ee": "Correct answer: Soil bacteria (The rhizosphere effect (R:S ratio, Hiltner 1904) is highest for Gram-negative non-spore-forming bacteria (often 10:1 to 50:1) responding rapidly to root sugars and amino acids.).",
-      "eh": "सही उत्तर: Soil bacteria (The rhizosphere effect (R:S ratio, Hiltner 1904) is highest for Gram-negative non-spore-forming bacteria (often 10:1 to 50:1) responding rapidly to root sugars and amino acids.)।",
-      "sec": "Part I · Genetics & Breeding"
+      "ee": "Cyclicity of 8 is 4. 50 mod 4 = 2 -> unit digit = 4.",
+      "eh": "इकाई अंक चक्र 4 है -> (8)^50 का इकाई अंक = 4।"
     },
     {
       "qe": "Find the average of the five numbers: 81, 84, 87, 90, and 93.",
@@ -490,44 +490,44 @@
       "sec": "Part I · Horticulture"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Asian citrus psylla (Diaphorina citri)'?",
-      "qh": "Agronomy के संदर्भ में 'Asian citrus psylla (Diaphorina citri)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "Calculate the Compound Interest on Rs. 9500 at 20% per annum compounded annually for 2 years.",
+      "qh": "Rs. 9500 पर 20% वार्षिक चक्रवृद्धि ब्याज दर से 2 वर्षों का चक्रवृद्धि ब्याज (CI) ज्ञात कीजिए।",
       "oe": [
-        "(10/100) × 950 =",
-        "Citrus greening is caused by phloem-limited bacterium Candidatus Liberibacter asiaticus and transmitted by Asian citrus psylla (Diaphor",
-        "NavIC (IRNSS) is India's indigenous regional navigation satellite system offering precision positioning over India and a 1,500 km surro",
-        "Whapasa is the optimal equilibrium where soil pores hold equal proportions of air and water vapour, reducing irrigation demand by up to"
+        "Rs. 4180",
+        "Rs. 4155",
+        "Rs. 3800",
+        "Rs. 4230"
       ],
       "oh": [
-        "(10/100) × 950 =",
-        "Citrus greening is caused by phloem-limited bacterium Candidatus Liberibacter asiaticus and transmitted by Asian citrus psylla (Diaphor",
-        "NavIC (IRNSS) is India's indigenous regional navigation satellite system offering precision positioning over India and a 1,500 km surro",
-        "Whapasa is the optimal equilibrium where soil pores hold equal proportions of air and water vapour, reducing irrigation demand by up to"
+        "Rs. 4180",
+        "Rs. 4155",
+        "Rs. 3800",
+        "Rs. 4230"
       ],
-      "a": 1,
-      "ee": "Verified fact: Asian citrus psylla (Diaphorina citri) — Citrus greening is caused by phloem-limited bacterium Candidatus Liberibacter asiaticus and transmitted by Asian citrus psylla (Diaphorina citri).",
-      "eh": "सत्यापित तथ्य: Asian citrus psylla (Diaphorina citri) — Citrus greening is caused by phloem-limited bacterium Candidatus Liberibacter asiaticus and transmitted by Asian citrus psylla (Diaphorina citri).",
-      "sec": "Part I · Agronomy"
+      "a": 0,
+      "ee": "A = 9500 × (1 + 20/100)^2 = Rs. 13680; CI = A − P = Rs. 4180.",
+      "eh": "मिश्रधन = Rs. 13680; चक्रवृद्धि ब्याज = 13680 − 9500 = Rs. 4180।"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Sexual stage is absent or unknown — Deuteromycetes reproduce predominantly by asexual conidia (anamorphs) because their sexual/perfect (teleomorph) stage is.\nStatement II: Recessive lethality — The Y allele is dominant for yellow coat but acts as a recessive lethal in homozygous YY embryos, converting 1:2:1 into .",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Sexual stage is absent or unknown — Deuteromycetes reproduce predominantly by asexual conidia (anamorphs) because their sexual/perfect (teleomorph) stage is।\nकथन II: Recessive lethality — The Y allele is dominant for yellow coat but acts as a recessive lethal in homozygous YY embryos, converting 1:2:1 into ।",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Maize (OPV)?",
+      "qh": "मक्का (ओपीवी) के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "65%",
+        "60%",
+        "90%",
+        "70%"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "65%",
+        "60%",
+        "90%",
+        "70%"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "Under IMSCS, certified Maize (OPV) seed requires at least 90% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित मक्का (ओपीवी) बीज के लिए न्यूनतम 90% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 700 and sold at a discount of 10%. Find its selling price.",
@@ -590,24 +590,24 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Arrhenotoky parthenogenesis — Arrhenotoky is parthenogenesis producing exclusively haploid males (drones) from unfertilized eggs; Thelytoky produces o.\nStatement II: Dual nutrient concentration ratios — DRIS uses dual nutrient ratios (e.g., N/P, N/K, P/K) rather than absolute concentrations, making diagnosis relatively in.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Arrhenotoky parthenogenesis — Arrhenotoky is parthenogenesis producing exclusively haploid males (drones) from unfertilized eggs; Thelytoky produces o।\nकथन II: Dual nutrient concentration ratios — DRIS uses dual nutrient ratios (e.g., N/P, N/K, P/K) rather than absolute concentrations, making diagnosis relatively in।",
+      "sec": "Part I · Seed Science",
+      "qe": "Cryopreservation of germplasm in liquid nitrogen is carried out at:",
+      "qh": "Cryopreservation of germplasm in liquid nitrogen is carried out at:",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "-20 degrees C",
+        "-80 degrees C",
+        "-196 degrees C",
+        "-273 degrees C"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "-20 degrees C",
+        "-80 degrees C",
+        "-196 degrees C",
+        "-273 degrees C"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "Ex-situ cryopreservation stores orthodox seeds/meristems in liquid nitrogen at -196 degrees C.",
+      "eh": "Ex-situ cryopreservation stores orthodox seeds/meristems in liquid nitrogen at -196 degrees C."
     },
     {
       "qe": "In Seed Science, which statement accurately describes 'Fluchloralin'?",
@@ -630,24 +630,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Plant Physiology):\nStatement I: Recessive lethality — The Y allele is dominant for yellow coat but acts as a recessive lethal in homozygous YY embryos, converting 1:2:1 into .\nStatement II: seed? → Ans — 45 kg ((10/100).",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Plant Physiology):\nकथन I: Recessive lethality — The Y allele is dominant for yellow coat but acts as a recessive lethal in homozygous YY embryos, converting 1:2:1 into ।\nकथन II: seed? → Ans — 45 kg ((10/100)।",
+      "sec": "Part I · Plant Physiology",
+      "qe": "In sugarcane ratoon management, why is 'stubble shaving' (cutting old stalks flush with the ground immediately after plant-crop harvest) considered mandatory?",
+      "qh": "गन्ने की पेड़ी (Ratoon) प्रबंधन में मुख्य फसल की कटाई के तुरंत बाद जमीन की सतह से ठूंठ छंटाई ('स्टबल शेविंग') क्यों अनिवार्य मानी जाती है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Forces sprouting from deeper healthier underground buds",
+        "Removes residual potash from upper ridges",
+        "Prevents soil aeration around old roots",
+        "Induces early flowering before monsoon onset"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "गहरी स्वस्थ भूमिगत कलियों से फुटाव प्रेरित करता है",
+        "ऊपरी मेड़ों से अवशिष्ट पोटाश हटाता है",
+        "पुरानी जड़ों के आसपास मृदा वातन रोकता है",
+        "मानसून से पूर्व अगेती पुष्पन प्रेरित करता है"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Plant Physiology curriculum.",
-      "eh": "दोनों कथन Plant Physiology पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Plant Physiology"
+      "a": 0,
+      "ee": "Stubble shaving eliminates weak surface buds and stimulates vigorous uniform tillering from deeper subterranean buds with better root anchorage.",
+      "eh": "स्टबल शेविंग से कमजोर ऊपरी कलियां हटती हैं और गहरी भूमिगत कलियों से मजबूत व एकसमान कल्ले फूटते हैं।"
     },
     {
       "qe": "In Agronomy, which statement accurately describes 'Thysanoptera'?",
@@ -670,24 +670,24 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "Evaluate the following two statements (Soil Science):\nStatement I: EVI — Enhanced Vegetation Index (EVI) corrects for atmospheric aerosol interference and avoids saturation under high-LAI dense.\nStatement II: 12 parameters — Soil Health Card tests 12 parameters: pH, EC, OC (3 physical/chemical); N, P, K (3 macro); S (1 secondary); Zn, Fe, Cu, .",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Soil Science):\nकथन I: EVI — Enhanced Vegetation Index (EVI) corrects for atmospheric aerosol interference and avoids saturation under high-LAI dense।\nकथन II: 12 parameters — Soil Health Card tests 12 parameters: pH, EC, OC (3 physical/chemical); N, P, K (3 macro); S (1 secondary); Zn, Fe, Cu, ।",
+      "sec": "Part I · Soil Science",
+      "qe": "Which term describes the active, loosely packed, lightly stained region of interphase chromatin that undergoes active gene transcription?",
+      "qh": "इंटरफेज़ क्रोमैटिन के उस शिथिल, हल्के रंग वाले और अनुलेखन रूप से सक्रिय क्षेत्र को क्या कहा जाता है जहाँ जीन अभिव्यक्त होते हैं?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "Heterochromatin",
+        "Satellite DNA",
+        "Chromomere",
+        "Euchromatin"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "हेटरोक्रोमैटिन",
+        "सैटेलाइट DNA",
+        "क्रोमोमियर",
+        "यूक्रोमैटिन"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Soil Science curriculum.",
-      "eh": "दोनों कथन Soil Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Soil Science"
+      "a": 3,
+      "ee": "Euchromatin is loosely coiled, lightly stained, and transcriptionally active; Heterochromatin is densely packed, darkly stained, and mostly inactive.",
+      "eh": "यूक्रोमैटिन हल्का रंजित व अनुलेखन रूप से सक्रिय होता है, जबकि हेटरोक्रोमैटिन सघन व निष्क्रिय होता है।"
     },
     {
       "qe": "What is 45% of 2800?",
@@ -730,24 +730,24 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "Evaluate the following two statements (Genetics & Breeding):\nStatement I: Inversion — In ClB: C = Crossover suppressor (an Inversion), l = recessive lethal, B = dominant Bar-eye marker..\nStatement II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE A — ALL 6 NSC PART I.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Genetics & Breeding):\nकथन I: Inversion — In ClB: C = Crossover suppressor (an Inversion), l = recessive lethal, B = dominant Bar-eye marker.।\nकथन II: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE A — ALL 6 NSC PART I।",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Which breeding method is exclusively used to transfer ONE or TWO simply inherited traits (such as rust resistance from a wild relative) into an otherwise elite adapted cultivar without altering its background?",
+      "qh": "किसी उत्कृष्ट प्रचलित किस्म की पृष्ठभूमि बदले बिना उसमें एक या दो सरलता से वंशागत लक्षण (जैसे रस्ट प्रतिरोधकता) स्थानांतरित करने हेतु कौन सी प्रजनन विधि प्रयुक्त होती है?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Pedigree selection method",
+        "Recurrent selection method",
+        "Bulk population method",
+        "Backcross breeding method"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "वंशावली चयन विधि",
+        "आवर्ती चयन विधि",
+        "पुंज समष्टि विधि",
+        "प्रतीप संकरण (बैक्रॉस) विधि"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Genetics & Breeding curriculum.",
-      "eh": "दोनों कथन Genetics & Breeding पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Genetics & Breeding"
+      "a": 3,
+      "ee": "Backcross breeding repeatedly crosses F1 and subsequent resistant progenies to the Recurrent Parent, recovering >98% of its genome by BC6 while retaining the donor gene.",
+      "eh": "प्रतीप संकरण (Backcross) विधि में आवर्ती जनक से बार-बार संकरण कर BC6 तक >98% मूल जीनोम के साथ वांछित प्रतिरोधी जीन स्थानांतरित हो जाता है।"
     },
     {
       "qe": "A sum of Rs. 2695 is divided between Ram and Shyam in the ratio 3 : 8. Find Ram's share.",
@@ -790,44 +790,44 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Agronomy):\nStatement I: Biting-chewing mouthparts — Unlike hemipteran bugs whose beak is a sucking labium, a weevil's rostrum is an elongation of the head carrying tiny bit.\nStatement II: Gossypol — Gossypol (polyphenolic pigment in cottonseed glands) is toxic to monogastrics; Mimosine is in Subabul; Saponin is in Luc.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agronomy):\nकथन I: Biting-chewing mouthparts — Unlike hemipteran bugs whose beak is a sucking labium, a weevil's rostrum is an elongation of the head carrying tiny bit।\nकथन II: Gossypol — Gossypol (polyphenolic pigment in cottonseed glands) is toxic to monogastrics; Mimosine is in Subabul; Saponin is in Luc।",
+      "sec": "Part I · Agronomy",
+      "qe": "In coconut and arecanut high-density multi-species cropping systems (HDMSCS) developed by CPCRI Kasaragod, black pepper, banana, and cocoa are intercropped primarily to:",
+      "qh": "CPCRI कासरगोड द्वारा विकसित नारियल-सुपारी की सघन बहु-फसली प्रणाली (HDMSCS) में काली मिर्च, केला व कोको की अंतःखेती मुख्यतः किसलिए की जाती है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Replace coconut palms completely",
+        "Eliminate all tree roots",
+        "Harvest multi-tier solar energy",
+        "Prevent monsoon rainfall"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "नारियल पूर्णतः बदलने हेतु",
+        "सभी वृक्ष जड़ें हटाने हेतु",
+        "बहु-स्तरीय सौर ऊर्जा उपयोग हेतु",
+        "मानसून वर्षा रोकने हेतु"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Agronomy curriculum.",
-      "eh": "दोनों कथन Agronomy पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "a": 2,
+      "ee": "Multi-tier/multi-storey cropping utilizes vertical space, sunlight at different canopy heights, and distinct soil root zones, tripling net farm income per hectare.",
+      "eh": "बहु-स्तरीय (Multi-tier) प्रणाली विभिन्न ऊँचाइयों पर सूर्यप्रकाश और अलग जड़ गहराइयों का उपयोग कर प्रति हेक्टेयर आय बढ़ाती है।"
     },
     {
-      "qe": "Regarding seed? → Ans & related Horticulture standards, identify the INCORRECTly matched pair:",
-      "qh": "seed? → Ans और संबंधित Horticulture मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Horticulture",
+      "qe": "Which single micronutrient increases in plant availability as soil pH rises from acidic (5.0) to mildly alkaline (7.5), opposite to Fe, Mn, Zn, and Cu?",
+      "qh": "कौन सा एकमात्र सूक्ष्म पोषक तत्व मृदा pH के अम्लीय (5.0) से हल्का क्षारीय (7.5) होने पर अधिक उपलब्ध होता है, जो Fe, Mn, Zn व Cu के विपरीत है?",
       "oe": [
-        "seed? → Ans — 45 kg ((10/100)",
-        "Sutton and Boveri — Walter Sutton and Theodor Boveri (1902) proposed the Chromosomal Theory; T.H. Mo",
-        "Cobalt-60 (60Co) — Cobalt-60 (60Co) and Cesium-137 (137Cs) are primary ionizing gamma-ray sources u",
-        "Acid-sulfate peat soil — Cobalt-60 (60Co) and Cesium-137 (137Cs) are primary ionizing gamma-ray sources u"
+        "Boron",
+        "Manganese",
+        "Copper",
+        "Molybdenum"
       ],
       "oh": [
-        "seed? → Ans — 45 kg ((10/100)",
-        "Sutton and Boveri — Walter Sutton and Theodor Boveri (1902) proposed the Chromosomal Theory; T.H. Mo",
-        "Cobalt-60 (60Co) — Cobalt-60 (60Co) and Cesium-137 (137Cs) are primary ionizing gamma-ray sources u",
-        "Acid-sulfate peat soil — Cobalt-60 (60Co) and Cesium-137 (137Cs) are primary ionizing gamma-ray sources u"
+        "बोरॉन",
+        "मैंगनीज",
+        "कॉपर",
+        "मोलिब्डेनम"
       ],
       "a": 3,
-      "ee": "'Acid-sulfate peat soil' is mismatched; its actual specification is: Acid-sulfate (Cat clay / Kari) soils contain iron sulfides (FeS2) that oxidize upon aeration/drainage to .",
-      "eh": "'Acid-sulfate peat soil' गलत सुमेलित है; सही विवरण: Acid-sulfate (Cat clay / Kari) soils contain iron sulfides (FeS2) that oxidize upon aeration/drainage to ।",
-      "sec": "Part I · Horticulture"
+      "ee": "Molybdenum exists as the molybdate anion (MoO4²⁻), which is strongly adsorbed by Fe/Al oxides at low pH and becomes more soluble as pH increases.",
+      "eh": "मोलिब्डेनम (MoO4²⁻) अम्लीय मृदा में Fe/Al ऑक्साइड से बंध जाता है और pH बढ़ने (चूना डालने) पर इसकी उपलब्धता बढ़ती है।"
     },
     {
       "qe": "In Seed Science, which statement accurately describes 'Violaxanthin'?",
@@ -850,24 +850,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Entomology):\nStatement I: 12 parameters — Soil Health Card tests 12 parameters: pH, EC, OC (3 physical/chemical); N, P, K (3 macro); S (1 secondary); Zn, Fe, Cu, .\nStatement II: Tasseling and silking — Tasseling (male flowering) and silking (female emergence) are the most moisture-sensitive stages in maize..",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Entomology):\nकथन I: 12 parameters — Soil Health Card tests 12 parameters: pH, EC, OC (3 physical/chemical); N, P, K (3 macro); S (1 secondary); Zn, Fe, Cu, ।\nकथन II: Tasseling and silking — Tasseling (male flowering) and silking (female emergence) are the most moisture-sensitive stages in maize.।",
+      "sec": "Part I · Entomology",
+      "qe": "Induced Systemic Resistance (ISR), triggered by beneficial rhizobacteria such as Pseudomonas fluorescens, operates mainly through:",
+      "qh": "स्यूडोमोनास फ्लोरेसेंस जैसे लाभकारी राइजोबैक्टीरिया द्वारा प्रेरित प्रणालीगत प्रतिरोध (ISR) मुख्यतः किस मार्ग से संचालित होता है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Auxin and cytokinin pathway",
+        "Salicylic acid and PR-1 pathway",
+        "Jasmonic acid and ethylene pathway",
+        "Brassinosteroid and nitric pathway"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "ऑक्सिन व साइटोकाइनिन मार्ग",
+        "सैलिसिलिक अम्ल व PR-1 मार्ग",
+        "जैस्मोनिक अम्ल व एथिलीन मार्ग",
+        "ब्रैसिनोस्टेरॉइड व नाइट्रिक मार्ग"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Entomology curriculum.",
-      "eh": "दोनों कथन Entomology पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Entomology"
+      "ee": "Unlike SA-dependent SAR, ISR induced by root-colonizing PGPR relies on Jasmonic Acid (JA) and Ethylene (ET) signaling without major PR protein accumulation.",
+      "eh": "SAR के विपरीत, लाभकारी राइजोबैक्टीरिया द्वारा प्रेरित ISR जैस्मोनिक अम्ल (JA) और एथिलीन (ET) संकेत मार्ग पर आधारित होता है।"
     },
     {
       "qe": "Regarding 95.44% & related Seed Science standards, identify the INCORRECTly matched pair:",
@@ -890,24 +890,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE A'?",
-      "qh": "Soil Science के संदर्भ में 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE A' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "Match List-I with List-II:\nList-I: A. Triazines | B. Matric potential | C. Acrocentric | D. Inhibited due to Pr to Pfr conversion\nList-II: I. In saturated soils, gravitational and pressure potentials  | II. Red light (660 nm) converts Pr to active Pfr, which inhibi | III. Triazines (e.g., atrazine, simazine) bind to the D1 protei | IV. Anaphase shapes: Metacentric = V-shaped, Sub-metacentric =",
+      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. ट्राइएजीन्स | B. मैट्रिक विभव | C. एक्रोसेंट्रिक | D. Pr के Pfr में बदलने से अवरुद्ध होता है\nसूची-II: I. संतृप्त मृदा में गुरुत्वीय विभव तथा असंतृप्त मृदा में मैट् | II. लाल प्रकाश (660 nm) Pr को Pfr में बदलकर अल्प-प्रदीप्तिकाली | III. ट्राइएजीन्स (एट्राज़ीन, सिमाज़ीन) PS-II के D1 प्रोटीन से ज | IV. एनाफेज़ आकार: मेटासेंट्रिक (V), सब-मेटासेंट्रिक (L), एक्रो",
       "oe": [
-        "Combined rate =",
-        "ALL 6 NSC PART I",
-        "Vertical (oligogenic, race-specific) resistance reduces initial effective inoculum (X0) and delays epidemic onset, whereas horizontal r",
-        "1 N KCl displaces adsorbed H+ and Al3+ ions from the clay-humus exchange complex into solution, measuring active plus exchangeable (res"
+        "A-III, B-I, C-IV, D-II",
+        "A-I, B-II, C-III, D-IV",
+        "A-II, B-IV, C-I, D-III",
+        "A-IV, B-III, C-II, D-I"
       ],
       "oh": [
-        "Combined rate =",
-        "ALL 6 NSC PART I",
-        "Vertical (oligogenic, race-specific) resistance reduces initial effective inoculum (X0) and delays epidemic onset, whereas horizontal r",
-        "1 N KCl displaces adsorbed H+ and Al3+ ions from the clay-humus exchange complex into solution, measuring active plus exchangeable (res"
+        "A-III, B-I, C-IV, D-II",
+        "A-I, B-II, C-III, D-IV",
+        "A-II, B-IV, C-I, D-III",
+        "A-IV, B-III, C-II, D-I"
       ],
-      "a": 1,
-      "ee": "Verified fact: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE A — ALL 6 NSC PART I",
-      "eh": "सत्यापित तथ्य: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE A — ALL 6 NSC PART I",
-      "sec": "Part I · Soil Science"
+      "a": 0,
+      "ee": "Correct match: A-III (Triazines), B-I (Matric potential), C-IV (Acrocentric), D-II (Inhibited due to Pr to Pfr conversion).",
+      "eh": "सही मिलान: A-III (ट्राइएजीन्स), B-I (मैट्रिक विभव), C-IV (एक्रोसेंट्रिक), D-II (Pr के Pfr में बदलने से अवरुद्ध होता है)।"
     },
     {
       "qe": "Find the Least Common Multiple (LCM) of 56 and 70.",
@@ -930,24 +930,24 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Dhurrin — Young sorghum leaves (<45 DAS) accumulate Dhurrin, which hydrolyzes to toxic HCN (prussic acid) in the rumen; danger dec.\nStatement II: Mallika — Mallika (Neelum × Dashehari) is a semi-vigorous, late-maturing hybrid with large firm fruits, high TSS (~24°B), and very.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Dhurrin — Young sorghum leaves (<45 DAS) accumulate Dhurrin, which hydrolyzes to toxic HCN (prussic acid) in the rumen; danger dec।\nकथन II: Mallika — Mallika (Neelum × Dashehari) is a semi-vigorous, late-maturing hybrid with large firm fruits, high TSS (~24°B), and very।",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Onion?",
+      "qh": "प्याज के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "1000 m",
+        "3 m",
+        "10 m",
+        "50 m"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "1000 m",
+        "3 m",
+        "10 m",
+        "50 m"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "IMSCS prescribes 1000 m isolation for Foundation seed and 500 m for Certified seed of Onion.",
+      "eh": "प्याज में आधार बीज के लिए 1000 m और प्रमाणित बीज के लिए 500 m पृथक्करण दूरी निर्धारित है।"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 1750 and sells it at a profit of 10%. What is the selling price?",
@@ -970,24 +970,24 @@
       "sec": "Part I · Genetics & Breeding"
     },
     {
-      "qe": "In Agri Econ / Ext / Engg, which statement accurately describes 'Tasseling and silking'?",
-      "qh": "Agri Econ / Ext / Engg के संदर्भ में 'Tasseling and silking' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Hydrolysis, Hydrolysis (double decomposition with H+ replacing K+/Na+/Ca2+ in crystal lattices) is the single most important chemical wea.\nStatement II: Fibre fineness and maturity is characterized as A stale seedbed prepares the field 10-15 days early, irrigates to flush out weed seeds, and kills emerged weeds with sha.",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: जल-अपघटन (हाइड्रोलिसिस) के संदर्भ में, जल-अपघटन (Hydrolysis) सर्वाधिक महत्वपूर्ण रासायनिक अपक्षय प्रक्रिया है जो प्राथमिक फेल्डस्पार को द्वितीयक क्ले खनिजों में बदल।\nकथन II: रेशे की बारीकी एवं परिपक्वता की मुख्य विशेषता स्टेल सीडबेड में बुवाई से 10-15 दिन पहले खेत तैयार कर सिंचाई से खरपतवार उगाए जाते हैं और उन्हें नष्ट कर बिना मिट्टी पलटे है।",
       "oe": [
-        "Tasseling (male flowering) and silking (female emergence) are the most moisture-sensitive stages in maize.",
-        "Bench terracing is used on steep slopes (16–33%); contour bunding is suited to <6% slope in low-rainfall (<600 mm) permeable soils; gra",
-        "Indian STL N ratings: Low < 280 kg/ha, Medium 280–560 kg/ha, High > 560 kg/ha. (Organic carbon: Low < 0.5%, Medium 0.5–0.75%, High > 0.",
-        "4 × 100 pure seeds."
+        "Statement I is correct, Statement II is incorrect",
+        "Statement I is incorrect, Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect"
       ],
       "oh": [
-        "Tasseling (male flowering) and silking (female emergence) are the most moisture-sensitive stages in maize.",
-        "Bench terracing is used on steep slopes (16–33%); contour bunding is suited to <6% slope in low-rainfall (<600 mm) permeable soils; gra",
-        "Indian STL N ratings: Low < 280 kg/ha, Medium 280–560 kg/ha, High > 560 kg/ha. (Organic carbon: Low < 0.5%, Medium 0.5–0.75%, High > 0.",
-        "4 × 100 pure seeds."
+        "कथन I सही है, कथन II गलत है",
+        "कथन I गलत है, कथन II सही है",
+        "कथन I और कथन II दोनों सही हैं",
+        "कथन I और कथन II दोनों गलत हैं"
       ],
       "a": 0,
-      "ee": "Verified fact: Tasseling and silking — Tasseling (male flowering) and silking (female emergence) are the most moisture-sensitive stages in maize.",
-      "eh": "सत्यापित तथ्य: Tasseling and silking — Tasseling (male flowering) and silking (female emergence) are the most moisture-sensitive stages in maize.",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "ee": "Statement I is correct (Hydrolysis); Statement II mismatches Germinating and killing weeds before crop sowing onto Fibre fineness and maturity.",
+      "eh": "कथन I सही है (जल-अपघटन (हाइड्रोलिसिस)); कथन II में बुवाई पूर्व खरपतवार उगाकर नष्ट करने से की विशेषता रेशे की बारीकी एवं परिपक्वता पर गलत जोड़ी गई है।"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 3300 and sells it at a profit of 30%. What is the selling price?",
@@ -1330,44 +1330,44 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Humid — Arid means extremely.\nStatement II: 0.005 M DTPA (pH 7.3) — DTPA (0.005 M DTPA + 0.01 M CaCl2 + 0.1 M TEA, pH 7.3) extracts Zn, Fe, Cu, Mn; hot water extracts B; 0.15% CaCl2 extrac.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Humid — Arid means extremely।\nकथन II: 0.005 M DTPA (pH 7.3) — DTPA (0.005 M DTPA + 0.01 M CaCl2 + 0.1 M TEA, pH 7.3) extracts Zn, Fe, Cu, Mn; hot water extracts B; 0.15% CaCl2 extrac।",
+      "sec": "Part I · Seed Science",
+      "qe": "Evaluate the algebraic expression: (41 + 5)² − (41 − 5)².",
+      "qh": "बीजगणितीय व्यंजक (41 + 5)² − (41 − 5)² का मान ज्ञात कीजिए।",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "3412",
+        "820",
+        "902",
+        "810"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "3412",
+        "820",
+        "902",
+        "810"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 41 × 5 = 820.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 41 × 5 = 820।"
     },
     {
-      "qe": "Regarding ICAR-NBPGR, New Delhi & related Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "ICAR-NBPGR, New Delhi और संबंधित Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Seed Science",
+      "qe": "An agricultural sprayer is marked at Rs. 2600 and sold at a discount of 5%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 2600 है और इसे 5% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "ICAR-NBPGR, New Delhi — ICAR-NBPGR (National Bureau of Plant Genetic Resources, established 1976, New De",
-        "108 to 280 kg K/ha — Available K ratings (as elemental K): Low < 108 kg/ha (or < 118/120 kg K2O/ha), ",
-        "Hormones — Gypsum supplies soluble Ca2+ that displaces Na+ from clay micelles to form leach",
-        "Gypsum (CaSO4·2H2O) — Gypsum supplies soluble Ca2+ that displaces Na+ from clay micelles to form leach"
+        "Rs. 2470",
+        "Rs. 2440",
+        "Rs. 2575",
+        "Rs. 2510"
       ],
       "oh": [
-        "ICAR-NBPGR, New Delhi — ICAR-NBPGR (National Bureau of Plant Genetic Resources, established 1976, New De",
-        "108 to 280 kg K/ha — Available K ratings (as elemental K): Low < 108 kg/ha (or < 118/120 kg K2O/ha), ",
-        "Hormones — Gypsum supplies soluble Ca2+ that displaces Na+ from clay micelles to form leach",
-        "Gypsum (CaSO4·2H2O) — Gypsum supplies soluble Ca2+ that displaces Na+ from clay micelles to form leach"
+        "Rs. 2470",
+        "Rs. 2440",
+        "Rs. 2575",
+        "Rs. 2510"
       ],
-      "a": 2,
-      "ee": "'Hormones' is mismatched; its actual specification is: GA3 promotes | ABA.",
-      "eh": "'Hormones' गलत सुमेलित है; सही विवरण: GA3 promotes | ABA।",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "SP = MP × (100 − 5)/100 = 2600 × 95/100 = Rs. 2470.",
+      "eh": "विक्रय मूल्य = 2600 × 95/100 = Rs. 2470।"
     },
     {
       "qe": "What is the unit digit of (7)^55?",

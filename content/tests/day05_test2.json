@@ -50,64 +50,64 @@
       "eh": "(30/100) × 650 = 195 किग्रा।"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"ΔADE ~ ΔABC with side ratio AD : AB = 3 : (3+5) =\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"ΔADE ~ ΔABC with side ratio AD : AB = 3 : (3+5) =\"?",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "What is 'Cross-Site Scripting (XSS)' in web security?",
+      "qh": "What is 'Cross-Site Scripting (XSS)' in web security?",
       "oe": [
-        "Core Concept",
-        "✓ Exam-Correct Usage",
-        "Divisible)",
-        "installments"
+        "Injecting malicious client-side scripts (typically JavaScript) into trusted web pages so they execute inside other users' browsers to hijack session cookies or redirect users",
+        "Compressing CSS stylesheets",
+        "Sharing PDFs via email",
+        "Blocking pop-up ads"
       ],
       "oh": [
-        "Core Concept",
-        "✓ Exam-Correct Usage",
-        "Divisible)",
-        "installments"
+        "Injecting malicious client-side scripts (typically JavaScript) into trusted web pages so they execute inside other users' browsers to hijack session cookies or redirect users",
+        "Compressing CSS stylesheets",
+        "Sharing PDFs via email",
+        "Blocking pop-up ads"
       ],
       "a": 0,
-      "ee": "Correct answer: Core Concept (ΔADE ~ ΔABC with side ratio AD : AB = 3 : (3+5) =).",
-      "eh": "सही उत्तर: Core Concept (ΔADE ~ ΔABC with side ratio AD : AB = 3 : (3+5) =)।",
-      "sec": "Part II · Agri Current Affairs"
+      "ee": "XSS executes attacker JavaScript in the victim's browser; output encoding and Content Security Policy (CSP) mitigate it.",
+      "eh": "XSS executes attacker JavaScript in the victim's browser; output encoding and Content Security Policy (CSP) mitigate it."
     },
     {
-      "qe": "Regarding √(144 + 25) = 13 cm.  •  Q28 & related Agri Current Affairs standards, identify the INCORRECTly matched pair:",
-      "qh": "√(144 + 25) = 13 cm.  •  Q28 और संबंधित Agri Current Affairs मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "[ESI] Under the National Education Policy (NEP) 2020, the traditional 10+2 school structure is replaced by which curricular and pedagogical framework?",
+      "qh": "[ESI] Under the National Education Policy (NEP) 2020, the traditional 10+2 school structure is replaced by which curricular and pedagogical framework?",
       "oe": [
-        "Allelopathy (Hans Molisch, 1937) — Release of biochemical",
-        "disease resistance.  •  Q14 — Release of biochemical",
-        "√(144 + 25) = 13 cm.  •  Q28 — (B) DCT = √[d² − (R − r)²] = √[13² − (8 − 3)²] =",
-        "Forecasting Scales (IMD / NCMRWF) — Short-Range (1–3"
+        "5+3+3+4",
+        "4+4+4",
+        "3+5+4",
+        "8+2+2"
       ],
       "oh": [
-        "Allelopathy (Hans Molisch, 1937) — Release of biochemical",
-        "disease resistance.  •  Q14 — Release of biochemical",
-        "√(144 + 25) = 13 cm.  •  Q28 — (B) DCT = √[d² − (R − r)²] = √[13² − (8 − 3)²] =",
-        "Forecasting Scales (IMD / NCMRWF) — Short-Range (1–3"
+        "5+3+3+4",
+        "4+4+4",
+        "3+5+4",
+        "8+2+2"
       ],
-      "a": 1,
-      "ee": "'disease resistance.  •  Q14' is mismatched; its actual specification is: (B) Sharbati Sonora (1967, IARI) was an iconic.",
-      "eh": "'disease resistance.  •  Q14' गलत सुमेलित है; सही विवरण: (B) Sharbati Sonora (1967, IARI) was an iconic।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 0,
+      "ee": "NEP 2020 introduces the 5+3+3+4 structure: Foundational (5 yrs), Preparatory (3 yrs), Middle (3 yrs), and Secondary (4 yrs) covering ages 3–18.",
+      "eh": "NEP 2020 introduces the 5+3+3+4 structure: Foundational (5 yrs), Preparatory (3 yrs), Middle (3 yrs), and Secondary (4 yrs) covering ages 3–18."
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Isotherm — Equal temperature  |  Isohel: Equal bright sunshine.\nStatement II: Rice–Fish–Duck Synergy — Stocking 200–300 ducks/ha in.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Isotherm — Equal temperature  |  Isohel: Equal bright sunshine।\nकथन II: Rice–Fish–Duck Synergy — Stocking 200–300 ducks/ha in।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Match the three Jan Suraksha social security schemes (Ministry of Finance) with their exact annual premium and age eligibility:\n1. PMJJBY (Life cover ₹2 lakh)\n2. PMSBY (Accidental death/full disability ₹2 lakh)\n3. Atal Pension Yojana (₹1,000–₹5,000/mo at age 60)\nWhich set of parameters is 100% CORRECT?",
+      "qh": "Match the three Jan Suraksha social security schemes (Ministry of Finance) with their exact annual premium and age eligibility:\n1. PMJJBY (Life cover ₹2 lakh)\n2. PMSBY (Accidental death/full disability ₹2 lakh)\n3. Atal Pension Yojana (₹1,000–₹5,000/mo at age 60)\nWhich set of parameters is 100% CORRECT?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "PMJJBY: ₹436/yr (18-50 yrs, cover till 55) | PMSBY: ₹20/yr (18-70 yrs) | APY: 18-40 yrs (excludes income-tax payers since Oct 2022)",
+        "PMJJBY: ₹500/yr (21-60) | PMSBY: ₹50/yr (18-60) | APY: 21-45 yrs",
+        "PMJJBY: ₹436/yr (18-70) | PMSBY: ₹20/yr (18-50) | APY: 18-40 yrs (all citizens)",
+        "PMJJBY: ₹200/yr (18-40) | PMSBY: ₹100/yr (18-70) | APY: 18-60 yrs"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "PMJJBY: ₹436/yr (18-50 yrs, cover till 55) | PMSBY: ₹20/yr (18-70 yrs) | APY: 18-40 yrs (excludes income-tax payers since Oct 2022)",
+        "PMJJBY: ₹500/yr (21-60) | PMSBY: ₹50/yr (18-60) | APY: 21-45 yrs",
+        "PMJJBY: ₹436/yr (18-70) | PMSBY: ₹20/yr (18-50) | APY: 18-40 yrs (all citizens)",
+        "PMJJBY: ₹200/yr (18-40) | PMSBY: ₹100/yr (18-70) | APY: 18-60 yrs"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 0,
+      "ee": "Since June 2022, PMJJBY is ₹436/yr (entry 18-50) and PMSBY is ₹20/yr (18-70). Since Oct 2022, income-tax payers are ineligible to join APY (entry 18-40).",
+      "eh": "Since June 2022, PMJJBY is ₹436/yr (entry 18-50) and PMSBY is ₹20/yr (18-70). Since Oct 2022, income-tax payers are ineligible to join APY (entry 18-40)."
     },
     {
       "sec": "Part II · Agri Current Affairs",
@@ -130,24 +130,24 @@
       "eh": "19 फरवरी 2015 को सूरतगढ़ (राजस्थान) से शुरू हुई; यह 12 मृदा मानकों की जाँच करती है।"
     },
     {
-      "qe": "Which Agri Current Affairs concept or standard is correctly defined as: \"The selection committee was divided in its opinions\"?",
-      "qh": "Agri Current Affairs की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"The selection committee was divided in its opinions\"?",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "[Reasoning — Syllogism] Statements: Only a few Farmers are Exporters. All Exporters are Certified.\nConclusions: (I) Some Farmers are Certified. (II) Some Farmers are not Exporters.",
+      "qh": "[Reasoning — Syllogism] Statements: Only a few Farmers are Exporters. All Exporters are Certified.\nConclusions: (I) Some Farmers are Certified. (II) Some Farmers are not Exporters.",
       "oe": [
-        "✗ Wrong",
-        "Rule",
-        "√(169 − 25) = √144 = 12 cm.  •  Q29",
-        "him as his political guru.  •  Q16"
+        "Only Conclusion II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
       ],
       "oh": [
-        "✗ Wrong",
-        "Rule",
-        "√(169 − 25) = √144 = 12 cm.  •  Q29",
-        "him as his political guru.  •  Q16"
+        "Only Conclusion II follows",
+        "Either I or II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
       ],
-      "a": 0,
-      "ee": "Correct answer: ✗ Wrong (The selection committee was divided in its opinions).",
-      "eh": "सही उत्तर: ✗ Wrong (The selection committee was divided in its opinions)।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 3,
+      "ee": "'Only a few A are B' means Some A are B (so Some Farmers are Certified — I follows) AND Some A are not B (so II directly follows).",
+      "eh": "'Only a few A are B' means Some A are B (so Some Farmers are Certified — I follows) AND Some A are not B (so II directly follows)."
     },
     {
       "sec": "Part II · Reasoning",
@@ -170,24 +170,24 @@
       "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 85 + 20 = 105।"
     },
     {
-      "qe": "Evaluate the following two statements (Agri Current Affairs):\nStatement I: flow — 'Continuous burning of crop residue (Q) severely depletes (S) soil organic.\nStatement II: is its direct synonym (aggravate is the antonym).  •  Q32 — (B) 'Burn the midnight.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Current Affairs):\nकथन I: flow — 'Continuous burning of crop residue (Q) severely depletes (S) soil organic।\nकथन II: is its direct synonym (aggravate is the antonym).  •  Q32 — (B) 'Burn the midnight।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "[Reasoning] Statements: No bank is unregulated. Some cooperatives are banks. Conclusions: I. Some cooperatives are not unregulated. II. All cooperatives are banks.",
+      "qh": "[Reasoning] Statements: No bank is unregulated. Some cooperatives are banks. Conclusions: I. Some cooperatives are not unregulated. II. All cooperatives are banks.",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Only I follows",
+        "Only II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Only I follows",
+        "Only II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agri Current Affairs curriculum.",
-      "eh": "दोनों कथन Agri Current Affairs पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 0,
+      "ee": "The cooperative subset that is bank cannot be unregulated (I follows), whereas 'Some are' never implies 'All are' (II fails).",
+      "eh": "The cooperative subset that is bank cannot be unregulated (I follows), whereas 'Some are' never implies 'All are' (II fails)."
     },
     {
       "qe": "Regarding Sushruta & Charaka & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
@@ -390,24 +390,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes '✗ Wrong'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में '✗ Wrong' के लिए कौन-सा कथन सही है?",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In potato (Solanum tuberosum), which processing-grade variety developed by ICAR-CPRI Shimla possesses >20% dry matter and low reducing sugars (<0.1%), making it ideal for French fries and chips?",
+      "qh": "ICAR-CPRI शिमला द्वारा विकसित किस प्रसंस्करण-ग्रेड आलू किस्म में >20% शुष्क पदार्थ और कम अपचायक शर्करा (<0.1%) होती है, जो चिप्स हेतु सर्वोत्तम है?",
       "oe": [
-        "Amrapali mango is planted under High Density Planting at 2.5 m",
-        "sqrt(4² + 3²) = sqrt(25) = 5",
-        "Vegetative & floral panicle compact",
-        "The selection committee was divided in its opinions"
+        "Kufri Chipsona-1",
+        "Kufri Chandramukhi",
+        "Kufri Sinduri",
+        "Kufri Jyoti"
       ],
       "oh": [
-        "Amrapali mango is planted under High Density Planting at 2.5 m",
-        "sqrt(4² + 3²) = sqrt(25) = 5",
-        "Vegetative & floral panicle compact",
-        "The selection committee was divided in its opinions"
+        "कुफरी चिप्सोना-1",
+        "कुफरी चंद्रमुखी",
+        "कुफरी सिंदूरी",
+        "कुफरी ज्योति"
       ],
-      "a": 3,
-      "ee": "Verified fact: ✗ Wrong — The selection committee was divided in its opinions",
-      "eh": "सत्यापित तथ्य: ✗ Wrong — The selection committee was divided in its opinions",
-      "sec": "Part II · MS Office & Computer"
+      "a": 0,
+      "ee": "Kufri Chipsona-1, Chipsona-3, and Kufri Frysona (CPRI) are specialized processing cultivars with high dry matter and low reducing sugars (preventing dark Maillard browning when fried).",
+      "eh": "कुफरी चिप्सोना-1 में उच्च शुष्क पदार्थ (>20%) व कम अपचायक शर्करा होने से तलने पर चिप्स काले नहीं पड़ते।"
     }
   ]
 }

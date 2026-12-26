@@ -10,144 +10,144 @@
   "duration_seconds": 1620,
   "questions": [
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Exam-Hall Smart Method (15–20 Sec) — Ratio 20³ → 21³ = 8000 →.\nStatement II: Onion) — A-Line (Male Sterile female, [S] rfrf), B-Line (Maintainer.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Exam-Hall Smart Method (15–20 Sec) — Ratio 20³ → 21³ = 8000 →।\nकथन II: Onion) — A-Line (Male Sterile female, [S] rfrf), B-Line (Maintainer।",
+      "sec": "Part I · Entomology",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Berlo's SMCR model (1960) comprises Source, Message, Channel, and Receiver; Leagans' model adds Treatment of message and Audience Response (CMCTAR).\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"बर्लो के SMCR मॉडल (1960) के चार तत्व स्रोत (Source), संदेश (Message), चैनल (Channel) और ग्राही (Receiver) हैं।\"?",
       "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "Source, Message, Channel, Receiver",
+        "High organic carbon",
+        "Gladiolus (Gladiolus grandiflorus)",
+        "Alkaline KMnO4"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "स्रोत, संदेश, माध्यम (चैनल), ग्राही",
+        "उच्च जैविक कार्बन",
+        "ग्लेडियोलस (Gladiolus grandiflorus)",
+        "क्षारीय KMnO4"
+      ],
+      "a": 0,
+      "ee": "Verified concept: Source, Message, Channel, Receiver — Berlo's SMCR model (1960) comprises Source, Message, Channel, and Receiver; Leagans' model adds Treatment of message and Audience Response (CMCTAR).",
+      "eh": "सत्यापित तथ्य: स्रोत, संदेश, माध्यम (चैनल), ग्राही — बर्लो के SMCR मॉडल (1960) के चार तत्व स्रोत (Source), संदेश (Message), चैनल (Channel) और ग्राही (Receiver) हैं।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "Who first demonstrated artificial induction of mutations using X-rays in Drosophila (1927), winning the 1946 Nobel Prize?",
+      "qh": "1927 में ड्रोसोफिला में X-किरणों द्वारा कृत्रिम उत्परिवर्तन का प्रथम प्रदर्शन किसने किया था (1946 नोबेल पुरस्कार)?",
+      "oe": [
+        "L.J. Stadler",
+        "C. Auerbach",
+        "Hugo de Vries",
+        "H.J. Muller"
+      ],
+      "oh": [
+        "एल.जे. स्टैडलर",
+        "सी. ऑएरबैक",
+        "ह्यूगो डी व्रीज़",
+        "एच.जे. मुलर"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Entomology"
+      "ee": "H.J. Muller (1927) induced X-ray mutations in Drosophila; L.J. Stadler (1928) did the same in barley & maize; Auerbach discovered chemical mutagenesis (mustard gas).",
+      "eh": "एच.जे. मुलर (1927) ने ड्रोसोफिला में, स्टैडलर (1928) ने जौ/मक्का में X-किरण उत्परिवर्तन और ऑएरबैक ने रासायनिक उत्परिवर्तन खोजा।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: ✗ Wrong — Store the wheat grains properly lest moisture may not.\nStatement II: True-to-Type Uniformity — Most perennial fruits (mango, apple,.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: ✗ Wrong — Store the wheat grains properly lest moisture may not।\nकथन II: True-to-Type Uniformity — Most perennial fruits (mango, apple,।",
+      "sec": "Part I · Seed Science",
+      "qe": "Field capacity of soil corresponds to a matric tension of approximately:",
+      "qh": "Field capacity of soil corresponds to a matric tension of approximately:",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "-0.33 bar",
+        "-1 bar",
+        "-15 bar",
+        "-31 bar"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "-0.33 bar",
+        "-1 bar",
+        "-15 bar",
+        "-31 bar"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Plant Pathology"
+      "ee": "Field capacity is held at -0.33 bar (-1/3 bar).",
+      "eh": "Field capacity is held at -0.33 bar (-1/3 bar)."
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Trap 3 — External angle bisector meeting angle is 90° − ∠A/2.\nStatement II: globally in — → Ans: 2023 (UN.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Trap 3 — External angle bisector meeting angle is 90° − ∠A/2।\nकथन II: globally in — → Ans: 2023 (UN।",
+      "sec": "Part I · Seed Science",
+      "qe": "In commercial North Indian agrisilviculture (Punjab, Haryana, Western UP), which fast-growing winter-deciduous tree is widely intercropped with Wheat (shedding leaves in winter to let sunlight reach wheat)?",
+      "qh": "In commercial North Indian agrisilviculture (Punjab, Haryana, Western UP), which fast-growing winter-deciduous tree is widely intercropped with Wheat (shedding leaves in winter to let sunlight reach wheat)?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "Poplar (Populus deltoides)",
+        "Sal (Shorea robusta)",
+        "Deodar (Cedrus deodara)",
+        "Sundari (Heritiera fomes)"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "Poplar (Populus deltoides)",
+        "Sal (Shorea robusta)",
+        "Deodar (Cedrus deodara)",
+        "Sundari (Heritiera fomes)"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "Poplar (Populus deltoides) is leafless during winter (Rabi), allowing full sunlight for wheat intercropping and yielding plywood timber in 6–8 years.",
+      "eh": "Poplar (Populus deltoides) is leafless during winter (Rabi), allowing full sunlight for wheat intercropping and yielding plywood timber in 6–8 years."
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Chloroplast, Peroxisome, Mitochondrion'?",
-      "qh": "Seed Science के संदर्भ में 'Chloroplast, Peroxisome, Mitochondrion' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "Regarding Pureline is homozygous; clone is he & related Agronomy standards, identify the INCORRECTly matched pair:",
+      "qh": "Pureline is homozygous; clone is he और संबंधित Agronomy मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Photorespiration (C2 cycle) spans Chloroplast (RuBP + O2 -> phosphoglycolate -> glycolate) -> Peroxisome (glycolate -> glyoxylate -> gl",
-        "Ratna (Neelum × Alphonso), Arka Anmol (Alphonso × Janardhan Pasand), and Arka Puneet (Alphonso × Banganapalli) are free from spongy tis",
-        "Hybrid Rice 8:2 or 6:2;",
-        "Walkley-Black oxidizes about 77% of total organic carbon using heat of dilution alone, so a recovery correction factor of 100/77 = 1.30"
+        "Co-dominance — In Co-dominance (e.g., I^A I^B blood group), neither allele is recessive and bot",
+        "Boron — Boron deficiency impairs pollen tube growth and fertilization in grapes, produci",
+        "Trash mulching and earthing up — Boron deficiency impairs pollen tube growth and fertilization in grapes, produci",
+        "Pureline is homozygous; clone is heteroz — Both purelines and clones are genetically homogeneous (uniform), but a pureline"
       ],
       "oh": [
-        "Photorespiration (C2 cycle) spans Chloroplast (RuBP + O2 -> phosphoglycolate -> glycolate) -> Peroxisome (glycolate -> glyoxylate -> gl",
-        "Ratna (Neelum × Alphonso), Arka Anmol (Alphonso × Janardhan Pasand), and Arka Puneet (Alphonso × Banganapalli) are free from spongy tis",
-        "Hybrid Rice 8:2 or 6:2;",
-        "Walkley-Black oxidizes about 77% of total organic carbon using heat of dilution alone, so a recovery correction factor of 100/77 = 1.30"
+        "Co-dominance — In Co-dominance (e.g., I^A I^B blood group), neither allele is recessive and bot",
+        "Boron — Boron deficiency impairs pollen tube growth and fertilization in grapes, produci",
+        "Trash mulching and earthing up — Boron deficiency impairs pollen tube growth and fertilization in grapes, produci",
+        "Pureline is homozygous; clone is heteroz — Both purelines and clones are genetically homogeneous (uniform), but a pureline"
+      ],
+      "a": 2,
+      "ee": "'Trash mulching and earthing up' is mismatched; its actual specification is: Trash mulching (10–15 cm thick) conserves moisture and lowers soil temperature, while timely earthing up .",
+      "eh": "'Trash mulching and earthing up' गलत सुमेलित है; सही विवरण: Trash mulching (10–15 cm thick) conserves moisture and lowers soil temperature, while timely earthing up ।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Find the Simple Interest on Rs. 17000 at 15% per annum for 5 years.",
+      "qh": "Rs. 17000 पर 15% वार्षिक ब्याज की दर से 5 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "oe": [
+        "Rs. 12870",
+        "Rs. 12750",
+        "Rs. 15300",
+        "Rs. 12700"
+      ],
+      "oh": [
+        "Rs. 12870",
+        "Rs. 12750",
+        "Rs. 15300",
+        "Rs. 12700"
+      ],
+      "a": 1,
+      "ee": "SI = (P × R × T)/100 = (17000 × 15 × 5)/100 = Rs. 12750.",
+      "eh": "साधारण ब्याज = (17000 × 15 × 5)/100 = Rs. 12750।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Rice blast (Magnaporthe oryzae / Pyricularia oryzae) produces characteristic spindle/eye-shaped leaf spots and destructive neck blast that causes chaffy pa\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"धान का झोंका (ब्लास्ट) पत्ती पर आँख/नाव जैसे धब्बे और बाली के आधार पर गर्दन सड़न पैदा करता है जिससे दाने खोखले रह जाते हैं।\"?",
+      "oe": [
+        "Rice blast (Magnaporthe oryzae)",
+        "10 cM",
+        "Average Variable Cost",
+        "Soil available nutrient via isotopic dilution"
+      ],
+      "oh": [
+        "धान का झोंका (Magnaporthe oryzae)",
+        "10 cM",
+        "औसत परिवर्ती लागत",
+        "समस्थानिक तनुकरण से मृदा उपलब्ध पोषक"
       ],
       "a": 0,
-      "ee": "Verified fact: Chloroplast, Peroxisome, Mitochondrion — Photorespiration (C2 cycle) spans Chloroplast (RuBP + O2 -> phosphoglycolate -> glycolate) -> Peroxisome (glycolate -> glyoxylate -> glycine) -> Mitochondrion (2 glycine -> serine + CO2 + NH3).",
-      "eh": "सत्यापित तथ्य: Chloroplast, Peroxisome, Mitochondrion — Photorespiration (C2 cycle) spans Chloroplast (RuBP + O2 -> phosphoglycolate -> glycolate) -> Peroxisome (glycolate -> glyoxylate -> glycine) -> Mitochondrion (2 glycine -> serine + CO2 + NH3).",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Which Agronomy concept or standard is correctly defined as: \"Each letter shifts +1\"?",
-      "qh": "Agronomy की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Each letter shifts +1\"?",
-      "oe": [
-        "DSPQ",
-        "SSR markers",
-        "8 to 10 quanta",
-        "LD50 dose"
-      ],
-      "oh": [
-        "DSPQ",
-        "SSR markers",
-        "8 to 10 quanta",
-        "LD50 dose"
-      ],
-      "a": 0,
-      "ee": "Correct answer: DSPQ (Each letter shifts +1).",
-      "eh": "सही उत्तर: DSPQ (Each letter shifts +1)।",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Switzerland — ISTA (founded 1924).\nStatement II: Stefan-Boltzmann Law — Total radiant energy emitted by a black.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Switzerland — ISTA (founded 1924)।\nकथन II: Stefan-Boltzmann Law — Total radiant energy emitted by a black।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Liebig's Law of the Minimum (1840) — Crop yield is limited by.\nStatement II: <b>Preamble — </b> Amended ONLY ONCE by the <b>42nd.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Liebig's Law of the Minimum (1840) — Crop yield is limited by।\nकथन II: <b>Preamble — </b> Amended ONLY ONCE by the <b>42nd।",
-      "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Plant Pathology"
+      "ee": "Verified concept: Rice blast (Magnaporthe oryzae) — Rice blast (Magnaporthe oryzae / Pyricularia oryzae) produces characteristic spindle/eye-shaped leaf spots and destructive neck blast that causes chaffy panicles.",
+      "eh": "सत्यापित तथ्य: धान का झोंका (Magnaporthe oryzae) — धान का झोंका (ब्लास्ट) पत्ती पर आँख/नाव जैसे धब्बे और बाली के आधार पर गर्दन सड़न पैदा करता है जिससे दाने खोखले रह जाते हैं।"
     },
     {
       "qe": "In Seed Science, which statement accurately describes 'Primary Credit Society'?",
@@ -170,244 +170,244 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Voice & Direct-Indirect Speech — All Exam Exception.\nStatement II: Section 5 — Notification of.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Voice & Direct-Indirect Speech — All Exam Exception।\nकथन II: Section 5 — Notification of।",
+      "sec": "Part I · Agronomy",
+      "qe": "Find the Simple Interest on Rs. 8500 at 6% per annum for 5 years.",
+      "qh": "Rs. 8500 पर 6% वार्षिक ब्याज की दर से 5 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Rs. 2500",
+        "Rs. 2550",
+        "Rs. 3060",
+        "Rs. 2670"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Rs. 2500",
+        "Rs. 2550",
+        "Rs. 3060",
+        "Rs. 2670"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "ee": "SI = (P × R × T)/100 = (8500 × 6 × 5)/100 = Rs. 2550.",
+      "eh": "साधारण ब्याज = (8500 × 6 × 5)/100 = Rs. 2550।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: <b>Preamble — </b> Amended ONLY ONCE by the <b>42nd.\nStatement II: Rootstock Benefits — Dwarfing rootstocks enable High Density.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: <b>Preamble — </b> Amended ONLY ONCE by the <b>42nd।\nकथन II: Rootstock Benefits — Dwarfing rootstocks enable High Density।",
+      "sec": "Part I · Seed Science",
+      "qe": "Find the Simple Interest on Rs. 6000 at 8% per annum for 2 years.",
+      "qh": "Rs. 6000 पर 8% वार्षिक ब्याज की दर से 2 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
+        "Rs. 910",
+        "Rs. 1080",
+        "Rs. 960",
+        "Rs. 1440"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Solution — Daily Colostrum = 1/10th (10%) of body weight = 25 / 10 = 2.5.\nStatement II: Trap 4 — Check sign carefully: (x−1/x) = k ⇒ x²+1/x² = k² + 2.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Solution — Daily Colostrum = 1/10th (10%) of body weight = 25 / 10 = 2.5।\nकथन II: Trap 4 — Check sign carefully: (x−1/x) = k ⇒ x²+1/x² = k² + 2।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Rule 1 — 'Germination' is the.\nStatement II: — Subbiah & Asija) — Low <280, Medium 280–560, High >560 kg/.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Rule 1 — 'Germination' is the।\nकथन II: — Subbiah & Asija) — Low <280, Medium 280–560, High >560 kg/।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Horticulture"
-    },
-    {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Exorista bombycis — Exorista bombycis (Tachinidae) is the Indian Uzi fly parasitizing silkworms; Eublemma amabilis and Holcocera pulverea ar.\nStatement II: Mass selection is heterogeneous with wider adaptation — Mass-selected varieties consist of a mixture of several homozygous purelines, making them genetically heterogeneous with.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Exorista bombycis — Exorista bombycis (Tachinidae) is the Indian Uzi fly parasitizing silkworms; Eublemma amabilis and Holcocera pulverea ar।\nकथन II: Mass selection is heterogeneous with wider adaptation — Mass-selected varieties consist of a mixture of several homozygous purelines, making them genetically heterogeneous with।",
-      "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
-      ],
-      "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
-      ],
-      "a": 3,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Rootstock Benefits — Dwarfing rootstocks enable High Density.\nStatement II: Syngamy — Male gamete (n) +.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Rootstock Benefits — Dwarfing rootstocks enable High Density।\nकथन II: Syngamy — Male gamete (n) +।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Genetics & Breeding"
-    },
-    {
-      "qe": "In Horticulture, which statement accurately describes 'Male)'?",
-      "qh": "Horticulture के संदर्भ में 'Male)' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "Red converts Pr →",
-        "15:1 = Duplicate dominant epistasis; 13:3 = Inhibitory epistasis; 9:6:1 = Polymeric/additive gene action; 9:3:4 = Recessive epistasis.",
-        "Norin-10 (Rht1/",
-        "Hybrid Rice 8:2 or 6:2;"
-      ],
-      "oh": [
-        "Red converts Pr →",
-        "15:1 = Duplicate dominant epistasis; 13:3 = Inhibitory epistasis; 9:6:1 = Polymeric/additive gene action; 9:3:4 = Recessive epistasis.",
-        "Norin-10 (Rht1/",
-        "Hybrid Rice 8:2 or 6:2;"
-      ],
-      "a": 3,
-      "ee": "Verified fact: Male) — Hybrid Rice 8:2 or 6:2;",
-      "eh": "सत्यापित तथ्य: Male) — Hybrid Rice 8:2 or 6:2;",
-      "sec": "Part I · Horticulture"
-    },
-    {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: 15–45 DAS — Keeping the field weed-free during the first 1/4th to 1/3rd of crop duration (typically 15–45 DAS) prevents the bulk of .\nStatement II: Offshoots (Suckers) — Date palm is dioecious and heterozygous; seeds yield ~50% males, so commercial propagation relies on rooted basal offsho.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: 15–45 DAS — Keeping the field weed-free during the first 1/4th to 1/3rd of crop duration (typically 15–45 DAS) prevents the bulk of ।\nकथन II: Offshoots (Suckers) — Date palm is dioecious and heterozygous; seeds yield ~50% males, so commercial propagation relies on rooted basal offsho।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Smith) — A = R × K × L × S × C × P (R = Rainfall erosivity, K.\nStatement II: Agri Quiz World Points — -200%: Cropping Intensity = (Gross Cropped Area / Net.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Smith) — A = R × K × L × S × C × P (R = Rainfall erosivity, K।\nकथन II: Agri Quiz World Points — -200%: Cropping Intensity = (Gross Cropped Area / Net।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Only Statement I is correct"
-      ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: <b>Key Indian Environmental Acts — </b> <b>Wildlife (Protection).\nStatement II: NATIONAL SEED POLICY 2002 & SATHI PORTAL — National Seeds.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: <b>Key Indian Environmental Acts — </b> <b>Wildlife (Protection)।\nकथन II: NATIONAL SEED POLICY 2002 & SATHI PORTAL — National Seeds।",
-      "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "Rs. 910",
+        "Rs. 1080",
+        "Rs. 960",
+        "Rs. 1440"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "SI = (P × R × T)/100 = (6000 × 8 × 2)/100 = Rs. 960.",
+      "eh": "साधारण ब्याज = (6000 × 8 × 2)/100 = Rs. 960।"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: GKMS (Gramin Krishi Mausam Sewa) — Joint IMD + ICAR.\nStatement II: NUMERICAL 3 · BENEFIT-COST RATIO (B — C RATIO) IN IFS.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: GKMS (Gramin Krishi Mausam Sewa) — Joint IMD + ICAR।\nकथन II: NUMERICAL 3 · BENEFIT-COST RATIO (B — C RATIO) IN IFS।",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "In Indian farm management cost accounting (CACP concepts), which cost category adds imputed rental value of owned land and interest on owned fixed capital to Cost A2?",
+      "qh": "भारतीय कृषि प्रबंधन लागत लेखांकन (CACP अवधारणाओं) में कौन सी लागत श्रेणी Cost A2 में स्व-स्वामित्व वाली भूमि का आरोपित किराया और स्थिर पूंजी का ब्याज जोड़ती है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Cost A1",
+        "Cost C1",
+        "Cost B2",
+        "Cost C3"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "लागत A1",
+        "लागत C1",
+        "लागत B2",
+        "लागत C3"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 2,
+      "ee": "Cost B2 = Cost A2 + rental value of owned land + interest on owned fixed capital (excluding land); Cost C2 = Cost B2 + imputed value of family labour.",
+      "eh": "लागत B2 = लागत A2 + अपनी भूमि का किराया + अपनी स्थिर पूंजी पर ब्याज; लागत C2 में पारिवारिक श्रम का मूल्य जुड़ता है।"
     },
     {
-      "qe": "In Agri Econ / Ext / Engg, which statement accurately describes 'Sexual recombination on alternate host'?",
-      "qh": "Agri Econ / Ext / Engg के संदर्भ में 'Sexual recombination on alternate host' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Horticulture",
+      "qe": "Which biometrical analysis estimates the direct and indirect effects of yield-component traits on final grain yield?",
+      "qh": "कौन सा बायोमेट्रिकल विश्लेषण उपज-घटक लक्षणों के अंतिम दाना उपज पर प्रत्यक्ष (Direct) और अप्रत्यक्ष (Indirect) प्रभावों का आकलन करता है?",
       "oe": [
-        "Fungal sexual cycle always proceeds: (1) Plasmogamy (fusion of protoplasts -> dikaryon n+n), (2) Karyogamy (fusion of nuclei -> diploid",
-        "Chytridiomycota (chytrids like Synchytrium endobioticum and Olpidium) are true fungi (chitin walls) uniquely retaining a single posteri",
-        "Campoletis chlorideae parasitizes 2nd–3rd instar Helicoverpa larvae in chickpea and cotton; conserving it via bird perches and avoiding",
-        "Barberry is the alternate host of Puccinia graminis where sexual reproduction (aecial stage) generates new virulent physiologic races."
+        "Correlation analysis",
+        "Factor analysis",
+        "Cluster D² analysis",
+        "Path coefficient analysis"
       ],
       "oh": [
-        "Fungal sexual cycle always proceeds: (1) Plasmogamy (fusion of protoplasts -> dikaryon n+n), (2) Karyogamy (fusion of nuclei -> diploid",
-        "Chytridiomycota (chytrids like Synchytrium endobioticum and Olpidium) are true fungi (chitin walls) uniquely retaining a single posteri",
-        "Campoletis chlorideae parasitizes 2nd–3rd instar Helicoverpa larvae in chickpea and cotton; conserving it via bird perches and avoiding",
-        "Barberry is the alternate host of Puccinia graminis where sexual reproduction (aecial stage) generates new virulent physiologic races."
+        "सहसंबंध विश्लेषण",
+        "कारक विश्लेषण",
+        "क्लस्टर D² विश्लेषण",
+        "पाथ गुणांक विश्लेषण"
       ],
       "a": 3,
-      "ee": "Verified fact: Sexual recombination on alternate host — Barberry is the alternate host of Puccinia graminis where sexual reproduction (aecial stage) generates new virulent physiologic races.",
-      "eh": "सत्यापित तथ्य: Sexual recombination on alternate host — Barberry is the alternate host of Puccinia graminis where sexual reproduction (aecial stage) generates new virulent physiologic races.",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "ee": "Path Coefficient Analysis (Sewall Wright, 1921; applied to crops by Dewey & Lu, 1959) partitions correlation into direct and indirect causal effects.",
+      "eh": "पाथ गुणांक विश्लेषण (सीवेल राइट, 1921) सहसंबंध को प्रत्यक्ष और अप्रत्यक्ष प्रभावों में विभाजित करता है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Find the average of the five numbers: 97, 101, 105, 109, and 113.",
+      "qh": "पाँच संख्याओं 97, 101, 105, 109 और 113 का औसत ज्ञात कीजिए।",
+      "oe": [
+        "101",
+        "109",
+        "113",
+        "105"
+      ],
+      "oh": [
+        "101",
+        "109",
+        "113",
+        "105"
+      ],
+      "a": 3,
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 105.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 105।"
+    },
+    {
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Find the average of the five numbers: 172, 175, 178, 181, and 184.",
+      "qh": "पाँच संख्याओं 172, 175, 178, 181 और 184 का औसत ज्ञात कीजिए।",
+      "oe": [
+        "178",
+        "181",
+        "184",
+        "175"
+      ],
+      "oh": [
+        "178",
+        "181",
+        "184",
+        "175"
+      ],
+      "a": 0,
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 178.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 178।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "Regarding RTS: 10% TSS, 10% juice; Squash: 40% & related concepts, identify the INCORRECTly matched pair:",
+      "qh": "RTS: 10% TSS, 10% रस; स्क्वैश: 40% T एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "oe": [
+        "RTS: 10% TSS, 10% juice; Squash: 40% TSS,  — RTS beverage = >=10% TSS and >=10% fruit juice (5% for lime); Fruit Squash = >=40%",
+        "N.I. Vavilov — Nikolai Vavilov proposed 8 main centers (and 3 sub-centers) of origin of cultivate",
+        "Phosphofructokinase — Phosphofructokinase-1 (PFK-1) is the committed, rate-limiting pacemaker enzyme of",
+        "Beyond 100 meters with sun direction — Nikolai Vavilov proposed 8 main centers (and 3 sub-centers) of origin of cultivate"
+      ],
+      "oh": [
+        "RTS: 10% TSS, 10% रस; स्क्वैश: 40% TSS, 25 — RTS पेय में न्यूनतम 10% TSS व 10% रस तथा स्क्वैश में न्यूनतम 40% TSS व 25% फल रस ह",
+        "एन.आई. वैविलोव — एन.आई. वैविलोव ने जंगली संबंधियों व स्थानीय किस्मों की अधिकतम विविधता के आधार पर 8",
+        "फॉस्फोफ्रक्टोकाइनेज़ — फॉस्फोफ्रक्टोकाइनेज़ (PFK-1) ग्लाइकोलिसिस का प्रमुख गति-नियामक (Pacemaker) एंजाइम",
+        "100 मीटर से दूर सूर्य की दिशा सहित — एन.आई. वैविलोव ने जंगली संबंधियों व स्थानीय किस्मों की अधिकतम विविधता के आधार पर 8"
+      ],
+      "a": 3,
+      "ee": "'Beyond 100 meters with sun direction' is mismatched; its correct fact is: Round dance signals food within ~50-100 m (no direction); Waggle dance signals food beyond ~100 m, encodi.",
+      "eh": "'100 मीटर से दूर सूर्य की दिशा सहित' गलत सुमेलित है; सही तथ्य: राउंड डांस ~50-100 मी के भीतर भोजन बताता है, जबकि वैगल नृत्य >100 मी दूर भोजन की दूरी और सूर्य के सापेक्ष।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "In Seed Science, which statement accurately describes 'Molecular gas diffusion'?",
+      "qh": "Seed Science के संदर्भ में 'Molecular gas diffusion' के लिए कौन-सा कथन सही है?",
+      "oe": [
+        "PMFBY caps farmer",
+        "All Excel formulas start",
+        "Bemisia tabaci is the sole vector of Cotton Leaf Curl Virus (CLCuV, a begomovirus) causing vein thickening, upward leaf curling, and en",
+        "Gaseous diffusion driven by partial-pressure gradients (governed by Fick's First Law) accounts for >90% of soil aeration; mass flow fro"
+      ],
+      "oh": [
+        "PMFBY caps farmer",
+        "All Excel formulas start",
+        "Bemisia tabaci is the sole vector of Cotton Leaf Curl Virus (CLCuV, a begomovirus) causing vein thickening, upward leaf curling, and en",
+        "Gaseous diffusion driven by partial-pressure gradients (governed by Fick's First Law) accounts for >90% of soil aeration; mass flow fro"
+      ],
+      "a": 3,
+      "ee": "Verified fact: Molecular gas diffusion — Gaseous diffusion driven by partial-pressure gradients (governed by Fick's First Law) accounts for >90% of soil aeration; mass flow from wind/barometric changes is minor.",
+      "eh": "सत्यापित तथ्य: Molecular gas diffusion — Gaseous diffusion driven by partial-pressure gradients (governed by Fick's First Law) accounts for >90% of soil aeration; mass flow from wind/barometric changes is minor."
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the water use efficiency (WUE) achieved under micro-irrigation (drip/sprinkler) compared to conventional flood irrigation, as cited by ICAR in PMKSY assessments?",
+      "qh": "What is the water use efficiency (WUE) achieved under micro-irrigation (drip/sprinkler) compared to conventional flood irrigation, as cited by ICAR in PMKSY assessments?",
+      "oe": [
+        "60–70% under micro-irrigation vs 45–55% under flood",
+        "80–95% under micro-irrigation vs 30–50% under flood",
+        "95–100% under micro-irrigation vs 60–70% under flood",
+        "50–65% under micro-irrigation vs 15–25% under flood"
+      ],
+      "oh": [
+        "60–70% under micro-irrigation vs 45–55% under flood",
+        "80–95% under micro-irrigation vs 30–50% under flood",
+        "95–100% under micro-irrigation vs 60–70% under flood",
+        "50–65% under micro-irrigation vs 15–25% under flood"
+      ],
+      "a": 1,
+      "ee": "ICAR evaluations report micro-irrigation water use efficiency of 80–95%, compared to only 30–50% in conventional surface/flood irrigation.",
+      "eh": "ICAR evaluations report micro-irrigation water use efficiency of 80–95%, compared to only 30–50% in conventional surface/flood irrigation."
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is 55% of 1600?",
+      "qh": "1600 का 55% कितना होगा?",
+      "oe": [
+        "860",
+        "915",
+        "880",
+        "895"
+      ],
+      "oh": [
+        "860",
+        "915",
+        "880",
+        "895"
+      ],
+      "a": 2,
+      "ee": "55% of 1600 = (55/100) × 1600 = 880.",
+      "eh": "1600 × 55/100 = 880।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Weight of one standard Indian Jute bale is:",
+      "qh": "Weight of one standard Indian Jute bale is:",
+      "oe": [
+        "170 kg",
+        "180 kg",
+        "200 kg",
+        "250 kg"
+      ],
+      "oh": [
+        "170 kg",
+        "180 kg",
+        "200 kg",
+        "250 kg"
+      ],
+      "a": 1,
+      "ee": "One standard jute bale weighs 180 kg.",
+      "eh": "One standard jute bale weighs 180 kg."
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "An agricultural sprayer is marked at Rs. 700 and sold at a discount of 30%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 700 है और इसे 30% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
+      "oe": [
+        "Rs. 490",
+        "Rs. 530",
+        "Rs. 550",
+        "Rs. 460"
+      ],
+      "oh": [
+        "Rs. 490",
+        "Rs. 530",
+        "Rs. 550",
+        "Rs. 460"
+      ],
+      "a": 0,
+      "ee": "SP = MP × (100 − 30)/100 = 700 × 70/100 = Rs. 490.",
+      "eh": "विक्रय मूल्य = 700 × 70/100 = Rs. 490।"
     },
     {
       "qe": "Select the related number from the given alternatives: 15 : 230 :: 16 : ?",
@@ -550,24 +550,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (MS Office & Computer):\nStatement I: Exam Questions) — Samrupa (Feb 2009 — world's 1st cloned.\nStatement II: ^(812 mod 4 = 0 ⇒ power 4) = 6. Multiply — 7×9=63 (3) → 3×6=18 (8) → 8×6=48.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (MS Office & Computer):\nकथन I: Exam Questions) — Samrupa (Feb 2009 — world's 1st cloned।\nकथन II: ^(812 mod 4 = 0 ⇒ power 4) = 6. Multiply — 7×9=63 (3) → 3×6=18 (8) → 8×6=48।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "The classic 'Bar-eye' phenotype in Drosophila melanogaster is a textbook cytogenetic example of:",
+      "qh": "ड्रोसोफिला मेलानोगास्टर में प्रसिद्ध 'बार-आई' (Bar-eye) लक्षण किस गुणसूत्रीय परिवर्तन का शास्त्रीय उदाहरण है?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Terminal deletion",
+        "Pericentric inversion",
+        "Reciprocal translocation",
+        "Tandem duplication"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "टर्मिनल विलोपन",
+        "पेरिसेंट्रिक प्रतिलोमन",
+        "पारस्परिक स्थानांतरण",
+        "टैंडम द्विगुणन"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from MS Office & Computer curriculum.",
-      "eh": "दोनों कथन MS Office & Computer पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 3,
+      "ee": "Bar-eye in Drosophila results from tandem duplication of the 16A region on the X-chromosome (position effect).",
+      "eh": "ड्रोसोफिला में बार-आई लक्षण X-गुणसूत्र के 16A खंड के टैंडम द्विगुणन (Tandem Duplication) का परिणाम है।"
     },
     {
       "qe": "Choose the appropriate preposition to fill in the blank:\n\"Both the senior scientists must prevent _____ cross-pollination through proper isolation.\"",

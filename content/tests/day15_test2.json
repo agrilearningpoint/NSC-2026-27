@@ -10,44 +10,44 @@
   "duration_seconds": 1200,
   "questions": [
     {
-      "qe": "Regarding Very rarely & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Very rarely और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "[Quant — DI] Data (SHG Credit Linkage across 4 Blocks in a District, in ₹ Lakh): Block A: 120 SHGs, Avg Loan = ₹2.5 Lakh | Block B: 100 SHGs, Avg Loan = ₹3.0 Lakh | Block C: 80 SHGs, Avg Loan = ₹2.0 Lakh | Block D: 150 SHGs, Avg Loan = ₹2.0 Lakh.\n\nWhat is the total number of SHGs credit-linked across all four blocks?",
+      "qh": "[Quant — DI] Data (SHG Credit Linkage across 4 Blocks in a District, in ₹ Lakh): Block A: 120 SHGs, Avg Loan = ₹2.5 Lakh | Block B: 100 SHGs, Avg Loan = ₹3.0 Lakh | Block C: 80 SHGs, Avg Loan = ₹2.0 Lakh | Block D: 150 SHGs, Avg Loan = ₹2.0 Lakh.\n\nWhat is the total number of SHGs credit-linked across all four blocks?",
       "oe": [
-        "Very rarely — 'Once in a blue",
-        "factor equation of soil formation — Integrate ICAR",
-        "(Epistasis)) — Integrate ICAR",
-        "Male) — Hybrid Rice 8:2 or 6:2;"
+        "420",
+        "440",
+        "450",
+        "480"
       ],
       "oh": [
-        "Very rarely — 'Once in a blue",
-        "factor equation of soil formation — Integrate ICAR",
-        "(Epistasis)) — Integrate ICAR",
-        "Male) — Hybrid Rice 8:2 or 6:2;"
+        "420",
+        "440",
+        "450",
+        "480"
       ],
-      "a": 1,
-      "ee": "'factor equation of soil formation' is mismatched; its actual specification is: S = f(cl, o, r, p, t) — where.",
-      "eh": "'factor equation of soil formation' गलत सुमेलित है; सही विवरण: S = f(cl, o, r, p, t) — where।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 2,
+      "ee": "Total SHGs = 120 (A) + 100 (B) + 80 (C) + 150 (D) = 450 SHGs.",
+      "eh": "Total SHGs = 120 (A) + 100 (B) + 80 (C) + 150 (D) = 450 SHGs."
     },
     {
-      "qe": "Which Agri Current Affairs concept or standard is correctly defined as: \"(B) Extempore (or\"?",
-      "qh": "Agri Current Affairs की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"(B) Extempore (or\"?",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "What was India's foodgrain output cited in Economic Survey 2025–26?",
+      "qh": "What was India's foodgrain output cited in Economic Survey 2025–26?",
       "oe": [
-        "Azide) created landmark Indian mutants",
-        "assisting smallholders.  •  Q31",
-        "lower voting age from 21 to 18.  •  Q3",
-        "hydroxylation; Vitamins A, D, E, K are fat-soluble.  •  Q26"
+        "3,297 LMT",
+        "3,410 LMT",
+        "3,577.3 LMT",
+        "3,680 LMT"
       ],
       "oh": [
-        "Azide) created landmark Indian mutants",
-        "assisting smallholders.  •  Q31",
-        "lower voting age from 21 to 18.  •  Q3",
-        "hydroxylation; Vitamins A, D, E, K are fat-soluble.  •  Q26"
+        "3,297 LMT",
+        "3,410 LMT",
+        "3,577.3 LMT",
+        "3,680 LMT"
       ],
-      "a": 3,
-      "ee": "Correct answer: hydroxylation; Vitamins A, D, E, K are fat-soluble.  •  Q26 ((B) Extempore (or).",
-      "eh": "सही उत्तर: hydroxylation; Vitamins A, D, E, K are fat-soluble.  •  Q26 ((B) Extempore (or)।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 2,
+      "ee": "Record foodgrain output stood at 3,577.3 LMT (AY 2024–25).",
+      "eh": "Record foodgrain output stood at 3,577.3 LMT (AY 2024–25)."
     },
     {
       "qe": "Find the Least Common Multiple (LCM) of 27 and 36.",
@@ -150,24 +150,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"27(x + y) = 216 ⇒ x + y\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"27(x + y) = 216 ⇒ x + y\"?",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "[English — Error Spotting] Identify the segment containing a grammatical error: 'Despite of heavy unseasonal rain (A) / across western Maharashtra, (B) / pomegranate exports stayed resilient (C) / during the third quarter. (D) / No Error (E)'",
+      "qh": "[English — Error Spotting] Identify the segment containing a grammatical error: 'Despite of heavy unseasonal rain (A) / across western Maharashtra, (B) / pomegranate exports stayed resilient (C) / during the third quarter. (D) / No Error (E)'",
       "oe": [
-        "touching circles",
-        "Cold Test",
-        "Exam-Hall Smart Method (15–20 Sec)",
-        "Salt-Tolerant Crops"
+        "Segment A",
+        "Segment C",
+        "Segment D",
+        "No Error (E)"
       ],
       "oh": [
-        "touching circles",
-        "Cold Test",
-        "Exam-Hall Smart Method (15–20 Sec)",
-        "Salt-Tolerant Crops"
+        "Segment A",
+        "Segment C",
+        "Segment D",
+        "No Error (E)"
       ],
-      "a": 2,
-      "ee": "Correct answer: Exam-Hall Smart Method (15–20 Sec) (27(x + y) = 216 ⇒ x + y).",
-      "eh": "सही उत्तर: Exam-Hall Smart Method (15–20 Sec) (27(x + y) = 216 ⇒ x + y)।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 0,
+      "ee": "'Despite' is never followed by 'of' (use either 'Despite heavy...' or 'In spite of heavy...').",
+      "eh": "'Despite' is never followed by 'of' (use either 'Despite heavy...' or 'In spite of heavy...')."
     },
     {
       "qe": "Complete the number series: 10, 23, 49, 101, 205, ?",
@@ -190,64 +190,64 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Which Agri Current Affairs concept or standard is correctly defined as: \"(B) Millennium has double 'l'\"?",
-      "qh": "Agri Current Affairs की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"(B) Millennium has double 'l'\"?",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Interest subsidy on timely repayment under PM SVANidhi street vendor loans is:",
+      "qh": "Interest subsidy on timely repayment under PM SVANidhi street vendor loans is:",
       "oe": [
-        "skipping proper steps to save time or cost.  •  Q19",
-        "over blind chemical spraying. Always remember",
-        "deceptively simple",
-        "Problem"
+        "3% p.a.",
+        "7% p.a.",
+        "9% p.a.",
+        "10% p.a."
       ],
       "oh": [
-        "skipping proper steps to save time or cost.  •  Q19",
-        "over blind chemical spraying. Always remember",
-        "deceptively simple",
-        "Problem"
-      ],
-      "a": 0,
-      "ee": "Correct answer: skipping proper steps to save time or cost.  •  Q19 ((B) Millennium has double 'l').",
-      "eh": "सही उत्तर: skipping proper steps to save time or cost.  •  Q19 ((B) Millennium has double 'l')।",
-      "sec": "Part II · Agri Current Affairs"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: EC Test — High EC = low vigour.\nStatement II: touching circles — DCT = 2√(r1·r2) = 2√(9×4) = 2 × 6 = 12 cm..",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: EC Test — High EC = low vigour।\nकथन II: touching circles — DCT = 2√(r1·r2) = 2√(9×4) = 2 × 6 = 12 cm.।",
-      "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "3% p.a.",
+        "7% p.a.",
+        "9% p.a.",
+        "10% p.a."
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "ee": "PM SVANidhi offers 7% p.a. interest subsidy across Rs 10k / Rs 20k / Rs 50k collateral-free tranches.",
+      "eh": "PM SVANidhi offers 7% p.a. interest subsidy across Rs 10k / Rs 20k / Rs 50k collateral-free tranches."
     },
     {
-      "qe": "Regarding shape (Disc & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "shape (Disc और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Decision Trees are most useful in managerial decision-making when:",
+      "qh": "Decision Trees are most useful in managerial decision-making when:",
       "oe": [
-        "shape (Disc — Sphere : Long)",
-        "Chu, Tibet; 5 tributaries — Jhelum, Chenab, Ravi, Beas, Sutlej);",
-        "Isohyet — Equal rainfall  |  Isobar: Equal atmospheric pressure  |",
-        "Pole/Man — Jhelum, Chenab, Ravi, Beas, Sutlej);"
+        "Decisions are sequential with probabilistic branches and monetary payoffs",
+        "No alternatives exist",
+        "Only emotional values matter",
+        "Group harmony is the sole goal"
       ],
       "oh": [
-        "shape (Disc — Sphere : Long)",
-        "Chu, Tibet; 5 tributaries — Jhelum, Chenab, Ravi, Beas, Sutlej);",
-        "Isohyet — Equal rainfall  |  Isobar: Equal atmospheric pressure  |",
-        "Pole/Man — Jhelum, Chenab, Ravi, Beas, Sutlej);"
+        "Decisions are sequential with probabilistic branches and monetary payoffs",
+        "No alternatives exist",
+        "Only emotional values matter",
+        "Group harmony is the sole goal"
       ],
-      "a": 3,
-      "ee": "'Pole/Man' is mismatched; its actual specification is: Dist = L_train |.",
-      "eh": "'Pole/Man' गलत सुमेलित है; सही विवरण: Dist = L_train |।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 0,
+      "ee": "Decision trees map multi-stage sequential decisions, chance nodes (probabilities), and Expected Monetary Value (EMV).",
+      "eh": "Decision trees map multi-stage sequential decisions, chance nodes (probabilities), and Expected Monetary Value (EMV)."
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "[English] Identify the error: 'Each of the district managers (A) / were instructed to audit (B) / the SHG credit linkages (C) / before Friday evening. (D) / No Error (E)'",
+      "qh": "[English] Identify the error: 'Each of the district managers (A) / were instructed to audit (B) / the SHG credit linkages (C) / before Friday evening. (D) / No Error (E)'",
+      "oe": [
+        "Segment A",
+        "Segment B",
+        "Segment D",
+        "No Error (E)"
+      ],
+      "oh": [
+        "Segment A",
+        "Segment B",
+        "Segment D",
+        "No Error (E)"
+      ],
+      "a": 1,
+      "ee": "'Each of + plural noun' takes a singular verb, so 'were instructed' in Segment B must be 'was instructed'.",
+      "eh": "'Each of + plural noun' takes a singular verb, so 'were instructed' in Segment B must be 'was instructed'."
     },
     {
       "qe": "A farmer walks 10 m towards East, then turns and walks 24 m towards North. What is the shortest distance from the starting point?",
@@ -330,64 +330,64 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Agri Current Affairs, which statement accurately describes 'soil water, and 25% soil air (50% solids'?",
-      "qh": "Agri Current Affairs के संदर्भ में 'soil water, and 25% soil air (50% solids' के लिए कौन-सा कथन सही है?",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "[Quant] The ratio of agricultural to non-agricultural household monthly income in a village is 13:11. If their combined average is ₹12,000, what is the agricultural household income?",
+      "qh": "[Quant] The ratio of agricultural to non-agricultural household monthly income in a village is 13:11. If their combined average is ₹12,000, what is the agricultural household income?",
       "oe": [
-        "A = R × K × L × S × C × P (R = Rainfall erosivity, K",
-        "50% pore space).",
-        "(10/100) × 450 =",
-        "Actual Seed Rate = (Recommended Rate × 100 × 100) /"
+        "₹12,500",
+        "₹13,000",
+        "₹13,500",
+        "₹11,500"
       ],
       "oh": [
-        "A = R × K × L × S × C × P (R = Rainfall erosivity, K",
-        "50% pore space).",
-        "(10/100) × 450 =",
-        "Actual Seed Rate = (Recommended Rate × 100 × 100) /"
+        "₹12,500",
+        "₹13,000",
+        "₹13,500",
+        "₹11,500"
       ],
       "a": 1,
-      "ee": "Verified fact: soil water, and 25% soil air (50% solids — 50% pore space).",
-      "eh": "सत्यापित तथ्य: soil water, and 25% soil air (50% solids — 50% pore space).",
-      "sec": "Part II · Agri Current Affairs"
+      "ee": "(13x + 11x)/2 = 12,000 → 12x = 12,000 → x = 1,000 → 13x = ₹13,000.",
+      "eh": "(13x + 11x)/2 = 12,000 → 12x = 12,000 → x = 1,000 → 13x = ₹13,000."
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'silks'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'silks' के लिए कौन-सा कथन सही है?",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Regarding Dominant soil order in India & related environment standards, identify the INCORRECTly matched pair:",
+      "qh": "Dominant soil order in India और संबंधित environment मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Jam ≥ 68.5% TSS (45% fruit); Jelly ≥ 65% TSS; Squash ≥ 40% TSS; RTS",
-        "Dactylopius tomentosus",
-        "(1) Mulberry Silk (Bombyx mori — ~70% share,",
-        "</b> HQ Bengaluru (est. 15 Aug 1969, Vikram"
+        "Dominant soil order in India — Inceptisols (~39%); Black cotton",
+        "Government — State Government : Sponsor Bank in India's Regional",
+        "To test 173 — √173 ≈ 13.1 → test",
+        "Interrogative Indirect — State Government : Sponsor Bank in India's Regional"
       ],
       "oh": [
-        "Jam ≥ 68.5% TSS (45% fruit); Jelly ≥ 65% TSS; Squash ≥ 40% TSS; RTS",
-        "Dactylopius tomentosus",
-        "(1) Mulberry Silk (Bombyx mori — ~70% share,",
-        "</b> HQ Bengaluru (est. 15 Aug 1969, Vikram"
-      ],
-      "a": 2,
-      "ee": "Verified fact: silks — (1) Mulberry Silk (Bombyx mori — ~70% share,",
-      "eh": "सत्यापित तथ्य: silks — (1) Mulberry Silk (Bombyx mori — ~70% share,",
-      "sec": "Part II · Agri Current Affairs"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agri Current Affairs):\nStatement I: ⇒ 8.  •  Q3 — (A) Factor out 7^84: 7^84 × (1 + 7 + 49) = 7^84 × 57, which is an.\nStatement II: equals 3.  •  Q32 — (B) DCT = √[d² − (R − r)²] = √[13² − (8 − 3)²] = √(169 − 25) =.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Current Affairs):\nकथन I: ⇒ 8.  •  Q3 — (A) Factor out 7^84: 7^84 × (1 + 7 + 49) = 7^84 × 57, which is an।\nकथन II: equals 3.  •  Q32 — (B) DCT = √[d² − (R − r)²] = √[13² − (8 − 3)²] = √(169 − 25) =।",
-      "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Dominant soil order in India — Inceptisols (~39%); Black cotton",
+        "Government — State Government : Sponsor Bank in India's Regional",
+        "To test 173 — √173 ≈ 13.1 → test",
+        "Interrogative Indirect — State Government : Sponsor Bank in India's Regional"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Agri Current Affairs curriculum.",
-      "eh": "दोनों कथन Agri Current Affairs पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "ee": "'Interrogative Indirect' is mismatched; its actual specification is: Drop 'that' and use assertive order (Subject.",
+      "eh": "'Interrogative Indirect' गलत सुमेलित है; सही विवरण: Drop 'that' and use assertive order (Subject।"
+    },
+    {
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Which sub-sector is highlighted by Economic Survey 2025-26 as a 'bright spot' contributing approximately 33% of Agricultural GVA with production reaching 367.72 million tonnes in 2024-25 (surpassing foodgrains)?",
+      "qh": "Which sub-sector is highlighted by Economic Survey 2025-26 as a 'bright spot' contributing approximately 33% of Agricultural GVA with production reaching 367.72 million tonnes in 2024-25 (surpassing foodgrains)?",
+      "oe": [
+        "Plantation spices alone",
+        "Horticulture sector (up from 280.70 MT in 2013-14 to 367.72 MT in 2024-25)",
+        "Marine capture fisheries",
+        "Jute and cotton fibre crops"
+      ],
+      "oh": [
+        "Plantation spices alone",
+        "Horticulture sector (up from 280.70 MT in 2013-14 to 367.72 MT in 2024-25)",
+        "Marine capture fisheries",
+        "Jute and cotton fibre crops"
+      ],
+      "a": 1,
+      "ee": "Horticulture accounts for ~33% of Agricultural GVA and reached 367.72 MT in 2024-25 (117.65 MT fruits, 217.80 MT vegetables, 35.29 MT other horticulture crops per PIB estimates).",
+      "eh": "Horticulture accounts for ~33% of Agricultural GVA and reached 367.72 MT in 2024-25 (117.65 MT fruits, 217.80 MT vegetables, 35.29 MT other horticulture crops per PIB estimates)."
     },
     {
       "qe": "What is 16% of 1900?",

@@ -50,24 +50,24 @@
       "sec": "Part I · Agri Econ / Ext / Engg"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE G'?",
-      "qh": "Seed Science के संदर्भ में 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE G' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "A grain merchant buys a seed lot for Rs. 3700 and sells it at a profit of 25%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 3700 में बीज खरीदकर 25% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "IMSCS prescribes",
-        "PROFIT-LOSS, SI-",
-        "PPV&FR Act was",
-        "Zygogramma bicolorata defoliates Parthenium (carrot grass); Neochetina spp. targets Eichhornia; Crocidosema/Teleonemia targets Lantana;"
+        "Rs. 4600",
+        "Rs. 3950",
+        "Rs. 4645",
+        "Rs. 4625"
       ],
       "oh": [
-        "IMSCS prescribes",
-        "PROFIT-LOSS, SI-",
-        "PPV&FR Act was",
-        "Zygogramma bicolorata defoliates Parthenium (carrot grass); Neochetina spp. targets Eichhornia; Crocidosema/Teleonemia targets Lantana;"
+        "Rs. 4600",
+        "Rs. 3950",
+        "Rs. 4645",
+        "Rs. 4625"
       ],
-      "a": 1,
-      "ee": "Verified fact: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE G — PROFIT-LOSS, SI-",
-      "eh": "सत्यापित तथ्य: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE G — PROFIT-LOSS, SI-",
-      "sec": "Part I · Seed Science"
+      "a": 3,
+      "ee": "SP = CP × (100 + 25)/100 = 3700 × 125/100 = Rs. 4625.",
+      "eh": "SP = 3700 × 125/100 = Rs. 4625।"
     },
     {
       "qe": "What is the unit digit of (38)^40?",
@@ -90,24 +90,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'Gamma-sterilized male insects'?",
-      "qh": "Soil Science के संदर्भ में 'Gamma-sterilized male insects' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "In a Maize + Soybean intercropping trial, sole maize yields 40 q/ha and sole soybean yields 20 q/ha. In intercropping, maize yields 30 q/ha and soybean yields 10 q/ha. What is the Land Equivalent Ratio (LER)?",
+      "qh": "मक्का + सोयाबीन अंतरफसल परीक्षण में एकल मक्का 40 क्विं/हे और एकल सोयाबीन 20 क्विं/हे उपज देती है। अंतरफसल में मक्का 30 क्विं/हे और सोयाबीन 10 क्विं/हे मिलती है। LER कितना होगा?",
       "oe": [
-        "Variable Rate Technology (VRT) links GPS/GIS prescription maps with smart applicators to vary input doses according to spatial soil/cro",
-        "Mass-reared males sterilized by Cobalt-60 gamma irradiation compete with wild males to mate with wild females (especially monogamous sp",
-        "Total drops by 10 q",
-        "IMSCS prescribes"
+        "1.00",
+        "1.25",
+        "1.15",
+        "1.50"
       ],
       "oh": [
-        "Variable Rate Technology (VRT) links GPS/GIS prescription maps with smart applicators to vary input doses according to spatial soil/cro",
-        "Mass-reared males sterilized by Cobalt-60 gamma irradiation compete with wild males to mate with wild females (especially monogamous sp",
-        "Total drops by 10 q",
-        "IMSCS prescribes"
+        "1.00",
+        "1.25",
+        "1.15",
+        "1.50"
       ],
       "a": 1,
-      "ee": "Verified fact: Gamma-sterilized male insects — Mass-reared males sterilized by Cobalt-60 gamma irradiation compete with wild males to mate with wild females (especially monogamous species), producing unviable eggs and crashing populations.",
-      "eh": "सत्यापित तथ्य: Gamma-sterilized male insects — Mass-reared males sterilized by Cobalt-60 gamma irradiation compete with wild males to mate with wild females (especially monogamous species), producing unviable eggs and crashing populations.",
-      "sec": "Part I · Soil Science"
+      "ee": "LER = (30/40) + (10/20) = 0.75 + 0.50 = 1.25, indicating a 25% land-use efficiency advantage over sole cropping.",
+      "eh": "LER = (30/40) + (10/20) = 0.75 + 0.50 = 1.25, जो एकल फसल पर 25% भूमि बचत दर्शाता है।"
     },
     {
       "qe": "A sum of Rs. 2585 is divided between Ram and Shyam in the ratio 3 : 8. Find Ram's share.",
@@ -170,24 +170,24 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "In Horticulture, which statement accurately describes 'Vascular cambium layers'?",
-      "qh": "Horticulture के संदर्भ में 'Vascular cambium layers' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Horticulture",
+      "qe": "Which drought-hardy leguminous forage crop is renowned as the 'Queen of Forage Crops' because of its deep perennial taproot, 18–22% crude protein, and 8–10 cuts per year?",
+      "qh": "गहरी बहुवर्षीय मूसला जड़, 18–22% कच्चे प्रोटीन और वर्ष में 8–10 कटाइयों के कारण किस दलहनी चारा फसल को 'चारा फसलों की रानी' कहा जाता है?",
       "oe": [
-        "Germination ::",
-        "Insect-proof netting (40–50 mesh) excludes pollinators like bees; gynoecious parthenocarpic cucumbers bear 100% female flowers and set ",
-        "Aligned vascular cambia proliferate callus cells that differentiate into continuous new xylem and phloem across the graft union, restor",
-        "Jagannath (semi-dwarf rice mutant from tall T141 via X-rays) and TAU-1 (BARC blackgram mutant) are iconic Indian induced-mutation varie"
+        "Forage sorghum",
+        "Berseem clover",
+        "Lucerne fodder",
+        "Oat fodder"
       ],
       "oh": [
-        "Germination ::",
-        "Insect-proof netting (40–50 mesh) excludes pollinators like bees; gynoecious parthenocarpic cucumbers bear 100% female flowers and set ",
-        "Aligned vascular cambia proliferate callus cells that differentiate into continuous new xylem and phloem across the graft union, restor",
-        "Jagannath (semi-dwarf rice mutant from tall T141 via X-rays) and TAU-1 (BARC blackgram mutant) are iconic Indian induced-mutation varie"
+        "चारा ज्वार",
+        "चारा बरसीम",
+        "चारा रिजका",
+        "चारा जई"
       ],
       "a": 2,
-      "ee": "Verified fact: Vascular cambium layers — Aligned vascular cambia proliferate callus cells that differentiate into continuous new xylem and phloem across the graft union, restoring water and photoassimilate transport.",
-      "eh": "सत्यापित तथ्य: Vascular cambium layers — Aligned vascular cambia proliferate callus cells that differentiate into continuous new xylem and phloem across the graft union, restoring water and photoassimilate transport.",
-      "sec": "Part I · Horticulture"
+      "ee": "Lucerne / Alfalfa (Medicago sativa) = Queen of Forage Crops; Berseem (Trifolium alexandrinum) = King of Forage Crops.",
+      "eh": "रिजका (Medicago sativa) को चारा फसलों की रानी तथा बरसीम (Trifolium alexandrinum) को चारा फसलों का राजा कहा जाता है।"
     },
     {
       "qe": "Find the Simple Interest on Rs. 14000 at 12% per annum for 4 years.",
@@ -210,24 +210,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Variable Rate Technology (VRT) — Variable Rate Technology (VRT) links GPS/GIS prescription maps with smart applicators to vary input doses according to s.\nStatement II: Silt loam — Although heavy clay holds the highest total water at FC, a large share remains tightly bound below PWP; silt loam / loam.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Variable Rate Technology (VRT) — Variable Rate Technology (VRT) links GPS/GIS prescription maps with smart applicators to vary input doses according to s।\nकथन II: Silt loam — Although heavy clay holds the highest total water at FC, a large share remains tightly bound below PWP; silt loam / loam।",
+      "sec": "Part I · Seed Science",
+      "qe": "Which dwarf, regular-bearing mango hybrid developed at IARI (New Delhi) by crossing Dashehari × Neelum is specifically recommended for High-Density Planting (HDP at 2.5 × 2.5 m = 1,600 plants/ha)?",
+      "qh": "Which dwarf, regular-bearing mango hybrid developed at IARI (New Delhi) by crossing Dashehari × Neelum is specifically recommended for High-Density Planting (HDP at 2.5 × 2.5 m = 1,600 plants/ha)?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "Amrapali",
+        "Sindhu",
+        "Ratna",
+        "Arka Anmol"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "Amrapali",
+        "Sindhu",
+        "Ratna",
+        "Arka Anmol"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "Amrapali (Dashehari × Neelum) is dwarf, regular-bearing, and ideal for HDP. Mallika = Neelum × Dashehari (richest in Vitamin A). Sindhu = Ratna × Alphonso (world's first seedless mango hybrid).",
+      "eh": "Amrapali (Dashehari × Neelum) is dwarf, regular-bearing, and ideal for HDP. Mallika = Neelum × Dashehari (richest in Vitamin A). Sindhu = Ratna × Alphonso (world's first seedless mango hybrid)."
     },
     {
       "qe": "Find the Simple Interest on Rs. 7000 at 4% per annum for 5 years.",
@@ -250,24 +250,24 @@
       "sec": "Part I · Genetics & Breeding"
     },
     {
-      "qe": "Evaluate the following two statements (Agronomy):\nStatement I: Induced mutation breeding — Jagannath (semi-dwarf rice mutant from tall T141 via X-rays) and TAU-1 (BARC blackgram mutant) are iconic Indian induced.\nStatement II: Mechanical efficiency — Mechanical efficiency = (BHP / IHP) × 100 (typically 75–85%), accounting for frictional losses inside the engine; standa.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agronomy):\nकथन I: Induced mutation breeding — Jagannath (semi-dwarf rice mutant from tall T141 via X-rays) and TAU-1 (BARC blackgram mutant) are iconic Indian induced।\nकथन II: Mechanical efficiency — Mechanical efficiency = (BHP / IHP) × 100 (typically 75–85%), accounting for frictional losses inside the engine; standa।",
+      "sec": "Part I · Agronomy",
+      "qe": "The scientific name of the parasitic weed 'Witchweed' attacking sorghum and maize is:",
+      "qh": "ज्वार और मक्का पर आक्रमण करने वाले परजीवी खरपतवार 'विचवीड' का वैज्ञानिक नाम क्या है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Orobanche",
+        "Striga",
+        "Cuscuta",
+        "Loranthus"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "ओरोबैंकी",
+        "स्ट्राइगा",
+        "कस्कुटा",
+        "लोरैंथस"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Agronomy curriculum.",
-      "eh": "दोनों कथन Agronomy पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "a": 1,
+      "ee": "Striga is a semi-root parasite of sorghum, maize, pearl millet, and sugarcane.",
+      "eh": "स्ट्राइगा ज्वार, मक्का, बाजरा और गन्ने का अर्ध-जड़ परजीवी खरपतवार है।"
     },
     {
       "qe": "Regarding Heterozygote Rr plants cannot be id & related Soil Science standards, identify the INCORRECTly matched pair:",
@@ -310,24 +310,24 @@
       "sec": "Part I · Genetics & Breeding"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: sole crop — LER > 1.0 signifies higher.\nStatement II: Glubler B. Triplett — Glubler B. Triplett (along with D.M. Van Doren) pioneered modern zero-tillage research; Edward Faulkner authored 'Plowma.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: sole crop — LER > 1.0 signifies higher।\nकथन II: Glubler B. Triplett — Glubler B. Triplett (along with D.M. Van Doren) pioneered modern zero-tillage research; Edward Faulkner authored 'Plowma।",
+      "sec": "Part I · Seed Science",
+      "qe": "Under the Government of India's Nutrient Based Subsidy (NBS) policy, which of the following statements accurately reflects its operational scope?",
+      "qh": "Under the Government of India's Nutrient Based Subsidy (NBS) policy, which of the following statements accurately reflects its operational scope?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Urea is covered under NBS with market-determined MRP.",
+        "All phosphatic and potassic (P&K) fertilizers receive fixed per-kg nutrient subsidies.",
+        "NBS applies strictly to organic manures and biofertilizers only.",
+        "NBS guarantees a fixed retail price of Rs 242 per 45 kg bag for DAP."
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Urea is covered under NBS with market-determined MRP.",
+        "All phosphatic and potassic (P&K) fertilizers receive fixed per-kg nutrient subsidies.",
+        "NBS applies strictly to organic manures and biofertilizers only.",
+        "NBS guarantees a fixed retail price of Rs 242 per 45 kg bag for DAP."
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Under NBS (launched April 2010), fixed per-kg subsidies are provided on N, P, K, and S in P&K fertilizers while companies fix reasonable MRPs. Urea remains outside NBS under statutory MRP control.",
+      "eh": "Under NBS (launched April 2010), fixed per-kg subsidies are provided on N, P, K, and S in P&K fertilizers while companies fix reasonable MRPs. Urea remains outside NBS under statutory MRP control."
     },
     {
       "qe": "A rectangular agricultural seed plot is 63 m long and 10 m wide. What is its area (in sq. m)?",
@@ -390,24 +390,24 @@
       "sec": "Part II · MS Office & Computer"
     },
     {
-      "qe": "Evaluate the following two statements (Agri Current Affairs):\nStatement I: ₹1,200 — SI = (5000 × 8 × 3) /.\nStatement II: shorter blue wavelengths more strongly.  •  Q13 — (B) SAARC was founded in Dhaka.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Current Affairs):\nकथन I: ₹1,200 — SI = (5000 × 8 × 3) /।\nकथन II: shorter blue wavelengths more strongly.  •  Q13 — (B) SAARC was founded in Dhaka।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Choose the correct passive form: 'The committee will review the watershed report tomorrow.'",
+      "qh": "Choose the correct passive form: 'The committee will review the watershed report tomorrow.'",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "The watershed report is reviewed tomorrow.",
+        "The watershed report will be reviewed by the committee tomorrow.",
+        "The watershed report was reviewed by the committee.",
+        "The watershed report has been reviewed tomorrow."
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "The watershed report is reviewed tomorrow.",
+        "The watershed report will be reviewed by the committee tomorrow.",
+        "The watershed report was reviewed by the committee.",
+        "The watershed report has been reviewed tomorrow."
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Agri Current Affairs curriculum.",
-      "eh": "दोनों कथन Agri Current Affairs पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 1,
+      "ee": "Simple future passive = will be + V3 ('will be reviewed').",
+      "eh": "Simple future passive = will be + V3 ('will be reviewed')."
     },
     {
       "qe": "Fill in the blank with the grammatically correct verb form:\n\"The extension coordinator _____ the pest incidence across districts at the regional station.\"",

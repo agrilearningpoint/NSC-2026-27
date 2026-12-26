@@ -70,44 +70,44 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Cow Milk = 3.2–3.5% Fat, 8.5%\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Cow Milk = 3.2–3.5% Fat, 8.5%\"?",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which protocol is used by the 'ping' command to test network reachability and report error messages like 'Destination Unreachable'?",
+      "qh": "Which protocol is used by the 'ping' command to test network reachability and report error messages like 'Destination Unreachable'?",
       "oe": [
-        "FSSAI Minimum Standards",
-        "Inhibitory Gene Action 13",
-        "Core Concept",
-        "Gravitational Water (0 to −1/3 bar)"
+        "TCP",
+        "ICMP (Internet Control Message Protocol)",
+        "SMTP",
+        "POP3"
       ],
       "oh": [
-        "FSSAI Minimum Standards",
-        "Inhibitory Gene Action 13",
-        "Core Concept",
-        "Gravitational Water (0 to −1/3 bar)"
+        "TCP",
+        "ICMP (Internet Control Message Protocol)",
+        "SMTP",
+        "POP3"
       ],
-      "a": 0,
-      "ee": "Correct answer: FSSAI Minimum Standards (Cow Milk = 3.2–3.5% Fat, 8.5%).",
-      "eh": "सही उत्तर: FSSAI Minimum Standards (Cow Milk = 3.2–3.5% Fat, 8.5%)।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 1,
+      "ee": "ICMP (Layer 3) powers diagnostic utilities like `ping` and `traceroute`.",
+      "eh": "ICMP (Layer 3) powers diagnostic utilities like `ping` and `traceroute`."
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Concept — Apply PT² = PA × PB..\nStatement II: Groundnut) — 3 m (Foundation.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Concept — Apply PT² = PA × PB.।\nकथन II: Groundnut) — 3 m (Foundation।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "An agricultural sprayer is marked at Rs. 2800 and sold at a discount of 5%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 2800 है और इसे 5% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Rs. 2660",
+        "Rs. 2630",
+        "Rs. 2700",
+        "Rs. 2775"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Rs. 2660",
+        "Rs. 2630",
+        "Rs. 2700",
+        "Rs. 2775"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 0,
+      "ee": "SP = MP × (100 − 5)/100 = 2800 × 95/100 = Rs. 2660.",
+      "eh": "विक्रय मूल्य = 2800 × 95/100 = Rs. 2660।"
     },
     {
       "qe": "Fill in the blank with the grammatically correct verb form:\n\"The district agriculture officer _____ the drip irrigation pressure gauges in the annual symposium.\"",
@@ -150,24 +150,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Regarding Two-Digit Reversal Rule & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Two-Digit Reversal Rule और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part II · Static GK",
+      "qe": "Evaluate the algebraic expression: (19 + 31)² − (19 − 31)².",
+      "qh": "बीजगणितीय व्यंजक (19 + 31)² − (19 − 31)² का मान ज्ञात कीजिए।",
       "oe": [
-        "Trap 1 — Equal CP with +x% and −x% gives 0% (No Profit, No",
-        "Land Equivalent Ratio (LER — Willey, 197 — LER = (Yab/Yaa)",
-        "Two-Digit Reversal Rule — For any 2-digit number ab (= 10a +",
-        "Composites) — LER = (Yab/Yaa)"
+        "2356",
+        "2394",
+        "2294",
+        "2644"
       ],
       "oh": [
-        "Trap 1 — Equal CP with +x% and −x% gives 0% (No Profit, No",
-        "Land Equivalent Ratio (LER — Willey, 197 — LER = (Yab/Yaa)",
-        "Two-Digit Reversal Rule — For any 2-digit number ab (= 10a +",
-        "Composites) — LER = (Yab/Yaa)"
+        "2356",
+        "2394",
+        "2294",
+        "2644"
       ],
-      "a": 3,
-      "ee": "'Composites)' is mismatched; its actual specification is: Integrate ICAR.",
-      "eh": "'Composites)' गलत सुमेलित है; सही विवरण: Integrate ICAR।",
-      "sec": "Part II · Static GK"
+      "a": 0,
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 19 × 31 = 2356.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 19 × 31 = 2356।"
     },
     {
       "qe": "Select the correct option to complete the sentence:\n\"Many certified seed agencies _____ a detailed soil health bulletin in the research council.\"",
@@ -230,44 +230,44 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Biological Yield = 5,000 + 6,000 = 11,000 kg/ha ⇒ HI = (5,000 /\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Biological Yield = 5,000 + 6,000 = 11,000 kg/ha ⇒ HI = (5,000 /\"?",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which shortcut key in Microsoft Excel inserts the current date (static) into the active cell?",
+      "qh": "Which shortcut key in Microsoft Excel inserts the current date (static) into the active cell?",
       "oe": [
-        "Artificial Insemination (AI) Exact Specs",
-        "Laughing Gas = N₂O; Aqua Regia = 3 HCl",
-        "Solution",
-        "ICAR Institutes to Remember"
+        "Ctrl + D",
+        "Ctrl + ; (semicolon)",
+        "Ctrl + Shift + ;",
+        "Ctrl + T"
       ],
       "oh": [
-        "Artificial Insemination (AI) Exact Specs",
-        "Laughing Gas = N₂O; Aqua Regia = 3 HCl",
-        "Solution",
-        "ICAR Institutes to Remember"
+        "Ctrl + D",
+        "Ctrl + ; (semicolon)",
+        "Ctrl + Shift + ;",
+        "Ctrl + T"
       ],
-      "a": 2,
-      "ee": "Correct answer: Solution (Biological Yield = 5,000 + 6,000 = 11,000 kg/ha ⇒ HI = (5,000 /).",
-      "eh": "सही उत्तर: Solution (Biological Yield = 5,000 + 6,000 = 11,000 kg/ha ⇒ HI = (5,000 /)।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 1,
+      "ee": "Ctrl + ; inserts the current date; Ctrl + Shift + ; inserts the current time.",
+      "eh": "Ctrl + ; inserts the current date; Ctrl + Shift + ; inserts the current time."
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Forecasting Scales (IMD / NCMRWF) — Short-Range (1–3.\nStatement II: Core Concept — Number must be of form N = LCM(6, 9, 15, 18) ×.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Forecasting Scales (IMD / NCMRWF) — Short-Range (1–3।\nकथन II: Core Concept — Number must be of form N = LCM(6, 9, 15, 18) ×।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which of the following statements accurately describes '1000 power strokes' in CUET PG Agriculture?",
+      "qh": "CUET PG कृषि विज्ञान के संदर्भ में '1000 शक्ति स्ट्रोक' के बारे में कौन-सा कथन सही है?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "A four-stroke engine completes one power stroke every two crankshaft revolutions (N/2); at 2000 RPM, this equals 2000 / 2 = 1000 power strok",
+        "Denitrification is anaerobic nitrate respiration (NO3− -> NO2− -> NO -> N2O -> N2) by Pseudomonas, Bacillus, and Paracoccus in waterlogged s",
+        "Zinc deficiency causes White Bud in maize and Khaira in rice; controlled by 25 kg/ha ZnSO4 soil application or 0.5% foliar spray.",
+        "E horizon = zone of Eluviation (Exit/washing out); B horizon = zone of Illuviation (In/washing in and accumulation); A + B = Solum; A + B +"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "चार-स्ट्रोक इंजन में क्रैंकशाफ्ट के दो चक्करों में एक शक्ति स्ट्रोक होता है; अतः 2000 RPM पर 2000/2 = 1000 शक्ति स्ट्रोक प्रति मिनट होंगे।",
+        "विनाइट्रीकरण (Denitrification) अवायवीय परिस्थितियों में स्यूडोमोनास व बैसिलस द्वारा नाइट्रेट को गैसीय N2O व N2 में बदलने की प्रक्रिया है।",
+        "जस्ता (Zn) की कमी से मक्का में सफेद कली (White Bud) और धान में खैरा रोग होता है।",
+        "E संस्तर निक्षालन (Eluviation) और B संस्तर संचयन (Illuviation) का क्षेत्र है; A + B मिलकर सोलम (Solum) बनाते हैं।"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 0,
+      "ee": "1000 power strokes: A four-stroke engine completes one power stroke every two crankshaft revolutions (N/2); at 2000 RPM, this equals 2000 / 2 = 1000 power strokes/min.",
+      "eh": "1000 शक्ति स्ट्रोक: चार-स्ट्रोक इंजन में क्रैंकशाफ्ट के दो चक्करों में एक शक्ति स्ट्रोक होता है; अतः 2000 RPM पर 2000/2 = 1000 शक्ति स्ट्रोक प्रति मिनट होंगे।"
     },
     {
       "qe": "Select the related number from the given alternatives: 11 : 126 :: 14 : ?",
@@ -350,24 +350,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agri Current Affairs):\nStatement I: − (8 − 3)²] = √(169 − 25) = √144 = 12 cm.  •  Q27 — (A) Let CP = 100 -> MP =.\nStatement II: bisectors; Orthocentre = altitudes.  •  Q18 — (B) Amount = (75° / 360°) × 72,000 =.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Current Affairs):\nकथन I: − (8 − 3)²] = √(169 − 25) = √144 = 12 cm.  •  Q27 — (A) Let CP = 100 -> MP =।\nकथन II: bisectors; Orthocentre = altitudes.  •  Q18 — (B) Amount = (75° / 360°) × 72,000 =।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "The Eight Degree Channel separates which two geographical territories?",
+      "qh": "आठ डिग्री चैनल (8° Channel) किन दो भौगोलिक क्षेत्रों को अलग करता है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "Andaman and Nicobar Islands",
+        "Minicoy (India) and Maldives",
+        "India and Sri Lanka",
+        "Great Nicobar and Sumatra"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "अंडमान और निकोबार द्वीप",
+        "मिनीकॉय (भारत) और मालदीव",
+        "भारत और श्रीलंका",
+        "ग्रेट निकोबार और सुमात्रा"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agri Current Affairs curriculum.",
-      "eh": "दोनों कथन Agri Current Affairs पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "ee": "8° Channel separates Minicoy from Maldives; 9° separates Minicoy from Lakshadweep; 10° separates Little Andaman from Car Nicobar.",
+      "eh": "8° चैनल मिनीकॉय व मालदीव को, 9° मिनीकॉय व लक्षद्वीप को तथा 10° अंडमान व निकोबार को अलग करता है।"
     },
     {
       "qe": "Fill in the blank with the grammatically correct verb form:\n\"The horticulture specialist _____ the annual procurement schedule during the field trial.\"",

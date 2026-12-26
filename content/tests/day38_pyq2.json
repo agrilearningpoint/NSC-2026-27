@@ -50,24 +50,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Evaluate the following two statements (Static GK):\nStatement I: Trap 2 — Always halve rate & double time for half-yearly;.\nStatement II: Trailing Zeros in n! — A trailing zero comes from each 2 × 5 pair..",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Static GK):\nकथन I: Trap 2 — Always halve rate & double time for half-yearly;।\nकथन II: Trailing Zeros in n! — A trailing zero comes from each 2 × 5 pair.।",
+      "sec": "Part II · Static GK",
+      "qe": "[Reasoning — Floor Puzzle] Five NABARD officers — P, Q, R, S, and T — live on floors 1 (bottom) to 5 (top). R lives on Floor 4. P lives immediately above S. T lives on Floor 1. Who lives on Floor 5?",
+      "qh": "[Reasoning — Floor Puzzle] Five NABARD officers — P, Q, R, S, and T — live on floors 1 (bottom) to 5 (top). R lives on Floor 4. P lives immediately above S. T lives on Floor 1. Who lives on Floor 5?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Q",
+        "R",
+        "S",
+        "T"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Q",
+        "R",
+        "S",
+        "T"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Static GK curriculum.",
-      "eh": "दोनों कथन Static GK पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "a": 0,
+      "ee": "T=1 and R=4 leave floors 2, 3, and 5. Since P is immediately above S, they occupy the only adjacent pair (S=2, P=3), placing Q uniquely on Floor 5.",
+      "eh": "T=1 and R=4 leave floors 2, 3, and 5. Since P is immediately above S, they occupy the only adjacent pair (S=2, P=3), placing Q uniquely on Floor 5."
     },
     {
       "qe": "Complete the number series: 11, 27, 59, 123, 251, ?",

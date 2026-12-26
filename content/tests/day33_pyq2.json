@@ -70,24 +70,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Concept — Use identity: x⁵ + 1/x⁵ = (x² + 1/x²)(x³ + 1/x³) − (x.\nStatement II: Exam-Hall Smart Method (15–20 Sec) — Eq. Discount = 20 + 10 −.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Concept — Use identity: x⁵ + 1/x⁵ = (x² + 1/x²)(x³ + 1/x³) − (x।\nकथन II: Exam-Hall Smart Method (15–20 Sec) — Eq. Discount = 20 + 10 −।",
+      "sec": "Part II · English",
+      "qe": "Select the correct option to complete the sentence:\n\"Both irrigation canals _____ the drought-tolerant millet lines in the annual symposium.\"",
+      "qh": "Select the correct option to complete the sentence:\n\"Both irrigation canals _____ the drought-tolerant millet lines in the annual symposium.\"",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "evaluates",
+        "evaluating",
+        "was evaluating",
+        "were evaluating"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
+        "evaluates",
+        "evaluating",
+        "was evaluating",
+        "were evaluating"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · English"
+      "a": 3,
+      "ee": "Plural subject 'Both irrigation canals' requires plural verb 'were evaluating'.",
+      "eh": "Plural subject 'Both irrigation canals' requires plural verb 'were evaluating'."
     },
     {
       "qe": "In a row of agriculture trainees, Ravi is 24th from the left end and 9th from the right end. How many trainees are in the row?",
@@ -150,24 +150,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Ovule Fate — Outer integument.\nStatement II: Exam-Hall Smart Method (15–20 Sec) — Net efficiency = 4 + 3 −.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Ovule Fate — Outer integument।\nकथन II: Exam-Hall Smart Method (15–20 Sec) — Net efficiency = 4 + 3 −।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Match the standard TCP/UDP port numbers with their application protocols: HTTP, HTTPS, SMTP, DNS, and SSH.",
+      "qh": "Match the standard TCP/UDP port numbers with their application protocols: HTTP, HTTPS, SMTP, DNS, and SSH.",
       "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "HTTP 443 | HTTPS 80 | SMTP 22 | DNS 25 | SSH 53",
+        "HTTP 80 | HTTPS 443 | SMTP 25 | DNS 53 | SSH 22",
+        "HTTP 21 | HTTPS 23 | SMTP 110 | DNS 443 | SSH 80",
+        "HTTP 22 | HTTPS 53 | SMTP 80 | DNS 443 | SSH 25"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "HTTP 443 | HTTPS 80 | SMTP 22 | DNS 25 | SSH 53",
+        "HTTP 80 | HTTPS 443 | SMTP 25 | DNS 53 | SSH 22",
+        "HTTP 21 | HTTPS 23 | SMTP 110 | DNS 443 | SSH 80",
+        "HTTP 22 | HTTPS 53 | SMTP 80 | DNS 443 | SSH 25"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 1,
+      "ee": "Standard well-known ports: FTP (20/21), SSH (22), Telnet (23), SMTP (25), DNS (53), HTTP (80), POP3 (110), IMAP (143), HTTPS (443).",
+      "eh": "Standard well-known ports: FTP (20/21), SSH (22), Telnet (23), SMTP (25), DNS (53), HTTP (80), POP3 (110), IMAP (143), HTTPS (443)."
     },
     {
       "qe": "The price of a commodity increases successively by 40% and then by 15%. What is the net percentage increase?",
@@ -190,24 +190,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Static GK):\nStatement I: soils; Bray-1 for acid soils) — Low <10, Medium 10–25, High >25 kg.\nStatement II: husk remains; Kalibangan had ploughed fields.  •  Q19 — (B) Dr. Arvind Panagariya.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Static GK):\nकथन I: soils; Bray-1 for acid soils) — Low <10, Medium 10–25, High >25 kg।\nकथन II: husk remains; Kalibangan had ploughed fields.  •  Q19 — (B) Dr. Arvind Panagariya।",
+      "sec": "Part II · Static GK",
+      "qe": "[GA] Where is the headquarters of the Asian Development Bank (ADB) situated?",
+      "qh": "[GA] Where is the headquarters of the Asian Development Bank (ADB) situated?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "Tokyo, Japan",
+        "Singapore",
+        "Mandaluyong (Metro Manila), Philippines",
+        "Seoul, South Korea"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct"
+        "Tokyo, Japan",
+        "Singapore",
+        "Mandaluyong (Metro Manila), Philippines",
+        "Seoul, South Korea"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Static GK curriculum.",
-      "eh": "दोनों कथन Static GK पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "a": 2,
+      "ee": "ADB (established 1966) is headquartered in Mandaluyong, Metro Manila, Philippines.",
+      "eh": "ADB (established 1966) is headquartered in Mandaluyong, Metro Manila, Philippines."
     },
     {
       "qe": "In a row of agriculture trainees, Ravi is 36th from the left end and 28th from the right end. How many trainees are in the row?",
@@ -290,24 +290,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Regarding standards & related Agri Current Affairs standards, identify the INCORRECTly matched pair:",
-      "qh": "standards और संबंधित Agri Current Affairs मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "[ESI] Under the 'Aspirational Districts Programme (ADP)' launched by NITI Aayog in 2018 (covering 112 districts), which theme carries the HIGHEST weightage (30% each alongside Education)?",
+      "qh": "[ESI] Under the 'Aspirational Districts Programme (ADP)' launched by NITI Aayog in 2018 (covering 112 districts), which theme carries the HIGHEST weightage (30% each alongside Education)?",
       "oe": [
-        "Core Concept — Recognize 15625 = 125² (12×13 = 156, ends in 25).",
-        "soil surface after planting.  •  Q35 — (B) The 2023 Amendment exempts registered",
-        "standards — Jam ≥ 68.5% TSS (45% fruit); Jelly ≥ 65% TSS; Squash ≥ 40% TSS; RTS",
-        "+ 8²) = √(144 + 81 + 64) = √289 = 17 m.  — Recognize 15625 = 125² (12×13 = 156, ends in 25)."
+        "Health & Nutrition (30%)",
+        "Financial Inclusion & Skill Development (10%)",
+        "Basic Infrastructure (10%)",
+        "Tourism (5%)"
       ],
       "oh": [
-        "Core Concept — Recognize 15625 = 125² (12×13 = 156, ends in 25).",
-        "soil surface after planting.  •  Q35 — (B) The 2023 Amendment exempts registered",
-        "standards — Jam ≥ 68.5% TSS (45% fruit); Jelly ≥ 65% TSS; Squash ≥ 40% TSS; RTS",
-        "+ 8²) = √(144 + 81 + 64) = √289 = 17 m.  — Recognize 15625 = 125² (12×13 = 156, ends in 25)."
+        "Health & Nutrition (30%)",
+        "Financial Inclusion & Skill Development (10%)",
+        "Basic Infrastructure (10%)",
+        "Tourism (5%)"
       ],
-      "a": 3,
-      "ee": "'+ 8²) = √(144 + 81 + 64) = √289 = 17 m.  •  Q16' is mismatched; its actual specification is: (B) Volume of pyramid = (1/3).",
-      "eh": "'+ 8²) = √(144 + 81 + 64) = √289 = 17 m.  •  Q16' गलत सुमेलित है; सही विवरण: (B) Volume of pyramid = (1/3)।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 0,
+      "ee": "ADP weights: Health & Nutrition (30%), Education (30%), Agriculture & Water Resources (20%), Financial Inclusion & Skill Dev (10%), Basic Infrastructure (10%).",
+      "eh": "ADP weights: Health & Nutrition (30%), Education (30%), Agriculture & Water Resources (20%), Financial Inclusion & Skill Dev (10%), Basic Infrastructure (10%)."
     },
     {
       "qe": "What is 25% of 1700?",
@@ -350,64 +350,64 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Remainders) — Divisors a,b,c leave.\nStatement II: Core Principle — Eulogy (praise speech), Euphemism (mild term),.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Remainders) — Divisors a,b,c leave।\nकथन II: Core Principle — Eulogy (praise speech), Euphemism (mild term),।",
+      "sec": "Part II · English",
+      "qe": "Fill in the blank with the grammatically correct verb form:\n\"The principal scientist _____ the precision seed drill accurately at the regional station.\"",
+      "qh": "Fill in the blank with the grammatically correct verb form:\n\"The principal scientist _____ the precision seed drill accurately at the regional station.\"",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "was calibrating",
+        "calibrating",
+        "calibrates",
+        "were calibrating"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · English"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Concept — Only base unit digits matter: 4169 + 3337 − 7726..\nStatement II: number series — 22, 45, 69, 94,.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Concept — Only base unit digits matter: 4169 + 3337 − 7726.।\nकथन II: number series — 22, 45, 69, 94,।",
-      "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Example (at BC₅, n=5) — [1 − (1/64)] × 100 = 63/64 × 100 = 98.44%.\nStatement II: ✗ Incorrect / Trap — Active: Scientists developed a hybrid. →.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Example (at BC₅, n=5) — [1 − (1/64)] × 100 = 63/64 × 100 = 98.44%।\nकथन II: ✗ Incorrect / Trap — Active: Scientists developed a hybrid. →।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "was calibrating",
+        "calibrating",
+        "calibrates",
+        "were calibrating"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "ee": "Singular subject 'The principal scientist' takes singular verb 'was calibrating'.",
+      "eh": "Singular subject 'The principal scientist' takes singular verb 'was calibrating'."
+    },
+    {
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Evaluate the algebraic expression: (37 + 26)² − (37 − 26)².",
+      "qh": "बीजगणितीय व्यंजक (37 + 26)² − (37 − 26)² का मान ज्ञात कीजिए।",
+      "oe": [
+        "3848",
+        "3796",
+        "3922",
+        "4090"
+      ],
+      "oh": [
+        "3848",
+        "3796",
+        "3922",
+        "4090"
+      ],
+      "a": 0,
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 37 × 26 = 3848.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 37 × 26 = 3848।"
+    },
+    {
+      "sec": "Part II · Static GK",
+      "qe": "In the Alkire-Foster Multidimensional Poverty Index (MPI = H x A), what do 'H', 'A', and the standard deprivation cut-off (k) represent?",
+      "qh": "In the Alkire-Foster Multidimensional Poverty Index (MPI = H x A), what do 'H', 'A', and the standard deprivation cut-off (k) represent?",
+      "oe": [
+        "H = Household income | A = Asset value | k = 50%",
+        "H = Headcount Ratio (incidence of poverty) | A = Intensity of Poverty (average share of weighted deprivations among the poor) | k = 33.33% (one-third weighted deprivation cut-off)",
+        "H = Human Development Index | A = Adult literacy rate | k = 25%",
+        "H = Healthcare spending | A = Annual inflation | k = 60%"
+      ],
+      "oh": [
+        "H = Household income | A = Asset value | k = 50%",
+        "H = Headcount Ratio (incidence of poverty) | A = Intensity of Poverty (average share of weighted deprivations among the poor) | k = 33.33% (one-third weighted deprivation cut-off)",
+        "H = Human Development Index | A = Adult literacy rate | k = 25%",
+        "H = Healthcare spending | A = Annual inflation | k = 60%"
+      ],
+      "a": 1,
+      "ee": "MPI = H x A: a household is classified as multidimensionally poor if its weighted deprivation score is >= 33.33% (1/3rd). H is the proportion of poor people; A is their average deprivation intensity.",
+      "eh": "MPI = H x A: a household is classified as multidimensionally poor if its weighted deprivation score is >= 33.33% (1/3rd). H is the proportion of poor people; A is their average deprivation intensity."
     },
     {
       "qe": "Find the next number in the series: 38, 50, 74, 110, 158, ?",
@@ -550,24 +550,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Evaluate the following two statements (MS Office & Computer):\nStatement I: > SP = 140 × 0.75 = 105 -> Profit = 5%.  •  Q28 — (C) Middle (5th) number =.\nStatement II: DSPQ — Each letter shifts +1 forward — C→D, R→S, O→P, P→Q (DSPQ)..",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (MS Office & Computer):\nकथन I: > SP = 140 × 0.75 = 105 -> Profit = 5%.  •  Q28 — (C) Middle (5th) number =।\nकथन II: DSPQ — Each letter shifts +1 forward — C→D, R→S, O→P, P→Q (DSPQ).।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "An agricultural sprayer is marked at Rs. 3500 and sold at a discount of 25%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 3500 है और इसे 25% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Rs. 2625",
+        "Rs. 2595",
+        "Rs. 2665",
+        "Rs. 3375"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Rs. 2625",
+        "Rs. 2595",
+        "Rs. 2665",
+        "Rs. 3375"
       ],
-      "a": 1,
-      "ee": "Both statements are verified from MS Office & Computer curriculum.",
-      "eh": "दोनों कथन MS Office & Computer पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 0,
+      "ee": "SP = MP × (100 − 25)/100 = 3500 × 75/100 = Rs. 2625.",
+      "eh": "विक्रय मूल्य = 3500 × 75/100 = Rs. 2625।"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 4100 and sells it at a profit of 18%. What is the selling price?",
@@ -590,24 +590,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: </b>; HQ Mumbai (1st Governor — Sir Osborne Smith; 1st.\nStatement II: Rice–Fish–Duck Synergy — Stocking 200–300 ducks/ha in.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: </b>; HQ Mumbai (1st Governor — Sir Osborne Smith; 1st।\nकथन II: Rice–Fish–Duck Synergy — Stocking 200–300 ducks/ha in।",
+      "sec": "Part II · Static GK",
+      "qe": "Regarding synonym (aggravate is the antonym). & related General Knowledge & Science standards, identify the INCORRECTly matched pair:",
+      "qh": "synonym (aggravate is the antonym). और संबंधित General Knowledge & Science मानकों में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "(>5,000 mg/kg).  •  Q16 — (A) A definite past time marker ('in 2021') requires Simple",
+        "synonym (aggravate is the antonym).  •   — (B) Ephemeral means short-lived or",
+        "future point.  •  Q3 — (A) A definite past time marker ('in 2021') requires Simple",
+        "✓ Exam-Correct Usage — Credible = reliable source; Credulous ="
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "(>5,000 mg/kg).  •  Q16 — (A) A definite past time marker ('in 2021') requires Simple",
+        "synonym (aggravate is the antonym).  •   — (B) Ephemeral means short-lived or",
+        "future point.  •  Q3 — (A) A definite past time marker ('in 2021') requires Simple",
+        "✓ Exam-Correct Usage — Credible = reliable source; Credulous ="
       ],
       "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "ee": "'(>5,000 mg/kg).  •  Q16' is mismatched; its actual specification is: (C) Signal words: Red = POISON + Skull & Crossbones;.",
+      "eh": "'(>5,000 mg/kg).  •  Q16' गलत सुमेलित है; सही विवरण: (C) Signal words: Red = POISON + Skull & Crossbones;।"
     },
     {
       "qe": "Select the most appropriate ANTONYM of the word 'UBIQUITOUS' (used during the kharif audit):",
@@ -710,24 +710,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: C₃, C₄ & CAM Crop Physiology — C₃ crops (Rice, Wheat, Barley,.\nStatement II: (KNO3) — 0.2% KNO3 moistening.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: C₃, C₄ & CAM Crop Physiology — C₃ crops (Rice, Wheat, Barley,।\nकथन II: (KNO3) — 0.2% KNO3 moistening।",
+      "sec": "Part II · Static GK",
+      "qe": "[Computer] In MS Windows, which shortcut immediately locks the computer screen?",
+      "qh": "[Computer] In MS Windows, which shortcut immediately locks the computer screen?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "Win + L",
+        "Alt + L",
+        "Shift + L",
+        "Win + D"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "Win + L",
+        "Alt + L",
+        "Shift + L",
+        "Win + D"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "ee": "Pressing Windows Key + L immediately locks the user session.",
+      "eh": "Pressing Windows Key + L immediately locks the user session."
     },
     {
       "qe": "What is 65% of 400?",
@@ -870,44 +870,44 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Mutation Breeding — Physical mutagens (X-rays, Gamma rays —.\nStatement II: <b>3 Land Revenue Systems — </b> <b>Permanent Settlement.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Mutation Breeding — Physical mutagens (X-rays, Gamma rays —।\nकथन II: <b>3 Land Revenue Systems — </b> <b>Permanent Settlement।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "What is the maximum deposit insurance cover per depositor per bank (for both principal and interest combined) provided by DICGC?",
+      "qh": "What is the maximum deposit insurance cover per depositor per bank (for both principal and interest combined) provided by DICGC?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "₹2 lakh",
+        "₹5 lakh",
+        "₹10 lakh",
+        "₹15 lakh"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "₹2 lakh",
+        "₹5 lakh",
+        "₹10 lakh",
+        "₹15 lakh"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "ee": "DICGC (wholly owned subsidiary of RBI) insures eligible deposits up to ₹5 lakh per depositor per bank in the same right and capacity.",
+      "eh": "DICGC (wholly owned subsidiary of RBI) insures eligible deposits up to ₹5 lakh per depositor per bank in the same right and capacity."
     },
     {
-      "qe": "Evaluate the following two statements (Static GK):\nStatement I: , 175) = 35.  •  Q11 — (B) Constant difference k = 12−7 = 15−10 = 20−15 =.\nStatement II: Particle Density (PD) — Mass of dry soil solids per unit volume of.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Static GK):\nकथन I: , 175) = 35.  •  Q11 — (B) Constant difference k = 12−7 = 15−10 = 20−15 =।\nकथन II: Particle Density (PD) — Mass of dry soil solids per unit volume of।",
+      "sec": "Part II · Static GK",
+      "qe": "[ESI] Which Constitutional Amendment Act inserted Part IXB ('The Co-operative Societies') and made forming cooperative societies a Fundamental Right under Article 19(1)(c)?",
+      "qh": "[ESI] Which Constitutional Amendment Act inserted Part IXB ('The Co-operative Societies') and made forming cooperative societies a Fundamental Right under Article 19(1)(c)?",
       "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "73rd Amendment Act",
+        "86th Amendment Act",
+        "97th Amendment Act, 2011",
+        "103rd Amendment Act, 2019"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "73rd Amendment Act",
+        "86th Amendment Act",
+        "97th Amendment Act, 2011",
+        "103rd Amendment Act, 2019"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Static GK curriculum.",
-      "eh": "दोनों कथन Static GK पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "a": 2,
+      "ee": "The 97th Constitutional Amendment Act, 2011 added cooperative societies to Article 19(1)(c), DPSP Article 43B, and Part IXB.",
+      "eh": "The 97th Constitutional Amendment Act, 2011 added cooperative societies to Article 19(1)(c), DPSP Article 43B, and Part IXB."
     },
     {
       "qe": "In a certain code language, 'MULCH' is coded as 'RZQHM'. How will 'WATER' be coded in the same language?",
@@ -970,24 +970,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Ctrl + J — Ctrl+J Justify, Ctrl+E.\nStatement II: Exam-Hall Smart Method (15–20 Sec) — LCM(6, 9, 15, 18) = 90 ⇒.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Ctrl + J — Ctrl+J Justify, Ctrl+E।\nकथन II: Exam-Hall Smart Method (15–20 Sec) — LCM(6, 9, 15, 18) = 90 ⇒।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "[English — Cloze] Fill in the blank: 'The regulator issued a ______ directive warning banks against mis-selling complex insurance products to rural borrowers.'",
+      "qh": "[English — Cloze] Fill in the blank: 'The regulator issued a ______ directive warning banks against mis-selling complex insurance products to rural borrowers.'",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "lenient",
+        "stringent",
+        "ambiguous",
+        "trivial"
       ],
       "oh": [
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
+        "lenient",
+        "stringent",
+        "ambiguous",
+        "trivial"
       ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 1,
+      "ee": "'Stringent' (strict/rigorous) matches a regulatory warning designed to halt mis-selling.",
+      "eh": "'Stringent' (strict/rigorous) matches a regulatory warning designed to halt mis-selling."
     },
     {
       "qe": "Person A can complete a field survey in 15 days and Person B can complete it in 60 days. In how many days will they complete it working together?",

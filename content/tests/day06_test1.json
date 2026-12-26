@@ -10,24 +10,24 @@
   "duration_seconds": 1350,
   "questions": [
     {
-      "qe": "Regarding El Niño vs La Niña (ENSO) & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "El Niño vs La Niña (ENSO) और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Seed Science",
+      "qe": "Training and Visit (T&V) extension system was introduced in 1974 by:",
+      "qh": "Training and Visit (T&V) extension system was introduced in 1974 by:",
       "oe": [
-        "theorem — LCM(6, 9, 15, 18) = 90 ⇒",
-        "Zinc (Zn) — Discovered by Y.L.",
-        "Exam-Hall Smart Method (15–20 Sec) — LCM(6, 9, 15, 18) = 90 ⇒",
-        "El Niño vs La Niña (ENSO) — El Niño (abnormal warming of"
+        "Albert Mayer",
+        "Daniel Benor",
+        "F.L. Brayne",
+        "S.K. Dey"
       ],
       "oh": [
-        "theorem — LCM(6, 9, 15, 18) = 90 ⇒",
-        "Zinc (Zn) — Discovered by Y.L.",
-        "Exam-Hall Smart Method (15–20 Sec) — LCM(6, 9, 15, 18) = 90 ⇒",
-        "El Niño vs La Niña (ENSO) — El Niño (abnormal warming of"
+        "Albert Mayer",
+        "Daniel Benor",
+        "F.L. Brayne",
+        "S.K. Dey"
       ],
-      "a": 0,
-      "ee": "'theorem' is mismatched; its actual specification is: sqrt(4² + 3²) = sqrt(25) = 5.",
-      "eh": "'theorem' गलत सुमेलित है; सही विवरण: sqrt(4² + 3²) = sqrt(25) = 5।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Daniel Benor (World Bank) developed the T&V system piloted in India in 1974.",
+      "eh": "Daniel Benor (World Bank) developed the T&V system piloted in India in 1974."
     },
     {
       "qe": "In Agriculture & Seed Science, which statement accurately describes 'installments'?",
@@ -70,64 +70,64 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"HIGH-ACCURACY 30\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"HIGH-ACCURACY 30\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the unit digit of (33)^41?",
+      "qh": "(33)^41 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE F",
-        "(KNO3)",
-        "Core Concept",
-        "Poplar (Populus deltoides)"
+        "3",
+        "7",
+        "0",
+        "5"
       ],
       "oh": [
-        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE F",
-        "(KNO3)",
-        "Core Concept",
-        "Poplar (Populus deltoides)"
+        "3",
+        "7",
+        "0",
+        "5"
       ],
       "a": 0,
-      "ee": "Correct answer: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE F (HIGH-ACCURACY 30).",
-      "eh": "सही उत्तर: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE F (HIGH-ACCURACY 30)।",
-      "sec": "Part I · Seed Science"
+      "ee": "Cyclicity of 3 is 4. 41 mod 4 = 1 -> unit digit = 3.",
+      "eh": "इकाई अंक चक्र 4 है -> (33)^41 का इकाई अंक = 3।"
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Brassica rapa × Brassica nigra — U's triangle amphidiploids: B. juncea (AABB, 36) = B. rapa (AA, 20) × B. nigra (BB, 16); B. napus (AACC, 38) = AA × CC; .\nStatement II: Dissociation of edge OH and COOH groups — In humus and kaolinite, deprotonation of phenolic/carboxyl (–COOH, –OH) and broken-edge silanol groups at higher pH crea.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Brassica rapa × Brassica nigra — U's triangle amphidiploids: B. juncea (AABB, 36) = B. rapa (AA, 20) × B. nigra (BB, 16); B. napus (AACC, 38) = AA × CC; ।\nकथन II: Dissociation of edge OH and COOH groups — In humus and kaolinite, deprotonation of phenolic/carboxyl (–COOH, –OH) and broken-edge silanol groups at higher pH crea।",
+      "sec": "Part I · Seed Science",
+      "qe": "Under RBI's Priority Sector Lending (PSL) Master Directions, what are the overall PSL target and Small & Marginal Farmers (SMF) sub-target (as % of ANBC) for Domestic Scheduled Commercial Banks vs. Regional Rural Banks (RRBs)?",
+      "qh": "Under RBI's Priority Sector Lending (PSL) Master Directions, what are the overall PSL target and Small & Marginal Farmers (SMF) sub-target (as % of ANBC) for Domestic Scheduled Commercial Banks vs. Regional Rural Banks (RRBs)?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "SCBs: 40% total (10% SMF) | RRBs: 75% total (10% SMF)",
+        "SCBs: 50% total (18% SMF) | RRBs: 50% total (18% SMF)",
+        "SCBs: 40% total (8% SMF) | RRBs: 40% total (8% SMF)",
+        "SCBs: 75% total (15% SMF) | RRBs: 40% total (10% SMF)"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "SCBs: 40% total (10% SMF) | RRBs: 75% total (10% SMF)",
+        "SCBs: 50% total (18% SMF) | RRBs: 50% total (18% SMF)",
+        "SCBs: 40% total (8% SMF) | RRBs: 40% total (8% SMF)",
+        "SCBs: 75% total (15% SMF) | RRBs: 40% total (10% SMF)"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
+      "ee": "Domestic SCBs must lend 40% of ANBC to Priority Sector (18% Agriculture including 10% SMF; 12% Weaker Sections), while RRBs and Small Finance Banks have a 75% overall PSL target (18% Agriculture, 10% SMF, 15% Weaker Sections).",
+      "eh": "Domestic SCBs must lend 40% of ANBC to Priority Sector (18% Agriculture including 10% SMF; 12% Weaker Sections), while RRBs and Small Finance Banks have a 75% overall PSL target (18% Agriculture, 10% SMF, 15% Weaker Sections)."
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Mutation Breeding — Physical mutagens (X-rays, Gamma rays —.\nStatement II: SMALL RUMINANTS — PREMIER INDIAN GOAT & SHEEP.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Mutation Breeding — Physical mutagens (X-rays, Gamma rays —।\nकथन II: SMALL RUMINANTS — PREMIER INDIAN GOAT & SHEEP।",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Which of the following statements accurately describes 'Immature vermiform female' in CUET PG Agriculture?",
+      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'अपरिपक्व कृमि-रूप मादा' के बारे में कौन-सा कथन सही है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "Okra (Abelmoschus esculentus, family Malvaceae) is an amphidiploid with 2n = 130 chromosomes, the highest among common vegetable crops.",
+        "Uniquely among sedentary nematodes, R. reniformis juveniles moult to the adult stage in soil without feeding; the immature vermiform female",
+        "e-NAM is implemented by the Small Farmers' Agribusiness Consortium (SFAC) under the Ministry of Agriculture & Farmers Welfare.",
+        "Eisenia fetida (red wiggler) and Eudrilus eugeniae (African nightcrawler) are top epigeic vermicomposting worms; Pheretima posthuma is an en"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct",
-        "Only Statement II is correct"
+        "भिंडी (मालवेसी कुल) में 2n = 130 गुणसूत्र होते हैं, जो प्रमुख भारतीय सब्जियों में सर्वाधिक हैं।",
+        "अन्य स्थिर सूत्रकृमियों से भिन्न, R. reniformis में अपरिपक्व कृमि-रूप मादा जड़ों में प्रवेश कर वृक्काकार (किडनी जैसी) फूल जाती है।",
+        "ई-नाम (e-NAM) का क्रियान्वयन कृषि एवं किसान कल्याण मंत्रालय के अधीन लघु कृषक कृषि-व्यापार संघ (SFAC) द्वारा किया जाता है।",
+        "आइसेनिया फेटिडा (लाल केंचुआ) और यूड्रिलस यूजिनिया भारत में वर्मीकम्पोस्टिंग हेतु सर्वाधिक प्रयुक्त सतही प्रजातियाँ हैं।"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "a": 1,
+      "ee": "Immature vermiform female: Uniquely among sedentary nematodes, R. reniformis juveniles moult to the adult stage in soil without feeding; the immature vermiform female is the infective stage.",
+      "eh": "अपरिपक्व कृमि-रूप मादा: अन्य स्थिर सूत्रकृमियों से भिन्न, R. reniformis में अपरिपक्व कृमि-रूप मादा जड़ों में प्रवेश कर वृक्काकार (किडनी जैसी) फूल जाती है।"
     },
     {
       "qe": "In Seed Science, which statement accurately describes '1 and 3 only'?",
@@ -150,64 +150,64 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Whenever you spot Lest, immediately check for\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Whenever you spot Lest, immediately check for\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "Evaluate the algebraic expression: (25 + 4)² − (25 − 4)².",
+      "qh": "बीजगणितीय व्यंजक (25 + 4)² − (25 − 4)² का मान ज्ञात कीजिए।",
       "oe": [
-        "Exam Shortcut",
-        "Exam-Hall Smart Method (15–20 Sec)",
-        "Trap 1",
-        "PHYSICAL PURITY ANALYSIS"
+        "1282",
+        "392",
+        "400",
+        "450"
       ],
       "oh": [
-        "Exam Shortcut",
-        "Exam-Hall Smart Method (15–20 Sec)",
-        "Trap 1",
-        "PHYSICAL PURITY ANALYSIS"
-      ],
-      "a": 0,
-      "ee": "Correct answer: Exam Shortcut (Whenever you spot Lest, immediately check for).",
-      "eh": "सही उत्तर: Exam Shortcut (Whenever you spot Lest, immediately check for)।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Ctrl + J — Ctrl+J Justify, Ctrl+E.\nStatement II: Core Principle — Known TO | Surprised/Astonished AT | Contained IN.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Ctrl + J — Ctrl+J Justify, Ctrl+E।\nकथन II: Core Principle — Known TO | Surprised/Astonished AT | Contained IN।",
-      "oe": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "Only Statement II is correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "1282",
+        "392",
+        "400",
+        "450"
       ],
       "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 25 × 4 = 400.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 25 × 4 = 400।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Akbar'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Akbar' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "A grain merchant buys a seed lot for Rs. 2850 and sells it at a profit of 30%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 2850 में बीज खरीदकर 30% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "2nd Panipat (1556), Mansabdari,",
-        "Distance of chord 16 cm: √(10² − 8²) = 6 cm.",
-        "Integrate ICAR",
-        "Whenever numerator is 1 or 2 less"
+        "Rs. 3630",
+        "Rs. 3705",
+        "Rs. 3765",
+        "Rs. 3150"
       ],
       "oh": [
-        "2nd Panipat (1556), Mansabdari,",
-        "Distance of chord 16 cm: √(10² − 8²) = 6 cm.",
-        "Integrate ICAR",
-        "Whenever numerator is 1 or 2 less"
+        "Rs. 3630",
+        "Rs. 3705",
+        "Rs. 3765",
+        "Rs. 3150"
       ],
-      "a": 0,
-      "ee": "Verified fact: Akbar — 2nd Panipat (1556), Mansabdari,",
-      "eh": "सत्यापित तथ्य: Akbar — 2nd Panipat (1556), Mansabdari,",
-      "sec": "Part I · Horticulture"
+      "a": 1,
+      "ee": "SP = CP × (100 + 30)/100 = 2850 × 130/100 = Rs. 3705.",
+      "eh": "SP = 2850 × 130/100 = Rs. 3705।"
+    },
+    {
+      "sec": "Part I · Horticulture",
+      "qe": "Which plant hormone group — discovered from the 'bakanae' (foolish seedling) disease of rice caused by Gibberella fujikuroi — dramatically promotes internode elongation in genetic dwarf plants?",
+      "qh": "धान के 'बकाने' (मूर्ख पौध) रोग से खोजा गया कौन सा पादप हार्मोन समूह आनुवंशिक बौने पौधों में पर्वों (Internodes) की लंबाई नाटकीय रूप से बढ़ाता है?",
+      "oe": [
+        "Strigolactones",
+        "Cytokinins",
+        "Brassinosteroids",
+        "Gibberellins"
+      ],
+      "oh": [
+        "स्ट्रिगोलैक्टोन्स",
+        "साइटोकाइनिन्स",
+        "ब्रैसिनोस्टेरॉइड्स",
+        "जिबरेलिन्स"
+      ],
+      "a": 3,
+      "ee": "Kurosawa (1926) discovered gibberellins from Gibberella fujikuroi (Fusarium fujikuroi); GAs induce bolting in rosette plants and rescue genetic dwarfism in maize/pea.",
+      "eh": "कुरोसावा (1926) ने धान के बकाने रोग (जिबरेला फ्यूजीकुरोई) से जिबरेलिन खोजा, जो बौने पौधों में पर्व दीर्धीकरण और बोल्टिंग प्रेरित करता है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -270,64 +270,64 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"It being a rainy day, we stayed inside the\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"It being a rainy day, we stayed inside the\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "In Seed Science, which statement accurately describes 'Kusum; Aghani & Jethwi'?",
+      "qh": "Seed Science के संदर्भ में 'Kusum; Aghani & Jethwi' के लिए कौन-सा कथन सही है?",
       "oe": [
-        "Even Factors",
-        "regional grammars",
-        "<b>Cell & Blood",
-        "✓ Exam-Correct Usage"
+        "UN declared 2023 as",
+        "Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superior lac, and has two crops: Aghani and Jethwi. Rangeeni",
+        "Particle density",
+        "Drip irrigation"
       ],
       "oh": [
-        "Even Factors",
-        "regional grammars",
-        "<b>Cell & Blood",
-        "✓ Exam-Correct Usage"
+        "UN declared 2023 as",
+        "Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superior lac, and has two crops: Aghani and Jethwi. Rangeeni",
+        "Particle density",
+        "Drip irrigation"
       ],
-      "a": 3,
-      "ee": "Correct answer: ✓ Exam-Correct Usage (It being a rainy day, we stayed inside the).",
-      "eh": "सही उत्तर: ✓ Exam-Correct Usage (It being a rainy day, we stayed inside the)।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Verified fact: Kusum; Aghani & Jethwi — Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superior lac, and has two crops: Aghani and Jethwi. Rangeeni strain grows on Palas/Ber with Baisakhi and Katki crops.",
+      "eh": "सत्यापित तथ्य: Kusum; Aghani & Jethwi — Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superior lac, and has two crops: Aghani and Jethwi. Rangeeni strain grows on Palas/Ber with Baisakhi and Katki crops."
     },
     {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: to 22 — 1 ratio; air heats to ~600°C) → (3) Power (atomized diesel.\nStatement II: Poplar (Populus deltoides) — Deciduous winter-leafless tree ideal.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: to 22 — 1 ratio; air heats to ~600°C) → (3) Power (atomized diesel।\nकथन II: Poplar (Populus deltoides) — Deciduous winter-leafless tree ideal।",
+      "sec": "Part I · Agronomy",
+      "qe": "A rectangular agricultural seed plot is 92 m long and 40 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 92 मीटर और चौड़ाई 40 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "264 sq. m",
+        "3640 sq. m",
+        "3772 sq. m",
+        "3680 sq. m"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "264 sq. m",
+        "3640 sq. m",
+        "3772 sq. m",
+        "3680 sq. m"
       ],
       "a": 3,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Agronomy"
+      "ee": "Area of rectangle = Length × Breadth = 92 × 40 = 3680 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 92 × 40 = 3680 वर्ग मीटर।"
     },
     {
-      "qe": "Regarding (KNO3) & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "(KNO3) और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part I · Seed Science",
+      "qe": "A rectangular agricultural seed plot is 25 m long and 15 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 25 मीटर और चौड़ाई 15 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "(KNO3) — 0.2% KNO3 moistening",
-        "Even Factors — Total − Odd = 24 − 6 = 18 (or multiply a without",
-        "✗ Incorrect / Trap — He said, 'I visited IARI.' → He said that he visited",
-        "Poplar (Populus deltoides) — He said, 'I visited IARI.' → He said that he visited"
+        "360 sq. m",
+        "400 sq. m",
+        "80 sq. m",
+        "375 sq. m"
       ],
       "oh": [
-        "(KNO3) — 0.2% KNO3 moistening",
-        "Even Factors — Total − Odd = 24 − 6 = 18 (or multiply a without",
-        "✗ Incorrect / Trap — He said, 'I visited IARI.' → He said that he visited",
-        "Poplar (Populus deltoides) — He said, 'I visited IARI.' → He said that he visited"
+        "360 sq. m",
+        "400 sq. m",
+        "80 sq. m",
+        "375 sq. m"
       ],
       "a": 3,
-      "ee": "'Poplar (Populus deltoides)' is mismatched; its actual specification is: Deciduous winter-leafless tree ideal.",
-      "eh": "'Poplar (Populus deltoides)' गलत सुमेलित है; सही विवरण: Deciduous winter-leafless tree ideal।",
-      "sec": "Part I · Seed Science"
+      "ee": "Area of rectangle = Length × Breadth = 25 × 15 = 375 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 25 × 15 = 375 वर्ग मीटर।"
     },
     {
       "qe": "In Seed Science, which statement accurately describes 'Section 5'?",
@@ -350,164 +350,164 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'theorem'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'theorem' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "In Pointed Gourd (Parwal, Trichosanthes dioica), what is the recommended female-to-male plant ratio in a commercial field to ensure adequate pollination and fruit set?",
+      "qh": "परवल (Trichosanthes dioica) के व्यावसायिक खेत में पर्याप्त परागण और फलन सुनिश्चित करने हेतु मादा और नर पौधों का अनुशंसित अनुपात कितना रखा जाता है?",
       "oe": [
-        "Pure Seed (intact or >50% original",
-        "Deciduous winter-leafless tree ideal",
-        "sqrt(4² + 3²) = sqrt(25) = 5",
-        "Total − Odd = 24 − 6 = 18 (or multiply a without"
+        "1 female : 1 male",
+        "10 female : 1 male",
+        "2 female : 1 male",
+        "50 female : 1 male"
       ],
       "oh": [
-        "Pure Seed (intact or >50% original",
-        "Deciduous winter-leafless tree ideal",
-        "sqrt(4² + 3²) = sqrt(25) = 5",
-        "Total − Odd = 24 − 6 = 18 (or multiply a without"
+        "1 मादा : 1 नर",
+        "10 मादा : 1 नर",
+        "2 मादा : 1 नर",
+        "50 मादा : 1 नर"
+      ],
+      "a": 1,
+      "ee": "Pointed gourd (Parwal) is dioecious and vegetatively propagated via vine cuttings; maintaining ~10% male plants (10:1 female:male ratio) ensures optimum fruit set.",
+      "eh": "परवल एकलिंगाश्रयी फसल है; पर्याप्त परागण हेतु खेत में लगभग 10 मादा : 1 नर पौधे (10% नर) का अनुपात रखा जाता है।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "In agricultural decision-making under uncertainty, 'Risk' differs fundamentally from 'Uncertainty' in that for Risk:",
+      "qh": "अनिश्चितता के अंतर्गत कृषि निर्णय लेने में 'जोखिम' (Risk) और 'अनिश्चितता' (Uncertainty) के बीच मूलभूत अंतर यह है कि जोखिम के संदर्भ में:",
+      "oe": [
+        "Probabilities are unknown",
+        "Probabilities are measurable",
+        "Insurance is impossible",
+        "Outcomes are always positive"
+      ],
+      "oh": [
+        "संभावनाएँ अज्ञात होती हैं",
+        "संभावनाएँ मापी जा सकती हैं",
+        "बीमा असंभव होता है",
+        "परिणाम सदैव धनात्मक होते हैं"
+      ],
+      "a": 1,
+      "ee": "Frank Knight's distinction: Risk has measurable/known objective probabilities and is insurable (e.g., hail/drought yield risk), whereas Uncertainty has unmeasurable probabilities and cannot be insured.",
+      "eh": "फ्रैंक नाइट के अनुसार जोखिम की संभावनाएँ मापी जा सकती हैं और उसका बीमा संभव है, जबकि अनिश्चितता की संभावनाएँ अज्ञात होती हैं और बीमा संभव नहीं।"
+    },
+    {
+      "sec": "Part I · Entomology",
+      "qe": "Which breeding method is exclusively used to transfer ONE or TWO simply inherited traits (such as rust resistance from a wild relative) into an otherwise elite adapted cultivar without altering its background?",
+      "qh": "किसी उत्कृष्ट प्रचलित किस्म की पृष्ठभूमि बदले बिना उसमें एक या दो सरलता से वंशागत लक्षण (जैसे रस्ट प्रतिरोधकता) स्थानांतरित करने हेतु कौन सी प्रजनन विधि प्रयुक्त होती है?",
+      "oe": [
+        "Pedigree selection method",
+        "Recurrent selection method",
+        "Bulk population method",
+        "Backcross breeding method"
+      ],
+      "oh": [
+        "वंशावली चयन विधि",
+        "आवर्ती चयन विधि",
+        "पुंज समष्टि विधि",
+        "प्रतीप संकरण (बैक्रॉस) विधि"
+      ],
+      "a": 3,
+      "ee": "Backcross breeding repeatedly crosses F1 and subsequent resistant progenies to the Recurrent Parent, recovering >98% of its genome by BC6 while retaining the donor gene.",
+      "eh": "प्रतीप संकरण (Backcross) विधि में आवर्ती जनक से बार-बार संकरण कर BC6 तक >98% मूल जीनोम के साथ वांछित प्रतिरोधी जीन स्थानांतरित हो जाता है।"
+    },
+    {
+      "sec": "Part I · Plant Pathology",
+      "qe": "In Plant Pathology, which statement accurately describes 'Syngamy'?",
+      "qh": "Plant Pathology के संदर्भ में 'Syngamy' के लिए कौन-सा कथन सही है?",
+      "oe": [
+        "Pheromone monitoring requires ~5 traps/ha to detect ETL catches, whereas mass trapping requires 15–25+ (up to 100 for brinjal borer) tr",
+        "Consecutive differences",
+        "Male gamete (n) +",
+        "Adsali (July–Aug, 15–18 months) gives the highest yield; Pre-seasonal is Oct–Nov (14–15 months); Eksali/Suru is Jan–Feb (12 months)."
+      ],
+      "oh": [
+        "Pheromone monitoring requires ~5 traps/ha to detect ETL catches, whereas mass trapping requires 15–25+ (up to 100 for brinjal borer) tr",
+        "Consecutive differences",
+        "Male gamete (n) +",
+        "Adsali (July–Aug, 15–18 months) gives the highest yield; Pre-seasonal is Oct–Nov (14–15 months); Eksali/Suru is Jan–Feb (12 months)."
       ],
       "a": 2,
-      "ee": "Verified fact: theorem — sqrt(4² + 3²) = sqrt(25) = 5",
-      "eh": "सत्यापित तथ्य: theorem — sqrt(4² + 3²) = sqrt(25) = 5",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "ee": "Verified fact: Syngamy — Male gamete (n) +",
+      "eh": "सत्यापित तथ्य: Syngamy — Male gamete (n) +"
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"</b> <b>Permanent Settlement\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"</b> <b>Permanent Settlement\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "Which plantation crop of India is known as the 'Queen of Spices', whereas Black Pepper (Piper nigrum) is called the 'King of Spices'?",
+      "qh": "Which plantation crop of India is known as the 'Queen of Spices', whereas Black Pepper (Piper nigrum) is called the 'King of Spices'?",
       "oe": [
-        "Poplar (Populus deltoides)",
-        "<b>3 Land Revenue Systems",
-        "MIXED APTITUDE CAPSULE A",
-        "Loose Smut))"
+        "Small Cardamom (Elettaria cardamomum)",
+        "Cinnamon",
+        "Nutmeg",
+        "Turmeric"
       ],
       "oh": [
-        "Poplar (Populus deltoides)",
-        "<b>3 Land Revenue Systems",
-        "MIXED APTITUDE CAPSULE A",
-        "Loose Smut))"
-      ],
-      "a": 1,
-      "ee": "Correct answer: <b>3 Land Revenue Systems (</b> <b>Permanent Settlement).",
-      "eh": "सही उत्तर: <b>3 Land Revenue Systems (</b> <b>Permanent Settlement)।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Storage — Orthodox (5–7%) |.\nStatement II: Trap 4 — Sum of ALL exterior angles of ANY convex polygon is.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Storage — Orthodox (5–7%) |।\nकथन II: Trap 4 — Sum of ALL exterior angles of ANY convex polygon is।",
-      "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "Small Cardamom (Elettaria cardamomum)",
+        "Cinnamon",
+        "Nutmeg",
+        "Turmeric"
       ],
       "a": 0,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Entomology"
+      "ee": "Small Cardamom (Kerala/Karnataka/TN) = Queen of Spices; Black Pepper = King of Spices ('Black Gold').",
+      "eh": "Small Cardamom (Kerala/Karnataka/TN) = Queen of Spices; Black Pepper = King of Spices ('Black Gold')."
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'SMALL RUMINANTS'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'SMALL RUMINANTS' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Which indigenous buffalo breed from Gujarat is globally renowned for having the HIGHEST milk fat percentage (typically 8%–13%, averaging ~10%), copper-coloured coat, and sickle-shaped horns?",
+      "qh": "Which indigenous buffalo breed from Gujarat is globally renowned for having the HIGHEST milk fat percentage (typically 8%–13%, averaging ~10%), copper-coloured coat, and sickle-shaped horns?",
       "oe": [
-        "Sum of ALL exterior angles of ANY convex polygon is",
-        "PREMIER INDIAN GOAT & SHEEP",
-        "Groundnut, Rapeseed-",
-        "Exclude the item from its own group using 'other' in"
+        "Murrah",
+        "Bhadawari",
+        "Surti",
+        "Nili-Ravi"
       ],
       "oh": [
-        "Sum of ALL exterior angles of ANY convex polygon is",
-        "PREMIER INDIAN GOAT & SHEEP",
-        "Groundnut, Rapeseed-",
-        "Exclude the item from its own group using 'other' in"
+        "Murrah",
+        "Bhadawari",
+        "Surti",
+        "Nili-Ravi"
       ],
       "a": 1,
-      "ee": "Verified fact: SMALL RUMINANTS — PREMIER INDIAN GOAT & SHEEP",
-      "eh": "सत्यापित तथ्य: SMALL RUMINANTS — PREMIER INDIAN GOAT & SHEEP",
-      "sec": "Part I · Plant Pathology"
+      "ee": "Bhadawari (native to Agra/Etawah UP & Bhind/Morena MP, copper-coloured) holds the highest milk fat % (8–13%), whereas Murrah (Haryana, jet-black tightly curled horns) is the highest total milk yielder.",
+      "eh": "Bhadawari (native to Agra/Etawah UP & Bhind/Morena MP, copper-coloured) holds the highest milk fat % (8–13%), whereas Murrah (Haryana, jet-black tightly curled horns) is the highest total milk yielder."
     },
     {
-      "qe": "Which Agriculture & Seed Science concept or standard is correctly defined as: \"Known TO | Surprised/Astonished AT | Contained IN\"?",
-      "qh": "Agriculture & Seed Science की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"Known TO | Surprised/Astonished AT | Contained IN\"?",
+      "sec": "Part I · Seed Science",
+      "qe": "Which pigment gives Cow Milk its light yellow colour?",
+      "qh": "Which pigment gives Cow Milk its light yellow colour?",
       "oe": [
-        "MIXED APTITUDE CAPSULE G",
-        "Core Principle",
-        "regional grammars",
-        "India grows nine annual oilseeds (7 edible"
+        "Chlorophyll",
+        "Beta-Carotene",
+        "Lycopene",
+        "Melanin"
       ],
       "oh": [
-        "MIXED APTITUDE CAPSULE G",
-        "Core Principle",
-        "regional grammars",
-        "India grows nine annual oilseeds (7 edible"
+        "Chlorophyll",
+        "Beta-Carotene",
+        "Lycopene",
+        "Melanin"
       ],
       "a": 1,
-      "ee": "Correct answer: Core Principle (Known TO | Surprised/Astonished AT | Contained IN).",
-      "eh": "सही उत्तर: Core Principle (Known TO | Surprised/Astonished AT | Contained IN)।",
-      "sec": "Part I · Seed Science"
+      "ee": "Beta-carotene tints cow milk; buffaloes convert it into colourless Vitamin A.",
+      "eh": "Beta-carotene tints cow milk; buffaloes convert it into colourless Vitamin A."
     },
     {
-      "qe": "Evaluate the following two statements (Seed Science):\nStatement I: Sardar L-49 — Sardar (Lucknow-49 / L-49) was selected by Dr. G.S. Cheema from Allahabad Safeda seedlings in Pune (1927) and is India's.\nStatement II: Percolation — Infiltration = entry at soil surface; Percolation = vertical downward flow through saturated soil layers; Seepage = late.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Seed Science):\nकथन I: Sardar L-49 — Sardar (Lucknow-49 / L-49) was selected by Dr. G.S. Cheema from Allahabad Safeda seedlings in Pune (1927) and is India's।\nकथन II: Percolation — Infiltration = entry at soil surface; Percolation = vertical downward flow through saturated soil layers; Seepage = late।",
+      "sec": "Part I · Plant Pathology",
+      "qe": "Which insect order includes the major vector of Tomato Spotted Wilt Virus (TSWV) and groundnut bud necrosis virus—possessing fringed wings and asymmetrical mouthparts?",
+      "qh": "टमाटर स्पॉटेड विल्ट वायरस और मूंगफली बड नेक्रोसिस वायरस का प्रमुख वाहक—जिसमें झालरदार पंख व विषम मुखांग होते हैं—किस कीट गण से संबंधित है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "Hemiptera",
+        "Homoptera",
+        "Diptera",
+        "Thysanoptera"
       ],
       "oh": [
-        "Both Statement I and Statement II are correct",
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct"
+        "हेमिप्टेरा",
+        "होमोप्टेरा",
+        "डिप्टेरा",
+        "थाइसैनोप्टेरा"
       ],
-      "a": 0,
-      "ee": "Both statements are verified from Seed Science curriculum.",
-      "eh": "दोनों कथन Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "Evaluate the following two statements (Agriculture & Seed Science):\nStatement I: Core Concept — Let Initial Price = 100, Qty = 100 ⇒ Exp = 10,000..\nStatement II: sentence — → Ans: Neither of.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agriculture & Seed Science):\nकथन I: Core Concept — Let Initial Price = 100, Qty = 100 ⇒ Exp = 10,000.।\nकथन II: sentence — → Ans: Neither of।",
-      "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
-      ],
-      "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Only Statement II is correct"
-      ],
-      "a": 2,
-      "ee": "Both statements are verified from Agriculture & Seed Science curriculum.",
-      "eh": "दोनों कथन Agriculture & Seed Science पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Negative Remainder Power'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Negative Remainder Power' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "Whenever numerator is 1 or 2 less",
-        "Thumb Rule: Storage",
-        "Total − Odd = 24 − 6 = 18 (or multiply a without",
-        "Raise brick kiln chimney"
-      ],
-      "oh": [
-        "Whenever numerator is 1 or 2 less",
-        "Thumb Rule: Storage",
-        "Total − Odd = 24 − 6 = 18 (or multiply a without",
-        "Raise brick kiln chimney"
-      ],
-      "a": 0,
-      "ee": "Verified fact: Negative Remainder Power — Whenever numerator is 1 or 2 less",
-      "eh": "सत्यापित तथ्य: Negative Remainder Power — Whenever numerator is 1 or 2 less",
-      "sec": "Part I · Plant Pathology"
+      "a": 3,
+      "ee": "Thrips (Thysanoptera, e.g., Thrips palmi, Frankliniella occidentalis) vector tospoviruses like Peanut Bud Necrosis Virus (PBNV) and TSWV.",
+      "eh": "थ्रिप्स (थाइसैनोप्टेरा) मूंगफली बड नेक्रोसिस और टमाटर स्पॉटेड विल्ट जैसे टोस्पोवायरस के प्रमुख वाहक हैं।"
     }
   ]
 }

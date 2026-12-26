@@ -210,24 +210,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Evaluate the following two statements (MS Office & Computer):\nStatement I: Exam-Hall Smart Method (15–20 Sec) — Area = ½ × 6 × 8 = 24.\nStatement II: Sannidhata was the Chief Treasurer.  •  Q8 — (B) Emperor Kanishka initiated the.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (MS Office & Computer):\nकथन I: Exam-Hall Smart Method (15–20 Sec) — Area = ½ × 6 × 8 = 24।\nकथन II: Sannidhata was the Chief Treasurer.  •  Q8 — (B) Emperor Kanishka initiated the।",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Khaira disease of lowland rice, characterized by rusty-brown spots on older leaves and stunted growth, is caused by deficiency of:",
+      "qh": "धान का खैरा रोग, जिसमें पुरानी पत्तियों पर कत्थई-भूरे धब्बे और बौनी वृद्धि दिखती है, किस पोषक तत्व की कमी से होता है?",
       "oe": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "Iron",
+        "Boron",
+        "Manganese",
+        "Zinc"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "लौह (Fe)",
+        "बोरॉन (B)",
+        "मैंगनीज (Mn)",
+        "जस्ता (Zn)"
       ],
       "a": 3,
-      "ee": "Both statements are verified from MS Office & Computer curriculum.",
-      "eh": "दोनों कथन MS Office & Computer पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · MS Office & Computer"
+      "ee": "Khaira disease (discovered by Y.L. Nene at Pantnagar, 1966) is caused by Zinc deficiency; managed by 0.5% ZnSO4 + 0.25% lime spray.",
+      "eh": "खैरा रोग (वाई.एल. नेने, 1966) जस्ता (Zn) की कमी से होता है; उपचार हेतु 0.5% ZnSO4 का छिड़काव किया जाता है।"
     },
     {
       "qe": "What is the unit digit of (28)^31?",
@@ -250,24 +250,24 @@
       "sec": "Part II · MS Office & Computer"
     },
     {
-      "qe": "Which MS Office & Computer concept or standard is correctly defined as: \"4, 9, 15, 22, 30, ?\"?",
-      "qh": "MS Office & Computer की कौन-सी अवधारणा इस विवरण से मेल खाती है: \"4, 9, 15, 22, 30, ?\"?",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In institutional agricultural credit appraisal, banks evaluate loan proposals using the classical '3 Rs of Credit'. Which set accurately represents the 3 Rs?",
+      "qh": "संस्थागत कृषि ऋण मूल्यांकन में बैंक ऋण प्रस्तावों की जांच हेतु शास्त्रीय 'ऋण के 3 R' (3 Rs of Credit) का उपयोग करते हैं। कौन सा समूह इन 3 R को सही दर्शाता है?",
       "oe": [
-        "×9. For 9y6 ÷ 8",
-        "number series",
-        "✗ Incorrect / Trap",
-        "Core Concept"
+        "Returns, Repayment, Risk-bearing",
+        "Rate, Revenue, Reserve",
+        "Resource, Recovery, Ratio",
+        "Return, Renewal, Rebate"
       ],
       "oh": [
-        "×9. For 9y6 ÷ 8",
-        "number series",
-        "✗ Incorrect / Trap",
-        "Core Concept"
+        "प्रतिफल, पुनर्भुगतान, जोखिम-क्षमता",
+        "दर, राजस्व, आरक्षित निधि",
+        "संसाधन, वसूली, अनुपात",
+        "प्रतिफल, नवीनीकरण, छूट"
       ],
-      "a": 1,
-      "ee": "Correct answer: number series (4, 9, 15, 22, 30, ?).",
-      "eh": "सही उत्तर: number series (4, 9, 15, 22, 30, ?)।",
-      "sec": "Part II · MS Office & Computer"
+      "a": 0,
+      "ee": "The 3 Rs of Credit (economic feasibility tests) are: Returns from the investment, Repayment capacity, and Risk-bearing ability.",
+      "eh": "ऋण के 3 R हैं: निवेश से प्रतिफल (Returns), पुनर्भुगतान क्षमता (Repayment capacity) और जोखिम वहन क्षमता (Risk-bearing ability)।"
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 2500 and sold at a discount of 30%. Find its selling price.",
@@ -450,44 +450,44 @@
       "sec": "Part II · Static GK"
     },
     {
-      "qe": "Evaluate the following two statements (Static GK):\nStatement I: ✓ Exam-Correct Usage — He likes reading journals, analyzing data,.\nStatement II: crop (IIHR model).  •  Q12 — (C) CLSO: Cuscuta = Total Stem; Loranthus = Partial.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Static GK):\nकथन I: ✓ Exam-Correct Usage — He likes reading journals, analyzing data,।\nकथन II: crop (IIHR model).  •  Q12 — (C) CLSO: Cuscuta = Total Stem; Loranthus = Partial।",
+      "sec": "Part II · Static GK",
+      "qe": "[Computer] Which protocol translates human-readable domain names (like nabard.org) into numerical IP addresses?",
+      "qh": "[Computer] Which protocol translates human-readable domain names (like nabard.org) into numerical IP addresses?",
       "oe": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "SMTP",
+        "DNS",
+        "FTP",
+        "SNMP"
       ],
       "oh": [
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement I is correct"
+        "SMTP",
+        "DNS",
+        "FTP",
+        "SNMP"
       ],
       "a": 1,
-      "ee": "Both statements are verified from Static GK curriculum.",
-      "eh": "दोनों कथन Static GK पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Static GK"
+      "ee": "DNS (Domain Name System) resolves domain names to IP addresses.",
+      "eh": "DNS (Domain Name System) resolves domain names to IP addresses."
     },
     {
-      "qe": "Regarding Hydrological Drought & related Static GK standards, identify the INCORRECTly matched pair:",
-      "qh": "Hydrological Drought और संबंधित Static GK मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "sec": "Part II · Static GK",
+      "qe": "[Reasoning] Pointing to a man, Anita says, 'His wife is the only daughter of my father.' How is that man related to Anita?",
+      "qh": "[Reasoning] Pointing to a man, Anita says, 'His wife is the only daughter of my father.' How is that man related to Anita?",
       "oe": [
-        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP —  — HIGH-ACCURACY 30",
-        "Synthetic Seeds (Artificial Seeds) — Somatic embryos",
-        "Hydrological Drought — Prolonged meteorological drought",
-        "lowers blood sugar; Glucagon (alpha cell — HIGH-ACCURACY 30"
+        "Brother",
+        "Father",
+        "Husband",
+        "Uncle"
       ],
       "oh": [
-        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP —  — HIGH-ACCURACY 30",
-        "Synthetic Seeds (Artificial Seeds) — Somatic embryos",
-        "Hydrological Drought — Prolonged meteorological drought",
-        "lowers blood sugar; Glucagon (alpha cell — HIGH-ACCURACY 30"
+        "Brother",
+        "Father",
+        "Husband",
+        "Uncle"
       ],
-      "a": 3,
-      "ee": "'lowers blood sugar; Glucagon (alpha cells) raises it.  •  Q11' is mismatched; its actual specification is: (B) The Ramsar.",
-      "eh": "'lowers blood sugar; Glucagon (alpha cells) raises it.  •  Q11' गलत सुमेलित है; सही विवरण: (B) The Ramsar।",
-      "sec": "Part II · Static GK"
+      "a": 2,
+      "ee": "The only daughter of Anita's father is Anita herself; hence the man is Anita's Husband.",
+      "eh": "The only daughter of Anita's father is Anita herself; hence the man is Anita's Husband."
     },
     {
       "qe": "What is the unit digit of (27)^75?",
@@ -510,24 +510,24 @@
       "sec": "Part II · Static GK"
     },
     {
-      "qe": "Evaluate the following two statements (Agri Current Affairs):\nStatement I: Sannidhata was the Chief Treasurer.  •  Q8 — (B) Emperor Kanishka initiated the.\nStatement II: <b>Gandhian Era — </b> <b>Champaran (1917)</b> (Indigo.",
-      "qh": "निम्नलिखित दो कथनों का मूल्यांकन करें (Agri Current Affairs):\nकथन I: Sannidhata was the Chief Treasurer.  •  Q8 — (B) Emperor Kanishka initiated the।\nकथन II: <b>Gandhian Era — </b> <b>Champaran (1917)</b> (Indigo।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Under Pradhan Mantri Mudra Yojana (PMMY), what is the maximum collateral-free loan limit under the newly added 'Tarun Plus' category for repeat borrowers who successfully repaid previous Tarun loans?",
+      "qh": "Under Pradhan Mantri Mudra Yojana (PMMY), what is the maximum collateral-free loan limit under the newly added 'Tarun Plus' category for repeat borrowers who successfully repaid previous Tarun loans?",
       "oe": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "₹5 Lakh",
+        "₹10 Lakh",
+        "₹20 Lakh",
+        "₹50 Lakh"
       ],
       "oh": [
-        "Only Statement I is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Only Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "₹5 Lakh",
+        "₹10 Lakh",
+        "₹20 Lakh",
+        "₹50 Lakh"
       ],
-      "a": 3,
-      "ee": "Both statements are verified from Agri Current Affairs curriculum.",
-      "eh": "दोनों कथन Agri Current Affairs पाठ्यक्रम के अनुसार सत्य हैं।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 2,
+      "ee": "PMMY categories are Shishu (up to ₹50,000), Kishor (₹50,001–₹5L), Tarun (₹5L–₹10L), and Tarun Plus (₹10L–₹20L for borrowers with a clean Tarun repayment track record).",
+      "eh": "PMMY categories are Shishu (up to ₹50,000), Kishor (₹50,001–₹5L), Tarun (₹5L–₹10L), and Tarun Plus (₹10L–₹20L for borrowers with a clean Tarun repayment track record)."
     },
     {
       "qe": "What is 40% of 200?",

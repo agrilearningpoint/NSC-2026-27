@@ -350,23 +350,23 @@
       "eh": "Statements 1 and 2 are correct (Whittaker's diversity classes). Statement 3 is incorrect because cryopreservation at -196 degrees C (e.g., at ICAR-NBPGR New Delhi) is an Ex-situ (off-site) conservation method."
     },
     {
-      "qe": "Regarding Ruben and Kamen (1941) & related Soil Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Ruben and Kamen (1941) और संबंधित Soil Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which form of soil water is most readily available to plants?",
+      "qh": "मृदा जल का कौन-सा रूप पौधों के लिए सर्वाधिक आसानी से उपलब्ध होता है?",
       "oe": [
-        "Right Source, Rate, Time, Place — Hugo de Vries studied Evening Primrose (Oenothera lamarckiana); Datura stramoniu",
-        "Ruben and Kamen (1941) — Ruben, Randall, Kamen & Hyde (1941) used H2¹⁸O in Chlorella to prove O2 comes fr",
-        "Sonora 64 — Sharbati Sonora was induced from red-grained Mexican wheat Sonora 64 using gamma",
-        "Oenothera lamarckiana — Hugo de Vries studied Evening Primrose (Oenothera lamarckiana); Datura stramoniu"
+        "Hygroscopic water",
+        "Capillary water",
+        "Chemically combined water",
+        "Gravitational water"
       ],
       "oh": [
-        "Right Source, Rate, Time, Place — Hugo de Vries studied Evening Primrose (Oenothera lamarckiana); Datura stramoniu",
-        "Ruben and Kamen (1941) — Ruben, Randall, Kamen & Hyde (1941) used H2¹⁸O in Chlorella to prove O2 comes fr",
-        "Sonora 64 — Sharbati Sonora was induced from red-grained Mexican wheat Sonora 64 using gamma",
-        "Oenothera lamarckiana — Hugo de Vries studied Evening Primrose (Oenothera lamarckiana); Datura stramoniu"
+        "आर्द्रताग्राही जल",
+        "केशिका जल (Capillary water)",
+        "रासायनिक संयुक्त जल",
+        "गुरुत्वीय जल"
       ],
-      "a": 0,
-      "ee": "'Right Source, Rate, Time, Place' is mismatched; its actual specification is: 4R Nutrient Stewardship (IPNI): Right Source, Right Rate, Right Time, and Right Place—maximizing Nutrient.",
-      "eh": "'Right Source, Rate, Time, Place' गलत सुमेलित है; सही विवरण: 4R Nutrient Stewardship (IPNI): Right Source, Right Rate, Right Time, and Right Place—maximizing Nutrient।",
+      "a": 1,
+      "ee": "Capillary water held between field capacity (-0.33 bar) and permanent wilting point (-15 bar) is plant-available.",
+      "eh": "क्षेत्र क्षमता व स्थायी म्लानि बिंदु के बीच पाया जाने वाला केशिका जल पौधों को उपलब्ध होता है।",
       "sec": "Part I · Soil Science"
     },
     {
@@ -1210,24 +1210,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "Regarding groundnut; Cross-pollinated & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "groundnut; Cross-pollinated और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "In seed nomenclature, what is the generation immediately preceding Breeder seed called?",
+      "qh": "बीज नामकरण में प्रजनक बीज (Breeder Seed) से ठीक पहले की पीढ़ी क्या कहलाती है?",
       "oe": [
-        "SMALL RUMINANTS — PREMIER INDIAN GOAT & SHEEP",
-        "Trap 4 — Sum of ALL exterior angles of ANY convex polygon is",
-        "✓ Exam-Correct Usage — PREMIER INDIAN GOAT & SHEEP",
-        "groundnut; Cross-pollinated — maize, bajra, sunflower, onion, cole"
+        "Certified seed",
+        "Foundation seed",
+        "Nucleus seed",
+        "Registered seed"
       ],
       "oh": [
-        "SMALL RUMINANTS — PREMIER INDIAN GOAT & SHEEP",
-        "Trap 4 — Sum of ALL exterior angles of ANY convex polygon is",
-        "✓ Exam-Correct Usage — PREMIER INDIAN GOAT & SHEEP",
-        "groundnut; Cross-pollinated — maize, bajra, sunflower, onion, cole"
+        "प्रमाणित बीज",
+        "आधार बीज",
+        "केंद्रक बीज (Nucleus Seed)",
+        "पंजीकृत बीज"
       ],
       "a": 2,
-      "ee": "'✓ Exam-Correct Usage' is mismatched; its actual specification is: It being a rainy day, we stayed inside the.",
-      "eh": "'✓ Exam-Correct Usage' गलत सुमेलित है; सही विवरण: It being a rainy day, we stayed inside the।"
+      "ee": "Nucleus seed is the initial handful of genetically 100% pure seed maintained directly by the originating breeder.",
+      "eh": "केंद्रक बीज (Nucleus Seed) प्रजनक द्वारा सीधे अनुरक्षित 100% आनुवंशिक शुद्धता वाला प्रारंभिक बीज है।",
+      "sec": "Part I · Seed Science"
     },
     {
       "qe": "Find the average of the five numbers: 125, 129, 133, 137, and 141.",
@@ -1930,24 +1930,24 @@
       "eh": "With 'neither...nor', the verb agrees with the nearer subject ('branch officers', plural), so 'was informed' must be 'were informed'."
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "In ca, which statement accurately describes '<b>Global Agriculture & Climate Focus'?",
-      "qh": "ca के संदर्भ में '<b>Global Agriculture & Climate Focus' के लिए कौन-सा कथन सही है?",
+      "qe": "Which fertilizer innovation developed by IFFCO provides nitrogen in liquid form using nanotechnology?",
+      "qh": "इफको (IFFCO) द्वारा विकसित नैनो तकनीक आधारित तरल नाइट्रोजन उर्वरक कौन-सा है?",
       "oe": [
-        "</b> FAO food price &",
-        "The selection committee was divided in its opinions",
-        "Whenever numerator is 1 or 2 less",
-        "Recommended by Balwant"
+        "Organic Potash",
+        "Liquid Sulphur",
+        "Nano Urea",
+        "Neem-coated DAP"
       ],
       "oh": [
-        "</b> FAO food price &",
-        "The selection committee was divided in its opinions",
-        "Whenever numerator is 1 or 2 less",
-        "Recommended by Balwant"
+        "जैविक पोटाश",
+        "तरल सल्फर",
+        "नैनो यूरिया",
+        "नीम कोटेड डीएपी"
       ],
-      "a": 0,
-      "ee": "Verified fact: <b>Global Agriculture & Climate Focus — </b> FAO food price &",
-      "eh": "सत्यापित तथ्य: <b>Global Agriculture & Climate Focus — </b> FAO food price &"
+      "a": 2,
+      "ee": "One 500 ml bottle of IFFCO Nano Urea substitutes roughly one 45 kg bag of conventional urea for foliar spray.",
+      "eh": "500 मिली नैनो यूरिया की एक बोतल लगभग एक 45 किग्रा पारंपरिक यूरिया बोरी के बराबर प्रभावी मानी जाती है।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
       "sec": "Part II · Agri Current Affairs",

@@ -150,23 +150,23 @@
       "eh": "SP = 1800 × 105/100 = Rs. 1890।"
     },
     {
-      "qe": "Regarding 0.6 mg/kg (ppm) & related Entomology standards, identify the INCORRECTly matched pair:",
-      "qh": "0.6 mg/kg (ppm) और संबंधित Entomology मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "What is the key threshold in IPM where control measures must be applied to prevent economic loss?",
+      "qh": "IPM में वह स्तर जहाँ आर्थिक हानि रोकने के लिए नियंत्रण उपाय शुरू करने पड़ते हैं, क्या कहलाता है?",
       "oe": [
-        "0.6 mg/kg (ppm) — Standard DTPA critical limits in Indian soils: Zn = 0.6 ppm, Fe = 4.5 ppm, Mn = ",
-        "Clamp connection — Clamp connections maintain the dikaryotic (n + n) phase in Basidiomycetes; Crozi",
-        "Protects nitrogenase from free O2 — Nitrogenase (Mo–Fe protein complex) is irreversibly inactivated by free O2; legh",
-        "Fulvic acid fraction — Clamp connections maintain the dikaryotic (n + n) phase in Basidiomycetes; Crozi"
+        "Economic Threshold Level (ETL)",
+        "Economic Injury Level (EIL)",
+        "Zero tolerance",
+        "General Equilibrium Position"
       ],
       "oh": [
-        "0.6 mg/kg (ppm) — Standard DTPA critical limits in Indian soils: Zn = 0.6 ppm, Fe = 4.5 ppm, Mn = ",
-        "Clamp connection — Clamp connections maintain the dikaryotic (n + n) phase in Basidiomycetes; Crozi",
-        "Protects nitrogenase from free O2 — Nitrogenase (Mo–Fe protein complex) is irreversibly inactivated by free O2; legh",
-        "Fulvic acid fraction — Clamp connections maintain the dikaryotic (n + n) phase in Basidiomycetes; Crozi"
+        "आर्थिक दहलीज स्तर (ETL)",
+        "आर्थिक क्षति स्तर (EIL)",
+        "शून्य सहनशीलता",
+        "सामान्य संतुलन स्थिति"
       ],
-      "a": 3,
-      "ee": "'Fulvic acid fraction' is mismatched; its actual specification is: Fulvic acid is yellow-brown, lowest in molecular weight, highest in CEC/oxygen groups, and soluble in bot.",
-      "eh": "'Fulvic acid fraction' गलत सुमेलित है; सही विवरण: Fulvic acid is yellow-brown, lowest in molecular weight, highest in CEC/oxygen groups, and soluble in bot।",
+      "a": 0,
+      "ee": "ETL is always set below EIL so that management actions take effect before pest numbers cause economic damage.",
+      "eh": "आर्थिक दहलीज स्तर (ETL) हमेशा आर्थिक क्षति स्तर (EIL) से कम रखा जाता है ताकि समय पर रोकथाम हो सके।",
       "sec": "Part I · Entomology"
     },
     {

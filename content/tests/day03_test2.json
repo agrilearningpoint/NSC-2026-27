@@ -50,23 +50,23 @@
       "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 120 + 27 = 147।"
     },
     {
-      "qe": "Regarding Powerhouse I & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Powerhouse I और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "In MS Excel, which symbol must every formula begin with?",
+      "qh": "MS Excel में प्रत्येक फ़ॉर्मूला किस चिह्न से शुरू होना चाहिए?",
       "oe": [
-        "Exam-Hall Smart Method (15–20 Sec) — Net efficiency = 4 + 3 −",
-        "Powerhouse I — High-Frequency Synonyms, Antonyms",
-        "Core Concept — Outer integument",
-        "Ovule Fate — Outer integument"
+        "#",
+        "=",
+        "+",
+        "$"
       ],
       "oh": [
-        "Exam-Hall Smart Method (15–20 Sec) — Net efficiency = 4 + 3 −",
-        "Powerhouse I — High-Frequency Synonyms, Antonyms",
-        "Core Concept — Outer integument",
-        "Ovule Fate — Outer integument"
+        "#",
+        "=",
+        "+",
+        "$"
       ],
-      "a": 2,
-      "ee": "'Core Concept' is mismatched; its actual specification is: Distance between centres d = 9 + 4 = 13 cm..",
-      "eh": "'Core Concept' गलत सुमेलित है; सही विवरण: Distance between centres d = 9 + 4 = 13 cm.।",
+      "a": 1,
+      "ee": "Every Excel formula or function starts with an equals sign (=), such as =SUM(A1:A10).",
+      "eh": "MS Excel में प्रत्येक फ़ॉर्मूला बराबर (=) चिह्न से प्रारंभ होता है।",
       "sec": "Part II · MS Office & Computer"
     },
     {
@@ -370,23 +370,23 @@
       "eh": "क्रमिक अंतर प्रत्येक पद में +1 बढ़ता है; 50 + 13 = 63।"
     },
     {
-      "qe": "Regarding Parallel Cropping & related Agri Current Affairs standards, identify the INCORRECTly matched pair:",
-      "qh": "Parallel Cropping और संबंधित Agri Current Affairs मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "What is the annual direct income support provided to eligible landholding farmer families under PM-KISAN?",
+      "qh": "पीएम-किसान (PM-KISAN) योजना के अंतर्गत पात्र किसान परिवारों को प्रतिवर्ष कितनी प्रत्यक्ष सहायता दी जाती है?",
       "oe": [
-        "(x + 1/x)² = x² + 1/x² + 2 -> x² + 1/x²  — (B) Factor 12 = 4 × 3",
-        "Parallel Cropping — Two crops of different growth habits with zero",
-        "<b>Quantitative Tools — 1 ppm = 1 mg per litre ⇒ 50 ppm = 50 mg/L. For 10 litres = 50",
-        "Solution — 1 ppm = 1 mg per litre ⇒ 50 ppm = 50 mg/L. For 10 litres = 50"
+        "₹6,000 per year in 3 equal installments",
+        "₹12,000 per year",
+        "₹4,000 per year",
+        "₹10,000 per year"
       ],
       "oh": [
-        "(x + 1/x)² = x² + 1/x² + 2 -> x² + 1/x²  — (B) Factor 12 = 4 × 3",
-        "Parallel Cropping — Two crops of different growth habits with zero",
-        "<b>Quantitative Tools — 1 ppm = 1 mg per litre ⇒ 50 ppm = 50 mg/L. For 10 litres = 50",
-        "Solution — 1 ppm = 1 mg per litre ⇒ 50 ppm = 50 mg/L. For 10 litres = 50"
+        "3 समान किस्तों में ₹6,000 प्रतिवर्ष",
+        "₹12,000 प्रतिवर्ष",
+        "₹4,000 प्रतिवर्ष",
+        "₹10,000 प्रतिवर्ष"
       ],
-      "a": 2,
-      "ee": "'<b>Quantitative Tools' is mismatched; its actual specification is: </b> <b>Repo Rate</b> (RBI lends short-.",
-      "eh": "'<b>Quantitative Tools' गलत सुमेलित है; सही विवरण: </b> <b>Repo Rate</b> (RBI lends short-।",
+      "a": 0,
+      "ee": "PM-KISAN provides ₹6,000 annually directly into bank accounts in three installments of ₹2,000 each.",
+      "eh": "पीएम-किसान योजना में ₹2,000 की 3 किस्तों में कुल ₹6,000 सालाना सीधे खाते में भेजे जाते हैं।",
       "sec": "Part II · Agri Current Affairs"
     },
     {

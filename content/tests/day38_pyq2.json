@@ -990,23 +990,23 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Regarding and peculiar 1¼-pace 'Sawai Chal' g & related MS Office & Computer standards, identify the INCORRECTly matched pair:",
-      "qh": "and peculiar 1¼-pace 'Sawai Chal' g और संबंधित MS Office & Computer मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "In MS Excel, which reference type keeps both column and row fixed when copied across cells?",
+      "qh": "MS Excel में किस सेल रेफरेंस में कॉपी करते समय पंक्ति और स्तंभ दोनों स्थिर रहते हैं?",
       "oe": [
-        "Trap 4 — NBPT (Agrotain).",
-        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP —  — ICAR INSTITUTES",
-        "and peculiar 1¼-pace 'Sawai Chal' gait.  — (B) Jersey gives the richest milk",
-        "Urease Inhibitor — NBPT (Agrotain)."
+        "Absolute reference ($A$1)",
+        "Mixed reference ($A1)",
+        "Relative reference (A1)",
+        "Circular reference"
       ],
       "oh": [
-        "Trap 4 — NBPT (Agrotain).",
-        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP —  — ICAR INSTITUTES",
-        "and peculiar 1¼-pace 'Sawai Chal' gait.  — (B) Jersey gives the richest milk",
-        "Urease Inhibitor — NBPT (Agrotain)."
+        "निरपेक्ष रेफरेंस ($A$1)",
+        "मिश्रित रेफरेंस ($A1)",
+        "सापेक्ष रेफरेंस (A1)",
+        "वृत्ताकार रेफरेंस"
       ],
       "a": 0,
-      "ee": "'Trap 4' is mismatched; its actual specification is: Always convert minutes to hours (÷60) before.",
-      "eh": "'Trap 4' गलत सुमेलित है; सही विवरण: Always convert minutes to hours (÷60) before।",
+      "ee": "Prefixing both column and row with dollar signs ($A$1) locks the reference during copy/fill operations.",
+      "eh": "स्तंभ व पंक्ति दोनों के आगे $ लगाने ($A$1) से रेफरेंस स्थिर हो जाता है।",
       "sec": "Part II · MS Office & Computer"
     }
   ]

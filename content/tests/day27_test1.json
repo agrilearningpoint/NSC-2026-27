@@ -470,24 +470,24 @@
       "sec": "Part I · Horticulture"
     },
     {
-      "sec": "Part I · Genetics & Breeding",
-      "qe": "Regarding Concentrated H2SO4 & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "सांद्र सल्फ्यूरिक अम्ल एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which chemical is most commonly used to induce polyploidy (chromosome doubling) in plants?",
+      "qh": "पौधों में बहुगुणिता (गुणसूत्र द्विगुणन) प्रेरित करने के लिए सर्वाधिक किस रसायन का उपयोग किया जाता है?",
       "oe": [
-        "Zero (Ψw = Ψs) — At incipient plasmolysis (flaccid state), Ψp = 0, so Ψw = Ψs. At full turgidity, Ψ",
-        "Concentrated H2SO4 — Kjeldahl 3 steps: (1) Digestion with conc. H2SO4 + K2SO4/CuSO4 catalyst -> (NH4)2S",
-        "Bemisia tabaci (Whitefly) — April (Foundation/Back) pruning builds fruitful canes and promotes fruit-bud diffe",
-        "Fruit-bud differentiation vs fruiting harv — April (Foundation/Back) pruning builds fruitful canes and promotes fruit-bud diffe"
+        "Ethanol",
+        "EMS",
+        "Gibberellin",
+        "Colchicine"
       ],
       "oh": [
-        "शून्य (Ψw = Ψs) — प्रारंभिक जीवद्रव्यकुंचन (श्लथ अवस्था) में Ψp = 0 होता है, अतः Ψw = Ψs; पूर्ण स्फी",
-        "सांद्र सल्फ्यूरिक अम्ल — केल्डाल विधि में सांद्र H2SO4 व उत्प्रेरक के साथ पाचन कर जैविक नाइट्रोजन को अमोनिय",
-        "बेमिसिया टैबैसी (सफेद मक्खी) — अप्रैल (बैक) छंटाई फल-कलिका विभेदन व टहनी विकास हेतु और अक्टूबर (फॉरवर्ड) छंटाई व्",
-        "फल-कलिका निर्माण बनाम फलन कटाई — अप्रैल (बैक) छंटाई फल-कलिका विभेदन व टहनी विकास हेतु और अक्टूबर (फॉरवर्ड) छंटाई व्"
+        "इथेनॉल",
+        "ई.एम.एस.",
+        "जिबरेलिन",
+        "कोल्चिसिन"
       ],
-      "a": 2,
-      "ee": "'Bemisia tabaci (Whitefly)' is mismatched; its correct fact is: ToLCV is transmitted by whitefly (Bemisia tabaci); managed by raising seedlings under 40-mesh nylon insec.",
-      "eh": "'बेमिसिया टैबैसी (सफेद मक्खी)' गलत सुमेलित है; सही तथ्य: टमाटर पर्ण कुंचन विषाणु सफेद मक्खी (Bemisia tabaci) से फैलता है; 40-मेश कीट-रोधी जाल में नर्सरी व अर्का र।"
+      "a": 3,
+      "ee": "Colchicine inhibits spindle fiber formation during mitosis, causing chromosome doubling.",
+      "eh": "कोल्चिसिन सूत्री विभाजन के दौरान तर्कुरेशे (spindle) बनने से रोककर गुणसूत्रों को दोगुना कर देता है।",
+      "sec": "Part I · Genetics & Breeding"
     },
     {
       "sec": "Part I · Seed Science",

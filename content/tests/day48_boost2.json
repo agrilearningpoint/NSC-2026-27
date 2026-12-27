@@ -110,24 +110,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "sec": "Part I · Genetics & Breeding",
-      "qe": "Regarding Right Prism = Base Area × Height =  & related General Agriculture standards, identify the INCORRECTly matched pair:",
-      "qh": "Right Prism = Base Area × Height =  और संबंधित General Agriculture मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "What is the transfer of genetic material between non-sister chromatids of homologous chromosomes called?",
+      "qh": "समजात गुणसूत्रों के गैर-भगिनी क्रोमैटिड के बीच आनुवंशिक पदार्थ के आदान-प्रदान को क्या कहते हैं?",
       "oe": [
-        "Colostrum Feeding Rule — Newborn calves MUST receive",
-        "Right Prism = Base Area × Height = 24 ×  — (B) Reduction %",
-        "Power-Sum Divisibility Identities — (an − bn) is ALWAYS",
-        "Sushruta & Charaka — Newborn calves MUST receive"
+        "Inversion",
+        "Crossing over",
+        "Translocation",
+        "Deletion"
       ],
       "oh": [
-        "Colostrum Feeding Rule — Newborn calves MUST receive",
-        "Right Prism = Base Area × Height = 24 ×  — (B) Reduction %",
-        "Power-Sum Divisibility Identities — (an − bn) is ALWAYS",
-        "Sushruta & Charaka — Newborn calves MUST receive"
+        "प्रतिलोमन",
+        "जीन विनिमय (Crossing over)",
+        "स्थानांतरण",
+        "विलोपन"
       ],
-      "a": 3,
-      "ee": "'Sushruta & Charaka' is mismatched; its actual specification is: Sushruta (Sushruta Samhita) is hailed.",
-      "eh": "'Sushruta & Charaka' गलत सुमेलित है; सही विवरण: Sushruta (Sushruta Samhita) is hailed।"
+      "a": 1,
+      "ee": "Crossing over creates genetic recombination and breaks linkages between genes on the same chromosome.",
+      "eh": "जीन विनिमय से आनुवंशिक पुनर्संयोजन उत्पन्न होता है।",
+      "sec": "Part I · Genetics & Breeding"
     },
     {
       "qe": "Evaluate the algebraic expression: (34 + 16)² − (34 − 16)².",
@@ -470,24 +470,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "Regarding minerals inward from the bran layer & related General Knowledge & Science standards, identify the INCORRECTly matched pair:",
-      "qh": "minerals inward from the bran layer और संबंधित General Knowledge & Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "What is the SI unit of electrical resistance?",
+      "qh": "विद्युत प्रतिरोध की SI इकाई क्या है?",
       "oe": [
-        "minerals inward from the bran layer.  •  — (B) Flat fan & flood jet nozzles",
-        "angle = direction relative to Sun.  •  Q — (D) Assam holds a global monopoly on",
-        "by a Quantum sensor.  •  Q5 — (D) Assam holds a global monopoly on",
-        "have + V3' ('would have been') in the ma — (B) Panacea refers to"
+        "Ohm",
+        "Ampere",
+        "Volt",
+        "Watt"
       ],
       "oh": [
-        "minerals inward from the bran layer.  •  — (B) Flat fan & flood jet nozzles",
-        "angle = direction relative to Sun.  •  Q — (D) Assam holds a global monopoly on",
-        "by a Quantum sensor.  •  Q5 — (D) Assam holds a global monopoly on",
-        "have + V3' ('would have been') in the ma — (B) Panacea refers to"
+        "ओम (Ohm)",
+        "एम्पियर",
+        "वोल्ट",
+        "वाट"
       ],
-      "a": 2,
-      "ee": "'by a Quantum sensor.  •  Q5' is mismatched; its actual specification is: (C) Warm clouds (>0°C) are seeded with.",
-      "eh": "'by a Quantum sensor.  •  Q5' गलत सुमेलित है; सही विवरण: (C) Warm clouds (>0°C) are seeded with।"
+      "a": 0,
+      "ee": "Electrical resistance is measured in ohms (Ω), defined as volts per ampere.",
+      "eh": "विद्युत प्रतिरोध का SI मात्रक ओम (Ω) होता है।",
+      "sec": "Part II · Static GK"
     },
     {
       "qe": "A sum of Rs. 2035 is divided between Ram and Shyam in the ratio 3 : 8. Find Ram's share.",

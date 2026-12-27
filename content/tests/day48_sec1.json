@@ -190,23 +190,23 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "Regarding 80% & related Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "80% और संबंधित Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which test estimates seed vigor by measuring solute leakage from soaked seeds?",
+      "qh": "भीगे हुए बीजों से घुलित पदार्थों के रिसाव को मापकर बीज ओज (Vigor) का अनुमान किस परीक्षण से लगाया जाता है?",
       "oe": [
-        "Excessive nitrogen and shaded fields — Humus consists of recalcitrant, cross-linked aromatic polyphenol and quinone pol",
-        "Complex aromatic ring polymers — Humus consists of recalcitrant, cross-linked aromatic polyphenol and quinone pol",
-        "80% — WCE (%) = [(DMC - DMT) / DMC] × 100 = [(200 - 40) / 200] × 100 = 80%.",
-        "Sugarcane scale insect — Sugarcane scale (Melanaspis glomerata) thrives in waterlogged/ratoon fields; det"
+        "Phenol test",
+        "TZ test",
+        "Blotter test",
+        "Electrical conductivity (EC) test"
       ],
       "oh": [
-        "Excessive nitrogen and shaded fields — Humus consists of recalcitrant, cross-linked aromatic polyphenol and quinone pol",
-        "Complex aromatic ring polymers — Humus consists of recalcitrant, cross-linked aromatic polyphenol and quinone pol",
-        "80% — WCE (%) = [(DMC - DMT) / DMC] × 100 = [(200 - 40) / 200] × 100 = 80%.",
-        "Sugarcane scale insect — Sugarcane scale (Melanaspis glomerata) thrives in waterlogged/ratoon fields; det"
+        "फिनोल परीक्षण",
+        "TZ परीक्षण",
+        "ब्लॉटर परीक्षण",
+        "विद्युत चालकता (EC) परीक्षण"
       ],
-      "a": 0,
-      "ee": "'Excessive nitrogen and shaded fields' is mismatched; its actual specification is: Excessive nitrogen fertilization produces lush succulent foliage under humid/shaded canopies that strongl.",
-      "eh": "'Excessive nitrogen and shaded fields' गलत सुमेलित है; सही विवरण: Excessive nitrogen fertilization produces lush succulent foliage under humid/shaded canopies that strongl।",
+      "a": 3,
+      "ee": "Low-vigor seeds have damaged membranes and leak more electrolytes into steep water, yielding higher EC readings.",
+      "eh": "कम ओज वाले बीजों की झिल्लियाँ कमजोर होती हैं, जिससे अधिक आयन बाहर निकलते हैं और EC मान बढ़ जाता है।",
       "sec": "Part I · Seed Science"
     },
     {

@@ -90,44 +90,44 @@
       "eh": "मृदा का औसत कण घनत्व 2.65 g/cm³ तथा स्थूल घनत्व 1.33 g/cm³ होता है।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "Regarding CGMS System & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "CGMS System और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Under the Indian Seed Certification system, what tag color is assigned to Foundation Seed?",
+      "qh": "भारतीय बीज प्रमाणीकरण प्रणाली में आधार बीज (Foundation Seed) को किस रंग का टैग दिया जाता है?",
       "oe": [
-        "Half-chord = 12 cm. By Pythagoras — Senior, Junior, Superior, Inferior, Prior, Prefer + TO.",
-        "CGMS System — A-line (male sterile, S rfrf) × B-line (maintainer, N rfrf) →",
-        "Core Principle — Senior, Junior, Superior, Inferior, Prior, Prefer + TO.",
-        "Pole/Man — Dist = L_train |"
+        "Golden Yellow",
+        "Azure Blue",
+        "Opal Green",
+        "White"
       ],
       "oh": [
-        "Half-chord = 12 cm. By Pythagoras — Senior, Junior, Superior, Inferior, Prior, Prefer + TO.",
-        "CGMS System — A-line (male sterile, S rfrf) × B-line (maintainer, N rfrf) →",
-        "Core Principle — Senior, Junior, Superior, Inferior, Prior, Prefer + TO.",
-        "Pole/Man — Dist = L_train |"
-      ],
-      "a": 0,
-      "ee": "'Half-chord = 12 cm. By Pythagoras' is mismatched; its actual specification is: r = √(12² + 5²) = √(144 + 25) = 13 cm.  •.",
-      "eh": "'Half-chord = 12 cm. By Pythagoras' गलत सुमेलित है; सही विवरण: r = √(12² + 5²) = √(144 + 25) = 13 cm.  •।"
-    },
-    {
-      "sec": "Part I · Agronomy",
-      "qe": "Regarding Reducing percolation and nutrient le & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "रिसाव और पोषक तत्व निक्षालन घटाकर एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
-      "oe": [
-        "Reducing percolation and nutrient leaching — Puddling destroys soil aggregates and creates a low-permeability subsurface pan, d",
-        "Red and Far-red light — Combining short-wavelength red light (~650 nm, exciting PS-II) with far-red light",
-        "Puducherry — The first KVK was established in 1974 at Puducherry (Pondicherry) under TNAU Coimb",
-        "Photo-insensitivity and broad adaptation — The first KVK was established in 1974 at Puducherry (Pondicherry) under TNAU Coimb"
-      ],
-      "oh": [
-        "रिसाव और पोषक तत्व निक्षालन घटाकर — पडलिंग मृदा समुच्चयों को तोड़कर कम पारगम्य परत बनाती है, जिससे जल और घुलनशील नाइट्",
-        "लाल एवं सुदूर-लाल प्रकाश — लाल प्रकाश (~650 nm) और सुदूर-लाल प्रकाश (>680 nm) एक साथ देने पर प्रकाश संश्लेषण",
-        "पुदुच्चेरी — भारत का प्रथम कृषि विज्ञान केंद्र (KVK) 1974 में मोहन सिंह मेहता समिति की सिफारिश",
-        "प्रकाश-असंवेदनशीलता व व्यापक अनुकूलन — भारत का प्रथम कृषि विज्ञान केंद्र (KVK) 1974 में मोहन सिंह मेहता समिति की सिफारिश"
+        "सुनहरा पीला",
+        "आसमानी नीला",
+        "ओपल हरा",
+        "सफ़ेद"
       ],
       "a": 3,
-      "ee": "'Photo-insensitivity and broad adaptation' is mismatched; its correct fact is: Alternating between Ciudad Obregón (sea level, winter) and Toluca (2600 m, summer) broke photoperiod sens.",
-      "eh": "'प्रकाश-असंवेदनशीलता व व्यापक अनुकूलन' गलत सुमेलित है; सही तथ्य: शटल प्रजनन से प्रकाश-असंवेदनशीलता, व्यापक अनुकूलन और बहु-रोग प्रतिरोधकता वाली गेहूँ किस्में विकसित हुईं।।"
+      "ee": "Foundation seed bears a white tag (minimum 99% genetic purity), produced from Breeder seed.",
+      "eh": "आधार बीज (Foundation Seed) पर सफ़ेद टैग होता है, जो प्रजनक बीज से तैयार होता है।",
+      "sec": "Part I · Seed Science"
+    },
+    {
+      "qe": "Which crop is commonly called the 'King of Coarse Cereals'?",
+      "qh": "किस फसल को 'मोटे अनाजों का राजा' कहा जाता है?",
+      "oe": [
+        "Barley",
+        "Pearl millet (Bajra)",
+        "Sorghum (Jowar)",
+        "Finger millet (Ragi)"
+      ],
+      "oh": [
+        "जौ",
+        "बाजरा",
+        "ज्वार (Sorghum)",
+        "रागी"
+      ],
+      "a": 2,
+      "ee": "Sorghum (Sorghum bicolor) is widely drought-tolerant and known as the King of Coarse Cereals.",
+      "eh": "ज्वार को सूखा सहनशील गुणों के कारण मोटे अनाजों का राजा कहा जाता है।",
+      "sec": "Part I · Agronomy"
     },
     {
       "sec": "Part I · Seed Science",
@@ -190,23 +190,23 @@
       "eh": "लवणीय मृदा में ECe > 4 dS/m, ESP < 15% तथा pH 8.5 से कम होता है।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes '<b>Protected Areas in India'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में '<b>Protected Areas in India' के लिए कौन-सा कथन सही है?",
+      "qe": "Which nitrogen-fixing biofertilizer is most effective in lowland transplanted rice?",
+      "qh": "रोपित धान (निचली भूमि) में कौन-सा नाइट्रोजन स्थिरीकरण जैव उर्वरक सर्वाधिक प्रभावी होता है?",
       "oe": [
-        "Outer integument",
-        "</b> <b>106 National Parks</b>",
-        "Net efficiency = 4 + 3 −",
-        "Good quality seeds are"
+        "Rhizobium",
+        "Azolla / Blue-Green Algae",
+        "PSB",
+        "Azotobacter"
       ],
       "oh": [
-        "Outer integument",
-        "</b> <b>106 National Parks</b>",
-        "Net efficiency = 4 + 3 −",
-        "Good quality seeds are"
+        "राइज़ोबियम",
+        "अज़ोला / नील-हरित शैवाल",
+        "पी.एस.बी.",
+        "एज़ोटोबैक्टर"
       ],
       "a": 1,
-      "ee": "Verified fact: <b>Protected Areas in India — </b> <b>106 National Parks</b>",
-      "eh": "सत्यापित तथ्य: <b>Protected Areas in India — </b> <b>106 National Parks</b>",
+      "ee": "Azolla pinnata in symbiosis with Anabaena azollae fixes significant atmospheric nitrogen in flooded paddy fields.",
+      "eh": "अज़ोला एवं नील-हरित शैवाल जलभराव वाले धान के खेतों में प्रभावी रूप से वायुमंडलीय नाइट्रोजन स्थिर करते हैं।",
       "sec": "Part I · Agronomy"
     },
     {

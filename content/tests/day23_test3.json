@@ -90,23 +90,23 @@
       "eh": "Cauliflower disorders: Whiptail = Mo deficiency; Browning/Hollow stem = Boron deficiency; Buttoning = N deficiency / planting late-aged seedlings; Riceyness = temperature fluctuation."
     },
     {
-      "qe": "Regarding 8 gametes; 27 genotypes & related Agronomy standards, identify the INCORRECTly matched pair:",
-      "qh": "8 gametes; 27 genotypes और संबंधित Agronomy मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which herbicide is commonly used as a pre-emergence weedicide in soybean and pulses?",
+      "qh": "सोयाबीन और दलहनी फसलों में अंकुरण-पूर्व (pre-emergence) खरपतवारनाशी के रूप में सामान्यतः कौन-सा रसायन प्रयुक्त होता है?",
       "oe": [
-        "8 gametes; 27 genotypes — For n heterozygous pairs: Gametes = 2^n = 2^3 = 8; F2 genotypes = 3^n = 3^3 = 27",
-        "Jethro Tull — In polymeric/additive gene action (9:6:1), either dominant gene alone gives the ",
-        "Ustilaginoidea virens (False smut) — False smut (Ustilaginoidea virens) transforms individual spikelets into spore ba",
-        "Polymeric (Additive) — In polymeric/additive gene action (9:6:1), either dominant gene alone gives the "
+        "Pendimethalin",
+        "2,4-D",
+        "Sulfosulfuron",
+        "Isoproturon"
       ],
       "oh": [
-        "8 gametes; 27 genotypes — For n heterozygous pairs: Gametes = 2^n = 2^3 = 8; F2 genotypes = 3^n = 3^3 = 27",
-        "Jethro Tull — In polymeric/additive gene action (9:6:1), either dominant gene alone gives the ",
-        "Ustilaginoidea virens (False smut) — False smut (Ustilaginoidea virens) transforms individual spikelets into spore ba",
-        "Polymeric (Additive) — In polymeric/additive gene action (9:6:1), either dominant gene alone gives the "
+        "पेंडीमेथालिन",
+        "2,4-D",
+        "सल्फोसल्फुरॉन",
+        "आइसोप्रोटुरॉन"
       ],
-      "a": 1,
-      "ee": "'Jethro Tull' is mismatched; its actual specification is: Jethro Tull authored 'Horse Hoeing Husbandry' and is the Father of Tillage; Pietro de' Crescenzi is the F.",
-      "eh": "'Jethro Tull' गलत सुमेलित है; सही विवरण: Jethro Tull authored 'Horse Hoeing Husbandry' and is the Father of Tillage; Pietro de' Crescenzi is the F।",
+      "a": 0,
+      "ee": "Pendimethalin is a selective pre-emergence herbicide safe for pulses, soybean, and cotton.",
+      "eh": "पेंडीमेथालिन एक चयनात्मक अंकुरण-पूर्व खरपतवारनाशी है जो दलहनों और सोयाबीन के लिए सुरक्षित है।",
       "sec": "Part I · Agronomy"
     },
     {
@@ -290,24 +290,24 @@
       "eh": "SP = 2650 × 120/100 = Rs. 3180।"
     },
     {
-      "sec": "Part I · Plant Physiology",
-      "qe": "Regarding Ergosterol biosynthesis & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "एर्गोस्टेरॉल जैव-संश्लेषण एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which anatomical feature is characteristic of leaves of C4 plants like maize and sugarcane?",
+      "qh": "मक्का और गन्ना जैसे C4 पौधों की पत्तियों की विशिष्ट संरचनात्मक विशेषता कौन-सी है?",
       "oe": [
-        "Pectinophora gossypiella — Pink Bollworm (Pectinophora gossypiella, Gelechiidae) webs petals into rosette flo",
-        "Two mandibles and two maxillae — Pink Bollworm (Pectinophora gossypiella, Gelechiidae) webs petals into rosette flo",
-        "Ergosterol biosynthesis — Triazoles are Demethylation Inhibitors (DMIs) blocking C-14 alpha-demethylase in f",
-        "F2 displays maximum genetic segregation — F1 is genetically uniform (heterozygous), whereas F2 expresses maximum recombinati"
+        "Kranz anatomy",
+        "Sunken stomata only",
+        "Spongy mesophyll only",
+        "Absence of xylem"
       ],
       "oh": [
-        "पेक्टिनोफोरा गॉसीपिएला — गुलाबी सुंडी (पेक्टिनोफोरा गॉसीपिएला) रोज़ेट पुष्प और डबल सीड बनाती है; इसकी निगरा",
-        "दो मैंडिबल और दो मैक्सिला — गुलाबी सुंडी (पेक्टिनोफोरा गॉसीपिएला) रोज़ेट पुष्प और डबल सीड बनाती है; इसकी निगरा",
-        "एर्गोस्टेरॉल जैव-संश्लेषण — ट्रायज़ोल (DMI) कवक कोशिका झिल्ली के एर्गोस्टेरॉल जैव-संश्लेषण को रोकते हैं, जबकि",
-        "F2 में अधिकतम आनुवंशिक पृथक्करण दिखता है — F1 आनुवंशिक रूप से एकसमान होता है, जबकि F2 में अधिकतम पुनर्संयोजन और विविधता प्रकट"
+        "क्रैंज़ शरीर रचना (Kranz anatomy)",
+        "केवल धंसे रंध्र",
+        "केवल स्पंजी मध्योतक",
+        "जाइलम का अभाव"
       ],
-      "a": 1,
-      "ee": "'Two mandibles and two maxillae' is mismatched; its correct fact is: Hemipteran piercing-sucking mouthparts contain 4 stylets (2 outer mandibular + 2 inner maxillary forming .",
-      "eh": "'दो मैंडिबल और दो मैक्सिला' गलत सुमेलित है; सही तथ्य: हेमीप्टेरा में 4 स्टाइलेट (2 मैंडिबल + 2 मैक्सिला) होते हैं जो भोजन व लार नलिका बनाते हैं, जबकि मादा मच्छ।"
+      "a": 0,
+      "ee": "Kranz anatomy features thick-walled bundle sheath cells arranged in a wreath around vascular bundles.",
+      "eh": "क्रैंज़ रचना में संवहनी बंडल के चारों ओर बंडल शीथ कोशिकाओं की वलयाकार परत पाई जाती है।",
+      "sec": "Part I · Plant Physiology"
     },
     {
       "qe": "In Plant Pathology, which statement accurately describes 'Caryopsis'?",

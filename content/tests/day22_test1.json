@@ -110,24 +110,24 @@
       "sec": "Part I · Plant Pathology"
     },
     {
-      "sec": "Part I · Plant Pathology",
-      "qe": "Regarding Problem & related soil standards, identify the INCORRECTly matched pair:",
-      "qh": "Problem और संबंधित soil मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which fungal pathogen causes stem (black) rust of wheat?",
+      "qh": "गेहूँ के तना (काला) रतुआ रोग का कारण कौन-सा कवक है?",
       "oe": [
-        "Problem — A wheat crop produces 5,000 kg/ha grain and 6,000 kg/ha straw",
-        "Core Principle — </b> CCEA approves minimum",
-        "Plastic Film Mulch — Black polythene completely blocks sunlight",
-        "<b>Kharif & Rabi MSP 2026–27 — </b> CCEA approves minimum"
+        "Puccinia striiformis",
+        "Puccinia graminis tritici",
+        "Tilletia indica",
+        "Ustilago tritici"
       ],
       "oh": [
-        "Problem — A wheat crop produces 5,000 kg/ha grain and 6,000 kg/ha straw",
-        "Core Principle — </b> CCEA approves minimum",
-        "Plastic Film Mulch — Black polythene completely blocks sunlight",
-        "<b>Kharif & Rabi MSP 2026–27 — </b> CCEA approves minimum"
+        "पक्सिनिया स्ट्राइफॉर्मिस",
+        "पक्सिनिया ग्रैमिनिस ट्रिटिसाई",
+        "टिलेटिया इंडिका",
+        "अस्टिलागो ट्रिटिसाई"
       ],
       "a": 1,
-      "ee": "'Core Principle' is mismatched; its actual specification is: Use 'asked' + if/whether (Yes/No) or WH-word +.",
-      "eh": "'Core Principle' गलत सुमेलित है; सही विवरण: Use 'asked' + if/whether (Yes/No) or WH-word +।"
+      "ee": "Puccinia graminis f. sp. tritici causes black stem rust, using barberry as its alternate host.",
+      "eh": "पक्सिनिया ग्रैमिनिस ट्रिटिसाई गेहूँ में काला तना रतुआ फैलाता है जिसका एकांतर पोषी बारबेरी है।",
+      "sec": "Part I · Plant Pathology"
     },
     {
       "sec": "Part I · Seed Science",
@@ -310,23 +310,23 @@
       "eh": "A 60-day dry period lets udder alveoli regenerate and supports late fetal growth; ideal calving interval is 12–13 months (~305 days lactation + 60 days dry)."
     },
     {
-      "qe": "Regarding Phenyl mercuric acetate (PMA) & related Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Phenyl mercuric acetate (PMA) और संबंधित Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which seed storage category can tolerate drying to very low moisture (below 5%) and sub-zero temperatures?",
+      "qh": "कौन-सी बीज भंडारण श्रेणी बहुत कम नमी (5% से नीचे) और शून्य से नीचे तापमान को सहन कर सकती है?",
       "oe": [
-        "Phenyl mercuric acetate (PMA) — PMA, ABA, and atrazine (low dose) are metabolic stomata-closing antitranspirants",
-        "Scalper — Removes large trash/",
-        "Lower capital cost and zero power depend — NVPH costs ~3–4 times less than fan-and-pad structures, requires no continuous e",
-        "series — NVPH costs ~3–4 times less than fan-and-pad structures, requires no continuous e"
+        "Intermediate seeds",
+        "Viviparous seeds",
+        "Orthodox seeds",
+        "Recalcitrant seeds"
       ],
       "oh": [
-        "Phenyl mercuric acetate (PMA) — PMA, ABA, and atrazine (low dose) are metabolic stomata-closing antitranspirants",
-        "Scalper — Removes large trash/",
-        "Lower capital cost and zero power depend — NVPH costs ~3–4 times less than fan-and-pad structures, requires no continuous e",
-        "series — NVPH costs ~3–4 times less than fan-and-pad structures, requires no continuous e"
+        "मध्यवर्ती बीज",
+        "सजीवप्रजक बीज",
+        "ऑर्थोडॉक्स बीज",
+        "रीकैल्सिट्रेंट बीज"
       ],
-      "a": 3,
-      "ee": "'series' is mismatched; its actual specification is: 5, 11, 18, 26, 35, ? →.",
-      "eh": "'series' गलत सुमेलित है; सही विवरण: 5, 11, 18, 26, 35, ? →।",
+      "a": 2,
+      "ee": "Orthodox seeds (e.g., wheat, rice, chickpea) survive severe drying and freezing, making them ideal for gene banks.",
+      "eh": "ऑर्थोडॉक्स बीज (जैसे गेहूँ, धान, चना) अत्यधिक सुखाने और ठंडे तापमान में भी जीवित रहते हैं।",
       "sec": "Part I · Seed Science"
     },
     {

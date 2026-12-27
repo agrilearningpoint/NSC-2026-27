@@ -150,23 +150,23 @@
       "eh": "पैक्लोब्यूट्राज़ोल जिबरेलिन संश्लेषण रोककर वानस्पतिक वृद्धि सीमित करता है और आम में नियमित पुष्पन प्रेरित करता है।"
     },
     {
-      "qe": "Regarding 7.5 to 12.5 t/ha/yr & related Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "7.5 to 12.5 t/ha/yr और संबंधित Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which seed health test is most widely used for detecting seed-borne fungi in cereals?",
+      "qh": "अनाज के बीजों में बीज-जनित कवकों का पता लगाने के लिए सर्वाधिक प्रयुक्त बीज स्वास्थ्य परीक्षण कौन-सा है?",
       "oe": [
-        "Increasing leaf albedo and lowering temp — Kaolin reflects incoming solar radiation (higher albedo), reducing leaf temperat",
-        "Thylakoid lumen — Water splitting and plastoquinone (PQ) translocation pump H+ into the thylakoid ",
-        "7.5 to 12.5 t/ha/yr — Standard T-value ranges from 2.5 t/ha/yr (shallow fragile soils) up to 11.2–12.5",
-        "Returns, Repayment, Risk-bearing — Kaolin reflects incoming solar radiation (higher albedo), reducing leaf temperat"
+        "Acid test",
+        "Standard blotter test",
+        "TZ test",
+        "Phenol test"
       ],
       "oh": [
-        "Increasing leaf albedo and lowering temp — Kaolin reflects incoming solar radiation (higher albedo), reducing leaf temperat",
-        "Thylakoid lumen — Water splitting and plastoquinone (PQ) translocation pump H+ into the thylakoid ",
-        "7.5 to 12.5 t/ha/yr — Standard T-value ranges from 2.5 t/ha/yr (shallow fragile soils) up to 11.2–12.5",
-        "Returns, Repayment, Risk-bearing — Kaolin reflects incoming solar radiation (higher albedo), reducing leaf temperat"
+        "अम्ल परीक्षण",
+        "मानक ब्लॉटर परीक्षण",
+        "TZ परीक्षण",
+        "फिनोल परीक्षण"
       ],
-      "a": 3,
-      "ee": "'Returns, Repayment, Risk-bearing' is mismatched; its actual specification is: The 3 Rs of Credit (economic feasibility tests) are: Returns from the investment, Repayment capacity, and.",
-      "eh": "'Returns, Repayment, Risk-bearing' गलत सुमेलित है; सही विवरण: The 3 Rs of Credit (economic feasibility tests) are: Returns from the investment, Repayment capacity, and।",
+      "a": 1,
+      "ee": "The blotter method incubates seeds on moist filter paper under alternating light/dark cycles to detect fungal growth.",
+      "eh": "ब्लॉटर विधि में नम फ़िल्टर पेपर पर बीज रखकर कवक संक्रमण की पहचान की जाती है।",
       "sec": "Part I · Seed Science"
     },
     {
@@ -230,24 +230,24 @@
       "eh": "सत्यापित तथ्य: प्रतीप संकरण विधि — प्रतीप संकरण (Backcross) विधि में 5–6 बार आवर्ती जनक से संकरण कर केवल एक वांछित जीन को उत्कृष्ट किस्म में डाला जाता है।"
     },
     {
-      "sec": "Part I · Genetics & Breeding",
-      "qe": "Regarding 8 gametes; 27 genotypes & related General Agriculture standards, identify the INCORRECTly matched pair:",
-      "qh": "8 gametes; 27 genotypes और संबंधित General Agriculture मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "What is the term for a cross between an F1 hybrid and its homozygous recessive parent?",
+      "qh": "F1 संकर और उसके समयुग्मजी अप्रभावी जनक के बीच के क्रॉस को क्या कहते हैं?",
       "oe": [
-        "sheltered leeward side.  •  Q14 — (B) Prosopis cineraria (Khejri) is the State Tree of",
-        "(2012) was a Pashmina goat at SKUAST-K.  — (B) Catla is a surface feeder",
-        "8 gametes; 27 genotypes — For n heterozygous pairs: Gametes = 2^n = 2^3 = 8; F2 genotypes = 3^n = 3^3 = 27",
-        "Allopolyploidy & Crop Evolution — (B) Prosopis cineraria (Khejri) is the State Tree of"
+        "Top cross",
+        "Double cross",
+        "Test cross",
+        "Reciprocal cross"
       ],
       "oh": [
-        "sheltered leeward side.  •  Q14 — (B) Prosopis cineraria (Khejri) is the State Tree of",
-        "(2012) was a Pashmina goat at SKUAST-K.  — (B) Catla is a surface feeder",
-        "8 gametes; 27 genotypes — For n heterozygous pairs: Gametes = 2^n = 2^3 = 8; F2 genotypes = 3^n = 3^3 = 27",
-        "Allopolyploidy & Crop Evolution — (B) Prosopis cineraria (Khejri) is the State Tree of"
+        "टॉप क्रॉस",
+        "द्वि-संकर क्रॉस",
+        "परीक्षण क्रॉस (Test cross)",
+        "व्युत्क्रम क्रॉस"
       ],
-      "a": 3,
-      "ee": "'Allopolyploidy & Crop Evolution' is mismatched; its actual specification is: Bread Wheat (Triticum.",
-      "eh": "'Allopolyploidy & Crop Evolution' गलत सुमेलित है; सही विवरण: Bread Wheat (Triticum।"
+      "a": 2,
+      "ee": "A test cross verifies whether a dominant-looking individual is homozygous or heterozygous (1:1 ratio if heterozygous).",
+      "eh": "परीक्षण क्रॉस से यह ज्ञात होता है कि प्रभावी लक्षण वाला पौधा समयुग्मजी है या विषमयुग्मजी।",
+      "sec": "Part I · Genetics & Breeding"
     },
     {
       "sec": "Part I · Plant Pathology",
@@ -1130,24 +1130,24 @@
       "eh": "रत्ना (नीलम × अल्फांसो), अर्का अनमोल और अर्का पुनीत स्पंजी ऊतक विकार से मुक्त उत्कृष्ट संकर किस्में हैं।"
     },
     {
-      "sec": "Part I · Plant Pathology",
-      "qe": "Regarding Approximately 0.7 & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "लगभग 0.7 एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "What are the three components of the classical Disease Triangle?",
+      "qh": "पादप रोग त्रिकोण (Disease Triangle) के तीन घटक कौन-से हैं?",
       "oe": [
-        "Light toxic sclerotia float and get skimme — Ergot sclerotia have lower specific gravity than healthy bajra seeds, so they floa",
-        "Impact and rubbing action — Rasp-bar or spike-tooth threshing cylinders rotate at high peripheral speed agains",
-        "Pendimethalin — Ergot sclerotia have lower specific gravity than healthy bajra seeds, so they floa",
-        "Approximately 0.7 — Fats require more O2 relative to CO2 released during oxidation, yielding RQ ~ 0.7"
+        "Seed, Fertilizer, Weed",
+        "Insect, Fungus, Virus",
+        "Soil, Water, Air",
+        "Host, Pathogen, Environment"
       ],
       "oh": [
-        "हल्के विषैले स्क्लेरोशिया तैरकर अलग हो जात — अरगट के हल्के विषैले स्क्लेरोशिया 10–20% नमक के घोल में तैरने लगते हैं जिन्हें छान",
-        "प्रभाव और रगड़ क्रिया द्वारा — रैस्प-बार या स्पाइक-टूथ सिलेंडर स्थिर कॉनकेव के विरुद्ध घूमकर आघात (Impact) और रगड",
-        "पेंडीमेथालिन — अरगट के हल्के विषैले स्क्लेरोशिया 10–20% नमक के घोल में तैरने लगते हैं जिन्हें छान",
-        "लगभग 0.7 — वसा के ऑक्सीकरण में मुक्त CO2 की तुलना में अधिक O2 प्रयुक्त होती है, अतः RQ लगभग 0"
+        "बीज, उर्वरक, खरपतवार",
+        "कीट, कवक, विषाणु",
+        "मृदा, जल, वायु",
+        "पोषी, रोगजनक, पर्यावरण"
       ],
-      "a": 2,
-      "ee": "'Pendimethalin' is mismatched; its correct fact is: Pendimethalin (1.0 kg a.i./ha PE) or Pretilachlor with safener is widely used in DSR; Bispyribac-sodium (.",
-      "eh": "'पेंडीमेथालिन' गलत सुमेलित है; सही तथ्य: सीधी बुवाई वाले धान में अंकुरण-पूर्व पेंडीमेथालिन तथा अंकुरण-पश्चात बिस्पाइरीबैक-सोडियम का प्रयोग किया जा।"
+      "a": 3,
+      "ee": "Plant disease develops only when a susceptible host, virulent pathogen, and favorable environment coincide.",
+      "eh": "पादप रोग तभी उत्पन्न होता है जब संवेदनशील पोषी, उग्र रोगजनक और अनुकूल पर्यावरण एक साथ हों।",
+      "sec": "Part I · Plant Pathology"
     },
     {
       "sec": "Part I · Genetics & Breeding",

@@ -510,24 +510,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "Regarding Zero-Borrow Subtraction Trap & related acts standards, identify the INCORRECTly matched pair:",
-      "qh": "Zero-Borrow Subtraction Trap और संबंधित acts मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which MS Excel function returns the arithmetic mean of a selected numeric range?",
+      "qh": "MS Excel में चयनित संख्याओं का औसत निकालने के लिए कौन-सा फ़ंक्शन प्रयुक्त होता है?",
       "oe": [
-        "Trap 3 — She is one of the agricultural economists who have",
-        "<b>UN Climate COP & Biodiversity — </b> Annual UNFCCC COP",
-        "✓ Correct — She is one of the agricultural economists who have",
-        "Zero-Borrow Subtraction Trap — If unit digit subtraction gives a"
+        "AVERAGE()",
+        "MEDIAN()",
+        "COUNT()",
+        "MEAN()"
       ],
       "oh": [
-        "Trap 3 — She is one of the agricultural economists who have",
-        "<b>UN Climate COP & Biodiversity — </b> Annual UNFCCC COP",
-        "✓ Correct — She is one of the agricultural economists who have",
-        "Zero-Borrow Subtraction Trap — If unit digit subtraction gives a"
+        "AVERAGE()",
+        "MEDIAN()",
+        "COUNT()",
+        "MEAN()"
       ],
       "a": 0,
-      "ee": "'Trap 3' is mismatched; its actual specification is: When a train crosses a seated passenger in another.",
-      "eh": "'Trap 3' गलत सुमेलित है; सही विवरण: When a train crosses a seated passenger in another।"
+      "ee": "Excel uses =AVERAGE(range) to calculate arithmetic mean; there is no built-in MEAN() function.",
+      "eh": "Excel में औसत के लिए =AVERAGE() फ़ंक्शन का उपयोग किया जाता है।",
+      "sec": "Part II · MS Office & Computer"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 3750 and sells it at a profit of 22%. What is the selling price?",

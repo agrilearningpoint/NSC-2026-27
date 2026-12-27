@@ -390,24 +390,24 @@
       "eh": "All three statements accurately reflect PKVY operational guidelines: 20-ha clusters, PGS-India participatory certification (whereas MOVCDNER uses third-party NPOP), and 3-year DBT support."
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Core Concept'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Core Concept' के लिए कौन-सा कथन सही है?",
+      "qe": "Which hormone generally induces and maintains seed dormancy?",
+      "qh": "कौन-सा हार्मोन सामान्यतः बीज सुषुप्तावस्था को प्रेरित और बनाए रखता है?",
       "oe": [
-        "Items joined by and, or, not only...but also must",
-        "Amrapali mango is planted under High Density Planting at 2.5 m",
-        "Use ∠BOC = 2∠A and ∠BIC = 90° + ∠A/2.",
-        "PREMIER INDIAN GOAT & SHEEP"
+        "Abscisic acid (ABA)",
+        "Cytokinin",
+        "Auxin",
+        "Gibberellin"
       ],
       "oh": [
-        "Items joined by and, or, not only...but also must",
-        "Amrapali mango is planted under High Density Planting at 2.5 m",
-        "Use ∠BOC = 2∠A and ∠BIC = 90° + ∠A/2.",
-        "PREMIER INDIAN GOAT & SHEEP"
+        "एब्सिसिक अम्ल (ABA)",
+        "साइटोकाइनिन",
+        "ऑक्सिन",
+        "जिबरेलिन"
       ],
-      "a": 2,
-      "ee": "Verified fact: Core Concept — Use ∠BOC = 2∠A and ∠BIC = 90° + ∠A/2.",
-      "eh": "सत्यापित तथ्य: Core Concept — Use ∠BOC = 2∠A and ∠BIC = 90° + ∠A/2."
+      "a": 0,
+      "ee": "Abscisic acid (ABA) antagonizes gibberellins and prevents premature germination (vivipary) on the mother plant.",
+      "eh": "एब्सिसिक अम्ल (ABA) जिबरेलिन के विपरीत कार्य करता है और समय से पहले अंकुरण को रोकता है।",
+      "sec": "Part I · Seed Science"
     },
     {
       "sec": "Part I · Plant Physiology",

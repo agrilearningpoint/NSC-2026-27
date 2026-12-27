@@ -310,23 +310,23 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Regarding Trap 1 & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Trap 1 और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "What is the default file extension of a workbook saved in modern MS Excel (2007 and later)?",
+      "qh": "आधुनिक MS Excel (2007 और उसके बाद) में सेव की गई वर्कबुक का डिफ़ॉल्ट फ़ाइल एक्सटेंशन क्या है?",
       "oe": [
-        "Germination — 'Germination' is",
-        "Trap 1 — In Secant-Tangent (PT² = PA × PB), PB is the FULL",
-        "Trap 2 — Always check whether parallel chords are on the SAME",
-        "Core Concept — 'Germination' is"
+        ".docx",
+        ".pptx",
+        ".xlsx",
+        ".pdf"
       ],
       "oh": [
-        "Germination — 'Germination' is",
-        "Trap 1 — In Secant-Tangent (PT² = PA × PB), PB is the FULL",
-        "Trap 2 — Always check whether parallel chords are on the SAME",
-        "Core Concept — 'Germination' is"
+        ".docx",
+        ".pptx",
+        ".xlsx",
+        ".pdf"
       ],
-      "a": 3,
-      "ee": "'Core Concept' is mismatched; its actual specification is: Exterior angle = 180° − 144° = 36° ⇒ n = 360° /.",
-      "eh": "'Core Concept' गलत सुमेलित है; सही विवरण: Exterior angle = 180° − 144° = 36° ⇒ n = 360° /।",
+      "a": 2,
+      "ee": "Excel uses .xlsx, Word uses .docx, and PowerPoint uses .pptx.",
+      "eh": "Excel का एक्सटेंशन .xlsx, Word का .docx और PowerPoint का .pptx होता है।",
       "sec": "Part II · MS Office & Computer"
     },
     {

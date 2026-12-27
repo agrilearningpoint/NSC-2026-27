@@ -170,24 +170,24 @@
       "sec": "Part I · Horticulture"
     },
     {
-      "sec": "Part I · Plant Physiology",
-      "qe": "Regarding 1 : 4 : 6 : 4 : 1 & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "1 : 4 : 6 : 4 : 1 एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which hormone is widely known as the 'stress hormone' in plants?",
+      "qh": "पौधों में किस हार्मोन को 'तनाव हार्मोन' (stress hormone) कहा जाता है?",
       "oe": [
-        "1 : 4 : 6 : 4 : 1 — For 2 additive polygene pairs (4 alleles), F2 follows binomial expansion (a + b)^4",
-        "Dr. S.K. Roy and R.K. Khurdiya — Crown Root Initiation (CRI, 21 DAS) is the most critical moisture-sensitive stage",
-        "Crown root initiation — Crown Root Initiation (CRI, 21 DAS) is the most critical moisture-sensitive stage",
-        "Siphoning proboscis — Lepidoptera adults = Siphoning (coiled proboscis formed by maxillary galeae); Hemi"
+        "Auxin",
+        "Gibberellin",
+        "Cytokinin",
+        "Abscisic acid (ABA)"
       ],
       "oh": [
-        "1 : 4 : 6 : 4 : 1 — दो योगात्मक पॉलीजीन जोड़ों (4 एलील) हेतु F2 में द्विपद विस्तार 1:4:6:4:1 (5 रंग श्",
-        "डॉ. एस.के. रॉय एवं आर.के. खुर्दिया — ताज जड़ अवस्था (CRI, बुवाई के 21 दिन बाद) गेहूँ की सर्वाधिक जल-संवेदनशील क्रांतिक",
-        "ताज जड़ बनना (CRI) — ताज जड़ अवस्था (CRI, बुवाई के 21 दिन बाद) गेहूँ की सर्वाधिक जल-संवेदनशील क्रांतिक",
-        "साइफनिंग मुखांग — तितली/पतंगे में साइफनिंग (मुड़ी शुंडिका), माहू/मच्छर में वेधन-चूषण, मक्खी में स्पं"
+        "ऑक्सिन",
+        "जिबरेलिन",
+        "साइटोकाइनिन",
+        "एब्सिसिक अम्ल (ABA)"
       ],
-      "a": 1,
-      "ee": "'Dr. S.K. Roy and R.K. Khurdiya' is mismatched; its correct fact is: ZECC (S.K. Roy & R.K. Khurdiya, IARI) works on evaporative cooling, lowering inside temperature by 10–15°.",
-      "eh": "'डॉ. एस.के. रॉय एवं आर.के. खुर्दिया' गलत सुमेलित है; सही तथ्य: ZECC (एस.के. रॉय एवं खुर्दिया, IARI) वाष्पीकरण शीतलन पर आधारित है, जो बिजली के बिना ताप 10–15°C कम और आर्।"
+      "a": 3,
+      "ee": "ABA accumulates under drought stress and triggers rapid stomatal closure to conserve water.",
+      "eh": "सूखे के तनाव में ABA बढ़कर रंध्रों को बंद कर देता है जिससे जल की बचत होती है।",
+      "sec": "Part I · Plant Physiology"
     },
     {
       "qe": "A rectangular agricultural seed plot is 64 m long and 49 m wide. What is its area (in sq. m)?",

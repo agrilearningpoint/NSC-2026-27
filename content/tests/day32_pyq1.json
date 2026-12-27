@@ -10,24 +10,24 @@
   "duration_seconds": 3600,
   "questions": [
     {
-      "sec": "Part I · Soil Science",
-      "qe": "In acts, which statement accurately describes 'Core Concept'?",
-      "qh": "acts के संदर्भ में 'Core Concept' के लिए कौन-सा कथन सही है?",
+      "qe": "What is the percentage of nitrogen in urea fertilizer?",
+      "qh": "यूरिया उर्वरक में नाइट्रोजन की मात्रा कितने प्रतिशत होती है?",
       "oe": [
-        "r = √(12² + 5²) =",
-        "Rajaraja Chola I built",
-        "By Angle Bisector Theorem, BD : DC = AB : AC =",
-        "1 ppm = 1 mg per litre ⇒ 50 ppm = 50 mg/L. For 10 litres = 50"
+        "33%",
+        "46%",
+        "52%",
+        "21%"
       ],
       "oh": [
-        "r = √(12² + 5²) =",
-        "Rajaraja Chola I built",
-        "By Angle Bisector Theorem, BD : DC = AB : AC =",
-        "1 ppm = 1 mg per litre ⇒ 50 ppm = 50 mg/L. For 10 litres = 50"
+        "33%",
+        "46%",
+        "52%",
+        "21%"
       ],
-      "a": 2,
-      "ee": "Verified fact: Core Concept — By Angle Bisector Theorem, BD : DC = AB : AC =",
-      "eh": "सत्यापित तथ्य: Core Concept — By Angle Bisector Theorem, BD : DC = AB : AC ="
+      "a": 1,
+      "ee": "Urea [CO(NH2)2] contains 46% nitrogen in amide form, the highest among solid granular nitrogen fertilizers.",
+      "eh": "यूरिया में एमाइड रूप में 46% नाइट्रोजन पाई जाती है।",
+      "sec": "Part I · Soil Science"
     },
     {
       "sec": "Part I · Agronomy",
@@ -110,23 +110,23 @@
       "eh": "राम का हिस्सा = (2/7) × 875 = Rs. 250।"
     },
     {
-      "qe": "Regarding Cybrid has one nucleus and mixed cy & related Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Cybrid has one nucleus and mixed cy और संबंधित Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which plant hormone is primarily responsible for breaking seed dormancy and promoting germination?",
+      "qh": "कौन-सा पादप हार्मोन मुख्यतः बीज सुषुप्तावस्था तोड़ने और अंकुरण को प्रेरित करने के लिए उत्तरदायी है?",
       "oe": [
-        "8 ascospores — In Ascomycetes, karyogamy -> meiosis (4 haploid nuclei) -> 1 mitosis -> 8 endoge",
-        "Soil available nutrient via isotopic dil — ERROR SPOTTING &",
-        "Cybrid has one nucleus and mixed cytopla — A cybrid combines the nuclear genome of one parent with the cytoplasmic genomes ",
-        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP —  — ERROR SPOTTING &"
+        "Gibberellic acid",
+        "Indole-3-butyric acid",
+        "Abscisic acid",
+        "Ethylene"
       ],
       "oh": [
-        "8 ascospores — In Ascomycetes, karyogamy -> meiosis (4 haploid nuclei) -> 1 mitosis -> 8 endoge",
-        "Soil available nutrient via isotopic dil — ERROR SPOTTING &",
-        "Cybrid has one nucleus and mixed cytopla — A cybrid combines the nuclear genome of one parent with the cytoplasmic genomes ",
-        "NSC 2026-27 4-STAGE EXAM MASTERY LOOP —  — ERROR SPOTTING &"
+        "जिबरेलिक अम्ल",
+        "इंडोल-3-ब्यूटिरिक अम्ल",
+        "एब्सिसिक अम्ल",
+        "एथिलीन"
       ],
-      "a": 1,
-      "ee": "'Soil available nutrient via isotopic dilution' is mismatched; its actual specification is: A-value = B(1 − y)/y, where B is applied labeled fertilizer (e.g., 32P) and y is the fraction of plant nu.",
-      "eh": "'Soil available nutrient via isotopic dilution' गलत सुमेलित है; सही विवरण: A-value = B(1 − y)/y, where B is applied labeled fertilizer (e.g., 32P) and y is the fraction of plant nu।",
+      "a": 0,
+      "ee": "Gibberellic acid (GA) stimulates synthesis of hydrolytic enzymes such as alpha-amylase to mobilize endosperm reserves.",
+      "eh": "जिबरेलिक अम्ल (GA) अल्फा-एमाइलेज़ जैसे एंजाइमों के निर्माण को प्रेरित कर बीज अंकुरण बढ़ाता है।",
       "sec": "Part I · Seed Science"
     },
     {
@@ -170,24 +170,24 @@
       "eh": "सत्यापित तथ्य: खेत पहुँचा जल / स्रोत से छोड़ा जल — संवहन दक्षता (Ec) नहर/नाली के रिसाव को दर्शाती है (खेत पहुँचा जल / छोड़ा जल), जबकि अनुप्रयोग दक्षता (Ea) जड़ क्षेत्र में संचित जल मापती है।"
     },
     {
-      "sec": "Part I · Agri Econ / Ext / Engg",
-      "qe": "Regarding High potassium and low calcium & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "उच्च पोटाश और निम्न कैल्शियम एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "What is the primary apex institution in India for providing rural and agricultural refinance?",
+      "qh": "भारत में ग्रामीण एवं कृषि पुनर्वित्त (refinance) प्रदान करने वाली शीर्ष संस्था कौन-सी है?",
       "oe": [
-        "A-2, B-3, C-1, D-4 — Podzolization removes sesquioxides and humus leaving a bleached silica-rich E hori",
-        "Podzolization — Podzolization removes sesquioxides and humus leaving a bleached silica-rich E hori",
-        "Paclobutrazol — Paclobutrazol (Cultar) inhibits gibberellin biosynthesis, restricting vegetative f",
-        "High potassium and low calcium — Low Ca²⁺ (or high K/Ca and Mg/Ca ratio) weakens cell membranes in apple cortex, ca"
+        "EXIM Bank",
+        "NABARD",
+        "SIDBI",
+        "SEBI"
       ],
       "oh": [
-        "A-2, B-3, C-1, D-4 — पॉडज़ोलीकरण में सेस्क्वीऑक्साइड व ह्यूमस नीचे निक्षालित होते हैं और सिलिका शेष रहत",
-        "पॉडज़ोलीकरण — पॉडज़ोलीकरण में सेस्क्वीऑक्साइड व ह्यूमस नीचे निक्षालित होते हैं और सिलिका शेष रहत",
-        "पैक्लोब्यूट्राज़ोल — पैक्लोब्यूट्राज़ोल जिबरेलिन संश्लेषण रोककर वानस्पतिक वृद्धि सीमित करता है और आम मे",
-        "उच्च पोटाश और निम्न कैल्शियम — निम्न कैल्शियम या उच्च K/Ca अनुपात से सेब में बिटर पिट होता है; तुड़ाई पूर्व 0.5%"
+        "EXIM बैंक",
+        "NABARD",
+        "SIDBI",
+        "SEBI"
       ],
-      "a": 0,
-      "ee": "'A-2, B-3, C-1, D-4' is mismatched; its correct fact is: Planning Commission = 15 ACZs; NBSS&LUP = 20 AERs and 60 AESRs; NARP (ICAR) = 127 Agro-Climatic Zones..",
-      "eh": "'A-2, B-3, C-1, D-4' गलत सुमेलित है; सही तथ्य: योजना आयोग = 15, NBSS&LUP = 20 AER व 60 AESR, तथा NARP (ICAR) = 127 कृषि-जलवायु क्षेत्र।।"
+      "a": 1,
+      "ee": "NABARD was established on 12 July 1982 on the recommendation of the B. Sivaraman Committee.",
+      "eh": "नाबार्ड (NABARD) की स्थापना 12 जुलाई 1982 को बी. शिवरामन समिति की सिफारिश पर की गई थी।",
+      "sec": "Part I · Agri Econ / Ext / Engg"
     },
     {
       "sec": "Part I · Seed Science",
@@ -750,24 +750,24 @@
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 197।"
     },
     {
-      "sec": "Part I · Plant Physiology",
-      "qe": "Regarding Zinc deficiency & related General Agriculture standards, identify the INCORRECTly matched pair:",
-      "qh": "Zinc deficiency और संबंधित General Agriculture मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which mineral ion plays a central role in opening and closing of stomata?",
+      "qh": "रंध्रों (Stomata) के खुलने और बंद होने में कौन-सा खनिज आयन मुख्य भूमिका निभाता है?",
       "oe": [
-        "disease resistance.  •  Q14 — (B) Sharbati Sonora (1967, IARI) was an iconic",
-        "₹80.  •  Q33 — (B) Sulfosulfuron (25 g/ha) and Clodinafop-propargyl (60 g/ha)",
-        "disconnected pieces; its direct antonym  — (B) Sharbati Sonora (1967, IARI) was an iconic",
-        "Zinc deficiency — Guava bronzing is caused by zinc deficiency (often compounded by low P/K); folia"
+        "Calcium (Ca²+)",
+        "Potassium (K+)",
+        "Phosphorus (P)",
+        "Iron (Fe²+)"
       ],
       "oh": [
-        "disease resistance.  •  Q14 — (B) Sharbati Sonora (1967, IARI) was an iconic",
-        "₹80.  •  Q33 — (B) Sulfosulfuron (25 g/ha) and Clodinafop-propargyl (60 g/ha)",
-        "disconnected pieces; its direct antonym  — (B) Sharbati Sonora (1967, IARI) was an iconic",
-        "Zinc deficiency — Guava bronzing is caused by zinc deficiency (often compounded by low P/K); folia"
+        "कैल्शियम (Ca²+)",
+        "पोटेशियम (K+)",
+        "फॉस्फोरस (P)",
+        "आयरन (Fe²+)"
       ],
-      "a": 2,
-      "ee": "'disconnected pieces; its direct antonym is unified.  •  Q8' is mismatched; its actual specification is: (C) 'Scarcely / Hardly' is.",
-      "eh": "'disconnected pieces; its direct antonym is unified.  •  Q8' गलत सुमेलित है; सही विवरण: (C) 'Scarcely / Hardly' is।"
+      "a": 1,
+      "ee": "Influx of K+ ions into guard cells lowers water potential, drawing in water and opening the stomata.",
+      "eh": "रक्षक कोशिकाओं में K+ आयनों के प्रवेश से स्फीति दाब बढ़ता है और रंध्र खुल जाते हैं।",
+      "sec": "Part I · Plant Physiology"
     },
     {
       "qe": "In Genetics & Breeding, which statement accurately describes 'Only ATP (no NADPH or O2)'?",
@@ -810,24 +810,24 @@
       "eh": "SP = 300 × 112/100 = Rs. 336।"
     },
     {
-      "sec": "Part I · Plant Physiology",
-      "qe": "Regarding 8 gametes; 27 genotypes & related General Agriculture standards, identify the INCORRECTly matched pair:",
-      "qh": "8 gametes; 27 genotypes और संबंधित General Agriculture मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Where does the light reaction of photosynthesis occur inside the chloroplast?",
+      "qh": "हरितलवक (क्लोरोप्लास्ट) में प्रकाश संश्लेषण की प्रकाश अभिक्रिया कहाँ संपन्न होती है?",
       "oe": [
-        "sheltered leeward side.  •  Q14 — (B) Prosopis cineraria (Khejri) is the State Tree of",
-        "(2012) was a Pashmina goat at SKUAST-K.  — (B) Catla is a surface feeder",
-        "8 gametes; 27 genotypes — For n heterozygous pairs: Gametes = 2^n = 2^3 = 8; F2 genotypes = 3^n = 3^3 = 27",
-        "Allopolyploidy & Crop Evolution — (B) Prosopis cineraria (Khejri) is the State Tree of"
+        "Cell wall",
+        "Cytoplasm",
+        "Thylakoid membranes (Grana)",
+        "Stroma"
       ],
       "oh": [
-        "sheltered leeward side.  •  Q14 — (B) Prosopis cineraria (Khejri) is the State Tree of",
-        "(2012) was a Pashmina goat at SKUAST-K.  — (B) Catla is a surface feeder",
-        "8 gametes; 27 genotypes — For n heterozygous pairs: Gametes = 2^n = 2^3 = 8; F2 genotypes = 3^n = 3^3 = 27",
-        "Allopolyploidy & Crop Evolution — (B) Prosopis cineraria (Khejri) is the State Tree of"
+        "कोशिका भित्ति",
+        "कोशिकाद्रव्य",
+        "थायलाकोइड झिल्ली (ग्राना)",
+        "स्ट्रोमा"
       ],
-      "a": 3,
-      "ee": "'Allopolyploidy & Crop Evolution' is mismatched; its actual specification is: Bread Wheat (Triticum.",
-      "eh": "'Allopolyploidy & Crop Evolution' गलत सुमेलित है; सही विवरण: Bread Wheat (Triticum।"
+      "a": 2,
+      "ee": "Light reactions occur in the grana/thylakoid membranes producing ATP and NADPH; the Calvin cycle occurs in the stroma.",
+      "eh": "प्रकाश अभिक्रिया थायलाकोइड झिल्ली में होती है जिससे ATP व NADPH बनते हैं।",
+      "sec": "Part I · Plant Physiology"
     },
     {
       "sec": "Part I · Agronomy",
@@ -870,24 +870,24 @@
       "eh": "कथन I सही है (एज़ाडिरेक्टिन); कथन II में ई-नाम (e-NAM) की विशेषता मृदा सूक्ष्मजीवी बायोमास पर गलत जोड़ी गई है।"
     },
     {
-      "sec": "Part I · Agri Econ / Ext / Engg",
-      "qe": "Secondary dormancy (skotodormancy or thermodormancy) differs from primary dormancy in that secondary dormancy is:",
-      "qh": "द्वितीयक सुसुप्तावस्था (Secondary dormancy) प्राथमिक सुसुप्तावस्था से इस प्रकार भिन्न होती है कि द्वितीयक सुसुप्तावस्था:",
+      "qe": "Which term refers to the extension teaching method where a farmer learns by seeing the proven results of a new technology?",
+      "qh": "किस प्रसार शिक्षण विधि में किसान नई तकनीक के प्रमाणित परिणाम देखकर सीखता है?",
       "oe": [
-        "Restricted exclusively to hard-coated legumes",
-        "Established on the mother plant before harvest",
-        "Caused solely by an immature embryo",
-        "Induced after shedding by unfavorable environment"
+        "Result demonstration",
+        "Poster",
+        "Radio talk",
+        "Method demonstration"
       ],
       "oh": [
-        "केवल कठोर बीजावरण वाले दलहनों में होती है",
-        "कटाई से पूर्व मातृ पौधे पर ही बन जाती है",
-        "केवल अपरिपक्व भ्रूण के कारण होती है",
-        "पकने के बाद प्रतिकूल पर्यावरण से प्रेरित होती है"
+        "परिणाम प्रदर्शन",
+        "पोस्टर",
+        "रेडियो वार्ता",
+        "विधि प्रदर्शन"
       ],
-      "a": 3,
-      "ee": "Primary dormancy develops on the mother plant prior to dispersal, whereas secondary dormancy is induced in non-dormant imbibed seeds exposed to adverse temperature, darkness, or anoxia.",
-      "eh": "प्राथमिक सुसुप्तावस्था मातृ पौधे पर विकसित होती है, जबकि द्वितीयक सुसुप्तावस्था कटाई के बाद प्रतिकूल ताप/अंधकार से प्रेरित होती है।"
+      "a": 0,
+      "ee": "Result demonstration compares the new practice against traditional practice on a farmer's field to prove superiority.",
+      "eh": "परिणाम प्रदर्शन में खेत पर नई व पारंपरिक तकनीक की तुलना कर बेहतर परिणाम दिखाया जाता है।",
+      "sec": "Part I · Agri Econ / Ext / Engg"
     },
     {
       "sec": "Part I · Seed Science",

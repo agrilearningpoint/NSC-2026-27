@@ -90,24 +90,24 @@
       "eh": "विक्रय मूल्य = 2900 × 90/100 = Rs. 2610।"
     },
     {
-      "sec": "Part I · Agronomy",
-      "qe": "Regarding Apple, Guava, Sapota; Non-climacter & related acts standards, identify the INCORRECTly matched pair:",
-      "qh": "Apple, Guava, Sapota; Non-climacter और संबंधित acts मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which soil order covers the largest geographical area in India (mostly Indo-Gangetic Plains)?",
+      "qh": "भारत में सर्वाधिक भौगोलिक क्षेत्रफल (मुख्यतः सिंधु-गंगा के मैदान) पर कौन सी मृदा पाई जाती है?",
       "oe": [
-        "✓ Correct — If he had worked hard, he would have secured Rank 1.",
-        "Apple, Guava, Sapota; Non-climacteric — Citrus, Grape, Litchi.",
-        "Solution — 1 ppm = 1 mg per litre ⇒ 50 ppm = 50 mg/L. For 10 litres = 50",
-        "Puddling & Reduced Zone — 1 ppm = 1 mg per litre ⇒ 50 ppm = 50 mg/L. For 10 litres = 50"
+        "Alluvial soils (Entisols/Inceptisols, ~43%)",
+        "Black soils (Vertisols)",
+        "Laterite soils",
+        "Peaty soils"
       ],
       "oh": [
-        "✓ Correct — If he had worked hard, he would have secured Rank 1.",
-        "Apple, Guava, Sapota; Non-climacteric — Citrus, Grape, Litchi.",
-        "Solution — 1 ppm = 1 mg per litre ⇒ 50 ppm = 50 mg/L. For 10 litres = 50",
-        "Puddling & Reduced Zone — 1 ppm = 1 mg per litre ⇒ 50 ppm = 50 mg/L. For 10 litres = 50"
+        "जलोढ़ मृदा (~43%)",
+        "काली मृदा (वर्टिसॉल)",
+        "लैटेराइट मृदा",
+        "पीट मृदा"
       ],
-      "a": 3,
-      "ee": "'Puddling & Reduced Zone' is mismatched; its actual specification is: Wet tillage in standing water breaks.",
-      "eh": "'Puddling & Reduced Zone' गलत सुमेलित है; सही विवरण: Wet tillage in standing water breaks।"
+      "a": 0,
+      "ee": "Alluvial soils cover about 43% of India's geographical area, followed by Red soils (~18.5%) and Black Vertisols (~15%).",
+      "eh": "जलोढ़ मृदा भारत के लगभग 43% क्षेत्र में फैली है, इसके बाद लाल मृदा (~18.5%) और काली मृदा (~15%) का स्थान है।",
+      "sec": "Part I · Agronomy"
     },
     {
       "qe": "In Agronomy, which statement accurately describes 'Penetrance'?",
@@ -130,24 +130,24 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "sec": "Part I · Horticulture",
-      "qe": "Regarding Chytridiomycota & related General Agriculture standards, identify the INCORRECTly matched pair:",
-      "qh": "Chytridiomycota और संबंधित General Agriculture मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Bitter pit disorder in apple is caused by the deficiency of which mineral nutrient?",
+      "qh": "सेब में बिटर पिट (Bitter pit) विकार किस खनिज तत्व की कमी से होता है?",
       "oe": [
-        "Municipalities.  •  Q5 — (B) Article 280 provides for the Finance Commission; Art",
-        "Chytridiomycota — Chytridiomycota (chytrids like Synchytrium endobioticum and Olpidium) are true f",
-        "Chip budding — (B) Article 280 provides for the Finance Commission; Art",
-        "and double 'm'.  •  Q34 — (B) Fragmented means broken into disconnected pieces;"
+        "Calcium (Ca)",
+        "Iron (Fe)",
+        "Nitrogen (N)",
+        "Potassium (K)"
       ],
       "oh": [
-        "Municipalities.  •  Q5 — (B) Article 280 provides for the Finance Commission; Art",
-        "Chytridiomycota — Chytridiomycota (chytrids like Synchytrium endobioticum and Olpidium) are true f",
-        "Chip budding — (B) Article 280 provides for the Finance Commission; Art",
-        "and double 'm'.  •  Q34 — (B) Fragmented means broken into disconnected pieces;"
+        "कैल्शियम (Ca)",
+        "आयरन (Fe)",
+        "नाइट्रोजन (N)",
+        "पोटैशियम (K)"
       ],
-      "a": 2,
-      "ee": "'Chip budding' is mismatched; its actual specification is: Chip budding cuts a small wood chip with the bud and matches cambial layers without requiring bark slippa.",
-      "eh": "'Chip budding' गलत सुमेलित है; सही विवरण: Chip budding cuts a small wood chip with the bud and matches cambial layers without requiring bark slippa।"
+      "a": 0,
+      "ee": "Calcium deficiency causes sunken dark spots in apple flesh; foliar sprays of CaCl2 help prevent bitter pit.",
+      "eh": "कैल्शियम की कमी से सेब के गूदे में धब्बे पड़ जाते हैं; इसके बचाव हेतु CaCl2 का छिड़काव किया जाता है।",
+      "sec": "Part I · Horticulture"
     },
     {
       "sec": "Part I · Seed Science",
@@ -510,23 +510,23 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Regarding touching circles & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "touching circles और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Pradhan Mantri Fasal Bima Yojana (PMFBY) sets the maximum farmer premium rate for Kharif food & oilseed crops at:",
+      "qh": "प्रधानमंत्री फसल बीमा योजना (PMFBY) के तहत खरीफ फसलों हेतु किसानों की अधिकतम प्रीमियम दर कितनी है?",
       "oe": [
-        "SEED DRYING PRINCIPLES & SAFE LIMITS — Maximum Safe Drying Air",
-        "Chu, Tibet; 5 tributaries — The Principal, as well as the faculty members, were",
-        "✗ Wrong — The Principal, as well as the faculty members, were",
-        "touching circles — DCT = 2√(r1·r2) = 2√(9×4) = 2 × 6 = 12 cm."
+        "2.0%",
+        "1.5%",
+        "5.0%",
+        "8.0%"
       ],
       "oh": [
-        "SEED DRYING PRINCIPLES & SAFE LIMITS — Maximum Safe Drying Air",
-        "Chu, Tibet; 5 tributaries — The Principal, as well as the faculty members, were",
-        "✗ Wrong — The Principal, as well as the faculty members, were",
-        "touching circles — DCT = 2√(r1·r2) = 2√(9×4) = 2 × 6 = 12 cm."
+        "2.0%",
+        "1.5%",
+        "5.0%",
+        "8.0%"
       ],
-      "a": 1,
-      "ee": "'Chu, Tibet; 5 tributaries' is mismatched; its actual specification is: Jhelum, Chenab, Ravi, Beas, Sutlej);.",
-      "eh": "'Chu, Tibet; 5 tributaries' गलत सुमेलित है; सही विवरण: Jhelum, Chenab, Ravi, Beas, Sutlej);।",
+      "a": 0,
+      "ee": "PMFBY uniform farmer premiums: 2% for Kharif, 1.5% for Rabi, and 5% for annual commercial/horticultural crops.",
+      "eh": "PMFBY प्रीमियम दरें: खरीफ के लिए 2%, रबी के लिए 1.5%, तथा वार्षिक वाणिज्यिक/बागवानी फसलों के लिए 5% हैं।",
       "sec": "Part II · Agri Current Affairs"
     },
     {

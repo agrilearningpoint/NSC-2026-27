@@ -90,23 +90,23 @@
       "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 11 × 35 = 1540।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'NATIONAL SEED POLICY 2002 & SATHI PORTAL'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'NATIONAL SEED POLICY 2002 & SATHI PORTAL' के लिए कौन-सा कथन सही है?",
+      "qe": "The Harvest Index (HI) of a crop is mathematically defined as:",
+      "qh": "किसी फसल के कटाई सूचकांक (Harvest Index) का सही सूत्र क्या है?",
       "oe": [
-        "She is one of the agricultural economists who has advised",
-        "Farmers in arid zones are used to facing",
-        "</b> <b>Stockholm Convention (2001)</b>",
-        "National Seeds"
+        "(Economic yield / Biological yield) × 100",
+        "(Biological yield / Economic yield) × 100",
+        "Grain weight / Seed rate",
+        "Root length / Shoot length"
       ],
       "oh": [
-        "She is one of the agricultural economists who has advised",
-        "Farmers in arid zones are used to facing",
-        "</b> <b>Stockholm Convention (2001)</b>",
-        "National Seeds"
+        "(आर्थिक उपज / जैविक उपज) × 100",
+        "(जैविक उपज / आर्थिक उपज) × 100",
+        "दाना भार / बीज दर",
+        "जड़ लंबाई / तना लंबाई"
       ],
-      "a": 3,
-      "ee": "Verified fact: NATIONAL SEED POLICY 2002 & SATHI PORTAL — National Seeds",
-      "eh": "सत्यापित तथ्य: NATIONAL SEED POLICY 2002 & SATHI PORTAL — National Seeds",
+      "a": 0,
+      "ee": "HI measures partitioning efficiency of total dry matter (biological yield) into harvested economic yield (grain/tuber/lint).",
+      "eh": "HI कुल जैविक उपज में से आर्थिक उपज के अनुपात (दक्षता) को दर्शाता है।",
       "sec": "Part I · Agronomy"
     },
     {
@@ -130,23 +130,23 @@
       "eh": "सत्यापित तथ्य: Formula — Physical Purity (%)"
     },
     {
-      "qe": "Regarding Soluble salts distort electrical co & related Horticulture standards, identify the INCORRECTly matched pair:",
-      "qh": "Soluble salts distort electrical co और संबंधित Horticulture मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which vitamin is most abundant in ripe mango (Mangifera indica) and papaya fruits?",
+      "qh": "पके आम और पपीते के फलों में कौन सा विटामिन सर्वाधिक मात्रा में पाया जाता है?",
       "oe": [
-        "blank — Good quality seeds are",
-        "yield. → Ans — Good quality seeds are",
-        "Soluble salts distort electrical conduct — Gypsum blocks are buffered only for low salinity and are insensitive in wet rang",
-        "Parthenium hysterophorus — Zygogramma bicolorata defoliates Parthenium (carrot grass); Neochetina spp. targ"
+        "Vitamin A (beta-carotene)",
+        "Vitamin B12",
+        "Vitamin K",
+        "Vitamin D"
       ],
       "oh": [
-        "blank — Good quality seeds are",
-        "yield. → Ans — Good quality seeds are",
-        "Soluble salts distort electrical conduct — Gypsum blocks are buffered only for low salinity and are insensitive in wet rang",
-        "Parthenium hysterophorus — Zygogramma bicolorata defoliates Parthenium (carrot grass); Neochetina spp. targ"
+        "विटामिन A (बीटा-कैरोटीन)",
+        "विटामिन B12",
+        "विटामिन K",
+        "विटामिन D"
       ],
-      "a": 1,
-      "ee": "'yield. → Ans' is mismatched; its actual specification is: for ('Essential.",
-      "eh": "'yield. → Ans' गलत सुमेलित है; सही विवरण: for ('Essential।",
+      "a": 0,
+      "ee": "Mango (~4,800 IU/100 g) is the richest fruit source of vitamin A (carotenoids), followed by papaya.",
+      "eh": "आम विटामिन A का सबसे समृद्ध फल स्रोत है, जिसके बाद पपीते का स्थान है।",
       "sec": "Part I · Horticulture"
     },
     {
@@ -250,43 +250,43 @@
       "eh": "1000 शक्ति स्ट्रोक: चार-स्ट्रोक इंजन में क्रैंकशाफ्ट के दो चक्करों में एक शक्ति स्ट्रोक होता है; अतः 2000 RPM पर 2000/2 = 1000 शक्ति स्ट्रोक प्रति मिनट होंगे।"
     },
     {
-      "sec": "Part I · Agronomy",
-      "qe": "Regarding 9 : 7 & related Agronomy standards, identify the INCORRECTly matched pair:",
-      "qh": "9 : 7 और संबंधित Agronomy मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which biofertilizer is specifically recommended for symbiotic nitrogen fixation in legume pulses like chickpea and soybean?",
+      "qh": "चना और सोयाबीन जैसी दलहनी फसलों में सहजीवी नाइट्रोजन स्थिरीकरण हेतु कौन सा जैव उर्वरक प्रयुक्त होता है?",
       "oe": [
-        "PEP carboxylase lacks oxygenase activity — PEP carboxylase has ultra-high affinity for HCO3− (CO2) and zero oxygenase activ",
-        "Collembola — PEP carboxylase has ultra-high affinity for HCO3− (CO2) and zero oxygenase activ",
-        "9 : 7 — 9:7 = Complementary; 9:3:4 = Recessive epistasis (Supplementary); 12:3:1 = Domin",
-        "8 to 10 quanta — Transferring 4 electrons from 2 H2O through both PS-II and PS-I requires at leas"
+        "Rhizobium",
+        "Azotobacter",
+        "Azospirillum",
+        "Trichoderma"
       ],
       "oh": [
-        "PEP carboxylase lacks oxygenase activity — PEP carboxylase has ultra-high affinity for HCO3− (CO2) and zero oxygenase activ",
-        "Collembola — PEP carboxylase has ultra-high affinity for HCO3− (CO2) and zero oxygenase activ",
-        "9 : 7 — 9:7 = Complementary; 9:3:4 = Recessive epistasis (Supplementary); 12:3:1 = Domin",
-        "8 to 10 quanta — Transferring 4 electrons from 2 H2O through both PS-II and PS-I requires at leas"
+        "राइजोबियम",
+        "एजोटोबैक्टर",
+        "एजोस्पिरिलम",
+        "ट्राइकोडर्मा"
       ],
-      "a": 1,
-      "ee": "'Collembola' is mismatched; its actual specification is: Collembola (springtails) are entognathous hexapods with a 6-segmented abdomen, ventral collophore (water .",
-      "eh": "'Collembola' गलत सुमेलित है; सही विवरण: Collembola (springtails) are entognathous hexapods with a 6-segmented abdomen, ventral collophore (water ।"
+      "a": 0,
+      "ee": "Rhizobium forms root nodules in legumes; Azotobacter/Azospirillum are used for non-leguminous cereals.",
+      "eh": "राइजोबियम दलहनों की जड़ों में गाँठें बनाकर नाइट्रोजन स्थिर करता है।",
+      "sec": "Part I · Agronomy"
     },
     {
-      "qe": "Regarding Formic acid strips & related Agronomy standards, identify the INCORRECTly matched pair:",
-      "qh": "Formic acid strips और संबंधित Agronomy मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which essential nutrient is strictly immobile in the phloem, so deficiency symptoms appear first on the youngest leaves and growing tips?",
+      "qh": "कौन सा आवश्यक पोषक तत्व फ्लोएम में अचल होता है, इसलिए इसकी कमी के लक्षण सबसे पहले नई पत्तियों व वृद्धि शीर्ष पर दिखते हैं?",
       "oe": [
-        "Formic acid strips — Formic acid (85%, 5 mL/day on cotton pad or strips), oxalic acid, and thymol eff",
-        "Sheath blight (Rhizoctonia solani) — EMS (Ethyl Methane Sulphonate) is an alkylating agent inducing GC -> AT transiti",
-        "Ethyl Methane Sulphonate — EMS (Ethyl Methane Sulphonate) is an alkylating agent inducing GC -> AT transiti",
-        "Potato wart disease — Potato wart (Synchytrium endobioticum) is confined to Darjeeling hills; domestic"
+        "Calcium (Ca)",
+        "Nitrogen (N)",
+        "Phosphorus (P)",
+        "Magnesium (Mg)"
       ],
       "oh": [
-        "Formic acid strips — Formic acid (85%, 5 mL/day on cotton pad or strips), oxalic acid, and thymol eff",
-        "Sheath blight (Rhizoctonia solani) — EMS (Ethyl Methane Sulphonate) is an alkylating agent inducing GC -> AT transiti",
-        "Ethyl Methane Sulphonate — EMS (Ethyl Methane Sulphonate) is an alkylating agent inducing GC -> AT transiti",
-        "Potato wart disease — Potato wart (Synchytrium endobioticum) is confined to Darjeeling hills; domestic"
+        "कैल्शियम (Ca)",
+        "नाइट्रोजन (N)",
+        "फॉस्फोरस (P)",
+        "मैग्नीशियम (Mg)"
       ],
-      "a": 1,
-      "ee": "'Sheath blight (Rhizoctonia solani)' is mismatched; its actual specification is: Sheath blight (Rhizoctonia solani, teleomorph Thanatephorus cucumeris) thrives under dense high-nitrogen .",
-      "eh": "'Sheath blight (Rhizoctonia solani)' गलत सुमेलित है; सही विवरण: Sheath blight (Rhizoctonia solani, teleomorph Thanatephorus cucumeris) thrives under dense high-nitrogen ।",
+      "a": 0,
+      "ee": "Calcium (Ca) and Boron (B) are immobile in phloem, causing deficiency symptoms at growing points and young leaves.",
+      "eh": "कैल्शियम और बोरॉन फ्लोएम में अचल होते हैं, अतः इनकी कमी के लक्षण नई पत्तियों पर सर्वप्रथम दिखते हैं।",
       "sec": "Part I · Agronomy"
     },
     {
@@ -310,24 +310,24 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "sec": "Part I · Agronomy",
-      "qe": "Regarding steep mountain slopes of 16–33%.  • & related General Agriculture standards, identify the INCORRECTly matched pair:",
-      "qh": "steep mountain slopes of 16–33%.  • और संबंधित General Agriculture मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which water-saving practice in rice alternates short periods of flooding and drying to cut methane emissions and save water?",
+      "qh": "धान में मीथेन उत्सर्जन कम करने व पानी बचाने हेतु बारी-बारी से खेत भरने व सुखाने की तकनीक को क्या कहते हैं?",
       "oe": [
-        "+ 2 -> x² + 1/x² = 5² − 2 = 23.  •  Q7 — (B) Volume of pyramid = (1/3) × Base Area",
-        "steep mountain slopes of 16–33%.  •  Q6 — (B) In USLE: R = Rainfall erosivity, K =",
-        "Insoluble calcium precipitates clog drip — (B) Volume of pyramid = (1/3) × Base Area",
-        "high ratios (14 — 1–22:1), heating air to ~600°C so injected diesel auto-ignites"
+        "Alternate Wetting and Drying (AWD)",
+        "Continuous deep submergence",
+        "Furrow flooding",
+        "Basin ponding"
       ],
       "oh": [
-        "+ 2 -> x² + 1/x² = 5² − 2 = 23.  •  Q7 — (B) Volume of pyramid = (1/3) × Base Area",
-        "steep mountain slopes of 16–33%.  •  Q6 — (B) In USLE: R = Rainfall erosivity, K =",
-        "Insoluble calcium precipitates clog drip — (B) Volume of pyramid = (1/3) × Base Area",
-        "high ratios (14 — 1–22:1), heating air to ~600°C so injected diesel auto-ignites"
+        "वैकल्पिक गीला व सूखा (AWD) सिंचाई",
+        "निरंतर गहरा जलभराव",
+        "कूंड प्लावन",
+        "बेसिन जलभराव"
       ],
-      "a": 2,
-      "ee": "'Insoluble calcium precipitates clog drip emitters' is mismatched; its actual specification is: Ca²⁺ reacts with SO₄²⁻ (forming gypsum, CaSO₄) and PO₄³⁻ (forming calcium phosphate), precipitating out a.",
-      "eh": "'Insoluble calcium precipitates clog drip emitters' गलत सुमेलित है; सही विवरण: Ca²⁺ reacts with SO₄²⁻ (forming gypsum, CaSO₄) and PO₄³⁻ (forming calcium phosphate), precipitating out a।"
+      "a": 0,
+      "ee": "AWD reduces irrigation water use by 15–30% and lowers CH4 emissions by introducing oxygen into the topsoil.",
+      "eh": "AWD से 15–30% सिंचाई जल बचता है और मृदा में ऑक्सीजन पहुँचने से मीथेन उत्सर्जन घटता है।",
+      "sec": "Part I · Agronomy"
     },
     {
       "sec": "Part I · Agronomy",
@@ -410,43 +410,43 @@
       "eh": "SP = 1750 × 120/100 = Rs. 2100।"
     },
     {
-      "qe": "Regarding Exam Shortcut & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Exam Shortcut और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which crop is traditionally recommended for alley cropping in semi-arid regions to supply fodder, fuel, and green leaf mulch?",
+      "qh": "अर्ध-शुष्क क्षेत्रों में चारा, ईंधन व हरी खाद हेतु एली क्रॉपिंग (Alley Cropping) में मुख्यतः कौन सा बहुउद्देशीय वृक्ष लगाया जाता है?",
       "oe": [
-        "<b>Other Treaties — Two numbers are co-prime if",
-        "Core Concept — Quarterly: R = 20/4 = 5% (= 1/20), Time = 9/3 = 3",
-        "Co-Prime (Relatively Prime) Trap — Two numbers are co-prime if",
-        "Exam Shortcut — Only switch to singular if the word 'only' appears"
+        "Leucaena leucocephala (Subabul)",
+        "Paddy",
+        "Sugarcane",
+        "Jute"
       ],
       "oh": [
-        "<b>Other Treaties — Two numbers are co-prime if",
-        "Core Concept — Quarterly: R = 20/4 = 5% (= 1/20), Time = 9/3 = 3",
-        "Co-Prime (Relatively Prime) Trap — Two numbers are co-prime if",
-        "Exam Shortcut — Only switch to singular if the word 'only' appears"
+        "सुबबूल (Leucaena leucocephala)",
+        "धान",
+        "गन्ना",
+        "जूट"
       ],
       "a": 0,
-      "ee": "'<b>Other Treaties' is mismatched; its actual specification is: </b> <b>Stockholm Convention (2001)</b>.",
-      "eh": "'<b>Other Treaties' गलत सुमेलित है; सही विवरण: </b> <b>Stockholm Convention (2001)</b>।",
+      "ee": "Fast-growing nitrogen-fixing hedgerows like Subabul (Leucaena) or Gliricidia are grown in alleys alongside arable dryland crops.",
+      "eh": "सुबबूल व ग्लीरिसिडिया जैसे नाइट्रोजन स्थिर करने वाले वृक्ष शुष्क फसलों की कतारों के बीच एली क्रॉपिंग में उगाए जाते हैं।",
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "Regarding Sword suckers & related Agronomy standards, identify the INCORRECTly matched pair:",
-      "qh": "Sword suckers और संबंधित Agronomy मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "According to ICAR, 'Dryland Farming' refers to regions receiving annual rainfall of:",
+      "qh": "ICAR के अनुसार 'ड्रीलैंड फार्मिंग' (Dryland Farming) उन क्षेत्रों में की जाती है जहाँ वार्षिक वर्षा होती है:",
       "oe": [
-        "Discounting — Discounting converts future returns into Present Value: PV = FV / (1 + r)^n, whe",
-        "Ethyl Methane Sulphonate — Corchorus capsularis = White jute (bitter leaves, tolerates waterlogging); Corch",
-        "C. capsularis and C. olitorius — Corchorus capsularis = White jute (bitter leaves, tolerates waterlogging); Corch",
-        "Sword suckers — Sword suckers have narrow sword-shaped leaves and a well-developed vigorous rhiz"
+        "750 mm to 1,150 mm",
+        "Less than 750 mm",
+        "More than 1,150 mm",
+        "More than 2,000 mm"
       ],
       "oh": [
-        "Discounting — Discounting converts future returns into Present Value: PV = FV / (1 + r)^n, whe",
-        "Ethyl Methane Sulphonate — Corchorus capsularis = White jute (bitter leaves, tolerates waterlogging); Corch",
-        "C. capsularis and C. olitorius — Corchorus capsularis = White jute (bitter leaves, tolerates waterlogging); Corch",
-        "Sword suckers — Sword suckers have narrow sword-shaped leaves and a well-developed vigorous rhiz"
+        "750 से 1,150 मिमी",
+        "750 मिमी से कम",
+        "1,150 मिमी से अधिक",
+        "2,000 मिमी से अधिक"
       ],
-      "a": 1,
-      "ee": "'Ethyl Methane Sulphonate' is mismatched; its actual specification is: EMS (Ethyl Methane Sulphonate) is an alkylating agent inducing GC -> AT transitions; 5-BU is a base analo.",
-      "eh": "'Ethyl Methane Sulphonate' गलत सुमेलित है; सही विवरण: EMS (Ethyl Methane Sulphonate) is an alkylating agent inducing GC -> AT transitions; 5-BU is a base analo।",
+      "a": 0,
+      "ee": "Dry Farming (<750 mm), Dryland Farming (750–1,150 mm), and Rainfed Farming (>1,150 mm).",
+      "eh": "ड्राई फार्मिंग (<750 मिमी), ड्रीलैंड फार्मिंग (750–1,150 मिमी) और रेनफेड फार्मिंग (>1,150 मिमी)।",
       "sec": "Part I · Agronomy"
     },
     {

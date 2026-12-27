@@ -90,24 +90,24 @@
       "eh": "LCM = (36 × 84) / 12 = 252।"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "Regarding Flywheel & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "फ्लाईव्हील (गतिपालक चक्र) एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which shortcut key in MS Excel creates a chart immediately from selected data on a separate sheet?",
+      "qh": "MS Excel में चयनित डेटा से तुरंत एक अलग शीट पर चार्ट बनाने के लिए किस शॉर्टकट कुंजी का उपयोग होता है?",
       "oe": [
-        "Porometer — Porometer measures stomatal conductance/aperture; Ganong's Potometer measures rate",
-        "Prevents denitrification and leaching — In flooded soil, NO3− placed in the anaerobic reduced zone is rapidly lost as N2/N",
-        "Flywheel — The heavy cast-iron flywheel smooths cyclic torque pulses across the four strokes;",
-        "Meteorological drought — Porometer measures stomatal conductance/aperture; Ganong's Potometer measures rate"
+        "F11",
+        "F2",
+        "F5",
+        "F7"
       ],
       "oh": [
-        "पोरोमीटर — पोरोमीटर रंध्र चालकता, पोटोमीटर जल अवशोषण दर, ऑक्सैनोमीटर पादप वृद्धि और लाइसीमीटर",
-        "विनाइट्रीकरण व निक्षालन से बचाव — जलमग्न अपचयित परत में नाइट्रेट विनाइट्रीकरण (N2/N2O गैस) व निक्षालन से नष्ट हो जात",
-        "फ्लाईव्हील (गतिपालक चक्र) — भारी फ्लाईव्हील पावर स्ट्रोक की ऊर्जा संचित कर शेष तीन स्ट्रोक में क्रैंकशाफ्ट को",
-        "मौसम संबंधी सूखा — पोरोमीटर रंध्र चालकता, पोटोमीटर जल अवशोषण दर, ऑक्सैनोमीटर पादप वृद्धि और लाइसीमीटर"
+        "F11",
+        "F2",
+        "F5",
+        "F7"
       ],
-      "a": 3,
-      "ee": "'Meteorological drought' is mismatched; its correct fact is: IMD defines Meteorological drought when seasonal rainfall is <75% of normal (deficit >25%); severe drough.",
-      "eh": "'मौसम संबंधी सूखा' गलत सुमेलित है; सही तथ्य: IMD के अनुसार सामान्य वर्षा से 25% से अधिक की कमी 'मौसम संबंधी सूखा' (Meteorological drought) तथा >50% कम।"
+      "a": 0,
+      "ee": "F11 creates a chart sheet instantly; F2 edits the active cell; F7 runs spell check.",
+      "eh": "F11 से तुरंत अलग चार्ट शीट बनती है; F2 सेल संपादन और F7 स्पेल चेक के लिए है।",
+      "sec": "Part II · MS Office & Computer"
     },
     {
       "sec": "Part II · MS Office & Computer",

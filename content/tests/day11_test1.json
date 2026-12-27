@@ -10,23 +10,23 @@
   "duration_seconds": 1350,
   "questions": [
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Trap 4'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Trap 4' के लिए कौन-सा कथन सही है?",
+      "qe": "If the gross cropped area of a farm is 300 ha and the net sown area is 150 ha, the Cropping Intensity (CI) is:",
+      "qh": "यदि किसी खेत का सकल बोया क्षेत्र 300 हेक्टेयर और शुद्ध बोया क्षेत्र 150 हेक्टेयर है, तो फसल सघनता (CI) कितनी होगी?",
       "oe": [
-        "Always convert minutes to hours (÷60) before",
-        "If he would have worked hard, he would have secured",
-        "8+9+5+6+3+x+8+7+2 ⇒ cancel 9, (6+3), (7+2) ⇒",
-        "Mass of oven-dry soil per unit total bulk"
+        "200%",
+        "50%",
+        "150%",
+        "300%"
       ],
       "oh": [
-        "Always convert minutes to hours (÷60) before",
-        "If he would have worked hard, he would have secured",
-        "8+9+5+6+3+x+8+7+2 ⇒ cancel 9, (6+3), (7+2) ⇒",
-        "Mass of oven-dry soil per unit total bulk"
+        "200%",
+        "50%",
+        "150%",
+        "300%"
       ],
       "a": 0,
-      "ee": "Verified fact: Trap 4 — Always convert minutes to hours (÷60) before",
-      "eh": "सत्यापित तथ्य: Trap 4 — Always convert minutes to hours (÷60) before",
+      "ee": "Cropping Intensity (%) = (Gross Cropped Area / Net Sown Area) × 100 = (300 / 150) × 100 = 200%.",
+      "eh": "फसल सघनता (%) = (सकल बोया क्षेत्र / शुद्ध बोया क्षेत्र) × 100 = (300 / 150) × 100 = 200%।",
       "sec": "Part I · Agronomy"
     },
     {
@@ -110,23 +110,23 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Regarding Colostrum Feeding Rule & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Colostrum Feeding Rule और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Late blight of potato, which caused the historic Irish Famine (1845), is caused by:",
+      "qh": "आलू का पछेती झुलसा रोग (Late blight), जो ऐतिहासिक आयरिश अकाल (1845) का कारण था, किससे होता है?",
       "oe": [
-        "GKMS (Gramin Krishi Mausam Sewa) — Joint IMD + ICAR",
-        "Final Answer — </b> Blue sky & red sunset = <b>Rayleigh",
-        "<b>Light Phenomena — </b> Blue sky & red sunset = <b>Rayleigh",
-        "Colostrum Feeding Rule — Newborn calves MUST receive"
+        "Phytophthora infestans (oomycete)",
+        "Alternaria solani",
+        "Puccinia graminis",
+        "Xanthomonas oryzae"
       ],
       "oh": [
-        "GKMS (Gramin Krishi Mausam Sewa) — Joint IMD + ICAR",
-        "Final Answer — </b> Blue sky & red sunset = <b>Rayleigh",
-        "<b>Light Phenomena — </b> Blue sky & red sunset = <b>Rayleigh",
-        "Colostrum Feeding Rule — Newborn calves MUST receive"
+        "फाइटोफ्थोरा इन्फेस्टैंस (ऊमाइसीट)",
+        "अल्टरनेरिया सोलेनाई",
+        "पक्सिनिया ग्रैमिनिस",
+        "जैंथोमोनास ओराइजी"
       ],
-      "a": 1,
-      "ee": "'Final Answer' is mismatched; its actual specification is: Total = 30 | Odd = 6 | Multiples of 12 = 12.",
-      "eh": "'Final Answer' गलत सुमेलित है; सही विवरण: Total = 30 | Odd = 6 | Multiples of 12 = 12।",
+      "a": 0,
+      "ee": "Phytophthora infestans causes late blight under cool, humid weather; Alternaria solani causes early blight with concentric rings.",
+      "eh": "फाइटोफ्थोरा इन्फेस्टैंस ठंडे व आर्द्र मौसम में पछेती झुलसा पैदा करता है, जबकि अल्टरनेरिया सोलेनाई अगेती झुलसा फैलाता है।",
       "sec": "Part I · Plant Pathology"
     },
     {
@@ -210,23 +210,23 @@
       "eh": "प्रतीप संकरण (Backcross) विधि में आवर्ती जनक से बार-बार संकरण कर BC6 तक >98% मूल जीनोम के साथ वांछित प्रतिरोधी जीन स्थानांतरित हो जाता है।"
     },
     {
-      "qe": "Regarding MIXED APTITUDE CAPSULE I & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "MIXED APTITUDE CAPSULE I और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Sowing the next crop before harvesting the standing preceding crop is called:",
+      "qh": "खड़ी फसल की कटाई से पहले ही अगली फसल की बुवाई करने की प्रणाली को क्या कहते हैं?",
       "oe": [
-        "Rule 1 — (15/100) × 250 = 37",
-        "MIXED APTITUDE CAPSULE I — ERROR SPOTTING",
-        "forward — (15/100) × 250 = 37",
-        "sole crop — LER > 1.0 signifies higher"
+        "Relay cropping (Paira/Utera)",
+        "Sequential cropping",
+        "Alley cropping",
+        "Strip cropping"
       ],
       "oh": [
-        "Rule 1 — (15/100) × 250 = 37",
-        "MIXED APTITUDE CAPSULE I — ERROR SPOTTING",
-        "forward — (15/100) × 250 = 37",
-        "sole crop — LER > 1.0 signifies higher"
+        "रिले क्रॉपिंग (पैरा/उतेरा)",
+        "क्रमिक फसल",
+        "एली क्रॉपिंग",
+        "पट्टीदार खेती"
       ],
-      "a": 2,
-      "ee": "'forward' is mismatched; its actual specification is: C→D, R→S, O→P, P→Q.",
-      "eh": "'forward' गलत सुमेलित है; सही विवरण: C→D, R→S, O→P, P→Q।",
+      "a": 0,
+      "ee": "Relay cropping overlaps the end of one crop with the start of the next (e.g., lathyrus/lentil broadcast in standing paddy).",
+      "eh": "रिले क्रॉपिंग में पिछली फसल की कटाई से पहले अगली फसल बो दी जाती है, जैसे खड़ी धान में खेसारी/मसूर की बुवाई।",
       "sec": "Part I · Agronomy"
     },
     {
@@ -370,43 +370,43 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "sec": "Part I · Agronomy",
-      "qe": "Regarding Fig 1.3 & related Agronomy standards, identify the INCORRECTly matched pair:",
-      "qh": "Fig 1.3 और संबंधित Agronomy मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which indicator measures the relative land area required under sole crops to produce the same yields obtained from intercropping?",
+      "qh": "अंतःफसल से प्राप्त उपज को एकल फसलों से प्राप्त करने के लिए आवश्यक सापेक्ष भूमि क्षेत्र को कौन सा सूचकांक मापता है?",
       "oe": [
-        "Soil erodibility factor — USLE factors: A = annual soil loss, R = rainfall erosivity, K = soil erodibility",
-        "High genetic variability and short durat — High genetic variability (common in cross-pollinated species) provides raw mater",
-        "Principle of equi-marginal returns — High genetic variability (common in cross-pollinated species) provides raw mater",
-        "Fig 1.3 — ISTA Blue Blotter (TP) Germination"
+        "Land Equivalent Ratio (LER)",
+        "Harvest Index (HI)",
+        "Crop Growth Rate (CGR)",
+        "Leaf Area Index (LAI)"
       ],
       "oh": [
-        "Soil erodibility factor — USLE factors: A = annual soil loss, R = rainfall erosivity, K = soil erodibility",
-        "High genetic variability and short durat — High genetic variability (common in cross-pollinated species) provides raw mater",
-        "Principle of equi-marginal returns — High genetic variability (common in cross-pollinated species) provides raw mater",
-        "Fig 1.3 — ISTA Blue Blotter (TP) Germination"
+        "भूमि समतुल्य अनुपात (LER)",
+        "फसल सूचकांक (HI)",
+        "फसल वृद्धि दर (CGR)",
+        "पर्ण क्षेत्र सूचकांक (LAI)"
       ],
-      "a": 2,
-      "ee": "'Principle of equi-marginal returns' is mismatched; its actual specification is: The Principle of Equi-Marginal Returns (Law of Opportunity Cost) guides allocation of limited capital/res.",
-      "eh": "'Principle of equi-marginal returns' गलत सुमेलित है; सही विवरण: The Principle of Equi-Marginal Returns (Law of Opportunity Cost) guides allocation of limited capital/res।"
+      "a": 0,
+      "ee": "LER > 1.0 indicates a yield advantage from intercropping over growing the component crops separately as sole crops.",
+      "eh": "LER > 1.0 दर्शाता है कि अंतःफसल प्रणाली एकल फसल की तुलना में अधिक भूमि दक्षता देती है।",
+      "sec": "Part I · Agronomy"
     },
     {
-      "qe": "Regarding (Cast out 9s) & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "(Cast out 9s) और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which herbicide is widely applied pre-emergence in soybean, chickpea, and cotton for broad-spectrum weed control?",
+      "qh": "सोयाबीन, चना और कपास में खरपतवार नियंत्रण हेतु अंकुरण पूर्व (PE) कौन सा शाकनाशी सर्वाधिक प्रयुक्त होता है?",
       "oe": [
-        "(Cast out 9s) — 8+9+5+6+3+x+8+7+2 ⇒ cancel 9, (6+3), (7+2) ⇒",
-        "sole crop — LER > 1.0 signifies higher",
-        "forward — If he would have worked hard, he would have secured",
-        "✗ Wrong — If he would have worked hard, he would have secured"
+        "Pendimethalin",
+        "Glyphosate",
+        "Paraquat",
+        "2,4-D"
       ],
       "oh": [
-        "(Cast out 9s) — 8+9+5+6+3+x+8+7+2 ⇒ cancel 9, (6+3), (7+2) ⇒",
-        "sole crop — LER > 1.0 signifies higher",
-        "forward — If he would have worked hard, he would have secured",
-        "✗ Wrong — If he would have worked hard, he would have secured"
+        "पेंडीमेथालिन",
+        "ग्लाइफोसेट",
+        "पैराक्वाट",
+        "2,4-D"
       ],
-      "a": 2,
-      "ee": "'forward' is mismatched; its actual specification is: C→D, R→S, O→P, P→Q.",
-      "eh": "'forward' गलत सुमेलित है; सही विवरण: C→D, R→S, O→P, P→Q।",
+      "a": 0,
+      "ee": "Pendimethalin (0.75–1.0 kg a.i./ha PE) is a selective dinitroaniline herbicide controlling annual grasses and many broadleaf weeds.",
+      "eh": "पेंडीमेथालिन (0.75–1.0 किग्रा a.i./हेक्टेयर PE) वार्षिक घास व चौड़ी पत्ती वाले खरपतवारों को नियंत्रित करता है।",
       "sec": "Part I · Agronomy"
     },
     {

@@ -110,24 +110,24 @@
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 157।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "Regarding Substrates & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Substrates और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "The isolation distance required for certified seed production of self-pollinated wheat is:",
+      "qh": "स्व-परागित गेहूँ के प्रमाणित बीज उत्पादन हेतु न्यूनतम पृथक्करण दूरी (Isolation Distance) कितनी होती है?",
       "oe": [
-        "Divisible by 12 — pull out 12 = 2²×3¹ ⇒ 720 = 12 × (2²×3¹×5¹) ⇒",
-        "Substrates — TP (small), BP /",
-        "✗ Incorrect / Trap — ∠BOC = 2(64°) = 128°;",
-        "Exam-Hall Smart Method (15–20 Sec) — ∠BOC = 2(64°) = 128°;"
+        "3 m",
+        "50 m",
+        "200 m",
+        "400 m"
       ],
       "oh": [
-        "Divisible by 12 — pull out 12 = 2²×3¹ ⇒ 720 = 12 × (2²×3¹×5¹) ⇒",
-        "Substrates — TP (small), BP /",
-        "✗ Incorrect / Trap — ∠BOC = 2(64°) = 128°;",
-        "Exam-Hall Smart Method (15–20 Sec) — ∠BOC = 2(64°) = 128°;"
+        "3 मी",
+        "50 मी",
+        "200 मी",
+        "400 मी"
       ],
-      "a": 2,
-      "ee": "'✗ Incorrect / Trap' is mismatched; its actual specification is: Distribute the seeds between all five farmers..",
-      "eh": "'✗ Incorrect / Trap' गलत सुमेलित है; सही विवरण: Distribute the seeds between all five farmers.।"
+      "a": 0,
+      "ee": "Self-pollinated cereals like wheat and rice require 3 m isolation distance for both foundation and certified seed (except loose smut check).",
+      "eh": "स्व-परागित अनाजों (गेहूँ/धान) में सामान्यतः 3 मी पृथक्करण दूरी रखी जाती है।",
+      "sec": "Part I · Seed Science"
     },
     {
       "qe": "In Soil Science, which statement accurately describes 'NABARD'?",
@@ -190,23 +190,23 @@
       "eh": "LSD में त्रुटि df = (m−1)(m−2): m=3 पर केवल 2 df (कम सटीकता) और m>12 पर >169 भूखंड (अव्यावहारिक) हो जाते हैं; आदर्श सीमा 5–12 है।"
     },
     {
-      "qe": "Regarding All variation within it is environm & related Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "All variation within it is environm और संबंधित Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "The Grow-Out Test (GOT) is conducted specifically to verify:",
+      "qh": "ग्रो-आउट टेस्ट (GOT) मुख्यतः किस गुणवत्ता मानक की पुष्टि के लिए किया जाता है?",
       "oe": [
-        "₹1,200 — SI = (5000 × 8 × 3) /",
-        "Hyderabad, Telangana — In Lepidoptera, the galeae of the two maxillae are greatly elongated and interlo",
-        "Maxillary galeae — In Lepidoptera, the galeae of the two maxillae are greatly elongated and interlo",
-        "All variation within it is environmental — A pureline is the progeny of a single homozygous self-pollinated plant; all indi"
+        "Genetic purity",
+        "Moisture content",
+        "Insect damage",
+        "Physical weight"
       ],
       "oh": [
-        "₹1,200 — SI = (5000 × 8 × 3) /",
-        "Hyderabad, Telangana — In Lepidoptera, the galeae of the two maxillae are greatly elongated and interlo",
-        "Maxillary galeae — In Lepidoptera, the galeae of the two maxillae are greatly elongated and interlo",
-        "All variation within it is environmental — A pureline is the progeny of a single homozygous self-pollinated plant; all indi"
+        "आनुवंशिक शुद्धता",
+        "नमी प्रतिशत",
+        "कीट क्षति",
+        "भौतिक भार"
       ],
-      "a": 1,
-      "ee": "'Hyderabad, Telangana' is mismatched; its actual specification is: ICAR–IIMR is headquartered at Rajendranagar, Hyderabad (Telangana); ICAR–IIMR (Maize Research) is at Ludh.",
-      "eh": "'Hyderabad, Telangana' गलत सुमेलित है; सही विवरण: ICAR–IIMR is headquartered at Rajendranagar, Hyderabad (Telangana); ICAR–IIMR (Maize Research) is at Ludh।",
+      "a": 0,
+      "ee": "GOT checks genetic purity by growing plants to maturity and inspecting morphological descriptors.",
+      "eh": "GOT में पौधों को उगाकर उनके बाह्य लक्षणों के आधार पर आनुवंशिक शुद्धता की जाँच की जाती है।",
       "sec": "Part I · Seed Science"
     },
     {

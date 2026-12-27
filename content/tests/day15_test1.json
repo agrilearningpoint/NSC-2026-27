@@ -10,23 +10,23 @@
   "duration_seconds": 1350,
   "questions": [
     {
-      "qe": "Regarding Coefficient of Variation (CV) & related Soil Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Coefficient of Variation (CV) और संबंधित Soil Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Cation Exchange Capacity (CEC) is highest in which silicate clay mineral?",
+      "qh": "किस सिलिकेट क्ले खनिज की धनायन विनिमय क्षमता (CEC) सर्वाधिक होती है?",
       "oe": [
-        "Coefficient of Variation (CV) — Coefficient of Variation, CV (%) = (SD / Mean) × 100, is a pure dimensionless pe",
-        "High cytokinin to auxin ratio — High cytokinin : auxin ratio induces shooting (caulogenesis); high auxin : cytok",
-        "Returns, Repayment, Risk-bearing — The 3 Rs of Credit (economic feasibility tests) are: Returns from the investment",
-        "Coleoptera — High cytokinin : auxin ratio induces shooting (caulogenesis); high auxin : cytok"
+        "Montmorillonite (80–150 cmol(+)/kg)",
+        "Kaolinite (3–15 cmol(+)/kg)",
+        "Illite (10–40 cmol(+)/kg)",
+        "Quartz"
       ],
       "oh": [
-        "Coefficient of Variation (CV) — Coefficient of Variation, CV (%) = (SD / Mean) × 100, is a pure dimensionless pe",
-        "High cytokinin to auxin ratio — High cytokinin : auxin ratio induces shooting (caulogenesis); high auxin : cytok",
-        "Returns, Repayment, Risk-bearing — The 3 Rs of Credit (economic feasibility tests) are: Returns from the investment",
-        "Coleoptera — High cytokinin : auxin ratio induces shooting (caulogenesis); high auxin : cytok"
+        "मॉन्टमोरिलोनाइट (80–150 cmol(+)/kg)",
+        "केओलिनाइट (3–15 cmol(+)/kg)",
+        "इलाइट (10–40 cmol(+)/kg)",
+        "क्वार्ट्ज"
       ],
-      "a": 3,
-      "ee": "'Coleoptera' is mismatched; its actual specification is: Coleoptera (beetles and weevils) is the largest order (~350,000+ species), characterized by chitinized el.",
-      "eh": "'Coleoptera' गलत सुमेलित है; सही विवरण: Coleoptera (beetles and weevils) is the largest order (~350,000+ species), characterized by chitinized el।",
+      "a": 0,
+      "ee": "Montmorillonite (2:1 expanding type, dominant in Vertisols) has high surface area and isomorphous substitution, giving CEC of 80–150 cmol(+)/kg.",
+      "eh": "मॉन्टमोरिलोनाइट (2:1 विस्तारशील क्ले, काली मृदा में प्रमुख) की CEC 80–150 cmol(+)/kg होती है।",
       "sec": "Part I · Soil Science"
     },
     {
@@ -130,23 +130,23 @@
       "eh": "LAD = [(LAI1 + LAI2)/2] × (t2 − t1) दिनों में व्यक्त होती है; पुष्पन के बाद उच्च LAD अनाज की उपज से सीधे जुड़ा होता है।"
     },
     {
-      "qe": "Regarding CGMS System & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "CGMS System और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which international organization sets standardized rules for laboratory seed testing worldwide?",
+      "qh": "विश्व स्तर पर प्रयोगशाला बीज परीक्षण के मानकीकृत नियम कौन सा अंतर्राष्ट्रीय संगठन बनाता है?",
       "oe": [
-        "Half-chord = 12 cm. By Pythagoras — Senior, Junior, Superior, Inferior, Prior, Prefer + TO.",
-        "CGMS System — A-line (male sterile, S rfrf) × B-line (maintainer, N rfrf) →",
-        "Core Principle — Senior, Junior, Superior, Inferior, Prior, Prefer + TO.",
-        "Pole/Man — Dist = L_train |"
+        "ISTA (International Seed Testing Association)",
+        "WTO",
+        "OPEC",
+        "IPCC"
       ],
       "oh": [
-        "Half-chord = 12 cm. By Pythagoras — Senior, Junior, Superior, Inferior, Prior, Prefer + TO.",
-        "CGMS System — A-line (male sterile, S rfrf) × B-line (maintainer, N rfrf) →",
-        "Core Principle — Senior, Junior, Superior, Inferior, Prior, Prefer + TO.",
-        "Pole/Man — Dist = L_train |"
+        "ISTA (अंतर्राष्ट्रीय बीज परीक्षण संघ)",
+        "WTO",
+        "OPEC",
+        "IPCC"
       ],
       "a": 0,
-      "ee": "'Half-chord = 12 cm. By Pythagoras' is mismatched; its actual specification is: r = √(12² + 5²) = √(144 + 25) = 13 cm.  •.",
-      "eh": "'Half-chord = 12 cm. By Pythagoras' गलत सुमेलित है; सही विवरण: r = √(12² + 5²) = √(144 + 25) = 13 cm.  •।",
+      "ee": "ISTA publishes the International Rules for Seed Testing to ensure uniform seed quality evaluation globally.",
+      "eh": "ISTA वैश्विक स्तर पर समान बीज गुणवत्ता मूल्यांकन हेतु अंतर्राष्ट्रीय बीज परीक्षण नियम प्रकाशित करता है।",
       "sec": "Part I · Seed Science"
     },
     {
@@ -330,23 +330,23 @@
       "eh": "इकाई अंक चक्र 4 है -> (3)^85 का इकाई अंक = 3।"
     },
     {
-      "qe": "Regarding Formula & related Agriculture & Seed Science standards, identify the INCORRECTly matched pair:",
-      "qh": "Formula और संबंधित Agriculture & Seed Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which soil property is measured directly by a hydrometer or pipette method?",
+      "qh": "हाइड्रोमीटर या पिपेट विधि द्वारा मृदा का कौन सा गुण सीधे मापा जाता है?",
       "oe": [
-        "touching circles — DCT = 2√(r1·r2) = 2√(9×4) = 2 × 6 = 12 cm.",
-        "Problem — A newborn Sahiwal calf weighs 25 kg at birth. How much",
-        "Solution — DCT = 2√(r1·r2) = 2√(9×4) = 2 × 6 = 12 cm.",
-        "Formula — Proportion of Recurrent Parent genome after n backcrosses = [1"
+        "Soil texture (particle size distribution)",
+        "Soil pH",
+        "Organic carbon",
+        "Bulk density"
       ],
       "oh": [
-        "touching circles — DCT = 2√(r1·r2) = 2√(9×4) = 2 × 6 = 12 cm.",
-        "Problem — A newborn Sahiwal calf weighs 25 kg at birth. How much",
-        "Solution — DCT = 2√(r1·r2) = 2√(9×4) = 2 × 6 = 12 cm.",
-        "Formula — Proportion of Recurrent Parent genome after n backcrosses = [1"
+        "मृदा गठन (कण आकार वितरण)",
+        "मृदा pH",
+        "कार्बनिक कार्बन",
+        "स्थूल घनत्व"
       ],
-      "a": 2,
-      "ee": "'Solution' is mismatched; its actual specification is: Ginning % = (Weight of Lint / Weight of Seed Cotton) × 100 =.",
-      "eh": "'Solution' गलत सुमेलित है; सही विवरण: Ginning % = (Weight of Lint / Weight of Seed Cotton) × 100 =।",
+      "a": 0,
+      "ee": "Both Bouyoucos hydrometer and international pipette methods rely on Stokes' law to quantify sand, silt, and clay fractions.",
+      "eh": "हाइड्रोमीटर और पिपेट विधियाँ स्टोक्स के नियम पर आधारित होकर बालू, सिल्ट व क्ले का अनुपात मापती हैं।",
       "sec": "Part I · Soil Science"
     },
     {
@@ -410,23 +410,23 @@
       "eh": "साधारण ब्याज = (3000 × 12 × 3)/100 = Rs. 1080।"
     },
     {
-      "qe": "Regarding 7.5 to 12.5 t/ha/yr & related Soil Science standards, identify the INCORRECTly matched pair:",
-      "qh": "7.5 to 12.5 t/ha/yr और संबंधित Soil Science मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "According to BIS/FCO standards, the maximum permissible biuret content in urea for foliar spraying on crops is:",
+      "qh": "फसलों पर पर्ण छिड़काव (Foliar Spray) हेतु यूरिया में बाइयुरेट की अधिकतम स्वीकार्य सीमा क्या है?",
       "oe": [
-        "km — By Pythagoras theorem — sqrt(4² + 3²) = sqrt(25) = 5 km.",
-        "Hardwood stem cutting — Hardwood cuttings taken during winter dormancy are the cheapest, easiest commerc",
-        "Exposes resting pupae to sun and birds — sqrt(4² + 3²) = sqrt(25) = 5 km.",
-        "7.5 to 12.5 t/ha/yr — Standard T-value ranges from 2.5 t/ha/yr (shallow fragile soils) up to 11.2–12.5"
+        "0.5% (and 1.5% for soil application)",
+        "5.0%",
+        "3.5%",
+        "10.0%"
       ],
       "oh": [
-        "km — By Pythagoras theorem — sqrt(4² + 3²) = sqrt(25) = 5 km.",
-        "Hardwood stem cutting — Hardwood cuttings taken during winter dormancy are the cheapest, easiest commerc",
-        "Exposes resting pupae to sun and birds — sqrt(4² + 3²) = sqrt(25) = 5 km.",
-        "7.5 to 12.5 t/ha/yr — Standard T-value ranges from 2.5 t/ha/yr (shallow fragile soils) up to 11.2–12.5"
+        "0.5% (मृदा अनुप्रयोग हेतु 1.5%)",
+        "5.0%",
+        "3.5%",
+        "10.0%"
       ],
-      "a": 2,
-      "ee": "'Exposes resting pupae to sun and birds' is mismatched; its actual specification is: Deep ploughing turns up soil-hibernating pupae (Helicoverpa, Spodoptera, red hairy caterpillar) and white.",
-      "eh": "'Exposes resting pupae to sun and birds' गलत सुमेलित है; सही विवरण: Deep ploughing turns up soil-hibernating pupae (Helicoverpa, Spodoptera, red hairy caterpillar) and white।",
+      "a": 0,
+      "ee": "Biuret is phytotoxic when applied to leaves; FCO caps it at ≤0.5% for foliar spray and ≤1.5% for soil application.",
+      "eh": "बाइयुरेट पत्तियों के लिए विषाक्त होता है; FCO के अनुसार पर्ण छिड़काव हेतु इसकी सीमा ≤0.5% तथा मृदा उपयोग हेतु ≤1.5% है।",
       "sec": "Part I · Soil Science"
     },
     {

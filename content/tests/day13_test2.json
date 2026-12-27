@@ -10,23 +10,23 @@
   "duration_seconds": 1200,
   "questions": [
     {
-      "qe": "Regarding Inhibitory Gene Action 13 & related MS Office & Computer standards, identify the INCORRECTly matched pair:",
-      "qh": "Inhibitory Gene Action 13 और संबंधित MS Office & Computer मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "In MS Word, which shortcut key opens the 'Find and Replace' dialog box?",
+      "qh": "MS Word में 'Find and Replace' डायलॉग बॉक्स खोलने की शॉर्टकट कुंजी क्या है?",
       "oe": [
-        "Core Concept — Put y=0 ⇒ x=6; put x=0 ⇒ y=8. Right triangle with",
-        "Grammar I — Put y=0 ⇒ x=6; put x=0 ⇒ y=8. Right triangle with",
-        "Inhibitory Gene Action 13 — 3 Rice leaf colour (purple vs green) /",
-        "⇒ 8.  •  Q3 — (A) Factor out 7^84: 7^84 × (1 + 7 + 49) = 7^84 × 57, which is an"
+        "Ctrl + H",
+        "Ctrl + N",
+        "Ctrl + P",
+        "Ctrl + K"
       ],
       "oh": [
-        "Core Concept — Put y=0 ⇒ x=6; put x=0 ⇒ y=8. Right triangle with",
-        "Grammar I — Put y=0 ⇒ x=6; put x=0 ⇒ y=8. Right triangle with",
-        "Inhibitory Gene Action 13 — 3 Rice leaf colour (purple vs green) /",
-        "⇒ 8.  •  Q3 — (A) Factor out 7^84: 7^84 × (1 + 7 + 49) = 7^84 × 57, which is an"
+        "Ctrl + H",
+        "Ctrl + N",
+        "Ctrl + P",
+        "Ctrl + K"
       ],
-      "a": 1,
-      "ee": "'Grammar I' is mismatched; its actual specification is: Tenses, Subject-Verb Agreement,.",
-      "eh": "'Grammar I' गलत सुमेलित है; सही विवरण: Tenses, Subject-Verb Agreement,।",
+      "a": 0,
+      "ee": "Ctrl + H opens Find & Replace; Ctrl + F opens Find; Ctrl + K inserts a hyperlink.",
+      "eh": "Ctrl + H से Find and Replace, Ctrl + F से Find तथा Ctrl + K से हाइपरलिंक जुड़ता है।",
       "sec": "Part II · MS Office & Computer"
     },
     {
@@ -210,24 +210,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "sec": "Part II · MS Office & Computer",
-      "qe": "Regarding Apple, Guava, Sapota; Non-climacter & related acts standards, identify the INCORRECTly matched pair:",
-      "qh": "Apple, Guava, Sapota; Non-climacter और संबंधित acts मानकों में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which network device operates at the Network Layer (Layer 3) to connect distinct networks using IP addresses?",
+      "qh": "कौन सा नेटवर्क उपकरण नेटवर्क लेयर (लेयर 3) पर कार्य करते हुए IP पते के आधार पर दो भिन्न नेटवर्क को जोड़ता है?",
       "oe": [
-        "✓ Correct — If he had worked hard, he would have secured Rank 1.",
-        "Apple, Guava, Sapota; Non-climacteric — Citrus, Grape, Litchi.",
-        "Solution — 1 ppm = 1 mg per litre ⇒ 50 ppm = 50 mg/L. For 10 litres = 50",
-        "Puddling & Reduced Zone — 1 ppm = 1 mg per litre ⇒ 50 ppm = 50 mg/L. For 10 litres = 50"
+        "Router",
+        "Hub",
+        "Repeater",
+        "Keyboard"
       ],
       "oh": [
-        "✓ Correct — If he had worked hard, he would have secured Rank 1.",
-        "Apple, Guava, Sapota; Non-climacteric — Citrus, Grape, Litchi.",
-        "Solution — 1 ppm = 1 mg per litre ⇒ 50 ppm = 50 mg/L. For 10 litres = 50",
-        "Puddling & Reduced Zone — 1 ppm = 1 mg per litre ⇒ 50 ppm = 50 mg/L. For 10 litres = 50"
+        "राउटर",
+        "हब",
+        "रिपीटर",
+        "कीबोर्ड"
       ],
-      "a": 3,
-      "ee": "'Puddling & Reduced Zone' is mismatched; its actual specification is: Wet tillage in standing water breaks.",
-      "eh": "'Puddling & Reduced Zone' गलत सुमेलित है; सही विवरण: Wet tillage in standing water breaks।"
+      "a": 0,
+      "ee": "A router forwards packets across distinct IP networks; hubs and repeaters operate at Layer 1 (Physical).",
+      "eh": "राउटर IP पतों के आधार पर विभिन्न नेटवर्क के बीच डेटा पैकेट भेजता है।",
+      "sec": "Part II · MS Office & Computer"
     },
     {
       "qe": "In Agriculture & Seed Science, which statement accurately describes 'Hypogeal'?",

@@ -91,23 +91,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Agriculture & Seed Science, which statement accurately describes '✓ Correct'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में '✓ Correct' के लिए कौन-सा कथन सही है?",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Berseem?",
+      "qh": "बरसीम के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
       "oe": [
-        "She is one of the agricultural economists who have",
-        "The soil is being tested by the lab.",
-        "Two crops of different growth habits with zero",
-        "Low <10, Medium 10–25, High >25 kg"
+        "65%",
+        "60%",
+        "80%",
+        "70%"
       ],
       "oh": [
-        "She is one of the agricultural economists who have",
-        "The soil is being tested by the lab.",
-        "Two crops of different growth habits with zero",
-        "Low <10, Medium 10–25, High >25 kg"
+        "65%",
+        "60%",
+        "80%",
+        "70%"
       ],
-      "a": 0,
-      "ee": "Verified fact: ✓ Correct — She is one of the agricultural economists who have",
-      "eh": "सत्यापित तथ्य: ✓ Correct — She is one of the agricultural economists who have"
+      "a": 2,
+      "ee": "Under IMSCS, certified Berseem seed requires at least 80% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित बरसीम बीज के लिए न्यूनतम 80% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -271,23 +271,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "Find the average of the five numbers: 163, 166, 169, 172, and 175.",
-      "qh": "पाँच संख्याओं 163, 166, 169, 172 और 175 का औसत ज्ञात कीजिए।",
+      "qe": "Under the Indian Minimum Seed Certification Standards (IMSCS), what is the colour of the tag issued for Certified Seed?",
+      "qh": "भारतीय न्यूनतम बीज प्रमाणीकरण मानकों (IMSCS) के अंतर्गत प्रमाणित बीज (Certified Seed) के लिए जारी टैग का रंग कौन-सा होता है?",
       "oe": [
-        "172",
-        "169",
-        "166",
-        "175"
+        "Azure blue",
+        "White",
+        "Golden yellow",
+        "Opal green"
       ],
       "oh": [
-        "172",
-        "169",
-        "166",
-        "175"
+        "एज़्योर नीला (आसमानी नीला)",
+        "सफेद",
+        "सुनहरा पीला",
+        "ओपल हरा"
       ],
-      "a": 1,
-      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 169.",
-      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 169।"
+      "a": 0,
+      "ee": "Certified seed carries an azure blue tag (15 x 7.5 cm), whereas Breeder seed has golden yellow, Foundation seed has white, and Truthfully Labelled seed has opal green.",
+      "eh": "प्रमाणित बीज पर एज़्योर नीला (आसमानी नीला) टैग (15 x 7.5 सेमी) लगाया जाता है, जबकि प्रजनक बीज का टैग सुनहरा पीला, आधार बीज का सफेद और सत्य लेबल बीज का ओपल हरा होता है।"
     },
     {
       "sec": "Part I · Entomology",

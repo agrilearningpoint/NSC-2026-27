@@ -451,43 +451,43 @@
     },
     {
       "sec": "Part II · Static GK",
-      "qe": "[Computer] Which protocol translates human-readable domain names (like nabard.org) into numerical IP addresses?",
-      "qh": "[Computer] Which protocol translates human-readable domain names (like nabard.org) into numerical IP addresses?",
+      "qe": "World Soil Day is observed globally on 5 December every year by FAO, while National Farmers' Day (Kisan Diwas) in India is observed on:",
+      "qh": "World Soil Day is observed globally on 5 December every year by FAO, while National Farmers' Day (Kisan Diwas) in India is observed on:",
       "oe": [
-        "SMTP",
-        "DNS",
-        "FTP",
-        "SNMP"
+        "16 October",
+        "23 December (birth anniversary of Chaudhary Charan Singh)",
+        "12 July",
+        "1 July"
       ],
       "oh": [
-        "SMTP",
-        "DNS",
-        "FTP",
-        "SNMP"
+        "16 October",
+        "23 December (birth anniversary of Chaudhary Charan Singh)",
+        "12 July",
+        "1 July"
       ],
       "a": 1,
-      "ee": "DNS (Domain Name System) resolves domain names to IP addresses.",
-      "eh": "DNS (Domain Name System) resolves domain names to IP addresses."
+      "ee": "Kisan Diwas is observed on 23 December honouring former PM Chaudhary Charan Singh; 16 Oct is World Food Day, 12 July is NABARD Foundation Day, and 26 Nov is National Milk Day.",
+      "eh": "Kisan Diwas is observed on 23 December honouring former PM Chaudhary Charan Singh; 16 Oct is World Food Day, 12 July is NABARD Foundation Day, and 26 Nov is National Milk Day."
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "[Reasoning] Pointing to a man, Anita says, 'His wife is the only daughter of my father.' How is that man related to Anita?",
-      "qh": "[Reasoning] Pointing to a man, Anita says, 'His wife is the only daughter of my father.' How is that man related to Anita?",
+      "qe": "A grain merchant buys a seed lot for Rs. 3400 and sells it at a profit of 16%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 3400 में बीज खरीदकर 16% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "Brother",
-        "Father",
-        "Husband",
-        "Uncle"
+        "Rs. 3560",
+        "Rs. 3964",
+        "Rs. 3919",
+        "Rs. 3944"
       ],
       "oh": [
-        "Brother",
-        "Father",
-        "Husband",
-        "Uncle"
+        "Rs. 3560",
+        "Rs. 3964",
+        "Rs. 3919",
+        "Rs. 3944"
       ],
-      "a": 2,
-      "ee": "The only daughter of Anita's father is Anita herself; hence the man is Anita's Husband.",
-      "eh": "The only daughter of Anita's father is Anita herself; hence the man is Anita's Husband."
+      "a": 3,
+      "ee": "SP = CP × (100 + 16)/100 = 3400 × 116/100 = Rs. 3944.",
+      "eh": "SP = 3400 × 116/100 = Rs. 3944।",
+      "sec": "Part II · Static GK"
     },
     {
       "qe": "What is the unit digit of (27)^75?",

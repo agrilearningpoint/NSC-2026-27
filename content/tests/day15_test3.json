@@ -11,23 +11,23 @@
   "questions": [
     {
       "sec": "Part I · Seed Science",
-      "qe": "Why must semi-dwarf wheat varieties NOT be sown deeper than 5–6 cm?",
-      "qh": "Why must semi-dwarf wheat varieties NOT be sown deeper than 5–6 cm?",
+      "qe": "What is the unit digit of (32)^99?",
+      "qh": "(32)^99 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "Their seeds float in irrigation water",
-        "They possess a short coleoptile length, causing poor emergence if buried deep",
-        "Their roots grow upwards",
-        "They require direct sunlight on the seed coat"
+        "8",
+        "7",
+        "2",
+        "9"
       ],
       "oh": [
-        "Their seeds float in irrigation water",
-        "They possess a short coleoptile length, causing poor emergence if buried deep",
-        "Their roots grow upwards",
-        "They require direct sunlight on the seed coat"
+        "8",
+        "7",
+        "2",
+        "9"
       ],
-      "a": 1,
-      "ee": "Rht dwarfing genes shorten coleoptile length; sowing deeper than 5–6 cm exhausts seed reserves before the shoot reaches the surface.",
-      "eh": "Rht dwarfing genes shorten coleoptile length; sowing deeper than 5–6 cm exhausts seed reserves before the shoot reaches the surface."
+      "a": 0,
+      "ee": "Cyclicity of 2 is 4. 99 mod 4 = 3 -> unit digit = 8.",
+      "eh": "इकाई अंक चक्र 4 है -> (32)^99 का इकाई अंक = 8।"
     },
     {
       "sec": "Part I · Plant Physiology",
@@ -70,7 +70,7 @@
       "eh": "एनाफेज़-I में सेंट्रोमियर टूटे बिना समजात गुणसूत्र अलग होकर संख्या आधी (2n से n) कर देते हैं।"
     },
     {
-      "sec": "Part I · Agronomy",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "An agricultural sprayer is marked at Rs. 2900 and sold at a discount of 10%. Find its selling price.",
       "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 2900 है और इसे 10% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
@@ -110,23 +110,23 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Penetrance'?",
-      "qh": "Agronomy के संदर्भ में 'Penetrance' के लिए कौन-सा कथन सही है?",
+      "qe": "What is the optimum seed rate of wheat under normal timely-sown line sowing?",
+      "qh": "समय पर सामान्य कतार बुवाई के लिए गेहूँ की उपयुक्त बीज दर कितनी होती है?",
       "oe": [
-        "Water splitting and plastoquinone (PQ) translocation pump H+ into the thylakoid lumen (acidifying it to pH ~5); H+ efflux back to the s",
-        "(25/100) × 850 =",
-        "sqrt(4² + 3²) = sqrt(25) = 5 km.",
-        "Penetrance = proportion (%) of carriers expressing the trait (all-or-none); Expressivity = degree/severity of trait expression among th"
+        "150 kg/ha",
+        "200 kg/ha",
+        "40–50 kg/ha",
+        "100 kg/ha"
       ],
       "oh": [
-        "Water splitting and plastoquinone (PQ) translocation pump H+ into the thylakoid lumen (acidifying it to pH ~5); H+ efflux back to the s",
-        "(25/100) × 850 =",
-        "sqrt(4² + 3²) = sqrt(25) = 5 km.",
-        "Penetrance = proportion (%) of carriers expressing the trait (all-or-none); Expressivity = degree/severity of trait expression among th"
+        "150 किग्रा/हेक्टेयर",
+        "200 किग्रा/हेक्टेयर",
+        "40–50 किग्रा/हेक्टेयर",
+        "100 किग्रा/हेक्टेयर"
       ],
       "a": 3,
-      "ee": "Verified fact: Penetrance — Penetrance = proportion (%) of carriers expressing the trait (all-or-none); Expressivity = degree/severity of trait expression among those showing it.",
-      "eh": "सत्यापित तथ्य: Penetrance — Penetrance = proportion (%) of carriers expressing the trait (all-or-none); Expressivity = degree/severity of trait expression among those showing it.",
+      "ee": "Normal timely-sown wheat requires about 100 kg seed/ha (125 kg/ha for late sowing).",
+      "eh": "समय पर बुवाई में गेहूँ की मानक बीज दर 100 किग्रा/हेक्टेयर (पछेती बुवाई में 125 किग्रा/हेक्टेयर) होती है।",
       "sec": "Part I · Agronomy"
     },
     {
@@ -150,7 +150,7 @@
       "sec": "Part I · Horticulture"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "An agricultural sprayer is marked at Rs. 400 and sold at a discount of 15%. Find its selling price.",
       "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 400 है और इसे 15% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
@@ -190,27 +190,27 @@
       "eh": "SHC tests 12 parameters: N, P, K, S (4 macro); Zn, Fe, Cu, Mn, B (5 micro); pH, EC, OC (3 phys/chem)."
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Exposes resting pupae to sun and birds'?",
-      "qh": "Seed Science के संदर्भ में 'Exposes resting pupae to sun and birds' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Under India's Nationally Determined Contributions (NDCs) to the Paris Climate Agreement (UNFCCC), what additional carbon sink is India committed to creating through forest and tree cover by 2030?",
+      "qh": "Under India's Nationally Determined Contributions (NDCs) to the Paris Climate Agreement (UNFCCC), what additional carbon sink is India committed to creating through forest and tree cover by 2030?",
       "oe": [
-        "Deep ploughing turns up soil-hibernating pupae (Helicoverpa, Spodoptera, red hairy caterpillar) and white grub stages, exposing them to",
-        "sqrt(4² + 3²) = sqrt(25) = 5",
-        "Commission for",
-        "Transplanting over-aged seedlings (>6 weeks), nitrogen deficiency, or planting early cultivars late restricts vegetative frame and trig"
+        "0.5 billion tonnes CO2 equivalent",
+        "2.5 to 3.0 billion tonnes of CO2 equivalent",
+        "10.0 billion tonnes of CO2 equivalent",
+        "0.1 billion tonnes of CO2 equivalent"
       ],
       "oh": [
-        "Deep ploughing turns up soil-hibernating pupae (Helicoverpa, Spodoptera, red hairy caterpillar) and white grub stages, exposing them to",
-        "sqrt(4² + 3²) = sqrt(25) = 5",
-        "Commission for",
-        "Transplanting over-aged seedlings (>6 weeks), nitrogen deficiency, or planting early cultivars late restricts vegetative frame and trig"
+        "0.5 billion tonnes CO2 equivalent",
+        "2.5 to 3.0 billion tonnes of CO2 equivalent",
+        "10.0 billion tonnes of CO2 equivalent",
+        "0.1 billion tonnes of CO2 equivalent"
       ],
-      "a": 0,
-      "ee": "Verified fact: Exposes resting pupae to sun and birds — Deep ploughing turns up soil-hibernating pupae (Helicoverpa, Spodoptera, red hairy caterpillar) and white grub stages, exposing them to lethal summer heat and avian predators.",
-      "eh": "सत्यापित तथ्य: Exposes resting pupae to sun and birds — Deep ploughing turns up soil-hibernating pupae (Helicoverpa, Spodoptera, red hairy caterpillar) and white grub stages, exposing them to lethal summer heat and avian predators.",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "India's Paris NDC commits to creating an additional carbon sink of 2.5–3.0 billion tonnes of CO2e through additional forest and tree cover by 2030 (ISFR 2023 reports ~2.29 billion tonnes achieved vs 2005 baseline).",
+      "eh": "India's Paris NDC commits to creating an additional carbon sink of 2.5–3.0 billion tonnes of CO2e through additional forest and tree cover by 2030 (ISFR 2023 reports ~2.29 billion tonnes achieved vs 2005 baseline)."
     },
     {
-      "sec": "Part I · Agronomy",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A grain merchant buys a seed lot for Rs. 4050 and sells it at a profit of 30%. What is the selling price?",
       "qh": "एक बीज व्यापारी Rs. 4050 में बीज खरीदकर 30% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
@@ -270,24 +270,24 @@
       "eh": "IMSCS के अनुसार प्रमाणित सरसों / राई बीज के लिए न्यूनतम 85% अंकुरण और 97% भौतिक शुद्धता आवश्यक है।"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Synthesized de novo after infection'?",
-      "qh": "Agronomy के संदर्भ में 'Synthesized de novo after infection' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "Engel's Law of family expenditure, widely tested in agricultural economics, states that as household income increases, the percentage (proportion) of total income spent on food:",
+      "qh": "कृषि अर्थशास्त्र में प्रसिद्ध 'एंजेल का नियम' बताता है कि जैसे-जैसे पारिवारिक आय बढ़ती है, कुल आय में से भोजन पर व्यय होने वाला प्रतिशत (अनुपात):",
       "oe": [
-        "Integrate ICAR",
-        "Phytoalexins (e.g., pisatin in pea, phaseollin in bean, rishitin in potato) are post-infectional defense metabolites synthesized de nov",
-        "(30/100) × 900 =",
-        "Epigeal Bean (Left) vs. Hypogeal Maize"
+        "Increases proportionally",
+        "Decreases progressively",
+        "Remains strictly constant",
+        "First falls then rises"
       ],
       "oh": [
-        "Integrate ICAR",
-        "Phytoalexins (e.g., pisatin in pea, phaseollin in bean, rishitin in potato) are post-infectional defense metabolites synthesized de nov",
-        "(30/100) × 900 =",
-        "Epigeal Bean (Left) vs. Hypogeal Maize"
+        "आनुपातिक रूप से बढ़ता है",
+        "क्रमशः घटता जाता है",
+        "बिल्कुल स्थिर रहता है",
+        "पहले घटकर फिर बढ़ता है"
       ],
       "a": 1,
-      "ee": "Verified fact: Synthesized de novo after infection — Phytoalexins (e.g., pisatin in pea, phaseollin in bean, rishitin in potato) are post-infectional defense metabolites synthesized de novo upon pathogen attack.",
-      "eh": "सत्यापित तथ्य: Synthesized de novo after infection — Phytoalexins (e.g., pisatin in pea, phaseollin in bean, rishitin in potato) are post-infectional defense metabolites synthesized de novo upon pathogen attack.",
-      "sec": "Part I · Agronomy"
+      "ee": "Engel's Law (Ernst Engel, 1857): absolute food spending may rise, but the proportion (%) of income spent on food decreases as income rises because food has income elasticity < 1.",
+      "eh": "एंजेल के नियम के अनुसार आय बढ़ने पर भोजन पर कुल खर्च बढ़ सकता है, किंतु कुल आय का प्रतिशत हिस्सा घटता जाता है क्योंकि भोजन की आय लोच < 1 होती है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -330,44 +330,44 @@
       "eh": "ओराइक्टिस न्यूडीवायरस (पूर्व नाम बैकुलोवायरस ओराइक्टिस), खाद गड्ढों में मेटाराइज़ियम और राइनोल्योर ट्रैप इसका प्रमुख जैव-प्रबंधन है।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'factor equation of soil formation'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'factor equation of soil formation' के लिए कौन-सा कथन सही है?",
+      "qe": "Under the Indian Seed Certification system, what tag color is assigned to Foundation Seed?",
+      "qh": "भारतीय बीज प्रमाणीकरण प्रणाली में आधार बीज (Foundation Seed) को किस रंग का टैग दिया जाता है?",
       "oe": [
-        "In ΔABC: ∠BAC = 180° −",
-        "Jam ≥ 68.5% TSS (45% fruit); Jelly ≥ 65% TSS; Squash ≥ 40% TSS; RTS",
-        "S = f(cl, o, r, p, t) — where",
-        "Dactylopius tomentosus"
+        "Golden Yellow",
+        "Azure Blue",
+        "Opal Green",
+        "White"
       ],
       "oh": [
-        "In ΔABC: ∠BAC = 180° −",
-        "Jam ≥ 68.5% TSS (45% fruit); Jelly ≥ 65% TSS; Squash ≥ 40% TSS; RTS",
-        "S = f(cl, o, r, p, t) — where",
-        "Dactylopius tomentosus"
+        "सुनहरा पीला",
+        "आसमानी नीला",
+        "ओपल हरा",
+        "सफ़ेद"
       ],
-      "a": 2,
-      "ee": "Verified fact: factor equation of soil formation — S = f(cl, o, r, p, t) — where",
-      "eh": "सत्यापित तथ्य: factor equation of soil formation — S = f(cl, o, r, p, t) — where",
+      "a": 3,
+      "ee": "Foundation seed bears a white tag (minimum 99% genetic purity), produced from Breeder seed.",
+      "eh": "आधार बीज (Foundation Seed) पर सफ़ेद टैग होता है, जो प्रजनक बीज से तैयार होता है।",
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "In Horticulture, which statement accurately describes 'Amaranthus (Amaranthus spp.)'?",
-      "qh": "Horticulture के संदर्भ में 'Amaranthus (Amaranthus spp.)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Horticulture",
+      "qe": "Which plant hormone group — discovered from the 'bakanae' (foolish seedling) disease of rice caused by Gibberella fujikuroi — dramatically promotes internode elongation in genetic dwarf plants?",
+      "qh": "धान के 'बकाने' (मूर्ख पौध) रोग से खोजा गया कौन सा पादप हार्मोन समूह आनुवंशिक बौने पौधों में पर्वों (Internodes) की लंबाई नाटकीय रूप से बढ़ाता है?",
       "oe": [
-        "In ZW–ZZ (birds, butterflies, silkworms), females are ZW (heterogametic) and males are ZZ (homogametic); honeybees follow haplodiploidy",
-        "IMSCS prescribes 50",
-        "APX reduces H₂O₂ to H₂O using ascorbate as electron donor; monodehydroascorbate reductase, dehydroascorbate reductase, and glutathione ",
-        "Amaranthus (dicot C4), along with maize, sorghum, bajra, sugarcane, finger millet, and Bermuda grass, is a C4 plant; wheat, rice, barle"
+        "Strigolactones",
+        "Cytokinins",
+        "Brassinosteroids",
+        "Gibberellins"
       ],
       "oh": [
-        "In ZW–ZZ (birds, butterflies, silkworms), females are ZW (heterogametic) and males are ZZ (homogametic); honeybees follow haplodiploidy",
-        "IMSCS prescribes 50",
-        "APX reduces H₂O₂ to H₂O using ascorbate as electron donor; monodehydroascorbate reductase, dehydroascorbate reductase, and glutathione ",
-        "Amaranthus (dicot C4), along with maize, sorghum, bajra, sugarcane, finger millet, and Bermuda grass, is a C4 plant; wheat, rice, barle"
+        "स्ट्रिगोलैक्टोन्स",
+        "साइटोकाइनिन्स",
+        "ब्रैसिनोस्टेरॉइड्स",
+        "जिबरेलिन्स"
       ],
       "a": 3,
-      "ee": "Verified fact: Amaranthus (Amaranthus spp.) — Amaranthus (dicot C4), along with maize, sorghum, bajra, sugarcane, finger millet, and Bermuda grass, is a C4 plant; wheat, rice, barley, cotton, and soybean are C3 plants.",
-      "eh": "सत्यापित तथ्य: Amaranthus (Amaranthus spp.) — Amaranthus (dicot C4), along with maize, sorghum, bajra, sugarcane, finger millet, and Bermuda grass, is a C4 plant; wheat, rice, barley, cotton, and soybean are C3 plants.",
-      "sec": "Part I · Horticulture"
+      "ee": "Kurosawa (1926) discovered gibberellins from Gibberella fujikuroi (Fusarium fujikuroi); GAs induce bolting in rosette plants and rescue genetic dwarfism in maize/pea.",
+      "eh": "कुरोसावा (1926) ने धान के बकाने रोग (जिबरेला फ्यूजीकुरोई) से जिबरेलिन खोजा, जो बौने पौधों में पर्व दीर्धीकरण और बोल्टिंग प्रेरित करता है।"
     },
     {
       "sec": "Part I · Plant Physiology",
@@ -391,23 +391,23 @@
     },
     {
       "sec": "Part I · Genetics & Breeding",
-      "qe": "Which of the following statements accurately describes '250 to 350' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में '250 से 350' के बारे में कौन-सा कथन सही है?",
+      "qe": "Pure-line selection is the standard breeding method primarily applied to:",
+      "qh": "शुद्ध वंशक्रम चयन (Pure-line selection) मुख्यतः किन फसलों में प्रयुक्त होता है?",
       "oe": [
-        "Transpiration ratio: CAM = 50–100 (highest WUE) < C4 = 250–350 < C3 = 500–800 (lowest WUE).",
-        "Protoplast fusion (somatic hybridization) bypasses pre- and post-zygotic sexual barriers (e.g., Pomato = Potato + Tomato by Melchers, 1978)",
-        "Ascochyta rabiei is externally and internally seed-borne and survives in infected chickpea stubbles; managed by disease-free seed, crop rota",
-        "Steinernema (carrying Xenorhabdus) and Heterorhabditis (carrying Photorhabdus) are beneficial entomopathogenic nematodes (EPNs) whose 3rd-st"
+        "Self-pollinated crops",
+        "Cross-pollinated crops",
+        "Clonally propagated trees",
+        "Apomictic grasses"
       ],
       "oh": [
-        "वाष्पोत्सर्जन अनुपात: CAM (50–100) < C4 (250–350) < C3 (500–800) होता है।",
-        "प्रोटोप्लास्ट संलयन (कायिक संकरण) लैंगिक बाधाओं को पार कर असंगत प्रजातियों (जैसे आलू + टमाटर = पोमेटो) का संकरण संभव बनाता है।",
-        "एस्कोकाइटा रैबी संक्रमित बीजों और फसल अवशेषों में जीवित रहता है; रोग-मुक्त बीज व फसल चक्र से इसका प्रबंधन होता है।",
-        "स्टाइनरनेमा (ज़ेनोरैब्डस सहित) और हेटेरोरैब्डाइटिस (फोटोरैब्डस सहित) लाभकारी कीट-रोगजनक सूत्रकृमि (EPN) हैं जो मृदा कीटों को मारते हैं।"
+        "स्व-परागित फसलें",
+        "पर-परागित फसलें",
+        "वानस्पतिक प्रवर्धित वृक्ष",
+        "असंगजनित घास"
       ],
       "a": 0,
-      "ee": "250 to 350: Transpiration ratio: CAM = 50–100 (highest WUE) < C4 = 250–350 < C3 = 500–800 (lowest WUE).",
-      "eh": "250 से 350: वाष्पोत्सर्जन अनुपात: CAM (50–100) < C4 (250–350) < C3 (500–800) होता है।"
+      "ee": "Proposed by Johannsen (1903) in Princess bean; yields genetically uniform homozygous varieties.",
+      "eh": "जोहान्सन (1903) द्वारा प्रतिपादित यह विधि स्व-परागित फसलों हेतु मानक है।"
     },
     {
       "qe": "Find the Simple Interest on Rs. 8500 at 8% per annum for 6 years.",
@@ -430,44 +430,44 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "[Quant] A farmer takes a ₹2,00,000 KCC loan and repays promptly within 1 year at the effective 4% p.a. MISS rate. How much interest does he save compared to a non-subsidized 11% p.a. loan?",
-      "qh": "[Quant] A farmer takes a ₹2,00,000 KCC loan and repays promptly within 1 year at the effective 4% p.a. MISS rate. How much interest does he save compared to a non-subsidized 11% p.a. loan?",
+      "qe": "Which portal integrates APMC mandis across India into a unified national agricultural market?",
+      "qh": "कौन-सा पोर्टल देश भर की APMC मंडियों को एकीकृत राष्ट्रीय कृषि बाजार से जोड़ता है?",
       "oe": [
-        "₹12,000",
-        "₹14,000",
-        "₹16,000",
-        "₹18,000"
+        "UMANG",
+        "GeM",
+        "SWAYAM",
+        "e-NAM"
       ],
       "oh": [
-        "₹12,000",
-        "₹14,000",
-        "₹16,000",
-        "₹18,000"
+        "UMANG",
+        "GeM",
+        "SWAYAM",
+        "ई-नाम (e-NAM)"
       ],
-      "a": 1,
-      "ee": "Saving = (11% − 4%) of ₹2,00,000 = 7% × 2,00,000 = ₹14,000.",
-      "eh": "Saving = (11% − 4%) of ₹2,00,000 = 7% × 2,00,000 = ₹14,000."
+      "a": 3,
+      "ee": "Electronic National Agriculture Market (e-NAM) enables transparent online trading and better price discovery for farmers.",
+      "eh": "e-NAM एक ऑनलाइन ट्रेडिंग प्लेटफॉर्म है जो मंडियों को जोड़कर किसानों को बेहतर मूल्य दिलाता है।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
       "sec": "Part II · Static GK",
-      "qe": "[Quant] A rural cooperative invests ₹48,000 at 10% p.a. compound interest compounded annually for 2 years. What is the compound interest earned?",
-      "qh": "[Quant] A rural cooperative invests ₹48,000 at 10% p.a. compound interest compounded annually for 2 years. What is the compound interest earned?",
+      "qe": "What is the unit digit of (13)^45?",
+      "qh": "(13)^45 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "₹9,600",
-        "₹10,080",
-        "₹10,560",
-        "₹11,040"
+        "6",
+        "5",
+        "3",
+        "2"
       ],
       "oh": [
-        "₹9,600",
-        "₹10,080",
-        "₹10,560",
-        "₹11,040"
+        "6",
+        "5",
+        "3",
+        "2"
       ],
-      "a": 1,
-      "ee": "CI = 48000 × [(1.1)² − 1] = 48000 × 0.21 = ₹10,080.",
-      "eh": "CI = 48000 × [(1.1)² − 1] = 48000 × 0.21 = ₹10,080."
+      "a": 2,
+      "ee": "Cyclicity of 3 is 4. 45 mod 4 = 1 -> unit digit = 3.",
+      "eh": "इकाई अंक चक्र 4 है -> (13)^45 का इकाई अंक = 3।"
     },
     {
       "qe": "A farmer walks 9 m towards South, then turns and walks 12 m towards West. What is the shortest distance from the starting point?",

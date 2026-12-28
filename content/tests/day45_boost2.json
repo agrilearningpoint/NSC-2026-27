@@ -47,7 +47,7 @@
       "a": 3,
       "ee": "Ram's share = (3/(3+5)) × 440 = Rs. 165.",
       "eh": "राम का हिस्सा = (3/8) × 440 = Rs. 165।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Evaluate the algebraic expression: (20 + 6)² − (20 − 6)².",
@@ -127,7 +127,7 @@
       "a": 0,
       "ee": "A = 4000 × (1 + 10/100)^2 = Rs. 4840; CI = A − P = Rs. 840.",
       "eh": "मिश्रधन = Rs. 4840; चक्रवृद्धि ब्याज = 4840 − 4000 = Rs. 840।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 4100 and sells it at a profit of 12%. What is the selling price?",
@@ -147,7 +147,7 @@
       "a": 0,
       "ee": "SP = CP × (100 + 12)/100 = 4100 × 112/100 = Rs. 4592.",
       "eh": "SP = 4100 × 112/100 = Rs. 4592।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is 75% of 700?",
@@ -190,7 +190,7 @@
       "eh": "सत्यापित तथ्य: लाइसिन — अनाज लाइसिन में कमी वाले (मेथियोनीन में समृद्ध) होते हैं, जबकि दलहन लाइसिन में समृद्ध और मेथियोनीन में सीमित होते हैं।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Simple Interest on Rs. 13000 at 15% per annum for 6 years.",
       "qh": "Rs. 13000 पर 15% वार्षिक ब्याज की दर से 6 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
@@ -227,7 +227,7 @@
       "a": 2,
       "ee": "SI = (P × R × T)/100 = (6000 × 8 × 2)/100 = Rs. 960.",
       "eh": "साधारण ब्याज = (6000 × 8 × 2)/100 = Rs. 960।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Simple Interest on Rs. 5500 at 10% per annum for 2 years.",
@@ -247,7 +247,7 @@
       "a": 3,
       "ee": "SI = (P × R × T)/100 = (5500 × 10 × 2)/100 = Rs. 1100.",
       "eh": "साधारण ब्याज = (5500 × 10 × 2)/100 = Rs. 1100।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the average of the five numbers: 234, 238, 242, 246, and 250.",
@@ -267,7 +267,7 @@
       "a": 1,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 242.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 242।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is the optimum plant population per hectare for kharif maize?",
@@ -290,24 +290,24 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Coordinate District Credit Plans'?",
-      "qh": "Seed Science के संदर्भ में 'Coordinate District Credit Plans' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Which agency compiles CPI – Agricultural Labourers (CPI-AL) used for rural wages?",
+      "qh": "Which agency compiles CPI – Agricultural Labourers (CPI-AL) used for rural wages?",
       "oe": [
-        "In bromeliads like pineapple, NAA induces ACC synthase to produce endogenous ethylene, which triggers synchronous floral initiation; Et",
-        "Under the Service Area Approach / Lead Bank Scheme, the Lead Bank coordinates all financial institutions in the district to prepare and",
-        "IMSCS prescribes",
-        "Leaving 30 cm wide alleyways after every 2 meters of rice rows lowers canopy humidity, lets sunlight reach the plant base where BPH fee"
+        "NSO (MoSPI)",
+        "Labour Bureau",
+        "RBI",
+        "CACP"
       ],
       "oh": [
-        "In bromeliads like pineapple, NAA induces ACC synthase to produce endogenous ethylene, which triggers synchronous floral initiation; Et",
-        "Under the Service Area Approach / Lead Bank Scheme, the Lead Bank coordinates all financial institutions in the district to prepare and",
-        "IMSCS prescribes",
-        "Leaving 30 cm wide alleyways after every 2 meters of rice rows lowers canopy humidity, lets sunlight reach the plant base where BPH fee"
+        "NSO (MoSPI)",
+        "Labour Bureau",
+        "RBI",
+        "CACP"
       ],
       "a": 1,
-      "ee": "Verified fact: Coordinate District Credit Plans — Under the Service Area Approach / Lead Bank Scheme, the Lead Bank coordinates all financial institutions in the district to prepare and implement the District Credit Plan (DCP).",
-      "eh": "सत्यापित तथ्य: Coordinate District Credit Plans — Under the Service Area Approach / Lead Bank Scheme, the Lead Bank coordinates all financial institutions in the district to prepare and implement the District Credit Plan (DCP).",
-      "sec": "Part I · Seed Science"
+      "ee": "Labour Bureau (Shimla, Ministry of Labour) compiles CPI-AL/RL/IW; NSO compiles CPI-Combined.",
+      "eh": "Labour Bureau (Shimla, Ministry of Labour) compiles CPI-AL/RL/IW; NSO compiles CPI-Combined."
     },
     {
       "qe": "Person A can complete a field survey in 36 days and Person B can complete it in 108 days. In how many days will they complete it working together?",
@@ -347,7 +347,7 @@
       "a": 2,
       "ee": "SP = CP × (100 + 24)/100 = 1750 × 124/100 = Rs. 2170.",
       "eh": "SP = 1750 × 124/100 = Rs. 2170।",
-      "sec": "Part I · Plant Pathology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -370,24 +370,24 @@
       "eh": "USSL SAR classes at moderate EC: S1 (<10), S2 (10–18), S3 (18–26), S4 (>26)."
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "[English] Fill in the blank: 'Doubling the Ni-kshay Poshan allowance has significantly ______ treatment adherence among rural TB patients.'",
-      "qh": "[English] Fill in the blank: 'Doubling the Ni-kshay Poshan allowance has significantly ______ treatment adherence among rural TB patients.'",
+      "qe": "Person A can complete a field survey in 45 days and Person B can complete it in 180 days. In how many days will they complete it working together?",
+      "qh": "व्यक्ति A एक कार्य को 45 दिनों में और B उसे 180 दिनों में पूरा करता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
       "oe": [
-        "bolstered",
-        "undermined",
-        "impeded",
-        "obstructed"
+        "38 days",
+        "34 days",
+        "40 days",
+        "36 days"
       ],
       "oh": [
-        "bolstered",
-        "undermined",
-        "impeded",
-        "obstructed"
+        "38 days",
+        "34 days",
+        "40 days",
+        "36 days"
       ],
-      "a": 0,
-      "ee": "'Bolstered' (strengthened/supported) fits the positive healthcare outcome.",
-      "eh": "'Bolstered' (strengthened/supported) fits the positive healthcare outcome."
+      "a": 3,
+      "ee": "Combined time = (A × B)/(A + B) = (45 × 180)/(45 + 180) = 36 days.",
+      "eh": "कुल समय = (45 × 180)/(45 + 180) = 36 दिन।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
       "qe": "In a certain code language, 'PADDY' is coded as 'TEHHC'. How will 'SOILS' be coded in the same language?",

@@ -91,43 +91,43 @@
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "Which of the following statements accurately describes 'Oryctes Nudivirus (OrNV)' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'ओराइक्टिस न्यूडीवायरस (OrNV)' के बारे में कौन-सा कथन सही है?",
+      "qe": "The optimum depth of sowing for dwarf Mexican wheat varieties is:",
+      "qh": "बौनी मैक्सिकन गेहूँ किस्मों की बुवाई की उपयुक्त गहराई कितनी होती है?",
       "oe": [
-        "Main plots receive hard-to-change/bulky factors (tillage, irrigation) tested with lower precision; Sub-plots receive factors requiring highe",
-        "Biotic potential (intrinsic rate of natural increase, r) represents maximum reproductive capacity; realized growth is bounded by environment",
-        "Oryctes rhinoceros Nudivirus (formerly Baculovirus oryctes) released via infected adult beetles + Metarhizium anisopliae applied in manure p",
-        "Imbibition is the first essential step of seed germination (proteins imbibe most water > starch > cellulose), generating enormous imbibition"
+        "2–3 cm",
+        "4–5 cm",
+        "8–10 cm",
+        "12–15 cm"
       ],
       "oh": [
-        "मुख्य प्लॉट में जुताई/सिंचाई जैसे स्थूल कारक तथा उप-प्लॉट में अधिक सटीकता चाहने वाले कारक (किस्में/उर्वरक) रखे जाते हैं।",
-        "जैविक क्षमता (r) आदर्श परिस्थितियों में अधिकतम प्रजनन दर दर्शाती है, जबकि वास्तविक वृद्धि पर्यावरणीय प्रतिरोध व वहन क्षमता (K) से सीमित होती",
-        "ओराइक्टिस न्यूडीवायरस (पूर्व नाम बैकुलोवायरस ओराइक्टिस), खाद गड्ढों में मेटाराइज़ियम और राइनोल्योर ट्रैप इसका प्रमुख जैव-प्रबंधन है।",
-        "अंतःशोषण (Imbibition) बीज अंकुरण का पहला चरण है; इसमें प्रोटीन सर्वाधिक और सेल्यूलोज सबसे कम जल सोखता है।"
+        "2–3 सेमी",
+        "4–5 सेमी",
+        "8–10 सेमी",
+        "12–15 सेमी"
       ],
-      "a": 2,
-      "ee": "Oryctes Nudivirus (OrNV): Oryctes rhinoceros Nudivirus (formerly Baculovirus oryctes) released via infected adult beetles + Metarhizium anisopliae applied in manure pits + Rhinollure pheromone traps form the core IPM package.",
-      "eh": "ओराइक्टिस न्यूडीवायरस (OrNV): ओराइक्टिस न्यूडीवायरस (पूर्व नाम बैकुलोवायरस ओराइक्टिस), खाद गड्ढों में मेटाराइज़ियम और राइनोल्योर ट्रैप इसका प्रमुख जैव-प्रबंधन है।"
+      "a": 1,
+      "ee": "Dwarf wheat has a short coleoptile (~5 cm), so sowing deeper than 5 cm reduces emergence.",
+      "eh": "बौने गेहूँ का कोलियोप्टाइल छोटा होता है, अतः 4–5 सेमी गहराई पर बुवाई सर्वोत्तम है।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Humid'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Humid' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Prosthetic group, Cofactors = Prosthetic groups (tightly/covalently bound, e.g., haem, FAD) + Coenzymes (loosely/transiently bound, e.g., NAD+).\nStatement II: Regarding Apply inputs site-specifically by zone, VRT dynamically adjusts seed, fertilizer, lime, or pesticide application rates across micro-zones based on yield maps, soil s.",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: प्रॉस्थेटिक समूह के संदर्भ में, प्रॉस्थेटिक समूह (जैसे हीम, FAD) एपोएंजाइम से स्थायी रूप से बंधे होते हैं, जबकि सह-एंजाइम (NAD+) अस्थायी रूप से जुड़ते हैं।।\nकथन II: क्षेत्र-विशिष्ट मात्रा में आदान प्रयोग के संदर्भ में, VRT तकनीक मृदा परीक्षण व सेंसर मानचित्र के अनुसार खेत के विभिन्न खंडों में सटीक आवश्यकतानुसार उर्वरक/बीज डालती है।।",
       "oe": [
-        "Quarterly: R = 20/4 = 5% (= 1/20), Time = 9/3 = 3",
-        "Being a rainy day, we stayed inside the hostel.",
-        "Epicotyl elongates",
-        "Arid means extremely"
+        "Statement I is correct, Statement II is incorrect",
+        "Both Statement I and Statement II are correct",
+        "Statement I is incorrect, Statement II is correct",
+        "Both Statement I and Statement II are incorrect"
       ],
       "oh": [
-        "Quarterly: R = 20/4 = 5% (= 1/20), Time = 9/3 = 3",
-        "Being a rainy day, we stayed inside the hostel.",
-        "Epicotyl elongates",
-        "Arid means extremely"
+        "कथन I सही है, कथन II गलत है",
+        "कथन I और कथन II दोनों सही हैं",
+        "कथन I गलत है, कथन II सही है",
+        "कथन I और कथन II दोनों गलत हैं"
       ],
-      "a": 3,
-      "ee": "Verified fact: Humid — Arid means extremely",
-      "eh": "सत्यापित तथ्य: Humid — Arid means extremely",
-      "sec": "Part I · Soil Science"
+      "a": 1,
+      "ee": "Both statements are verified: Prosthetic group & Apply inputs site-specifically by zone.",
+      "eh": "दोनों कथन सत्य हैं: प्रॉस्थेटिक समूह और क्षेत्र-विशिष्ट मात्रा में आदान प्रयोग।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -191,23 +191,23 @@
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "A grain merchant buys a seed lot for Rs. 2700 and sells it at a profit of 20%. What is the selling price?",
-      "qh": "एक बीज व्यापारी Rs. 2700 में बीज खरीदकर 20% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
+      "qe": "Which crop is known as the 'Camel Crop' because of its exceptional tolerance to drought and moisture stress?",
+      "qh": "सूखे और नमी की कमी के प्रति अत्यधिक सहनशीलता के कारण किस फसल को 'ऊंट फसल' (Camel Crop) कहा जाता है?",
       "oe": [
-        "Rs. 3240",
-        "Rs. 2900",
-        "Rs. 3260",
-        "Rs. 3190"
+        "Maize",
+        "Sorghum",
+        "Sugarcane",
+        "Rice"
       ],
       "oh": [
-        "Rs. 3240",
-        "Rs. 2900",
-        "Rs. 3260",
-        "Rs. 3190"
+        "मक्का",
+        "ज्वार (Sorghum)",
+        "गन्ना",
+        "धान"
       ],
-      "a": 0,
-      "ee": "SP = CP × (100 + 20)/100 = 2700 × 120/100 = Rs. 3240.",
-      "eh": "SP = 2700 × 120/100 = Rs. 3240।"
+      "a": 1,
+      "ee": "Sorghum (Sorghum bicolor) possesses waxy leaves, deep fibrous roots, and temporary dormancy during drought, earning it the title 'Camel Crop'.",
+      "eh": "ज्वार (Sorghum bicolor) में मोमी पत्तियों, गहरी रेशेदार जड़ों और सूखे में अस्थायी वृद्धि रोकने की क्षमता के कारण इसे 'ऊंट फसल' कहा जाता है।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -250,24 +250,24 @@
       "eh": "कोशिकीय पूर्णशक्तता (Totipotency) की अवधारणा हैबरलैंड्ट (1902) ने दी और स्टीवर्ड (1958) ने गाजर में इसे सिद्ध किया।"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'American bollworm'?",
-      "qh": "Agronomy के संदर्भ में 'American bollworm' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "What is the unit digit of (28)^49?",
+      "qh": "(28)^49 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "Each letter shifts +1",
-        "Helicoverpa armigera (American bollworm) makes clean circular holes in squares and bolls with its anterior body inside and posterior ou",
-        "Sand-silt-clay percentage is soil texture—an inherent, permanent property unaffected by tillage. All other statements accurately descri",
-        "Total drops by 10 q"
+        "9",
+        "8",
+        "3",
+        "4"
       ],
       "oh": [
-        "Each letter shifts +1",
-        "Helicoverpa armigera (American bollworm) makes clean circular holes in squares and bolls with its anterior body inside and posterior ou",
-        "Sand-silt-clay percentage is soil texture—an inherent, permanent property unaffected by tillage. All other statements accurately descri",
-        "Total drops by 10 q"
+        "9",
+        "8",
+        "3",
+        "4"
       ],
       "a": 1,
-      "ee": "Verified fact: American bollworm — Helicoverpa armigera (American bollworm) makes clean circular holes in squares and bolls with its anterior body inside and posterior outside, causing flared squares.",
-      "eh": "सत्यापित तथ्य: American bollworm — Helicoverpa armigera (American bollworm) makes clean circular holes in squares and bolls with its anterior body inside and posterior outside, causing flared squares.",
-      "sec": "Part I · Agronomy"
+      "ee": "Cyclicity of 8 is 4. 49 mod 4 = 1 -> unit digit = 8.",
+      "eh": "इकाई अंक चक्र 4 है -> (28)^49 का इकाई अंक = 8।"
     },
     {
       "sec": "Part I · Entomology",
@@ -291,23 +291,23 @@
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "An agricultural sprayer is marked at Rs. 1200 and sold at a discount of 15%. Find its selling price.",
-      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 1200 है और इसे 15% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
+      "qe": "What is the ideal C:N ratio of well-decomposed farmyard manure (FYM) suitable for safe field application without nitrogen immobilization?",
+      "qh": "बिना नाइट्रोजन स्थिरीकरण (immobilization) के खेत में सुरक्षित प्रयोग हेतु अच्छी तरह सड़ी गोबर की खाद (FYM) का आदर्श कार्बन:नाइट्रोजन (C:N) अनुपात क्या है?",
       "oe": [
-        "Rs. 1020",
-        "Rs. 1060",
-        "Rs. 990",
-        "Rs. 1125"
+        "100:1",
+        "60:1",
+        "10:1 to 15:1",
+        "40:1 to 50:1"
       ],
       "oh": [
-        "Rs. 1020",
-        "Rs. 1060",
-        "Rs. 990",
-        "Rs. 1125"
+        "100:1",
+        "60:1",
+        "10:1 से 15:1",
+        "40:1 से 50:1"
       ],
-      "a": 0,
-      "ee": "SP = MP × (100 − 15)/100 = 1200 × 85/100 = Rs. 1020.",
-      "eh": "विक्रय मूल्य = 1200 × 85/100 = Rs. 1020।"
+      "a": 2,
+      "ee": "When C:N ratio falls below 20:1 (typically 10:1 to 15:1), net mineralization occurs and nitrogen becomes readily available to crops.",
+      "eh": "जब C:N अनुपात 20:1 से कम (सामान्यतः 10:1 से 15:1) हो जाता है, तब शुद्ध खनिजीकरण होता है और नाइट्रोजन पौधों को आसानी से उपलब्ध हो जाती है।"
     },
     {
       "qe": "Which drought-hardy millet is widely cultivated in arid Western Rajasthan as a staple kharif grain?",
@@ -330,24 +330,24 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Tift-23A'?",
-      "qh": "Seed Science के संदर्भ में 'Tift-23A' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "National Seeds Corporation (NSC) was established in which year?",
+      "qh": "राष्ट्रीय बीज निगम (NSC) की स्थापना किस वर्ष हुई थी?",
       "oe": [
-        "HB-1 = Tift-23A × BIL-3B; Combine Kafir-60 is the CMS source in Sorghum (CSH-1); WA is used in Rice; T-cytoplasm in Maize.",
-        "Each letter shifts +1",
-        "In a moderately skewed distribution, Mean − Mode = 3(Mean − Median), which rearranges to Mode = 3 Median − 2 Mean.",
-        "Brick kiln fumes (SO2, CO, ethylene) cause black tip; spraying 0.6–0.8% borax or 0.8% washing soda at marble stage effectively prevents"
+        "1961",
+        "1963",
+        "1966",
+        "1969"
       ],
       "oh": [
-        "HB-1 = Tift-23A × BIL-3B; Combine Kafir-60 is the CMS source in Sorghum (CSH-1); WA is used in Rice; T-cytoplasm in Maize.",
-        "Each letter shifts +1",
-        "In a moderately skewed distribution, Mean − Mode = 3(Mean − Median), which rearranges to Mode = 3 Median − 2 Mean.",
-        "Brick kiln fumes (SO2, CO, ethylene) cause black tip; spraying 0.6–0.8% borax or 0.8% washing soda at marble stage effectively prevents"
+        "1961",
+        "1963",
+        "1966",
+        "1969"
       ],
-      "a": 0,
-      "ee": "Verified fact: Tift-23A — HB-1 = Tift-23A × BIL-3B; Combine Kafir-60 is the CMS source in Sorghum (CSH-1); WA is used in Rice; T-cytoplasm in Maize.",
-      "eh": "सत्यापित तथ्य: Tift-23A — HB-1 = Tift-23A × BIL-3B; Combine Kafir-60 is the CMS source in Sorghum (CSH-1); WA is used in Rice; T-cytoplasm in Maize.",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "National Seeds Corporation (NSC) was established on 7 March 1963 under the Ministry of Agriculture.",
+      "eh": "राष्ट्रीय बीज निगम (NSC) की स्थापना 7 मार्च 1963 को कृषि मंत्रालय के अंतर्गत हुई थी।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -410,24 +410,24 @@
       "sec": "Part I · Horticulture"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Share'?",
-      "qh": "Agronomy के संदर्भ में 'Share' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "In the HRAC mode-of-action classification, 2,4-D selectively controls broad-leaved weeds in cereal crops primarily by acting as a:",
+      "qh": "HRAC क्रिया-विधि वर्गीकरण में, 2,4-D अनाज की फसलों में चौड़ी पत्ती वाले खरपतवारों को मुख्यतः किस रूप में कार्य करके नियंत्रित करता है?",
       "oe": [
-        "Sawtooth polyhouses feature vertical roof openings along each span ridge, allowing rising hot air to escape rapidly by natural buoyancy",
-        "3:3:1: Independent",
-        "Backcrossing cleanly",
-        "The share cuts the furrow slice horizontally, the mouldboard turns/inverts it, the landside absorbs side thrust, and the frog is the ce"
+        "Photosystem II inhibitor",
+        "ALS enzyme inhibitor",
+        "Synthetic auxin mimic",
+        "EPSPS pathway blocker"
       ],
       "oh": [
-        "Sawtooth polyhouses feature vertical roof openings along each span ridge, allowing rising hot air to escape rapidly by natural buoyancy",
-        "3:3:1: Independent",
-        "Backcrossing cleanly",
-        "The share cuts the furrow slice horizontally, the mouldboard turns/inverts it, the landside absorbs side thrust, and the frog is the ce"
+        "फोटोसिस्टम II अवरोधक",
+        "ALS एंजाइम अवरोधक",
+        "कृत्रिम ऑक्सिन अनुकारी",
+        "EPSPS मार्ग अवरोधक"
       ],
-      "a": 3,
-      "ee": "Verified fact: Share — The share cuts the furrow slice horizontally, the mouldboard turns/inverts it, the landside absorbs side thrust, and the frog is the central frame joining all three.",
-      "eh": "सत्यापित तथ्य: Share — The share cuts the furrow slice horizontally, the mouldboard turns/inverts it, the landside absorbs side thrust, and the frog is the central frame joining all three.",
-      "sec": "Part I · Agronomy"
+      "a": 2,
+      "ee": "2,4-D is a phenoxy synthetic auxin causing uncontrolled meristematic growth in dicots; Atrazine inhibits PS-II, Sulfosulfuron inhibits ALS, and Glyphosate blocks EPSPS.",
+      "eh": "2,4-D कृत्रिम ऑक्सिन है जो द्विबीजपत्री में अनियंत्रित वृद्धि से मृत्यु करता है; एट्राज़ीन PS-II और ग्लाइफोसेट EPSPS को रोकता है।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -450,24 +450,24 @@
       "eh": "लेपिडोप्टेरा में दोनों मैक्सिला की गैलिया लंबी होकर आपस में जुड़ती हैं और कुंडलित सूँड़ बनाती हैं; मैंडिबल अनुपस्थित होते हैं।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Plastic Film Mulch'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Plastic Film Mulch' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which enzyme catalyzes the first step of glycolysis (glucose → glucose-6-phosphate) requiring Mg2+?",
+      "qh": "ग्लाइकोलाइसिस के प्रथम चरण (ग्लूकोज → ग्लूकोज-6-फॉस्फेट) को Mg2+ की उपस्थिति में कौन सा एंजाइम उत्प्रेरित करता है?",
       "oe": [
-        "'Continuous burning of crop residue (Q) severely depletes",
-        "In DE ∥ BC, students often use AD/DB instead of AD/AB",
-        "Black polythene completely blocks sunlight",
-        "Accounts for ~45–50% of India's"
+        "Hexokinase",
+        "RuBisCO",
+        "PEP carboxylase",
+        "Pyruvate kinase"
       ],
       "oh": [
-        "'Continuous burning of crop residue (Q) severely depletes",
-        "In DE ∥ BC, students often use AD/DB instead of AD/AB",
-        "Black polythene completely blocks sunlight",
-        "Accounts for ~45–50% of India's"
+        "हेक्सोकाइनेज",
+        "रुबिस्को",
+        "PEP कार्बोक्सिलेज",
+        "पाइरुवेट काइनेज"
       ],
-      "a": 2,
-      "ee": "Verified fact: Plastic Film Mulch — Black polythene completely blocks sunlight",
-      "eh": "सत्यापित तथ्य: Plastic Film Mulch — Black polythene completely blocks sunlight",
-      "sec": "Part I · Plant Physiology"
+      "a": 0,
+      "ee": "Hexokinase phosphorylates glucose using ATP with Mg2+ as an essential cofactor.",
+      "eh": "हेक्सोकाइनेज एंजाइम Mg2+ सह-कारक की उपस्थिति में ग्लूकोज का फॉस्फोरीलेशन करता है।"
     },
     {
       "sec": "Part I · Agronomy",

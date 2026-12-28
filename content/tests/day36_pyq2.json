@@ -210,24 +210,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "[ARD] What is the average gestation period of a domestic buffalo (Bubalus bubalis)?",
-      "qh": "[ARD] What is the average gestation period of a domestic buffalo (Bubalus bubalis)?",
+      "qe": "A grain merchant buys a seed lot for Rs. 4600 and sells it at a profit of 30%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 4600 में बीज खरीदकर 30% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "150 days",
-        "280 days",
-        "310 days",
-        "340 days"
+        "Rs. 6040",
+        "Rs. 4900",
+        "Rs. 5980",
+        "Rs. 5955"
       ],
       "oh": [
-        "150 days",
-        "280 days",
-        "310 days",
-        "340 days"
+        "Rs. 6040",
+        "Rs. 4900",
+        "Rs. 5980",
+        "Rs. 5955"
       ],
       "a": 2,
-      "ee": "Buffalo gestation averages ~310 days (~10 months 10 days), compared to ~280 days in cattle, ~150 days in sheep/goat, and ~114 days in pigs.",
-      "eh": "Buffalo gestation averages ~310 days (~10 months 10 days), compared to ~280 days in cattle, ~150 days in sheep/goat, and ~114 days in pigs."
+      "ee": "SP = CP × (100 + 30)/100 = 4600 × 130/100 = Rs. 5980.",
+      "eh": "SP = 4600 × 130/100 = Rs. 5980।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 3300 and sells it at a profit of 24%. What is the selling price?",
@@ -570,23 +570,23 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "What is the purpose of the Kisan Credit Card (KCC) scheme?",
-      "qh": "किसान क्रेडिट कार्ड (KCC) योजना का मुख्य उद्देश्य क्या है?",
+      "qe": "What is the unit digit of (22)^78?",
+      "qh": "(22)^78 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "Provide timely short-term institutional credit for agriculture",
-        "Issue land ownership titles",
-        "Control export quotas",
-        "Provide crop storage insurance"
+        "7",
+        "2",
+        "1",
+        "4"
       ],
       "oh": [
-        "कृषि हेतु समय पर अल्पकालिक संस्थागत ऋण उपलब्ध कराना",
-        "भूमि स्वामित्व पट्टा देना",
-        "निर्यात कोटा तय करना",
-        "भंडारण बीमा देना"
+        "7",
+        "2",
+        "1",
+        "4"
       ],
-      "a": 0,
-      "ee": "KCC enables farmers to meet cultivation and working capital needs with interest subvention benefits.",
-      "eh": "KCC किसानों को खेती और कार्यशील पूँजी के लिए सस्ता एवं समय पर ऋण उपलब्ध कराता है।",
+      "a": 3,
+      "ee": "Cyclicity of 2 is 4. 78 mod 4 = 2 -> unit digit = 4.",
+      "eh": "इकाई अंक चक्र 4 है -> (22)^78 का इकाई अंक = 4।",
       "sec": "Part II · Agri Current Affairs"
     },
     {

@@ -391,23 +391,23 @@
     },
     {
       "sec": "Part II · Static GK",
-      "qe": "[Computer Awareness] What is the binary equivalent of the decimal number `25`?",
-      "qh": "[Computer Awareness] What is the binary equivalent of the decimal number `25`?",
+      "qe": "Which sub-surface drainage spacing rule increases drain spacing when hydraulic conductivity (K) of the soil increases?",
+      "qh": "Which sub-surface drainage spacing rule increases drain spacing when hydraulic conductivity (K) of the soil increases?",
       "oe": [
-        "10101",
-        "11001",
-        "11011",
-        "11101"
+        "Darcy's Law",
+        "Hooghoudt's Equation",
+        "Penman-Monteith Equation",
+        "Stokes' Law"
       ],
       "oh": [
-        "10101",
-        "11001",
-        "11011",
-        "11101"
+        "Darcy's Law",
+        "Hooghoudt's Equation",
+        "Penman-Monteith Equation",
+        "Stokes' Law"
       ],
       "a": 1,
-      "ee": "25 = 16 + 8 + 1 = 1*2^4 + 1*2^3 + 0*2^2 + 0*2^1 + 1*2^0 = 11001.",
-      "eh": "25 = 16 + 8 + 1 = 1*2^4 + 1*2^3 + 0*2^2 + 0*2^1 + 1*2^0 = 11001."
+      "ee": "Hooghoudt's steady-state drainage equation determines optimal horizontal tile/subsurface drain spacing as a function of K, recharge rate, and water table depth.",
+      "eh": "Hooghoudt's steady-state drainage equation determines optimal horizontal tile/subsurface drain spacing as a function of K, recharge rate, and water table depth."
     }
   ]
 }

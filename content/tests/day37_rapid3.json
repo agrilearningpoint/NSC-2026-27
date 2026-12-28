@@ -30,7 +30,7 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A grain merchant buys a seed lot for Rs. 3000 and sells it at a profit of 12%. What is the selling price?",
       "qh": "एक बीज व्यापारी Rs. 3000 में बीज खरीदकर 12% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
@@ -67,7 +67,7 @@
       "a": 3,
       "ee": "HCF(60, 75) = 15; LCM = (60 × 75) / 15 = 300.",
       "eh": "LCM = (60 × 75) / 15 = 300।",
-      "sec": "Part I · Horticulture"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -130,24 +130,24 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'Gerbera (Gerbera jamesonii)'?",
-      "qh": "Soil Science के संदर्भ में 'Gerbera (Gerbera jamesonii)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "In the USDA soil horizon nomenclature, which master horizon is specifically defined as the zone of maximum eluviation (washing out of clay, iron, or humus)?",
+      "qh": "USDA मृदा संस्तर (Horizon) नामकरण में कौन-सा मुख्य संस्तर अधिकतम इलूविएशन (क्ले, लोहा या ह्यूमस के निक्षालन) का क्षेत्र कहलाता है?",
       "oe": [
-        "Coleoptera is the",
-        "Actinomycetes (especially Streptomyces species) produce geosmin; they are transitional filamentous bacteria thriving in neutral-to-alka",
-        "Gerbera is harvested by pulling (not cutting) stems when 2 outer whorls of disc florets show pollen; its crown must sit 1–2 cm above so",
-        "Clear polyethylene creates a greenhouse effect by transmitting shortwave solar radiation directly to the soil surface while trapping ou"
+        "O horizon",
+        "B horizon",
+        "E horizon",
+        "C horizon"
       ],
       "oh": [
-        "Coleoptera is the",
-        "Actinomycetes (especially Streptomyces species) produce geosmin; they are transitional filamentous bacteria thriving in neutral-to-alka",
-        "Gerbera is harvested by pulling (not cutting) stems when 2 outer whorls of disc florets show pollen; its crown must sit 1–2 cm above so",
-        "Clear polyethylene creates a greenhouse effect by transmitting shortwave solar radiation directly to the soil surface while trapping ou"
+        "O संस्तर",
+        "B संस्तर",
+        "E संस्तर",
+        "C संस्तर"
       ],
       "a": 2,
-      "ee": "Verified fact: Gerbera (Gerbera jamesonii) — Gerbera is harvested by pulling (not cutting) stems when 2 outer whorls of disc florets show pollen; its crown must sit 1–2 cm above soil level to prevent Phytophthora rot.",
-      "eh": "सत्यापित तथ्य: Gerbera (Gerbera jamesonii) — Gerbera is harvested by pulling (not cutting) stems when 2 outer whorls of disc florets show pollen; its crown must sit 1–2 cm above soil level to prevent Phytophthora rot.",
-      "sec": "Part I · Soil Science"
+      "ee": "The E (eluviated) horizon is typically lighter in color due to loss of silicate clay, iron, and aluminum oxides, which accumulate below in the B (illuviated) horizon.",
+      "eh": "E (इलूविएशन) संस्तर से सिलिकेट क्ले, लोहा और एल्युमिनियम ऑक्साइड निकलकर नीचे B संस्तर में जमा होते हैं, जिससे E संस्तर हल्के रंग का दिखता है।"
     },
     {
       "qe": "Evaluate the algebraic expression: (43 + 21)² − (43 − 21)².",
@@ -227,10 +227,10 @@
       "a": 3,
       "ee": "SP = MP × (100 − 25)/100 = 1100 × 75/100 = Rs. 825.",
       "eh": "विक्रय मूल्य = 1100 × 75/100 = Rs. 825।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "An agricultural sprayer is marked at Rs. 1600 and sold at a discount of 20%. Find its selling price.",
       "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 1600 है और इसे 20% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
@@ -291,23 +291,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes '12.0 cm'?",
-      "qh": "Seed Science के संदर्भ में '12.0 cm' के लिए कौन-सा कथन सही है?",
+      "qe": "A rectangular agricultural seed plot is 22 m long and 44 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 22 मीटर और चौड़ाई 44 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Low Constant Temp (103°C for 17 h) for oilseeds/onion;",
-        "Available Water Depth = [(FC − PWP) / 100] × BD × Depth = [(28 − 12) / 100] × 1.50 × 50 = 0.16 × 75 = 12.0 cm (120 mm).",
-        "Pericentric inversion includes the centromere (can change chromosome arm ratio/shape); Paracentric inversion lies entirely within one a",
-        "BD-500 is Horn Manure (buried in winter to stimulate root/soil humus); BD-501 is Horn Silica (buried in summer to boost photosynthesis)"
+        "990 sq. m",
+        "968 sq. m",
+        "132 sq. m",
+        "924 sq. m"
       ],
       "oh": [
-        "Low Constant Temp (103°C for 17 h) for oilseeds/onion;",
-        "Available Water Depth = [(FC − PWP) / 100] × BD × Depth = [(28 − 12) / 100] × 1.50 × 50 = 0.16 × 75 = 12.0 cm (120 mm).",
-        "Pericentric inversion includes the centromere (can change chromosome arm ratio/shape); Paracentric inversion lies entirely within one a",
-        "BD-500 is Horn Manure (buried in winter to stimulate root/soil humus); BD-501 is Horn Silica (buried in summer to boost photosynthesis)"
+        "990 sq. m",
+        "968 sq. m",
+        "132 sq. m",
+        "924 sq. m"
       ],
       "a": 1,
-      "ee": "Verified fact: 12.0 cm — Available Water Depth = [(FC − PWP) / 100] × BD × Depth = [(28 − 12) / 100] × 1.50 × 50 = 0.16 × 75 = 12.0 cm (120 mm).",
-      "eh": "सत्यापित तथ्य: 12.0 cm — Available Water Depth = [(FC − PWP) / 100] × BD × Depth = [(28 − 12) / 100] × 1.50 × 50 = 0.16 × 75 = 12.0 cm (120 mm)."
+      "ee": "Area of rectangle = Length × Breadth = 22 × 44 = 968 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 22 × 44 = 968 वर्ग मीटर।"
     },
     {
       "sec": "Part I · Genetics & Breeding",
@@ -347,7 +347,7 @@
       "a": 0,
       "ee": "Ram's share = (4/(4+7)) × 2145 = Rs. 780.",
       "eh": "राम का हिस्सा = (4/11) × 2145 = Rs. 780।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",

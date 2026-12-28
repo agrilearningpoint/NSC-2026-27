@@ -10,7 +10,7 @@
   "duration_seconds": 1620,
   "questions": [
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the average of the five numbers: 19, 20, 21, 22, and 23.",
       "qh": "पाँच संख्याओं 19, 20, 21, 22 और 23 का औसत ज्ञात कीजिए।",
       "oe": [
@@ -70,24 +70,24 @@
       "eh": "पपीता/फालसा जैसे पूरक और लोबिया/मटर जैसी दलहनी अंतःफसलें नाइट्रोजन स्थिरीकरण व अतिरिक्त आय देती हैं तथा आम से प्रतिस्पर्धा नहीं करतीं।"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'F4–F5 replicated progeny testing'?",
-      "qh": "Soil Science के संदर्भ में 'F4–F5 replicated progeny testing' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "In protected cultivation, a naturally ventilated polyhouse maintains cooling during hot Indian summers mainly through top/side roll-up insect-net vents and:",
+      "qh": "संरक्षित खेती में प्राकृतिक रूप से हवादार पॉलीहाउस गर्म भारतीय गर्मियों में शीर्ष/पार्श्व वेंट के साथ मुख्यतः किसके द्वारा तापमान नियंत्रित करता है?",
       "oe": [
-        "HIGH-ACCURACY 30",
-        "IMSCS prescribes 3 m",
-        "Visual single-plant selection in F2 fails for low-heritability quantitative traits due to environmental noise; replicated progeny-row t",
-        "Stale seedbed flushes and kills early weeds prior to sowing; blind tillage is performed after sowing but before crop emergence."
+        "Direct geothermal pipes",
+        "Mechanical ammonia chillers",
+        "Thermal buoyancy stack effect",
+        "Liquid nitrogen misting"
       ],
       "oh": [
-        "HIGH-ACCURACY 30",
-        "IMSCS prescribes 3 m",
-        "Visual single-plant selection in F2 fails for low-heritability quantitative traits due to environmental noise; replicated progeny-row t",
-        "Stale seedbed flushes and kills early weeds prior to sowing; blind tillage is performed after sowing but before crop emergence."
+        "प्रत्यक्ष भू-तापीय पाइप",
+        "यांत्रिक अमोनिया चिलर",
+        "ऊष्मीय उत्प्लावन स्टैक प्रभाव",
+        "द्रव नाइट्रोजन मिस्टिंग"
       ],
       "a": 2,
-      "ee": "Verified fact: F4–F5 replicated progeny testing — Visual single-plant selection in F2 fails for low-heritability quantitative traits due to environmental noise; replicated progeny-row trials in F4–F5 accurately separate genetic effects.",
-      "eh": "सत्यापित तथ्य: F4–F5 replicated progeny testing — Visual single-plant selection in F2 fails for low-heritability quantitative traits due to environmental noise; replicated progeny-row trials in F4–F5 accurately separate genetic effects.",
-      "sec": "Part I · Soil Science"
+      "ee": "Naturally ventilated polyhouses rely on the stack (chimney) effect—hot air rises and exits ridge vents while cooler air enters side vents—supplemented by shade nets and foggers.",
+      "eh": "प्राकृतिक हवादार पॉलीहाउस में गर्म हवा ऊपर उठकर शीर्ष वेंट से बाहर निकलती है (स्टैक प्रभाव) और पार्श्व वेंट से ठंडी हवा प्रवेश करती है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -150,7 +150,7 @@
       "eh": "क्रेइटन व मैकक्लिंटॉक (1931) ने मक्का में और कर्ट स्टर्न ने ड्रोसोफिला में क्रॉसिंग ओवर का कोशिकीय प्रमाण दिया।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "An agricultural sprayer is marked at Rs. 1900 and sold at a discount of 5%. Find its selling price.",
       "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 1900 है और इसे 5% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
@@ -170,7 +170,7 @@
       "eh": "विक्रय मूल्य = 1900 × 95/100 = Rs. 1805।"
     },
     {
-      "sec": "Part I · Plant Pathology",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Simple Interest on Rs. 3000 at 7% per annum for 5 years.",
       "qh": "Rs. 3000 पर 7% वार्षिक ब्याज की दर से 5 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
@@ -191,23 +191,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'South-West Monsoon (June – September)'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'South-West Monsoon (June – September)' के लिए कौन-सा कथन सही है?",
+      "qe": "Community Development Programme (CDP) was launched in India on:",
+      "qh": "Community Development Programme (CDP) was launched in India on:",
       "oe": [
-        "Release of biochemical",
-        "N Ratio: Soil Organic Matter (%) = Organic",
-        "Few/Little = Almost None (negative) | A few/A little",
-        "Contributes ~75%"
+        "15 Aug 1947",
+        "2 Oct 1952",
+        "2 Oct 1953",
+        "12 Jul 1982"
       ],
       "oh": [
-        "Release of biochemical",
-        "N Ratio: Soil Organic Matter (%) = Organic",
-        "Few/Little = Almost None (negative) | A few/A little",
-        "Contributes ~75%"
+        "15 Aug 1947",
+        "2 Oct 1952",
+        "2 Oct 1953",
+        "12 Jul 1982"
       ],
-      "a": 3,
-      "ee": "Verified fact: South-West Monsoon (June – September) — Contributes ~75%",
-      "eh": "सत्यापित तथ्य: South-West Monsoon (June – September) — Contributes ~75%"
+      "a": 1,
+      "ee": "CDP was launched on 2 October 1952, followed by the National Extension Service (NES) on 2 October 1953.",
+      "eh": "CDP was launched on 2 October 1952, followed by the National Extension Service (NES) on 2 October 1953."
     },
     {
       "sec": "Part I · Seed Science",
@@ -230,7 +230,7 @@
       "eh": "India spans 4 of the world's 36 biodiversity hotspots: Himalayas, Western Ghats & Sri Lanka, Indo-Burma, and Sundaland (Nicobar Islands). The Thar Desert and Indo-Gangetic Plains are not hotspots."
     },
     {
-      "sec": "Part I · Genetics & Breeding",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the average of the five numbers: 137, 138, 139, 140, and 141.",
       "qh": "पाँच संख्याओं 137, 138, 139, 140 और 141 का औसत ज्ञात कीजिए।",
       "oe": [
@@ -270,7 +270,7 @@
       "eh": "समय पर बोए गए सिंचित गेहूँ के लिए 100 किग्रा/हे. तथा देरी से बुवाई हेतु 125 किग्रा/हे. बीज दर है।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A sum of Rs. 1800 is divided between Ram and Shyam in the ratio 5 : 7. Find Ram's share.",
       "qh": "Rs. 1800 की राशि को राम और श्याम के बीच 5 : 7 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
       "oe": [
@@ -290,7 +290,7 @@
       "eh": "राम का हिस्सा = (5/12) × 1800 = Rs. 750।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Simple Interest on Rs. 15500 at 4% per annum for 6 years.",
       "qh": "Rs. 15500 पर 4% वार्षिक ब्याज की दर से 6 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
@@ -310,7 +310,7 @@
       "eh": "साधारण ब्याज = (15500 × 4 × 6)/100 = Rs. 3720।"
     },
     {
-      "sec": "Part I · Agronomy",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Least Common Multiple (LCM) of 16 and 40.",
       "qh": "16 और 40 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
       "oe": [
@@ -330,7 +330,7 @@
       "eh": "LCM = (16 × 40) / 8 = 80।"
     },
     {
-      "sec": "Part I · Soil Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A grain merchant buys a seed lot for Rs. 4450 and sells it at a profit of 22%. What is the selling price?",
       "qh": "एक बीज व्यापारी Rs. 4450 में बीज खरीदकर 22% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
@@ -351,23 +351,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "Under RBI's Lead Bank Scheme (1969, Gadgil Study Group / Nariman Committee), what is the primary institutional role of a 'Lead Bank' designated in each rural district?",
-      "qh": "Under RBI's Lead Bank Scheme (1969, Gadgil Study Group / Nariman Committee), what is the primary institutional role of a 'Lead Bank' designated in each rural district?",
+      "qe": "Which seed vigour test evaluates seed viability by measuring the red-coloured formazan produced by active dehydrogenase enzymes in living embryonic tissues?",
+      "qh": "कौन-सा बीज ओज/जीवनक्षमता परीक्षण जीवित भ्रूण ऊतकों में सक्रिय डिहाइड्रोजिनेज एंजाइमों द्वारा निर्मित लाल रंग के फॉर्मेज़न को मापता है?",
       "oe": [
-        "To act as a consortium leader coordinating all financial institutions, preparing District Credit Plans (DCPs), and convening District Consultative Committees (DCCs)",
-        "To directly set MSPs for local horticultural crops",
-        "To audit the financial statements of the State Government",
-        "To issue currency notes for rural ATMs"
+        "Accelerated ageing test",
+        "Cold test",
+        "Tetrazolium (TZ) test",
+        "Electrical conductivity test"
       ],
       "oh": [
-        "To act as a consortium leader coordinating all financial institutions, preparing District Credit Plans (DCPs), and convening District Consultative Committees (DCCs)",
-        "To directly set MSPs for local horticultural crops",
-        "To audit the financial statements of the State Government",
-        "To issue currency notes for rural ATMs"
+        "त्वरित वयस्कता परीक्षण",
+        "शीत परीक्षण",
+        "टेट्राज़ोलियम (TZ) परीक्षण",
+        "विद्युत चालकता परीक्षण"
       ],
-      "a": 0,
-      "ee": "Under the Lead Bank Scheme (1969), a designated Lead Bank coordinates credit flow across banks and line departments via District Credit Plans (DCPs), working closely with NABARD's Potential Linked Credit Plans (PLPs).",
-      "eh": "Under the Lead Bank Scheme (1969), a designated Lead Bank coordinates credit flow across banks and line departments via District Credit Plans (DCPs), working closely with NABARD's Potential Linked Credit Plans (PLPs)."
+      "a": 2,
+      "ee": "In the TZ test, 2,3,5-triphenyl tetrazolium chloride (colourless) is reduced by dehydrogenase enzymes in living cells to insoluble red triphenyl formazan.",
+      "eh": "टेट्राज़ोलियम परीक्षण में रंगहीन 2,3,5-ट्राइफेनिल टेट्राज़ोलियम क्लोराइड जीवित कोशिकाओं के डिहाइड्रोजिनेज एंजाइमों द्वारा अघुलनशील लाल ट्राइफेनिल फॉर्मेज़न में अपचयित हो जाता है।"
     },
     {
       "qe": "Which type of mouthparts are found in butterflies and moths?",

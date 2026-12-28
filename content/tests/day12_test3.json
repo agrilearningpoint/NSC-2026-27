@@ -90,7 +90,7 @@
       "eh": "आयत का क्षेत्रफल = 19 × 46 = 874 वर्ग मीटर।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the average of the five numbers: 147, 152, 157, 162, and 167.",
       "qh": "पाँच संख्याओं 147, 152, 157, 162 और 167 का औसत ज्ञात कीजिए।",
       "oe": [
@@ -130,24 +130,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'NABARD'?",
-      "qh": "Soil Science के संदर्भ में 'NABARD' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "Which soil order covers the largest geographical area in India?",
+      "qh": "भारत के सर्वाधिक भौगोलिक क्षेत्रफल पर कौन सा मृदा वर्ग (Soil Order) फैला है?",
       "oe": [
-        "NABARD launched the SHG–Bank Linkage Pilot Project in 1992 (linking 500 SHGs initially) to extend collateral-free microcredit to rural ",
-        "Variable Rate Technology (VRT) links GPS/GIS prescription maps with smart applicators to vary input doses according to spatial soil/cro",
-        "Discounting converts future returns into Present Value: PV = FV / (1 + r)^n, whereas Compounding converts present sums into Future Valu",
-        "HB-1 = Tift-23A × BIL-3B; Combine Kafir-60 is the CMS source in Sorghum (CSH-1); WA is used in Rice; T-cytoplasm in Maize."
+        "Vertisols",
+        "Inceptisols",
+        "Aridisols",
+        "Oxisols"
       ],
       "oh": [
-        "NABARD launched the SHG–Bank Linkage Pilot Project in 1992 (linking 500 SHGs initially) to extend collateral-free microcredit to rural ",
-        "Variable Rate Technology (VRT) links GPS/GIS prescription maps with smart applicators to vary input doses according to spatial soil/cro",
-        "Discounting converts future returns into Present Value: PV = FV / (1 + r)^n, whereas Compounding converts present sums into Future Valu",
-        "HB-1 = Tift-23A × BIL-3B; Combine Kafir-60 is the CMS source in Sorghum (CSH-1); WA is used in Rice; T-cytoplasm in Maize."
+        "वर्टिसोल्स",
+        "इन्सेप्टिसोल्स",
+        "एरिडिसोल्स",
+        "ऑक्सिसोल्स"
       ],
-      "a": 0,
-      "ee": "Verified fact: NABARD — NABARD launched the SHG–Bank Linkage Pilot Project in 1992 (linking 500 SHGs initially) to extend collateral-free microcredit to rural poor, especially women.",
-      "eh": "सत्यापित तथ्य: NABARD — NABARD launched the SHG–Bank Linkage Pilot Project in 1992 (linking 500 SHGs initially) to extend collateral-free microcredit to rural poor, especially women.",
-      "sec": "Part I · Soil Science"
+      "a": 1,
+      "ee": "Inceptisols (~39.7% of India's area) dominate the fertile Indo-Gangetic alluvial plains.",
+      "eh": "इन्सेप्टिसोल्स (लगभग 39.7%) भारत के सर्वाधिक क्षेत्रफल पर विस्तृत हैं।"
     },
     {
       "sec": "Part I · Soil Science",
@@ -290,44 +290,44 @@
       "eh": "दो लक्षणों के स्वतंत्र अपव्यूहन से F2 में 9:3:3:1 अनुपात प्राप्त होता है।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Sampling Depth'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Sampling Depth' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Sorghum (Hybrid)?",
+      "qh": "संकर ज्वार के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
       "oe": [
-        "Commercial Carbendazim = (500 / 50) × 100 =",
-        "Integrate ICAR",
-        "0–15 cm (6 inches) for shallow-rooted field",
-        "Recommended dose of Pendimethalin is 1.0 kg a.i./ha."
+        "75%",
+        "60%",
+        "65%",
+        "70%"
       ],
       "oh": [
-        "Commercial Carbendazim = (500 / 50) × 100 =",
-        "Integrate ICAR",
-        "0–15 cm (6 inches) for shallow-rooted field",
-        "Recommended dose of Pendimethalin is 1.0 kg a.i./ha."
-      ],
-      "a": 2,
-      "ee": "Verified fact: Sampling Depth — 0–15 cm (6 inches) for shallow-rooted field",
-      "eh": "सत्यापित तथ्य: Sampling Depth — 0–15 cm (6 inches) for shallow-rooted field",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "In Seed Science, which statement accurately describes 'Vascular cambium layers'?",
-      "qh": "Seed Science के संदर्भ में 'Vascular cambium layers' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "Aligned vascular cambia proliferate callus cells that differentiate into continuous new xylem and phloem across the graft union, restor",
-        "Crossing Rr × RR yields 50% RR and 50% Rr—both phenotypically susceptible. Selfing BC progeny segregates 1/4 rr resistant plants, allow",
-        "Mechanical efficiency = (BHP / IHP) × 100 (typically 75–85%), accounting for frictional losses inside the engine; standard PTO shaft sp",
-        "The adjective 'proficient'"
-      ],
-      "oh": [
-        "Aligned vascular cambia proliferate callus cells that differentiate into continuous new xylem and phloem across the graft union, restor",
-        "Crossing Rr × RR yields 50% RR and 50% Rr—both phenotypically susceptible. Selfing BC progeny segregates 1/4 rr resistant plants, allow",
-        "Mechanical efficiency = (BHP / IHP) × 100 (typically 75–85%), accounting for frictional losses inside the engine; standard PTO shaft sp",
-        "The adjective 'proficient'"
+        "75%",
+        "60%",
+        "65%",
+        "70%"
       ],
       "a": 0,
-      "ee": "Verified fact: Vascular cambium layers — Aligned vascular cambia proliferate callus cells that differentiate into continuous new xylem and phloem across the graft union, restoring water and photoassimilate transport.",
-      "eh": "सत्यापित तथ्य: Vascular cambium layers — Aligned vascular cambia proliferate callus cells that differentiate into continuous new xylem and phloem across the graft union, restoring water and photoassimilate transport.",
-      "sec": "Part I · Seed Science"
+      "ee": "Under IMSCS, certified Sorghum (Hybrid) seed requires at least 75% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित संकर ज्वार बीज के लिए न्यूनतम 75% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Which economic law observes that as a household's income increases, the proportion (percentage share) of income spent on food declines, even though absolute expenditure on food may rise?",
+      "qh": "Which economic law observes that as a household's income increases, the proportion (percentage share) of income spent on food declines, even though absolute expenditure on food may rise?",
+      "oe": [
+        "Gresham's Law",
+        "Engel's Law",
+        "Okun's Law",
+        "Wagner's Law"
+      ],
+      "oh": [
+        "Gresham's Law",
+        "Engel's Law",
+        "Okun's Law",
+        "Wagner's Law"
+      ],
+      "a": 1,
+      "ee": "Engel's Law reflects that food is a necessity with income elasticity of demand less than 1, so food's budget share falls as household income rises.",
+      "eh": "Engel's Law reflects that food is a necessity with income elasticity of demand less than 1, so food's budget share falls as household income rises."
     },
     {
       "sec": "Part I · Seed Science",
@@ -390,24 +390,24 @@
       "eh": "एम्बर बॉक्स में व्यापार-विकृत करने वाली सब्सिडी (MSP, उर्वरक/बिजली), ग्रीन बॉक्स में गैर-विकृतकारी (शोध, प्रसार) और ब्लू बॉक्स में उत्पादन-सीमित करने वाली सब्सिडी आती हैं।"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Potato wart disease'?",
-      "qh": "Seed Science के संदर्भ में 'Potato wart disease' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Berseem?",
+      "qh": "बरसीम के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
       "oe": [
-        "ISTA Blue Blotter (TP) Germination",
-        "Potato wart (Synchytrium endobioticum) is confined to Darjeeling hills; domestic quarantine under the DIP Act prevents its spread to th",
-        "In a moderately skewed distribution, Mean − Mode = 3(Mean − Median), which rearranges to Mode = 3 Median − 2 Mean.",
-        "Helicoverpa armigera (American bollworm) makes clean circular holes in squares and bolls with its anterior body inside and posterior ou"
+        "50 m",
+        "3 m",
+        "10 m",
+        "400 m"
       ],
       "oh": [
-        "ISTA Blue Blotter (TP) Germination",
-        "Potato wart (Synchytrium endobioticum) is confined to Darjeeling hills; domestic quarantine under the DIP Act prevents its spread to th",
-        "In a moderately skewed distribution, Mean − Mode = 3(Mean − Median), which rearranges to Mode = 3 Median − 2 Mean.",
-        "Helicoverpa armigera (American bollworm) makes clean circular holes in squares and bolls with its anterior body inside and posterior ou"
+        "50 m",
+        "3 m",
+        "10 m",
+        "400 m"
       ],
-      "a": 1,
-      "ee": "Verified fact: Potato wart disease — Potato wart (Synchytrium endobioticum) is confined to Darjeeling hills; domestic quarantine under the DIP Act prevents its spread to the Indian plains.",
-      "eh": "सत्यापित तथ्य: Potato wart disease — Potato wart (Synchytrium endobioticum) is confined to Darjeeling hills; domestic quarantine under the DIP Act prevents its spread to the Indian plains.",
-      "sec": "Part I · Seed Science"
+      "a": 3,
+      "ee": "IMSCS prescribes 400 m isolation for Foundation seed and 100 m for Certified seed of Berseem.",
+      "eh": "बरसीम में आधार बीज के लिए 400 m और प्रमाणित बीज के लिए 100 m पृथक्करण दूरी निर्धारित है।"
     },
     {
       "qe": "Fill in the blank with the grammatically correct verb form:\n\"Each trainee officer _____ the germination percentage in the lab during the field trial.\"",

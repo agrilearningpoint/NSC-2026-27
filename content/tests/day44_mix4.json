@@ -27,7 +27,7 @@
       "a": 2,
       "ee": "Ram's share = (2/(2+5)) × 1015 = Rs. 290.",
       "eh": "राम का हिस्सा = (2/7) × 1015 = Rs. 290।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Evaluate the algebraic expression: (24 + 22)² − (24 − 22)².",
@@ -127,7 +127,7 @@
       "a": 1,
       "ee": "SI = (P × R × T)/100 = (3500 × 10 × 3)/100 = Rs. 1050.",
       "eh": "साधारण ब्याज = (3500 × 10 × 3)/100 = Rs. 1050।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Least Common Multiple (LCM) of 12 and 30.",
@@ -147,27 +147,27 @@
       "a": 3,
       "ee": "HCF(12, 30) = 6; LCM = (12 × 30) / 6 = 60.",
       "eh": "LCM = (12 × 30) / 6 = 60।",
-      "sec": "Part I · Entomology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Ridger plough'?",
-      "qh": "Seed Science के संदर्भ में 'Ridger plough' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Which forestry practice cuts stems near ground level to sprout from stumps?",
+      "qh": "Which forestry practice cuts stems near ground level to sprout from stumps?",
       "oe": [
-        "Clostridium pasteurianum is an obligate anaerobic free-living N-fixer; Azotobacter (neutral/alkaline) and Beijerinckia (acidic soils) a",
-        "All Excel formulas start",
-        "Rice blast (Magnaporthe oryzae / Pyricularia oryzae) produces characteristic spindle/eye-shaped leaf spots and destructive neck blast t",
-        "A ridger (double mouldboard) plough throws soil equally to both left and right sides to form ridges and furrows; turn-wrest plough is a"
+        "Coppicing",
+        "Thinning",
+        "Pruning",
+        "Lopping"
       ],
       "oh": [
-        "Clostridium pasteurianum is an obligate anaerobic free-living N-fixer; Azotobacter (neutral/alkaline) and Beijerinckia (acidic soils) a",
-        "All Excel formulas start",
-        "Rice blast (Magnaporthe oryzae / Pyricularia oryzae) produces characteristic spindle/eye-shaped leaf spots and destructive neck blast t",
-        "A ridger (double mouldboard) plough throws soil equally to both left and right sides to form ridges and furrows; turn-wrest plough is a"
+        "Coppicing",
+        "Thinning",
+        "Pruning",
+        "Lopping"
       ],
-      "a": 3,
-      "ee": "Verified fact: Ridger plough — A ridger (double mouldboard) plough throws soil equally to both left and right sides to form ridges and furrows; turn-wrest plough is a one-way reversible plough.",
-      "eh": "सत्यापित तथ्य: Ridger plough — A ridger (double mouldboard) plough throws soil equally to both left and right sides to form ridges and furrows; turn-wrest plough is a one-way reversible plough.",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "Coppicing regenerates new shoots from ground-level stumps (e.g., Eucalyptus, Teak).",
+      "eh": "Coppicing regenerates new shoots from ground-level stumps (e.g., Eucalyptus, Teak)."
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 3950 and sells it at a profit of 18%. What is the selling price?",
@@ -187,7 +187,7 @@
       "a": 2,
       "ee": "SP = CP × (100 + 18)/100 = 3950 × 118/100 = Rs. 4661.",
       "eh": "SP = 3950 × 118/100 = Rs. 4661।",
-      "sec": "Part I · Genetics & Breeding"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 3600 and sold at a discount of 20%. Find its selling price.",
@@ -207,7 +207,7 @@
       "a": 0,
       "ee": "SP = MP × (100 − 20)/100 = 3600 × 80/100 = Rs. 2880.",
       "eh": "विक्रय मूल्य = 3600 × 80/100 = Rs. 2880।",
-      "sec": "Part I · Entomology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Evaluate the algebraic expression: (12 + 17)² − (12 − 17)².",

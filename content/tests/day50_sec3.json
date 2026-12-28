@@ -530,24 +530,24 @@
       "eh": "India targets eliminating Sickle Cell Anaemia as a public health problem by 2047."
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "When the RBI conducts an 'Open Market Operation (OMO) Sale' of Government Securities (G-Secs) to commercial banks, what is the immediate monetary effect?",
-      "qh": "When the RBI conducts an 'Open Market Operation (OMO) Sale' of Government Securities (G-Secs) to commercial banks, what is the immediate monetary effect?",
+      "qe": "What is the unit digit of (27)^35?",
+      "qh": "(27)^35 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "It injects durable liquidity into the banking system and lowers market interest rates",
-        "It absorbs/drains durable liquidity from the banking system to tighten money supply and curb inflationary pressure",
-        "It automatically cuts CRR to zero",
-        "It increases the fiscal deficit of the Central Government"
+        "6",
+        "5",
+        "3",
+        "2"
       ],
       "oh": [
-        "It injects durable liquidity into the banking system and lowers market interest rates",
-        "It absorbs/drains durable liquidity from the banking system to tighten money supply and curb inflationary pressure",
-        "It automatically cuts CRR to zero",
-        "It increases the fiscal deficit of the Central Government"
+        "6",
+        "5",
+        "3",
+        "2"
       ],
-      "a": 1,
-      "ee": "Selling G-Secs under OMO withdraws cash from banks into RBI (tightening/hawkish liquidity management); OMO Purchases inject durable liquidity.",
-      "eh": "Selling G-Secs under OMO withdraws cash from banks into RBI (tightening/hawkish liquidity management); OMO Purchases inject durable liquidity."
+      "a": 2,
+      "ee": "Cyclicity of 7 is 4. 35 mod 4 = 3 -> unit digit = 3.",
+      "eh": "इकाई अंक चक्र 4 है -> (27)^35 का इकाई अंक = 3।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
       "qe": "Evaluate the algebraic expression: (19 + 32)² − (19 − 32)².",

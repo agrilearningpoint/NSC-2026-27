@@ -10,24 +10,24 @@
   "duration_seconds": 5400,
   "questions": [
     {
-      "qe": "In Entomology, which statement accurately describes 'It permanently alters the sand-silt-clay percentage'?",
-      "qh": "Entomology के संदर्भ में 'It permanently alters the sand-silt-clay percentage' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Entomology",
+      "qe": "Which mechanical soil conservation measure is specifically recommended on steep hill slopes (16% to 33%) to convert long slopes into a series of level cultivation steps?",
+      "qh": "तीव्र पहाड़ी ढलानों (16% से 33%) पर लंबे ढाल को समतल खेती योग्य सीढ़ियों की श्रृंखला में बदलने हेतु कौन सा यांत्रिक मृदा संरक्षण उपाय अनुशंसित है?",
       "oe": [
-        ".docx is Word, .xlsx",
-        "Thin transparent (clear) LDPE film (25–50 µm) transmits maximum short-wave solar radiation and traps long-wave heat via the greenhouse ",
-        "Backcrossing cleanly",
-        "Sand-silt-clay percentage is soil texture—an inherent, permanent property unaffected by tillage. All other statements accurately descri"
+        "Contour bunding",
+        "Graded bunding",
+        "Broad-bed furrow",
+        "Bench terracing"
       ],
       "oh": [
-        ".docx is Word, .xlsx",
-        "Thin transparent (clear) LDPE film (25–50 µm) transmits maximum short-wave solar radiation and traps long-wave heat via the greenhouse ",
-        "Backcrossing cleanly",
-        "Sand-silt-clay percentage is soil texture—an inherent, permanent property unaffected by tillage. All other statements accurately descri"
+        "समोच्च मेड़बंदी",
+        "श्रेणीबद्ध मेड़बंदी",
+        "चौड़ी क्यारी-नाली विधि",
+        "सीढ़ीदार वेदिका निर्माण"
       ],
       "a": 3,
-      "ee": "Verified fact: It permanently alters the sand-silt-clay percentage — Sand-silt-clay percentage is soil texture—an inherent, permanent property unaffected by tillage. All other statements accurately describe soil tilth.",
-      "eh": "सत्यापित तथ्य: It permanently alters the sand-silt-clay percentage — Sand-silt-clay percentage is soil texture—an inherent, permanent property unaffected by tillage. All other statements accurately describe soil tilth.",
-      "sec": "Part I · Entomology"
+      "ee": "Bench terracing is used on steep slopes (16–33%); contour bunding is suited to <6% slope in low-rainfall (<600 mm) permeable soils; graded bunding is for 600–1000 mm rainfall.",
+      "eh": "बेंच टेरेसिंग 16–33% तीव्र ढाल पर अपनाई जाती है; समोच्च मेड़बंदी <6% ढाल व <600 मिमी वर्षा वाले क्षेत्रों हेतु उपयुक्त है।"
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 4000 and sold at a discount of 25%. Find its selling price.",
@@ -47,27 +47,27 @@
       "a": 1,
       "ee": "SP = MP × (100 − 25)/100 = 4000 × 75/100 = Rs. 3000.",
       "eh": "विक्रय मूल्य = 4000 × 75/100 = Rs. 3000।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Transmits short-wave sunlight; traps long-wave heat'?",
-      "qh": "Seed Science के संदर्भ में 'Transmits short-wave sunlight; traps long-wave heat' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "A vehicle travels at a uniform speed of 90 km/h for 8 hours. What total distance does it cover?",
+      "qh": "एक वाहन 90 किमी/घंटा की एकसमान गति से 8 घंटे चलता है। वह कुल कितनी दूरी तय करेगा?",
       "oe": [
-        "Rice gall midge (Orseolia oryzae, Diptera: Cecidomyiidae) maggots feed at the apical meristem, secreting cecidogen that turns the tille",
-        "Boron deficiency causes brown necrotic tissues inside aonla (Francis) and mango fruits; foliar spray of 0.6% borax twice in Sept–Oct co",
-        "Maize is protandrous (male tassel sheds pollen 2–3 days before female silk emerges); Pearl millet is protogynous (stigma emerges first)",
-        "Glazing (glass/IR-LDPE) is transparent to incoming short-wave solar radiation (400–700 nm PAR) but opaque to outgoing long-wave terrest"
+        "810 km",
+        "745 km",
+        "720 km",
+        "675 km"
       ],
       "oh": [
-        "Rice gall midge (Orseolia oryzae, Diptera: Cecidomyiidae) maggots feed at the apical meristem, secreting cecidogen that turns the tille",
-        "Boron deficiency causes brown necrotic tissues inside aonla (Francis) and mango fruits; foliar spray of 0.6% borax twice in Sept–Oct co",
-        "Maize is protandrous (male tassel sheds pollen 2–3 days before female silk emerges); Pearl millet is protogynous (stigma emerges first)",
-        "Glazing (glass/IR-LDPE) is transparent to incoming short-wave solar radiation (400–700 nm PAR) but opaque to outgoing long-wave terrest"
+        "810 km",
+        "745 km",
+        "720 km",
+        "675 km"
       ],
-      "a": 3,
-      "ee": "Verified fact: Transmits short-wave sunlight; traps long-wave heat — Glazing (glass/IR-LDPE) is transparent to incoming short-wave solar radiation (400–700 nm PAR) but opaque to outgoing long-wave terrestrial thermal radiation (>3,000 nm), warming the interior.",
-      "eh": "सत्यापित तथ्य: Transmits short-wave sunlight; traps long-wave heat — Glazing (glass/IR-LDPE) is transparent to incoming short-wave solar radiation (400–700 nm PAR) but opaque to outgoing long-wave terrestrial thermal radiation (>3,000 nm), warming the interior.",
-      "sec": "Part I · Seed Science"
+      "a": 2,
+      "ee": "Distance = Speed × Time = 90 × 8 = 720 km.",
+      "eh": "दूरी = चाल × समय = 90 × 8 = 720 किमी।"
     },
     {
       "qe": "A sum of Rs. 385 is divided between Ram and Shyam in the ratio 2 : 5. Find Ram's share.",
@@ -87,7 +87,7 @@
       "a": 1,
       "ee": "Ram's share = (2/(2+5)) × 385 = Rs. 110.",
       "eh": "राम का हिस्सा = (2/7) × 385 = Rs. 110।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Simple Interest on Rs. 16500 at 12% per annum for 3 years.",
@@ -107,7 +107,7 @@
       "a": 0,
       "ee": "SI = (P × R × T)/100 = (16500 × 12 × 3)/100 = Rs. 5940.",
       "eh": "साधारण ब्याज = (16500 × 12 × 3)/100 = Rs. 5940।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Simple Interest on Rs. 14000 at 6% per annum for 4 years.",
@@ -127,7 +127,7 @@
       "a": 3,
       "ee": "SI = (P × R × T)/100 = (14000 × 6 × 4)/100 = Rs. 3360.",
       "eh": "साधारण ब्याज = (14000 × 6 × 4)/100 = Rs. 3360।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -171,23 +171,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "Under the 'Namo Drone Didi' Central Sector Scheme (approved Nov 2023) to provide agricultural drones to 15,000 Women Self-Help Groups (SHGs), what is the Central Financial Assistance (CFA) pattern?",
-      "qh": "Under the 'Namo Drone Didi' Central Sector Scheme (approved Nov 2023) to provide agricultural drones to 15,000 Women Self-Help Groups (SHGs), what is the Central Financial Assistance (CFA) pattern?",
+      "qe": "Capital subsidy under NLM Entrepreneurship for sheep/goat units is:",
+      "qh": "Capital subsidy under NLM Entrepreneurship for sheep/goat units is:",
       "oe": [
-        "50% subsidy up to Rs 5 lakh per drone",
-        "80% of drone and accessory cost up to Rs 8 lakh per SHG, with remaining 20% via AIF loan at 3% interest subvention",
-        "40% subsidy up to Rs 4 lakh routed solely through NABARD RIDF",
-        "60% subsidy up to Rs 6 lakh restricted to North-Eastern states only"
+        "15%",
+        "33%",
+        "50%",
+        "75%"
       ],
       "oh": [
-        "50% subsidy up to Rs 5 lakh per drone",
-        "80% of drone and accessory cost up to Rs 8 lakh per SHG, with remaining 20% via AIF loan at 3% interest subvention",
-        "40% subsidy up to Rs 4 lakh routed solely through NABARD RIDF",
-        "60% subsidy up to Rs 6 lakh restricted to North-Eastern states only"
+        "15%",
+        "33%",
+        "50%",
+        "75%"
       ],
-      "a": 1,
-      "ee": "Namo Drone Didi (outlay Rs 1,261 Cr) provides 80% CFA up to Rs 8 lakh per Women SHG for drone + accessories; the balance 20% can be financed as a loan under AIF with 3% interest subvention.",
-      "eh": "Namo Drone Didi (outlay Rs 1,261 Cr) provides 80% CFA up to Rs 8 lakh per Women SHG for drone + accessories; the balance 20% can be financed as a loan under AIF with 3% interest subvention."
+      "a": 2,
+      "ee": "NLM grants 50% back-ended capital subsidy (up to Rs 50 lakh for 500+25 unit).",
+      "eh": "NLM grants 50% back-ended capital subsidy (up to Rs 50 lakh for 500+25 unit)."
     },
     {
       "qe": "A rectangular agricultural seed plot is 83 m long and 18 m wide. What is its area (in sq. m)?",
@@ -227,27 +227,27 @@
       "a": 0,
       "ee": "SP = MP × (100 − 15)/100 = 4100 × 85/100 = Rs. 3485.",
       "eh": "विक्रय मूल्य = 4100 × 85/100 = Rs. 3485।",
-      "sec": "Part I · Entomology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Ridger plough'?",
-      "qh": "Seed Science के संदर्भ में 'Ridger plough' के लिए कौन-सा कथन सही है?",
+      "qe": "Which micronutrient deficiency causes 'Whiptail' in cauliflower?",
+      "qh": "Which micronutrient deficiency causes 'Whiptail' in cauliflower?",
       "oe": [
-        "Clostridium pasteurianum is an obligate anaerobic free-living N-fixer; Azotobacter (neutral/alkaline) and Beijerinckia (acidic soils) a",
-        "All Excel formulas start",
-        "Rice blast (Magnaporthe oryzae / Pyricularia oryzae) produces characteristic spindle/eye-shaped leaf spots and destructive neck blast t",
-        "A ridger (double mouldboard) plough throws soil equally to both left and right sides to form ridges and furrows; turn-wrest plough is a"
+        "Boron",
+        "Molybdenum",
+        "Copper",
+        "Iron"
       ],
       "oh": [
-        "Clostridium pasteurianum is an obligate anaerobic free-living N-fixer; Azotobacter (neutral/alkaline) and Beijerinckia (acidic soils) a",
-        "All Excel formulas start",
-        "Rice blast (Magnaporthe oryzae / Pyricularia oryzae) produces characteristic spindle/eye-shaped leaf spots and destructive neck blast t",
-        "A ridger (double mouldboard) plough throws soil equally to both left and right sides to form ridges and furrows; turn-wrest plough is a"
+        "Boron",
+        "Molybdenum",
+        "Copper",
+        "Iron"
       ],
-      "a": 3,
-      "ee": "Verified fact: Ridger plough — A ridger (double mouldboard) plough throws soil equally to both left and right sides to form ridges and furrows; turn-wrest plough is a one-way reversible plough.",
-      "eh": "सत्यापित तथ्य: Ridger plough — A ridger (double mouldboard) plough throws soil equally to both left and right sides to form ridges and furrows; turn-wrest plough is a one-way reversible plough."
+      "a": 1,
+      "ee": "Molybdenum deficiency (especially in acidic soils) causes Whiptail in cauliflower.",
+      "eh": "Molybdenum deficiency (especially in acidic soils) causes Whiptail in cauliflower."
     },
     {
       "qe": "What is the unit digit of (38)^77?",
@@ -327,10 +327,10 @@
       "a": 1,
       "ee": "SP = MP × (100 − 5)/100 = 4400 × 95/100 = Rs. 4180.",
       "eh": "विक्रय मूल्य = 4400 × 95/100 = Rs. 4180।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part I · Agronomy",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Simple Interest on Rs. 2500 at 10% per annum for 4 years.",
       "qh": "Rs. 2500 पर 10% वार्षिक ब्याज की दर से 4 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
@@ -367,7 +367,7 @@
       "a": 3,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 191.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 191।",
-      "sec": "Part I · Plant Physiology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 700 and sold at a discount of 15%. Find its selling price.",
@@ -387,7 +387,7 @@
       "a": 0,
       "ee": "SP = MP × (100 − 15)/100 = 700 × 85/100 = Rs. 595.",
       "eh": "विक्रय मूल्य = 700 × 85/100 = Rs. 595।",
-      "sec": "Part I · Plant Pathology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is 45% of 400?",
@@ -427,10 +427,10 @@
       "a": 1,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 113.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 113।",
-      "sec": "Part I · Genetics & Breeding"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part I · Agronomy",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A grain merchant buys a seed lot for Rs. 2200 and sells it at a profit of 30%. What is the selling price?",
       "qh": "एक बीज व्यापारी Rs. 2200 में बीज खरीदकर 30% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
@@ -490,7 +490,7 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Least Common Multiple (LCM) of 63 and 147.",
       "qh": "63 और 147 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
       "oe": [
@@ -587,7 +587,7 @@
       "a": 3,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 23.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 23।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is 30% of 2600?",
@@ -610,24 +610,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'Fluted roller mechanism'?",
-      "qh": "Soil Science के संदर्भ में 'Fluted roller mechanism' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "What is the unit digit of (3)^85?",
+      "qh": "(3)^85 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "PMFBY caps farmer",
-        "Fluted feed rollers provide accurate, positive metering of free-flowing cereal seeds (wheat, barley, oats) by adjusting the exposed flu",
-        "Time to fruiting in pineapple: Suckers (15–18 months, fastest) < Slips (18–20 months, most uniform) < Crowns (22–24 months, slowest).",
-        "(15/100) × 1000"
+        "6",
+        "8",
+        "3",
+        "9"
       ],
       "oh": [
-        "PMFBY caps farmer",
-        "Fluted feed rollers provide accurate, positive metering of free-flowing cereal seeds (wheat, barley, oats) by adjusting the exposed flu",
-        "Time to fruiting in pineapple: Suckers (15–18 months, fastest) < Slips (18–20 months, most uniform) < Crowns (22–24 months, slowest).",
-        "(15/100) × 1000"
+        "6",
+        "8",
+        "3",
+        "9"
       ],
-      "a": 1,
-      "ee": "Verified fact: Fluted roller mechanism — Fluted feed rollers provide accurate, positive metering of free-flowing cereal seeds (wheat, barley, oats) by adjusting the exposed flute length.",
-      "eh": "सत्यापित तथ्य: Fluted roller mechanism — Fluted feed rollers provide accurate, positive metering of free-flowing cereal seeds (wheat, barley, oats) by adjusting the exposed flute length.",
-      "sec": "Part I · Soil Science"
+      "a": 2,
+      "ee": "Cyclicity of 3 is 4. 85 mod 4 = 1 -> unit digit = 3.",
+      "eh": "इकाई अंक चक्र 4 है -> (3)^85 का इकाई अंक = 3।"
     },
     {
       "qe": "Evaluate the algebraic expression: (36 + 4)² − (36 − 4)².",
@@ -667,7 +667,7 @@
       "a": 1,
       "ee": "SI = (P × R × T)/100 = (17500 × 6 × 5)/100 = Rs. 5250.",
       "eh": "साधारण ब्याज = (17500 × 6 × 5)/100 = Rs. 5250।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Least Common Multiple (LCM) of 24 and 56.",
@@ -687,7 +687,7 @@
       "a": 2,
       "ee": "HCF(24, 56) = 8; LCM = (24 × 56) / 8 = 168.",
       "eh": "LCM = (24 × 56) / 8 = 168।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -810,24 +810,24 @@
       "sec": "Part I · Entomology"
     },
     {
-      "qe": "In Horticulture, which statement accurately describes 'Solar heat seed treatment'?",
-      "qh": "Horticulture के संदर्भ में 'Solar heat seed treatment' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Horticulture",
+      "qe": "In zero-till wheat sown into heavy paddy residue using a Happy Seeder, what is the primary microclimatic mechanism by which surface straw mulch improves grain yield?",
+      "qh": "हैप्पी सीडर से भारी धान पराली में बोई गई शून्य-जुताई गेहूँ में सतही पराली पलवार किस सूक्ष्म-जलवायुवीय तंत्र से दाना उपज बढ़ाती है?",
       "oe": [
-        "Each cell has a unique",
-        "Luthra and Sattar (1934) soaked wheat seed in water for 4 hours in the morning and sun-dried it on a hot summer afternoon to kill dorma",
-        "(30/100) × 650 =",
-        "UV radiation (non-ionizing, 260 nm) forms thymine dimers and is used mainly on pollen/microbes; Gamma rays (Co-60) and X-rays are ioniz"
+        "Accelerates nitrate leaching below root zone",
+        "Doubles soil bulk density in top layer",
+        "Moderates soil temperature and cuts evaporation",
+        "Eliminates need for basal phosphorus fertilizer"
       ],
       "oh": [
-        "Each cell has a unique",
-        "Luthra and Sattar (1934) soaked wheat seed in water for 4 hours in the morning and sun-dried it on a hot summer afternoon to kill dorma",
-        "(30/100) × 650 =",
-        "UV radiation (non-ionizing, 260 nm) forms thymine dimers and is used mainly on pollen/microbes; Gamma rays (Co-60) and X-rays are ioniz"
+        "जड़-क्षेत्र के नीचे नाइट्रेट निक्षालन बढ़ाती है",
+        "ऊपरी परत का मृदा स्थूल घनत्व दोगुना करती है",
+        "मृदा तापमान संतुलित व वाष्पीकरण कम करती है",
+        "आधारभूत फॉस्फोरस उर्वरक की जरूरत हटाती है"
       ],
-      "a": 1,
-      "ee": "Verified fact: Solar heat seed treatment — Luthra and Sattar (1934) soaked wheat seed in water for 4 hours in the morning and sun-dried it on a hot summer afternoon to kill dormant mycelium of Ustilago segetum var. tritici.",
-      "eh": "सत्यापित तथ्य: Solar heat seed treatment — Luthra and Sattar (1934) soaked wheat seed in water for 4 hours in the morning and sun-dried it on a hot summer afternoon to kill dormant mycelium of Ustilago segetum var. tritici.",
-      "sec": "Part I · Horticulture"
+      "a": 2,
+      "ee": "Paddy residue mulch lowers peak afternoon soil temperature by 2–4°C during terminal heat, suppresses Phalaris minor emergence, and conserves soil moisture.",
+      "eh": "पराली पलवार दोपहर के उच्च मृदा तापमान को 2–4°C कम करती है, वाष्पीकरण घटाती है और गेहूँसा खरपतवार का अंकुरण दबाती है।"
     },
     {
       "qe": "Find the Simple Interest on Rs. 3500 at 12% per annum for 5 years.",
@@ -847,7 +847,7 @@
       "a": 3,
       "ee": "SI = (P × R × T)/100 = (3500 × 12 × 5)/100 = Rs. 2100.",
       "eh": "साधारण ब्याज = (3500 × 12 × 5)/100 = Rs. 2100।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A sum of Rs. 1485 is divided between Ram and Shyam in the ratio 4 : 7. Find Ram's share.",
@@ -867,7 +867,7 @@
       "a": 2,
       "ee": "Ram's share = (4/(4+7)) × 1485 = Rs. 540.",
       "eh": "राम का हिस्सा = (4/11) × 1485 = Rs. 540।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Simple Interest on Rs. 7500 at 5% per annum for 4 years.",
@@ -887,27 +887,27 @@
       "a": 2,
       "ee": "SI = (P × R × T)/100 = (7500 × 5 × 4)/100 = Rs. 1500.",
       "eh": "साधारण ब्याज = (7500 × 5 × 4)/100 = Rs. 1500।",
-      "sec": "Part I · Plant Pathology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "What is 'Recirculating Aquaculture System (RAS)'?",
-      "qh": "What is 'Recirculating Aquaculture System (RAS)'?",
+      "qe": "What is 24% of 1000?",
+      "qh": "1000 का 24% कितना होगा?",
       "oe": [
-        "Indoor closed-loop tank system continuously filtering water mechanically and biologically (biofilters + UV/ozone) to reuse 90–99% of water",
-        "Draining pond water into canals every morning",
-        "Deep-sea longline fishing",
-        "Sun-drying marine sardines on beaches"
+        "220",
+        "255",
+        "275",
+        "240"
       ],
       "oh": [
-        "Indoor closed-loop tank system continuously filtering water mechanically and biologically (biofilters + UV/ozone) to reuse 90–99% of water",
-        "Draining pond water into canals every morning",
-        "Deep-sea longline fishing",
-        "Sun-drying marine sardines on beaches"
+        "220",
+        "255",
+        "275",
+        "240"
       ],
-      "a": 0,
-      "ee": "RAS achieves ultra-high stocking density with 90–99% water reuse via mechanical drum filters, nitrifying biofilters, oxygenation, and UV sterilization.",
-      "eh": "RAS achieves ultra-high stocking density with 90–99% water reuse via mechanical drum filters, nitrifying biofilters, oxygenation, and UV sterilization."
+      "a": 3,
+      "ee": "24% of 1000 = (24/100) × 1000 = 240.",
+      "eh": "1000 × 24/100 = 240।"
     },
     {
       "qe": "Find the average of the five numbers: 211, 213, 215, 217, and 219.",
@@ -927,7 +927,7 @@
       "a": 3,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 215.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 215।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -967,7 +967,7 @@
       "a": 2,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 53.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 53।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -1010,24 +1010,24 @@
       "sec": "Part I · Agri Econ / Ext / Engg"
     },
     {
-      "qe": "In Plant Physiology, which statement accurately describes 'One single generation'?",
-      "qh": "Plant Physiology के संदर्भ में 'One single generation' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which phenomenon describes the upward movement of water in tall trees driven by tension created by evaporation from leaf surfaces?",
+      "qh": "पत्ती की सतह से वाष्पोत्सर्जन द्वारा उत्पन्न तनाव के कारण ऊंचे वृक्षों में जल के ऊपर चढ़ने की प्रक्रिया किस सिद्धांत से समझाई जाती है?",
       "oe": [
-        "Vigorous rootstocks like Rough lemon (Citrus jambhiri) promote rapid growth, low TSS, and severe granulation; spraying 2,4-D + lime + Z",
-        "Doubling the chromosomes of haploid embryos (colchicine treatment) produces 100% homozygous doubled haploid lines in a single generatio",
-        "Maize and sorghum possess high levels of benzoxazinone (DIMBOA) and GST enzymes that rapidly metabolize Atrazine into non-toxic hydroxy",
-        ".docx is Word, .xlsx is"
+        "Root pressure only",
+        "Cohesion-Tension theory",
+        "Imbibition theory",
+        "Active ion transport"
       ],
       "oh": [
-        "Vigorous rootstocks like Rough lemon (Citrus jambhiri) promote rapid growth, low TSS, and severe granulation; spraying 2,4-D + lime + Z",
-        "Doubling the chromosomes of haploid embryos (colchicine treatment) produces 100% homozygous doubled haploid lines in a single generatio",
-        "Maize and sorghum possess high levels of benzoxazinone (DIMBOA) and GST enzymes that rapidly metabolize Atrazine into non-toxic hydroxy",
-        ".docx is Word, .xlsx is"
+        "केवल मूल दाब सिद्धांत",
+        "संसंजन-तनाव सिद्धांत (Cohesion-Tension theory)",
+        "अंतःशोषण सिद्धांत",
+        "सक्रिय आयन परिवहन"
       ],
       "a": 1,
-      "ee": "Verified fact: One single generation — Doubling the chromosomes of haploid embryos (colchicine treatment) produces 100% homozygous doubled haploid lines in a single generation, saving 5–6 years.",
-      "eh": "सत्यापित तथ्य: One single generation — Doubling the chromosomes of haploid embryos (colchicine treatment) produces 100% homozygous doubled haploid lines in a single generation, saving 5–6 years.",
-      "sec": "Part I · Plant Physiology"
+      "ee": "Proposed by Dixon and Joly, the Cohesion-Tension theory explains how transpirational pull lifts continuous water columns through xylem vessels.",
+      "eh": "डिक्सन और जॉली द्वारा प्रतिपादित संसंजन-तनाव सिद्धांत बताता है कि वाष्पोत्सर्जन खिंचाव के कारण जाइलम वाहिकाओं में निरंतर जल स्तंभ ऊपर खिंचता है।"
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 3600 and sold at a discount of 10%. Find its selling price.",
@@ -1047,7 +1047,7 @@
       "a": 0,
       "ee": "SP = MP × (100 − 10)/100 = 3600 × 90/100 = Rs. 3240.",
       "eh": "विक्रय मूल्य = 3600 × 90/100 = Rs. 3240।",
-      "sec": "Part I · Horticulture"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -1090,24 +1090,24 @@
       "sec": "Part I · Plant Pathology"
     },
     {
-      "sec": "Part I · Agronomy",
-      "qe": "In Agronomy, which statement accurately describes 'They set seedless fruits without insect pollination'?",
-      "qh": "Agronomy के संदर्भ में 'They set seedless fruits without insect pollination' के लिए कौन-सा कथन सही है?",
+      "qe": "Which pulse crop is known for its ability to grow under receding soil moisture and is commonly called 'Bengal gram'?",
+      "qh": "कौन सी दलहनी फसल कम होती मृदा नमी में उगती है और 'बंगाल चना' के नाम से जानी जाती है?",
       "oe": [
-        "Insect-proof netting (40–50 mesh) excludes pollinators like bees; gynoecious parthenocarpic cucumbers bear 100% female flowers and set",
-        "Glazing (glass/IR-LDPE) is transparent to incoming short-wave solar radiation (400–700 nm PAR) but opaque to outgoing long-wave terrest",
-        "'Essential for' expresses",
-        "IMSCS prescribes"
+        "Chickpea (Cicer arietinum)",
+        "Pigeonpea",
+        "Blackgram",
+        "Greengram"
       ],
       "oh": [
-        "Insect-proof netting (40–50 mesh) excludes pollinators like bees; gynoecious parthenocarpic cucumbers bear 100% female flowers and set",
-        "Glazing (glass/IR-LDPE) is transparent to incoming short-wave solar radiation (400–700 nm PAR) but opaque to outgoing long-wave terrest",
-        "'Essential for' expresses",
-        "IMSCS prescribes"
+        "चना (Cicer arietinum)",
+        "अरहर",
+        "उड़द",
+        "मूँग"
       ],
       "a": 0,
-      "ee": "Verified fact: They set seedless fruits without insect pollination — Insect-proof netting (40–50 mesh) excludes pollinators like bees; gynoecious parthenocarpic cucumbers bear 100% female flowers and set uniform seedless fruits without pollination.",
-      "eh": "सत्यापित तथ्य: They set seedless fruits without insect pollination — Insect-proof netting (40–50 mesh) excludes pollinators like bees; gynoecious parthenocarpic cucumbers bear 100% female flowers and set uniform seedless fruits without pollination."
+      "ee": "Chickpea (Desi 2n=14/16, Kabuli 2n=16) is India's largest pulse crop by production, grown mainly in the Rabi season.",
+      "eh": "चना भारत में उत्पादन की दृष्टि से सबसे प्रमुख रबी दलहनी फसल है।",
+      "sec": "Part I · Agronomy"
     },
     {
       "sec": "Part I · Seed Science",
@@ -1130,24 +1130,24 @@
       "eh": "Carps thrive at DO >=5 ppm (<3 ppm causes stress/gasping), alkaline pH 7.5–8.5 (buffered with agricultural lime), and Secchi depth 30–40 cm (ideal plankton bloom)."
     },
     {
-      "qe": "In Genetics & Breeding, which statement accurately describes 'Frankia symbiosis'?",
-      "qh": "Genetics & Breeding के संदर्भ में 'Frankia symbiosis' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"NDVI = (NIR - Red) / (NIR + Red). Healthy chlorophyll absorbs Red light strongly while leaf mesophyll reflects Near-Infrared (NIR) strongly, giving NDVI va\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"NDVI = (NIR - Red) / (NIR + Red); स्वस्थ क्लोरोफिल लाल प्रकाश अवशोषित और निकट-अवरक्त (NIR) परावर्तित करता है।\"?",
       "oe": [
-        "Frankia is a filamentous actinomycete forming N2-fixing root nodules on non-leguminous woody trees like Casuarina equisetifolia and Aln",
-        "Dr. C.T. Patel",
-        "Bemisia tabaci is the sole vector of Cotton Leaf Curl Virus (CLCuV, a begomovirus) causing vein thickening, upward leaf curling, and en",
-        "Dimitry Neljubow (1901) observed the triple response caused by ethylene gas: reduced stem elongation, radial swelling, and diageotropic"
+        "Shredded citrus peels remain suspended",
+        "Near-Infrared and Red bands",
+        "Fusarium, Curvularia and Phoma",
+        "Two leaves and a terminal bud"
       ],
       "oh": [
-        "Frankia is a filamentous actinomycete forming N2-fixing root nodules on non-leguminous woody trees like Casuarina equisetifolia and Aln",
-        "Dr. C.T. Patel",
-        "Bemisia tabaci is the sole vector of Cotton Leaf Curl Virus (CLCuV, a begomovirus) causing vein thickening, upward leaf curling, and en",
-        "Dimitry Neljubow (1901) observed the triple response caused by ethylene gas: reduced stem elongation, radial swelling, and diageotropic"
+        "कटे नींबू छिलके निलंबित रहते हैं",
+        "निकट-अवरक्त और लाल बैंड",
+        "फ्यूजेरियम, कर्वेलेरिया और फोमा",
+        "दो कोमल पत्तियाँ और एक कली"
       ],
-      "a": 0,
-      "ee": "Verified fact: Frankia symbiosis — Frankia is a filamentous actinomycete forming N2-fixing root nodules on non-leguminous woody trees like Casuarina equisetifolia and Alnus.",
-      "eh": "सत्यापित तथ्य: Frankia symbiosis — Frankia is a filamentous actinomycete forming N2-fixing root nodules on non-leguminous woody trees like Casuarina equisetifolia and Alnus.",
-      "sec": "Part I · Genetics & Breeding"
+      "a": 1,
+      "ee": "Verified concept: Near-Infrared and Red bands — NDVI = (NIR - Red) / (NIR + Red). Healthy chlorophyll absorbs Red light strongly while leaf mesophyll reflects Near-Infrared (NIR) strongly, giving NDVI values from +0.6 to +0.9.",
+      "eh": "सत्यापित तथ्य: निकट-अवरक्त और लाल बैंड — NDVI = (NIR - Red) / (NIR + Red); स्वस्थ क्लोरोफिल लाल प्रकाश अवशोषित और निकट-अवरक्त (NIR) परावर्तित करता है।"
     },
     {
       "qe": "Evaluate the algebraic expression: (31 + 19)² − (31 − 19)².",
@@ -1170,7 +1170,7 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the average of the five numbers: 43, 45, 47, 49, and 51.",
       "qh": "पाँच संख्याओं 43, 45, 47, 49 और 51 का औसत ज्ञात कीजिए।",
       "oe": [
@@ -1207,7 +1207,7 @@
       "a": 0,
       "ee": "SI = (P × R × T)/100 = (13000 × 9 × 6)/100 = Rs. 7020.",
       "eh": "साधारण ब्याज = (13000 × 9 × 6)/100 = Rs. 7020।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Simple Interest on Rs. 13000 at 8% per annum for 6 years.",
@@ -1227,7 +1227,7 @@
       "a": 0,
       "ee": "SI = (P × R × T)/100 = (13000 × 8 × 6)/100 = Rs. 6240.",
       "eh": "साधारण ब्याज = (13000 × 8 × 6)/100 = Rs. 6240।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A sum of Rs. 945 is divided between Ram and Shyam in the ratio 2 : 5. Find Ram's share.",
@@ -1247,7 +1247,7 @@
       "a": 2,
       "ee": "Ram's share = (2/(2+5)) × 945 = Rs. 270.",
       "eh": "राम का हिस्सा = (2/7) × 945 = Rs. 270।",
-      "sec": "Part I · Plant Pathology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Evaluate the algebraic expression: (30 + 25)² − (30 − 25)².",
@@ -1290,23 +1290,23 @@
       "sec": "Part I · Entomology"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'Pseudotracheae'?",
-      "qh": "Soil Science के संदर्भ में 'Pseudotracheae' के लिए कौन-सा कथन सही है?",
+      "qe": "Which soil property is measured directly by a hydrometer or pipette method?",
+      "qh": "हाइड्रोमीटर या पिपेट विधि द्वारा मृदा का कौन सा गुण सीधे मापा जाता है?",
       "oe": [
-        "Subbiah & Asija (1956) uses alkaline 0.32% KMnO4 + 2.5% NaOH to oxidize easily mineralizable organic N to NH3; Kjeldahl measures total ",
-        "Ctrl + S saves the",
-        "Raw coastal cocopeat contains high Na⁺, K⁺, and Cl⁻ (EC > 3–5 dS/m); washing and Ca(NO3)2 buffering lowers EC below 0.5 dS/m and displa",
-        "Houseflies regurgitate saliva to liquefy solid food and draw it up through capillary grooves called pseudotracheae on the spongy labell"
+        "Soil texture (particle size distribution)",
+        "Soil pH",
+        "Organic carbon",
+        "Bulk density"
       ],
       "oh": [
-        "Subbiah & Asija (1956) uses alkaline 0.32% KMnO4 + 2.5% NaOH to oxidize easily mineralizable organic N to NH3; Kjeldahl measures total ",
-        "Ctrl + S saves the",
-        "Raw coastal cocopeat contains high Na⁺, K⁺, and Cl⁻ (EC > 3–5 dS/m); washing and Ca(NO3)2 buffering lowers EC below 0.5 dS/m and displa",
-        "Houseflies regurgitate saliva to liquefy solid food and draw it up through capillary grooves called pseudotracheae on the spongy labell"
+        "मृदा गठन (कण आकार वितरण)",
+        "मृदा pH",
+        "कार्बनिक कार्बन",
+        "स्थूल घनत्व"
       ],
-      "a": 3,
-      "ee": "Verified fact: Pseudotracheae — Houseflies regurgitate saliva to liquefy solid food and draw it up through capillary grooves called pseudotracheae on the spongy labellum.",
-      "eh": "सत्यापित तथ्य: Pseudotracheae — Houseflies regurgitate saliva to liquefy solid food and draw it up through capillary grooves called pseudotracheae on the spongy labellum.",
+      "a": 0,
+      "ee": "Both Bouyoucos hydrometer and international pipette methods rely on Stokes' law to quantify sand, silt, and clay fractions.",
+      "eh": "हाइड्रोमीटर और पिपेट विधियाँ स्टोक्स के नियम पर आधारित होकर बालू, सिल्ट व क्ले का अनुपात मापती हैं।",
       "sec": "Part I · Soil Science"
     },
     {
@@ -1347,7 +1347,7 @@
       "a": 3,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 199.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 199।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -1407,7 +1407,7 @@
       "a": 0,
       "ee": "SI = (P × R × T)/100 = (13000 × 8 × 3)/100 = Rs. 3120.",
       "eh": "साधारण ब्याज = (13000 × 8 × 3)/100 = Rs. 3120।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Select the related number from the given alternatives: 5 : 26 :: 29 : ?",

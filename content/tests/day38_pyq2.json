@@ -50,24 +50,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "[Reasoning — Floor Puzzle] Five NABARD officers — P, Q, R, S, and T — live on floors 1 (bottom) to 5 (top). R lives on Floor 4. P lives immediately above S. T lives on Floor 1. Who lives on Floor 5?",
-      "qh": "[Reasoning — Floor Puzzle] Five NABARD officers — P, Q, R, S, and T — live on floors 1 (bottom) to 5 (top). R lives on Floor 4. P lives immediately above S. T lives on Floor 1. Who lives on Floor 5?",
+      "qe": "An agricultural sprayer is marked at Rs. 800 and sold at a discount of 30%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 800 है और इसे 30% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "Q",
-        "R",
-        "S",
-        "T"
+        "Rs. 530",
+        "Rs. 600",
+        "Rs. 560",
+        "Rs. 650"
       ],
       "oh": [
-        "Q",
-        "R",
-        "S",
-        "T"
+        "Rs. 530",
+        "Rs. 600",
+        "Rs. 560",
+        "Rs. 650"
       ],
-      "a": 0,
-      "ee": "T=1 and R=4 leave floors 2, 3, and 5. Since P is immediately above S, they occupy the only adjacent pair (S=2, P=3), placing Q uniquely on Floor 5.",
-      "eh": "T=1 and R=4 leave floors 2, 3, and 5. Since P is immediately above S, they occupy the only adjacent pair (S=2, P=3), placing Q uniquely on Floor 5."
+      "a": 2,
+      "ee": "SP = MP × (100 − 30)/100 = 800 × 70/100 = Rs. 560.",
+      "eh": "विक्रय मूल्य = 800 × 70/100 = Rs. 560।",
+      "sec": "Part II · Static GK"
     },
     {
       "qe": "Complete the number series: 11, 27, 59, 123, 251, ?",

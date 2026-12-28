@@ -470,24 +470,24 @@
       "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "In NABARD ARD & Rural Development, which statement accurately describes 'NEP 2020'?",
-      "qh": "In NABARD ARD & Rural Development, which statement accurately describes 'NEP 2020'?",
+      "qe": "What is the unit digit of (8)^83?",
+      "qh": "(8)^83 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "12+ Guaranteed Marks Before Touching",
-        "5+3+3+4 structure; 100% School GER by 2030; 50% Higher",
-        "Shishu (≤₹50k), Kishore (>₹50k–₹5L), Tarun (>₹5L–₹10L), and Tarun",
-        "10 m | Wheat/Rice: 10 m"
+        "4",
+        "6",
+        "2",
+        "1"
       ],
       "oh": [
-        "12+ Guaranteed Marks Before Touching",
-        "5+3+3+4 structure; 100% School GER by 2030; 50% Higher",
-        "Shishu (≤₹50k), Kishore (>₹50k–₹5L), Tarun (>₹5L–₹10L), and Tarun",
-        "10 m | Wheat/Rice: 10 m"
+        "4",
+        "6",
+        "2",
+        "1"
       ],
-      "a": 1,
-      "ee": "Verified fact: NEP 2020 — 5+3+3+4 structure; 100% School GER by 2030; 50% Higher",
-      "eh": "Verified fact: NEP 2020 — 5+3+3+4 structure; 100% School GER by 2030; 50% Higher"
+      "a": 2,
+      "ee": "Cyclicity of 8 is 4. 83 mod 4 = 3 -> unit digit = 2.",
+      "eh": "इकाई अंक चक्र 4 है -> (8)^83 का इकाई अंक = 2।",
+      "sec": "Part II · Static GK"
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 1400 and sold at a discount of 25%. Find its selling price.",

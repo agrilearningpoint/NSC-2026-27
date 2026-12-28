@@ -47,27 +47,27 @@
       "a": 0,
       "ee": "HCF(24, 30) = 6; LCM = (24 × 30) / 6 = 120.",
       "eh": "LCM = (24 × 30) / 6 = 120।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Prevents homoeologous chromosome pairing'?",
-      "qh": "Agronomy के संदर्भ में 'Prevents homoeologous chromosome pairing' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "Which herbicide is classified as a selective, pre-emergence herbicide widely recommended for weed control in soybean and pulses?",
+      "qh": "कौन-सा शाकनाशी एक चयनात्मक एवं पूर्व-उद्भव (pre-emergence) शाकनाशी है, जिसकी अनुशंसा सोयाबीन और दलहनी फसलों में खरपतवार नियंत्रण के लिए की जाती है?",
       "oe": [
-        "Keeping the field weed-free during the first 1/4th to 1/3rd of crop duration (typically 15–45 DAS) prevents the bulk of economic yield ",
-        "Stubble mulch tillage undercuts weed roots with sweep/blade implements while keeping crop residues upright on the surface to reduce win",
-        "Ph1 (Pairing homoeologous 1 on 5BL) suppresses pairing between related A, B, and D chromosomes so bread wheat forms 21 regular bivalent",
-        "PEP carboxylase has ultra-high affinity for HCO3− (CO2) and zero oxygenase activity, pumping high CO2 into bundle sheath cells around R"
+        "Glyphosate",
+        "Paraquat",
+        "2,4-D ethyl ester",
+        "Pendimethalin"
       ],
       "oh": [
-        "Keeping the field weed-free during the first 1/4th to 1/3rd of crop duration (typically 15–45 DAS) prevents the bulk of economic yield ",
-        "Stubble mulch tillage undercuts weed roots with sweep/blade implements while keeping crop residues upright on the surface to reduce win",
-        "Ph1 (Pairing homoeologous 1 on 5BL) suppresses pairing between related A, B, and D chromosomes so bread wheat forms 21 regular bivalent",
-        "PEP carboxylase has ultra-high affinity for HCO3− (CO2) and zero oxygenase activity, pumping high CO2 into bundle sheath cells around R"
+        "ग्लाइफोसेट",
+        "पैराक्वाट",
+        "2,4-डी एथिल एस्टर",
+        "पेंडीमेथालिन"
       ],
-      "a": 2,
-      "ee": "Verified fact: Prevents homoeologous chromosome pairing — Ph1 (Pairing homoeologous 1 on 5BL) suppresses pairing between related A, B, and D chromosomes so bread wheat forms 21 regular bivalents like a diploid.",
-      "eh": "सत्यापित तथ्य: Prevents homoeologous chromosome pairing — Ph1 (Pairing homoeologous 1 on 5BL) suppresses pairing between related A, B, and D chromosomes so bread wheat forms 21 regular bivalents like a diploid.",
-      "sec": "Part I · Agronomy"
+      "a": 3,
+      "ee": "Pendimethalin (a dinitroaniline) is a selective pre-emergence herbicide effective against annual grasses and certain broadleaf weeds in soybean and pulses.",
+      "eh": "पेंडीमेथालिन (डाइनाइट्रोएनिलिन समूह) एक चयनात्मक पूर्व-उद्भव शाकनाशी है जो सोयाबीन व दलहनी फसलों में वार्षिक घासों तथा कुछ चौड़ी पत्ती वाले खरपतवारों को नियंत्रित करता है।"
     },
     {
       "qe": "Find the average of the five numbers: 117, 119, 121, 123, and 125.",
@@ -87,7 +87,7 @@
       "a": 0,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 121.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 121।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Least Common Multiple (LCM) of 63 and 147.",
@@ -107,10 +107,10 @@
       "a": 3,
       "ee": "HCF(63, 147) = 21; LCM = (63 × 147) / 21 = 441.",
       "eh": "LCM = (63 × 147) / 21 = 441।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "An agricultural sprayer is marked at Rs. 3800 and sold at a discount of 15%. Find its selling price.",
       "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 3800 है और इसे 15% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
@@ -147,7 +147,7 @@
       "a": 1,
       "ee": "SI = (P × R × T)/100 = (8000 × 10 × 4)/100 = Rs. 3200.",
       "eh": "साधारण ब्याज = (8000 × 10 × 4)/100 = Rs. 3200।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Plant Pathology",
@@ -187,7 +187,7 @@
       "a": 2,
       "ee": "SP = CP × (100 + 5)/100 = 2500 × 105/100 = Rs. 2625.",
       "eh": "SP = 2500 × 105/100 = Rs. 2625।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Plant Physiology",
@@ -247,7 +247,7 @@
       "a": 3,
       "ee": "SP = MP × (100 − 30)/100 = 3800 × 70/100 = Rs. 2660.",
       "eh": "विक्रय मूल्य = 3800 × 70/100 = Rs. 2660।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the average of the five numbers: 233, 234, 235, 236, and 237.",
@@ -267,7 +267,7 @@
       "a": 2,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 235.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 235।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 4500 and sells it at a profit of 16%. What is the selling price?",
@@ -287,7 +287,7 @@
       "a": 0,
       "ee": "SP = CP × (100 + 16)/100 = 4500 × 116/100 = Rs. 5220.",
       "eh": "SP = 4500 × 116/100 = Rs. 5220।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is the unit digit of (37)^17?",
@@ -347,7 +347,7 @@
       "a": 1,
       "ee": "Ram's share = (5/(5+7)) × 1620 = Rs. 675.",
       "eh": "राम का हिस्सा = (5/12) × 1620 = Rs. 675।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -407,27 +407,27 @@
       "a": 2,
       "ee": "SP = CP × (100 + 40)/100 = 2300 × 140/100 = Rs. 3220.",
       "eh": "SP = 2300 × 140/100 = Rs. 3220।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Agri Econ / Ext / Engg, which statement accurately describes 'oryzae'?",
-      "qh": "Agri Econ / Ext / Engg के संदर्भ में 'oryzae' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Among the major soil microbial groups, which group has the highest total biomass per hectare in arable soils and dominates organic matter decomposition under acidic conditions (pH < 5.5)?",
+      "qh": "प्रमुख मृदा सूक्ष्मजीव समूहों में से किस समूह का प्रति हेक्टेयर कुल जैवभार सर्वाधिक होता है और अम्लीय मृदाओं (pH < 5.5) में अपघटन पर वर्चस्व रहता है?",
       "oe": [
-        "'Essential for' expresses",
-        "Xanthomonas oryzae",
-        "Bar-eye in Drosophila results from tandem duplication of the 16A region on the X-chromosome (position effect).",
-        "(20/100) × 550 ="
+        "Bacteria",
+        "Fungi",
+        "Actinomycetes",
+        "Protozoa"
       ],
       "oh": [
-        "'Essential for' expresses",
-        "Xanthomonas oryzae",
-        "Bar-eye in Drosophila results from tandem duplication of the 16A region on the X-chromosome (position effect).",
-        "(20/100) × 550 ="
+        "जीवाणु (बैक्टीरिया)",
+        "कवक (फंजाई)",
+        "एक्टिनोमाइसीट्स",
+        "प्रोटोजोआ"
       ],
       "a": 1,
-      "ee": "Verified fact: oryzae — Xanthomonas oryzae",
-      "eh": "सत्यापित तथ्य: oryzae — Xanthomonas oryzae",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "ee": "Bacteria are highest in population numbers, whereas Fungi have the highest total biomass (especially in forest/acidic soils pH < 5.5) and degrade recalcitrant lignin/cellulose.",
+      "eh": "संख्या में जीवाणु सर्वाधिक होते हैं, परंतु कुल जैवभार (Biomass) में कवक सर्वाधिक होते हैं और अम्लीय मृदाओं (pH < 5.5) में अपघटन में प्रमुख भूमिका निभाते हैं।"
     },
     {
       "qe": "What is the unit digit of (22)^18?",
@@ -507,7 +507,7 @@
       "a": 0,
       "ee": "SP = MP × (100 − 12)/100 = 2700 × 88/100 = Rs. 2376.",
       "eh": "विक्रय मूल्य = 2700 × 88/100 = Rs. 2376।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Evaluate the algebraic expression: (34 + 30)² − (34 − 30)².",
@@ -547,7 +547,7 @@
       "a": 1,
       "ee": "SP = CP × (100 + 20)/100 = 4300 × 120/100 = Rs. 5160.",
       "eh": "SP = 4300 × 120/100 = Rs. 5160।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Horticulture",
@@ -570,24 +570,24 @@
       "eh": "500 × 35/100 = 175।"
     },
     {
-      "qe": "In Genetics & Breeding, which statement accurately describes 'Indole-3-butyric acid'?",
-      "qh": "Genetics & Breeding के संदर्भ में 'Indole-3-butyric acid' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "A 50 cm deep root-zone soil layer has a Field Capacity of 28%, Permanent Wilting Point of 12% (gravimetric basis), and a Bulk Density of 1.50 g/cm³. Calculate its Available Water Capacity in cm:",
+      "qh": "50 सेमी गहरी जड़-क्षेत्र मृदा परत की क्षेत्र क्षमता 28%, स्थायी म्लानि बिंदु 12% (भार आधार पर) और स्थूल घनत्व 1.50 g/cm³ है। उपलब्ध जल क्षमता (सेमी में) ज्ञात करें:",
       "oe": [
-        "(30/100) × 900 =",
-        "IBA (Indole-3-butyric acid) is the most effective rooting hormone because it resists enzymatic degradation by IAA oxidase and remains l",
-        "For shallow-rooted arable crops, soil is sampled at 0–15 cm (plough layer); for deep-rooted crops like sugarcane/cotton 0–30 cm; for or",
-        "IMSCS prescribes 10"
+        "8.0 cm",
+        "12.0 cm",
+        "16.0 cm",
+        "21.0 cm"
       ],
       "oh": [
-        "(30/100) × 900 =",
-        "IBA (Indole-3-butyric acid) is the most effective rooting hormone because it resists enzymatic degradation by IAA oxidase and remains l",
-        "For shallow-rooted arable crops, soil is sampled at 0–15 cm (plough layer); for deep-rooted crops like sugarcane/cotton 0–30 cm; for or",
-        "IMSCS prescribes 10"
+        "8.0 सेमी",
+        "12.0 सेमी",
+        "16.0 सेमी",
+        "21.0 सेमी"
       ],
       "a": 1,
-      "ee": "Verified fact: Indole-3-butyric acid — IBA (Indole-3-butyric acid) is the most effective rooting hormone because it resists enzymatic degradation by IAA oxidase and remains localized at the cut base.",
-      "eh": "सत्यापित तथ्य: Indole-3-butyric acid — IBA (Indole-3-butyric acid) is the most effective rooting hormone because it resists enzymatic degradation by IAA oxidase and remains localized at the cut base.",
-      "sec": "Part I · Genetics & Breeding"
+      "ee": "Available Water Depth = [(FC − PWP) / 100] × BD × Depth = [(28 − 12) / 100] × 1.50 × 50 = 0.16 × 75 = 12.0 cm (120 mm).",
+      "eh": "उपलब्ध जल गहराई = [(FC − PWP) / 100] × BD × गहराई = (16 / 100) × 1.50 × 50 = 12.0 सेमी (120 मिमी)।"
     },
     {
       "sec": "Part I · Agri Econ / Ext / Engg",
@@ -627,7 +627,7 @@
       "a": 1,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 89.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 89।",
-      "sec": "Part I · Genetics & Breeding"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the average of the five numbers: 150, 152, 154, 156, and 158.",
@@ -647,7 +647,7 @@
       "a": 0,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 154.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 154।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -727,7 +727,7 @@
       "a": 1,
       "ee": "Ram's share = (3/(3+8)) × 495 = Rs. 135.",
       "eh": "राम का हिस्सा = (3/11) × 495 = Rs. 135।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the average of the five numbers: 214, 219, 224, 229, and 234.",
@@ -747,7 +747,7 @@
       "a": 0,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 224.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 224।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is 18% of 800?",
@@ -787,7 +787,7 @@
       "a": 1,
       "ee": "SI = (P × R × T)/100 = (9000 × 8 × 3)/100 = Rs. 2160.",
       "eh": "साधारण ब्याज = (9000 × 8 × 3)/100 = Rs. 2160।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 71 m long and 28 m wide. What is its area (in sq. m)?",
@@ -827,7 +827,7 @@
       "a": 3,
       "ee": "SI = (P × R × T)/100 = (7000 × 7 × 4)/100 = Rs. 1960.",
       "eh": "साधारण ब्याज = (7000 × 7 × 4)/100 = Rs. 1960।",
-      "sec": "Part I · Plant Physiology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Simple Interest on Rs. 17000 at 5% per annum for 6 years.",
@@ -847,7 +847,7 @@
       "a": 3,
       "ee": "SI = (P × R × T)/100 = (17000 × 5 × 6)/100 = Rs. 5100.",
       "eh": "साधारण ब्याज = (17000 × 5 × 6)/100 = Rs. 5100।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -890,24 +890,24 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "qe": "In Genetics & Breeding, which statement accurately describes 'Clubbed antennae and diurnal habit'?",
-      "qh": "Genetics & Breeding के संदर्भ में 'Clubbed antennae and diurnal habit' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "During which substage of Prophase I in meiosis does crossing over between non-sister chromatids occur?",
+      "qh": "अर्धसूत्री विभाजन की प्रोफेज I की किस उप-अवस्था में असहोदर क्रोमैटिड के बीच जीन विनिमय (crossing over) होता है?",
       "oe": [
-        "Butterflies are mostly diurnal with slender bodies, clubbed (clavate) antennae, and wings held vertically at rest; moths are mostly noc",
-        "Break-Even Output = Total Fixed Cost (TFC) / (Price per unit − Variable Cost per unit). The denominator (P − AVC) is the contribution m",
-        "TP (small), BP /",
-        "Seed Control Order"
+        "Pachytene",
+        "Zygotene",
+        "Leptotene",
+        "Diakinesis"
       ],
       "oh": [
-        "Butterflies are mostly diurnal with slender bodies, clubbed (clavate) antennae, and wings held vertically at rest; moths are mostly noc",
-        "Break-Even Output = Total Fixed Cost (TFC) / (Price per unit − Variable Cost per unit). The denominator (P − AVC) is the contribution m",
-        "TP (small), BP /",
-        "Seed Control Order"
+        "पैकीटीन",
+        "जाइगोटीन",
+        "लेप्टोटीन",
+        "डायाकाइनेसिस"
       ],
       "a": 0,
-      "ee": "Verified fact: Clubbed antennae and diurnal habit — Butterflies are mostly diurnal with slender bodies, clubbed (clavate) antennae, and wings held vertically at rest; moths are mostly nocturnal with pectinate/filiform antennae and frenulum.",
-      "eh": "सत्यापित तथ्य: Clubbed antennae and diurnal habit — Butterflies are mostly diurnal with slender bodies, clubbed (clavate) antennae, and wings held vertically at rest; moths are mostly nocturnal with pectinate/filiform antennae and frenulum.",
-      "sec": "Part I · Genetics & Breeding"
+      "ee": "Crossing over occurs at the pachytene stage via recombination nodules when homologous chromosomes are fully paired as bivalents (tetrads).",
+      "eh": "पैकीटीन अवस्था में समजात गुणसूत्रों के जोड़े बनने के बाद पुनर्संयोजन नोड्यूल्स द्वारा जीन विनिमय (क्रॉसिंग ओवर) संपन्न होता है।"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 3300 and sells it at a profit of 40%. What is the selling price?",
@@ -927,7 +927,7 @@
       "a": 2,
       "ee": "SP = CP × (100 + 40)/100 = 3300 × 140/100 = Rs. 4620.",
       "eh": "SP = 3300 × 140/100 = Rs. 4620।",
-      "sec": "Part I · Plant Physiology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 1900 and sells it at a profit of 16%. What is the selling price?",
@@ -947,7 +947,7 @@
       "a": 1,
       "ee": "SP = CP × (100 + 16)/100 = 1900 × 116/100 = Rs. 2204.",
       "eh": "SP = 1900 × 116/100 = Rs. 2204।",
-      "sec": "Part I · Horticulture"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 42 m long and 31 m wide. What is its area (in sq. m)?",
@@ -970,24 +970,24 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "qe": "In Entomology, which statement accurately describes 'Recessive epistasis'?",
-      "qh": "Entomology के संदर्भ में 'Recessive epistasis' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Entomology",
+      "qe": "In cooperative movement history in India, the first Cooperative Credit Societies Act—giving legal recognition to rural credit cooperatives—was enacted in:",
+      "qh": "भारत में सहकारिता आंदोलन के इतिहास में ग्रामीण ऋण सहकारी समितियों को कानूनी मान्यता देने वाला प्रथम 'सहकारी ऋण समिति अधिनियम' किस वर्ष पारित किया गया था?",
       "oe": [
-        "A rotavator (rotary tiller) driven by tractor PTO pulverizes soil, incorporates crop residue/green manure, and prepares a ready seedbed",
-        "Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of allel",
-        "Intermediate class",
-        "IMSCS prescribes"
+        "1935",
+        "1912",
+        "1919",
+        "1904"
       ],
       "oh": [
-        "A rotavator (rotary tiller) driven by tractor PTO pulverizes soil, incorporates crop residue/green manure, and prepares a ready seedbed",
-        "Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of allel",
-        "Intermediate class",
-        "IMSCS prescribes"
+        "1935",
+        "1912",
+        "1919",
+        "1904"
       ],
-      "a": 1,
-      "ee": "Verified fact: Recessive epistasis — Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of alleles at the second locus.",
-      "eh": "सत्यापित तथ्य: Recessive epistasis — Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of alleles at the second locus.",
-      "sec": "Part I · Entomology"
+      "a": 3,
+      "ee": "The Cooperative Credit Societies Act, 1904 (based on Edward Law Committee) launched India's formal cooperative movement; the 1912 Act later allowed non-credit and federal societies.",
+      "eh": "सहकारी ऋण समिति अधिनियम, 1904 (एडवर्ड लॉ समिति) से भारत में औपचारिक सहकारिता आंदोलन शुरू हुआ; 1912 के अधिनियम में गैर-ऋण समितियाँ भी शामिल हुईं।"
     },
     {
       "qe": "Find the average of the five numbers: 214, 216, 218, 220, and 222.",
@@ -1007,7 +1007,7 @@
       "a": 3,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 218.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 218।",
-      "sec": "Part I · Plant Pathology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -1090,24 +1090,24 @@
       "sec": "Part I · Plant Pathology"
     },
     {
-      "qe": "In Plant Pathology, which statement accurately describes 'Al3+ > Ca2+ > Mg2+ > K+ > Na+'?",
-      "qh": "Plant Pathology के संदर्भ में 'Al3+ > Ca2+ > Mg2+ > K+ > Na+' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Plant Pathology",
+      "qe": "Which distinguishing parameter forms the primary basis of ICAR–NBSS&LUP's 20 Agro-Ecological Regions (AERs) of India?",
+      "qh": "ICAR–NBSS&LUP के 20 कृषि-पारिस्थितिक क्षेत्रों (AER) का मुख्य आधार कौन सा पैरामीटर है?",
       "oe": [
-        "Proportion of complete homozygotes in Fn = [(2^(n-1) - 1) / 2^(n-1)]^m. For n=3 (F3) and m=2 genes: (3/4)^2 = 9/16 = 56.25%.",
-        "Each letter shifts +1",
-        "(15/100) × 750 =",
-        "Higher valence and smaller hydrated radius increase adsorption strength: Al3+ > H+ > Ca2+ > Mg2+ > K+ ≈ NH4+ > Na+."
+        "Annual rainfall and elevation",
+        "Soil, bioclimate and Length of Growing Period",
+        "Canal command area and soil pH",
+        "Cropping intensity and state boundaries"
       ],
       "oh": [
-        "Proportion of complete homozygotes in Fn = [(2^(n-1) - 1) / 2^(n-1)]^m. For n=3 (F3) and m=2 genes: (3/4)^2 = 9/16 = 56.25%.",
-        "Each letter shifts +1",
-        "(15/100) × 750 =",
-        "Higher valence and smaller hydrated radius increase adsorption strength: Al3+ > H+ > Ca2+ > Mg2+ > K+ ≈ NH4+ > Na+."
+        "वार्षिक वर्षा और ऊँचाई",
+        "मृदा, जैव-जलवायु और वृद्धि अवधि (LGP)",
+        "नहर सिंचित क्षेत्र और मृदा pH",
+        "फसल सघनता और राज्य सीमाएँ"
       ],
-      "a": 3,
-      "ee": "Verified fact: Al3+ > Ca2+ > Mg2+ > K+ > Na+ — Higher valence and smaller hydrated radius increase adsorption strength: Al3+ > H+ > Ca2+ > Mg2+ > K+ ≈ NH4+ > Na+.",
-      "eh": "सत्यापित तथ्य: Al3+ > Ca2+ > Mg2+ > K+ > Na+ — Higher valence and smaller hydrated radius increase adsorption strength: Al3+ > H+ > Ca2+ > Mg2+ > K+ ≈ NH4+ > Na+.",
-      "sec": "Part I · Plant Pathology"
+      "a": 1,
+      "ee": "NBSS&LUP (Nagpur) delineates 20 AERs and 60 AESRs using physiography, soils, bioclimate, and Length of Growing Period (LGP).",
+      "eh": "NBSS&LUP (नागपुर) ने भू-आकृति, मृदा, जैव-जलवायु और LGP के आधार पर 20 AER व 60 AESR निर्धारित किए हैं।"
     },
     {
       "qe": "Find the average of the five numbers: 35, 38, 41, 44, and 47.",
@@ -1127,7 +1127,7 @@
       "a": 1,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 41.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 41।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the average of the five numbers: 34, 35, 36, 37, and 38.",
@@ -1147,7 +1147,7 @@
       "a": 1,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 36.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 36।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 92 m long and 55 m wide. What is its area (in sq. m)?",
@@ -1170,24 +1170,24 @@
       "sec": "Part I · Horticulture"
     },
     {
-      "qe": "In Plant Physiology, which statement accurately describes 'Only ATP (no NADPH or O2)'?",
-      "qh": "Plant Physiology के संदर्भ में 'Only ATP (no NADPH or O2)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which dwarfing rootstock is the cornerstone of modern high-density apple orcharding worldwide, reducing tree vigor to about 25–30% of standard seedling size?",
+      "qh": "कौन सा बौना मूलवृंत विश्वभर में आधुनिक सघन सेब बागवानी का आधार है, जो वृक्ष का आकार मानक बीजू पौधे का लगभग 25–30% रखता है?",
       "oe": [
-        "Water-soluble phenolics (catechol and protocatechuic acid) diffuse from coloured outer onion scales and inhibit spore germination of Co",
-        "UN declared 2023 as",
-        "Cyclic electron flow (P700 -> FRS -> Fd -> Cyt b6f -> PC -> P700) generates a proton gradient for ATP synthesis only; neither water spl",
-        "A rotavator (rotary tiller) driven by tractor PTO pulverizes soil, incorporates crop residue/green manure, and prepares a ready seedbed"
+        "M-9 (Malling 9)",
+        "M-25 (Malling 25)",
+        "Antonovka seedling",
+        "Crab apple stock"
       ],
       "oh": [
-        "Water-soluble phenolics (catechol and protocatechuic acid) diffuse from coloured outer onion scales and inhibit spore germination of Co",
-        "UN declared 2023 as",
-        "Cyclic electron flow (P700 -> FRS -> Fd -> Cyt b6f -> PC -> P700) generates a proton gradient for ATP synthesis only; neither water spl",
-        "A rotavator (rotary tiller) driven by tractor PTO pulverizes soil, incorporates crop residue/green manure, and prepares a ready seedbed"
+        "M-9 (मॉलिंग 9)",
+        "M-25 (मॉलिंग 25)",
+        "एंटोनोव्का बीजू",
+        "क्रैब एप्पल स्टॉक"
       ],
-      "a": 2,
-      "ee": "Verified fact: Only ATP (no NADPH or O2) — Cyclic electron flow (P700 -> FRS -> Fd -> Cyt b6f -> PC -> P700) generates a proton gradient for ATP synthesis only; neither water splitting (O2) nor NADP+ reduction occurs.",
-      "eh": "सत्यापित तथ्य: Only ATP (no NADPH or O2) — Cyclic electron flow (P700 -> FRS -> Fd -> Cyt b6f -> PC -> P700) generates a proton gradient for ATP synthesis only; neither water splitting (O2) nor NADP+ reduction occurs.",
-      "sec": "Part I · Plant Physiology"
+      "a": 0,
+      "ee": "M-9 (and M-27 ultra-dwarf) are classic dwarfing apple rootstocks enabling 1,000–3,000 trees/ha on trellis support; M-25 and Antonovka are vigorous rootstocks.",
+      "eh": "M-9 (और अति-बौना M-27) सेब के प्रमुख बौने मूलवृंत हैं जो सघन बागवानी में प्रयुक्त होते हैं; M-25 व एंटोनोव्का प्रबल मूलवृंत हैं।"
     },
     {
       "qe": "Find the Simple Interest on Rs. 3500 at 15% per annum for 6 years.",
@@ -1207,7 +1207,7 @@
       "a": 3,
       "ee": "SI = (P × R × T)/100 = (3500 × 15 × 6)/100 = Rs. 3150.",
       "eh": "साधारण ब्याज = (3500 × 15 × 6)/100 = Rs. 3150।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is the unit digit of (32)^64?",
@@ -1267,27 +1267,27 @@
       "a": 3,
       "ee": "SP = CP × (100 + 35)/100 = 4300 × 135/100 = Rs. 5805.",
       "eh": "SP = 4300 × 135/100 = Rs. 5805।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Directly toward the sun'?",
-      "qh": "Agronomy के संदर्भ में 'Directly toward the sun' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "The term 'zero tillage' in wheat cultivation primarily aims to conserve soil moisture and reduce the turnaround time after which preceding crop?",
+      "qh": "गेहूं की खेती में 'शून्य जुताई' (zero tillage) का मुख्य उद्देश्य मृदा नमी संरक्षण और किस पूर्ववर्ती फसल के बाद बुवाई के अंतराल समय को कम करना है?",
       "oe": [
-        "The glossa (part of the labium) forms a hairy retractable tongue tipped by a spoon-like flabellum that laps nectar inside a tube formed",
-        "(15/100) × 750 =",
-        "Consecutive differences",
-        "In the waggle dance (for food >100 m away), straight upward means fly directly toward the sun's azimuth; downward means away from the s"
+        "Rice",
+        "Sugarcane",
+        "Cotton",
+        "Groundnut"
       ],
       "oh": [
-        "The glossa (part of the labium) forms a hairy retractable tongue tipped by a spoon-like flabellum that laps nectar inside a tube formed",
-        "(15/100) × 750 =",
-        "Consecutive differences",
-        "In the waggle dance (for food >100 m away), straight upward means fly directly toward the sun's azimuth; downward means away from the s"
+        "धान",
+        "गन्ना",
+        "कपास",
+        "मूंगफली"
       ],
-      "a": 3,
-      "ee": "Verified fact: Directly toward the sun — In the waggle dance (for food >100 m away), straight upward means fly directly toward the sun's azimuth; downward means away from the sun; round dance indicates food within ~50–100 m.",
-      "eh": "सत्यापित तथ्य: Directly toward the sun — In the waggle dance (for food >100 m away), straight upward means fly directly toward the sun's azimuth; downward means away from the sun; round dance indicates food within ~50–100 m.",
-      "sec": "Part I · Agronomy"
+      "a": 0,
+      "ee": "Zero-tillage wheat in the rice-wheat cropping system allows timely sowing right after rice harvest, saves fuel, and reduces Phalaris minor infestation.",
+      "eh": "धान-गेहूं फसल चक्र में शून्य जुताई से धान की कटाई के तुरंत बाद गेहूं की समय पर बुवाई संभव होती है, ईंधन की बचत होती है और गेहूंसा (Phalaris minor) का प्रकोप घटता है।"
     },
     {
       "qe": "A sum of Rs. 1540 is divided between Ram and Shyam in the ratio 2 : 5. Find Ram's share.",
@@ -1307,7 +1307,7 @@
       "a": 1,
       "ee": "Ram's share = (2/(2+5)) × 1540 = Rs. 440.",
       "eh": "राम का हिस्सा = (2/7) × 1540 = Rs. 440।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is 15% of 1200?",
@@ -1347,27 +1347,27 @@
       "a": 1,
       "ee": "SP = MP × (100 − 12)/100 = 800 × 88/100 = Rs. 704.",
       "eh": "विक्रय मूल्य = 800 × 88/100 = Rs. 704।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Plant Physiology",
-      "qe": "Which of the following statements accurately describes 'Decreasing ABA and increasing GA levels' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'ABA घटाकर और GA स्तर बढ़ाकर' के बारे में कौन-सा कथन सही है?",
+      "qe": "In C4 plants such as maize and sugarcane, what is the first stable product formed after initial CO2 fixation by PEP carboxylase in mesophyll cells?",
+      "qh": "मक्का और गन्ना जैसे C4 पौधों की पर्णमध्योतक (mesophyll) कोशिकाओं में PEP कार्बोक्सिलेज द्वारा प्रथम CO2 स्थिरीकरण के बाद बनने वाला पहला स्थिर उत्पाद क्या है?",
       "oe": [
-        "FAO defines conservation tillage/agriculture by maintaining >=30% permanent organic soil cover along with minimal mechanical soil disturbanc",
-        "Active phloem loading at the source lowers water potential, drawing in water and raising turgor pressure; unloading at the sink lowers turgo",
-        "Moist chilling (stratification) shifts the internal hormone balance by degrading dormancy-maintaining ABA while boosting GA biosynthesis; sc",
-        "The Grow-Out Test (GOT) raises a representative sample of the seed lot alongside an authentic control sample in the field to detect off-type"
+        "3-Phosphoglyceric acid (3-PGA)",
+        "Pyruvic acid",
+        "Ribulose-1,5-bisphosphate (RuBP)",
+        "Oxaloacetic acid (OAA)"
       ],
       "oh": [
-        "FAO के अनुसार संरक्षण कृषि में बुवाई के बाद मृदा सतह पर कम से कम 30% फसल अवशेष आवरण आवश्यक है।",
-        "स्रोत पर सक्रिय सुक्रोज़ लोडिंग से स्फीति दाब बढ़ता है और सिंक पर घटता है, यही स्फीति दाब प्रवणता फ्लोएम प्रवाह चलाती है।",
-        "स्तरीकरण (शीत-नम उपचार) से सुसुप्ति कारक ABA घटता है और अंकुरण प्रेरक जिबरेलिन (GA) बढ़ता है; कठोर आवरण हेतु स्केरीफिकेशन किया जाता है।",
-        "ग्रो-आउट टेस्ट (GOT) में बीज लॉट के नमूने को मानक नियंत्रित किस्म के साथ खेत में उगाकर विजातीय पौधों की पहचान व आनुवंशिक शुद्धता की जाँच होत"
+        "3-फॉस्फोग्लिसरिक अम्ल (3-PGA)",
+        "पाइरुविक अम्ल",
+        "रिबुलोज-1,5-बाइफॉस्फेट (RuBP)",
+        "ऑक्जेलोएसिटिक अम्ल (OAA)"
       ],
-      "a": 2,
-      "ee": "Decreasing ABA and increasing GA levels: Moist chilling (stratification) shifts the internal hormone balance by degrading dormancy-maintaining ABA while boosting GA biosynthesis; scarification breaks hard seed coats.",
-      "eh": "ABA घटाकर और GA स्तर बढ़ाकर: स्तरीकरण (शीत-नम उपचार) से सुसुप्ति कारक ABA घटता है और अंकुरण प्रेरक जिबरेलिन (GA) बढ़ता है; कठोर आवरण हेतु स्केरीफिकेशन किया जाता है।"
+      "a": 3,
+      "ee": "PEP carboxylase fixes HCO3- onto PEP (3C) to form oxaloacetic acid (4C), which is rapidly converted to malate or aspartate.",
+      "eh": "PEP कार्बोक्सिलेज, PEP (3C) के साथ CO2 जोड़कर चार कार्बन वाला ऑक्जेलोएसिटिक अम्ल (OAA) बनाता है, जो शीघ्र ही मैलेट या एस्पार्टेट में बदल जाता है।"
     },
     {
       "qe": "What is 30% of 2000?",
@@ -1407,7 +1407,7 @@
       "a": 2,
       "ee": "SI = (P × R × T)/100 = (6000 × 10 × 6)/100 = Rs. 3600.",
       "eh": "साधारण ब्याज = (6000 × 10 × 6)/100 = Rs. 3600।",
-      "sec": "Part I · Plant Pathology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "In a certain code language, 'YIELD' is coded as 'CMIPH'. How will 'FRUIT' be coded in the same language?",
@@ -1850,24 +1850,24 @@
       "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "[ESI] Which flagship scheme aims to provide Functional Household Tap Connections (FHTC) supplying 55 litres per capita per day (lpcd) of potable water to every rural household?",
-      "qh": "[ESI] Which flagship scheme aims to provide Functional Household Tap Connections (FHTC) supplying 55 litres per capita per day (lpcd) of potable water to every rural household?",
+      "qe": "What is 32% of 1900?",
+      "qh": "1900 का 32% कितना होगा?",
       "oe": [
-        "Atal Bhujal Yojana",
-        "Jal Jeevan Mission (Har Ghar Jal)",
-        "Namami Gange",
-        "PMKSY"
+        "623",
+        "608",
+        "643",
+        "588"
       ],
       "oh": [
-        "Atal Bhujal Yojana",
-        "Jal Jeevan Mission (Har Ghar Jal)",
-        "Namami Gange",
-        "PMKSY"
+        "623",
+        "608",
+        "643",
+        "588"
       ],
       "a": 1,
-      "ee": "Jal Jeevan Mission (launched Aug 15, 2019 under Ministry of Jal Shakti) targets FHTCs at 55 lpcd to all rural households.",
-      "eh": "Jal Jeevan Mission (launched Aug 15, 2019 under Ministry of Jal Shakti) targets FHTCs at 55 lpcd to all rural households."
+      "ee": "32% of 1900 = (32/100) × 1900 = 608.",
+      "eh": "1900 × 32/100 = 608।",
+      "sec": "Part II · Static GK"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 2000 and sells it at a profit of 22%. What is the selling price?",

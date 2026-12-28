@@ -51,23 +51,23 @@
     },
     {
       "sec": "Part II · Agri Current Affairs",
-      "qe": "[GA] In the UNDP Human Development Report (HDR) 2026, what were India's Life Expectancy at Birth and GNI per capita (PPP) as India reached rank 127/193?",
-      "qh": "[GA] In the UNDP Human Development Report (HDR) 2026, what were India's Life Expectancy at Birth and GNI per capita (PPP) as India reached rank 127/193?",
+      "qe": "A rectangular agricultural seed plot is 18 m long and 27 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 18 मीटर और चौड़ाई 27 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "72.5 years and $10,332",
-        "75.0 years and $14,200",
-        "69.4 years and $8,100",
-        "78.2 years and $18,500"
+        "486 sq. m",
+        "504 sq. m",
+        "459 sq. m",
+        "90 sq. m"
       ],
       "oh": [
-        "72.5 years and $10,332",
-        "75.0 years and $14,200",
-        "69.4 years and $8,100",
-        "78.2 years and $18,500"
+        "486 sq. m",
+        "504 sq. m",
+        "459 sq. m",
+        "90 sq. m"
       ],
       "a": 0,
-      "ee": "UNDP HDR 2026 (Dec 1, 2026) recorded India's Life Expectancy at 72.5 years, GNI per capita (PPP) at $10,332, and a +18 rank gain on the Planetary Pressures-adjusted HDI (PHDI).",
-      "eh": "UNDP HDR 2026 (Dec 1, 2026) recorded India's Life Expectancy at 72.5 years, GNI per capita (PPP) at $10,332, and a +18 rank gain on the Planetary Pressures-adjusted HDI (PHDI)."
+      "ee": "Area of rectangle = Length × Breadth = 18 × 27 = 486 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 18 × 27 = 486 वर्ग मीटर।"
     },
     {
       "sec": "Part II · MS Office & Computer",
@@ -231,23 +231,23 @@
     },
     {
       "sec": "Part II · Static GK",
-      "qe": "[Quant] In a cluster of 15 Van Dhan SHGs, each SHG has 20 tribal women members. If each member earns an additional Rs 4,500 per season from tamarind value addition, what is the total seasonal incremental income of the cluster?",
-      "qh": "[Quant] In a cluster of 15 Van Dhan SHGs, each SHG has 20 tribal women members. If each member earns an additional Rs 4,500 per season from tamarind value addition, what is the total seasonal incremental income of the cluster?",
+      "qe": "Evaluate the algebraic expression: (19 + 31)² − (19 − 31)².",
+      "qh": "बीजगणितीय व्यंजक (19 + 31)² − (19 − 31)² का मान ज्ञात कीजिए।",
       "oe": [
-        "Rs 9,00,000",
-        "Rs 13,50,000",
-        "Rs 15,00,000",
-        "Rs 18,00,000"
+        "2356",
+        "2394",
+        "2294",
+        "2644"
       ],
       "oh": [
-        "Rs 9,00,000",
-        "Rs 13,50,000",
-        "Rs 15,00,000",
-        "Rs 18,00,000"
+        "2356",
+        "2394",
+        "2294",
+        "2644"
       ],
-      "a": 1,
-      "ee": "Total members = 15 x 20 = 300. Total incremental income = 300 x Rs 4,500 = Rs 13,50,000.",
-      "eh": "Total members = 15 x 20 = 300. Total incremental income = 300 x Rs 4,500 = Rs 13,50,000."
+      "a": 0,
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 19 × 31 = 2356.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 19 × 31 = 2356।"
     },
     {
       "sec": "Part II · English",

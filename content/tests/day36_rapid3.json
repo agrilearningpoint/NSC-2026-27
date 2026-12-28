@@ -27,7 +27,7 @@
       "a": 3,
       "ee": "A = 7000 × (1 + 20/100)^2 = Rs. 10080; CI = A − P = Rs. 3080.",
       "eh": "मिश्रधन = Rs. 10080; चक्रवृद्धि ब्याज = 10080 − 7000 = Rs. 3080।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -107,7 +107,7 @@
       "a": 3,
       "ee": "HCF(90, 126) = 18; LCM = (90 × 126) / 18 = 630.",
       "eh": "LCM = (90 × 126) / 18 = 630।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Evaluate the algebraic expression: (16 + 33)² − (16 − 33)².",
@@ -131,23 +131,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Aonla and bael'?",
-      "qh": "Seed Science के संदर्भ में 'Aonla and bael' के लिए कौन-सा कथन सही है?",
+      "qe": "Consider the following diagnostic criteria for Salt-Affected Soils:\n1. Saline soils have EC > 4 dS/m, ESP < 15%, and pH < 8.5.\n2. Sodic soils have EC < 4 dS/m, ESP > 15%, and pH > 8.5.\n3. Saline-sodic soils have EC > 4 dS/m, ESP > 15%, and pH > 9.5.\nWhich of the statements given above is/are correct?",
+      "qh": "Consider the following diagnostic criteria for Salt-Affected Soils:\n1. Saline soils have EC > 4 dS/m, ESP < 15%, and pH < 8.5.\n2. Sodic soils have EC < 4 dS/m, ESP > 15%, and pH > 8.5.\n3. Saline-sodic soils have EC > 4 dS/m, ESP > 15%, and pH > 9.5.\nWhich of the statements given above is/are correct?",
       "oe": [
-        "IMSCS prescribes 3 m",
-        "Olsen's method uses 0.5 M NaHCO3 (pH 8.5) for neutral/alkaline/calcareous soils; Bray & Kurtz No. 1 (0.03 N NH4F + 0.025 N HCl) is used",
-        "Stooling (mound layering) is the cheapest, fastest commercial method for guava (standardized by Majumdar & Mukherjee) and clonal apple",
-        "Patch budding is commercial for thick-barked fruits like aonla, bael, jackfruit, walnut, and pecan; T-budding (shield budding) is stand"
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only"
       ],
       "oh": [
-        "IMSCS prescribes 3 m",
-        "Olsen's method uses 0.5 M NaHCO3 (pH 8.5) for neutral/alkaline/calcareous soils; Bray & Kurtz No. 1 (0.03 N NH4F + 0.025 N HCl) is used",
-        "Stooling (mound layering) is the cheapest, fastest commercial method for guava (standardized by Majumdar & Mukherjee) and clonal apple",
-        "Patch budding is commercial for thick-barked fruits like aonla, bael, jackfruit, walnut, and pecan; T-budding (shield budding) is stand"
+        "1 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only"
       ],
-      "a": 3,
-      "ee": "Verified fact: Aonla and bael — Patch budding is commercial for thick-barked fruits like aonla, bael, jackfruit, walnut, and pecan; T-budding (shield budding) is standard for citrus, rose, ber, peach, and plum.",
-      "eh": "सत्यापित तथ्य: Aonla and bael — Patch budding is commercial for thick-barked fruits like aonla, bael, jackfruit, walnut, and pecan; T-budding (shield budding) is standard for citrus, rose, ber, peach, and plum."
+      "a": 1,
+      "ee": "Saline-sodic soils have pH < 8.5 (seldom above 8.5) because high neutral soluble salts suppress hydrolysis of exchangeable sodium. Statements 1 and 2 are exact USDA/CSSRI criteria.",
+      "eh": "Saline-sodic soils have pH < 8.5 (seldom above 8.5) because high neutral soluble salts suppress hydrolysis of exchangeable sodium. Statements 1 and 2 are exact USDA/CSSRI criteria."
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 3000 and sold at a discount of 20%. Find its selling price.",
@@ -167,27 +167,27 @@
       "a": 1,
       "ee": "SP = MP × (100 − 20)/100 = 3000 × 80/100 = Rs. 2400.",
       "eh": "विक्रय मूल्य = 3000 × 80/100 = Rs. 2400।",
-      "sec": "Part I · Plant Pathology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Entomology, which statement accurately describes 'Autotriploidy'?",
-      "qh": "Entomology के संदर्भ में 'Autotriploidy' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Entomology",
+      "qe": "Which multi-site protectant dithiocarbamate fungicide (combining manganese and zinc ions) is the world's most widely applied broad-spectrum foliar protectant against early/late blights and leaf spots?",
+      "qh": "मैंगनीज और जिंक आयनों से युक्त कौन सा बहु-स्थल संरक्षी डाइथायोकार्बामेट कवकनाशी झुलसा और पर्ण धब्बों के विरुद्ध विश्व में सर्वाधिक प्रयुक्त होता है?",
       "oe": [
-        "Epicotyl elongates",
-        "Autotriploids (3x) form irregular trivalents/univalents during meiosis, producing unbalanced sterile gametes and seedless fruits.",
-        "Ctrl + S saves",
-        "Trash mulching (10–15 cm thick) conserves moisture and lowers soil temperature, while timely earthing up and frequent irrigation preven"
+        "Tricyclazole (Beam)",
+        "Carbendazim (Bavistin)",
+        "Mancozeb (Dithane M-45)",
+        "Thiophanate-methyl (Topsin)"
       ],
       "oh": [
-        "Epicotyl elongates",
-        "Autotriploids (3x) form irregular trivalents/univalents during meiosis, producing unbalanced sterile gametes and seedless fruits.",
-        "Ctrl + S saves",
-        "Trash mulching (10–15 cm thick) conserves moisture and lowers soil temperature, while timely earthing up and frequent irrigation preven"
+        "ट्राइसाइक्लाज़ोल (बीम)",
+        "कार्बेन्डाजिम (बाविस्टिन)",
+        "मैंकोज़ेब (डाइथेन M-45)",
+        "थायोफैनेट-मिथाइल (टॉप्सिन)"
       ],
-      "a": 1,
-      "ee": "Verified fact: Autotriploidy — Autotriploids (3x) form irregular trivalents/univalents during meiosis, producing unbalanced sterile gametes and seedless fruits.",
-      "eh": "सत्यापित तथ्य: Autotriploidy — Autotriploids (3x) form irregular trivalents/univalents during meiosis, producing unbalanced sterile gametes and seedless fruits.",
-      "sec": "Part I · Entomology"
+      "a": 2,
+      "ee": "Mancozeb (EBDC group) acts at multiple biochemical sites in fungi, preventing resistance buildup; tricyclazole is specific for rice blast (melanin biosynthesis inhibitor).",
+      "eh": "मैंकोज़ेब (डाइथेन M-45) बहु-स्थल संरक्षी कवकनाशी है जिसमें कवक प्रतिरोध विकसित नहीं होता; ट्राइसाइक्लाज़ोल विशेष रूप से धान ब्लास्ट हेतु है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -211,23 +211,23 @@
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "In Agronomy, which statement accurately describes 'Synthesized de novo after infection'?",
-      "qh": "Agronomy के संदर्भ में 'Synthesized de novo after infection' के लिए कौन-सा कथन सही है?",
+      "qe": "Who first demonstrated artificial induction of mutations using X-rays in Drosophila (1927), winning the 1946 Nobel Prize?",
+      "qh": "1927 में ड्रोसोफिला में X-किरणों द्वारा कृत्रिम उत्परिवर्तन का प्रथम प्रदर्शन किसने किया था (1946 नोबेल पुरस्कार)?",
       "oe": [
-        "Integrate ICAR",
-        "Phytoalexins (e.g., pisatin in pea, phaseollin in bean, rishitin in potato) are post-infectional defense metabolites synthesized de nov",
-        "(30/100) × 900 =",
-        "Epigeal Bean (Left) vs. Hypogeal Maize"
+        "L.J. Stadler",
+        "C. Auerbach",
+        "Hugo de Vries",
+        "H.J. Muller"
       ],
       "oh": [
-        "Integrate ICAR",
-        "Phytoalexins (e.g., pisatin in pea, phaseollin in bean, rishitin in potato) are post-infectional defense metabolites synthesized de nov",
-        "(30/100) × 900 =",
-        "Epigeal Bean (Left) vs. Hypogeal Maize"
+        "एल.जे. स्टैडलर",
+        "सी. ऑएरबैक",
+        "ह्यूगो डी व्रीज़",
+        "एच.जे. मुलर"
       ],
-      "a": 1,
-      "ee": "Verified fact: Synthesized de novo after infection — Phytoalexins (e.g., pisatin in pea, phaseollin in bean, rishitin in potato) are post-infectional defense metabolites synthesized de novo upon pathogen attack.",
-      "eh": "सत्यापित तथ्य: Synthesized de novo after infection — Phytoalexins (e.g., pisatin in pea, phaseollin in bean, rishitin in potato) are post-infectional defense metabolites synthesized de novo upon pathogen attack."
+      "a": 3,
+      "ee": "H.J. Muller (1927) induced X-ray mutations in Drosophila; L.J. Stadler (1928) did the same in barley & maize; Auerbach discovered chemical mutagenesis (mustard gas).",
+      "eh": "एच.जे. मुलर (1927) ने ड्रोसोफिला में, स्टैडलर (1928) ने जौ/मक्का में X-किरण उत्परिवर्तन और ऑएरबैक ने रासायनिक उत्परिवर्तन खोजा।"
     },
     {
       "sec": "Part I · Agri Econ / Ext / Engg",
@@ -267,7 +267,7 @@
       "a": 2,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 205.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 205।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 3600 and sells it at a profit of 25%. What is the selling price?",
@@ -287,7 +287,7 @@
       "a": 1,
       "ee": "SP = CP × (100 + 25)/100 = 3600 × 125/100 = Rs. 4500.",
       "eh": "SP = 3600 × 125/100 = Rs. 4500।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Which micronutrient deficiency causes 'Khaira disease' in paddy?",
@@ -327,7 +327,7 @@
       "a": 1,
       "ee": "SP = MP × (100 − 12)/100 = 2100 × 88/100 = Rs. 1848.",
       "eh": "विक्रय मूल्य = 2100 × 88/100 = Rs. 1848।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 3000 and sells it at a profit of 12%. What is the selling price?",
@@ -347,7 +347,7 @@
       "a": 3,
       "ee": "SP = CP × (100 + 12)/100 = 3000 × 112/100 = Rs. 3360.",
       "eh": "SP = 3000 × 112/100 = Rs. 3360।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -387,7 +387,7 @@
       "a": 2,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 54.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 54।",
-      "sec": "Part I · Genetics & Breeding"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Simple Interest on Rs. 6500 at 7% per annum for 6 years.",
@@ -407,7 +407,7 @@
       "a": 0,
       "ee": "SI = (P × R × T)/100 = (6500 × 7 × 6)/100 = Rs. 2730.",
       "eh": "साधारण ब्याज = (6500 × 7 × 6)/100 = Rs. 2730।",
-      "sec": "Part I · Entomology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Simple Interest on Rs. 13000 at 10% per annum for 3 years.",
@@ -427,7 +427,7 @@
       "a": 0,
       "ee": "SI = (P × R × T)/100 = (13000 × 10 × 3)/100 = Rs. 3900.",
       "eh": "साधारण ब्याज = (13000 × 10 × 3)/100 = Rs. 3900।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 4600 and sells it at a profit of 30%. What is the selling price?",

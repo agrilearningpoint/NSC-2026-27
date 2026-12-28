@@ -67,27 +67,27 @@
       "a": 3,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 232.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 232।",
-      "sec": "Part I · Plant Pathology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Plant Pathology, which statement accurately describes 'Saponins'?",
-      "qh": "Plant Pathology के संदर्भ में 'Saponins' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Plant Pathology",
+      "qe": "What is the unit digit of (28)^63?",
+      "qh": "(28)^63 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "Termites have beaded (moniliform) antennae, broadly joined thorax–abdomen, and two pairs of equal wings; ants have geniculate antennae ",
-        "Urea [CO(NH2)2]",
-        "Yellow sticky traps attract phototactic whiteflies, winged aphids, jassids, and serpentine leafminers, whereas blue sticky traps specif",
-        "Soluble proteins and saponins in lush young lucerne create stable foam trapping rumen gases (frothy bloat)."
+        "8",
+        "2",
+        "5",
+        "4"
       ],
       "oh": [
-        "Termites have beaded (moniliform) antennae, broadly joined thorax–abdomen, and two pairs of equal wings; ants have geniculate antennae ",
-        "Urea [CO(NH2)2]",
-        "Yellow sticky traps attract phototactic whiteflies, winged aphids, jassids, and serpentine leafminers, whereas blue sticky traps specif",
-        "Soluble proteins and saponins in lush young lucerne create stable foam trapping rumen gases (frothy bloat)."
+        "8",
+        "2",
+        "5",
+        "4"
       ],
-      "a": 3,
-      "ee": "Verified fact: Saponins — Soluble proteins and saponins in lush young lucerne create stable foam trapping rumen gases (frothy bloat).",
-      "eh": "सत्यापित तथ्य: Saponins — Soluble proteins and saponins in lush young lucerne create stable foam trapping rumen gases (frothy bloat).",
-      "sec": "Part I · Plant Pathology"
+      "a": 1,
+      "ee": "Cyclicity of 8 is 4. 63 mod 4 = 3 -> unit digit = 2.",
+      "eh": "इकाई अंक चक्र 4 है -> (28)^63 का इकाई अंक = 2।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 66 m long and 16 m wide. What is its area (in sq. m)?",
@@ -130,7 +130,7 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A grain merchant buys a seed lot for Rs. 2200 and sells it at a profit of 10%. What is the selling price?",
       "qh": "एक बीज व्यापारी Rs. 2200 में बीज खरीदकर 10% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
@@ -150,24 +150,24 @@
       "eh": "SP = 2200 × 110/100 = Rs. 2420।"
     },
     {
-      "qe": "In Entomology, which statement accurately describes 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE H'?",
-      "qh": "Entomology के संदर्भ में 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE H' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Entomology",
+      "qe": "Which stored-grain pest is strictly a 'primary internal feeder' whose grubs develop inside intact cereal grains and is known for leaving a circular exit hole?",
+      "qh": "कौन-सा भंडारित अनाज कीट एक 'प्राथमिक आंतरिक भक्षक' है जिसका लार्वा साबुत दाने के भीतर विकसित होता है और गोलाकार निकास छिद्र छोड़ता है?",
       "oe": [
-        "Unlike SA-dependent SAR, ISR induced by root-colonizing PGPR relies on Jasmonic Acid (JA) and Ethylene (ET) signaling without major PR ",
-        "Separates seeds by",
-        "EXCEL FUNCTIONS",
-        "Drip irrigation"
+        "Tribolium castaneum (Red flour beetle)",
+        "Sitophilus oryzae (Rice weevil)",
+        "Oryzaephilus surinamensis (Saw-toothed grain beetle)",
+        "Latheticus oryzae (Long-headed flour beetle)"
       ],
       "oh": [
-        "Unlike SA-dependent SAR, ISR induced by root-colonizing PGPR relies on Jasmonic Acid (JA) and Ethylene (ET) signaling without major PR ",
-        "Separates seeds by",
-        "EXCEL FUNCTIONS",
-        "Drip irrigation"
+        "ट्राइबोलियम कास्टेनियम (लाल आटा भृंग)",
+        "सिटोफिलस ओराइजी (चावल का घुन)",
+        "ओराइजेफिलस सुरिनामेन्सिस (आरा-दांत वाला भृंग)",
+        "लैथेटिकस ओराइजी (लंबा सिर वाला आटा भृंग)"
       ],
-      "a": 2,
-      "ee": "Verified fact: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE H — EXCEL FUNCTIONS",
-      "eh": "सत्यापित तथ्य: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE H — EXCEL FUNCTIONS",
-      "sec": "Part I · Entomology"
+      "a": 1,
+      "ee": "Sitophilus oryzae (rice weevil) is a primary pest whose female lays eggs inside sound cereal kernels; the grub feeds internally and emerges as an adult through a neat circular hole.",
+      "eh": "चावल का घुन (Sitophilus oryzae) एक प्राथमिक कीट है; मादा साबुत दाने में अंडा देती है और लार्वा अंदर खाकर गोल छेद से वयस्क बनकर बाहर निकलता है।"
     },
     {
       "qe": "Find the Simple Interest on Rs. 7000 at 15% per annum for 6 years.",
@@ -187,7 +187,7 @@
       "a": 1,
       "ee": "SI = (P × R × T)/100 = (7000 × 15 × 6)/100 = Rs. 6300.",
       "eh": "साधारण ब्याज = (7000 × 15 × 6)/100 = Rs. 6300।",
-      "sec": "Part I · Horticulture"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -210,7 +210,7 @@
       "eh": "Stale seedbed prepares the field 2–3 weeks early, allows the first flush of weeds to emerge via light rain/irrigation, and destroys them prior to sowing the main crop."
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Least Common Multiple (LCM) of 80 and 96.",
       "qh": "80 और 96 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
       "oe": [
@@ -247,27 +247,27 @@
       "a": 2,
       "ee": "SI = (P × R × T)/100 = (11000 × 8 × 4)/100 = Rs. 3520.",
       "eh": "साधारण ब्याज = (11000 × 8 × 4)/100 = Rs. 3520।",
-      "sec": "Part I · Plant Physiology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Pleiotropy'?",
-      "qh": "Agronomy के संदर्भ में 'Pleiotropy' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "What is the unit digit of (3)^91?",
+      "qh": "(3)^91 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "Stubble mulch tillage undercuts weed roots with sweep/blade implements while keeping crop residues upright on the surface to reduce win",
-        "(25/100) × 850 =",
-        "Pleiotropy = 1 gene controlling multiple traits; Polygeny = multiple genes controlling 1 quantitative trait; Epistasis = non-allelic ge",
-        "Each letter shifts +1"
+        "7",
+        "5",
+        "3",
+        "9"
       ],
       "oh": [
-        "Stubble mulch tillage undercuts weed roots with sweep/blade implements while keeping crop residues upright on the surface to reduce win",
-        "(25/100) × 850 =",
-        "Pleiotropy = 1 gene controlling multiple traits; Polygeny = multiple genes controlling 1 quantitative trait; Epistasis = non-allelic ge",
-        "Each letter shifts +1"
+        "7",
+        "5",
+        "3",
+        "9"
       ],
-      "a": 2,
-      "ee": "Verified fact: Pleiotropy — Pleiotropy = 1 gene controlling multiple traits; Polygeny = multiple genes controlling 1 quantitative trait; Epistasis = non-allelic gene masking.",
-      "eh": "सत्यापित तथ्य: Pleiotropy — Pleiotropy = 1 gene controlling multiple traits; Polygeny = multiple genes controlling 1 quantitative trait; Epistasis = non-allelic gene masking.",
-      "sec": "Part I · Agronomy"
+      "a": 0,
+      "ee": "Cyclicity of 3 is 4. 91 mod 4 = 3 -> unit digit = 7.",
+      "eh": "इकाई अंक चक्र 4 है -> (3)^91 का इकाई अंक = 7।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 30 m long and 55 m wide. What is its area (in sq. m)?",
@@ -367,7 +367,7 @@
       "a": 1,
       "ee": "SI = (P × R × T)/100 = (16500 × 6 × 3)/100 = Rs. 2970.",
       "eh": "साधारण ब्याज = (16500 × 6 × 3)/100 = Rs. 2970।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the average of the five numbers: 169, 173, 177, 181, and 185.",
@@ -387,7 +387,7 @@
       "a": 1,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 177.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 177।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A sum of Rs. 2200 is divided between Ram and Shyam in the ratio 3 : 8. Find Ram's share.",
@@ -407,7 +407,7 @@
       "a": 2,
       "ee": "Ram's share = (3/(3+8)) × 2200 = Rs. 600.",
       "eh": "राम का हिस्सा = (3/11) × 2200 = Rs. 600।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Simple Interest on Rs. 16000 at 4% per annum for 5 years.",
@@ -427,7 +427,7 @@
       "a": 0,
       "ee": "SI = (P × R × T)/100 = (16000 × 4 × 5)/100 = Rs. 3200.",
       "eh": "साधारण ब्याज = (16000 × 4 × 5)/100 = Rs. 3200।",
-      "sec": "Part I · Horticulture"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 2600 and sold at a discount of 12%. Find its selling price.",
@@ -447,7 +447,7 @@
       "a": 0,
       "ee": "SP = MP × (100 − 12)/100 = 2600 × 88/100 = Rs. 2288.",
       "eh": "विक्रय मूल्य = 2600 × 88/100 = Rs. 2288।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the average of the five numbers: 219, 220, 221, 222, and 223.",
@@ -467,7 +467,7 @@
       "a": 3,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 221.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 221।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Evaluate the algebraic expression: (36 + 21)² − (36 − 21)².",
@@ -587,7 +587,7 @@
       "a": 0,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 215.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 215।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 1000 and sold at a discount of 10%. Find its selling price.",
@@ -607,30 +607,30 @@
       "a": 0,
       "ee": "SP = MP × (100 − 10)/100 = 1000 × 90/100 = Rs. 900.",
       "eh": "विक्रय मूल्य = 1000 × 90/100 = Rs. 900।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Cow horn ash'?",
-      "qh": "Seed Science के संदर्भ में 'Cow horn ash' के लिए कौन-सा कथन सही है?",
+      "qe": "Which pre-Independence rural reconstruction experiment was initiated in 1921 by Rabindranath Tagore in West Bengal, and which landmark 1948 pilot project in Uttar Pradesh was designed by American town planner Albert Mayer?",
+      "qh": "Which pre-Independence rural reconstruction experiment was initiated in 1921 by Rabindranath Tagore in West Bengal, and which landmark 1948 pilot project in Uttar Pradesh was designed by American town planner Albert Mayer?",
       "oe": [
-        "3:3:1: Independent",
-        "Panchagavya consists of cow dung, cow urine, milk, curd, and ghee—cow horn ash is NOT part of Panchagavya.",
-        "PMFBY caps farmer",
-        "The donor parent need NOT be high-yielding or agronomically superior (it can even be a wild relative), because its background genome is"
+        "Gurgaon Experiment (Tagore) and Marthandam Project (Mayer)",
+        "Sriniketan Experiment (Tagore) and Etawah Pilot Project (Albert Mayer)",
+        "Sevagram Project (Tagore) and Intensive Agricultural District Programme (Mayer)",
+        "Shantiniketan Dairy (Tagore) and Grow More Food Campaign (Mayer)"
       ],
       "oh": [
-        "3:3:1: Independent",
-        "Panchagavya consists of cow dung, cow urine, milk, curd, and ghee—cow horn ash is NOT part of Panchagavya.",
-        "PMFBY caps farmer",
-        "The donor parent need NOT be high-yielding or agronomically superior (it can even be a wild relative), because its background genome is"
+        "Gurgaon Experiment (Tagore) and Marthandam Project (Mayer)",
+        "Sriniketan Experiment (Tagore) and Etawah Pilot Project (Albert Mayer)",
+        "Sevagram Project (Tagore) and Intensive Agricultural District Programme (Mayer)",
+        "Shantiniketan Dairy (Tagore) and Grow More Food Campaign (Mayer)"
       ],
       "a": 1,
-      "ee": "Verified fact: Cow horn ash — Panchagavya consists of cow dung, cow urine, milk, curd, and ghee—cow horn ash is NOT part of Panchagavya.",
-      "eh": "सत्यापित तथ्य: Cow horn ash — Panchagavya consists of cow dung, cow urine, milk, curd, and ghee—cow horn ash is NOT part of Panchagavya."
+      "ee": "Rabindranath Tagore launched Sriniketan (1921, aided by L.K. Elmhirst); Albert Mayer led the Etawah Pilot Project (1948, UP), which became the direct blueprint for India's Community Development Programme (1952).",
+      "eh": "Rabindranath Tagore launched Sriniketan (1921, aided by L.K. Elmhirst); Albert Mayer led the Etawah Pilot Project (1948, UP), which became the direct blueprint for India's Community Development Programme (1952)."
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A grain merchant buys a seed lot for Rs. 4350 and sells it at a profit of 16%. What is the selling price?",
       "qh": "एक बीज व्यापारी Rs. 4350 में बीज खरीदकर 16% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
@@ -650,7 +650,7 @@
       "eh": "SP = 4350 × 116/100 = Rs. 5046।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "An agricultural sprayer is marked at Rs. 2000 and sold at a discount of 30%. Find its selling price.",
       "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 2000 है और इसे 30% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
@@ -767,7 +767,7 @@
       "a": 3,
       "ee": "Ram's share = (5/(5+7)) × 1680 = Rs. 700.",
       "eh": "राम का हिस्सा = (5/12) × 1680 = Rs. 700।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is the unit digit of (12)^60?",
@@ -790,24 +790,24 @@
       "sec": "Part I · Genetics & Breeding"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'Clipping seedling leaf tips'?",
-      "qh": "Soil Science के संदर्भ में 'Clipping seedling leaf tips' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "Which soil conservation agronomy measure involves ploughing, sowing, and inter-cultivating across the natural land slope along lines of equal elevation?",
+      "qh": "कौन सा सस्य मृदा संरक्षण उपाय प्राकृतिक भूमि ढलान के आर-पार समान ऊँचाई वाली रेखाओं के साथ जुताई, बुवाई और अंतरा-कृषि करने से संबंधित है?",
       "oe": [
-        "IMSCS prescribes",
-        "Yellow stem borer females lay buff-colored hair-covered egg masses near leaf tips; clipping 2–3 cm of nursery seedling tips before tran",
-        "Seed Control Order",
-        "Kosi river frequently"
+        "Subsoiling",
+        "Strip cropping",
+        "Mulch tillage",
+        "Contour farming"
       ],
       "oh": [
-        "IMSCS prescribes",
-        "Yellow stem borer females lay buff-colored hair-covered egg masses near leaf tips; clipping 2–3 cm of nursery seedling tips before tran",
-        "Seed Control Order",
-        "Kosi river frequently"
+        "सबसॉइलिंग",
+        "पट्टीदार खेती",
+        "पलवार भूपरिष्करण",
+        "समोच्च खेती (कंटूर)"
       ],
-      "a": 1,
-      "ee": "Verified fact: Clipping seedling leaf tips — Yellow stem borer females lay buff-colored hair-covered egg masses near leaf tips; clipping 2–3 cm of nursery seedling tips before transplanting removes them.",
-      "eh": "सत्यापित तथ्य: Clipping seedling leaf tips — Yellow stem borer females lay buff-colored hair-covered egg masses near leaf tips; clipping 2–3 cm of nursery seedling tips before transplanting removes them.",
-      "sec": "Part I · Soil Science"
+      "a": 3,
+      "ee": "Contour farming creates miniature ridges/furrows perpendicular to slope, slowing runoff velocity, increasing infiltration, and reducing erosion up to 50% on gentle slopes.",
+      "eh": "समोच्च खेती (Contour farming) ढलान के आर-पार समान ऊँचाई पर जुताई कर अपवाह वेग घटाती है और अपरदन ~50% कम करती है।"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 3200 and sells it at a profit of 8%. What is the selling price?",
@@ -827,10 +827,10 @@
       "a": 3,
       "ee": "SP = CP × (100 + 8)/100 = 3200 × 108/100 = Rs. 3456.",
       "eh": "SP = 3200 × 108/100 = Rs. 3456।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part I · Agronomy",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Least Common Multiple (LCM) of 8 and 20.",
       "qh": "8 और 20 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
       "oe": [
@@ -867,7 +867,7 @@
       "a": 2,
       "ee": "SP = CP × (100 + 25)/100 = 2000 × 125/100 = Rs. 2500.",
       "eh": "SP = 2000 × 125/100 = Rs. 2500।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -927,7 +927,7 @@
       "a": 2,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 180.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 180।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the average of the five numbers: 130, 135, 140, 145, and 150.",
@@ -947,7 +947,7 @@
       "a": 2,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 140.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 140।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -1087,7 +1087,7 @@
       "a": 2,
       "ee": "SP = CP × (100 + 20)/100 = 1950 × 120/100 = Rs. 2340.",
       "eh": "SP = 1950 × 120/100 = Rs. 2340।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 60 m long and 11 m wide. What is its area (in sq. m)?",
@@ -1170,23 +1170,23 @@
       "sec": "Part I · Plant Pathology"
     },
     {
-      "qe": "In Entomology, which statement accurately describes 'R.V. Gupta Committee'?",
-      "qh": "Entomology के संदर्भ में 'R.V. Gupta Committee' के लिए कौन-सा कथन सही है?",
+      "qe": "Which insect pest is the most destructive storage beetle of wheat and rice grains?",
+      "qh": "गेहूँ और चावल के भंडारित अनाज को सर्वाधिक क्षति पहुँचाने वाला घुन कौन-सा है?",
       "oe": [
-        "Consecutive differences",
-        "KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations (model scheme drafted by NABARD). In 2019, KCC was extende",
-        "Electrical conductivity is expressed in deciSiemens per metre (dS/m), which is numerically identical to the older unit mmhos/cm.",
-        "40–50 mesh insect-proof net blocks whiteflies, aphids, and leafminers while still allowing adequate natural airflow; 100+ mesh severely"
+        "Rice weevil (Sitophilus oryzae)",
+        "Leaf miner",
+        "Pink bollworm",
+        "Stem borer"
       ],
       "oh": [
-        "Consecutive differences",
-        "KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations (model scheme drafted by NABARD). In 2019, KCC was extende",
-        "Electrical conductivity is expressed in deciSiemens per metre (dS/m), which is numerically identical to the older unit mmhos/cm.",
-        "40–50 mesh insect-proof net blocks whiteflies, aphids, and leafminers while still allowing adequate natural airflow; 100+ mesh severely"
+        "धान का घुन (सिटोफिलस ओराइज़ी)",
+        "पत्ती सुरंगक",
+        "गुलाबी सुंडी",
+        "तना छेदक"
       ],
-      "a": 1,
-      "ee": "Verified fact: R.V. Gupta Committee — KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations (model scheme drafted by NABARD). In 2019, KCC was extended to animal husbandry and fisheries farmers.",
-      "eh": "सत्यापित तथ्य: R.V. Gupta Committee — KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations (model scheme drafted by NABARD). In 2019, KCC was extended to animal husbandry and fisheries farmers.",
+      "a": 0,
+      "ee": "Sitophilus oryzae is a primary internal storage pest that bores into whole cereal grains.",
+      "eh": "धान का घुन (Sitophilus oryzae) एक प्राथमिक आंतरिक भंडारण कीट है जो साबुत दानों में छेद करता है।",
       "sec": "Part I · Entomology"
     },
     {
@@ -1207,7 +1207,7 @@
       "a": 1,
       "ee": "SI = (P × R × T)/100 = (7000 × 8 × 4)/100 = Rs. 2240.",
       "eh": "साधारण ब्याज = (7000 × 8 × 4)/100 = Rs. 2240।",
-      "sec": "Part I · Entomology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "In farm management, what does the Benefit-Cost Ratio (BCR) greater than 1 indicate?",
@@ -1250,7 +1250,7 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "sec": "Part I · Agronomy",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Simple Interest on Rs. 13000 at 8% per annum for 3 years.",
       "qh": "Rs. 13000 पर 8% वार्षिक ब्याज की दर से 3 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
@@ -1327,7 +1327,7 @@
       "a": 1,
       "ee": "SP = CP × (100 + 10)/100 = 4600 × 110/100 = Rs. 5060.",
       "eh": "SP = 4600 × 110/100 = Rs. 5060।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Least Common Multiple (LCM) of 32 and 48.",
@@ -1347,7 +1347,7 @@
       "a": 0,
       "ee": "HCF(32, 48) = 16; LCM = (32 × 48) / 16 = 96.",
       "eh": "LCM = (32 × 48) / 16 = 96।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 42 m long and 33 m wide. What is its area (in sq. m)?",
@@ -1407,7 +1407,7 @@
       "a": 0,
       "ee": "HCF(28, 70) = 14; LCM = (28 × 70) / 14 = 140.",
       "eh": "LCM = (28 × 70) / 14 = 140।",
-      "sec": "Part I · Plant Physiology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "In a certain code language, 'FLORA' is coded as 'GMPSB'. How will 'MAIZE' be coded in the same language?",
@@ -1810,64 +1810,64 @@
       "sec": "Part II · English"
     },
     {
-      "qe": "In Static GK, which statement accurately describes 'Very rarely'?",
-      "qh": "Static GK के संदर्भ में 'Very rarely' के लिए कौन-सा कथन सही है?",
+      "qe": "A sum of Rs. 2700 is divided between Ram and Shyam in the ratio 5 : 7. Find Ram's share.",
+      "qh": "Rs. 2700 की राशि को राम और श्याम के बीच 5 : 7 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
       "oe": [
-        "'Once in a blue",
-        "Profit = 160; Profit %",
-        "00 AM, how many",
-        "(1) the plant cannot complete its vegetative or"
+        "Rs. 1350",
+        "Rs. 1575",
+        "Rs. 900",
+        "Rs. 1125"
       ],
       "oh": [
-        "'Once in a blue",
-        "Profit = 160; Profit %",
-        "00 AM, how many",
-        "(1) the plant cannot complete its vegetative or"
+        "Rs. 1350",
+        "Rs. 1575",
+        "Rs. 900",
+        "Rs. 1125"
       ],
-      "a": 0,
-      "ee": "Verified fact: Very rarely — 'Once in a blue",
-      "eh": "सत्यापित तथ्य: Very rarely — 'Once in a blue",
+      "a": 3,
+      "ee": "Ram's share = (5/(5+7)) × 2700 = Rs. 1125.",
+      "eh": "राम का हिस्सा = (5/12) × 2700 = Rs. 1125।",
       "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "Which digital education platforms under 'PM e-VIDYA' deliver (i) national school curriculum e-content/QR-coded textbooks and (ii) free MOOCs (Massive Open Online Courses) from Class 9 to Post-Graduation respectively?",
-      "qh": "Which digital education platforms under 'PM e-VIDYA' deliver (i) national school curriculum e-content/QR-coded textbooks and (ii) free MOOCs (Massive Open Online Courses) from Class 9 to Post-Graduation respectively?",
+      "qe": "Find the Simple Interest on Rs. 10000 at 7% per annum for 6 years.",
+      "qh": "Rs. 10000 पर 7% वार्षिक ब्याज की दर से 6 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
-        "DIKSHA (school QR-coded e-content) and SWAYAM (free MOOCs with credit transfer)",
-        "BHIM and DigiYatra",
-        "Bhu-Naksha and NGDRS",
-        "U-WIN and e-Sanjeevani"
+        "Rs. 4320",
+        "Rs. 4150",
+        "Rs. 4200",
+        "Rs. 4900"
       ],
       "oh": [
-        "DIKSHA (school QR-coded e-content) and SWAYAM (free MOOCs with credit transfer)",
-        "BHIM and DigiYatra",
-        "Bhu-Naksha and NGDRS",
-        "U-WIN and e-Sanjeevani"
+        "Rs. 4320",
+        "Rs. 4150",
+        "Rs. 4200",
+        "Rs. 4900"
       ],
-      "a": 0,
-      "ee": "DIKSHA is India's national digital infrastructure for school teachers/students; SWAYAM hosts free interactive MOOCs (up to 40% credit transfer allowed under UGC); SWAYAM Prabha broadcasts 24x7 DTH educational TV channels.",
-      "eh": "DIKSHA is India's national digital infrastructure for school teachers/students; SWAYAM hosts free interactive MOOCs (up to 40% credit transfer allowed under UGC); SWAYAM Prabha broadcasts 24x7 DTH educational TV channels."
+      "a": 2,
+      "ee": "SI = (P × R × T)/100 = (10000 × 7 × 6)/100 = Rs. 4200.",
+      "eh": "साधारण ब्याज = (10000 × 7 × 6)/100 = Rs. 4200।",
+      "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "[Quant — Time & Work] 15 workers can harvest a farm block in 8 days. How many workers are needed to finish the same harvest in 6 days?",
-      "qh": "[Quant — Time & Work] 15 workers can harvest a farm block in 8 days. How many workers are needed to finish the same harvest in 6 days?",
+      "qe": "Evaluate the algebraic expression: (32 + 4)² − (32 − 4)².",
+      "qh": "बीजगणितीय व्यंजक (32 + 4)² − (32 − 4)² का मान ज्ञात कीजिए।",
       "oe": [
-        "18",
-        "20",
-        "24",
-        "25"
+        "504",
+        "512",
+        "2080",
+        "576"
       ],
       "oh": [
-        "18",
-        "20",
-        "24",
-        "25"
+        "504",
+        "512",
+        "2080",
+        "576"
       ],
       "a": 1,
-      "ee": "Total work = 15 × 8 = 120 worker-days; workers required for 6 days = 120 / 6 = 20 workers.",
-      "eh": "Total work = 15 × 8 = 120 worker-days; workers required for 6 days = 120 / 6 = 20 workers."
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 32 × 4 = 512.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 32 × 4 = 512।",
+      "sec": "Part II · Static GK"
     },
     {
       "qe": "A rectangular agricultural seed plot is 40 m long and 56 m wide. What is its area (in sq. m)?",

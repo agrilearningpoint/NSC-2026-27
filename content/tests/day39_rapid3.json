@@ -10,24 +10,24 @@
   "duration_seconds": 1500,
   "questions": [
     {
-      "qe": "In Seed Science, which statement accurately describes 'Normal male'?",
-      "qh": "Seed Science के संदर्भ में 'Normal male' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Evaluate the algebraic expression: (11 + 35)² − (11 − 35)².",
+      "qh": "बीजगणितीय व्यंजक (11 + 35)² − (11 − 35)² का मान ज्ञात कीजिए।",
       "oe": [
-        "Higher positive CTD (Air temp − Canopy temp) reflects sustained water uptake by deep roots and open stomata providing evaporative cooli",
-        "Combined rate =",
-        "F5 starts from slide 1;",
-        "Bridges X/A ratios: >=1.0 = Female (>1.0 metafemale), 0.5–1.0 = Intersex, 0.5 = Normal male, <0.5 = Metamale."
+        "1540",
+        "2692",
+        "1562",
+        "1470"
       ],
       "oh": [
-        "Higher positive CTD (Air temp − Canopy temp) reflects sustained water uptake by deep roots and open stomata providing evaporative cooli",
-        "Combined rate =",
-        "F5 starts from slide 1;",
-        "Bridges X/A ratios: >=1.0 = Female (>1.0 metafemale), 0.5–1.0 = Intersex, 0.5 = Normal male, <0.5 = Metamale."
+        "1540",
+        "2692",
+        "1562",
+        "1470"
       ],
-      "a": 3,
-      "ee": "Verified fact: Normal male — Bridges X/A ratios: >=1.0 = Female (>1.0 metafemale), 0.5–1.0 = Intersex, 0.5 = Normal male, <0.5 = Metamale.",
-      "eh": "सत्यापित तथ्य: Normal male — Bridges X/A ratios: >=1.0 = Female (>1.0 metafemale), 0.5–1.0 = Intersex, 0.5 = Normal male, <0.5 = Metamale.",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 11 × 35 = 1540.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 11 × 35 = 1540।"
     },
     {
       "qe": "What is 35% of 2000?",
@@ -67,30 +67,30 @@
       "a": 2,
       "ee": "A = 5000 × (1 + 20/100)^2 = Rs. 7200; CI = A − P = Rs. 2200.",
       "eh": "मिश्रधन = Rs. 7200; चक्रवृद्धि ब्याज = 7200 − 5000 = Rs. 2200।",
-      "sec": "Part I · Seed Science"
-    },
-    {
-      "qe": "In Seed Science, which statement accurately describes 'Reducing initial effective inoculum'?",
-      "qh": "Seed Science के संदर्भ में 'Reducing initial effective inoculum' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "(20/100) × 550 =",
-        "Vertical (oligogenic, race-specific) resistance reduces initial effective inoculum (X0) and delays epidemic onset, whereas horizontal r",
-        "Polyembryonic seeds produce apomictic nucellar seedlings genetically identical to the mother plant, ensuring uniform orchard vigor and ",
-        "Ctrl+J Justify, Ctrl+E"
-      ],
-      "oh": [
-        "(20/100) × 550 =",
-        "Vertical (oligogenic, race-specific) resistance reduces initial effective inoculum (X0) and delays epidemic onset, whereas horizontal r",
-        "Polyembryonic seeds produce apomictic nucellar seedlings genetically identical to the mother plant, ensuring uniform orchard vigor and ",
-        "Ctrl+J Justify, Ctrl+E"
-      ],
-      "a": 1,
-      "ee": "Verified fact: Reducing initial effective inoculum — Vertical (oligogenic, race-specific) resistance reduces initial effective inoculum (X0) and delays epidemic onset, whereas horizontal resistance reduces apparent infection rate (r).",
-      "eh": "सत्यापित तथ्य: Reducing initial effective inoculum — Vertical (oligogenic, race-specific) resistance reduces initial effective inoculum (X0) and delays epidemic onset, whereas horizontal resistance reduces apparent infection rate (r).",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
+      "qe": "The International Seed Testing Association (ISTA) headquarters is located in:",
+      "qh": "अंतर्राष्ट्रीय बीज परीक्षण संघ (ISTA) का मुख्यालय कहाँ स्थित है?",
+      "oe": [
+        "Rome, Italy",
+        "Bassersdorf, Switzerland",
+        "Geneva, Switzerland",
+        "Paris, France"
+      ],
+      "oh": [
+        "रोम, इटली",
+        "बासेर्सडोर्फ, स्विट्जरलैंड",
+        "जिनेवा, स्विट्जरलैंड",
+        "पेरिस, फ्रांस"
+      ],
+      "a": 1,
+      "ee": "ISTA (founded 1924) has its secretariat at Bassersdorf (Zurich), Switzerland.",
+      "eh": "ISTA (स्थापना 1924) का मुख्यालय बासेर्सडोर्फ (ज्यूरिख), स्विट्जरलैंड में है।"
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "An agricultural sprayer is marked at Rs. 1600 and sold at a discount of 30%. Find its selling price.",
       "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 1600 है और इसे 30% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
@@ -127,27 +127,27 @@
       "a": 2,
       "ee": "SP = CP × (100 + 25)/100 = 1600 × 125/100 = Rs. 2000.",
       "eh": "SP = 1600 × 125/100 = Rs. 2000।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Fixes'?",
-      "qh": "Agronomy के संदर्भ में 'Fixes' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "A 50 cm deep root-zone soil layer has a Field Capacity of 28%, Permanent Wilting Point of 12% (gravimetric basis), and a Bulk Density of 1.50 g/cm³. Calculate its Available Water Capacity in cm:",
+      "qh": "50 सेमी गहरी जड़-क्षेत्र मृदा परत की क्षेत्र क्षमता 28%, स्थायी म्लानि बिंदु 12% (भार आधार पर) और स्थूल घनत्व 1.50 g/cm³ है। उपलब्ध जल क्षमता (सेमी में) ज्ञात करें:",
       "oe": [
-        "Hard coat → H2SO4 | Grasses",
-        "DTPA (0.005 M DTPA + 0.01 M CaCl2 + 0.1 M TEA, pH 7.3) extracts Zn, Fe, Cu, Mn; hot water extracts B; 0.15% CaCl2 extracts S; acid ammo",
-        "F7 launches the Spelling",
-        "ICAR-NBPGR (National Bureau of Plant Genetic Resources, established 1976, New Delhi) manages plant germplasm exchange, quarantine, and "
+        "8.0 cm",
+        "12.0 cm",
+        "16.0 cm",
+        "21.0 cm"
       ],
       "oh": [
-        "Hard coat → H2SO4 | Grasses",
-        "DTPA (0.005 M DTPA + 0.01 M CaCl2 + 0.1 M TEA, pH 7.3) extracts Zn, Fe, Cu, Mn; hot water extracts B; 0.15% CaCl2 extracts S; acid ammo",
-        "F7 launches the Spelling",
-        "ICAR-NBPGR (National Bureau of Plant Genetic Resources, established 1976, New Delhi) manages plant germplasm exchange, quarantine, and "
+        "8.0 सेमी",
+        "12.0 सेमी",
+        "16.0 सेमी",
+        "21.0 सेमी"
       ],
-      "a": 0,
-      "ee": "Verified fact: Fixes — Hard coat → H2SO4 | Grasses",
-      "eh": "सत्यापित तथ्य: Fixes — Hard coat → H2SO4 | Grasses",
-      "sec": "Part I · Agronomy"
+      "a": 1,
+      "ee": "Available Water Depth = [(FC − PWP) / 100] × BD × Depth = [(28 − 12) / 100] × 1.50 × 50 = 0.16 × 75 = 12.0 cm (120 mm).",
+      "eh": "उपलब्ध जल गहराई = [(FC − PWP) / 100] × BD × गहराई = (16 / 100) × 1.50 × 50 = 12.0 सेमी (120 मिमी)।"
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 1100 and sold at a discount of 20%. Find its selling price.",
@@ -167,7 +167,7 @@
       "a": 1,
       "ee": "SP = MP × (100 − 20)/100 = 1100 × 80/100 = Rs. 880.",
       "eh": "विक्रय मूल्य = 1100 × 80/100 = Rs. 880।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Calculate the Compound Interest on Rs. 14000 at 5% per annum compounded annually for 2 years.",
@@ -187,7 +187,7 @@
       "a": 3,
       "ee": "A = 14000 × (1 + 5/100)^2 = Rs. 15435; CI = A − P = Rs. 1435.",
       "eh": "मिश्रधन = Rs. 15435; चक्रवृद्धि ब्याज = 15435 − 14000 = Rs. 1435।",
-      "sec": "Part I · Plant Physiology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is the unit digit of (37)^38?",
@@ -247,7 +247,7 @@
       "a": 3,
       "ee": "HCF(30, 75) = 15; LCM = (30 × 75) / 15 = 150.",
       "eh": "LCM = (30 × 75) / 15 = 150।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 2900 and sold at a discount of 20%. Find its selling price.",
@@ -267,7 +267,7 @@
       "a": 2,
       "ee": "SP = MP × (100 − 20)/100 = 2900 × 80/100 = Rs. 2320.",
       "eh": "विक्रय मूल्य = 2900 × 80/100 = Rs. 2320।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Evaluate the algebraic expression: (42 + 32)² − (42 − 32)².",
@@ -307,7 +307,7 @@
       "a": 1,
       "ee": "SP = MP × (100 − 20)/100 = 3300 × 80/100 = Rs. 2640.",
       "eh": "विक्रय मूल्य = 3300 × 80/100 = Rs. 2640।",
-      "sec": "Part I · Plant Physiology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Person A can complete a field survey in 42 days and Person B can complete it in 84 days. In how many days will they complete it working together?",
@@ -387,7 +387,7 @@
       "a": 3,
       "ee": "SI = (P × R × T)/100 = (12000 × 8 × 5)/100 = Rs. 4800.",
       "eh": "साधारण ब्याज = (12000 × 8 × 5)/100 = Rs. 4800।",
-      "sec": "Part I · Genetics & Breeding"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is the unit digit of (23)^58?",
@@ -427,7 +427,7 @@
       "a": 2,
       "ee": "SI = (P × R × T)/100 = (6000 × 6 × 2)/100 = Rs. 720.",
       "eh": "साधारण ब्याज = (6000 × 6 × 2)/100 = Rs. 720।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A farmer walks 36 m towards South, then turns and walks 48 m towards West. What is the shortest distance from the starting point?",

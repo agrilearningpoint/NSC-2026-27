@@ -27,7 +27,7 @@
       "a": 2,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 246.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 246।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Simple Interest on Rs. 17500 at 4% per annum for 6 years.",
@@ -47,7 +47,7 @@
       "a": 0,
       "ee": "SI = (P × R × T)/100 = (17500 × 4 × 6)/100 = Rs. 4200.",
       "eh": "साधारण ब्याज = (17500 × 4 × 6)/100 = Rs. 4200।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Simple Interest on Rs. 12000 at 6% per annum for 3 years.",
@@ -67,27 +67,27 @@
       "a": 1,
       "ee": "SI = (P × R × T)/100 = (12000 × 6 × 3)/100 = Rs. 2160.",
       "eh": "साधारण ब्याज = (12000 × 6 × 3)/100 = Rs. 2160।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Clubbed antennae and diurnal habit'?",
-      "qh": "Seed Science के संदर्भ में 'Clubbed antennae and diurnal habit' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Consider the following statements regarding El Nino, La Nina, and the Indian Ocean Dipole (IOD):\nI. El Nino is characterized by anomalous warming of the central and eastern equatorial Pacific Ocean, frequently linked with weak Indian SW Monsoon.\nII. A Positive Indian Ocean Dipole (warmer western Indian Ocean off East Africa than eastern Indian Ocean near Sumatra) generally strengthens the Indian SW Monsoon.\nIII. La Nina is associated with colder-than-normal equatorial Pacific waters and often favours above-normal Indian monsoon rainfall.\nWhich of the statements given above are correct?",
+      "qh": "Consider the following statements regarding El Nino, La Nina, and the Indian Ocean Dipole (IOD):\nI. El Nino is characterized by anomalous warming of the central and eastern equatorial Pacific Ocean, frequently linked with weak Indian SW Monsoon.\nII. A Positive Indian Ocean Dipole (warmer western Indian Ocean off East Africa than eastern Indian Ocean near Sumatra) generally strengthens the Indian SW Monsoon.\nIII. La Nina is associated with colder-than-normal equatorial Pacific waters and often favours above-normal Indian monsoon rainfall.\nWhich of the statements given above are correct?",
       "oe": [
-        "Excessive nitrogen fertilization produces lush succulent foliage under humid/shaded canopies that strongly favors rice leaf folder and ",
-        "Butterflies are mostly diurnal with slender bodies, clubbed (clavate) antennae, and wings held vertically at rest; moths are mostly noc",
-        "Higher valence and smaller hydrated radius increase adsorption strength: Al3+ > H+ > Ca2+ > Mg2+ > K+ ≈ NH4+ > Na+.",
-        "Proportion of complete homozygotes in Fn = [(2^(n-1) - 1) / 2^(n-1)]^m. For n=3 (F3) and m=2 genes: (3/4)^2 = 9/16 = 56.25%."
+        "Only I and II",
+        "Only I and III",
+        "Only I",
+        "All I, II and III"
       ],
       "oh": [
-        "Excessive nitrogen fertilization produces lush succulent foliage under humid/shaded canopies that strongly favors rice leaf folder and ",
-        "Butterflies are mostly diurnal with slender bodies, clubbed (clavate) antennae, and wings held vertically at rest; moths are mostly noc",
-        "Higher valence and smaller hydrated radius increase adsorption strength: Al3+ > H+ > Ca2+ > Mg2+ > K+ ≈ NH4+ > Na+.",
-        "Proportion of complete homozygotes in Fn = [(2^(n-1) - 1) / 2^(n-1)]^m. For n=3 (F3) and m=2 genes: (3/4)^2 = 9/16 = 56.25%."
+        "Only I and II",
+        "Only I and III",
+        "Only I",
+        "All I, II and III"
       ],
-      "a": 1,
-      "ee": "Verified fact: Clubbed antennae and diurnal habit — Butterflies are mostly diurnal with slender bodies, clubbed (clavate) antennae, and wings held vertically at rest; moths are mostly nocturnal with pectinate/filiform antennae and frenulum.",
-      "eh": "सत्यापित तथ्य: Clubbed antennae and diurnal habit — Butterflies are mostly diurnal with slender bodies, clubbed (clavate) antennae, and wings held vertically at rest; moths are mostly nocturnal with pectinate/filiform antennae and frenulum.",
-      "sec": "Part I · Seed Science"
+      "a": 3,
+      "ee": "All three monsoon teleconnection rules are verified IMD/NABARD anchors (Positive IOD can even buffer an El Nino drought, as in 1997/2023).",
+      "eh": "All three monsoon teleconnection rules are verified IMD/NABARD anchors (Positive IOD can even buffer an El Nino drought, as in 1997/2023)."
     },
     {
       "qe": "A sum of Rs. 480 is divided between Ram and Shyam in the ratio 3 : 5. Find Ram's share.",
@@ -107,27 +107,27 @@
       "a": 2,
       "ee": "Ram's share = (3/(3+5)) × 480 = Rs. 180.",
       "eh": "राम का हिस्सा = (3/8) × 480 = Rs. 180।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Recessive epistasis'?",
-      "qh": "Seed Science के संदर्भ में 'Recessive epistasis' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "A rectangular agricultural seed plot is 26 m long and 39 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 26 मीटर और चौड़ाई 39 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of allel",
-        "A rotavator (rotary tiller) driven by tractor PTO pulverizes soil, incorporates crop residue/green manure, and prepares a ready seedbed",
-        "Each letter shifts +1",
-        "Heteroptera have hemelytra (leathery basal corium + membranous apical zone) overlapping flat on the back with a prominent triangular sc"
+        "1014 sq. m",
+        "130 sq. m",
+        "1040 sq. m",
+        "975 sq. m"
       ],
       "oh": [
-        "Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of allel",
-        "A rotavator (rotary tiller) driven by tractor PTO pulverizes soil, incorporates crop residue/green manure, and prepares a ready seedbed",
-        "Each letter shifts +1",
-        "Heteroptera have hemelytra (leathery basal corium + membranous apical zone) overlapping flat on the back with a prominent triangular sc"
+        "1014 sq. m",
+        "130 sq. m",
+        "1040 sq. m",
+        "975 sq. m"
       ],
       "a": 0,
-      "ee": "Verified fact: Recessive epistasis — Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of alleles at the second locus.",
-      "eh": "सत्यापित तथ्य: Recessive epistasis — Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of alleles at the second locus.",
-      "sec": "Part I · Seed Science"
+      "ee": "Area of rectangle = Length × Breadth = 26 × 39 = 1014 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 26 × 39 = 1014 वर्ग मीटर।"
     },
     {
       "qe": "What is the primary purpose of the Air-Screen Cleaner in a seed processing plant?",
@@ -167,7 +167,7 @@
       "a": 2,
       "ee": "SP = CP × (100 + 10)/100 = 3850 × 110/100 = Rs. 4235.",
       "eh": "SP = 3850 × 110/100 = Rs. 4235।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the average of the five numbers: 190, 192, 194, 196, and 198.",
@@ -187,7 +187,7 @@
       "a": 1,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 194.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 194।",
-      "sec": "Part I · Genetics & Breeding"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 47 m long and 34 m wide. What is its area (in sq. m)?",
@@ -230,24 +230,24 @@
       "eh": "पराली पलवार दोपहर के उच्च मृदा तापमान को 2–4°C कम करती है, वाष्पीकरण घटाती है और गेहूँसा खरपतवार का अंकुरण दबाती है।"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Al3+ > Ca2+ > Mg2+ > K+ > Na+'?",
-      "qh": "Seed Science के संदर्भ में 'Al3+ > Ca2+ > Mg2+ > K+ > Na+' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the unit digit of (32)^50?",
+      "qh": "(32)^50 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "A rotavator (rotary tiller) driven by tractor PTO pulverizes soil, incorporates crop residue/green manure, and prepares a ready seedbed",
-        "Na⁺ has a similar hydrated ionic radius to K⁺, disrupting cytosolic K⁺/Na⁺ homeostasis and inhibiting K⁺-dependent enzymes like pyruvat",
-        "Higher valence and smaller hydrated radius increase adsorption strength: Al3+ > H+ > Ca2+ > Mg2+ > K+ ≈ NH4+ > Na+.",
-        "(25/100) × 600 ="
+        "8",
+        "5",
+        "4",
+        "7"
       ],
       "oh": [
-        "A rotavator (rotary tiller) driven by tractor PTO pulverizes soil, incorporates crop residue/green manure, and prepares a ready seedbed",
-        "Na⁺ has a similar hydrated ionic radius to K⁺, disrupting cytosolic K⁺/Na⁺ homeostasis and inhibiting K⁺-dependent enzymes like pyruvat",
-        "Higher valence and smaller hydrated radius increase adsorption strength: Al3+ > H+ > Ca2+ > Mg2+ > K+ ≈ NH4+ > Na+.",
-        "(25/100) × 600 ="
+        "8",
+        "5",
+        "4",
+        "7"
       ],
       "a": 2,
-      "ee": "Verified fact: Al3+ > Ca2+ > Mg2+ > K+ > Na+ — Higher valence and smaller hydrated radius increase adsorption strength: Al3+ > H+ > Ca2+ > Mg2+ > K+ ≈ NH4+ > Na+.",
-      "eh": "सत्यापित तथ्य: Al3+ > Ca2+ > Mg2+ > K+ > Na+ — Higher valence and smaller hydrated radius increase adsorption strength: Al3+ > H+ > Ca2+ > Mg2+ > K+ ≈ NH4+ > Na+.",
-      "sec": "Part I · Seed Science"
+      "ee": "Cyclicity of 2 is 4. 50 mod 4 = 2 -> unit digit = 4.",
+      "eh": "इकाई अंक चक्र 4 है -> (32)^50 का इकाई अंक = 4।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 85 m long and 61 m wide. What is its area (in sq. m)?",
@@ -287,27 +287,27 @@
       "a": 3,
       "ee": "SP = MP × (100 − 30)/100 = 3900 × 70/100 = Rs. 2730.",
       "eh": "विक्रय मूल्य = 3900 × 70/100 = Rs. 2730।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Entomology, which statement accurately describes 'Only ATP (no NADPH or O2)'?",
-      "qh": "Entomology के संदर्भ में 'Only ATP (no NADPH or O2)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Entomology",
+      "qe": "The world's first commercial hybrid of Pearl Millet (Bajra), 'HB-1' (1965), was developed at PAU Ludhiana by Dr. D.S. Athwal using which CMS source?",
+      "qh": "विश्व का पहला व्यावसायिक बाजरा संकर 'HB-1' (1965) पीएयू लुधियाना में डॉ. डी.एस. अथवाल द्वारा किस CMS स्रोत से विकसित किया गया था?",
       "oe": [
-        "UN declared 2023 as",
-        "In the waggle dance (for food >100 m away), straight upward means fly directly toward the sun's azimuth; downward means away from the s",
-        "Cyclic electron flow (P700 -> FRS -> Fd -> Cyt b6f -> PC -> P700) generates a proton gradient for ATP synthesis only; neither water spl",
-        "Early blight (Alternaria solani) produces dry necrotic lesions with concentric ridges (target-board effect) on senescing lower foliage "
+        "Combine Kafir-60",
+        "Tift-23A",
+        "Wild Abortive (WA)",
+        "Texas (T) cytoplasm"
       ],
       "oh": [
-        "UN declared 2023 as",
-        "In the waggle dance (for food >100 m away), straight upward means fly directly toward the sun's azimuth; downward means away from the s",
-        "Cyclic electron flow (P700 -> FRS -> Fd -> Cyt b6f -> PC -> P700) generates a proton gradient for ATP synthesis only; neither water spl",
-        "Early blight (Alternaria solani) produces dry necrotic lesions with concentric ridges (target-board effect) on senescing lower foliage "
+        "कंबाइन काफिर-60",
+        "टिफ्ट-23A",
+        "वाइल्ड एबॉर्टिव (WA)",
+        "टेक्सास (T) साइटोप्लाज्म"
       ],
-      "a": 2,
-      "ee": "Verified fact: Only ATP (no NADPH or O2) — Cyclic electron flow (P700 -> FRS -> Fd -> Cyt b6f -> PC -> P700) generates a proton gradient for ATP synthesis only; neither water splitting (O2) nor NADP+ reduction occurs.",
-      "eh": "सत्यापित तथ्य: Only ATP (no NADPH or O2) — Cyclic electron flow (P700 -> FRS -> Fd -> Cyt b6f -> PC -> P700) generates a proton gradient for ATP synthesis only; neither water splitting (O2) nor NADP+ reduction occurs.",
-      "sec": "Part I · Entomology"
+      "a": 1,
+      "ee": "HB-1 = Tift-23A × BIL-3B; Combine Kafir-60 is the CMS source in Sorghum (CSH-1); WA is used in Rice; T-cytoplasm in Maize.",
+      "eh": "बाजरा HB-1 में टिफ्ट-23A, ज्वार CSH-1 में कंबाइन काफिर-60 और धान में WA साइटोप्लाज्म का उपयोग हुआ।"
     },
     {
       "qe": "Evaluate the algebraic expression: (34 + 15)² − (34 − 15)².",
@@ -347,27 +347,27 @@
       "a": 1,
       "ee": "SI = (P × R × T)/100 = (6500 × 10 × 2)/100 = Rs. 1300.",
       "eh": "साधारण ब्याज = (6500 × 10 × 2)/100 = Rs. 1300।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Agri Econ / Ext / Engg, which statement accurately describes 'Kusum; Aghani & Jethwi'?",
-      "qh": "Agri Econ / Ext / Engg के संदर्भ में 'Kusum; Aghani & Jethwi' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "For a moderately asymmetrical (skewed) frequency distribution, Karl Pearson's empirical relationship connecting Mean, Median, and Mode is:",
+      "qh": "मध्यम विषम (Skewed) बारंबारता बंटन के लिए माध्य (Mean), माध्यिका (Median) और बहुलक (Mode) को जोड़ने वाला कार्ल पियर्सन का अनुभवजन्य संबंध है:",
       "oe": [
-        "Each letter shifts +1",
-        "(15/100) × 750 =",
-        "Drip irrigation",
-        "Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superior lac, and has two crops: Aghani and Jethwi. Rangeeni "
+        "Median = 3 Mode − 2 Mean",
+        "Mode = 2 Median − 3 Mean",
+        "Mean = 3 Median − 2 Mode",
+        "Mode = 3 Median − 2 Mean"
       ],
       "oh": [
-        "Each letter shifts +1",
-        "(15/100) × 750 =",
-        "Drip irrigation",
-        "Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superior lac, and has two crops: Aghani and Jethwi. Rangeeni "
+        "माध्यिका = 3 बहुलक − 2 माध्य",
+        "बहुलक = 2 माध्यिका − 3 माध्य",
+        "माध्य = 3 माध्यिका − 2 बहुलक",
+        "बहुलक = 3 माध्यिका − 2 माध्य"
       ],
       "a": 3,
-      "ee": "Verified fact: Kusum; Aghani & Jethwi — Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superior lac, and has two crops: Aghani and Jethwi. Rangeeni strain grows on Palas/Ber with Baisakhi and Katki crops.",
-      "eh": "सत्यापित तथ्य: Kusum; Aghani & Jethwi — Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superior lac, and has two crops: Aghani and Jethwi. Rangeeni strain grows on Palas/Ber with Baisakhi and Katki crops.",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "ee": "In a moderately skewed distribution, Mean − Mode = 3(Mean − Median), which rearranges to Mode = 3 Median − 2 Mean.",
+      "eh": "मध्यम विषम बंटन में माध्य − बहुलक = 3(माध्य − माध्यिका) होता है, जिससे बहुलक = 3 माध्यिका − 2 माध्य प्राप्त होता है।"
     },
     {
       "qe": "What is 40% of 1200?",

@@ -51,23 +51,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "A sum of Rs. 2240 is divided between Ram and Shyam in the ratio 5 : 9. Find Ram's share.",
-      "qh": "Rs. 2240 की राशि को राम और श्याम के बीच 5 : 9 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
+      "qe": "In a standard germination test conducted as per ISTA rules, which chemical is commonly used to break physiological dormancy in freshly harvested cereal seeds?",
+      "qh": "ISTA नियमों के अनुसार किए जाने वाले मानक अंकुरण परीक्षण में ताज़ी कटी अनाज फसलों के बीजों की शारीरिक सुसुप्तावस्था (physiological dormancy) तोड़ने हेतु सामान्यतः किस रसायन का उपयोग किया जाता है?",
       "oe": [
-        "Rs. 1440",
-        "Rs. 800",
-        "Rs. 960",
-        "Rs. 640"
+        "Sodium chloride (NaCl)",
+        "Potassium nitrate (KNO3)",
+        "Calcium carbonate (CaCO3)",
+        "Magnesium sulphate (MgSO4)"
       ],
       "oh": [
-        "Rs. 1440",
-        "Rs. 800",
-        "Rs. 960",
-        "Rs. 640"
+        "सोडियम क्लोराइड (NaCl)",
+        "पोटैशियम नाइट्रेट (KNO3)",
+        "कैल्शियम कार्बोनेट (CaCO3)",
+        "मैग्नीशियम सल्फेट (MgSO4)"
       ],
       "a": 1,
-      "ee": "Ram's share = (5/(5+9)) × 2240 = Rs. 800.",
-      "eh": "राम का हिस्सा = (5/14) × 2240 = Rs. 800।"
+      "ee": "A 0.2% KNO3 solution is widely recommended by ISTA as a moistening agent to overcome dormancy in cereals and grasses.",
+      "eh": "ISTA द्वारा अनाज एवं घास फसलों के बीजों की सुसुप्तावस्था तोड़ने हेतु नमी देने वाले माध्यम के रूप में 0.2% KNO3 विलयन के उपयोग की अनुशंसा की जाती है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -111,63 +111,63 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "Find the Simple Interest on Rs. 9000 at 15% per annum for 6 years.",
-      "qh": "Rs. 9000 पर 15% वार्षिक ब्याज की दर से 6 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "qe": "Which seed vigour test evaluates seed viability by measuring the red-coloured formazan produced by active dehydrogenase enzymes in living embryonic tissues?",
+      "qh": "कौन-सा बीज ओज/जीवनक्षमता परीक्षण जीवित भ्रूण ऊतकों में सक्रिय डिहाइड्रोजिनेज एंजाइमों द्वारा निर्मित लाल रंग के फॉर्मेज़न को मापता है?",
       "oe": [
-        "Rs. 8220",
-        "Rs. 8050",
-        "Rs. 9450",
-        "Rs. 8100"
+        "Accelerated ageing test",
+        "Cold test",
+        "Tetrazolium (TZ) test",
+        "Electrical conductivity test"
       ],
       "oh": [
-        "Rs. 8220",
-        "Rs. 8050",
-        "Rs. 9450",
-        "Rs. 8100"
+        "त्वरित वयस्कता परीक्षण",
+        "शीत परीक्षण",
+        "टेट्राज़ोलियम (TZ) परीक्षण",
+        "विद्युत चालकता परीक्षण"
       ],
-      "a": 3,
-      "ee": "SI = (P × R × T)/100 = (9000 × 15 × 6)/100 = Rs. 8100.",
-      "eh": "साधारण ब्याज = (9000 × 15 × 6)/100 = Rs. 8100।"
+      "a": 2,
+      "ee": "In the TZ test, 2,3,5-triphenyl tetrazolium chloride (colourless) is reduced by dehydrogenase enzymes in living cells to insoluble red triphenyl formazan.",
+      "eh": "टेट्राज़ोलियम परीक्षण में रंगहीन 2,3,5-ट्राइफेनिल टेट्राज़ोलियम क्लोराइड जीवित कोशिकाओं के डिहाइड्रोजिनेज एंजाइमों द्वारा अघुलनशील लाल ट्राइफेनिल फॉर्मेज़न में अपचयित हो जाता है।"
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Precipitate Ca2+ and Mg2+, raising SAR'?",
-      "qh": "Seed Science के संदर्भ में 'Precipitate Ca2+ and Mg2+, raising SAR' के लिए कौन-सा कथन सही है?",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Mustard / Rapeseed?",
+      "qh": "सरसों / राई के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
       "oe": [
-        "(25/100) × 350 =",
-        "Excess CO3²⁻ and HCO3⁻ precipitate Ca2+ and Mg2+ as insoluble carbonates, increasing the relative proportion of Na+ (SAR) and inducing",
-        "Veneer grafting is the commercial standard for mango in North India; softwood grafting (Wedge) is preferred in Western/South India and",
-        "Cyperus rotundus is a perennial sedge (solid triangular stem) of family Cyperaceae; grasses belong to Poaceae (hollow cylindrical stem)"
+        "65%",
+        "60%",
+        "85%",
+        "70%"
       ],
       "oh": [
-        "(25/100) × 350 =",
-        "Excess CO3²⁻ and HCO3⁻ precipitate Ca2+ and Mg2+ as insoluble carbonates, increasing the relative proportion of Na+ (SAR) and inducing",
-        "Veneer grafting is the commercial standard for mango in North India; softwood grafting (Wedge) is preferred in Western/South India and",
-        "Cyperus rotundus is a perennial sedge (solid triangular stem) of family Cyperaceae; grasses belong to Poaceae (hollow cylindrical stem)"
+        "65%",
+        "60%",
+        "85%",
+        "70%"
       ],
-      "a": 1,
-      "ee": "Verified fact: Precipitate Ca2+ and Mg2+, raising SAR — Excess CO3²⁻ and HCO3⁻ precipitate Ca2+ and Mg2+ as insoluble carbonates, increasing the relative proportion of Na+ (SAR) and inducing sodicity.",
-      "eh": "सत्यापित तथ्य: Precipitate Ca2+ and Mg2+, raising SAR — Excess CO3²⁻ and HCO3⁻ precipitate Ca2+ and Mg2+ as insoluble carbonates, increasing the relative proportion of Na+ (SAR) and inducing sodicity."
+      "a": 2,
+      "ee": "Under IMSCS, certified Mustard / Rapeseed seed requires at least 85% germination and 97% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित सरसों / राई बीज के लिए न्यूनतम 85% अंकुरण और 97% भौतिक शुद्धता आवश्यक है।"
     },
     {
       "sec": "Part I · Agri Econ / Ext / Engg",
-      "qe": "Which of the following statements accurately describes 'Hydrostatic turgor pressure' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'हाइड्रोस्टैटिक स्फीति दाब' के बारे में कौन-सा कथन सही है?",
+      "qe": "The Law of Diminishing Marginal Returns operates primarily in which zone of production function?",
+      "qh": "ह्रासमान सीमांत प्रतिफल का नियम उत्पादन फलन के किस क्षेत्र (Zone) में कार्य करता है?",
       "oe": [
-        "Standard PTO speed is 540 ± 10 rpm for 6-spline (35 mm dia) shafts and 1000 ± 25 rpm for 21-spline high-horsepower shafts.",
-        "Higher valence (Ca2+ vs Na+) and higher electrolyte concentration compress the diffuse double layer, allowing van der Waals attraction to fl",
-        "Active phloem loading of sucrose at source draws water from xylem, creating high turgor pressure; unloading at sink drops pressure, driving",
-        "Secondary protein structures (α-helix, β-pleated sheet) are stabilized by regular intramolecular hydrogen bonds between backbone C=O and N–H"
+        "Zone II (Rational Zone)",
+        "Zone I only",
+        "Zone III only",
+        "Outside production curve"
       ],
       "oh": [
-        "मानक 6-स्प्लाइन PTO शाफ्ट की गति 540 ± 10 आरपीएम और 21-स्प्लाइन भारी ट्रैक्टरों की 1000 ± 25 आरपीएम होती है।",
-        "द्विसंयोजी Ca2+ मिलाने से डिफ्यूज डबल लेयर सिकुड़ जाती है और क्ले कण आपस में जुड़कर स्थिर समुच्चय (ऊर्णन/Flocculation) बना लेते हैं।",
-        "स्रोत पर सुक्रोज़ लोडिंग से जल प्रवेश कर उच्च स्फीति दाब बनाता है और सिंक पर अनलोडिंग से दाब घटता है, जिससे थोक प्रवाह चलता है।",
-        "प्रोटीन की द्वितीयक संरचना (अल्फा-हेलिक्स व बीटा-शीट) पेप्टाइड रीढ़ के C=O व N–H समूहों के बीच हाइड्रोजन बंधों से स्थिर रहती है।"
+        "क्षेत्र II (तर्कसंगत क्षेत्र)",
+        "केवल क्षेत्र I",
+        "केवल क्षेत्र III",
+        "उत्पादन वक्र के बाहर"
       ],
-      "a": 2,
-      "ee": "Hydrostatic turgor pressure: Active phloem loading of sucrose at source draws water from xylem, creating high turgor pressure; unloading at sink drops pressure, driving bulk mass flow through sieve tubes.",
-      "eh": "हाइड्रोस्टैटिक स्फीति दाब: स्रोत पर सुक्रोज़ लोडिंग से जल प्रवेश कर उच्च स्फीति दाब बनाता है और सिंक पर अनलोडिंग से दाब घटता है, जिससे थोक प्रवाह चलता है।"
+      "a": 0,
+      "ee": "Zone II (where MPP > 0 and MPP < APP) is the rational economic decision zone for farmers.",
+      "eh": "क्षेत्र II किसानों के लिए सर्वाधिक लाभकारी और तर्कसंगत उत्पादन क्षेत्र है।"
     },
     {
       "sec": "Part I · Soil Science",
@@ -270,24 +270,24 @@
       "eh": "B-लाइन A-लाइन के समजीनी होती है और नर बंध्यता बनाए रखती है।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'alexandrinum) is the 'King of Fodder' (mimic weed'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'alexandrinum) is the 'King of Fodder' (mimic weed' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Cabbage?",
+      "qh": "पत्तागोभी के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
       "oe": [
-        "Chicory); Lucerne (Medicago",
-        "Always takes Simple",
-        "Diagonals = n(n−3)/2 =",
-        "maize, bajra, sunflower, onion, cole"
+        "60%",
+        "70%",
+        "65%",
+        "75%"
       ],
       "oh": [
-        "Chicory); Lucerne (Medicago",
-        "Always takes Simple",
-        "Diagonals = n(n−3)/2 =",
-        "maize, bajra, sunflower, onion, cole"
+        "60%",
+        "70%",
+        "65%",
+        "75%"
       ],
-      "a": 0,
-      "ee": "Verified fact: alexandrinum) is the 'King of Fodder' (mimic weed — Chicory); Lucerne (Medicago",
-      "eh": "सत्यापित तथ्य: alexandrinum) is the 'King of Fodder' (mimic weed — Chicory); Lucerne (Medicago",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Under IMSCS, certified Cabbage seed requires at least 70% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित पत्तागोभी बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -351,23 +351,23 @@
     },
     {
       "sec": "Part I · Entomology",
-      "qe": "In Entomology, which statement accurately describes 'Caryopsis'?",
-      "qh": "Entomology के संदर्भ में 'Caryopsis' के लिए कौन-सा कथन सही है?",
+      "qe": "Dead heart in young rice plants and white ear at heading are caused by:",
+      "qh": "धान के पौधों में 'डेड हार्ट' और बाली अवस्था में 'सफेद बाली' किस कीट के कारण होती है?",
       "oe": [
-        "When species A cannot cross directly with species C due to ploidy/incompatibility barriers, a compatible intermediate species B bridges",
-        "(25/100) × 350 =",
-        "Ctrl + Z undoes",
-        "Pericarp fused with"
+        "Yellow stem borer (Scirpophaga incertulas)",
+        "Brown plant hopper",
+        "Rice gundhi bug",
+        "Gall midge"
       ],
       "oh": [
-        "When species A cannot cross directly with species C due to ploidy/incompatibility barriers, a compatible intermediate species B bridges",
-        "(25/100) × 350 =",
-        "Ctrl + Z undoes",
-        "Pericarp fused with"
+        "पीला तना छेदक",
+        "भूरा फुदका (BPH)",
+        "धान का गंधी कीट",
+        "गॉल मिज"
       ],
-      "a": 3,
-      "ee": "Verified fact: Caryopsis — Pericarp fused with",
-      "eh": "सत्यापित तथ्य: Caryopsis — Pericarp fused with"
+      "a": 0,
+      "ee": "Yellow stem borer larvae bore into stems, killing central shoots (dead heart) or panicles (white ear).",
+      "eh": "पीला तना छेदक तने को काटकर डेड हार्ट और सफेद बाली उत्पन्न करता है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -391,23 +391,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Short-term cooperative credit'?",
-      "qh": "Seed Science के संदर्भ में 'Short-term cooperative credit' के लिए कौन-सा कथन सही है?",
+      "qe": "The Seeds Act in India was enacted in 1966 and came into force nationwide on:",
+      "qh": "भारत में बीज अधिनियम 1966 पारित हुआ और देशभर में कब लागू हुआ?",
       "oe": [
-        "Spotted bollworms (Earias vittella and E. insulana) bore into tender terminal shoots during pre-flowering (causing drooping/wilting) an",
-        "The Task Force on Revival of Rural Cooperative Credit Institutions (Prof. A. Vaidyanathan Committee) designed the financial and legal r",
-        "Dogridge (Vitis champinii) and 110R/Salt Creek impart strong salt, drought, and nematode tolerance in grapes; Kurukkan and Olour are po",
-        "(15/100) × 500 ="
+        "2 October 1969",
+        "29 December 1966",
+        "15 August 1968",
+        "1 January 1970"
       ],
       "oh": [
-        "Spotted bollworms (Earias vittella and E. insulana) bore into tender terminal shoots during pre-flowering (causing drooping/wilting) an",
-        "The Task Force on Revival of Rural Cooperative Credit Institutions (Prof. A. Vaidyanathan Committee) designed the financial and legal r",
-        "Dogridge (Vitis champinii) and 110R/Salt Creek impart strong salt, drought, and nematode tolerance in grapes; Kurukkan and Olour are po",
-        "(15/100) × 500 ="
+        "2 अक्टूबर 1969",
+        "29 दिसंबर 1966",
+        "15 अगस्त 1968",
+        "1 जनवरी 1970"
       ],
-      "a": 1,
-      "ee": "Verified fact: Short-term cooperative credit — The Task Force on Revival of Rural Cooperative Credit Institutions (Prof. A. Vaidyanathan Committee) designed the financial and legal revival package for PACS, DCCBs, and SCBs.",
-      "eh": "सत्यापित तथ्य: Short-term cooperative credit — The Task Force on Revival of Rural Cooperative Credit Institutions (Prof. A. Vaidyanathan Committee) designed the financial and legal revival package for PACS, DCCBs, and SCBs."
+      "a": 0,
+      "ee": "The Seeds Act was passed on 29 Dec 1966, Seeds Rules framed in 1968, and enforced from 2 Oct 1969.",
+      "eh": "बीज अधिनियम 29 दिसंबर 1966 को पारित हुआ और 2 अक्टूबर 1969 से पूरे देश में लागू हुआ।"
     },
     {
       "sec": "Part I · Soil Science",
@@ -430,24 +430,24 @@
       "eh": "नींबू ग्रीनिंग (Candidatus Liberibacter asiaticus) फ्लोएम-सीमित जीवाणु से होता है और एशियाई नींबू साइला द्वारा फैलता है।"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Allohexaploid'?",
-      "qh": "Seed Science के संदर्भ में 'Allohexaploid' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Paddy (Rice)?",
+      "qh": "धान (चावल) के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
       "oe": [
-        "7, 15, 24, 34, 45, ? →",
-        "Ring budding removes a full 2–3 cm ring of bark from the stock and replaces it with an identical ring bearing a bud from the scion, req",
-        "Rice tungro results from co-infection of RTBV (bacilliform dsDNA) and RTSV (spherical ssRNA), vectored specifically by green leafhopper",
-        "Bread wheat (AABBDD) is an allohexaploid combining A (T. urartu), B (Ae. speltoides-like), and D (Ae. tauschii) genomes; Potato is an a"
+        "60%",
+        "80%",
+        "65%",
+        "70%"
       ],
       "oh": [
-        "7, 15, 24, 34, 45, ? →",
-        "Ring budding removes a full 2–3 cm ring of bark from the stock and replaces it with an identical ring bearing a bud from the scion, req",
-        "Rice tungro results from co-infection of RTBV (bacilliform dsDNA) and RTSV (spherical ssRNA), vectored specifically by green leafhopper",
-        "Bread wheat (AABBDD) is an allohexaploid combining A (T. urartu), B (Ae. speltoides-like), and D (Ae. tauschii) genomes; Potato is an a"
+        "60%",
+        "80%",
+        "65%",
+        "70%"
       ],
-      "a": 3,
-      "ee": "Verified fact: Allohexaploid — Bread wheat (AABBDD) is an allohexaploid combining A (T. urartu), B (Ae. speltoides-like), and D (Ae. tauschii) genomes; Potato is an autotetraploid.",
-      "eh": "सत्यापित तथ्य: Allohexaploid — Bread wheat (AABBDD) is an allohexaploid combining A (T. urartu), B (Ae. speltoides-like), and D (Ae. tauschii) genomes; Potato is an autotetraploid.",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Under IMSCS, certified Paddy (Rice) seed requires at least 80% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित धान (चावल) बीज के लिए न्यूनतम 80% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
     },
     {
       "sec": "Part I · Seed Science",

@@ -190,24 +190,24 @@
       "sec": "Part II · English"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'intent. Remember two absolute structural laws'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'intent. Remember two absolute structural laws' के लिए कौन-सा कथन सही है?",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "The Eight Degree Channel separates which two geographical territories?",
+      "qh": "आठ डिग्री चैनल (8° Channel) किन दो भौगोलिक क्षेत्रों को अलग करता है?",
       "oe": [
-        "Puddling destroys soil",
-        "(1) Every pure",
-        "Low Auxin → Shoot formation (Caulogenesis);",
-        "In replacement problems, 'repeated twice more' means"
+        "Andaman and Nicobar Islands",
+        "Minicoy (India) and Maldives",
+        "India and Sri Lanka",
+        "Great Nicobar and Sumatra"
       ],
       "oh": [
-        "Puddling destroys soil",
-        "(1) Every pure",
-        "Low Auxin → Shoot formation (Caulogenesis);",
-        "In replacement problems, 'repeated twice more' means"
+        "अंडमान और निकोबार द्वीप",
+        "मिनीकॉय (भारत) और मालदीव",
+        "भारत और श्रीलंका",
+        "ग्रेट निकोबार और सुमात्रा"
       ],
       "a": 1,
-      "ee": "Verified fact: intent. Remember two absolute structural laws — (1) Every pure",
-      "eh": "सत्यापित तथ्य: intent. Remember two absolute structural laws — (1) Every pure",
-      "sec": "Part II · Agri Current Affairs"
+      "ee": "8° Channel separates Minicoy from Maldives; 9° separates Minicoy from Lakshadweep; 10° separates Little Andaman from Car Nicobar.",
+      "eh": "8° चैनल मिनीकॉय व मालदीव को, 9° मिनीकॉय व लक्षद्वीप को तथा 10° अंडमान व निकोबार को अलग करता है।"
     },
     {
       "qe": "A vehicle travels at a uniform speed of 54 km/h for 2 hours. What total distance does it cover?",
@@ -251,23 +251,23 @@
     },
     {
       "sec": "Part II · MS Office & Computer",
-      "qe": "Which of the following statements accurately describes '1000 power strokes' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में '1000 शक्ति स्ट्रोक' के बारे में कौन-सा कथन सही है?",
+      "qe": "In MS Excel, which function calculates the arithmetic mean of a cell range?",
+      "qh": "MS Excel में सेल रेंज का अंकगणितीय औसत निकालने वाला फंक्शन कौन सा है?",
       "oe": [
-        "A four-stroke engine completes one power stroke every two crankshaft revolutions (N/2); at 2000 RPM, this equals 2000 / 2 = 1000 power strok",
-        "Denitrification is anaerobic nitrate respiration (NO3− -> NO2− -> NO -> N2O -> N2) by Pseudomonas, Bacillus, and Paracoccus in waterlogged s",
-        "Zinc deficiency causes White Bud in maize and Khaira in rice; controlled by 25 kg/ha ZnSO4 soil application or 0.5% foliar spray.",
-        "E horizon = zone of Eluviation (Exit/washing out); B horizon = zone of Illuviation (In/washing in and accumulation); A + B = Solum; A + B +"
+        "=SUM()",
+        "=AVERAGE()",
+        "=COUNT()",
+        "=MAX()"
       ],
       "oh": [
-        "चार-स्ट्रोक इंजन में क्रैंकशाफ्ट के दो चक्करों में एक शक्ति स्ट्रोक होता है; अतः 2000 RPM पर 2000/2 = 1000 शक्ति स्ट्रोक प्रति मिनट होंगे।",
-        "विनाइट्रीकरण (Denitrification) अवायवीय परिस्थितियों में स्यूडोमोनास व बैसिलस द्वारा नाइट्रेट को गैसीय N2O व N2 में बदलने की प्रक्रिया है।",
-        "जस्ता (Zn) की कमी से मक्का में सफेद कली (White Bud) और धान में खैरा रोग होता है।",
-        "E संस्तर निक्षालन (Eluviation) और B संस्तर संचयन (Illuviation) का क्षेत्र है; A + B मिलकर सोलम (Solum) बनाते हैं।"
+        "=SUM()",
+        "=AVERAGE()",
+        "=COUNT()",
+        "=MAX()"
       ],
-      "a": 0,
-      "ee": "1000 power strokes: A four-stroke engine completes one power stroke every two crankshaft revolutions (N/2); at 2000 RPM, this equals 2000 / 2 = 1000 power strokes/min.",
-      "eh": "1000 शक्ति स्ट्रोक: चार-स्ट्रोक इंजन में क्रैंकशाफ्ट के दो चक्करों में एक शक्ति स्ट्रोक होता है; अतः 2000 RPM पर 2000/2 = 1000 शक्ति स्ट्रोक प्रति मिनट होंगे।"
+      "a": 1,
+      "ee": "=AVERAGE(A1:A10) computes the arithmetic mean.",
+      "eh": "=AVERAGE() चयनित सेल का औसत निकालता है।"
     },
     {
       "qe": "Select the related number from the given alternatives: 11 : 126 :: 14 : ?",
@@ -351,23 +351,23 @@
     },
     {
       "sec": "Part II · Agri Current Affairs",
-      "qe": "The Eight Degree Channel separates which two geographical territories?",
-      "qh": "आठ डिग्री चैनल (8° Channel) किन दो भौगोलिक क्षेत्रों को अलग करता है?",
+      "qe": "What was India's rank in the WIPO Global Innovation Index (GII) 2025 and the World Bank Logistics Performance Index (LPI) 2023 respectively?",
+      "qh": "What was India's rank in the WIPO Global Innovation Index (GII) 2025 and the World Bank Logistics Performance Index (LPI) 2023 respectively?",
       "oe": [
-        "Andaman and Nicobar Islands",
-        "Minicoy (India) and Maldives",
-        "India and Sri Lanka",
-        "Great Nicobar and Sumatra"
+        "38th (GII 2025) and 38th out of 139 (LPI 2023)",
+        "50th (GII 2025) and 44th (LPI 2023)",
+        "25th (GII 2025) and 22nd (LPI 2023)",
+        "46th (GII 2025) and 54th (LPI 2023)"
       ],
       "oh": [
-        "अंडमान और निकोबार द्वीप",
-        "मिनीकॉय (भारत) और मालदीव",
-        "भारत और श्रीलंका",
-        "ग्रेट निकोबार और सुमात्रा"
+        "38th (GII 2025) and 38th out of 139 (LPI 2023)",
+        "50th (GII 2025) and 44th (LPI 2023)",
+        "25th (GII 2025) and 22nd (LPI 2023)",
+        "46th (GII 2025) and 54th (LPI 2023)"
       ],
-      "a": 1,
-      "ee": "8° Channel separates Minicoy from Maldives; 9° separates Minicoy from Lakshadweep; 10° separates Little Andaman from Car Nicobar.",
-      "eh": "8° चैनल मिनीकॉय व मालदीव को, 9° मिनीकॉय व लक्षद्वीप को तथा 10° अंडमान व निकोबार को अलग करता है।"
+      "a": 0,
+      "ee": "India ranked 38th in WIPO's Global Innovation Index 2025 and 38th out of 139 countries in the World Bank's LPI 2023 (WEF Gender Gap 2025 was 131/148).",
+      "eh": "India ranked 38th in WIPO's Global Innovation Index 2025 and 38th out of 139 countries in the World Bank's LPI 2023 (WEF Gender Gap 2025 was 131/148)."
     },
     {
       "qe": "Fill in the blank with the grammatically correct verb form:\n\"The horticulture specialist _____ the annual procurement schedule during the field trial.\"",

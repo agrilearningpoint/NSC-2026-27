@@ -50,7 +50,7 @@
       "eh": "लवणोद्भिद उच्च लवणता में रसधानी में Na⁺ संचय व लवण ग्रंथियों द्वारा जीवन चक्र पूर्ण करते हैं; अधिकांश फसलें ग्लाइकोफाइट हैं।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A sum of Rs. 1760 is divided between Ram and Shyam in the ratio 3 : 5. Find Ram's share.",
       "qh": "Rs. 1760 की राशि को राम और श्याम के बीच 3 : 5 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
       "oe": [
@@ -70,7 +70,7 @@
       "eh": "राम का हिस्सा = (3/8) × 1760 = Rs. 660।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Simple Interest on Rs. 3500 at 6% per annum for 2 years.",
       "qh": "Rs. 3500 पर 6% वार्षिक ब्याज की दर से 2 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
@@ -91,46 +91,46 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "Under the 'Lakhpati Didi' national initiative (aligned with DAY-NRLM), what is the enhanced national target and annual household income threshold defining a Lakhpati Didi?",
-      "qh": "Under the 'Lakhpati Didi' national initiative (aligned with DAY-NRLM), what is the enhanced national target and annual household income threshold defining a Lakhpati Didi?",
+      "qe": "A rectangular agricultural seed plot is 38 m long and 49 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 38 मीटर और चौड़ाई 49 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "1 crore SHG women earning at least Rs 50,000 per year",
-        "3 crore SHG women earning a sustainable annual household income of at least Rs 1 lakh (Rs 10,000+ monthly across 4+ agricultural/business cycles)",
-        "5 crore urban entrepreneurs earning Rs 5 lakh per year",
-        "2 crore bank correspondents earning Rs 3 lakh per year"
+        "1900 sq. m",
+        "1862 sq. m",
+        "174 sq. m",
+        "1813 sq. m"
       ],
       "oh": [
-        "1 crore SHG women earning at least Rs 50,000 per year",
-        "3 crore SHG women earning a sustainable annual household income of at least Rs 1 lakh (Rs 10,000+ monthly across 4+ agricultural/business cycles)",
-        "5 crore urban entrepreneurs earning Rs 5 lakh per year",
-        "2 crore bank correspondents earning Rs 3 lakh per year"
+        "1900 sq. m",
+        "1862 sq. m",
+        "174 sq. m",
+        "1813 sq. m"
       ],
       "a": 1,
-      "ee": "Union Budget 2024-25 raised the Lakhpati Didi target from 2 crore to 3 crore SHG women earning a sustainable annual household income of at least Rs 1 lakh.",
-      "eh": "Union Budget 2024-25 raised the Lakhpati Didi target from 2 crore to 3 crore SHG women earning a sustainable annual household income of at least Rs 1 lakh."
+      "ee": "Area of rectangle = Length × Breadth = 38 × 49 = 1862 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 38 × 49 = 1862 वर्ग मीटर।"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Citrus canker (Xanthomonas citri)'?",
-      "qh": "Agronomy के संदर्भ में 'Citrus canker (Xanthomonas citri)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "Evaluate the algebraic expression: (29 + 20)² − (29 − 20)².",
+      "qh": "बीजगणितीय व्यंजक (29 + 20)² − (29 − 20)² का मान ज्ञात कीजिए।",
       "oe": [
-        "Citrus canker (Xanthomonas citri subsp. citri) produces corky lesions with yellow halos and spreads rapidly through wounds made by citr",
-        "NABARD launched the SHG–Bank Linkage Pilot Project in 1992 (linking 500 SHGs initially) to extend collateral-free microcredit to rural ",
-        "A seed develops by",
-        "(10/100) × 450 ="
+        "2482",
+        "2280",
+        "2320",
+        "2378"
       ],
       "oh": [
-        "Citrus canker (Xanthomonas citri subsp. citri) produces corky lesions with yellow halos and spreads rapidly through wounds made by citr",
-        "NABARD launched the SHG–Bank Linkage Pilot Project in 1992 (linking 500 SHGs initially) to extend collateral-free microcredit to rural ",
-        "A seed develops by",
-        "(10/100) × 450 ="
+        "2482",
+        "2280",
+        "2320",
+        "2378"
       ],
-      "a": 0,
-      "ee": "Verified fact: Citrus canker (Xanthomonas citri) — Citrus canker (Xanthomonas citri subsp. citri) produces corky lesions with yellow halos and spreads rapidly through wounds made by citrus leaf miner (Phyllocnistis citrella).",
-      "eh": "सत्यापित तथ्य: Citrus canker (Xanthomonas citri) — Citrus canker (Xanthomonas citri subsp. citri) produces corky lesions with yellow halos and spreads rapidly through wounds made by citrus leaf miner (Phyllocnistis citrella).",
-      "sec": "Part I · Agronomy"
+      "a": 2,
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 29 × 20 = 2320.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 29 × 20 = 2320।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "An agricultural sprayer is marked at Rs. 4000 and sold at a discount of 25%. Find its selling price.",
       "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 4000 है और इसे 25% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
@@ -150,7 +150,7 @@
       "eh": "विक्रय मूल्य = 4000 × 75/100 = Rs. 3000।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "An agricultural sprayer is marked at Rs. 2200 and sold at a discount of 10%. Find its selling price.",
       "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 2200 है और इसे 10% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
@@ -170,7 +170,7 @@
       "eh": "विक्रय मूल्य = 2200 × 90/100 = Rs. 1980।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A sum of Rs. 1440 is divided between Ram and Shyam in the ratio 3 : 5. Find Ram's share.",
       "qh": "Rs. 1440 की राशि को राम और श्याम के बीच 3 : 5 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
       "oe": [
@@ -190,24 +190,24 @@
       "eh": "राम का हिस्सा = (3/8) × 1440 = Rs. 540।"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Pink bollworm'?",
-      "qh": "Seed Science के संदर्भ में 'Pink bollworm' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Quality Protein Maize (QPM) is rich in which two amino acids?",
+      "qh": "Quality Protein Maize (QPM) is rich in which two amino acids?",
       "oe": [
-        "RIDF (Rural Infrastructure Development Fund, established 1995–96 with NABARD) mobilizes commercial banks' PSL shortfalls to finance sta",
-        "-CACP: Commission for",
-        "Sheath blight (Rhizoctonia solani, teleomorph Thanatephorus cucumeris) thrives under dense high-nitrogen canopies and forms easily deta",
-        "Pink bollworm (Pectinophora gossypiella, Gelechiidae) webs flower petals into rosettes and forms double seeds inside bolls where mature"
+        "Lysine & Tryptophan",
+        "Proline & Alanine",
+        "Valine & Glycine",
+        "Serine & Leucine"
       ],
       "oh": [
-        "RIDF (Rural Infrastructure Development Fund, established 1995–96 with NABARD) mobilizes commercial banks' PSL shortfalls to finance sta",
-        "-CACP: Commission for",
-        "Sheath blight (Rhizoctonia solani, teleomorph Thanatephorus cucumeris) thrives under dense high-nitrogen canopies and forms easily deta",
-        "Pink bollworm (Pectinophora gossypiella, Gelechiidae) webs flower petals into rosettes and forms double seeds inside bolls where mature"
+        "Lysine & Tryptophan",
+        "Proline & Alanine",
+        "Valine & Glycine",
+        "Serine & Leucine"
       ],
-      "a": 3,
-      "ee": "Verified fact: Pink bollworm — Pink bollworm (Pectinophora gossypiella, Gelechiidae) webs flower petals into rosettes and forms double seeds inside bolls where mature larvae diapause.",
-      "eh": "सत्यापित तथ्य: Pink bollworm — Pink bollworm (Pectinophora gossypiella, Gelechiidae) webs flower petals into rosettes and forms double seeds inside bolls where mature larvae diapause.",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "Opaque-2 QPM doubles Lysine and Tryptophan.",
+      "eh": "Opaque-2 QPM doubles Lysine and Tryptophan."
     },
     {
       "sec": "Part I · Entomology",
@@ -290,27 +290,27 @@
       "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 13 × 8 = 416।"
     },
     {
-      "qe": "In Horticulture, which statement accurately describes 'Near-isogenic lines with different resistance genes'?",
-      "qh": "Horticulture के संदर्भ में 'Near-isogenic lines with different resistance genes' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Horticulture",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Ethylene, Ethylene (C2H4, applied commercially as Ethephon/Ethrel) triggers climacteric ripening, senescence, abscission, flowering in .\nStatement II: Heavy record-keeping and high labor cost is characterized as Synthetic varieties are formed by inter-mating inbreds/clones tested for high General Combining Ability (GCA); Composite.",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: एथिलीन के संदर्भ में, एथिलीन (व्यावसायिक रूप इथेफॉन) गैसीय हार्मोन है जो क्लाइमेक्टेरिक फल पकाने, मटर त्रि-प्रतिक्रिया और कद्दूवर्गीय में मादा पुष्।\nकथन II: अत्यधिक अभिलेख संधारण और उच्च श्रम लागत की मुख्य विशेषता सिंथेटिक किस्म उच्च सामान्य संयोजन क्षमता (GCA) के लिए परीक्षित जनकों से बनती है, जबकि कम्पोजिट किस्म में GCA परीक्षण आव है।",
       "oe": [
-        "Potato wart (Synchytrium endobioticum) is confined to Darjeeling hills; domestic quarantine under the DIP Act prevents its spread to th",
-        "EMS (Ethyl Methane Sulphonate) is an alkylating agent inducing GC -> AT transitions; 5-BU is a base analogue; Acridine orange induces f",
-        "Multiline varieties blend 6–10 phenotypically uniform near-isogenic lines (NILs) carrying different vertical resistance genes to buffer",
-        "Good quality seeds are"
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct, Statement II is incorrect",
+        "Both Statement I and Statement II are correct",
+        "Statement I is incorrect, Statement II is correct"
       ],
       "oh": [
-        "Potato wart (Synchytrium endobioticum) is confined to Darjeeling hills; domestic quarantine under the DIP Act prevents its spread to th",
-        "EMS (Ethyl Methane Sulphonate) is an alkylating agent inducing GC -> AT transitions; 5-BU is a base analogue; Acridine orange induces f",
-        "Multiline varieties blend 6–10 phenotypically uniform near-isogenic lines (NILs) carrying different vertical resistance genes to buffer",
-        "Good quality seeds are"
+        "कथन I और कथन II दोनों गलत हैं",
+        "कथन I सही है, कथन II गलत है",
+        "कथन I और कथन II दोनों सही हैं",
+        "कथन I गलत है, कथन II सही है"
       ],
-      "a": 2,
-      "ee": "Verified fact: Near-isogenic lines with different resistance genes — Multiline varieties blend 6–10 phenotypically uniform near-isogenic lines (NILs) carrying different vertical resistance genes to buffer against new pathogen races.",
-      "eh": "सत्यापित तथ्य: Near-isogenic lines with different resistance genes — Multiline varieties blend 6–10 phenotypically uniform near-isogenic lines (NILs) carrying different vertical resistance genes to buffer against new pathogen races.",
-      "sec": "Part I · Horticulture"
+      "a": 1,
+      "ee": "Statement I is correct (Ethylene); Statement II mismatches General Combining Ability onto Heavy record-keeping and high labor cost.",
+      "eh": "कथन I सही है (एथिलीन); कथन II में सामान्य संयोजन क्षमता (GCA) की विशेषता अत्यधिक अभिलेख संधारण और उच्च श्रम लागत पर गलत जोड़ी गई है।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the average of the five numbers: 183, 186, 189, 192, and 195.",
       "qh": "पाँच संख्याओं 183, 186, 189, 192 और 195 का औसत ज्ञात कीजिए।",
       "oe": [
@@ -371,23 +371,23 @@
     },
     {
       "sec": "Part I · Genetics & Breeding",
-      "qe": "In Genetics & Breeding, which statement accurately describes 'Adsali'?",
-      "qh": "Genetics & Breeding के संदर्भ में 'Adsali' के लिए कौन-सा कथन सही है?",
+      "qe": "The Center of Origin of Cultivated Rice (Oryza sativa) is:",
+      "qh": "कृषि योग्य धान (Oryza sativa) का उत्पत्ति केंद्र कौन सा क्षेत्र है?",
       "oe": [
-        "Particle bombardment / Biolistics (Sanford & Klein, 1987) shoots DNA-coated gold/tungsten particles directly into intact plant cells or",
-        "Ruben, Randall, Kamen & Hyde (1941) used H2¹⁸O in Chlorella to prove O2 comes from H2O (confirming Van Niel's hypothesis); Robert Hill",
-        "Adsali (July–Aug, 15–18 months) gives the highest yield; Pre-seasonal is Oct–Nov (14–15 months); Eksali/Suru is Jan–Feb (12 months).",
-        "Integrate ICAR"
+        "South-East Asia (Indo-Burma)",
+        "Central America",
+        "Ethiopia",
+        "Mediterranean"
       ],
       "oh": [
-        "Particle bombardment / Biolistics (Sanford & Klein, 1987) shoots DNA-coated gold/tungsten particles directly into intact plant cells or",
-        "Ruben, Randall, Kamen & Hyde (1941) used H2¹⁸O in Chlorella to prove O2 comes from H2O (confirming Van Niel's hypothesis); Robert Hill",
-        "Adsali (July–Aug, 15–18 months) gives the highest yield; Pre-seasonal is Oct–Nov (14–15 months); Eksali/Suru is Jan–Feb (12 months).",
-        "Integrate ICAR"
+        "दक्षिण-पूर्व एशिया (भारत-बर्मा)",
+        "मध्य अमेरिका",
+        "इथियोपिया",
+        "भूमध्यसागरीय क्षेत्र"
       ],
-      "a": 2,
-      "ee": "Verified fact: Adsali — Adsali (July–Aug, 15–18 months) gives the highest yield; Pre-seasonal is Oct–Nov (14–15 months); Eksali/Suru is Jan–Feb (12 months).",
-      "eh": "सत्यापित तथ्य: Adsali — Adsali (July–Aug, 15–18 months) gives the highest yield; Pre-seasonal is Oct–Nov (14–15 months); Eksali/Suru is Jan–Feb (12 months)."
+      "a": 0,
+      "ee": "Vavilov identified the Indo-Burma region of South-East Asia as the primary center of rice.",
+      "eh": "वाविलोव के अनुसार धान का प्राथमिक उत्पत्ति केंद्र भारत-बर्मा (दक्षिण-पूर्व एशिया) है।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -451,23 +451,23 @@
     },
     {
       "sec": "Part II · MS Office & Computer",
-      "qe": "What does 'Two-Factor Authentication (2FA)' require to verify user identity?",
-      "qh": "What does 'Two-Factor Authentication (2FA)' require to verify user identity?",
+      "qe": "What is 16% of 2400?",
+      "qh": "2400 का 16% कितना होगा?",
       "oe": [
-        "Two identical passwords",
-        "Two independent authentication factors (e.g., password + OTP/biometric)",
-        "Two different browsers",
-        "Two separate email accounts"
+        "364",
+        "399",
+        "419",
+        "384"
       ],
       "oh": [
-        "Two identical passwords",
-        "Two independent authentication factors (e.g., password + OTP/biometric)",
-        "Two different browsers",
-        "Two separate email accounts"
+        "364",
+        "399",
+        "419",
+        "384"
       ],
-      "a": 1,
-      "ee": "2FA combines two distinct categories: something you know (password), have (OTP/token), or are (biometric).",
-      "eh": "2FA combines two distinct categories: something you know (password), have (OTP/token), or are (biometric)."
+      "a": 3,
+      "ee": "16% of 2400 = (16/100) × 2400 = 384.",
+      "eh": "2400 × 16/100 = 384।"
     },
     {
       "qe": "In a certain code language, 'WHEAT' is coded as 'ALIEX'. How will 'GRAIN' be coded in the same language?",

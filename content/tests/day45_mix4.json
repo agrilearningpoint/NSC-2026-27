@@ -67,7 +67,7 @@
       "a": 2,
       "ee": "Ram's share = (4/(4+7)) × 1320 = Rs. 480.",
       "eh": "राम का हिस्सा = (4/11) × 1320 = Rs. 480।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 61 m long and 38 m wide. What is its area (in sq. m)?",
@@ -90,7 +90,7 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A sum of Rs. 2420 is divided between Ram and Shyam in the ratio 4 : 7. Find Ram's share.",
       "qh": "Rs. 2420 की राशि को राम और श्याम के बीच 4 : 7 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
       "oe": [
@@ -127,7 +127,7 @@
       "a": 3,
       "ee": "SP = MP × (100 − 30)/100 = 1500 × 70/100 = Rs. 1050.",
       "eh": "विक्रय मूल्य = 1500 × 70/100 = Rs. 1050।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Agri Econ / Ext / Engg",
@@ -150,24 +150,24 @@
       "eh": "सही मिलान: A-III (सिंगल गाइड RNA (sgRNA) और PAM), B-I (एट्राज़ीन), C-IV (हेजिंग (Hedging)), D-II (षट्कोणीय प्रणाली)।"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Intercepts raindrop kinetic energy'?",
-      "qh": "Agronomy के संदर्भ में 'Intercepts raindrop kinetic energy' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "Which index compares the yield obtained from intercropping with that from sole cropping to evaluate the biological efficiency of an intercropping system?",
+      "qh": "अंतरफसल प्रणाली की जैविक दक्षता का मूल्यांकन करने के लिए कौन-सा सूचकांक अंतरफसल की उपज की तुलना एकल फसल की उपज से करता है?",
       "oe": [
-        "Surface crop residue absorbs the kinetic energy of falling raindrops, preventing aggregate breakdown, surface crusting, and detachment ",
-        "Monocyclic diseases lack significant secondary spread within the same season and behave mathematically like simple interest; polycyclic",
-        "Thrips possess only three piercing stylets—the left mandible and two maxillary laciniae—as the right mandible is completely absent; the",
-        "Unlike ephemeral F2 plants (each genetically unique and segregating), homozygous RILs and DHs can be multiplied indefinitely and replic"
+        "Harvest Index (HI)",
+        "Land Equivalent Ratio (LER)",
+        "Multiple Cropping Index (MCI)",
+        "Relative Yield Total (RYT) difference"
       ],
       "oh": [
-        "Surface crop residue absorbs the kinetic energy of falling raindrops, preventing aggregate breakdown, surface crusting, and detachment ",
-        "Monocyclic diseases lack significant secondary spread within the same season and behave mathematically like simple interest; polycyclic",
-        "Thrips possess only three piercing stylets—the left mandible and two maxillary laciniae—as the right mandible is completely absent; the",
-        "Unlike ephemeral F2 plants (each genetically unique and segregating), homozygous RILs and DHs can be multiplied indefinitely and replic"
+        "कटाई सूचकांक (HI)",
+        "भूमि समतुल्य अनुपात (LER)",
+        "बहुफसली सूचकांक (MCI)",
+        "सापेक्ष उपज अंतर"
       ],
-      "a": 0,
-      "ee": "Verified fact: Intercepts raindrop kinetic energy — Surface crop residue absorbs the kinetic energy of falling raindrops, preventing aggregate breakdown, surface crusting, and detachment while enhancing infiltration.",
-      "eh": "सत्यापित तथ्य: Intercepts raindrop kinetic energy — Surface crop residue absorbs the kinetic energy of falling raindrops, preventing aggregate breakdown, surface crusting, and detachment while enhancing infiltration.",
-      "sec": "Part I · Agronomy"
+      "a": 1,
+      "ee": "LER = (Ya/Sa) + (Yb/Sb). An LER greater than 1.0 indicates a yield advantage of intercropping over sole cropping.",
+      "eh": "LER = (Ya/Sa) + (Yb/Sb)। यदि LER का मान 1.0 से अधिक हो, तो अंतरफसल प्रणाली एकल फसल की तुलना में अधिक लाभदायक मानी जाती है।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 19 m long and 49 m wide. What is its area (in sq. m)?",
@@ -211,23 +211,23 @@
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "Which of the following statements accurately describes 'Apis mellifera' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'एपिस मेलिफेरा' के बारे में कौन-सा कथन सही है?",
+      "qe": "Loose Smut of Wheat (Ustilago segetum var. tritici) is an INTERNALLY seed-borne disease; which systemic fungicide seed treatment is the specific gold-standard control?",
+      "qh": "गेहूँ का अनावृत कंडुआ (Loose Smut) एक आंतरिक बीज-जनित रोग है; इसके सटीक नियंत्रण हेतु कौन सा दैहिक फफूंदनाशी बीजोपचार मानक है?",
       "oe": [
-        "Italian/European honeybee (Apis mellifera) yields 30-50 kg honey/colony/year (vs 5-8 kg for A. cerana) with low swarming tendency; Trigona i",
-        "Uniquely among sedentary nematodes, R. reniformis juveniles moult to the adult stage in soil without feeding; the immature vermiform female",
-        "Lycopene biosynthesis shuts down above 30°C (turning summer tomatoes yellowish-orange due to remaining β-carotene).",
-        "Agrobacterium transfers T-DNA (carrying auxin/cytokinin biosynthesis & opine genes) into the host chromosome, mediated by proteins encoded b"
+        "Mancozeb (Dithane)",
+        "Carboxin (Vitavax)",
+        "Copper oxychloride",
+        "Wettable sulphur"
       ],
       "oh": [
-        "यूरोपीय/इटालियन मधुमक्खी (Apis mellifera) प्रति बक्सा 30-50 किग्रा/वर्ष शहद देती है और कम झुंड छोड़ने के कारण व्यावसायिक मधुमक्खी पालन का आध",
-        "अन्य स्थिर सूत्रकृमियों से भिन्न, R. reniformis में अपरिपक्व कृमि-रूप मादा जड़ों में प्रवेश कर वृक्काकार (किडनी जैसी) फूल जाती है।",
-        "30°C से अधिक तापमान पर लाइकोपीन का संश्लेषण रुक जाता है, जिससे गर्मी के टमाटर लाल के बजाय पीले-नारंगी रह जाते हैं।",
-        "एग्रोबैक्टीरियम अपने Ti प्लाज्मिड का T-DNA खंड (ऑक्सिन व साइटोकाइनिन जीन सहित) पोषी केंद्रकीय DNA में प्रवेश कराकर क्राउन गॉल ट्यूमर बनाता ह"
+        "मैंकोजेब (डाइथेन)",
+        "कार्बॉक्सिन (विटावैक्स)",
+        "कॉपर ऑक्सीक्लोराइड",
+        "घुलनशील गंधक"
       ],
-      "a": 0,
-      "ee": "Apis mellifera: Italian/European honeybee (Apis mellifera) yields 30-50 kg honey/colony/year (vs 5-8 kg for A. cerana) with low swarming tendency; Trigona is the stingless dammer bee.",
-      "eh": "एपिस मेलिफेरा: यूरोपीय/इटालियन मधुमक्खी (Apis mellifera) प्रति बक्सा 30-50 किग्रा/वर्ष शहद देती है और कम झुंड छोड़ने के कारण व्यावसायिक मधुमक्खी पालन का आधार है।"
+      "a": 1,
+      "ee": "Carboxin (Vitavax @ 2–2.5 g/kg seed) or Tebuconazole penetrates the embryo to eradicate internal mycelium of Ustilago tritici; Luthra & Sattar's solar heat treatment also works.",
+      "eh": "कार्बॉक्सिन (विटावैक्स) एक दैहिक फफूंदनाशी है जो बीज भ्रूण के भीतर स्थित अनावृत कंडुआ कवक को नष्ट करता है।"
     },
     {
       "qe": "Calculate the Compound Interest on Rs. 13500 at 10% per annum compounded annually for 2 years.",
@@ -247,7 +247,7 @@
       "a": 1,
       "ee": "A = 13500 × (1 + 10/100)^2 = Rs. 16335; CI = A − P = Rs. 2835.",
       "eh": "मिश्रधन = Rs. 16335; चक्रवृद्धि ब्याज = 16335 − 13500 = Rs. 2835।",
-      "sec": "Part I · Entomology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is the unit digit of (22)^89?",
@@ -287,7 +287,7 @@
       "a": 2,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 136.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 136।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Which law states that seed storage life is doubled for every 1% drop in moisture or 5°C drop in temperature?",
@@ -370,24 +370,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "Match the three Jan Suraksha social security schemes (launched 9 May 2015) with their current annual premium and entry age eligibility:\n1. PMJJBY (Rs 2 lakh life cover)\n2. PMSBY (Rs 2 lakh accidental death / full disability cover)\n3. Atal Pension Yojana (APY — Rs 1,000 to Rs 5,000/month guaranteed pension at age 60)",
-      "qh": "Match the three Jan Suraksha social security schemes (launched 9 May 2015) with their current annual premium and entry age eligibility:\n1. PMJJBY (Rs 2 lakh life cover)\n2. PMSBY (Rs 2 lakh accidental death / full disability cover)\n3. Atal Pension Yojana (APY — Rs 1,000 to Rs 5,000/month guaranteed pension at age 60)",
+      "qe": "Find the Least Common Multiple (LCM) of 54 and 90.",
+      "qh": "54 और 90 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
       "oe": [
-        "PMJJBY: Rs 436/yr (18-50 yrs) | PMSBY: Rs 20/yr (18-70 yrs) | APY: 18-40 yrs (income-tax payers excluded since 1 Oct 2022)",
-        "PMJJBY: Rs 500/yr (18-45) | PMSBY: Rs 50/yr (18-65) | APY: 21-45 yrs",
-        "PMJJBY: Rs 200/yr (18-70) | PMSBY: Rs 100/yr (18-50) | APY: 18-60 yrs",
-        "PMJJBY: Rs 436/yr (18-70) | PMSBY: Rs 20/yr (18-50) | APY: 18-35 yrs"
+        "18",
+        "324",
+        "270",
+        "135"
       ],
       "oh": [
-        "PMJJBY: Rs 436/yr (18-50 yrs) | PMSBY: Rs 20/yr (18-70 yrs) | APY: 18-40 yrs (income-tax payers excluded since 1 Oct 2022)",
-        "PMJJBY: Rs 500/yr (18-45) | PMSBY: Rs 50/yr (18-65) | APY: 21-45 yrs",
-        "PMJJBY: Rs 200/yr (18-70) | PMSBY: Rs 100/yr (18-50) | APY: 18-60 yrs",
-        "PMJJBY: Rs 436/yr (18-70) | PMSBY: Rs 20/yr (18-50) | APY: 18-35 yrs"
+        "18",
+        "324",
+        "270",
+        "135"
       ],
-      "a": 0,
-      "ee": "Effective June 2022, PMJJBY premium is Rs 436/yr (age 18-50) and PMSBY is Rs 20/yr (age 18-70). APY (administered by PFRDA) has entry age 18-40 and excluded income-tax payers from 1 Oct 2022.",
-      "eh": "Effective June 2022, PMJJBY premium is Rs 436/yr (age 18-50) and PMSBY is Rs 20/yr (age 18-70). APY (administered by PFRDA) has entry age 18-40 and excluded income-tax payers from 1 Oct 2022."
+      "a": 2,
+      "ee": "HCF(54, 90) = 18; LCM = (54 × 90) / 18 = 270.",
+      "eh": "LCM = (54 × 90) / 18 = 270।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
       "qe": "In a certain code language, 'SOILS' is coded as 'WSMPW'. How will 'FIELD' be coded in the same language?",

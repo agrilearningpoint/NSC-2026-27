@@ -10,24 +10,24 @@
   "duration_seconds": 1350,
   "questions": [
     {
-      "sec": "Part I · Seed Science",
-      "qe": "Find the average of the five numbers: 211, 214, 217, 220, and 223.",
-      "qh": "पाँच संख्याओं 211, 214, 217, 220 और 223 का औसत ज्ञात कीजिए।",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "In Everett Rogers' diffusion of innovations curve, what percentage of the social system is classified as 'Early Adopters'?",
+      "qh": "एवरेट रोजर्स के नवाचार प्रसार (Diffusion of Innovations) वक्र में सामाजिक प्रणाली के कितने प्रतिशत लोगों को 'प्रारंभिक अंगीकारक' (Early Adopters) माना जाता है?",
       "oe": [
-        "223",
-        "214",
-        "220",
-        "217"
+        "2.5%",
+        "13.5%",
+        "34%",
+        "16%"
       ],
       "oh": [
-        "223",
-        "214",
-        "220",
-        "217"
+        "2.5%",
+        "13.5%",
+        "34%",
+        "16%"
       ],
-      "a": 3,
-      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 217.",
-      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 217।"
+      "a": 1,
+      "ee": "Rogers' adopter categories are: Innovators (2.5%), Early Adopters (13.5%), Early Majority (34%), Late Majority (34%), and Laggards (16%).",
+      "eh": "रोजर्स की श्रेणियां हैं: नवप्रवर्तक (2.5%), प्रारंभिक अंगीकारक (13.5%), प्रारंभिक बहुमत (34%), विलंबित बहुमत (34%) और पिछड़े (16%)।"
     },
     {
       "sec": "Part I · Agri Econ / Ext / Engg",
@@ -70,24 +70,24 @@
       "eh": "एम्बर बॉक्स में व्यापार-विकृत करने वाली सब्सिडी (MSP, उर्वरक/बिजली), ग्रीन बॉक्स में गैर-विकृतकारी (शोध, प्रसार) और ब्लू बॉक्स में उत्पादन-सीमित करने वाली सब्सिडी आती हैं।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Tift-23A'?",
-      "qh": "Seed Science के संदर्भ में 'Tift-23A' के लिए कौन-सा कथन सही है?",
+      "qe": "Which chemical is used in the standard Tetrazolium (TZ) test to assess seed viability?",
+      "qh": "बीज की जीवनक्षमता जांचने के लिए मानक टेट्राज़ोलियम (TZ) परीक्षण में किस रसायन का उपयोग किया जाता है?",
       "oe": [
-        "HB-1 = Tift-23A × BIL-3B; Combine Kafir-60 is the CMS source in Sorghum (CSH-1); WA is used in Rice; T-cytoplasm in Maize.",
-        "Each letter shifts +1",
-        "In a moderately skewed distribution, Mean − Mode = 3(Mean − Median), which rearranges to Mode = 3 Median − 2 Mean.",
-        "Brick kiln fumes (SO2, CO, ethylene) cause black tip; spraying 0.6–0.8% borax or 0.8% washing soda at marble stage effectively prevents"
+        "Copper sulphate",
+        "2,3,5-Triphenyl tetrazolium chloride",
+        "Potassium permanganate",
+        "Sodium hypochlorite"
       ],
       "oh": [
-        "HB-1 = Tift-23A × BIL-3B; Combine Kafir-60 is the CMS source in Sorghum (CSH-1); WA is used in Rice; T-cytoplasm in Maize.",
-        "Each letter shifts +1",
-        "In a moderately skewed distribution, Mean − Mode = 3(Mean − Median), which rearranges to Mode = 3 Median − 2 Mean.",
-        "Brick kiln fumes (SO2, CO, ethylene) cause black tip; spraying 0.6–0.8% borax or 0.8% washing soda at marble stage effectively prevents"
+        "कॉपर सल्फेट",
+        "2,3,5-ट्राइफेनिल टेट्राज़ोलियम क्लोराइड",
+        "पोटेशियम परमैंगनेट",
+        "सोडियम हाइपोक्लोराइट"
       ],
-      "a": 0,
-      "ee": "Verified fact: Tift-23A — HB-1 = Tift-23A × BIL-3B; Combine Kafir-60 is the CMS source in Sorghum (CSH-1); WA is used in Rice; T-cytoplasm in Maize.",
-      "eh": "सत्यापित तथ्य: Tift-23A — HB-1 = Tift-23A × BIL-3B; Combine Kafir-60 is the CMS source in Sorghum (CSH-1); WA is used in Rice; T-cytoplasm in Maize."
+      "a": 1,
+      "ee": "Living cells reduce colorless 2,3,5-triphenyl tetrazolium chloride to red formazan via dehydrogenase enzymes.",
+      "eh": "जीवित कोशिकाओं में डिहाइड्रोजनेज़ एंजाइम रंगहीन 2,3,5-ट्राइफेनिल टेट्राज़ोलियम क्लोराइड को लाल फॉर्मैज़न में बदल देते हैं।",
+      "sec": "Part I · Seed Science"
     },
     {
       "sec": "Part I · Agri Econ / Ext / Engg",
@@ -110,24 +110,24 @@
       "eh": "सत्यापित तथ्य: सधाई वृक्ष का ढाँचा बनाती है; छँटाई फलन नियंत्रित करती है — सधाई युवा वृक्षों को मजबूत ढाँचा व आकार देने हेतु की जाती है, जबकि छँटाई फलदार वृक्षों में वानस्पतिक वृद्धि व फलन संतुलन हेतु होती है।"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'It combined radish tops with cabbage roots'?",
-      "qh": "Seed Science के संदर्भ में 'It combined radish tops with cabbage roots' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Soybean?",
+      "qh": "सोयाबीन के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
       "oe": [
-        "Instead of the desired cabbage head and radish taproot, Raphanobrassica inherited inedible radish foliage and fibrous cabbage roots.",
-        "A 4-stroke engine completes suction, compression, power, and exhaust in 4 piston strokes = 2 crankshaft revolutions (720°), whereas a 2",
-        "Recurrent parent genome recovery after n backcrosses = [1 - (1/2)^(n+1)] × 100. For BC5 (n=5): [1 - 1/64] × 100 = 63/64 × 100 = 98.44%.",
-        "IMSCS prescribes"
+        "70%",
+        "60%",
+        "65%",
+        "75%"
       ],
       "oh": [
-        "Instead of the desired cabbage head and radish taproot, Raphanobrassica inherited inedible radish foliage and fibrous cabbage roots.",
-        "A 4-stroke engine completes suction, compression, power, and exhaust in 4 piston strokes = 2 crankshaft revolutions (720°), whereas a 2",
-        "Recurrent parent genome recovery after n backcrosses = [1 - (1/2)^(n+1)] × 100. For BC5 (n=5): [1 - 1/64] × 100 = 63/64 × 100 = 98.44%.",
-        "IMSCS prescribes"
+        "70%",
+        "60%",
+        "65%",
+        "75%"
       ],
       "a": 0,
-      "ee": "Verified fact: It combined radish tops with cabbage roots — Instead of the desired cabbage head and radish taproot, Raphanobrassica inherited inedible radish foliage and fibrous cabbage roots.",
-      "eh": "सत्यापित तथ्य: It combined radish tops with cabbage roots — Instead of the desired cabbage head and radish taproot, Raphanobrassica inherited inedible radish foliage and fibrous cabbage roots.",
-      "sec": "Part I · Seed Science"
+      "ee": "Under IMSCS, certified Soybean seed requires at least 70% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित सोयाबीन बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -150,64 +150,64 @@
       "eh": "ICAR-CSSRI is headquartered at Karnal, Haryana (NBSS&LUP is at Nagpur; IISWC is at Dehradun)."
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "A grain merchant buys a seed lot for Rs. 3200 and sells it at a profit of 8%. What is the selling price?",
-      "qh": "एक बीज व्यापारी Rs. 3200 में बीज खरीदकर 8% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "The Community Development Programme (CDP), marking the beginning of organized rural extension in independent India, was launched on which date?",
+      "qh": "स्वतंत्र भारत में संगठित ग्रामीण प्रसार की शुरुआत करने वाला 'सामुदायिक विकास कार्यक्रम' (CDP) किस तिथि को प्रारंभ हुआ था?",
       "oe": [
-        "Rs. 3496",
-        "Rs. 3280",
-        "Rs. 3411",
-        "Rs. 3456"
+        "15 August 1947",
+        "26 January 1950",
+        "2 October 1952",
+        "2 October 1959"
       ],
       "oh": [
-        "Rs. 3496",
-        "Rs. 3280",
-        "Rs. 3411",
-        "Rs. 3456"
-      ],
-      "a": 3,
-      "ee": "SP = CP × (100 + 8)/100 = 3200 × 108/100 = Rs. 3456.",
-      "eh": "SP = 3200 × 108/100 = Rs. 3456।"
-    },
-    {
-      "sec": "Part I · Agronomy",
-      "qe": "Find the Simple Interest on Rs. 14000 at 10% per annum for 3 years.",
-      "qh": "Rs. 14000 पर 10% वार्षिक ब्याज की दर से 3 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
-      "oe": [
-        "Rs. 4200",
-        "Rs. 4150",
-        "Rs. 5600",
-        "Rs. 4320"
-      ],
-      "oh": [
-        "Rs. 4200",
-        "Rs. 4150",
-        "Rs. 5600",
-        "Rs. 4320"
-      ],
-      "a": 0,
-      "ee": "SI = (P × R × T)/100 = (14000 × 10 × 3)/100 = Rs. 4200.",
-      "eh": "साधारण ब्याज = (14000 × 10 × 3)/100 = Rs. 4200।"
-    },
-    {
-      "qe": "In Seed Science, which statement accurately describes 'Saponins'?",
-      "qh": "Seed Science के संदर्भ में 'Saponins' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "Combined rate =",
-        "Bollgard-I contained single-gene cry1Ac; Bollgard-II pyramids cry1Ac + cry2Ab, whose protoxins activate in the alkaline midgut of lepid",
-        "Soluble proteins and saponins in lush young lucerne create stable foam trapping rumen gases (frothy bloat).",
-        "29 December 1966;"
-      ],
-      "oh": [
-        "Combined rate =",
-        "Bollgard-I contained single-gene cry1Ac; Bollgard-II pyramids cry1Ac + cry2Ab, whose protoxins activate in the alkaline midgut of lepid",
-        "Soluble proteins and saponins in lush young lucerne create stable foam trapping rumen gases (frothy bloat).",
-        "29 December 1966;"
+        "15 अगस्त 1947",
+        "26 जनवरी 1950",
+        "2 अक्टूबर 1952",
+        "2 अक्टूबर 1959"
       ],
       "a": 2,
-      "ee": "Verified fact: Saponins — Soluble proteins and saponins in lush young lucerne create stable foam trapping rumen gases (frothy bloat).",
-      "eh": "सत्यापित तथ्य: Saponins — Soluble proteins and saponins in lush young lucerne create stable foam trapping rumen gases (frothy bloat).",
-      "sec": "Part I · Seed Science"
+      "ee": "The Community Development Programme (CDP) was launched on 2 October 1952 (Gandhi Jayanti) across 55 pilot projects; Panchayati Raj followed on 2 October 1959 in Nagaur, Rajasthan.",
+      "eh": "सामुदायिक विकास कार्यक्रम (CDP) 2 अक्टूबर 1952 को 55 पायलट परियोजनाओं में शुरू हुआ था; पंचायती राज 2 अक्टूबर 1959 को नागौर (राजस्थान) में प्रारंभ हुआ।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Which extension teaching method is specifically classified as an 'individual contact method'?",
+      "qh": "निम्न में से कौन-सी प्रसार शिक्षण विधि स्पष्ट रूप से 'व्यक्तिगत संपर्क विधि' (Individual Contact Method) के अंतर्गत आती है?",
+      "oe": [
+        "Campaign",
+        "Method demonstration",
+        "Exhibition",
+        "Farm and home visit"
+      ],
+      "oh": [
+        "अभियान (Campaign)",
+        "विधि प्रदर्शन (Method Demonstration)",
+        "प्रदर्शनी (Exhibition)",
+        "खेत एवं गृह भेंट (Farm and Home Visit)"
+      ],
+      "a": 3,
+      "ee": "Farm and home visits, office calls, telephone calls, and personal letters are individual contact methods; demonstrations are group methods, while campaigns/exhibitions are mass methods.",
+      "eh": "खेत एवं गृह भेंट, कार्यालय भेंट, फोन कॉल और व्यक्तिगत पत्र व्यक्तिगत संपर्क विधियां हैं; प्रदर्शन समूह विधि तथा अभियान/प्रदर्शनी जनसंपर्क विधियां हैं।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "Training and Visit (T&V) extension system was introduced in 1974 by:",
+      "qh": "Training and Visit (T&V) extension system was introduced in 1974 by:",
+      "oe": [
+        "Albert Mayer",
+        "Daniel Benor",
+        "F.L. Brayne",
+        "S.K. Dey"
+      ],
+      "oh": [
+        "Albert Mayer",
+        "Daniel Benor",
+        "F.L. Brayne",
+        "S.K. Dey"
+      ],
+      "a": 1,
+      "ee": "Daniel Benor (World Bank) developed the T&V system piloted in India in 1974.",
+      "eh": "Daniel Benor (World Bank) developed the T&V system piloted in India in 1974."
     },
     {
       "qe": "Which agronomic operation is essential in groundnut at 45–50 days after sowing to support peg penetration?",
@@ -430,24 +430,24 @@
       "eh": "कोलुवियम गुरुत्वाकर्षण से, जलोढ़ बहते जल से, लोएस पवन से, और मोरेन हिमनद (ग्लेशियर) द्वारा परिवहन किए जाते हैं।"
     },
     {
-      "qe": "In Agri Econ / Ext / Engg, which statement accurately describes 'Whiteflies, aphids, and leafminers'?",
-      "qh": "Agri Econ / Ext / Engg के संदर्भ में 'Whiteflies, aphids, and leafminers' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Short-duration pearl millet and moth bean varieties that complete flowering and grain filling before terminal drought sets in exemplify which drought-resistance mechanism?",
+      "qh": "अल्प अवधि वाली बाजरा और मोठ की किस्में जो अंतिम सूखा पड़ने से पहले ही पुष्पन और दाना भराव पूर्ण कर लेती हैं, किस सूखा-प्रतिरोध तंत्र का उदाहरण हैं?",
       "oe": [
-        "Pleiotropy = 1 gene controlling multiple traits; Polygeny = multiple genes controlling 1 quantitative trait; Epistasis = non-allelic ge",
-        "Yellow sticky traps attract phototactic whiteflies, winged aphids, jassids, and serpentine leafminers, whereas blue sticky traps specif",
-        "Direct-sown bajra needs 4–5 kg/ha seed (transplanted nursery needs only 2 kg/ha) at 45×12–15 cm spacing.",
-        "Termites have beaded (moniliform) antennae, broadly joined thorax–abdomen, and two pairs of equal wings; ants have geniculate antennae "
+        "Drought escape",
+        "Drought avoidance",
+        "Drought tolerance",
+        "Drought recovery"
       ],
       "oh": [
-        "Pleiotropy = 1 gene controlling multiple traits; Polygeny = multiple genes controlling 1 quantitative trait; Epistasis = non-allelic ge",
-        "Yellow sticky traps attract phototactic whiteflies, winged aphids, jassids, and serpentine leafminers, whereas blue sticky traps specif",
-        "Direct-sown bajra needs 4–5 kg/ha seed (transplanted nursery needs only 2 kg/ha) at 45×12–15 cm spacing.",
-        "Termites have beaded (moniliform) antennae, broadly joined thorax–abdomen, and two pairs of equal wings; ants have geniculate antennae "
+        "सूखा पलायन (Escape)",
+        "सूखा परिहार (Avoidance)",
+        "सूखा सहिष्णुता (Tolerance)",
+        "सूखा पुनर्प्राप्ति (Recovery)"
       ],
-      "a": 1,
-      "ee": "Verified fact: Whiteflies, aphids, and leafminers — Yellow sticky traps attract phototactic whiteflies, winged aphids, jassids, and serpentine leafminers, whereas blue sticky traps specifically attract thrips.",
-      "eh": "सत्यापित तथ्य: Whiteflies, aphids, and leafminers — Yellow sticky traps attract phototactic whiteflies, winged aphids, jassids, and serpentine leafminers, whereas blue sticky traps specifically attract thrips.",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "a": 0,
+      "ee": "Drought escape = rapid phenological completion before stress; avoidance = maintaining high tissue water potential (deep roots, wax, stomatal control); tolerance = surviving low water potential (osmotic adjustment).",
+      "eh": "सूखा पलायन में फसल सूखा आने से पहले पक जाती है; परिहार में उच्च जल स्तर बनाए रखती है; सहिष्णुता में कम जल विभव सहती है।"
     },
     {
       "sec": "Part I · Seed Science",

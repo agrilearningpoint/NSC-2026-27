@@ -50,23 +50,23 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "In MS Office & Computer, which statement accurately describes 'Windbreaks vs Shelterbelts'?",
-      "qh": "MS Office & Computer के संदर्भ में 'Windbreaks vs Shelterbelts' के लिए कौन-सा कथन सही है?",
+      "qe": "Which keyboard shortcut is used to copy selected text in MS Word?",
+      "qh": "MS Word में चयनित टेक्स्ट को कॉपी करने की कीबोर्ड शॉर्टकट कुंजी क्या है?",
       "oe": [
-        "Ctrl + S saves the",
-        "F5 starts from slide 1;",
-        "Sum of parts = 7; P",
-        "A Windbreak is 1–2 rows of trees"
+        "Ctrl + C",
+        "Ctrl + V",
+        "Ctrl + X",
+        "Ctrl + Z"
       ],
       "oh": [
-        "Ctrl + S saves the",
-        "F5 starts from slide 1;",
-        "Sum of parts = 7; P",
-        "A Windbreak is 1–2 rows of trees"
+        "Ctrl + C",
+        "Ctrl + V",
+        "Ctrl + X",
+        "Ctrl + Z"
       ],
-      "a": 3,
-      "ee": "Verified fact: Windbreaks vs Shelterbelts — A Windbreak is 1–2 rows of trees",
-      "eh": "सत्यापित तथ्य: Windbreaks vs Shelterbelts — A Windbreak is 1–2 rows of trees",
+      "a": 0,
+      "ee": "Ctrl + C copies, Ctrl + X cuts, Ctrl + V pastes, and Ctrl + Z undoes the last action.",
+      "eh": "Ctrl + C कॉपी करने, Ctrl + V पेस्ट करने और Ctrl + Z पूर्ववत करने के लिए प्रयुक्त होता है।",
       "sec": "Part II · MS Office & Computer"
     },
     {
@@ -151,23 +151,23 @@
     },
     {
       "sec": "Part II · Agri Current Affairs",
-      "qe": "[Decision Making] In cybersecurity risk management, 'Defense in Depth' means:",
-      "qh": "[Decision Making] In cybersecurity risk management, 'Defense in Depth' means:",
+      "qe": "A rectangular agricultural seed plot is 18 m long and 34 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 18 मीटर और चौड़ाई 34 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Relying solely on one strong antivirus program",
-        "Deploying multiple independent, overlapping layers of security controls (network, endpoint, MFA, encryption, training) so a single failure does not cause a total breach",
-        "Disabling all user accounts permanently",
-        "Ignoring software updates"
+        "578 sq. m",
+        "104 sq. m",
+        "612 sq. m",
+        "630 sq. m"
       ],
       "oh": [
-        "Relying solely on one strong antivirus program",
-        "Deploying multiple independent, overlapping layers of security controls (network, endpoint, MFA, encryption, training) so a single failure does not cause a total breach",
-        "Disabling all user accounts permanently",
-        "Ignoring software updates"
+        "578 sq. m",
+        "104 sq. m",
+        "612 sq. m",
+        "630 sq. m"
       ],
-      "a": 1,
-      "ee": "Defense in Depth uses layered controls across physical, network, application, and human boundaries.",
-      "eh": "Defense in Depth uses layered controls across physical, network, application, and human boundaries."
+      "a": 2,
+      "ee": "Area of rectangle = Length × Breadth = 18 × 34 = 612 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 18 × 34 = 612 वर्ग मीटर।"
     },
     {
       "sec": "Part II · Static GK",

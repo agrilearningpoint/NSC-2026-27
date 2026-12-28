@@ -110,64 +110,64 @@
       "eh": "फ्यूजेरियम फुजीकुरोई (जिबरेला फुजीकुरोई) जिबरेलिक अम्ल स्रावित कर पौधों को असामान्य लंबा व पीला बना देता है।"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'Thylakoid lumen'?",
-      "qh": "Soil Science के संदर्भ में 'Thylakoid lumen' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "A saline soil is characterized by ECe > 4 dS/m, ESP < 15%, and pH:",
+      "qh": "लवणीय मृदा की विशेषता ECe > 4 dS/m, ESP < 15% और pH कितना होता है?",
       "oe": [
-        "APX reduces H₂O₂ to H₂O using ascorbate as electron donor; monodehydroascorbate reductase, dehydroascorbate reductase, and glutathione ",
-        "Hot water treatment (42–48°C for 1–10 minutes) kills pollen grains without injuring the more heat-tolerant gynoecium in rice and sorghu",
-        "IMSCS prescribes",
-        "Water splitting and plastoquinone (PQ) translocation pump H+ into the thylakoid lumen (acidifying it to pH ~5); H+ efflux back to the s"
+        "Less than 8.5",
+        "More than 8.5",
+        "Exactly 10.0",
+        "Below 4.5"
       ],
       "oh": [
-        "APX reduces H₂O₂ to H₂O using ascorbate as electron donor; monodehydroascorbate reductase, dehydroascorbate reductase, and glutathione ",
-        "Hot water treatment (42–48°C for 1–10 minutes) kills pollen grains without injuring the more heat-tolerant gynoecium in rice and sorghu",
-        "IMSCS prescribes",
-        "Water splitting and plastoquinone (PQ) translocation pump H+ into the thylakoid lumen (acidifying it to pH ~5); H+ efflux back to the s"
+        "8.5 से कम",
+        "8.5 से अधिक",
+        "ठीक 10.0",
+        "4.5 से कम"
+      ],
+      "a": 0,
+      "ee": "Saline soils (White alkali) have ECe > 4 dS/m, ESP < 15%, and pH < 8.5.",
+      "eh": "लवणीय मृदा में ECe > 4 dS/m, ESP < 15% तथा pH 8.5 से कम होता है।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "What is the unit digit of (27)^36?",
+      "qh": "(27)^36 का इकाई अंक (Unit Digit) क्या होगा?",
+      "oe": [
+        "9",
+        "3",
+        "4",
+        "1"
+      ],
+      "oh": [
+        "9",
+        "3",
+        "4",
+        "1"
       ],
       "a": 3,
-      "ee": "Verified fact: Thylakoid lumen — Water splitting and plastoquinone (PQ) translocation pump H+ into the thylakoid lumen (acidifying it to pH ~5); H+ efflux back to the stroma through CF0–CF1 drives ATP synthesis.",
-      "eh": "सत्यापित तथ्य: Thylakoid lumen — Water splitting and plastoquinone (PQ) translocation pump H+ into the thylakoid lumen (acidifying it to pH ~5); H+ efflux back to the stroma through CF0–CF1 drives ATP synthesis.",
-      "sec": "Part I · Soil Science"
+      "ee": "Cyclicity of 7 is 4. 36 mod 4 = 4 -> unit digit = 1.",
+      "eh": "इकाई अंक चक्र 4 है -> (27)^36 का इकाई अंक = 1।"
     },
     {
       "sec": "Part I · Soil Science",
-      "qe": "In Soil Science, which statement accurately describes 'Destructive Insects and Pests Act, 1914'?",
-      "qh": "Soil Science के संदर्भ में 'Destructive Insects and Pests Act, 1914' के लिए कौन-सा कथन सही है?",
+      "qe": "According to the USDA classification, a sodic (alkali) soil is characterized by which set of chemical parameters?",
+      "qh": "USDA वर्गीकरण के अनुसार सोडिक (क्षारीय) मृदा की पहचान किन रासायनिक मानदंडों से होती है?",
       "oe": [
-        "(15/100) × 1000",
-        "Integrate ICAR",
-        "The Destructive Insects and Pests (DIP) Act, 1914 is the statutory foundation for domestic and international plant quarantine in India.",
-        "Puddling destroys soil aggregates under saturated conditions, lowering hydraulic conductivity and creating an impervious plough pan tha"
+        "ECe above 4 dS/m, ESP below 15%, pH below 8.5",
+        "ECe above 4 dS/m, ESP above 15%, pH below 8.5",
+        "ECe below 4 dS/m, ESP below 15%, pH below 6.5",
+        "ECe below 4 dS/m, ESP above 15%, pH above 8.5"
       ],
       "oh": [
-        "(15/100) × 1000",
-        "Integrate ICAR",
-        "The Destructive Insects and Pests (DIP) Act, 1914 is the statutory foundation for domestic and international plant quarantine in India.",
-        "Puddling destroys soil aggregates under saturated conditions, lowering hydraulic conductivity and creating an impervious plough pan tha"
+        "ECe 4 dS/m से अधिक, ESP 15% से कम, pH 8.5 से कम",
+        "ECe 4 dS/m से अधिक, ESP 15% से अधिक, pH 8.5 से कम",
+        "ECe 4 dS/m से कम, ESP 15% से कम, pH 6.5 से कम",
+        "ECe 4 dS/m से कम, ESP 15% से अधिक, pH 8.5 से अधिक"
       ],
-      "a": 2,
-      "ee": "Verified fact: Destructive Insects and Pests Act, 1914 — The Destructive Insects and Pests (DIP) Act, 1914 is the statutory foundation for domestic and international plant quarantine in India.",
-      "eh": "सत्यापित तथ्य: Destructive Insects and Pests Act, 1914 — The Destructive Insects and Pests (DIP) Act, 1914 is the statutory foundation for domestic and international plant quarantine in India."
-    },
-    {
-      "sec": "Part I · Soil Science",
-      "qe": "Find the average of the five numbers: 52, 53, 54, 55, and 56.",
-      "qh": "पाँच संख्याओं 52, 53, 54, 55 और 56 का औसत ज्ञात कीजिए।",
-      "oe": [
-        "53",
-        "56",
-        "54",
-        "55"
-      ],
-      "oh": [
-        "53",
-        "56",
-        "54",
-        "55"
-      ],
-      "a": 2,
-      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 54.",
-      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 54।"
+      "a": 3,
+      "ee": "Sodic (alkali) soils have low soluble salts (ECe below 4 dS/m) but high exchangeable sodium (ESP above 15%) and high pH (above 8.5), causing clay dispersion and poor permeability.",
+      "eh": "सोडिक (क्षारीय) मृदा में घुलनशील लवण कम (ECe 4 dS/m से कम), विनिमेय सोडियम अधिक (ESP 15% से अधिक) और pH 8.5 से अधिक होता है, जिससे मृदा संरचना खराब हो जाती है।"
     },
     {
       "sec": "Part I · Horticulture",
@@ -190,44 +190,44 @@
       "eh": "SAR के विपरीत, लाभकारी राइजोबैक्टीरिया द्वारा प्रेरित ISR जैस्मोनिक अम्ल (JA) और एथिलीन (ET) संकेत मार्ग पर आधारित होता है।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "A grain merchant buys a seed lot for Rs. 2700 and sells it at a profit of 15%. What is the selling price?",
-      "qh": "एक बीज व्यापारी Rs. 2700 में बीज खरीदकर 15% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
+      "sec": "Part I · Soil Science",
+      "qe": "Which free-living, aerobic nitrogen-fixing bacterium is widely used as a biofertilizer for non-leguminous upland crops such as wheat, maize, and vegetables?",
+      "qh": "गेहूं, मक्का और सब्जियों जैसी गैर-दलहनी फसलों के लिए जैव-उर्वरक के रूप में किस मुक्तजीवी, वायवीय नाइट्रोजन स्थिरीकरण जीवाणु का उपयोग किया जाता है?",
       "oe": [
-        "Rs. 2850",
-        "Rs. 3125",
-        "Rs. 3105",
-        "Rs. 3055"
+        "Azotobacter",
+        "Rhizobium",
+        "Bradyrhizobium",
+        "Frankia"
       ],
       "oh": [
-        "Rs. 2850",
-        "Rs. 3125",
-        "Rs. 3105",
-        "Rs. 3055"
+        "एजोटोबैक्टर (Azotobacter)",
+        "राइजोबियम (Rhizobium)",
+        "ब्रेडीराइजोबियम (Bradyrhizobium)",
+        "फ्रैंकिया (Frankia)"
       ],
-      "a": 2,
-      "ee": "SP = CP × (100 + 15)/100 = 2700 × 115/100 = Rs. 3105.",
-      "eh": "SP = 2700 × 115/100 = Rs. 3105।"
+      "a": 0,
+      "ee": "Azotobacter is a free-living aerobic N-fixer suitable for neutral to alkaline upland non-legume crops; it also synthesizes plant growth-promoting substances.",
+      "eh": "एजोटोबैक्टर एक मुक्तजीवी वायवीय जीवाणु है जो गैर-दलहनी फसलों के लिए उपयुक्त है और नाइट्रोजन स्थिरीकरण के साथ वृद्धि हार्मोन भी बनाता है।"
     },
     {
-      "sec": "Part I · Plant Physiology",
-      "qe": "Find the Simple Interest on Rs. 8500 at 12% per annum for 3 years.",
-      "qh": "Rs. 8500 पर 12% वार्षिक ब्याज की दर से 3 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "sec": "Part I · Soil Science",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Pinching breaks apical dominance in marigold, carnation, and chrysanthemum, producing compact bushy plants with significantly higher total flower yield per\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"पिंचिंग शीर्ष प्रभाविता तोड़कर गेंदा, गुलदाउदी व कार्नेशन में अधिक पार्श्व शाखाएँ और प्रति पौधा अधिकतम फूल संख्या प्रदान करती है।\"?",
       "oe": [
-        "Rs. 3010",
-        "Rs. 3180",
-        "Rs. 3060",
-        "Rs. 4080"
+        "Temporary microbial immobilization",
+        "Reference evapotranspiration",
+        "Induce bushy lateral branches and more flowers",
+        "Hydrolases"
       ],
       "oh": [
-        "Rs. 3010",
-        "Rs. 3180",
-        "Rs. 3060",
-        "Rs. 4080"
+        "अस्थायी सूक्ष्मजीवी स्थिरीकरण",
+        "संदर्भ वाष्पन-वाष्पोत्सर्जन",
+        "अधिक पार्श्व शाखाएँ और अधिक फूल पाने हेतु",
+        "हाइड्रोलेज़ेज़"
       ],
       "a": 2,
-      "ee": "SI = (P × R × T)/100 = (8500 × 12 × 3)/100 = Rs. 3060.",
-      "eh": "साधारण ब्याज = (8500 × 12 × 3)/100 = Rs. 3060।"
+      "ee": "Verified concept: Induce bushy lateral branches and more flowers — Pinching breaks apical dominance in marigold, carnation, and chrysanthemum, producing compact bushy plants with significantly higher total flower yield per plant.",
+      "eh": "सत्यापित तथ्य: अधिक पार्श्व शाखाएँ और अधिक फूल पाने हेतु — पिंचिंग शीर्ष प्रभाविता तोड़कर गेंदा, गुलदाउदी व कार्नेशन में अधिक पार्श्व शाखाएँ और प्रति पौधा अधिकतम फूल संख्या प्रदान करती है।"
     },
     {
       "sec": "Part I · Soil Science",
@@ -270,44 +270,44 @@
       "eh": "सत्यापित तथ्य: लागत C2 — लागत C2 = लागत B2 + पारिवारिक श्रम का आरोपित मूल्य; लागत C3 = लागत C2 + 10% प्रबंधकीय लागत होती है।"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE B'?",
-      "qh": "Seed Science के संदर्भ में 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE B' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Which deep tillage implement breaks impervious subsurface plough pans at 45-75 cm depth to improve vertical infiltration and root penetration without inverting the topsoil?",
+      "qh": "Which deep tillage implement breaks impervious subsurface plough pans at 45-75 cm depth to improve vertical infiltration and root penetration without inverting the topsoil?",
       "oe": [
-        "Blackman's Law of Limiting Factors states that the rate of a multi-factor process is governed by whichever factor is nearest to its min",
-        "PMFBY caps farmer",
-        "Fluted feed rollers provide accurate, positive metering of free-flowing cereal seeds (wheat, barley, oats) by adjusting the exposed flu",
-        "NUMERICAL & DATA"
+        "Disc harrow",
+        "Subsoiler",
+        "Cultipacker",
+        "Wetland cage wheel"
       ],
       "oh": [
-        "Blackman's Law of Limiting Factors states that the rate of a multi-factor process is governed by whichever factor is nearest to its min",
-        "PMFBY caps farmer",
-        "Fluted feed rollers provide accurate, positive metering of free-flowing cereal seeds (wheat, barley, oats) by adjusting the exposed flu",
-        "NUMERICAL & DATA"
+        "Disc harrow",
+        "Subsoiler",
+        "Cultipacker",
+        "Wetland cage wheel"
       ],
-      "a": 3,
-      "ee": "Verified fact: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE B — NUMERICAL & DATA",
-      "eh": "सत्यापित तथ्य: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE B — NUMERICAL & DATA",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "A subsoiler shatters hardpans below normal ploughing depth (45-75 cm) with minimal surface inversion, restoring drainage and deep root growth.",
+      "eh": "A subsoiler shatters hardpans below normal ploughing depth (45-75 cm) with minimal surface inversion, restoring drainage and deep root growth."
     },
     {
       "sec": "Part I · Soil Science",
-      "qe": "In Soil Science, which statement accurately describes 'Adventitious shoot formation'?",
-      "qh": "Soil Science के संदर्भ में 'Adventitious shoot formation' के लिए कौन-सा कथन सही है?",
+      "qe": "Available soil water for plant uptake lies between which two moisture constants?",
+      "qh": "पौधों के लिए उपलब्ध मृदा जल किन दो नमी स्थिरांकों के बीच स्थित होता है?",
       "oe": [
-        "Pure CCE values: CaO (burned/quick lime) = 179%, Ca(OH)2 (slaked lime) = 136%, Dolomite = 109%, Pure CaCO3 = 100%, Basic slag = 60–70%.",
-        "SOD is the first line of ROS defense (2O₂•⁻ + 2H⁺ -> H₂O₂ + O₂); subsequently CAT (in peroxisomes) and APX (in chloroplasts/cytosol) de",
-        "High cytokinin:auxin induces caulogenesis (shoot differentiation); high auxin:cytokinin induces rhizogenesis (rooting); balanced ratio",
-        "UN declared 2023 as"
+        "Saturation and Field Capacity",
+        "Field Capacity and Permanent Wilting Point",
+        "PWP and Hygroscopic Coefficient",
+        "Oven dry and Saturation"
       ],
       "oh": [
-        "Pure CCE values: CaO (burned/quick lime) = 179%, Ca(OH)2 (slaked lime) = 136%, Dolomite = 109%, Pure CaCO3 = 100%, Basic slag = 60–70%.",
-        "SOD is the first line of ROS defense (2O₂•⁻ + 2H⁺ -> H₂O₂ + O₂); subsequently CAT (in peroxisomes) and APX (in chloroplasts/cytosol) de",
-        "High cytokinin:auxin induces caulogenesis (shoot differentiation); high auxin:cytokinin induces rhizogenesis (rooting); balanced ratio",
-        "UN declared 2023 as"
+        "संतृप्ति और क्षेत्र क्षमता",
+        "क्षेत्र क्षमता और स्थायी म्लानि बिंदु",
+        "स्थायी म्लानि बिंदु और आर्द्रताग्राही गुणांक",
+        "ओवन शुष्क और संतृप्ति"
       ],
-      "a": 2,
-      "ee": "Verified fact: Adventitious shoot formation — High cytokinin:auxin induces caulogenesis (shoot differentiation); high auxin:cytokinin induces rhizogenesis (rooting); balanced ratio maintains callus.",
-      "eh": "सत्यापित तथ्य: Adventitious shoot formation — High cytokinin:auxin induces caulogenesis (shoot differentiation); high auxin:cytokinin induces rhizogenesis (rooting); balanced ratio maintains callus."
+      "a": 1,
+      "ee": "Available water is held between Field Capacity (−0.33 bar) and PWP (−15 bar).",
+      "eh": "उपलब्ध जल क्षेत्र क्षमता (−0.33 बार) और स्थायी म्लानि बिंदु (−15 बार) के बीच रहता है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -351,23 +351,23 @@
     },
     {
       "sec": "Part I · Soil Science",
-      "qe": "Which of the following statements accurately describes 'Interaction A × B effect' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'अन्योन्यक्रिया A × B प्रभाव हेतु' के बारे में कौन-सा कथन सही है?",
+      "qe": "What is 32% of 3500?",
+      "qh": "3500 का 32% कितना होगा?",
       "oe": [
-        "Master horizons: O (organic), A (topsoil mineral + humus), E (eluviation), B (illuviation), C (weathered unconsolidated parent material), R",
-        "Sub1 QTL (Sub1A gene on chromosome 9) was introgressed from Odisha flood-tolerant landrace FR13A into Swarna; Pokkali is a donor for salinit",
-        "Strip-plot design sacrifices precision on both main effects (A and B) to achieve maximum precision on the A × B interaction.",
-        "Sulphur is 'sulphur-shy' on cucurbits and certain apple varieties, causing severe leaf scorching (phytotoxicity) at temperatures above 32–35"
+        "1100",
+        "1155",
+        "1120",
+        "1135"
       ],
       "oh": [
-        "R परत कठोर आधार चट्टान को, C संस्तर अपक्षयित पैतृक पदार्थ को तथा A+B मिलकर सोलम (Solum) को दर्शाते हैं।",
-        "ओडिशा की बाढ़-सहिष्णु स्थानीय किस्म FR13A से Sub1 QTL को स्वर्णा में स्थानांतरित किया गया; पोकाली लवणता और N22 सूखा सहिष्णु दाता हैं।",
-        "स्ट्रिप-प्लॉट अभिकल्प दोनों मुख्य प्रभावों की अपेक्षा A × B अन्योन्यक्रिया (Interaction) के सर्वाधिक सटीक आकलन हेतु बनाया जाता है।",
-        "कद्दूवर्गीय फसलें गंधक-संवेदनशील होती हैं; 35°C से ऊपर छिड़काव करने से पत्तियों में गंभीर झुलसन (फाइटो-टॉक्सिसिटी) होती है।"
+        "1100",
+        "1155",
+        "1120",
+        "1135"
       ],
       "a": 2,
-      "ee": "Interaction A × B effect: Strip-plot design sacrifices precision on both main effects (A and B) to achieve maximum precision on the A × B interaction.",
-      "eh": "अन्योन्यक्रिया A × B प्रभाव हेतु: स्ट्रिप-प्लॉट अभिकल्प दोनों मुख्य प्रभावों की अपेक्षा A × B अन्योन्यक्रिया (Interaction) के सर्वाधिक सटीक आकलन हेतु बनाया जाता है।"
+      "ee": "32% of 3500 = (32/100) × 3500 = 1120.",
+      "eh": "3500 × 32/100 = 1120।"
     },
     {
       "sec": "Part I · Soil Science",
@@ -411,43 +411,43 @@
     },
     {
       "sec": "Part I · Soil Science",
-      "qe": "In Soil Science, which statement accurately describes 'Penetrance'?",
-      "qh": "Soil Science के संदर्भ में 'Penetrance' के लिए कौन-सा कथन सही है?",
+      "qe": "Which soil amendment is most commonly used to reclaim sodic (alkali) soils?",
+      "qh": "क्षारीय (सोडिक) मृदा के सुधार हेतु सर्वाधिक प्रयुक्त मृदा सुधारक कौन सा है?",
       "oe": [
-        "Hardwood cuttings taken during winter dormancy are the cheapest, easiest commercial propagation method for grape, pomegranate, fig, and",
-        "(25/100) × 850 =",
-        "Penetrance = proportion (%) of carriers expressing the trait (all-or-none); Expressivity = degree/severity of trait expression among th",
-        "Amaranthus (dicot C4), along with maize, sorghum, bajra, sugarcane, finger millet, and Bermuda grass, is a C4 plant; wheat, rice, barle"
+        "Agricultural lime",
+        "Gypsum (CaSO4·2H2O)",
+        "Rock phosphate",
+        "Dolomite"
       ],
       "oh": [
-        "Hardwood cuttings taken during winter dormancy are the cheapest, easiest commercial propagation method for grape, pomegranate, fig, and",
-        "(25/100) × 850 =",
-        "Penetrance = proportion (%) of carriers expressing the trait (all-or-none); Expressivity = degree/severity of trait expression among th",
-        "Amaranthus (dicot C4), along with maize, sorghum, bajra, sugarcane, finger millet, and Bermuda grass, is a C4 plant; wheat, rice, barle"
+        "कृषि चूना",
+        "जिप्सम (CaSO4·2H2O)",
+        "रॉक फॉस्फेट",
+        "डोलोमाइट"
       ],
-      "a": 2,
-      "ee": "Verified fact: Penetrance — Penetrance = proportion (%) of carriers expressing the trait (all-or-none); Expressivity = degree/severity of trait expression among those showing it.",
-      "eh": "सत्यापित तथ्य: Penetrance — Penetrance = proportion (%) of carriers expressing the trait (all-or-none); Expressivity = degree/severity of trait expression among those showing it."
+      "a": 1,
+      "ee": "Gypsum supplies soluble Ca2+ to replace excess exchangeable Na+ on soil clay colloids.",
+      "eh": "जिप्सम घुलनशील कैल्शियम प्रदान कर मृदा से अतिरिक्त सोडियम को विस्थापित करता है।"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Repeated vegetative cutting back to vM3'?",
-      "qh": "Seed Science के संदर्भ में 'Repeated vegetative cutting back to vM3' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the typical 'Albedo' (solar reflectivity percentage) of a fresh green crop canopy compared to freshly fallen snow?",
+      "qh": "What is the typical 'Albedo' (solar reflectivity percentage) of a fresh green crop canopy compared to freshly fallen snow?",
       "oe": [
-        "In clonal crops, irradiated buds form mericlinal/sectorial chimeras; serial vegetative propagation (vM1 -> vM2 -> vM3) isolates solid h",
-        "Zeatin is the first natural cytokinin isolated from immature maize endosperm (Letham, 1963); Kinetin was first isolated artificially fr",
-        "(25/100) × 1100 =",
-        "IMSCS prescribes"
+        "Crop canopy: 15–25% | Fresh snow: 75–90%",
+        "Crop canopy: 75–90% | Fresh snow: 15–25%",
+        "Crop canopy: 2–5% | Fresh snow: 10–15%",
+        "Crop canopy: 60% | Fresh snow: 5%"
       ],
       "oh": [
-        "In clonal crops, irradiated buds form mericlinal/sectorial chimeras; serial vegetative propagation (vM1 -> vM2 -> vM3) isolates solid h",
-        "Zeatin is the first natural cytokinin isolated from immature maize endosperm (Letham, 1963); Kinetin was first isolated artificially fr",
-        "(25/100) × 1100 =",
-        "IMSCS prescribes"
+        "Crop canopy: 15–25% | Fresh snow: 75–90%",
+        "Crop canopy: 75–90% | Fresh snow: 15–25%",
+        "Crop canopy: 2–5% | Fresh snow: 10–15%",
+        "Crop canopy: 60% | Fresh snow: 5%"
       ],
       "a": 0,
-      "ee": "Verified fact: Repeated vegetative cutting back to vM3 — In clonal crops, irradiated buds form mericlinal/sectorial chimeras; serial vegetative propagation (vM1 -> vM2 -> vM3) isolates solid homohistont mutant shoots.",
-      "eh": "सत्यापित तथ्य: Repeated vegetative cutting back to vM3 — In clonal crops, irradiated buds form mericlinal/sectorial chimeras; serial vegetative propagation (vM1 -> vM2 -> vM3) isolates solid homohistont mutant shoots.",
-      "sec": "Part I · Seed Science"
+      "ee": "Green crop canopies reflect ~18–25% of incoming shortwave radiation; fresh snow reflects 75–90%; dark wet soil reflects 8–12%.",
+      "eh": "Green crop canopies reflect ~18–25% of incoming shortwave radiation; fresh snow reflects 75–90%; dark wet soil reflects 8–12%."
     },
     {
       "sec": "Part I · Soil Science",

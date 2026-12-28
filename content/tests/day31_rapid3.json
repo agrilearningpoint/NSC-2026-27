@@ -50,7 +50,7 @@
       "eh": "यूक्रोमैटिन हल्का रंजित व अनुलेखन रूप से सक्रिय होता है, जबकि हेटरोक्रोमैटिन सघन व निष्क्रिय होता है।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the average of the five numbers: 102, 105, 108, 111, and 114.",
       "qh": "पाँच संख्याओं 102, 105, 108, 111 और 114 का औसत ज्ञात कीजिए।",
       "oe": [
@@ -130,7 +130,7 @@
       "eh": "अंतरफसल में निश्चित पंक्ति अनुपात होता है, जबकि मिश्रित फसल में बिना किसी पंक्ति व्यवस्था के बीज मिलाकर छिड़के जाते हैं।"
     },
     {
-      "sec": "Part I · Soil Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Simple Interest on Rs. 15000 at 6% per annum for 3 years.",
       "qh": "Rs. 15000 पर 6% वार्षिक ब्याज की दर से 3 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
@@ -170,7 +170,7 @@
       "eh": "Spices Board & Coconut Board = Kochi; Rubber = Kottayam; Coffee = Bengaluru; Tea = Kolkata."
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Simple Interest on Rs. 7000 at 12% per annum for 6 years.",
       "qh": "Rs. 7000 पर 12% वार्षिक ब्याज की दर से 6 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
@@ -190,7 +190,7 @@
       "eh": "साधारण ब्याज = (7000 × 12 × 6)/100 = Rs. 5040।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Calculate the Compound Interest on Rs. 11500 at 20% per annum compounded annually for 2 years.",
       "qh": "Rs. 11500 पर 20% वार्षिक चक्रवृद्धि ब्याज दर से 2 वर्षों का चक्रवृद्धि ब्याज (CI) ज्ञात कीजिए।",
       "oe": [
@@ -250,24 +250,24 @@
       "eh": "Because developing groundnut pods absorb Calcium directly from the surrounding soil solution (not via phloem), Ca deficiency produces hollow/unfilled pods ('pops'). Gypsum (250–500 kg/ha) at flowering corrects it."
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Alkaline midgut (pH > 9)'?",
-      "qh": "Agronomy के संदर्भ में 'Alkaline midgut (pH > 9)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "Based on life cycle, sugarcane and lucerne grown for more than two years are grouped as which type of crops?",
+      "qh": "जीवन चक्र के आधार पर दो वर्ष से अधिक समय तक उगाई जाने वाली गन्ना और लूसर्न किस श्रेणी की फसलें हैं?",
       "oe": [
-        "Flat fan and flood jet nozzles deliver large uniform droplets with minimal drift, ideal for soil-applied herbicides; hollow cone nozzle",
-        "IMSCS prescribes 3 m",
-        "9, 19, 30, 42, 55, ? →",
-        "Bt Cry protoxins dissolve in the alkaline midgut (pH 9–11) of susceptible larvae, bind to brush-border receptors, form pores causing os"
+        "Annual crops",
+        "Biennial crops",
+        "Perennial crops",
+        "Ephemeral crops"
       ],
       "oh": [
-        "Flat fan and flood jet nozzles deliver large uniform droplets with minimal drift, ideal for soil-applied herbicides; hollow cone nozzle",
-        "IMSCS prescribes 3 m",
-        "9, 19, 30, 42, 55, ? →",
-        "Bt Cry protoxins dissolve in the alkaline midgut (pH 9–11) of susceptible larvae, bind to brush-border receptors, form pores causing os"
+        "एकवर्षीय फसलें",
+        "द्विवर्षीय फसलें",
+        "बहुवर्षीय फसलें",
+        "अल्पकालिक फसलें"
       ],
-      "a": 3,
-      "ee": "Verified fact: Alkaline midgut (pH > 9) — Bt Cry protoxins dissolve in the alkaline midgut (pH 9–11) of susceptible larvae, bind to brush-border receptors, form pores causing osmotic lysis, and are safe to mammals (acidic stomach).",
-      "eh": "सत्यापित तथ्य: Alkaline midgut (pH > 9) — Bt Cry protoxins dissolve in the alkaline midgut (pH 9–11) of susceptible larvae, bind to brush-border receptors, form pores causing osmotic lysis, and are safe to mammals (acidic stomach).",
-      "sec": "Part I · Agronomy"
+      "a": 2,
+      "ee": "Perennial crops persist and produce for multiple years (beyond two seasons), whereas annuals finish in one season and biennials in two.",
+      "eh": "बहुवर्षीय फसलें दो से अधिक मौसमों तक जीवित रहकर उत्पादन देती हैं, जबकि एकवर्षीय एक और द्विवर्षीय दो मौसमों में चक्र पूरा करती हैं।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -311,23 +311,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Xenorhabdus and Photorhabdus'?",
-      "qh": "Seed Science के संदर्भ में 'Xenorhabdus and Photorhabdus' के लिए कौन-सा कथन सही है?",
+      "qe": "Which indigenous buffalo breed from Gujarat is globally renowned for having the HIGHEST milk fat percentage (typically 8%–13%, averaging ~10%), copper-coloured coat, and sickle-shaped horns?",
+      "qh": "Which indigenous buffalo breed from Gujarat is globally renowned for having the HIGHEST milk fat percentage (typically 8%–13%, averaging ~10%), copper-coloured coat, and sickle-shaped horns?",
       "oe": [
-        "Darcy's Law applies to steady-state saturated laminar flow where hydraulic conductivity K is constant; unsaturated flow requires Buckin",
-        "Infective juveniles (IJs) enter insect spiracles/anus and release Xenorhabdus (Steinernema) or Photorhabdus (Heterorhabditis), causing",
-        "(15/100) × 750 =",
-        "Tilling clay soils in the friable consistency range (below the lower plastic limit) yields crumbly aggregates without clod formation or"
+        "Murrah",
+        "Bhadawari",
+        "Surti",
+        "Nili-Ravi"
       ],
       "oh": [
-        "Darcy's Law applies to steady-state saturated laminar flow where hydraulic conductivity K is constant; unsaturated flow requires Buckin",
-        "Infective juveniles (IJs) enter insect spiracles/anus and release Xenorhabdus (Steinernema) or Photorhabdus (Heterorhabditis), causing",
-        "(15/100) × 750 =",
-        "Tilling clay soils in the friable consistency range (below the lower plastic limit) yields crumbly aggregates without clod formation or"
+        "Murrah",
+        "Bhadawari",
+        "Surti",
+        "Nili-Ravi"
       ],
       "a": 1,
-      "ee": "Verified fact: Xenorhabdus and Photorhabdus — Infective juveniles (IJs) enter insect spiracles/anus and release Xenorhabdus (Steinernema) or Photorhabdus (Heterorhabditis), causing rapid septicaemia.",
-      "eh": "सत्यापित तथ्य: Xenorhabdus and Photorhabdus — Infective juveniles (IJs) enter insect spiracles/anus and release Xenorhabdus (Steinernema) or Photorhabdus (Heterorhabditis), causing rapid septicaemia."
+      "ee": "Bhadawari (native to Agra/Etawah UP & Bhind/Morena MP, copper-coloured) holds the highest milk fat % (8–13%), whereas Murrah (Haryana, jet-black tightly curled horns) is the highest total milk yielder.",
+      "eh": "Bhadawari (native to Agra/Etawah UP & Bhind/Morena MP, copper-coloured) holds the highest milk fat % (8–13%), whereas Murrah (Haryana, jet-black tightly curled horns) is the highest total milk yielder."
     },
     {
       "sec": "Part I · Seed Science",
@@ -351,23 +351,23 @@
     },
     {
       "sec": "Part I · Horticulture",
-      "qe": "In Horticulture, which statement accurately describes 'Salicylic acid and PR proteins'?",
-      "qh": "Horticulture के संदर्भ में 'Salicylic acid and PR proteins' के लिए कौन-सा कथन सही है?",
+      "qe": "Pungency in onion bulbs is due to the presence of which sulphur compound?",
+      "qh": "प्याज के कंदों में तीखापन किस गंधक यौगिक की उपस्थिति के कारण होता है?",
       "oe": [
-        "SAR is triggered by localized necrotizing pathogens, relies on Salicylic Acid (SA) signaling, and activates Pathogenesis-Related (PR) p",
-        "Hypopharyngeal (brood food) glands in the head of young nurse workers (6–12 days old) secrete royal jelly; wax glands lie on abdominal",
-        "Aonla contains ~600",
-        "Retting uses anaerobic"
+        "Allyl propyl disulphide",
+        "Capsaicin",
+        "Lycopene",
+        "Solanin"
       ],
       "oh": [
-        "SAR is triggered by localized necrotizing pathogens, relies on Salicylic Acid (SA) signaling, and activates Pathogenesis-Related (PR) p",
-        "Hypopharyngeal (brood food) glands in the head of young nurse workers (6–12 days old) secrete royal jelly; wax glands lie on abdominal",
-        "Aonla contains ~600",
-        "Retting uses anaerobic"
+        "एलिल प्रोपाइल डाईसल्फाइड",
+        "कैप्सैसिन",
+        "लाइकोपीन",
+        "सोलेनिन"
       ],
       "a": 0,
-      "ee": "Verified fact: Salicylic acid and PR proteins — SAR is triggered by localized necrotizing pathogens, relies on Salicylic Acid (SA) signaling, and activates Pathogenesis-Related (PR) proteins across distal tissues.",
-      "eh": "सत्यापित तथ्य: Salicylic acid and PR proteins — SAR is triggered by localized necrotizing pathogens, relies on Salicylic Acid (SA) signaling, and activates Pathogenesis-Related (PR) proteins across distal tissues."
+      "ee": "Allyl propyl disulphide causes pungency in onion; diallyl disulphide in garlic.",
+      "eh": "प्याज में तीखापन एलिल प्रोपाइल डाईसल्फाइड के कारण होता है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -391,23 +391,23 @@
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "In Agronomy, which statement accurately describes '35,000–40,000 setts'?",
-      "qh": "Agronomy के संदर्भ में '35,000–40,000 setts' के लिए कौन-सा कथन सही है?",
+      "qe": "A tensiometer installed in a sandy loam field becomes unreliable and experiences air-column breakage when soil matric suction exceeds approximately:",
+      "qh": "बलुई दोमट खेत में लगा टेंसियोमीटर लगभग कितने मृदा मैट्रिक चूषण से अधिक होने पर वायु-स्तंभ टूटने के कारण अविश्वसनीय हो जाता है?",
       "oe": [
-        "PMFBY caps farmer",
-        "IMSCS prescribes",
-        "Ctrl + S saves the",
-        "Standard furrow planting uses 35,000–40,000 three-budded setts/ha (~7–8 tonnes cane); 2-budded setts require ~50,000–60,000/ha."
+        "0.85 bar",
+        "0.33 bar",
+        "2.50 bar",
+        "15.0 bar"
       ],
       "oh": [
-        "PMFBY caps farmer",
-        "IMSCS prescribes",
-        "Ctrl + S saves the",
-        "Standard furrow planting uses 35,000–40,000 three-budded setts/ha (~7–8 tonnes cane); 2-budded setts require ~50,000–60,000/ha."
+        "0.85 बार",
+        "0.33 बार",
+        "2.50 बार",
+        "15.0 बार"
       ],
-      "a": 3,
-      "ee": "Verified fact: 35,000–40,000 setts — Standard furrow planting uses 35,000–40,000 three-budded setts/ha (~7–8 tonnes cane); 2-budded setts require ~50,000–60,000/ha.",
-      "eh": "सत्यापित तथ्य: 35,000–40,000 setts — Standard furrow planting uses 35,000–40,000 three-budded setts/ha (~7–8 tonnes cane); 2-budded setts require ~50,000–60,000/ha."
+      "a": 0,
+      "ee": "Tensiometers accurately measure soil moisture tension only up to 0.80–0.85 bar (85 kPa); beyond this, air enters the porous ceramic cup and breaks the water column.",
+      "eh": "टेंसियोमीटर केवल 0.85 बार तक ही मृदा नमी तनाव माप सकता है; इससे अधिक तनाव पर जल स्तंभ टूट जाता है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -491,23 +491,23 @@
     },
     {
       "sec": "Part II · Agri Current Affairs",
-      "qe": "[Reasoning] In a certain code, FISCAL is written as GJTDMB. How is BUDGET written in the same code?",
-      "qh": "[Reasoning] In a certain code, FISCAL is written as GJTDMB. How is BUDGET written in the same code?",
+      "qe": "Match the standard TCP/UDP port numbers with their application protocols: HTTP, HTTPS, SMTP, DNS, and SSH.",
+      "qh": "Match the standard TCP/UDP port numbers with their application protocols: HTTP, HTTPS, SMTP, DNS, and SSH.",
       "oe": [
-        "CVEHFS",
-        "CVEHFU",
-        "CVDHFU",
-        "CWEHFU"
+        "HTTP 443 | HTTPS 80 | SMTP 22 | DNS 25 | SSH 53",
+        "HTTP 80 | HTTPS 443 | SMTP 25 | DNS 53 | SSH 22",
+        "HTTP 21 | HTTPS 23 | SMTP 110 | DNS 443 | SSH 80",
+        "HTTP 22 | HTTPS 53 | SMTP 80 | DNS 443 | SSH 25"
       ],
       "oh": [
-        "CVEHFS",
-        "CVEHFU",
-        "CVDHFU",
-        "CWEHFU"
+        "HTTP 443 | HTTPS 80 | SMTP 22 | DNS 25 | SSH 53",
+        "HTTP 80 | HTTPS 443 | SMTP 25 | DNS 53 | SSH 22",
+        "HTTP 21 | HTTPS 23 | SMTP 110 | DNS 443 | SSH 80",
+        "HTTP 22 | HTTPS 53 | SMTP 80 | DNS 443 | SSH 25"
       ],
       "a": 1,
-      "ee": "Each letter shifts +1: B→C, U→V, D→E, G→H, E→F, T→U → CVEHFU.",
-      "eh": "Each letter shifts +1: B→C, U→V, D→E, G→H, E→F, T→U → CVEHFU."
+      "ee": "Standard well-known ports: FTP (20/21), SSH (22), Telnet (23), SMTP (25), DNS (53), HTTP (80), POP3 (110), IMAP (143), HTTPS (443).",
+      "eh": "Standard well-known ports: FTP (20/21), SSH (22), Telnet (23), SMTP (25), DNS (53), HTTP (80), POP3 (110), IMAP (143), HTTPS (443)."
     },
     {
       "sec": "Part II · Agri Current Affairs",

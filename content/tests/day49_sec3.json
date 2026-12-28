@@ -291,23 +291,23 @@
     },
     {
       "sec": "Part II · MS Office & Computer",
-      "qe": "In Generative AI reliability, what is an 'AI Hallucination' and how does 'RAG (Retrieval-Augmented Generation)' reduce it?",
-      "qh": "In Generative AI reliability, what is an 'AI Hallucination' and how does 'RAG (Retrieval-Augmented Generation)' reduce it?",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Anguina tritici, Anguina tritici (wheat seed gall nematode) survives for decades inside dry seed galls via anhydrobiosis (cryptobiosis) as dor.\nStatement II: Inhibit chitin synthesis in new cuticle is characterized as Poisson distribution models rare discrete counts (large n, very small p) with Mean = Variance = λ; Binomial has Mean = n.",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: एंगुइना ट्रिटिसाई के संदर्भ में, एंगुइना ट्रिटिसाई के J2 किशोर सूखे बीज गाँठों (सेहूँ) के भीतर निर्जल सुप्तावस्था (Anhydrobiosis) में दशकों तक जीवित रहते हैं।।\nकथन II: नई उपत्वचा में काइटिन संश्लेषण रोककर की मुख्य विशेषता पॉइसन वितरण में माध्य = प्रसरण = λ होता है और यह दुर्लभ असतत घटनाओं (जैसे खेत में विरल रोगग्रस्त पौधों की संख्या) को दर् है।",
       "oe": [
-        "A hardware screen flicker fixed by changing HDMI cables",
-        "Hallucination is when an LLM generates confident but factually fabricated information; RAG reduces it by retrieving verified external documents/databases and grounding the model's response in those retrieved facts",
-        "RAG increases hallucinations intentionally",
-        "Hallucination means the computer lost internet access"
+        "Statement I is incorrect, Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Statement I is correct, Statement II is incorrect"
       ],
       "oh": [
-        "A hardware screen flicker fixed by changing HDMI cables",
-        "Hallucination is when an LLM generates confident but factually fabricated information; RAG reduces it by retrieving verified external documents/databases and grounding the model's response in those retrieved facts",
-        "RAG increases hallucinations intentionally",
-        "Hallucination means the computer lost internet access"
+        "कथन I गलत है, कथन II सही है",
+        "कथन I और कथन II दोनों गलत हैं",
+        "कथन I और कथन II दोनों सही हैं",
+        "कथन I सही है, कथन II गलत है"
       ],
-      "a": 1,
-      "ee": "RAG grounds LLM outputs in authoritative retrieved knowledge bases (like RBI circulars or NABARD guidelines) to curb fabrications.",
-      "eh": "RAG grounds LLM outputs in authoritative retrieved knowledge bases (like RBI circulars or NABARD guidelines) to curb fabrications."
+      "a": 3,
+      "ee": "Statement I is correct (Anguina tritici); Statement II mismatches Poisson distribution onto Inhibit chitin synthesis in new cuticle.",
+      "eh": "कथन I सही है (एंगुइना ट्रिटिसाई); कथन II में पॉइसन वितरण (Poisson) की विशेषता नई उपत्वचा में काइटिन संश्लेषण रोककर पर गलत जोड़ी गई है।"
     },
     {
       "qe": "Select the most appropriate ANTONYM of the word 'DILIGENT' (used at the regional station):",
@@ -430,24 +430,24 @@
       "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "[ESI] Which flagship scheme under the Ministry of Rural Development aims to provide all-weather road connectivity to unconnected rural habitations and upgrade rural through-routes to markets/schools?",
-      "qh": "[ESI] Which flagship scheme under the Ministry of Rural Development aims to provide all-weather road connectivity to unconnected rural habitations and upgrade rural through-routes to markets/schools?",
+      "qe": "A grain merchant buys a seed lot for Rs. 4500 and sells it at a profit of 15%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 4500 में बीज खरीदकर 15% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "Bharatmala",
-        "Pradhan Mantri Gram Sadak Yojana (PMGSY)",
-        "Sagarmala",
-        "UDAN"
+        "Rs. 5195",
+        "Rs. 5100",
+        "Rs. 4650",
+        "Rs. 5175"
       ],
       "oh": [
-        "Bharatmala",
-        "Pradhan Mantri Gram Sadak Yojana (PMGSY)",
-        "Sagarmala",
-        "UDAN"
+        "Rs. 5195",
+        "Rs. 5100",
+        "Rs. 4650",
+        "Rs. 5175"
       ],
-      "a": 1,
-      "ee": "Launched in Dec 2000 (now in PMGSY-IV), PMGSY builds all-weather rural roads linking eligible habitations (500+ plains; 250+ hills/tribal/desert) to markets and services.",
-      "eh": "Launched in Dec 2000 (now in PMGSY-IV), PMGSY builds all-weather rural roads linking eligible habitations (500+ plains; 250+ hills/tribal/desert) to markets and services."
+      "a": 3,
+      "ee": "SP = CP × (100 + 15)/100 = 4500 × 115/100 = Rs. 5175.",
+      "eh": "SP = 4500 × 115/100 = Rs. 5175।",
+      "sec": "Part II · Static GK"
     },
     {
       "qe": "Find the Simple Interest on Rs. 4500 at 15% per annum for 6 years.",
@@ -490,23 +490,23 @@
       "sec": "Part II · Static GK"
     },
     {
-      "qe": "In Static GK, which statement accurately describes 'Rule Shortcut'?",
-      "qh": "Static GK के संदर्भ में 'Rule Shortcut' के लिए कौन-सा कथन सही है?",
+      "qe": "Find the average of the five numbers: 152, 155, 158, 161, and 164.",
+      "qh": "पाँच संख्याओं 152, 155, 158, 161 और 164 का औसत ज्ञात कीजिए।",
       "oe": [
-        "If 3rd-last digit is",
-        ".docx is Word, .xlsx is",
-        "A seed develops by",
-        "the curvilinear towered Nagara style of North"
+        "158",
+        "155",
+        "161",
+        "164"
       ],
       "oh": [
-        "If 3rd-last digit is",
-        ".docx is Word, .xlsx is",
-        "A seed develops by",
-        "the curvilinear towered Nagara style of North"
+        "158",
+        "155",
+        "161",
+        "164"
       ],
       "a": 0,
-      "ee": "Verified fact: Rule Shortcut — If 3rd-last digit is",
-      "eh": "सत्यापित तथ्य: Rule Shortcut — If 3rd-last digit is",
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 158.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 158।",
       "sec": "Part II · Static GK"
     },
     {
@@ -530,44 +530,44 @@
       "sec": "Part II · Agri Current Affairs"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "[English — Connectors] Combine the sentences using the best connector: 'The FPO lacked working capital. It still managed to aggregate 400 tonnes of turmeric.'",
-      "qh": "[English — Connectors] Combine the sentences using the best connector: 'The FPO lacked working capital. It still managed to aggregate 400 tonnes of turmeric.'",
+      "sec": "Part II · General English",
+      "qe": "Combine the sentences using the most appropriate connector: 'Soil moisture dropped below the wilting point. The irrigation schedule was advanced by two days.'",
+      "qh": "सबसे उपयुक्त संयोजक (Connector) का प्रयोग करके वाक्यों को जोड़ें: 'Soil moisture dropped below the wilting point. The irrigation schedule was advanced by two days.'",
       "oe": [
-        "Although the FPO lacked working capital, it managed to aggregate 400 tonnes of turmeric.",
-        "Therefore the FPO lacked working capital, it managed...",
-        "Unless the FPO lacked working capital, it managed...",
-        "Since the FPO lacked working capital, it managed..."
+        "Although soil moisture dropped below the wilting point, the irrigation schedule was advanced by two days.",
+        "Because soil moisture dropped below the wilting point, the irrigation schedule was advanced by two days.",
+        "Unless soil moisture dropped below the wilting point, the irrigation schedule was advanced by two days.",
+        "Whereas soil moisture dropped below the wilting point, the irrigation schedule was advanced by two days."
       ],
       "oh": [
-        "Although the FPO lacked working capital, it managed to aggregate 400 tonnes of turmeric.",
-        "Therefore the FPO lacked working capital, it managed...",
-        "Unless the FPO lacked working capital, it managed...",
-        "Since the FPO lacked working capital, it managed..."
+        "Although soil moisture dropped below the wilting point, the irrigation schedule was advanced by two days.",
+        "Because soil moisture dropped below the wilting point, the irrigation schedule was advanced by two days.",
+        "Unless soil moisture dropped below the wilting point, the irrigation schedule was advanced by two days.",
+        "Whereas soil moisture dropped below the wilting point, the irrigation schedule was advanced by two days."
       ],
-      "a": 0,
-      "ee": "'Although' properly expresses concession/contrast between lacking working capital and succeeding in aggregation (note: never pair 'Although' with 'but').",
-      "eh": "'Although' properly expresses concession/contrast between lacking working capital and succeeding in aggregation (note: never pair 'Although' with 'but')."
+      "a": 1,
+      "ee": "'Because' correctly establishes the cause-and-effect relationship: the drop in soil moisture caused the irrigation schedule to be advanced by two days.",
+      "eh": "'Because' कारण और परिणाम (cause-and-effect) संबंध को सही रूप से दर्शाता है: मृदा नमी में गिरावट के कारण सिंचाई का समय दो दिन पहले कर दिया गया।"
     },
     {
       "sec": "Part II · Agri Current Affairs",
-      "qe": "Which of the following infrastructure and regional development announcements were made in Union Budget 2026-27?",
-      "qh": "Which of the following infrastructure and regional development announcements were made in Union Budget 2026-27?",
+      "qe": "Shortcut in MS PowerPoint to insert a NEW slide:",
+      "qh": "Shortcut in MS PowerPoint to insert a NEW slide:",
       "oe": [
-        "Surat-Dankuni Dedicated Freight Corridor, 20 new National Waterways over 5 years, City Economic Regions (₹5,000 Cr per CER over 5 years), and Infrastructure Risk Guarantee Fund",
-        "Abolition of Dedicated Freight Corridors and freeze on inland waterways",
-        "Closure of Purvodaya tourism circuits",
-        "Suspension of all high-speed rail corridors until 2040"
+        "Ctrl + N",
+        "Ctrl + M",
+        "Ctrl + S",
+        "Ctrl + P"
       ],
       "oh": [
-        "Surat-Dankuni Dedicated Freight Corridor, 20 new National Waterways over 5 years, City Economic Regions (₹5,000 Cr per CER over 5 years), and Infrastructure Risk Guarantee Fund",
-        "Abolition of Dedicated Freight Corridors and freeze on inland waterways",
-        "Closure of Purvodaya tourism circuits",
-        "Suspension of all high-speed rail corridors until 2040"
+        "Ctrl + N",
+        "Ctrl + M",
+        "Ctrl + S",
+        "Ctrl + P"
       ],
-      "a": 0,
-      "ee": "Budget 2026-27 announced the Surat-Dankuni DFC, 20 new National Waterways over 5 years, an Infrastructure Risk Guarantee Fund, CERs (₹5,000 Cr/CER), and 7 high-speed rail corridors.",
-      "eh": "Budget 2026-27 announced the Surat-Dankuni DFC, 20 new National Waterways over 5 years, an Infrastructure Risk Guarantee Fund, CERs (₹5,000 Cr/CER), and 7 high-speed rail corridors."
+      "a": 1,
+      "ee": "`Ctrl + M` adds a new slide; `Ctrl + N` creates a new presentation file.",
+      "eh": "`Ctrl + M` adds a new slide; `Ctrl + N` creates a new presentation file."
     },
     {
       "qe": "Find the Simple Interest on Rs. 16000 at 8% per annum for 4 years.",

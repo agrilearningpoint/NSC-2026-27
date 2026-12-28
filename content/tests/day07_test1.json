@@ -31,23 +31,23 @@
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "A grain merchant buys a seed lot for Rs. 1700 and sells it at a profit of 30%. What is the selling price?",
-      "qh": "एक बीज व्यापारी Rs. 1700 में बीज खरीदकर 30% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
+      "qe": "Which crop is classified as a 'pseudo-cereal' rather than a true cereal of the Poaceae family?",
+      "qh": "निम्नलिखित में से कौन सी फसल पोएसी (Poaceae) कुल के वास्तविक अनाज के बजाय 'छद्म-अनाज' (pseudo-cereal) कहलाती है?",
       "oe": [
-        "Rs. 2260",
-        "Rs. 2160",
-        "Rs. 2210",
-        "Rs. 2000"
+        "Barley",
+        "Buckwheat",
+        "Oat",
+        "Sorghum"
       ],
       "oh": [
-        "Rs. 2260",
-        "Rs. 2160",
-        "Rs. 2210",
-        "Rs. 2000"
+        "जौ",
+        "कुट्टू (बकव्हीट)",
+        "जई",
+        "ज्वार"
       ],
-      "a": 2,
-      "ee": "SP = CP × (100 + 30)/100 = 1700 × 130/100 = Rs. 2210.",
-      "eh": "SP = 1700 × 130/100 = Rs. 2210।"
+      "a": 1,
+      "ee": "Buckwheat (Fagopyrum esculentum) belongs to Polygonaceae and is a dicot pseudo-cereal, whereas barley, oat, and sorghum are true Poaceae cereals.",
+      "eh": "कुट्टू (Fagopyrum esculentum) पॉलीगोनेसी कुल का द्विबीजपत्री छद्म-अनाज है, जबकि जौ, जई और ज्वार पोएसी कुल के वास्तविक अनाज हैं।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -70,24 +70,24 @@
       "eh": "आयत का क्षेत्रफल = 38 × 49 = 1862 वर्ग मीटर।"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Dicer enzyme'?",
-      "qh": "Seed Science के संदर्भ में 'Dicer enzyme' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Cotton (Hybrid)?",
+      "qh": "संकर कपास के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
       "oe": [
-        "When residue C:N ratio exceeds 30:1, soil heterotrophs immobilize available mineral N (NH4+/NO3-) from soil solution to build microbial",
-        "(30/100) × 1150",
-        "Dicer cleaves dsRNA into short interfering RNAs (siRNAs), which guide the RISC complex to degrade complementary target mRNA molecules.",
-        "A seed develops"
+        "3 m",
+        "50 m",
+        "10 m",
+        "100 m"
       ],
       "oh": [
-        "When residue C:N ratio exceeds 30:1, soil heterotrophs immobilize available mineral N (NH4+/NO3-) from soil solution to build microbial",
-        "(30/100) × 1150",
-        "Dicer cleaves dsRNA into short interfering RNAs (siRNAs), which guide the RISC complex to degrade complementary target mRNA molecules.",
-        "A seed develops"
+        "3 m",
+        "50 m",
+        "10 m",
+        "100 m"
       ],
-      "a": 2,
-      "ee": "Verified fact: Dicer enzyme — Dicer cleaves dsRNA into short interfering RNAs (siRNAs), which guide the RISC complex to degrade complementary target mRNA molecules.",
-      "eh": "सत्यापित तथ्य: Dicer enzyme — Dicer cleaves dsRNA into short interfering RNAs (siRNAs), which guide the RISC complex to degrade complementary target mRNA molecules.",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "IMSCS prescribes 50 m isolation for Foundation seed and 30 m for Certified seed of Cotton (Hybrid).",
+      "eh": "संकर कपास में आधार बीज के लिए 50 m और प्रमाणित बीज के लिए 30 m पृथक्करण दूरी निर्धारित है।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -110,64 +110,64 @@
       "eh": "₹3 लाख तक के फसल ऋण पर 7% ब्याज दर है, और समय पर भुगतान करने पर 3% अतिरिक्त प्रोत्साहन (PRI) मिलने से प्रभावी ब्याज दर केवल 4% प्रति वर्ष रह जाती है।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "A grain merchant buys a seed lot for Rs. 2000 and sells it at a profit of 25%. What is the selling price?",
-      "qh": "एक बीज व्यापारी Rs. 2000 में बीज खरीदकर 25% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
+      "sec": "Part I · Agronomy",
+      "qe": "Which tillage operation specifically breaks hard subsurface soil pans without inverting the topsoil?",
+      "qh": "कौन सी भूपरिष्करण क्रिया ऊपरी मिट्टी को पलटे बिना कठोर उपसतही परत (hard pan) को तोड़ती है?",
       "oe": [
-        "Rs. 2250",
-        "Rs. 2560",
-        "Rs. 2500",
-        "Rs. 2425"
+        "Ridging",
+        "Mouldboard ploughing",
+        "Subsoiling",
+        "Puddling"
       ],
       "oh": [
-        "Rs. 2250",
-        "Rs. 2560",
-        "Rs. 2500",
-        "Rs. 2425"
+        "मेड़बंदी",
+        "मोल्डबोर्ड हल से जुताई",
+        "सब्सॉयलिंग (गहरी जुताई)",
+        "पडलिंग (कादो करना)"
       ],
       "a": 2,
-      "ee": "SP = CP × (100 + 25)/100 = 2000 × 125/100 = Rs. 2500.",
-      "eh": "SP = 2000 × 125/100 = Rs. 2500।"
+      "ee": "Subsoiling uses a chisel or subsoiler plough at 30–60 cm depth to shatter compacted hard pans, improving root penetration and infiltration without inversion.",
+      "eh": "सब्सॉयलिंग में 30–60 सेमी गहराई पर कठोर परत को बिना मिट्टी पलटे तोड़ा जाता है, जिससे जड़ वृद्धि और जल अंतःस्यंदन बढ़ता है।"
     },
     {
       "sec": "Part I · Soil Science",
-      "qe": "In Soil Science, which statement accurately describes 'Slowest (minimal) factor'?",
-      "qh": "Soil Science के संदर्भ में 'Slowest (minimal) factor' के लिए कौन-सा कथन सही है?",
+      "qe": "Whiptail disorder in cauliflower is caused by the deficiency of:",
+      "qh": "फूलगोभी में व्हिपटेल (Whiptail) विकार किस तत्व की कमी से होता है?",
       "oe": [
-        "Blackman's Law of Limiting Factors states that the rate of a multi-factor process is governed by whichever factor is nearest to its min",
-        "(15/100) × 500 = 75",
-        "Combined rate =",
-        "(15/100) × 1000"
+        "Boron",
+        "Molybdenum",
+        "Copper",
+        "Sulphur"
       ],
       "oh": [
-        "Blackman's Law of Limiting Factors states that the rate of a multi-factor process is governed by whichever factor is nearest to its min",
-        "(15/100) × 500 = 75",
-        "Combined rate =",
-        "(15/100) × 1000"
-      ],
-      "a": 0,
-      "ee": "Verified fact: Slowest (minimal) factor — Blackman's Law of Limiting Factors states that the rate of a multi-factor process is governed by whichever factor is nearest to its minimum value.",
-      "eh": "सत्यापित तथ्य: Slowest (minimal) factor — Blackman's Law of Limiting Factors states that the rate of a multi-factor process is governed by whichever factor is nearest to its minimum value."
-    },
-    {
-      "sec": "Part I · Seed Science",
-      "qe": "Find the Simple Interest on Rs. 3500 at 5% per annum for 5 years.",
-      "qh": "Rs. 3500 पर 5% वार्षिक ब्याज की दर से 5 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
-      "oe": [
-        "Rs. 1050",
-        "Rs. 875",
-        "Rs. 995",
-        "Rs. 825"
-      ],
-      "oh": [
-        "Rs. 1050",
-        "Rs. 875",
-        "Rs. 995",
-        "Rs. 825"
+        "बोरॉन",
+        "मोलिब्डेनम",
+        "ताँबा",
+        "सल्फर"
       ],
       "a": 1,
-      "ee": "SI = (P × R × T)/100 = (3500 × 5 × 5)/100 = Rs. 875.",
-      "eh": "साधारण ब्याज = (3500 × 5 × 5)/100 = Rs. 875।"
+      "ee": "Molybdenum deficiency (especially in acidic soils) causes narrow strap-like cauliflower leaves.",
+      "eh": "अम्लीय मृदा में मोलिब्डेनम की कमी से फूलगोभी में व्हिपटेल विकार होता है।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "In minimum tillage systems, what is the primary function of leaving crop residues on the soil surface?",
+      "qh": "न्यूनतम भूपरिष्करण प्रणाली में मिट्टी की सतह पर फसल अवशेष छोड़ने का मुख्य उद्देश्य क्या है?",
+      "oe": [
+        "Increase soil compaction",
+        "Promote rapid surface runoff",
+        "Eliminate all soil microorganisms",
+        "Reduce soil erosion and conserve moisture"
+      ],
+      "oh": [
+        "मृदा संघनन बढ़ाना",
+        "तेज सतही अपवाह को बढ़ावा देना",
+        "सभी मृदा सूक्ष्मजीवों को नष्ट करना",
+        "मृदा अपरदन कम करना और नमी संरक्षित करना"
+      ],
+      "a": 3,
+      "ee": "Surface residue mulch shields soil aggregates from raindrop impact, lowers evaporation loss, curbs wind/water erosion, and adds organic matter.",
+      "eh": "सतही फसल अवशेष वर्षा की बूंदों से मृदा समुच्चयों की रक्षा करते हैं, वाष्पीकरण व अपरदन घटाते हैं और कार्बनिक पदार्थ जोड़ते हैं।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -191,23 +191,23 @@
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "Find the Simple Interest on Rs. 12000 at 10% per annum for 2 years.",
-      "qh": "Rs. 12000 पर 10% वार्षिक ब्याज की दर से 2 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "qe": "Which implement is most suitable for secondary tillage to break clods and level the seedbed before sowing?",
+      "qh": "बुवाई से पूर्व ढेले तोड़ने और बीज शैय्या समतल करने के लिए द्वितीयक भूपरिष्करण का कौन सा यंत्र सबसे उपयुक्त है?",
       "oe": [
-        "Rs. 2520",
-        "Rs. 2400",
-        "Rs. 2350",
-        "Rs. 3600"
+        "Spike-tooth harrow",
+        "Chisel plough",
+        "Disc plough",
+        "Subsoiler"
       ],
       "oh": [
-        "Rs. 2520",
-        "Rs. 2400",
-        "Rs. 2350",
-        "Rs. 3600"
+        "स्पाइक-टूथ हैरो",
+        "चिजेल हल",
+        "डिस्क हल",
+        "सब्सॉयलर"
       ],
-      "a": 1,
-      "ee": "SI = (P × R × T)/100 = (12000 × 10 × 2)/100 = Rs. 2400.",
-      "eh": "साधारण ब्याज = (12000 × 10 × 2)/100 = Rs. 2400।"
+      "a": 0,
+      "ee": "Spike-tooth harrow is a secondary tillage implement used after primary ploughing to pulverize clods, uproot small weeds, and smooth the seedbed.",
+      "eh": "स्पाइक-टूथ हैरो द्वितीयक भूपरिष्करण यंत्र है, जिसका उपयोग ढेले तोड़ने, छोटे खरपतवार उखाड़ने और बीज शैय्या समतल करने में होता है।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -271,23 +271,23 @@
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "In Agronomy, which statement accurately describes 'Early blight (Alternaria solani)'?",
-      "qh": "Agronomy के संदर्भ में 'Early blight (Alternaria solani)' के लिए कौन-सा कथन सही है?",
+      "qe": "Drip irrigation achieves maximum water-use efficiency of approximately:",
+      "qh": "टपक (ड्रिप) सिंचाई से लगभग कितनी अधिकतम जल उपयोग दक्षता प्राप्त होती है?",
       "oe": [
-        "IMSCS prescribes 3 m",
-        "Early blight (Alternaria solani) produces dry necrotic lesions with concentric ridges (target-board effect) on senescing lower foliage",
-        "Neuropteran larvae have sickle-shaped hollow jaws formed by grooved mandibles and maxillae (mandibulo-suctorial) that inject digestive",
-        "Denitrification is anaerobic nitrate respiration (NO3− -> NO2− -> NO -> N2O -> N2) by Pseudomonas, Bacillus, and Paracoccus in waterlog"
+        "40–50%",
+        "60–65%",
+        "85–95%",
+        "30–35%"
       ],
       "oh": [
-        "IMSCS prescribes 3 m",
-        "Early blight (Alternaria solani) produces dry necrotic lesions with concentric ridges (target-board effect) on senescing lower foliage",
-        "Neuropteran larvae have sickle-shaped hollow jaws formed by grooved mandibles and maxillae (mandibulo-suctorial) that inject digestive",
-        "Denitrification is anaerobic nitrate respiration (NO3− -> NO2− -> NO -> N2O -> N2) by Pseudomonas, Bacillus, and Paracoccus in waterlog"
+        "40–50%",
+        "60–65%",
+        "85–95%",
+        "30–35%"
       ],
-      "a": 1,
-      "ee": "Verified fact: Early blight (Alternaria solani) — Early blight (Alternaria solani) produces dry necrotic lesions with concentric ridges (target-board effect) on senescing lower foliage under warm alternating wet-dry spells.",
-      "eh": "सत्यापित तथ्य: Early blight (Alternaria solani) — Early blight (Alternaria solani) produces dry necrotic lesions with concentric ridges (target-board effect) on senescing lower foliage under warm alternating wet-dry spells."
+      "a": 2,
+      "ee": "Drip irrigation delivers water directly to the root zone at 85–95% application efficiency.",
+      "eh": "ड्रिप सिंचाई सीधे जड़ क्षेत्र में जल देकर 85–95% जल उपयोग दक्षता प्रदान करती है।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -311,23 +311,23 @@
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "An agricultural sprayer is marked at Rs. 1900 and sold at a discount of 30%. Find its selling price.",
-      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 1900 है और इसे 30% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
+      "qe": "Puddling in transplanted rice is performed mainly to:",
+      "qh": "रोपित धान में पडलिंग (कीचड़ करना) मुख्यतः किस उद्देश्य से किया जाता है?",
       "oe": [
-        "Rs. 1370",
-        "Rs. 1330",
-        "Rs. 1750",
-        "Rs. 1300"
+        "Increase deep percolation",
+        "Reduce percolation losses",
+        "Increase soil aeration",
+        "Promote tap root growth"
       ],
       "oh": [
-        "Rs. 1370",
-        "Rs. 1330",
-        "Rs. 1750",
-        "Rs. 1300"
+        "जल रिसाव बढ़ाना",
+        "जल रिसाव हानि घटाना",
+        "मृदा वातन बढ़ाना",
+        "मूसला जड़ बढ़ाना"
       ],
       "a": 1,
-      "ee": "SP = MP × (100 − 30)/100 = 1900 × 70/100 = Rs. 1330.",
-      "eh": "विक्रय मूल्य = 1900 × 70/100 = Rs. 1330।"
+      "ee": "Puddling destroys soil aggregates, forming a hardpan that minimizes percolation losses.",
+      "eh": "पडलिंग मृदा कणों को तोड़कर अभेद्य परत बनाती है जिससे पानी का रिसाव कम होता है।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -350,44 +350,44 @@
       "eh": "डॉ. नॉर्मन बोरलॉग ने अर्ध-बौने गेहूँ के विकास हेतु नोरिन-10 जीन का उपयोग किया।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes '✓ Correct'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में '✓ Correct' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Which chemical at 0.2% concentration is widely used by ISTA to break grass seed dormancy?",
+      "qh": "घास के बीजों की सुषुप्तावस्था तोड़ने हेतु ISTA द्वारा 0.2% सांद्रता में कौन सा रसायन उपयोग होता है?",
       "oe": [
-        "She is one of the agricultural economists who have",
-        "The soil is being tested by the lab.",
-        "Two crops of different growth habits with zero",
-        "Low <10, Medium 10–25, High >25 kg"
+        "Potassium nitrate (KNO3)",
+        "Sodium chloride (NaCl)",
+        "Copper sulphate",
+        "Calcium hydroxide"
       ],
       "oh": [
-        "She is one of the agricultural economists who have",
-        "The soil is being tested by the lab.",
-        "Two crops of different growth habits with zero",
-        "Low <10, Medium 10–25, High >25 kg"
+        "पोटेशियम नाइट्रेट (KNO3)",
+        "सोडियम क्लोराइड (NaCl)",
+        "कॉपर सल्फेट",
+        "कैल्शियम हाइड्रॉक्साइड"
       ],
       "a": 0,
-      "ee": "Verified fact: ✓ Correct — She is one of the agricultural economists who have",
-      "eh": "सत्यापित तथ्य: ✓ Correct — She is one of the agricultural economists who have",
-      "sec": "Part I · Seed Science"
+      "ee": "0.2% KNO3 moistening solution is the standard ISTA dormancy-breaking agent for grasses.",
+      "eh": "0.2% KNO3 घोल घास व धान्य बीजों की सुषुप्तावस्था तोड़ने का मानक ISTA रसायन है।"
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "Find the Simple Interest on Rs. 5000 at 9% per annum for 4 years.",
-      "qh": "Rs. 5000 पर 9% वार्षिक ब्याज की दर से 4 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "qe": "Based on life cycle, sugarcane and lucerne grown for more than two years are grouped as which type of crops?",
+      "qh": "जीवन चक्र के आधार पर दो वर्ष से अधिक समय तक उगाई जाने वाली गन्ना और लूसर्न किस श्रेणी की फसलें हैं?",
       "oe": [
-        "Rs. 2250",
-        "Rs. 1800",
-        "Rs. 1750",
-        "Rs. 1920"
+        "Annual crops",
+        "Biennial crops",
+        "Perennial crops",
+        "Ephemeral crops"
       ],
       "oh": [
-        "Rs. 2250",
-        "Rs. 1800",
-        "Rs. 1750",
-        "Rs. 1920"
+        "एकवर्षीय फसलें",
+        "द्विवर्षीय फसलें",
+        "बहुवर्षीय फसलें",
+        "अल्पकालिक फसलें"
       ],
-      "a": 1,
-      "ee": "SI = (P × R × T)/100 = (5000 × 9 × 4)/100 = Rs. 1800.",
-      "eh": "साधारण ब्याज = (5000 × 9 × 4)/100 = Rs. 1800।"
+      "a": 2,
+      "ee": "Perennial crops persist and produce for multiple years (beyond two seasons), whereas annuals finish in one season and biennials in two.",
+      "eh": "बहुवर्षीय फसलें दो से अधिक मौसमों तक जीवित रहकर उत्पादन देती हैं, जबकि एकवर्षीय एक और द्विवर्षीय दो मौसमों में चक्र पूरा करती हैं।"
     },
     {
       "sec": "Part I · Genetics & Breeding",
@@ -411,23 +411,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Boron deficiency'?",
-      "qh": "Seed Science के संदर्भ में 'Boron deficiency' के लिए कौन-सा कथन सही है?",
+      "qe": "Grow-Out Test (GOT) is conducted by seed testing agencies primarily to verify:",
+      "qh": "बीज परीक्षण एजेंसियों द्वारा ग्रो-आउट टेस्ट (GOT) मुख्यतः किसकी जाँच के लिए किया जाता है?",
       "oe": [
-        "Consecutive differences",
-        "Bean, Corn & Pine Seed Structures",
-        "Saline soils have ECe > 4 dS/m, ESP < 15%, and pH < 8.5. Sodic soils have ECe < 4, ESP > 15, pH > 8.5; Saline-sodic soils have ECe > 4",
-        "Boron deficiency causes brown necrotic tissues inside aonla (Francis) and mango fruits; foliar spray of 0.6% borax twice in Sept–Oct co"
+        "Physical purity",
+        "Genetic purity",
+        "Moisture content",
+        "Seed vigour"
       ],
       "oh": [
-        "Consecutive differences",
-        "Bean, Corn & Pine Seed Structures",
-        "Saline soils have ECe > 4 dS/m, ESP < 15%, and pH < 8.5. Sodic soils have ECe < 4, ESP > 15, pH > 8.5; Saline-sodic soils have ECe > 4",
-        "Boron deficiency causes brown necrotic tissues inside aonla (Francis) and mango fruits; foliar spray of 0.6% borax twice in Sept–Oct co"
+        "भौतिक शुद्धता",
+        "आनुवंशिक शुद्धता",
+        "नमी की मात्रा",
+        "बीज ओज"
       ],
-      "a": 3,
-      "ee": "Verified fact: Boron deficiency — Boron deficiency causes brown necrotic tissues inside aonla (Francis) and mango fruits; foliar spray of 0.6% borax twice in Sept–Oct corrects it.",
-      "eh": "सत्यापित तथ्य: Boron deficiency — Boron deficiency causes brown necrotic tissues inside aonla (Francis) and mango fruits; foliar spray of 0.6% borax twice in Sept–Oct corrects it."
+      "a": 1,
+      "ee": "GOT confirms genetic purity of hybrid seeds (especially cotton, castor, musk melon, brinjal).",
+      "eh": "GOT संकर बीजों (कपास, अरंडी, बैंगन आदि) की आनुवंशिक शुद्धता की पुष्टि करता है।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -451,43 +451,43 @@
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "Find the average of the five numbers: 101, 103, 105, 107, and 109.",
-      "qh": "पाँच संख्याओं 101, 103, 105, 107 और 109 का औसत ज्ञात कीजिए।",
+      "qe": "Which term denotes a crop grown specifically to attract insect pests away from the main economic crop?",
+      "qh": "मुख्य आर्थिक फसल से कीटों को दूर आकर्षित करने के लिए उगाई जाने वाली फसल को क्या कहते हैं?",
       "oe": [
-        "109",
-        "107",
-        "105",
-        "103"
+        "Cover crop",
+        "Alley crop",
+        "Nurse crop",
+        "Trap crop"
       ],
       "oh": [
-        "109",
-        "107",
-        "105",
-        "103"
+        "आवरण फसल (Cover crop)",
+        "गली फसल (Alley crop)",
+        "नर्स फसल (Nurse crop)",
+        "ट्रैप फसल (Trap crop)"
       ],
-      "a": 2,
-      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 105.",
-      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 105।"
+      "a": 3,
+      "ee": "A trap crop (e.g., marigold around tomato or mustard around cabbage) lures pests like Helicoverpa or diamondback moth away from the main crop for targeted management.",
+      "eh": "ट्रैप फसल (जैसे टमाटर के चारों ओर गेंदा या गोभी में सरसों) कीटों को मुख्य फसल से हटाकर अपनी ओर खींचती है, जिससे नियंत्रण आसान होता है।"
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Moniliform antennae and broad waist'?",
-      "qh": "Seed Science के संदर्भ में 'Moniliform antennae and broad waist' के लिए कौन-सा कथन सही है?",
+      "qe": "Which seed class is known as the 'Mother Seed' because it initiates certified seed multiplication?",
+      "qh": "किस बीज वर्ग को 'मदर सीड' (मातृ बीज) कहा जाता है?",
       "oe": [
-        "Straight-Line Annual Depreciation = (Purchase Price − Salvage Value) / Useful Life = (8,00,000 − 80,000) / 10 = Rs 72,000 per year.",
-        "Ctrl + S saves the",
-        "(25/100) × 850 =",
-        "Termites have beaded (moniliform) antennae, broadly joined thorax–abdomen, and two pairs of equal wings; ants have geniculate antennae"
+        "Nucleus seed",
+        "Foundation seed",
+        "Certified seed",
+        "Truthfully labeled seed"
       ],
       "oh": [
-        "Straight-Line Annual Depreciation = (Purchase Price − Salvage Value) / Useful Life = (8,00,000 − 80,000) / 10 = Rs 72,000 per year.",
-        "Ctrl + S saves the",
-        "(25/100) × 850 =",
-        "Termites have beaded (moniliform) antennae, broadly joined thorax–abdomen, and two pairs of equal wings; ants have geniculate antennae"
+        "केंद्रक बीज",
+        "आधार बीज",
+        "प्रमाणित बीज",
+        "सत्य लेबल बीज"
       ],
-      "a": 3,
-      "ee": "Verified fact: Moniliform antennae and broad waist — Termites have beaded (moniliform) antennae, broadly joined thorax–abdomen, and two pairs of equal wings; ants have geniculate antennae and a narrow petiole.",
-      "eh": "सत्यापित तथ्य: Moniliform antennae and broad waist — Termites have beaded (moniliform) antennae, broadly joined thorax–abdomen, and two pairs of equal wings; ants have geniculate antennae and a narrow petiole."
+      "a": 1,
+      "ee": "Foundation seed (white tag) is called Mother Seed as it is the direct source for Certified seed.",
+      "eh": "आधार बीज (सफेद टैग) को मातृ बीज कहा जाता है क्योंकि इसी से प्रमाणित बीज बनता है।"
     },
     {
       "sec": "Part I · Agronomy",

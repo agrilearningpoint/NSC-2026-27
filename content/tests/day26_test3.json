@@ -10,7 +10,7 @@
   "duration_seconds": 1620,
   "questions": [
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A grain merchant buys a seed lot for Rs. 2300 and sells it at a profit of 30%. What is the selling price?",
       "qh": "एक बीज व्यापारी Rs. 2300 में बीज खरीदकर 30% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
@@ -30,7 +30,7 @@
       "eh": "SP = 2300 × 130/100 = Rs. 2990।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "An agricultural sprayer is marked at Rs. 4300 and sold at a discount of 30%. Find its selling price.",
       "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 4300 है और इसे 30% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
@@ -150,24 +150,24 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "In Agri Econ / Ext / Engg, which statement accurately describes 'Thysanoptera'?",
-      "qh": "Agri Econ / Ext / Engg के संदर्भ में 'Thysanoptera' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "In agricultural decision-making under uncertainty, 'Risk' differs fundamentally from 'Uncertainty' in that for Risk:",
+      "qh": "अनिश्चितता के अंतर्गत कृषि निर्णय लेने में 'जोखिम' (Risk) और 'अनिश्चितता' (Uncertainty) के बीच मूलभूत अंतर यह है कि जोखिम के संदर्भ में:",
       "oe": [
-        "Young sorghum leaves (<45 DAS) accumulate Dhurrin, which hydrolyzes to toxic HCN (prussic acid) in the rumen; danger declines after flo",
-        "life doubles per",
-        "Thysanoptera (thrips; 'thysano' = fringe, 'ptera' = wing) are called fringe-winged or bladder-footed insects and transmit Groundnut Bud",
-        "Whapasa is the optimal equilibrium where soil pores hold equal proportions of air and water vapour, reducing irrigation demand by up to"
+        "Probabilities are unknown",
+        "Probabilities are measurable",
+        "Insurance is impossible",
+        "Outcomes are always positive"
       ],
       "oh": [
-        "Young sorghum leaves (<45 DAS) accumulate Dhurrin, which hydrolyzes to toxic HCN (prussic acid) in the rumen; danger declines after flo",
-        "life doubles per",
-        "Thysanoptera (thrips; 'thysano' = fringe, 'ptera' = wing) are called fringe-winged or bladder-footed insects and transmit Groundnut Bud",
-        "Whapasa is the optimal equilibrium where soil pores hold equal proportions of air and water vapour, reducing irrigation demand by up to"
+        "संभावनाएँ अज्ञात होती हैं",
+        "संभावनाएँ मापी जा सकती हैं",
+        "बीमा असंभव होता है",
+        "परिणाम सदैव धनात्मक होते हैं"
       ],
-      "a": 2,
-      "ee": "Verified fact: Thysanoptera — Thysanoptera (thrips; 'thysano' = fringe, 'ptera' = wing) are called fringe-winged or bladder-footed insects and transmit Groundnut Bud Necrosis Virus (GBNV).",
-      "eh": "सत्यापित तथ्य: Thysanoptera — Thysanoptera (thrips; 'thysano' = fringe, 'ptera' = wing) are called fringe-winged or bladder-footed insects and transmit Groundnut Bud Necrosis Virus (GBNV).",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "a": 1,
+      "ee": "Frank Knight's distinction: Risk has measurable/known objective probabilities and is insurable (e.g., hail/drought yield risk), whereas Uncertainty has unmeasurable probabilities and cannot be insured.",
+      "eh": "फ्रैंक नाइट के अनुसार जोखिम की संभावनाएँ मापी जा सकती हैं और उसका बीमा संभव है, जबकि अनिश्चितता की संभावनाएँ अज्ञात होती हैं और बीमा संभव नहीं।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -230,7 +230,7 @@
       "eh": "मिर्च में थ्रिप्स से पत्तियाँ ऊपर की ओर मुड़ती हैं, जबकि पीली मकड़ी (माइट) से पत्तियाँ नीचे की ओर मुड़ती हैं और डंठल लंबे हो जाते हैं।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Simple Interest on Rs. 15000 at 10% per annum for 4 years.",
       "qh": "Rs. 15000 पर 10% वार्षिक ब्याज की दर से 4 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
@@ -251,23 +251,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Power-Sum Divisibility Identities'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Power-Sum Divisibility Identities' के लिए कौन-सा कथन सही है?",
+      "qe": "Which fruit orchard planting system places a short-lived 'filler' tree (such as papaya, phalsa, or banana) in the centre of a square of four permanent trees (such as mango) to generate early orchard income?",
+      "qh": "Which fruit orchard planting system places a short-lived 'filler' tree (such as papaya, phalsa, or banana) in the centre of a square of four permanent trees (such as mango) to generate early orchard income?",
       "oe": [
-        "Taj Mahal, Red Fort, Jama",
-        "Hard coat → H2SO4 | Grasses",
-        "is/am/are/was/were + V-ing ➜ is/am/are/was/were +",
-        "(an − bn) is ALWAYS"
+        "Quincunx (Diagonal) system",
+        "Contour system",
+        "Triangular system",
+        "Hedge-row system"
       ],
       "oh": [
-        "Taj Mahal, Red Fort, Jama",
-        "Hard coat → H2SO4 | Grasses",
-        "is/am/are/was/were + V-ing ➜ is/am/are/was/were +",
-        "(an − bn) is ALWAYS"
+        "Quincunx (Diagonal) system",
+        "Contour system",
+        "Triangular system",
+        "Hedge-row system"
       ],
-      "a": 3,
-      "ee": "Verified fact: Power-Sum Divisibility Identities — (an − bn) is ALWAYS",
-      "eh": "सत्यापित तथ्य: Power-Sum Divisibility Identities — (an − bn) is ALWAYS"
+      "a": 0,
+      "ee": "Quincunx adds a fifth filler tree at the intersection of diagonals; filler trees are removed once main trees develop full canopies.",
+      "eh": "Quincunx adds a fifth filler tree at the intersection of diagonals; filler trees are removed once main trees develop full canopies."
     },
     {
       "sec": "Part I · Seed Science",
@@ -290,44 +290,44 @@
       "eh": "इकाई अंक चक्र 4 है -> (32)^60 का इकाई अंक = 6।"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Dual nutrient concentration ratios'?",
-      "qh": "Agronomy के संदर्भ में 'Dual nutrient concentration ratios' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "Evaluate the algebraic expression: (41 + 18)² − (41 − 18)².",
+      "qh": "बीजगणितीय व्यंजक (41 + 18)² − (41 − 18)² का मान ज्ञात कीजिए।",
       "oe": [
-        "DRIS uses dual nutrient ratios (e.g., N/P, N/K, P/K) rather than absolute concentrations, making diagnosis relatively independent of pl",
-        "Under IMSCS, certified",
-        "Young sorghum leaves (<45 DAS) accumulate Dhurrin, which hydrolyzes to toxic HCN (prussic acid) in the rumen; danger declines after flo",
-        "Propping/wrapping ties adjacent sugarcane clumps together at 6–7 months age to prevent lodging and preserve sucrose content."
+        "3034",
+        "4010",
+        "2952",
+        "2916"
       ],
       "oh": [
-        "DRIS uses dual nutrient ratios (e.g., N/P, N/K, P/K) rather than absolute concentrations, making diagnosis relatively independent of pl",
-        "Under IMSCS, certified",
-        "Young sorghum leaves (<45 DAS) accumulate Dhurrin, which hydrolyzes to toxic HCN (prussic acid) in the rumen; danger declines after flo",
-        "Propping/wrapping ties adjacent sugarcane clumps together at 6–7 months age to prevent lodging and preserve sucrose content."
+        "3034",
+        "4010",
+        "2952",
+        "2916"
       ],
-      "a": 0,
-      "ee": "Verified fact: Dual nutrient concentration ratios — DRIS uses dual nutrient ratios (e.g., N/P, N/K, P/K) rather than absolute concentrations, making diagnosis relatively independent of plant age and sampling stage.",
-      "eh": "सत्यापित तथ्य: Dual nutrient concentration ratios — DRIS uses dual nutrient ratios (e.g., N/P, N/K, P/K) rather than absolute concentrations, making diagnosis relatively independent of plant age and sampling stage.",
-      "sec": "Part I · Agronomy"
+      "a": 2,
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 41 × 18 = 2952.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 41 × 18 = 2952।"
     },
     {
-      "sec": "Part I · Plant Pathology",
-      "qe": "In Plant Pathology, which statement accurately describes 'Vertical continuous ridge vents along roof spans'?",
-      "qh": "Plant Pathology के संदर्भ में 'Vertical continuous ridge vents along roof spans' के लिए कौन-सा कथन सही है?",
+      "qe": "Which pathogen caused the historic Irish Potato Famine of 1845?",
+      "qh": "1845 के ऐतिहासिक आयरिश आलू अकाल का कारण कौन-सा रोगजनक था?",
       "oe": [
-        "Sawtooth polyhouses feature vertical roof openings along each span ridge, allowing rising hot air to escape rapidly by natural buoyancy",
-        "(30/100) × 650 =",
-        "USLE factors: A = annual soil loss, R = rainfall erosivity, K = soil erodibility, LS = slope length & steepness, C = crop/cover managem",
-        "Hypocotyl elongates"
+        "Phytophthora infestans",
+        "Ralstonia solanacearum",
+        "Synchytrium endobioticum",
+        "Alternaria solani"
       ],
       "oh": [
-        "Sawtooth polyhouses feature vertical roof openings along each span ridge, allowing rising hot air to escape rapidly by natural buoyancy",
-        "(30/100) × 650 =",
-        "USLE factors: A = annual soil loss, R = rainfall erosivity, K = soil erodibility, LS = slope length & steepness, C = crop/cover managem",
-        "Hypocotyl elongates"
+        "फाइटोफ्थोरा इन्फेस्टैंस",
+        "राल्स्टोनिया सोलेनेशिएरम",
+        "सिंकाइट्रियम एंडोबायोटिकम",
+        "ऑल्टरनेरिया सोलेनाई"
       ],
       "a": 0,
-      "ee": "Verified fact: Vertical continuous ridge vents along roof spans — Sawtooth polyhouses feature vertical roof openings along each span ridge, allowing rising hot air to escape rapidly by natural buoyancy (stack effect).",
-      "eh": "सत्यापित तथ्य: Vertical continuous ridge vents along roof spans — Sawtooth polyhouses feature vertical roof openings along each span ridge, allowing rising hot air to escape rapidly by natural buoyancy (stack effect)."
+      "ee": "Phytophthora infestans (an oomycete) causes late blight of potato and tomato.",
+      "eh": "फाइटोफ्थोरा इन्फेस्टैंस आलू और टमाटर में पछेती झुलसा (Late blight) रोग उत्पन्न करता है।",
+      "sec": "Part I · Plant Pathology"
     },
     {
       "sec": "Part I · Plant Physiology",
@@ -370,44 +370,44 @@
       "sec": "Part I · Plant Physiology"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'Violaxanthin'?",
-      "qh": "Soil Science के संदर्भ में 'Violaxanthin' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Hot water treatment (42–48°C for 1–10 minutes) kills pollen grains without injuring the more heat-tolerant gynoecium in rice and sorghum.\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"गर्म जल उपचार (42–48°C, 1–10 मिनट) धान और ज्वार में अंडाशय को क्षति पहुँचाए बिना परागकणों को निष्क्रिय कर देता है।\"?",
       "oe": [
-        "Mallika (Neelum × Dashehari) is a semi-vigorous, late-maturing hybrid with large firm fruits, high TSS (~24°B), and very high Vitamin A",
-        "ABA is synthesized via the indirect carotenoid pathway in plastids through cleavage of 9-cis-violaxanthin/neoxanthin to xanthoxin by NC",
-        "(20/100) × 550 =",
-        "Acid-sulfate (Cat clay / Kari) soils contain iron sulfides (FeS2) that oxidize upon aeration/drainage to produce sulfuric acid, droppin"
+        "Open irrigation channels and waterways",
+        "Hot water treatment method",
+        "Moisture Availability Index",
+        "Nucellar embryos yield uniform true-to-type stocks"
       ],
       "oh": [
-        "Mallika (Neelum × Dashehari) is a semi-vigorous, late-maturing hybrid with large firm fruits, high TSS (~24°B), and very high Vitamin A",
-        "ABA is synthesized via the indirect carotenoid pathway in plastids through cleavage of 9-cis-violaxanthin/neoxanthin to xanthoxin by NC",
-        "(20/100) × 550 =",
-        "Acid-sulfate (Cat clay / Kari) soils contain iron sulfides (FeS2) that oxidize upon aeration/drainage to produce sulfuric acid, droppin"
+        "खुली सिंचाई नालियों व जलमार्गों में",
+        "गर्म जल उपचार विधि",
+        "नमी उपलब्धता सूचकांक (MAI)",
+        "बीजांडकाय भ्रूण एकसमान मातृ-सदृश मूलवृंत देते हैं"
       ],
       "a": 1,
-      "ee": "Verified fact: Violaxanthin — ABA is synthesized via the indirect carotenoid pathway in plastids through cleavage of 9-cis-violaxanthin/neoxanthin to xanthoxin by NCED enzyme.",
-      "eh": "सत्यापित तथ्य: Violaxanthin — ABA is synthesized via the indirect carotenoid pathway in plastids through cleavage of 9-cis-violaxanthin/neoxanthin to xanthoxin by NCED enzyme.",
-      "sec": "Part I · Soil Science"
+      "ee": "Verified concept: Hot water treatment method — Hot water treatment (42–48°C for 1–10 minutes) kills pollen grains without injuring the more heat-tolerant gynoecium in rice and sorghum.",
+      "eh": "सत्यापित तथ्य: गर्म जल उपचार विधि — गर्म जल उपचार (42–48°C, 1–10 मिनट) धान और ज्वार में अंडाशय को क्षति पहुँचाए बिना परागकणों को निष्क्रिय कर देता है।"
     },
     {
       "sec": "Part I · Horticulture",
-      "qe": "In Horticulture, which statement accurately describes 'Amaranthus (Amaranthus spp.)'?",
-      "qh": "Horticulture के संदर्भ में 'Amaranthus (Amaranthus spp.)' के लिए कौन-सा कथन सही है?",
+      "qe": "Fluorescent pseudomonads (Pseudomonas fluorescens) deprive soil-borne fungal pathogens of bioavailable iron in the rhizosphere by secreting:",
+      "qh": "फ्लोरेसेंट स्यूडोमोनास (Pseudomonas fluorescens) जड़ क्षेत्र में क्या स्रावित करके मृदा-जनित कवक रोगजनकों को उपलब्ध लोहे से वंचित करता है?",
       "oe": [
-        "In ZW–ZZ (birds, butterflies, silkworms), females are ZW (heterogametic) and males are ZZ (homogametic); honeybees follow haplodiploidy",
-        "IMSCS prescribes 50",
-        "APX reduces H₂O₂ to H₂O using ascorbate as electron donor; monodehydroascorbate reductase, dehydroascorbate reductase, and glutathione",
-        "Amaranthus (dicot C4), along with maize, sorghum, bajra, sugarcane, finger millet, and Bermuda grass, is a C4 plant; wheat, rice, barle"
+        "Phytoalexins (pisatin)",
+        "Gibberellins (GA3)",
+        "Siderophores (pyoverdine)",
+        "Mycotoxins (aflatoxin)"
       ],
       "oh": [
-        "In ZW–ZZ (birds, butterflies, silkworms), females are ZW (heterogametic) and males are ZZ (homogametic); honeybees follow haplodiploidy",
-        "IMSCS prescribes 50",
-        "APX reduces H₂O₂ to H₂O using ascorbate as electron donor; monodehydroascorbate reductase, dehydroascorbate reductase, and glutathione",
-        "Amaranthus (dicot C4), along with maize, sorghum, bajra, sugarcane, finger millet, and Bermuda grass, is a C4 plant; wheat, rice, barle"
+        "फाइटोएलेक्सिन (पिसाटिन)",
+        "जिबरेलिन (GA3)",
+        "साइडेरोफोर्स (पायोवरडाइन)",
+        "माइकोटॉक्सिन (एफ्लाटॉक्सिन)"
       ],
-      "a": 3,
-      "ee": "Verified fact: Amaranthus (Amaranthus spp.) — Amaranthus (dicot C4), along with maize, sorghum, bajra, sugarcane, finger millet, and Bermuda grass, is a C4 plant; wheat, rice, barley, cotton, and soybean are C3 plants.",
-      "eh": "सत्यापित तथ्य: Amaranthus (Amaranthus spp.) — Amaranthus (dicot C4), along with maize, sorghum, bajra, sugarcane, finger millet, and Bermuda grass, is a C4 plant; wheat, rice, barley, cotton, and soybean are C3 plants."
+      "a": 2,
+      "ee": "Siderophores are high-affinity iron-chelating pigments (e.g., pyoverdine/pseudobactin) that sequester Fe³⁺ for P. fluorescens, starving competing fungal pathogens.",
+      "eh": "साइडेरोफोर्स (पायोवरडाइन) उच्च बंधुता वाले लौह-कीलेट यौगिक हैं जो लोहे को बाँधकर रोगजनक कवकों को उससे वंचित कर देते हैं।"
     },
     {
       "qe": "In a row of agriculture trainees, Ravi is 40th from the left end and 10th from the right end. How many trainees are in the row?",
@@ -471,23 +471,23 @@
     },
     {
       "sec": "Part II · MS Office & Computer",
-      "qe": "What is the exact functional difference between a 'Compiler' and an 'Interpreter'?",
-      "qh": "What is the exact functional difference between a 'Compiler' and an 'Interpreter'?",
+      "qe": "An officer actively searches only for economic reports that support her pre-existing belief about rural inflation while dismissing contradictory NSO data. This reflects:",
+      "qh": "An officer actively searches only for economic reports that support her pre-existing belief about rural inflation while dismissing contradictory NSO data. This reflects:",
       "oe": [
-        "Both execute hardware cooling",
-        "A Compiler translates the entire high-level source program into machine code at once before execution (faster runtime, e.g., C/C++), whereas an Interpreter translates and executes line-by-line (easier debugging, slower runtime, e.g., Python)",
-        "An Interpreter creates standalone .exe binaries before running",
-        "Compilers work only on mobile phones"
+        "Anchoring bias",
+        "Confirmation bias",
+        "Overconfidence bias",
+        "Representativeness heuristic"
       ],
       "oh": [
-        "Both execute hardware cooling",
-        "A Compiler translates the entire high-level source program into machine code at once before execution (faster runtime, e.g., C/C++), whereas an Interpreter translates and executes line-by-line (easier debugging, slower runtime, e.g., Python)",
-        "An Interpreter creates standalone .exe binaries before running",
-        "Compilers work only on mobile phones"
+        "Anchoring bias",
+        "Confirmation bias",
+        "Overconfidence bias",
+        "Representativeness heuristic"
       ],
       "a": 1,
-      "ee": "Compiler = whole-program ahead-of-time translation; Interpreter = line-by-line execution; Assembler = Assembly → Machine code.",
-      "eh": "Compiler = whole-program ahead-of-time translation; Interpreter = line-by-line execution; Assembler = Assembly → Machine code."
+      "ee": "Confirmation bias is the tendency to seek, interpret, and remember information that confirms pre-existing hypotheses while ignoring conflicting evidence.",
+      "eh": "Confirmation bias is the tendency to seek, interpret, and remember information that confirms pre-existing hypotheses while ignoring conflicting evidence."
     },
     {
       "qe": "A sum of Rs. 2145 is divided between Ram and Shyam in the ratio 3 : 8. Find Ram's share.",

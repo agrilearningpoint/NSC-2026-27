@@ -11,23 +11,23 @@
   "questions": [
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Caryopsis'?",
-      "qh": "Seed Science के संदर्भ में 'Caryopsis' के लिए कौन-सा कथन सही है?",
+      "qe": "What is 40% of 1600?",
+      "qh": "1600 का 40% कितना होगा?",
       "oe": [
-        "Pericarp fused with",
-        "(30/100) × 400 =",
-        "Available water",
-        "When species A cannot cross directly with species C due to ploidy/incompatibility barriers, a compatible intermediate species B bridges"
+        "640",
+        "655",
+        "620",
+        "675"
       ],
       "oh": [
-        "Pericarp fused with",
-        "(30/100) × 400 =",
-        "Available water",
-        "When species A cannot cross directly with species C due to ploidy/incompatibility barriers, a compatible intermediate species B bridges"
+        "640",
+        "655",
+        "620",
+        "675"
       ],
       "a": 0,
-      "ee": "Verified fact: Caryopsis — Pericarp fused with",
-      "eh": "सत्यापित तथ्य: Caryopsis — Pericarp fused with"
+      "ee": "40% of 1600 = (40/100) × 1600 = 640.",
+      "eh": "1600 × 40/100 = 640।"
     },
     {
       "sec": "Part I · Soil Science",
@@ -67,27 +67,27 @@
       "a": 3,
       "ee": "SP = MP × (100 − 10)/100 = 1500 × 90/100 = Rs. 1350.",
       "eh": "विक्रय मूल्य = 1500 × 90/100 = Rs. 1350।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Whiteflies, aphids, and leafminers'?",
-      "qh": "Seed Science के संदर्भ में 'Whiteflies, aphids, and leafminers' के लिए कौन-सा कथन सही है?",
+      "qe": "What is the unit digit of (12)^58?",
+      "qh": "(12)^58 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "F5 starts from slide 1;",
-        "'Essential for' expresses",
-        "Termites have beaded (moniliform) antennae, broadly joined thorax–abdomen, and two pairs of equal wings; ants have geniculate antennae",
-        "Yellow sticky traps attract phototactic whiteflies, winged aphids, jassids, and serpentine leafminers, whereas blue sticky traps specif"
+        "8",
+        "3",
+        "4",
+        "0"
       ],
       "oh": [
-        "F5 starts from slide 1;",
-        "'Essential for' expresses",
-        "Termites have beaded (moniliform) antennae, broadly joined thorax–abdomen, and two pairs of equal wings; ants have geniculate antennae",
-        "Yellow sticky traps attract phototactic whiteflies, winged aphids, jassids, and serpentine leafminers, whereas blue sticky traps specif"
+        "8",
+        "3",
+        "4",
+        "0"
       ],
-      "a": 3,
-      "ee": "Verified fact: Whiteflies, aphids, and leafminers — Yellow sticky traps attract phototactic whiteflies, winged aphids, jassids, and serpentine leafminers, whereas blue sticky traps specifically attract thrips.",
-      "eh": "सत्यापित तथ्य: Whiteflies, aphids, and leafminers — Yellow sticky traps attract phototactic whiteflies, winged aphids, jassids, and serpentine leafminers, whereas blue sticky traps specifically attract thrips."
+      "a": 2,
+      "ee": "Cyclicity of 2 is 4. 58 mod 4 = 2 -> unit digit = 4.",
+      "eh": "इकाई अंक चक्र 4 है -> (12)^58 का इकाई अंक = 4।"
     },
     {
       "qe": "Evaluate the algebraic expression: (35 + 13)² − (35 − 13)².",
@@ -127,26 +127,26 @@
       "a": 3,
       "ee": "SI = (P × R × T)/100 = (15500 × 4 × 2)/100 = Rs. 1240.",
       "eh": "साधारण ब्याज = (15500 × 4 × 2)/100 = Rs. 1240।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Horticulture, which statement accurately describes 'Hypersensitive response'?",
-      "qh": "Horticulture के संदर्भ में 'Hypersensitive response' के लिए कौन-सा कथन सही है?",
+      "qe": "Which planting system accommodates about 15% more trees per hectare than the square system?",
+      "qh": "कौन-सी रोपण प्रणाली वर्गाकार प्रणाली की तुलना में प्रति हेक्टेयर लगभग 15% अधिक पौधे समायोजित करती है?",
       "oe": [
-        "Hypersensitive Response (HR) sacrifices a few host cells at the entry point via programmed cell death, starving obligate biotrophs like",
-        "Sardar (Lucknow-49 / L-49) was selected by Dr. G.S. Cheema from Allahabad Safeda seedlings in Pune (1927) and is India's most widely gr",
-        "(20/100) × 300 =",
-        "Sindhu (Ratna × Alphonso) is the world's first seedless mango hybrid with a thin papery stone (~6.7 g) and high pulp-to-stone ratio."
+        "Quincunx system",
+        "Contour system",
+        "Hexagonal system",
+        "Rectangular system"
       ],
       "oh": [
-        "Hypersensitive Response (HR) sacrifices a few host cells at the entry point via programmed cell death, starving obligate biotrophs like",
-        "Sardar (Lucknow-49 / L-49) was selected by Dr. G.S. Cheema from Allahabad Safeda seedlings in Pune (1927) and is India's most widely gr",
-        "(20/100) × 300 =",
-        "Sindhu (Ratna × Alphonso) is the world's first seedless mango hybrid with a thin papery stone (~6.7 g) and high pulp-to-stone ratio."
+        "क्विनकक्स प्रणाली",
+        "समोच्च प्रणाली",
+        "षट्भुजाकार प्रणाली",
+        "आयताकार प्रणाली"
       ],
-      "a": 0,
-      "ee": "Verified fact: Hypersensitive response — Hypersensitive Response (HR) sacrifices a few host cells at the entry point via programmed cell death, starving obligate biotrophs like rusts and powdery mildews.",
-      "eh": "सत्यापित तथ्य: Hypersensitive response — Hypersensitive Response (HR) sacrifices a few host cells at the entry point via programmed cell death, starving obligate biotrophs like rusts and powdery mildews.",
+      "a": 2,
+      "ee": "The hexagonal (equilateral triangle) layout maximizes land use and accommodates roughly 15% more trees than square planting.",
+      "eh": "षट्भुजाकार प्रणाली में प्रत्येक पौधा समबाहु त्रिभुज के कोनों पर होता है जिससे लगभग 15% अधिक पौधे लगते हैं।",
       "sec": "Part I · Horticulture"
     },
     {
@@ -191,23 +191,23 @@
     },
     {
       "sec": "Part I · Plant Physiology",
-      "qe": "In General Agriculture, which statement accurately describes 'Protospacer adjacent motif'?",
-      "qh": "General Agriculture के संदर्भ में 'Protospacer adjacent motif' के लिए कौन-सा कथन सही है?",
+      "qe": "In Crassulacean Acid Metabolism (CAM) plants such as pineapple, Agave, and Opuntia, stomatal opening and nocturnal CO2 fixation by PEP carboxylase produce malic acid that is stored overnight in:",
+      "qh": "अनानास, एगेव और नागफनी जैसे CAM पौधों में रात को रंध्र खुलने पर PEP कार्बोक्सिलेस द्वारा बना मैलिक अम्ल रात्रि में कहाँ संचित किया जाता है?",
       "oe": [
-        "SpCas9 recognizes the 5'-NGG-3' PAM sequence adjacent to the 20-nt guide RNA target before creating a double-strand break 3 bp upstream",
-        "Tackle remaining DI/",
-        "In DE ∥ BC, students often use AD/DB instead of AD/AB",
-        "Picking an option based on outside general"
+        "Chloroplast stroma",
+        "Peroxisomal lumen",
+        "Mitochondrial matrix",
+        "Large central vacuole"
       ],
       "oh": [
-        "SpCas9 recognizes the 5'-NGG-3' PAM sequence adjacent to the 20-nt guide RNA target before creating a double-strand break 3 bp upstream",
-        "Tackle remaining DI/",
-        "In DE ∥ BC, students often use AD/DB instead of AD/AB",
-        "Picking an option based on outside general"
+        "हरितलवक स्ट्रोमा में",
+        "परॉक्सीसोम ल्यूमेन में",
+        "माइटोकॉन्ड्रियल मैट्रिक्स में",
+        "विशाल केंद्रीय रिक्तिका में"
       ],
-      "a": 0,
-      "ee": "Verified fact: Protospacer adjacent motif — SpCas9 recognizes the 5'-NGG-3' PAM sequence adjacent to the 20-nt guide RNA target before creating a double-strand break 3 bp upstream of PAM.",
-      "eh": "सत्यापित तथ्य: Protospacer adjacent motif — SpCas9 recognizes the 5'-NGG-3' PAM sequence adjacent to the 20-nt guide RNA target before creating a double-strand break 3 bp upstream of PAM."
+      "a": 3,
+      "ee": "CAM plants temporally separate fixation: stomata open at night (scotoactive), PEP carboxylase forms malic acid stored in vacuoles; during the day stomata close and malate is decarboxylated for Calvin cycle.",
+      "eh": "CAM पौधों में रात में रंध्र खुलते हैं और मैलिक अम्ल केंद्रीय रिक्तिका (Vacuole) में संचित होता है; दिन में रंध्र बंद रहकर इसी CO2 से कैल्विन चक्र चलता है।"
     },
     {
       "qe": "What is the unit digit of (12)^29?",
@@ -367,7 +367,7 @@
       "a": 1,
       "ee": "SI = (P × R × T)/100 = (3500 × 9 × 3)/100 = Rs. 945.",
       "eh": "साधारण ब्याज = (3500 × 9 × 3)/100 = Rs. 945।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Horticulture",
@@ -427,7 +427,7 @@
       "a": 1,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 188.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 188।",
-      "sec": "Part I · Entomology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 41 m long and 23 m wide. What is its area (in sq. m)?",
@@ -467,7 +467,7 @@
       "a": 2,
       "ee": "SP = CP × (100 + 16)/100 = 4700 × 116/100 = Rs. 5452.",
       "eh": "SP = 4700 × 116/100 = Rs. 5452।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Genetics & Breeding",
@@ -611,23 +611,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "Which national institute located in Hyderabad implements the 'Agri-Clinics and Agri-Business Centres (ACABC)' scheme and the 'DAESI' (Diploma in Agricultural Extension Services for Input Dealers) programme?",
-      "qh": "Which national institute located in Hyderabad implements the 'Agri-Clinics and Agri-Business Centres (ACABC)' scheme and the 'DAESI' (Diploma in Agricultural Extension Services for Input Dealers) programme?",
+      "qe": "Recommended dry period before calving in dairy cows is:",
+      "qh": "Recommended dry period before calving in dairy cows is:",
       "oe": [
-        "ICAR-NAARM, Hyderabad",
-        "MANAGE (National Institute of Agricultural Extension Management), Hyderabad",
-        "ICAR-IIMR, Hyderabad",
-        "MANIT, Bhopal"
+        "15 days",
+        "30 days",
+        "60 days",
+        "120 days"
       ],
       "oh": [
-        "ICAR-NAARM, Hyderabad",
-        "MANAGE (National Institute of Agricultural Extension Management), Hyderabad",
-        "ICAR-IIMR, Hyderabad",
-        "MANIT, Bhopal"
+        "15 days",
+        "30 days",
+        "60 days",
+        "120 days"
       ],
-      "a": 1,
-      "ee": "MANAGE (Hyderabad) is the apex national institute for agricultural extension management, nodal for ACABC (with 36%/44% back-ended composite subsidy routed through NABARD) and DAESI.",
-      "eh": "MANAGE (Hyderabad) is the apex national institute for agricultural extension management, nodal for ACABC (with 36%/44% back-ended composite subsidy routed through NABARD) and DAESI."
+      "a": 2,
+      "ee": "60-day dry period maximizes udder regeneration and next-lactation yield.",
+      "eh": "60-day dry period maximizes udder regeneration and next-lactation yield."
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 4200 and sells it at a profit of 18%. What is the selling price?",
@@ -647,7 +647,7 @@
       "a": 0,
       "ee": "SP = CP × (100 + 18)/100 = 4200 × 118/100 = Rs. 4956.",
       "eh": "SP = 4200 × 118/100 = Rs. 4956।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 29 m long and 12 m wide. What is its area (in sq. m)?",
@@ -747,7 +747,7 @@
       "a": 0,
       "ee": "SI = (P × R × T)/100 = (13500 × 7 × 4)/100 = Rs. 3780.",
       "eh": "साधारण ब्याज = (13500 × 7 × 4)/100 = Rs. 3780।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the average of the five numbers: 170, 171, 172, 173, and 174.",
@@ -767,7 +767,7 @@
       "a": 0,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 172.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 172।",
-      "sec": "Part I · Horticulture"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 2700 and sells it at a profit of 5%. What is the selling price?",
@@ -787,7 +787,7 @@
       "a": 2,
       "ee": "SP = CP × (100 + 5)/100 = 2700 × 105/100 = Rs. 2835.",
       "eh": "SP = 2700 × 105/100 = Rs. 2835।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is 32% of 2300?",
@@ -827,7 +827,7 @@
       "a": 0,
       "ee": "A = 4500 × (1 + 20/100)^2 = Rs. 6480; CI = A − P = Rs. 1980.",
       "eh": "मिश्रधन = Rs. 6480; चक्रवृद्धि ब्याज = 6480 − 4500 = Rs. 1980।",
-      "sec": "Part I · Plant Physiology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is the unit digit of (28)^49?",
@@ -887,7 +887,7 @@
       "a": 1,
       "ee": "SI = (P × R × T)/100 = (12000 × 15 × 3)/100 = Rs. 5400.",
       "eh": "साधारण ब्याज = (12000 × 15 × 3)/100 = Rs. 5400।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 2600 and sold at a discount of 5%. Find its selling price.",
@@ -907,7 +907,7 @@
       "a": 0,
       "ee": "SP = MP × (100 − 5)/100 = 2600 × 95/100 = Rs. 2470.",
       "eh": "विक्रय मूल्य = 2600 × 95/100 = Rs. 2470।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 26 m long and 24 m wide. What is its area (in sq. m)?",
@@ -947,7 +947,7 @@
       "a": 2,
       "ee": "SP = CP × (100 + 25)/100 = 2600 × 125/100 = Rs. 3250.",
       "eh": "SP = 2600 × 125/100 = Rs. 3250।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Agri Econ / Ext / Engg",
@@ -1007,7 +1007,7 @@
       "a": 1,
       "ee": "SI = (P × R × T)/100 = (8500 × 6 × 5)/100 = Rs. 2550.",
       "eh": "साधारण ब्याज = (8500 × 6 × 5)/100 = Rs. 2550।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 2700 and sells it at a profit of 20%. What is the selling price?",
@@ -1027,7 +1027,7 @@
       "a": 0,
       "ee": "SP = CP × (100 + 20)/100 = 2700 × 120/100 = Rs. 3240.",
       "eh": "SP = 2700 × 120/100 = Rs. 3240।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Agronomy",
@@ -1050,7 +1050,7 @@
       "eh": "दोनों कथन सत्य हैं: सुरक्षित बीज आवरण व थायरम उपचार और चयनात्मक चौड़ी-पत्ती शाकनाशी।"
     },
     {
-      "sec": "Part I · Soil Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A grain merchant buys a seed lot for Rs. 1900 and sells it at a profit of 40%. What is the selling price?",
       "qh": "एक बीज व्यापारी Rs. 1900 में बीज खरीदकर 40% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
@@ -1107,7 +1107,7 @@
       "a": 2,
       "ee": "SP = CP × (100 + 8)/100 = 1050 × 108/100 = Rs. 1134.",
       "eh": "SP = 1050 × 108/100 = Rs. 1134।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -1147,7 +1147,7 @@
       "a": 3,
       "ee": "SP = CP × (100 + 22)/100 = 1550 × 122/100 = Rs. 1891.",
       "eh": "SP = 1550 × 122/100 = Rs. 1891।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 600 and sold at a discount of 12%. Find its selling price.",
@@ -1167,7 +1167,7 @@
       "a": 2,
       "ee": "SP = MP × (100 − 12)/100 = 600 × 88/100 = Rs. 528.",
       "eh": "विक्रय मूल्य = 600 × 88/100 = Rs. 528।",
-      "sec": "Part I · Plant Physiology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Plant Pathology",
@@ -1230,7 +1230,7 @@
       "eh": "Jersey produces ~5.0%–5.5% fat milk; Holstein Friesian yields the highest total volume."
     },
     {
-      "sec": "Part I · Entomology",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Calculate the Compound Interest on Rs. 8000 at 10% per annum compounded annually for 2 years.",
       "qh": "Rs. 8000 पर 10% वार्षिक चक्रवृद्धि ब्याज दर से 2 वर्षों का चक्रवृद्धि ब्याज (CI) ज्ञात कीजिए।",
       "oe": [
@@ -1267,7 +1267,7 @@
       "a": 0,
       "ee": "SI = (P × R × T)/100 = (9500 × 15 × 4)/100 = Rs. 5700.",
       "eh": "साधारण ब्याज = (9500 × 15 × 4)/100 = Rs. 5700।",
-      "sec": "Part I · Entomology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Genetics & Breeding",
@@ -1290,7 +1290,7 @@
       "eh": "रोपाई के 1–3 सप्ताह बाद पौधे का पूर्ण मुरझाना क्रेसेक अवस्था कहलाता है; कटे तने को पानी में डालने पर दूधिया जीवाणु स्राव दिखता है।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Simple Interest on Rs. 14000 at 12% per annum for 4 years.",
       "qh": "Rs. 14000 पर 12% वार्षिक ब्याज की दर से 4 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
@@ -1327,7 +1327,7 @@
       "a": 3,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 183.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 183।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -1387,7 +1387,7 @@
       "a": 3,
       "ee": "Ram's share = (2/(2+5)) × 1505 = Rs. 430.",
       "eh": "राम का हिस्सा = (2/7) × 1505 = Rs. 430।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Which chemical is commonly used for hot-water or fungicide seed treatment against loose smut of wheat?",
@@ -1850,24 +1850,24 @@
       "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "[ARD] Which Indian goat breed from Uttar Pradesh (Etawah district) is renowned as a dual-purpose 'milch and meat' giant breed with a Roman nose and long pendulous ears?",
-      "qh": "[ARD] Which Indian goat breed from Uttar Pradesh (Etawah district) is renowned as a dual-purpose 'milch and meat' giant breed with a Roman nose and long pendulous ears?",
+      "qe": "A sum of Rs. 980 is divided between Ram and Shyam in the ratio 5 : 9. Find Ram's share.",
+      "qh": "Rs. 980 की राशि को राम और श्याम के बीच 5 : 9 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
       "oe": [
-        "Black Bengal",
-        "Jamunapari",
-        "Barbari",
-        "Malabari"
+        "Rs. 280",
+        "Rs. 350",
+        "Rs. 630",
+        "Rs. 420"
       ],
       "oh": [
-        "Black Bengal",
-        "Jamunapari",
-        "Barbari",
-        "Malabari"
+        "Rs. 280",
+        "Rs. 350",
+        "Rs. 630",
+        "Rs. 420"
       ],
       "a": 1,
-      "ee": "Jamunapari (native to Chakarnagar, Etawah, UP) is India's tallest dairy-meat goat breed; Black Bengal is famous for prolificacy and superior skin/meat.",
-      "eh": "Jamunapari (native to Chakarnagar, Etawah, UP) is India's tallest dairy-meat goat breed; Black Bengal is famous for prolificacy and superior skin/meat."
+      "ee": "Ram's share = (5/(5+9)) × 980 = Rs. 350.",
+      "eh": "राम का हिस्सा = (5/14) × 980 = Rs. 350।",
+      "sec": "Part II · Static GK"
     },
     {
       "sec": "Part II · Static GK",
@@ -1910,24 +1910,24 @@
       "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "[ARD] Which agroforestry system grows fast-growing nitrogen-fixing tree hedgerows (e.g., Leucaena leucocephala / Subabul) with arable crops cultivated in the interspaces between hedges?",
-      "qh": "[ARD] Which agroforestry system grows fast-growing nitrogen-fixing tree hedgerows (e.g., Leucaena leucocephala / Subabul) with arable crops cultivated in the interspaces between hedges?",
+      "qe": "Evaluate the algebraic expression: (40 + 11)² − (40 − 11)².",
+      "qh": "बीजगणितीय व्यंजक (40 + 11)² − (40 − 11)² का मान ज्ञात कीजिए।",
       "oe": [
-        "Alley Cropping (Hedgerow Intercropping)",
-        "Aquaforestry",
-        "Shelterbelt forestry",
-        "Entomoforestry"
+        "1760",
+        "1840",
+        "1738",
+        "3442"
       ],
       "oh": [
-        "Alley Cropping (Hedgerow Intercropping)",
-        "Aquaforestry",
-        "Shelterbelt forestry",
-        "Entomoforestry"
+        "1760",
+        "1840",
+        "1738",
+        "3442"
       ],
       "a": 0,
-      "ee": "Alley cropping grows food crops in alleys between pruned N-fixing woody hedgerows, supplying mulch, green leaf manure, and erosion control.",
-      "eh": "Alley cropping grows food crops in alleys between pruned N-fixing woody hedgerows, supplying mulch, green leaf manure, and erosion control."
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 40 × 11 = 1760.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 40 × 11 = 1760।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 1300 and sells it at a profit of 16%. What is the selling price?",

@@ -30,7 +30,7 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Simple Interest on Rs. 2000 at 8% per annum for 2 years.",
       "qh": "Rs. 2000 पर 8% वार्षिक ब्याज की दर से 2 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
@@ -51,43 +51,43 @@
     },
     {
       "sec": "Part I · Plant Physiology",
-      "qe": "Which of the following statements accurately describes 'Immature vermiform female' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'अपरिपक्व कृमि-रूप मादा' के बारे में कौन-सा कथन सही है?",
+      "qe": "Which crop growth parameter integrates Leaf Area Index over the entire crop growth duration (expressed in days) to reflect total photosynthetic persistence?",
+      "qh": "कौन सा फसल वृद्धि मापदंड पूरी फसल अवधि में पत्ती क्षेत्र सूचकांक का समाकलन (दिनों में) कर कुल प्रकाश-संश्लेषण स्थायित्व दर्शाता है?",
       "oe": [
-        "Okra (Abelmoschus esculentus, family Malvaceae) is an amphidiploid with 2n = 130 chromosomes, the highest among common vegetable crops.",
-        "Uniquely among sedentary nematodes, R. reniformis juveniles moult to the adult stage in soil without feeding; the immature vermiform female",
-        "e-NAM is implemented by the Small Farmers' Agribusiness Consortium (SFAC) under the Ministry of Agriculture & Farmers Welfare.",
-        "Eisenia fetida (red wiggler) and Eudrilus eugeniae (African nightcrawler) are top epigeic vermicomposting worms; Pheretima posthuma is an en"
+        "Leaf Weight Ratio (LWR)",
+        "Leaf Area Duration (LAD)",
+        "Relative Growth Rate (RGR)",
+        "Crop Growth Rate (CGR)"
       ],
       "oh": [
-        "भिंडी (मालवेसी कुल) में 2n = 130 गुणसूत्र होते हैं, जो प्रमुख भारतीय सब्जियों में सर्वाधिक हैं।",
-        "अन्य स्थिर सूत्रकृमियों से भिन्न, R. reniformis में अपरिपक्व कृमि-रूप मादा जड़ों में प्रवेश कर वृक्काकार (किडनी जैसी) फूल जाती है।",
-        "ई-नाम (e-NAM) का क्रियान्वयन कृषि एवं किसान कल्याण मंत्रालय के अधीन लघु कृषक कृषि-व्यापार संघ (SFAC) द्वारा किया जाता है।",
-        "आइसेनिया फेटिडा (लाल केंचुआ) और यूड्रिलस यूजिनिया भारत में वर्मीकम्पोस्टिंग हेतु सर्वाधिक प्रयुक्त सतही प्रजातियाँ हैं।"
+        "पत्ती भार अनुपात (LWR)",
+        "पत्ती क्षेत्र अवधि (LAD)",
+        "सापेक्ष वृद्धि दर (RGR)",
+        "फसल वृद्धि दर (CGR)"
       ],
       "a": 1,
-      "ee": "Immature vermiform female: Uniquely among sedentary nematodes, R. reniformis juveniles moult to the adult stage in soil without feeding; the immature vermiform female is the infective stage.",
-      "eh": "अपरिपक्व कृमि-रूप मादा: अन्य स्थिर सूत्रकृमियों से भिन्न, R. reniformis में अपरिपक्व कृमि-रूप मादा जड़ों में प्रवेश कर वृक्काकार (किडनी जैसी) फूल जाती है।"
+      "ee": "LAD = [(LAI1 + LAI2) / 2] × (t2 − t1), expressed in days; grain yield in cereals correlates strongly with post-anthesis LAD.",
+      "eh": "LAD = [(LAI1 + LAI2)/2] × (t2 − t1) दिनों में व्यक्त होती है; पुष्पन के बाद उच्च LAD अनाज की उपज से सीधे जुड़ा होता है।"
     },
     {
       "sec": "Part I · Plant Pathology",
-      "qe": "In Plant Pathology, which statement accurately describes 'Caryopsis'?",
-      "qh": "Plant Pathology के संदर्भ में 'Caryopsis' के लिए कौन-सा कथन सही है?",
+      "qe": "Which combination of filler crop and intercrop is agronomically best suited for the initial 4–5 pre-bearing years of a newly planted mango orchard?",
+      "qh": "नव-रोपित आम के बाग के प्रारंभिक 4–5 अफलन वर्षों हेतु कौन सा पूरक फसल और अंतःफसल संयोजन कृषि-वैज्ञानिक रूप से सर्वाधिक उपयुक्त है?",
       "oe": [
-        "(30/100) × 400 =",
-        "The Australian Vedalia ladybird beetle (Rodolia cardinalis) imported by Albert Koebele completely suppressed Icerya purchasi within 18",
-        "Pericarp fused with",
-        "Echinochloa crus-galli (barnyard grass) mimics rice seedlings; Phalaris minor and Avena fatua are mimicry weeds of wheat."
+        "Bamboo filler + flooded paddy intercrop",
+        "Eucalyptus filler + sugarcane intercrop",
+        "Teak wood filler + tall sorghum intercrop",
+        "Papaya filler + legume vegetable intercrop"
       ],
       "oh": [
-        "(30/100) × 400 =",
-        "The Australian Vedalia ladybird beetle (Rodolia cardinalis) imported by Albert Koebele completely suppressed Icerya purchasi within 18",
-        "Pericarp fused with",
-        "Echinochloa crus-galli (barnyard grass) mimics rice seedlings; Phalaris minor and Avena fatua are mimicry weeds of wheat."
+        "बाँस पूरक + जलभराव धान अंतःफसल",
+        "यूकेलिप्टस पूरक + गन्ना अंतःफसल",
+        "सागौन पूरक + ऊँची ज्वार अंतःफसल",
+        "पपीता पूरक + दलहनी सब्जी अंतःफसल"
       ],
-      "a": 2,
-      "ee": "Verified fact: Caryopsis — Pericarp fused with",
-      "eh": "सत्यापित तथ्य: Caryopsis — Pericarp fused with"
+      "a": 3,
+      "ee": "Short-statured, precocious fillers (papaya, phalsa, dwarf banana) and shallow-rooted nitrogen-fixing legume vegetables (cowpea, pea, gram) generate income without competing with mango roots.",
+      "eh": "पपीता/फालसा जैसे पूरक और लोबिया/मटर जैसी दलहनी अंतःफसलें नाइट्रोजन स्थिरीकरण व अतिरिक्त आय देती हैं तथा आम से प्रतिस्पर्धा नहीं करतीं।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -267,7 +267,7 @@
       "a": 3,
       "ee": "A = 2000 × (1 + 10/100)^2 = Rs. 2420; CI = A − P = Rs. 420.",
       "eh": "मिश्रधन = Rs. 2420; चक्रवृद्धि ब्याज = 2420 − 2000 = Rs. 420।",
-      "sec": "Part I · Entomology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -327,7 +327,7 @@
       "a": 3,
       "ee": "SP = MP × (100 − 5)/100 = 3900 × 95/100 = Rs. 3705.",
       "eh": "विक्रय मूल्य = 3900 × 95/100 = Rs. 3705।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Evaluate the algebraic expression: (18 + 24)² − (18 − 24)².",
@@ -367,7 +367,7 @@
       "a": 3,
       "ee": "SI = (P × R × T)/100 = (2000 × 10 × 3)/100 = Rs. 600.",
       "eh": "साधारण ब्याज = (2000 × 10 × 3)/100 = Rs. 600।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Plant Physiology",
@@ -407,7 +407,7 @@
       "a": 0,
       "ee": "SP = CP × (100 + 15)/100 = 1800 × 115/100 = Rs. 2070.",
       "eh": "SP = 1800 × 115/100 = Rs. 2070।",
-      "sec": "Part I · Plant Pathology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 86 m long and 60 m wide. What is its area (in sq. m)?",
@@ -431,23 +431,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes '18–20 kg/ha; 60×20 cm'?",
-      "qh": "Seed Science के संदर्भ में '18–20 kg/ha; 60×20 cm' के लिए कौन-सा कथन सही है?",
+      "qe": "Which crossbred dairy cow was developed at NDRI Karnal by crossing Sahiwal (indigenous) with Brown Swiss (exotic), while Karan Fries was developed by crossing Tharparkar with Holstein Friesian?",
+      "qh": "Which crossbred dairy cow was developed at NDRI Karnal by crossing Sahiwal (indigenous) with Brown Swiss (exotic), while Karan Fries was developed by crossing Tharparkar with Holstein Friesian?",
       "oe": [
-        "PMA, ABA, and atrazine (low dose) are metabolic stomata-closing antitranspirants; Mobileaf/hexadecanol/silicone are film-forming; Kaoli",
-        "Grain maize requires 18–20 kg/ha seed at 60×20 cm (~83,333 plants/ha); fodder maize requires 40–50 kg/ha.",
-        "IPM harmonizes cultural, biological, mechanical, and need-based chemical tactics to keep pest densities below the Economic Injury Level",
-        "5, 11, 18, 26, 35, ? →"
+        "Karan Swiss",
+        "Frieswal",
+        "Taylor",
+        "Phule Triveni"
       ],
       "oh": [
-        "PMA, ABA, and atrazine (low dose) are metabolic stomata-closing antitranspirants; Mobileaf/hexadecanol/silicone are film-forming; Kaoli",
-        "Grain maize requires 18–20 kg/ha seed at 60×20 cm (~83,333 plants/ha); fodder maize requires 40–50 kg/ha.",
-        "IPM harmonizes cultural, biological, mechanical, and need-based chemical tactics to keep pest densities below the Economic Injury Level",
-        "5, 11, 18, 26, 35, ? →"
+        "Karan Swiss",
+        "Frieswal",
+        "Taylor",
+        "Phule Triveni"
       ],
-      "a": 1,
-      "ee": "Verified fact: 18–20 kg/ha; 60×20 cm — Grain maize requires 18–20 kg/ha seed at 60×20 cm (~83,333 plants/ha); fodder maize requires 40–50 kg/ha.",
-      "eh": "सत्यापित तथ्य: 18–20 kg/ha; 60×20 cm — Grain maize requires 18–20 kg/ha seed at 60×20 cm (~83,333 plants/ha); fodder maize requires 40–50 kg/ha."
+      "a": 0,
+      "ee": "NDRI Karnal: Karan Swiss = Sahiwal × Brown Swiss; Karan Fries = Tharparkar × HF. Frieswal (CIRC Meerut) = Sahiwal × HF. Sunandini = Kerala crossbred.",
+      "eh": "NDRI Karnal: Karan Swiss = Sahiwal × Brown Swiss; Karan Fries = Tharparkar × HF. Frieswal (CIRC Meerut) = Sahiwal × HF. Sunandini = Kerala crossbred."
     },
     {
       "qe": "Evaluate the algebraic expression: (45 + 13)² − (45 − 13)².",
@@ -510,24 +510,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'R.V. Gupta Committee'?",
-      "qh": "Soil Science के संदर्भ में 'R.V. Gupta Committee' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "A rectangular agricultural seed plot is 69 m long and 56 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 69 मीटर और चौड़ाई 56 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations (model scheme drafted by NABARD). In 2019, KCC was extende",
-        "F7 launches the",
-        "Convective heat radiating from hot soil (>40°C) during fruit maturation disrupts starch-hydrolyzing enzymes in Alphonso; sod culture an",
-        "'Once in a blue"
+        "250 sq. m",
+        "3864 sq. m",
+        "3933 sq. m",
+        "3808 sq. m"
       ],
       "oh": [
-        "KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations (model scheme drafted by NABARD). In 2019, KCC was extende",
-        "F7 launches the",
-        "Convective heat radiating from hot soil (>40°C) during fruit maturation disrupts starch-hydrolyzing enzymes in Alphonso; sod culture an",
-        "'Once in a blue"
+        "250 sq. m",
+        "3864 sq. m",
+        "3933 sq. m",
+        "3808 sq. m"
       ],
-      "a": 0,
-      "ee": "Verified fact: R.V. Gupta Committee — KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations (model scheme drafted by NABARD). In 2019, KCC was extended to animal husbandry and fisheries farmers.",
-      "eh": "सत्यापित तथ्य: R.V. Gupta Committee — KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations (model scheme drafted by NABARD). In 2019, KCC was extended to animal husbandry and fisheries farmers.",
-      "sec": "Part I · Soil Science"
+      "a": 1,
+      "ee": "Area of rectangle = Length × Breadth = 69 × 56 = 3864 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 69 × 56 = 3864 वर्ग मीटर।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -567,7 +567,7 @@
       "a": 0,
       "ee": "SP = MP × (100 − 15)/100 = 3300 × 85/100 = Rs. 2805.",
       "eh": "विक्रय मूल्य = 3300 × 85/100 = Rs. 2805।",
-      "sec": "Part I · Plant Physiology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -647,7 +647,7 @@
       "a": 1,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 85.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 85।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -727,27 +727,27 @@
       "a": 2,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 103.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 103।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — KHARIF CEREALS'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — KHARIF CEREALS' के लिए कौन-सा कथन सही है?",
+      "qe": "Which cucurbit vegetable exhibits 'gynoecious' sex lines that are extensively exploited in India for economical F1 hybrid seed production without hand emasculation?",
+      "qh": "किस कद्दूवर्गीय सब्जी में 'गायनोसियस' (केवल मादा पुष्प वाली) लाइनों का उपयोग बिना हस्त-विपुंसन के सस्ते F1 संकर बीज उत्पादन में किया जाता है?",
       "oe": [
-        "Species, Castes, Hive &",
-        "RICE, MAIZE, SORGHUM & PEA",
-        "The subject right after the comma MUST be the",
-        "A 2.0 m wide tractor seed drill operates at a forward speed of"
+        "Pumpkin (Cucurbita moschata)",
+        "Watermelon (Citrullus lanatus)",
+        "Cucumber (Cucumis sativus)",
+        "Bottle gourd (Lagenaria siceraria)"
       ],
       "oh": [
-        "Species, Castes, Hive &",
-        "RICE, MAIZE, SORGHUM & PEA",
-        "The subject right after the comma MUST be the",
-        "A 2.0 m wide tractor seed drill operates at a forward speed of"
+        "कद्दू (Cucurbita moschata)",
+        "तरबूज (Citrullus lanatus)",
+        "खीरा (Cucumis sativus)",
+        "लौकी (Lagenaria siceraria)"
       ],
-      "a": 1,
-      "ee": "Verified fact: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — KHARIF CEREALS — RICE, MAIZE, SORGHUM & PEA",
-      "eh": "सत्यापित तथ्य: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — KHARIF CEREALS — RICE, MAIZE, SORGHUM & PEA"
+      "a": 2,
+      "ee": "Gynoecious lines in cucumber (maintained by spraying silver nitrate or GA3 to induce staminate flowers) enable open-pollinated hybrid seed production.",
+      "eh": "खीरे में गायनोसियस लाइनों (जिन्हें AgNO3 या GA3 से नर फूल बनाकर अनुरक्षित किया जाता है) से सस्ता F1 संकर बीज तैयार होता है।"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 4100 and sells it at a profit of 24%. What is the selling price?",
@@ -767,7 +767,7 @@
       "a": 3,
       "ee": "SP = CP × (100 + 24)/100 = 4100 × 124/100 = Rs. 5084.",
       "eh": "SP = 4100 × 124/100 = Rs. 5084।",
-      "sec": "Part I · Plant Pathology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 3700 and sold at a discount of 30%. Find its selling price.",
@@ -787,7 +787,7 @@
       "a": 0,
       "ee": "SP = MP × (100 − 30)/100 = 3700 × 70/100 = Rs. 2590.",
       "eh": "विक्रय मूल्य = 3700 × 70/100 = Rs. 2590।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 1550 and sells it at a profit of 8%. What is the selling price?",
@@ -807,7 +807,7 @@
       "a": 3,
       "ee": "SP = CP × (100 + 8)/100 = 1550 × 108/100 = Rs. 1674.",
       "eh": "SP = 1550 × 108/100 = Rs. 1674।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -847,27 +847,27 @@
       "a": 2,
       "ee": "SP = CP × (100 + 15)/100 = 4400 × 115/100 = Rs. 5060.",
       "eh": "SP = 4400 × 115/100 = Rs. 5060।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Plant Physiology, which statement accurately describes 'Thermal conduction'?",
-      "qh": "Plant Physiology के संदर्भ में 'Thermal conduction' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which plant growth hormone is primarily responsible for inducing stomatal closure during drought stress?",
+      "qh": "सूखे की स्थिति में रंध्रों (stomata) को बंद करने के लिए मुख्य रूप से कौन-सा पादप हार्मोन उत्तरदायी होता है?",
       "oe": [
-        "e-NAM networks",
-        "Fourier's Law (q = −k · dT/dz) governs conductive heat flow through solid soil particles and water films, the primary mode of subsurfac",
-        "-CACP: Commission for",
-        "(15/100) × 500 ="
+        "Abscisic acid (ABA)",
+        "Gibberellic acid (GA3)",
+        "Auxin (IAA)",
+        "Cytokinin"
       ],
       "oh": [
-        "e-NAM networks",
-        "Fourier's Law (q = −k · dT/dz) governs conductive heat flow through solid soil particles and water films, the primary mode of subsurfac",
-        "-CACP: Commission for",
-        "(15/100) × 500 ="
+        "एब्सिसिक अम्ल (ABA)",
+        "जिबरेलिक अम्ल (GA3)",
+        "ऑक्सिन (IAA)",
+        "साइटोकाइनिन"
       ],
-      "a": 1,
-      "ee": "Verified fact: Thermal conduction — Fourier's Law (q = −k · dT/dz) governs conductive heat flow through solid soil particles and water films, the primary mode of subsurface soil heat transport.",
-      "eh": "सत्यापित तथ्य: Thermal conduction — Fourier's Law (q = −k · dT/dz) governs conductive heat flow through solid soil particles and water films, the primary mode of subsurface soil heat transport.",
-      "sec": "Part I · Plant Physiology"
+      "a": 0,
+      "ee": "ABA accumulates under water deficit, triggering efflux of K+ and Cl- ions from guard cells so they lose turgor and close the stomata.",
+      "eh": "जल की कमी होने पर एब्सिसिक अम्ल (ABA) रक्षक कोशिकाओं से K+ व Cl- आयनों को बाहर निकालता है जिससे कोशिकाएं शिथिल हो जाती हैं और रंध्र बंद हो जाते हैं।"
     },
     {
       "qe": "Evaluate the algebraic expression: (20 + 12)² − (20 − 12)².",
@@ -891,23 +891,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Rice cultivation, what is the characteristic symptom of 'Parboiling' on nutritional value compared to raw milled white rice?",
-      "qh": "In Rice cultivation, what is the characteristic symptom of 'Parboiling' on nutritional value compared to raw milled white rice?",
+      "qe": "Which orchard planting layout fits ~15% more trees than Square?",
+      "qh": "Which orchard planting layout fits ~15% more trees than Square?",
       "oe": [
-        "Destroys 90% of starch",
-        "Retains higher Vitamin B1 (Thiamine) and reduces broken grains during milling",
-        "Turns grain toxic to livestock",
-        "Lowers storage shelf-life to 10 days"
+        "Rectangular",
+        "Hexagonal",
+        "Contour",
+        "Strip"
       ],
       "oh": [
-        "Destroys 90% of starch",
-        "Retains higher Vitamin B1 (Thiamine) and reduces broken grains during milling",
-        "Turns grain toxic to livestock",
-        "Lowers storage shelf-life to 10 days"
+        "Rectangular",
+        "Hexagonal",
+        "Contour",
+        "Strip"
       ],
       "a": 1,
-      "ee": "Hydrothermal parboiling drives water-soluble B-vitamins (especially Thiamine) from bran into the endosperm and gelatinizes starch, cutting milling breakage.",
-      "eh": "Hydrothermal parboiling drives water-soluble B-vitamins (especially Thiamine) from bran into the endosperm and gelatinizes starch, cutting milling breakage."
+      "ee": "Hexagonal (equilateral triangle) fits ~15% more plants than Square.",
+      "eh": "Hexagonal (equilateral triangle) fits ~15% more plants than Square."
     },
     {
       "sec": "Part I · Seed Science",
@@ -951,23 +951,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Atrazine'?",
-      "qh": "Seed Science के संदर्भ में 'Atrazine' के लिए कौन-सा कथन सही है?",
+      "qe": "What is the toll-free helpline number of the 'Kisan Call Centre (KCC)' launched by the Ministry of Agriculture (2004) to provide 24x7/extended-hour farm advisory in 22 local languages?",
+      "qh": "What is the toll-free helpline number of the 'Kisan Call Centre (KCC)' launched by the Ministry of Agriculture (2004) to provide 24x7/extended-hour farm advisory in 22 local languages?",
       "oe": [
-        "Maize and sorghum possess high levels of benzoxazinone (DIMBOA) and GST enzymes that rapidly metabolize Atrazine into non-toxic hydroxy",
-        "IMSCS prescribes",
-        "Ganga-1, Ganga-101, Ranjit, and Deccan (1961) were India's first four maize hybrids; Amber, Jawahar, Kisan, Vikram, Sona, Vijay (1967)",
-        "(98 × 85) / 100."
+        "1800-11-4000",
+        "1800-180-1551",
+        "1800-180-5522",
+        "1800-103-1444"
       ],
       "oh": [
-        "Maize and sorghum possess high levels of benzoxazinone (DIMBOA) and GST enzymes that rapidly metabolize Atrazine into non-toxic hydroxy",
-        "IMSCS prescribes",
-        "Ganga-1, Ganga-101, Ranjit, and Deccan (1961) were India's first four maize hybrids; Amber, Jawahar, Kisan, Vikram, Sona, Vijay (1967)",
-        "(98 × 85) / 100."
+        "1800-11-4000",
+        "1800-180-1551",
+        "1800-180-5522",
+        "1800-103-1444"
       ],
-      "a": 0,
-      "ee": "Verified fact: Atrazine — Maize and sorghum possess high levels of benzoxazinone (DIMBOA) and GST enzymes that rapidly metabolize Atrazine into non-toxic hydroxy-atrazine.",
-      "eh": "सत्यापित तथ्य: Atrazine — Maize and sorghum possess high levels of benzoxazinone (DIMBOA) and GST enzymes that rapidly metabolize Atrazine into non-toxic hydroxy-atrazine."
+      "a": 1,
+      "ee": "Kisan Call Centre operates via toll-free number 1800-180-1551 (and short code 1551) across India, staffed by Farm Tele Advisors (FTAs) in regional languages.",
+      "eh": "Kisan Call Centre operates via toll-free number 1800-180-1551 (and short code 1551) across India, staffed by Farm Tele Advisors (FTAs) in regional languages."
     },
     {
       "qe": "What is the unit digit of (12)^33?",
@@ -1007,7 +1007,7 @@
       "a": 0,
       "ee": "Ram's share = (3/(3+5)) × 1640 = Rs. 615.",
       "eh": "राम का हिस्सा = (3/8) × 1640 = Rs. 615।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -1067,7 +1067,7 @@
       "a": 2,
       "ee": "SI = (P × R × T)/100 = (3000 × 7 × 5)/100 = Rs. 1050.",
       "eh": "साधारण ब्याज = (3000 × 7 × 5)/100 = Rs. 1050।",
-      "sec": "Part I · Plant Pathology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -1127,7 +1127,7 @@
       "a": 1,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 220.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 220।",
-      "sec": "Part I · Entomology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -1167,7 +1167,7 @@
       "a": 1,
       "ee": "Ram's share = (3/(3+7)) × 400 = Rs. 120.",
       "eh": "राम का हिस्सा = (3/10) × 400 = Rs. 120।",
-      "sec": "Part I · Horticulture"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Simple Interest on Rs. 2500 at 15% per annum for 6 years.",
@@ -1187,7 +1187,7 @@
       "a": 0,
       "ee": "SI = (P × R × T)/100 = (2500 × 15 × 6)/100 = Rs. 2250.",
       "eh": "साधारण ब्याज = (2500 × 15 × 6)/100 = Rs. 2250।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 2350 and sells it at a profit of 22%. What is the selling price?",
@@ -1207,7 +1207,7 @@
       "a": 0,
       "ee": "SP = CP × (100 + 22)/100 = 2350 × 122/100 = Rs. 2867.",
       "eh": "SP = 2350 × 122/100 = Rs. 2867।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the average of the five numbers: 123, 128, 133, 138, and 143.",
@@ -1227,7 +1227,7 @@
       "a": 2,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 133.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 133।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is the unit digit of (7)^77?",
@@ -1267,26 +1267,26 @@
       "a": 3,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 139.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 139।",
-      "sec": "Part I · Genetics & Breeding"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Agri Econ / Ext / Engg, which statement accurately describes 'Share'?",
-      "qh": "Agri Econ / Ext / Engg के संदर्भ में 'Share' के लिए कौन-सा कथन सही है?",
+      "qe": "Who recommends the Minimum Support Price (MSP) for major agricultural crops in India?",
+      "qh": "भारत में प्रमुख कृषि फसलों के लिए न्यूनतम समर्थन मूल्य (MSP) की सिफारिश कौन करता है?",
       "oe": [
-        "Sawtooth polyhouses feature vertical roof openings along each span ridge, allowing rising hot air to escape rapidly by natural buoyancy",
-        "'Essential for' expresses",
-        "Sand-silt-clay percentage is soil texture—an inherent, permanent property unaffected by tillage. All other statements accurately descri",
-        "The share cuts the furrow slice horizontally, the mouldboard turns/inverts it, the landside absorbs side thrust, and the frog is the ce"
+        "NABARD",
+        "RBI",
+        "NITI Aayog",
+        "Commission for Agricultural Costs and Prices (CACP)"
       ],
       "oh": [
-        "Sawtooth polyhouses feature vertical roof openings along each span ridge, allowing rising hot air to escape rapidly by natural buoyancy",
-        "'Essential for' expresses",
-        "Sand-silt-clay percentage is soil texture—an inherent, permanent property unaffected by tillage. All other statements accurately descri",
-        "The share cuts the furrow slice horizontally, the mouldboard turns/inverts it, the landside absorbs side thrust, and the frog is the ce"
+        "NABARD",
+        "RBI",
+        "नीति आयोग",
+        "कृषि लागत एवं मूल्य आयोग (CACP)"
       ],
       "a": 3,
-      "ee": "Verified fact: Share — The share cuts the furrow slice horizontally, the mouldboard turns/inverts it, the landside absorbs side thrust, and the frog is the central frame joining all three.",
-      "eh": "सत्यापित तथ्य: Share — The share cuts the furrow slice horizontally, the mouldboard turns/inverts it, the landside absorbs side thrust, and the frog is the central frame joining all three.",
+      "ee": "CACP recommends MSPs for 22 mandated crops (plus FRP for sugarcane), which are approved by the Cabinet Committee on Economic Affairs.",
+      "eh": "CACP प्रमुख फसलों के लिए MSP की सिफारिश करता है, जिसे आर्थिक मामलों की मंत्रिमंडलीय समिति स्वीकृति देती है।",
       "sec": "Part I · Agri Econ / Ext / Engg"
     },
     {
@@ -1327,7 +1327,7 @@
       "a": 0,
       "ee": "SI = (P × R × T)/100 = (7500 × 5 × 2)/100 = Rs. 750.",
       "eh": "साधारण ब्याज = (7500 × 5 × 2)/100 = Rs. 750।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -1387,7 +1387,7 @@
       "a": 2,
       "ee": "Ram's share = (2/(2+5)) × 1190 = Rs. 340.",
       "eh": "राम का हिस्सा = (2/7) × 1190 = Rs. 340।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Agronomy",
@@ -1870,24 +1870,24 @@
       "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "In National Income accounting, why is 'Double Counting' avoided when calculating GDP by the Production (Value Added) Method?",
-      "qh": "In National Income accounting, why is 'Double Counting' avoided when calculating GDP by the Production (Value Added) Method?",
+      "qe": "What is the unit digit of (27)^75?",
+      "qh": "(27)^75 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "By counting only raw agricultural commodities and ignoring all manufactured goods",
-        "By summing only the Gross Value Added (Value of Output minus Intermediate Consumption) at each production stage, or counting only Final Goods and Services",
-        "By dividing total output by two before publishing",
-        "By counting imports twice and exports once"
+        "6",
+        "4",
+        "8",
+        "3"
       ],
       "oh": [
-        "By counting only raw agricultural commodities and ignoring all manufactured goods",
-        "By summing only the Gross Value Added (Value of Output minus Intermediate Consumption) at each production stage, or counting only Final Goods and Services",
-        "By dividing total output by two before publishing",
-        "By counting imports twice and exports once"
+        "6",
+        "4",
+        "8",
+        "3"
       ],
-      "a": 1,
-      "ee": "Double counting occurs if intermediate inputs (e.g., wheat + flour + bread) are summed; subtracting intermediate consumption (Value Added Method) or taking only final goods prevents inflation of GDP.",
-      "eh": "Double counting occurs if intermediate inputs (e.g., wheat + flour + bread) are summed; subtracting intermediate consumption (Value Added Method) or taking only final goods prevents inflation of GDP."
+      "a": 3,
+      "ee": "Cyclicity of 7 is 4. 75 mod 4 = 3 -> unit digit = 3.",
+      "eh": "इकाई अंक चक्र 4 है -> (27)^75 का इकाई अंक = 3।",
+      "sec": "Part II · Static GK"
     },
     {
       "qe": "A rectangular agricultural seed plot is 45 m long and 63 m wide. What is its area (in sq. m)?",
@@ -1990,24 +1990,24 @@
       "sec": "Part II · Agri Current Affairs"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "[Quant] Convert the binary number (101101)₂ into its decimal equivalent:",
-      "qh": "[Quant] Convert the binary number (101101)₂ into its decimal equivalent:",
+      "qe": "What is 40% of 200?",
+      "qh": "200 का 40% कितना होगा?",
       "oe": [
-        "41",
-        "45",
-        "43",
-        "53"
+        "115",
+        "60",
+        "80",
+        "95"
       ],
       "oh": [
-        "41",
-        "45",
-        "43",
-        "53"
+        "115",
+        "60",
+        "80",
+        "95"
       ],
-      "a": 1,
-      "ee": "Binary (101101)₂ = 1×32 + 0×16 + 1×8 + 1×4 + 0×2 + 1×1 = 45 in decimal.",
-      "eh": "Binary (101101)₂ = 1×32 + 0×16 + 1×8 + 1×4 + 0×2 + 1×1 = 45 in decimal."
+      "a": 2,
+      "ee": "40% of 200 = (40/100) × 200 = 80.",
+      "eh": "200 × 40/100 = 80।",
+      "sec": "Part II · Agri Current Affairs"
     }
   ]
 }

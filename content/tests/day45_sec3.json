@@ -430,24 +430,24 @@
       "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "[Decision Making] When designing a PivotTable executive report for a busy Board meeting, what is the best communication decision?",
-      "qh": "[Decision Making] When designing a PivotTable executive report for a busy Board meeting, what is the best communication decision?",
+      "qe": "A rectangular agricultural seed plot is 51 m long and 41 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 51 मीटर और चौड़ाई 41 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Paste 50,000 raw unformatted rows into 40 slides",
-        "Present a clean 1-page summarized dashboard highlighting top-line variances, clear units, and actionable exception flags with raw backup available on request",
-        "Use 14 different rainbow fonts with 3D spinning animations",
-        "Read every cell aloud for 3 hours"
+        "2142 sq. m",
+        "2050 sq. m",
+        "184 sq. m",
+        "2091 sq. m"
       ],
       "oh": [
-        "Paste 50,000 raw unformatted rows into 40 slides",
-        "Present a clean 1-page summarized dashboard highlighting top-line variances, clear units, and actionable exception flags with raw backup available on request",
-        "Use 14 different rainbow fonts with 3D spinning animations",
-        "Read every cell aloud for 3 hours"
+        "2142 sq. m",
+        "2050 sq. m",
+        "184 sq. m",
+        "2091 sq. m"
       ],
-      "a": 1,
-      "ee": "Executive clarity prioritizes signal over noise — concise KPIs, exception highlights, and verifiable backup.",
-      "eh": "Executive clarity prioritizes signal over noise — concise KPIs, exception highlights, and verifiable backup."
+      "a": 3,
+      "ee": "Area of rectangle = Length × Breadth = 51 × 41 = 2091 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 51 × 41 = 2091 वर्ग मीटर।",
+      "sec": "Part II · Static GK"
     },
     {
       "qe": "What is the unit digit of (7)^22?",
@@ -471,23 +471,23 @@
     },
     {
       "sec": "Part II · Static GK",
-      "qe": "[ESI] What is the Public Capital Expenditure (Capex) outlay allocated in Union Budget 2026–27?",
-      "qh": "[ESI] What is the Public Capital Expenditure (Capex) outlay allocated in Union Budget 2026–27?",
+      "qe": "Which body regulates India's National Pension System (NPS)?",
+      "qh": "Which body regulates India's National Pension System (NPS)?",
       "oe": [
-        "₹9.5 lakh crore",
-        "₹11.1 lakh crore",
-        "₹12.2 lakh crore",
-        "₹13.8 lakh crore"
+        "RBI",
+        "IRDAI",
+        "PFRDA",
+        "NABARD"
       ],
       "oh": [
-        "₹9.5 lakh crore",
-        "₹11.1 lakh crore",
-        "₹12.2 lakh crore",
-        "₹13.8 lakh crore"
+        "RBI",
+        "IRDAI",
+        "PFRDA",
+        "NABARD"
       ],
       "a": 2,
-      "ee": "Union Budget 2026–27 stepped up Public Capital Expenditure to ₹12.2 lakh crore to crowd in private investment.",
-      "eh": "Union Budget 2026–27 stepped up Public Capital Expenditure to ₹12.2 lakh crore to crowd in private investment."
+      "ee": "PFRDA is the statutory regulator for NPS and Atal Pension Yojana.",
+      "eh": "PFRDA is the statutory regulator for NPS and Atal Pension Yojana."
     },
     {
       "qe": "Find the Least Common Multiple (LCM) of 48 and 64.",
@@ -510,84 +510,84 @@
       "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "In the Expenditure Method of measuring GDP (GDP = C + I + G + (X - M)), what does 'Gross Fixed Capital Formation (GFCF)' represent?",
-      "qh": "In the Expenditure Method of measuring GDP (GDP = C + I + G + (X - M)), what does 'Gross Fixed Capital Formation (GFCF)' represent?",
+      "qe": "Find the Least Common Multiple (LCM) of 75 and 90.",
+      "qh": "75 और 90 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
       "oe": [
-        "Total household spending on food and clothing",
-        "Net acquisition of durable physical capital assets (machinery, factories, infrastructure, dwellings) used in production for more than one year",
-        "Total value of equity shares traded on NSE and BSE",
-        "Government expenditure on civil servant salaries and interest payments"
+        "525",
+        "15",
+        "450",
+        "225"
       ],
       "oh": [
-        "Total household spending on food and clothing",
-        "Net acquisition of durable physical capital assets (machinery, factories, infrastructure, dwellings) used in production for more than one year",
-        "Total value of equity shares traded on NSE and BSE",
-        "Government expenditure on civil servant salaries and interest payments"
+        "525",
+        "15",
+        "450",
+        "225"
+      ],
+      "a": 2,
+      "ee": "HCF(75, 90) = 15; LCM = (75 × 90) / 15 = 450.",
+      "eh": "LCM = (75 × 90) / 15 = 450।",
+      "sec": "Part II · Agri Current Affairs"
+    },
+    {
+      "qe": "Find the Least Common Multiple (LCM) of 60 and 84.",
+      "qh": "60 और 84 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
+      "oe": [
+        "420",
+        "480",
+        "12",
+        "210"
+      ],
+      "oh": [
+        "420",
+        "480",
+        "12",
+        "210"
+      ],
+      "a": 0,
+      "ee": "HCF(60, 84) = 12; LCM = (60 × 84) / 12 = 420.",
+      "eh": "LCM = (60 × 84) / 12 = 420।",
+      "sec": "Part II · Agri Current Affairs"
+    },
+    {
+      "qe": "What is 15% of 500?",
+      "qh": "500 का 15% कितना होगा?",
+      "oe": [
+        "55",
+        "75",
+        "110",
+        "90"
+      ],
+      "oh": [
+        "55",
+        "75",
+        "110",
+        "90"
       ],
       "a": 1,
-      "ee": "GFCF measures net investment in fixed physical capital assets (machinery, construction, equipment, intellectual property), serving as the primary proxy for productive investment rate in GDP (~30-31% in India).",
-      "eh": "GFCF measures net investment in fixed physical capital assets (machinery, construction, equipment, intellectual property), serving as the primary proxy for productive investment rate in GDP (~30-31% in India)."
+      "ee": "15% of 500 = (15/100) × 500 = 75.",
+      "eh": "500 × 15/100 = 75।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
       "sec": "Part II · Agri Current Affairs",
-      "qe": "[English] Choose the synonym of 'PRISTINE':",
-      "qh": "[English] Choose the synonym of 'PRISTINE':",
+      "qe": "A grain merchant buys a seed lot for Rs. 200 and sells it at a profit of 10%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 200 में बीज खरीदकर 10% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "Polluted",
-        "Unspoiled",
-        "Decayed",
-        "Artificial"
+        "Rs. 300",
+        "Rs. 195",
+        "Rs. 220",
+        "Rs. 260"
       ],
       "oh": [
-        "Polluted",
-        "Unspoiled",
-        "Decayed",
-        "Artificial"
+        "Rs. 300",
+        "Rs. 195",
+        "Rs. 220",
+        "Rs. 260"
       ],
-      "a": 1,
-      "ee": "'Pristine' means clean, original, and completely unspoiled.",
-      "eh": "'Pristine' means clean, original, and completely unspoiled."
-    },
-    {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "[ARD] Which composite fish culture species is an exotic SURFACE feeder stocked alongside Catla?",
-      "qh": "[ARD] Which composite fish culture species is an exotic SURFACE feeder stocked alongside Catla?",
-      "oe": [
-        "Rohu",
-        "Silver Carp",
-        "Grass Carp",
-        "Common Carp"
-      ],
-      "oh": [
-        "Rohu",
-        "Silver Carp",
-        "Grass Carp",
-        "Common Carp"
-      ],
-      "a": 1,
-      "ee": "In 6-species composite fish culture: Catla & Silver Carp (surface), Rohu (column), Mrigal & Common Carp (bottom), and Grass Carp (macro-vegetation).",
-      "eh": "In 6-species composite fish culture: Catla & Silver Carp (surface), Rohu (column), Mrigal & Common Carp (bottom), and Grass Carp (macro-vegetation)."
-    },
-    {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "[Quant — Time & Work] 15 workers can harvest a farm block in 8 days. How many workers are needed to finish the same harvest in 6 days?",
-      "qh": "[Quant — Time & Work] 15 workers can harvest a farm block in 8 days. How many workers are needed to finish the same harvest in 6 days?",
-      "oe": [
-        "18",
-        "20",
-        "24",
-        "25"
-      ],
-      "oh": [
-        "18",
-        "20",
-        "24",
-        "25"
-      ],
-      "a": 1,
-      "ee": "Total work = 15 × 8 = 120 worker-days; workers required for 6 days = 120 / 6 = 20 workers.",
-      "eh": "Total work = 15 × 8 = 120 worker-days; workers required for 6 days = 120 / 6 = 20 workers."
+      "a": 2,
+      "ee": "SP = CP × (100 + 10)/100 = 200 × 110/100 = Rs. 220.",
+      "eh": "SP = 200 × 110/100 = Rs. 220।"
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 2100 and sold at a discount of 5%. Find its selling price.",

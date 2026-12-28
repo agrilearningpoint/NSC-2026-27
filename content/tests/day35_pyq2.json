@@ -130,24 +130,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "[Decision Making] When a manager relies heavily on the FIRST price quote received from a contractor and adjusts subsequent negotiations only slightly around that initial figure, which bias is at work?",
-      "qh": "[Decision Making] When a manager relies heavily on the FIRST price quote received from a contractor and adjusts subsequent negotiations only slightly around that initial figure, which bias is at work?",
+      "qe": "Evaluate the algebraic expression: (32 + 17)² − (32 − 17)².",
+      "qh": "बीजगणितीय व्यंजक (32 + 17)² − (32 − 17)² का मान ज्ञात कीजिए।",
       "oe": [
-        "Confirmation Bias",
-        "Anchoring Bias",
-        "Hindsight Bias",
-        "Self-Serving Bias"
+        "2142",
+        "2176",
+        "2626",
+        "2240"
       ],
       "oh": [
-        "Confirmation Bias",
-        "Anchoring Bias",
-        "Hindsight Bias",
-        "Self-Serving Bias"
+        "2142",
+        "2176",
+        "2626",
+        "2240"
       ],
       "a": 1,
-      "ee": "Anchoring Bias causes decision-makers to fixate disproportionately on an initial reference figure ('anchor') even when it is arbitrary.",
-      "eh": "Anchoring Bias causes decision-makers to fixate disproportionately on an initial reference figure ('anchor') even when it is arbitrary."
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 32 × 17 = 2176.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 32 × 17 = 2176।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
       "qe": "What is the function key F7 commonly used for in MS Word?",
@@ -210,24 +210,24 @@
       "eh": "SP = 450 × 116/100 = Rs. 522।"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "[English] Fill in the blank: 'The Gram Sabha unanimously passed a resolution ______ the priority list of PMAY-G beneficiaries.'",
-      "qh": "[English] Fill in the blank: 'The Gram Sabha unanimously passed a resolution ______ the priority list of PMAY-G beneficiaries.'",
+      "qe": "An agricultural sprayer is marked at Rs. 1100 and sold at a discount of 10%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 1100 है और इसे 10% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "ratifying",
-        "rectified",
-        "ratifies",
-        "ratification"
+        "Rs. 990",
+        "Rs. 960",
+        "Rs. 1030",
+        "Rs. 1050"
       ],
       "oh": [
-        "ratifying",
-        "rectified",
-        "ratifies",
-        "ratification"
+        "Rs. 990",
+        "Rs. 960",
+        "Rs. 1030",
+        "Rs. 1050"
       ],
       "a": 0,
-      "ee": "Present participle 'ratifying' correctly modifies 'a resolution' ('a resolution ratifying the priority list').",
-      "eh": "Present participle 'ratifying' correctly modifies 'a resolution' ('a resolution ratifying the priority list')."
+      "ee": "SP = MP × (100 − 10)/100 = 1100 × 90/100 = Rs. 990.",
+      "eh": "विक्रय मूल्य = 1100 × 90/100 = Rs. 990।",
+      "sec": "Part II · Static GK"
     },
     {
       "qe": "What is 40% of 2300?",
@@ -250,23 +250,23 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "An agricultural sprayer is marked at Rs. 1100 and sold at a discount of 10%. Find its selling price.",
-      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 1100 है और इसे 10% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
+      "qe": "Who is known as the Father of the White Revolution (Operation Flood) in India?",
+      "qh": "भारत में श्वेत क्रांति (ऑपरेशन फ्लड) का जनक किसे कहा जाता है?",
       "oe": [
-        "Rs. 990",
-        "Rs. 960",
-        "Rs. 1030",
-        "Rs. 1050"
+        "Sam Pitroda",
+        "Dr. M.S. Swaminathan",
+        "Dr. Verghese Kurien",
+        "Hiralal Chaudhuri"
       ],
       "oh": [
-        "Rs. 990",
-        "Rs. 960",
-        "Rs. 1030",
-        "Rs. 1050"
+        "सैम पित्रोदा",
+        "डॉ. एम.एस. स्वामीनाथन",
+        "डॉ. वर्गीज़ कुरियन",
+        "हीरालाल चौधरी"
       ],
-      "a": 0,
-      "ee": "SP = MP × (100 − 10)/100 = 1100 × 90/100 = Rs. 990.",
-      "eh": "विक्रय मूल्य = 1100 × 90/100 = Rs. 990।",
+      "a": 2,
+      "ee": "Dr. Verghese Kurien built the Amul cooperative model and made India the world's largest milk producer.",
+      "eh": "डॉ. वर्गीज़ कुरियन ने ऑपरेशन फ्लड के माध्यम से भारत को दुग्ध उत्पादन में अग्रणी बनाया।",
       "sec": "Part II · Static GK"
     },
     {
@@ -371,23 +371,23 @@
     },
     {
       "sec": "Part II · Agri Current Affairs",
-      "qe": "[Reasoning] Statements: All Gram Sabhas are constitutional bodies. Some constitutional bodies audit local funds. No body that audits local funds is secret.\nConclusions:\nI. Some constitutional bodies are not secret.\nII. No Gram Sabha is secret.\nWhich conclusion(s) logically follow?",
-      "qh": "[Reasoning] Statements: All Gram Sabhas are constitutional bodies. Some constitutional bodies audit local funds. No body that audits local funds is secret.\nConclusions:\nI. Some constitutional bodies are not secret.\nII. No Gram Sabha is secret.\nWhich conclusion(s) logically follow?",
+      "qe": "What is 20% of 300?",
+      "qh": "300 का 20% कितना होगा?",
       "oe": [
-        "Only Conclusion I follows",
-        "Only Conclusion II follows",
-        "Neither I nor II follows",
-        "Both I and II follow"
+        "75",
+        "40",
+        "60",
+        "95"
       ],
       "oh": [
-        "Only Conclusion I follows",
-        "Only Conclusion II follows",
-        "Neither I nor II follows",
-        "Both I and II follow"
+        "75",
+        "40",
+        "60",
+        "95"
       ],
-      "a": 0,
-      "ee": "The constitutional bodies that audit local funds cannot be secret (I follows). II does not necessarily follow because Gram Sabhas may not overlap with the 'some' auditing bodies.",
-      "eh": "The constitutional bodies that audit local funds cannot be secret (I follows). II does not necessarily follow because Gram Sabhas may not overlap with the 'some' auditing bodies."
+      "a": 2,
+      "ee": "20% of 300 = (20/100) × 300 = 60.",
+      "eh": "300 × 20/100 = 60।"
     },
     {
       "qe": "In a certain code language, 'FRUIT' is coded as 'HTWKV'. How will 'PULSE' be coded in the same language?",
@@ -490,24 +490,24 @@
       "eh": "Confidentiality, Integrity, and Availability are the three foundational security pillars."
     },
     {
-      "qe": "Evaluate the algebraic expression: (32 + 17)² − (32 − 17)².",
-      "qh": "बीजगणितीय व्यंजक (32 + 17)² − (32 − 17)² का मान ज्ञात कीजिए।",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "Public spending targets under NEP 2020 (Education) and NHP 2017 (Health) are:",
+      "qh": "Public spending targets under NEP 2020 (Education) and NHP 2017 (Health) are:",
       "oe": [
-        "2142",
-        "2176",
-        "2626",
-        "2240"
+        "6% GDP & 2.5% GDP",
+        "4% GDP & 4% GDP",
+        "8% GDP & 5% GDP",
+        "5% GDP & 1.5% GDP"
       ],
       "oh": [
-        "2142",
-        "2176",
-        "2626",
-        "2240"
+        "6% GDP & 2.5% GDP",
+        "4% GDP & 4% GDP",
+        "8% GDP & 5% GDP",
+        "5% GDP & 1.5% GDP"
       ],
-      "a": 1,
-      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 32 × 17 = 2176.",
-      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 32 × 17 = 2176।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 0,
+      "ee": "NEP 2020 targets 6% of GDP on Education; NHP 2017 targets 2.5% of GDP on Health.",
+      "eh": "NEP 2020 targets 6% of GDP on Education; NHP 2017 targets 2.5% of GDP on Health."
     },
     {
       "qe": "In a row of agriculture trainees, Ravi is 20th from the left end and 38th from the right end. How many trainees are in the row?",
@@ -770,24 +770,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "What is 20% of 300?",
-      "qh": "300 का 20% कितना होगा?",
+      "qe": "An agricultural sprayer is marked at Rs. 3600 and sold at a discount of 12%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 3600 है और इसे 12% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "75",
-        "40",
-        "60",
-        "95"
+        "Rs. 3540",
+        "Rs. 3168",
+        "Rs. 3138",
+        "Rs. 3208"
       ],
       "oh": [
-        "75",
-        "40",
-        "60",
-        "95"
+        "Rs. 3540",
+        "Rs. 3168",
+        "Rs. 3138",
+        "Rs. 3208"
       ],
-      "a": 2,
-      "ee": "20% of 300 = (20/100) × 300 = 60.",
-      "eh": "300 × 20/100 = 60।"
+      "a": 1,
+      "ee": "SP = MP × (100 − 12)/100 = 3600 × 88/100 = Rs. 3168.",
+      "eh": "विक्रय मूल्य = 3600 × 88/100 = Rs. 3168।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
       "qe": "Evaluate the algebraic expression: (18 + 33)² − (18 − 33)².",
@@ -851,23 +851,23 @@
     },
     {
       "sec": "Part II · MS Office & Computer",
-      "qe": "In network topologies, which topology connects every node directly to a central switch/hub (easy fault isolation, but central switch is a single point of failure) vs connecting every node to every other node?",
-      "qh": "In network topologies, which topology connects every node directly to a central switch/hub (easy fault isolation, but central switch is a single point of failure) vs connecting every node to every other node?",
+      "qe": "Match the official ASRB syllabus crop disease with its causal pathogen: 'Kresek' symptom in Rice is caused by:",
+      "qh": "धान में 'क्रेसेक (Kresek)' लक्षण किस रोगजनक के कारण उत्पन्न होता है?",
       "oe": [
-        "Bus vs Ring",
-        "Star Topology (central switch/hub) vs Mesh Topology (high fault tolerance, n(n−1)/2 links for full mesh)",
-        "Ring vs Hybrid",
-        "Mesh vs Star (reversed)"
+        "Magnaporthe oryzae (Fungus)",
+        "Xanthomonas oryzae pv. oryzae (Bacterium)",
+        "Bipolaris oryzae (Fungus)",
+        "Rice Tungro Virus"
       ],
       "oh": [
-        "Bus vs Ring",
-        "Star Topology (central switch/hub) vs Mesh Topology (high fault tolerance, n(n−1)/2 links for full mesh)",
-        "Ring vs Hybrid",
-        "Mesh vs Star (reversed)"
+        "Magnaporthe oryzae (कवक)",
+        "Xanthomonas oryzae pv. oryzae (जीवाणु)",
+        "Bipolaris oryzae (कवक)",
+        "राइस टुंग्रो वायरस"
       ],
       "a": 1,
-      "ee": "Star uses a central switch; Full Mesh provides maximum redundancy with n(n−1)/2 point-to-point links.",
-      "eh": "Star uses a central switch; Full Mesh provides maximum redundancy with n(n−1)/2 point-to-point links."
+      "ee": "Kresek (acute seedling wilting) is the most destructive phase of Bacterial Leaf Blight (BLB) caused by Xanthomonas oryzae pv. oryzae.",
+      "eh": "क्रेसेक धान के जीवाणु पत्ती झुलसा (BLB) रोग की सर्वाधिक विनाशकारी अवस्था है, जो X. oryzae pv. oryzae से होती है।"
     },
     {
       "qe": "In a certain code language, 'GENES' is coded as 'IGPGU'. How will 'JUTES' be coded in the same language?",
@@ -930,23 +930,23 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "Who is known as the Father of the White Revolution (Operation Flood) in India?",
-      "qh": "भारत में श्वेत क्रांति (ऑपरेशन फ्लड) का जनक किसे कहा जाता है?",
+      "qe": "What is the unit digit of (8)^66?",
+      "qh": "(8)^66 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "Sam Pitroda",
-        "Dr. M.S. Swaminathan",
-        "Dr. Verghese Kurien",
-        "Hiralal Chaudhuri"
+        "3",
+        "0",
+        "6",
+        "4"
       ],
       "oh": [
-        "सैम पित्रोदा",
-        "डॉ. एम.एस. स्वामीनाथन",
-        "डॉ. वर्गीज़ कुरियन",
-        "हीरालाल चौधरी"
+        "3",
+        "0",
+        "6",
+        "4"
       ],
-      "a": 2,
-      "ee": "Dr. Verghese Kurien built the Amul cooperative model and made India the world's largest milk producer.",
-      "eh": "डॉ. वर्गीज़ कुरियन ने ऑपरेशन फ्लड के माध्यम से भारत को दुग्ध उत्पादन में अग्रणी बनाया।",
+      "a": 3,
+      "ee": "Cyclicity of 8 is 4. 66 mod 4 = 2 -> unit digit = 4.",
+      "eh": "इकाई अंक चक्र 4 है -> (8)^66 का इकाई अंक = 4।",
       "sec": "Part II · Static GK"
     },
     {

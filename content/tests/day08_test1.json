@@ -11,63 +11,63 @@
   "questions": [
     {
       "sec": "Part I · Agronomy",
-      "qe": "Find the Simple Interest on Rs. 15000 at 15% per annum for 4 years.",
-      "qh": "Rs. 15000 पर 15% वार्षिक ब्याज की दर से 4 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "qe": "In a Rice–Wheat–Moong cropping sequence completed in one agricultural year on the same piece of land, what is the cropping intensity?",
+      "qh": "एक ही भूमि पर एक कृषि वर्ष में पूरी की गई धान–गेहूं–मूंग फसल प्रणाली की फसल सघनता (Cropping Intensity) कितनी होगी?",
       "oe": [
-        "Rs. 8950",
-        "Rs. 9000",
-        "Rs. 11250",
-        "Rs. 9120"
+        "150%",
+        "200%",
+        "300%",
+        "250%"
       ],
       "oh": [
-        "Rs. 8950",
-        "Rs. 9000",
-        "Rs. 11250",
-        "Rs. 9120"
+        "150%",
+        "200%",
+        "300%",
+        "250%"
       ],
-      "a": 1,
-      "ee": "SI = (P × R × T)/100 = (15000 × 15 × 4)/100 = Rs. 9000.",
-      "eh": "साधारण ब्याज = (15000 × 15 × 4)/100 = Rs. 9000।"
+      "a": 2,
+      "ee": "Cropping Intensity = (Gross Cropped Area / Net Sown Area) × 100. Raising 3 sequential crops in one year gives (3/1) × 100 = 300%.",
+      "eh": "फसल सघनता = (सकल बोया गया क्षेत्र / शुद्ध बोया गया क्षेत्र) × 100। एक वर्ष में 3 क्रमिक फसलें लेने पर यह (3/1) × 100 = 300% होती है।"
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "Find the Simple Interest on Rs. 9500 at 7% per annum for 4 years.",
-      "qh": "Rs. 9500 पर 7% वार्षिक ब्याज की दर से 4 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "qe": "If the Land Equivalent Ratio (LER) of an intercropping system is 1.28, what does it indicate?",
+      "qh": "यदि किसी अंतरफसलीय (Intercropping) प्रणाली का भूमि समतुल्य अनुपात (LER) 1.28 है, तो इसका क्या अर्थ है?",
       "oe": [
-        "Rs. 2780",
-        "Rs. 2610",
-        "Rs. 2660",
-        "Rs. 3325"
+        "Intercropping gives 28% less yield than sole cropping",
+        "Sole cropping requires 28% less land than intercropping",
+        "No yield advantage over sole cropping",
+        "28% more land would be needed under sole cropping to obtain the same combined yield"
       ],
       "oh": [
-        "Rs. 2780",
-        "Rs. 2610",
-        "Rs. 2660",
-        "Rs. 3325"
+        "अंतरफसल से एकल फसल की तुलना में 28% कम उपज मिलती है",
+        "एकल फसल को अंतरफसल की तुलना में 28% कम भूमि चाहिए",
+        "एकल फसल पर कोई उपज लाभ नहीं है",
+        "समान संयुक्त उपज पाने के लिए एकल फसल में 28% अधिक भूमि की आवश्यकता होगी"
       ],
-      "a": 2,
-      "ee": "SI = (P × R × T)/100 = (9500 × 7 × 4)/100 = Rs. 2660.",
-      "eh": "साधारण ब्याज = (9500 × 7 × 4)/100 = Rs. 2660।"
+      "a": 3,
+      "ee": "An LER greater than 1.0 indicates a yield advantage of intercropping; LER = 1.28 means sole cropping would need 28% extra land to match the intercrop output.",
+      "eh": "1.0 से अधिक LER अंतरफसल के लाभ को दर्शाता है; 1.28 का अर्थ है कि उतनी ही संयुक्त उपज के लिए एकल फसलों में 28% अधिक भूमि लगेगी।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "A sum of Rs. 2200 is divided between Ram and Shyam in the ratio 4 : 7. Find Ram's share.",
-      "qh": "Rs. 2200 की राशि को राम और श्याम के बीच 4 : 7 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
+      "sec": "Part I · Agronomy",
+      "qe": "Which term describes growing a succeeding crop in the standing previous crop just before its harvest (e.g., sowing lentil or lathyrus in standing rice)?",
+      "qh": "खड़ी पिछली फसल की कटाई से ठीक पहले उसी खेत में अगली फसल बोने की पद्धति (जैसे खड़ी धान में मसूर या खेसारी बोना) को क्या कहते हैं?",
       "oe": [
-        "Rs. 1400",
-        "Rs. 800",
-        "Rs. 600",
-        "Rs. 1000"
+        "Relay cropping (Utera/Paira)",
+        "Strip intercropping",
+        "Alley cropping",
+        "Ratoon cropping"
       ],
       "oh": [
-        "Rs. 1400",
-        "Rs. 800",
-        "Rs. 600",
-        "Rs. 1000"
+        "रिले क्रॉपिंग (उतेरा/पैरा)",
+        "स्ट्रिप इंटरक्रॉपिंग",
+        "एली क्रॉपिंग",
+        "रेटून क्रॉपिंग"
       ],
-      "a": 1,
-      "ee": "Ram's share = (4/(4+7)) × 2200 = Rs. 800.",
-      "eh": "राम का हिस्सा = (4/11) × 2200 = Rs. 800।"
+      "a": 0,
+      "ee": "Relay cropping (locally called Utera in MP/Chhattisgarh and Paira in Bihar/WB) overlaps two crops briefly to utilize residual soil moisture.",
+      "eh": "रिले क्रॉपिंग (जिसे मध्य प्रदेश/छत्तीसगढ़ में उतेरा और बिहार/बंगाल में पैरा कहते हैं) में बची हुई मृदा नमी का उपयोग करने हेतु खड़ी फसल में अगली फसल बोई जाती है।"
     },
     {
       "qe": "Which cereal crop is popularly known as the 'Queen of Cereals' due to its high genetic yield potential?",
@@ -90,24 +90,24 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "Find the average of the five numbers: 128, 129, 130, 131, and 132.",
-      "qh": "पाँच संख्याओं 128, 129, 130, 131 और 132 का औसत ज्ञात कीजिए।",
+      "sec": "Part I · Agronomy",
+      "qe": "Which of the following is the primary principle of crop rotation for maintaining long-term soil fertility?",
+      "qh": "दीर्घकालिक मृदा उर्वरता बनाए रखने के लिए फसल चक्र (Crop Rotation) का मुख्य सिद्धांत कौन-सा है?",
       "oe": [
-        "131",
-        "129",
-        "130",
-        "132"
+        "Growing deep-rooted crops every season",
+        "Alternating legume crops with non-legume (cereal) crops",
+        "Repeatedly growing the highest-value cash crop",
+        "Keeping the land permanently flooded"
       ],
       "oh": [
-        "131",
-        "129",
-        "130",
-        "132"
+        "प्रत्येक मौसम में गहरी जड़ वाली फसलें उगाना",
+        "दलहनी फसलों को गैर-दलहनी (अनाज) फसलों के साथ अदल-बदल कर उगाना",
+        "केवल सर्वाधिक मूल्यवान नकदी फसल को बार-बार उगाना",
+        "भूमि को स्थायी रूप से जलमग्न रखना"
       ],
-      "a": 2,
-      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 130.",
-      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 130।"
+      "a": 1,
+      "ee": "Rotating legumes (biological N fixation) with heavy-feeding cereals improves soil nitrogen balance, breaks pest/disease cycles, and optimizes nutrient use across depths.",
+      "eh": "दलहनी फसलों (जैविक नाइट्रोजन स्थिरीकरण) को अनाज फसलों के साथ चक्र में उगाने से मृदा नाइट्रोजन संतुलन सुधरता है और कीट-रोग चक्र टूटता है।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -130,44 +130,44 @@
       "eh": "एच.जे. मुलर (1927) ने ड्रोसोफिला में, स्टैडलर (1928) ने जौ/मक्का में X-किरण उत्परिवर्तन और ऑएरबैक ने रासायनिक उत्परिवर्तन खोजा।"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Al3+ > Ca2+ > Mg2+ > K+ > Na+'?",
-      "qh": "Agronomy के संदर्भ में 'Al3+ > Ca2+ > Mg2+ > K+ > Na+' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "What is the recommended seed rate for normal timely-sown irrigated wheat per hectare?",
+      "qh": "सामान्य समय पर बोए जाने वाले सिंचित गेहूँ की अनुशंसित बीज दर प्रति हेक्टेयर कितनी है?",
       "oe": [
-        "Zea mays indurata (Flint corn) dominates India; indentata is Dent corn (USA); everta is Popcorn; saccharata is Sweet corn.",
-        "(25/100) × 850 =",
-        "Each letter shifts +1",
-        "Higher valence and smaller hydrated radius increase adsorption strength: Al3+ > H+ > Ca2+ > Mg2+ > K+ ≈ NH4+ > Na+."
+        "60 kg/ha",
+        "100 kg/ha",
+        "150 kg/ha",
+        "180 kg/ha"
       ],
       "oh": [
-        "Zea mays indurata (Flint corn) dominates India; indentata is Dent corn (USA); everta is Popcorn; saccharata is Sweet corn.",
-        "(25/100) × 850 =",
-        "Each letter shifts +1",
-        "Higher valence and smaller hydrated radius increase adsorption strength: Al3+ > H+ > Ca2+ > Mg2+ > K+ ≈ NH4+ > Na+."
+        "60 किग्रा/हे.",
+        "100 किग्रा/हे.",
+        "150 किग्रा/हे.",
+        "180 किग्रा/हे."
       ],
-      "a": 3,
-      "ee": "Verified fact: Al3+ > Ca2+ > Mg2+ > K+ > Na+ — Higher valence and smaller hydrated radius increase adsorption strength: Al3+ > H+ > Ca2+ > Mg2+ > K+ ≈ NH4+ > Na+.",
-      "eh": "सत्यापित तथ्य: Al3+ > Ca2+ > Mg2+ > K+ > Na+ — Higher valence and smaller hydrated radius increase adsorption strength: Al3+ > H+ > Ca2+ > Mg2+ > K+ ≈ NH4+ > Na+.",
-      "sec": "Part I · Agronomy"
+      "a": 1,
+      "ee": "Timely sown irrigated wheat requires 100 kg/ha; late sown or zero-till uses 125 kg/ha.",
+      "eh": "समय पर बोए गए सिंचित गेहूँ के लिए 100 किग्रा/हे. तथा देरी से बुवाई हेतु 125 किग्रा/हे. बीज दर है।"
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "Find the Least Common Multiple (LCM) of 125 and 175.",
-      "qh": "125 और 175 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
+      "qe": "In multi-storeyed cropping common in Kerala coconut plantations, what is the classic vertical combination of crops?",
+      "qh": "केरल के नारियल बागानों में प्रचलित बहु-मंजिला फसल प्रणाली (Multi-storeyed Cropping) का आदर्श ऊर्ध्वाधर संयोजन कौन-सा है?",
       "oe": [
-        "875",
-        "1000",
-        "900",
-        "25"
+        "Wheat + Mustard + Chickpea",
+        "Sugarcane + Potato + Onion",
+        "Coconut + Black Pepper + Cocoa + Pineapple",
+        "Rice + Jute + Sesame"
       ],
       "oh": [
-        "875",
-        "1000",
-        "900",
-        "25"
+        "गेहूं + सरसों + चना",
+        "गन्ना + आलू + प्याज",
+        "नारियल + काली मिर्च + कोको + अनानास",
+        "धान + जूट + तिल"
       ],
-      "a": 0,
-      "ee": "HCF(125, 175) = 25; LCM = (125 × 175) / 25 = 875.",
-      "eh": "LCM = (125 × 175) / 25 = 875।"
+      "a": 2,
+      "ee": "Coconut (top canopy), black pepper (climbing vine on trunk), cocoa (middle storey), and pineapple (ground storey) maximize light and vertical space utilization.",
+      "eh": "नारियल (शीर्ष छत्र), काली मिर्च (तने पर चढ़ने वाली बेल), कोको (मध्य परत) और अनानास (भूमि परत) प्रकाश और स्थान का अधिकतम उपयोग करते हैं।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -210,24 +210,24 @@
       "eh": "बेंच टेरेसिंग 16–33% तीव्र ढाल पर अपनाई जाती है; समोच्च मेड़बंदी <6% ढाल व <600 मिमी वर्षा वाले क्षेत्रों हेतु उपयुक्त है।"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Only ATP (no NADPH or O2)'?",
-      "qh": "Agronomy के संदर्भ में 'Only ATP (no NADPH or O2)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "Which critical growth stage of wheat is most sensitive to irrigation water stress?",
+      "qh": "गेहूँ की कौन सी क्रांतिक अवस्था सिंचाई जल तनाव के प्रति सर्वाधिक संवेदनशील है?",
       "oe": [
-        "Early blight (Alternaria solani) produces dry necrotic lesions with concentric ridges (target-board effect) on senescing lower foliage ",
-        "Intermediate class",
-        "Cyclic electron flow (P700 -> FRS -> Fd -> Cyt b6f -> PC -> P700) generates a proton gradient for ATP synthesis only; neither water spl",
-        "A rotavator (rotary tiller) driven by tractor PTO pulverizes soil, incorporates crop residue/green manure, and prepares a ready seedbed"
+        "Crown Root Initiation (CRI)",
+        "Late tillering",
+        "Flowering stage",
+        "Dough stage"
       ],
       "oh": [
-        "Early blight (Alternaria solani) produces dry necrotic lesions with concentric ridges (target-board effect) on senescing lower foliage ",
-        "Intermediate class",
-        "Cyclic electron flow (P700 -> FRS -> Fd -> Cyt b6f -> PC -> P700) generates a proton gradient for ATP synthesis only; neither water spl",
-        "A rotavator (rotary tiller) driven by tractor PTO pulverizes soil, incorporates crop residue/green manure, and prepares a ready seedbed"
+        "शीर्ष जड़ बनना (CRI)",
+        "देर से कल्ले फूटना",
+        "पुष्पन अवस्था",
+        "दूधिया अवस्था"
       ],
-      "a": 2,
-      "ee": "Verified fact: Only ATP (no NADPH or O2) — Cyclic electron flow (P700 -> FRS -> Fd -> Cyt b6f -> PC -> P700) generates a proton gradient for ATP synthesis only; neither water splitting (O2) nor NADP+ reduction occurs.",
-      "eh": "सत्यापित तथ्य: Only ATP (no NADPH or O2) — Cyclic electron flow (P700 -> FRS -> Fd -> Cyt b6f -> PC -> P700) generates a proton gradient for ATP synthesis only; neither water splitting (O2) nor NADP+ reduction occurs.",
-      "sec": "Part I · Agronomy"
+      "a": 0,
+      "ee": "CRI stage occurs 21 days after sowing and is the single most critical irrigation stage in wheat.",
+      "eh": "बुवाई के 21 दिन बाद आने वाली CRI अवस्था गेहूँ में सिंचाई की सबसे क्रांतिक अवस्था है।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -250,24 +250,24 @@
       "eh": "गेंदे (Tagetes erecta) की जड़ों से स्रावित α-टरथिएनिल रसायन मृदा के जड़-गाँठ सूत्रकृमि को प्रभावी ढंग से नष्ट करता है।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'South-West Monsoon (June – September)'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'South-West Monsoon (June – September)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Pigeonpea (Arhar)?",
+      "qh": "अरहर के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
       "oe": [
-        "Release of biochemical",
-        "N Ratio: Soil Organic Matter (%) = Organic",
-        "Few/Little = Almost None (negative) | A few/A little",
-        "Contributes ~75%"
+        "70%",
+        "60%",
+        "65%",
+        "75%"
       ],
       "oh": [
-        "Release of biochemical",
-        "N Ratio: Soil Organic Matter (%) = Organic",
-        "Few/Little = Almost None (negative) | A few/A little",
-        "Contributes ~75%"
+        "70%",
+        "60%",
+        "65%",
+        "75%"
       ],
       "a": 3,
-      "ee": "Verified fact: South-West Monsoon (June – September) — Contributes ~75%",
-      "eh": "सत्यापित तथ्य: South-West Monsoon (June – September) — Contributes ~75%",
-      "sec": "Part I · Seed Science"
+      "ee": "Under IMSCS, certified Pigeonpea (Arhar) seed requires at least 75% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित अरहर बीज के लिए न्यूनतम 75% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -290,24 +290,24 @@
       "eh": "आयत का क्षेत्रफल = 80 × 41 = 3280 वर्ग मीटर।"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Kusum; Aghani & Jethwi'?",
-      "qh": "Agronomy के संदर्भ में 'Kusum; Aghani & Jethwi' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "Which oilseed crop is known as the 'Queen of Oilseeds' due to high oil stability?",
+      "qh": "उच्च तेल स्थिरता के कारण किस तिलहनी फसल को 'तिलहनों की रानी' कहा जाता है?",
       "oe": [
-        "(25/100) × 850 =",
-        "Each letter shifts +1",
-        "Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superior lac, and has two crops: Aghani and Jethwi. Rangeeni ",
-        "Paraquat (contact) and Glyphosate (systemic) are non-selective burn-down herbicides with negligible soil residual activity, ideal befor"
+        "Groundnut",
+        "Sesame",
+        "Mustard",
+        "Sunflower"
       ],
       "oh": [
-        "(25/100) × 850 =",
-        "Each letter shifts +1",
-        "Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superior lac, and has two crops: Aghani and Jethwi. Rangeeni ",
-        "Paraquat (contact) and Glyphosate (systemic) are non-selective burn-down herbicides with negligible soil residual activity, ideal befor"
+        "मूँगफली",
+        "तिल",
+        "सरसों",
+        "सूरजमुखी"
       ],
-      "a": 2,
-      "ee": "Verified fact: Kusum; Aghani & Jethwi — Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superior lac, and has two crops: Aghani and Jethwi. Rangeeni strain grows on Palas/Ber with Baisakhi and Katki crops.",
-      "eh": "सत्यापित तथ्य: Kusum; Aghani & Jethwi — Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superior lac, and has two crops: Aghani and Jethwi. Rangeeni strain grows on Palas/Ber with Baisakhi and Katki crops.",
-      "sec": "Part I · Agronomy"
+      "a": 1,
+      "ee": "Sesame (Sesamum indicum) contains sesamol antioxidant giving exceptional shelf stability.",
+      "eh": "तिल में सेसामॉल एंटीऑक्सीडेंट होता है जिससे इसके तेल की गुणवत्ता लंबे समय तक बनी रहती है।"
     },
     {
       "sec": "Part I · Plant Physiology",

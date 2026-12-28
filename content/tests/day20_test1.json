@@ -10,24 +10,24 @@
   "duration_seconds": 1350,
   "questions": [
     {
-      "sec": "Part I · Seed Science",
-      "qe": "A grain merchant buys a seed lot for Rs. 2700 and sells it at a profit of 5%. What is the selling price?",
-      "qh": "एक बीज व्यापारी Rs. 2700 में बीज खरीदकर 5% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
+      "sec": "Part I · Plant Physiology",
+      "qe": "In C4 plants such as maize and sugarcane, what is the first stable product formed after initial CO2 fixation by PEP carboxylase in mesophyll cells?",
+      "qh": "मक्का और गन्ना जैसे C4 पौधों की पर्णमध्योतक (mesophyll) कोशिकाओं में PEP कार्बोक्सिलेज द्वारा प्रथम CO2 स्थिरीकरण के बाद बनने वाला पहला स्थिर उत्पाद क्या है?",
       "oe": [
-        "Rs. 2750",
-        "Rs. 2875",
-        "Rs. 2835",
-        "Rs. 2785"
+        "3-Phosphoglyceric acid (3-PGA)",
+        "Pyruvic acid",
+        "Ribulose-1,5-bisphosphate (RuBP)",
+        "Oxaloacetic acid (OAA)"
       ],
       "oh": [
-        "Rs. 2750",
-        "Rs. 2875",
-        "Rs. 2835",
-        "Rs. 2785"
+        "3-फॉस्फोग्लिसरिक अम्ल (3-PGA)",
+        "पाइरुविक अम्ल",
+        "रिबुलोज-1,5-बाइफॉस्फेट (RuBP)",
+        "ऑक्जेलोएसिटिक अम्ल (OAA)"
       ],
-      "a": 2,
-      "ee": "SP = CP × (100 + 5)/100 = 2700 × 105/100 = Rs. 2835.",
-      "eh": "SP = 2700 × 105/100 = Rs. 2835।"
+      "a": 3,
+      "ee": "PEP carboxylase fixes HCO3- onto PEP (3C) to form oxaloacetic acid (4C), which is rapidly converted to malate or aspartate.",
+      "eh": "PEP कार्बोक्सिलेज, PEP (3C) के साथ CO2 जोड़कर चार कार्बन वाला ऑक्जेलोएसिटिक अम्ल (OAA) बनाता है, जो शीघ्र ही मैलेट या एस्पार्टेट में बदल जाता है।"
     },
     {
       "sec": "Part I · Plant Physiology",
@@ -70,44 +70,44 @@
       "eh": "1000 × 24/100 = 240।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "Find the average of the five numbers: 169, 173, 177, 181, and 185.",
-      "qh": "पाँच संख्याओं 169, 173, 177, 181 और 185 का औसत ज्ञात कीजिए।",
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which plant growth hormone is primarily responsible for inducing stomatal closure during drought stress?",
+      "qh": "सूखे की स्थिति में रंध्रों (stomata) को बंद करने के लिए मुख्य रूप से कौन-सा पादप हार्मोन उत्तरदायी होता है?",
       "oe": [
-        "181",
-        "177",
-        "185",
-        "173"
+        "Abscisic acid (ABA)",
+        "Gibberellic acid (GA3)",
+        "Auxin (IAA)",
+        "Cytokinin"
       ],
       "oh": [
-        "181",
-        "177",
-        "185",
-        "173"
+        "एब्सिसिक अम्ल (ABA)",
+        "जिबरेलिक अम्ल (GA3)",
+        "ऑक्सिन (IAA)",
+        "साइटोकाइनिन"
       ],
-      "a": 1,
-      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 177.",
-      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 177।"
+      "a": 0,
+      "ee": "ABA accumulates under water deficit, triggering efflux of K+ and Cl- ions from guard cells so they lose turgor and close the stomata.",
+      "eh": "जल की कमी होने पर एब्सिसिक अम्ल (ABA) रक्षक कोशिकाओं से K+ व Cl- आयनों को बाहर निकालता है जिससे कोशिकाएं शिथिल हो जाती हैं और रंध्र बंद हो जाते हैं।"
     },
     {
-      "sec": "Part I · Agronomy",
-      "qe": "A grain merchant buys a seed lot for Rs. 3150 and sells it at a profit of 24%. What is the selling price?",
-      "qh": "एक बीज व्यापारी Rs. 3150 में बीज खरीदकर 24% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which phenomenon describes the upward movement of water in tall trees driven by tension created by evaporation from leaf surfaces?",
+      "qh": "पत्ती की सतह से वाष्पोत्सर्जन द्वारा उत्पन्न तनाव के कारण ऊंचे वृक्षों में जल के ऊपर चढ़ने की प्रक्रिया किस सिद्धांत से समझाई जाती है?",
       "oe": [
-        "Rs. 3831",
-        "Rs. 3390",
-        "Rs. 3956",
-        "Rs. 3906"
+        "Root pressure only",
+        "Cohesion-Tension theory",
+        "Imbibition theory",
+        "Active ion transport"
       ],
       "oh": [
-        "Rs. 3831",
-        "Rs. 3390",
-        "Rs. 3956",
-        "Rs. 3906"
+        "केवल मूल दाब सिद्धांत",
+        "संसंजन-तनाव सिद्धांत (Cohesion-Tension theory)",
+        "अंतःशोषण सिद्धांत",
+        "सक्रिय आयन परिवहन"
       ],
-      "a": 3,
-      "ee": "SP = CP × (100 + 24)/100 = 3150 × 124/100 = Rs. 3906.",
-      "eh": "SP = 3150 × 124/100 = Rs. 3906।"
+      "a": 1,
+      "ee": "Proposed by Dixon and Joly, the Cohesion-Tension theory explains how transpirational pull lifts continuous water columns through xylem vessels.",
+      "eh": "डिक्सन और जॉली द्वारा प्रतिपादित संसंजन-तनाव सिद्धांत बताता है कि वाष्पोत्सर्जन खिंचाव के कारण जाइलम वाहिकाओं में निरंतर जल स्तंभ ऊपर खिंचता है।"
     },
     {
       "sec": "Part I · Soil Science",
@@ -130,24 +130,24 @@
       "eh": "रोगग्रस्त पत्ती का कटा सिरा साफ पानी में डुबोने पर दूधिया जीवाणु स्राव (ऊज़ टेस्ट) निकलना BLB की सटीक पहचान है।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "Find the average of the five numbers: 14, 15, 16, 17, and 18.",
-      "qh": "पाँच संख्याओं 14, 15, 16, 17 और 18 का औसत ज्ञात कीजिए।",
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which micronutrient is directly required for the synthesis of auxin (IAA) because it acts as a cofactor in tryptophan synthesis?",
+      "qh": "ट्रिप्टोफेन संश्लेषण में सह-कारक के रूप में कार्य करके ऑक्सिन (IAA) के निर्माण हेतु कौन-सा सूक्ष्म पोषक तत्व प्रत्यक्ष रूप से आवश्यक है?",
       "oe": [
-        "15",
-        "17",
-        "18",
-        "16"
+        "Boron (B)",
+        "Copper (Cu)",
+        "Zinc (Zn)",
+        "Chlorine (Cl)"
       ],
       "oh": [
-        "15",
-        "17",
-        "18",
-        "16"
+        "बोरॉन (B)",
+        "तांबा (Cu)",
+        "जिंक (Zn)",
+        "क्लोरीन (Cl)"
       ],
-      "a": 3,
-      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 16.",
-      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 16।"
+      "a": 2,
+      "ee": "Zinc deficiency reduces tryptophan biosynthesis, lowering IAA levels and causing symptoms like 'little leaf' and rosetting.",
+      "eh": "जिंक की कमी से ट्रिप्टोफेन और फलस्वरूप IAA का निर्माण घट जाता है, जिससे 'छोटी पत्ती' (little leaf) और रोसेट जैसे लक्षण दिखाई देते हैं।"
     },
     {
       "qe": "What is the scientific name of the popular fruit crop mango?",
@@ -170,44 +170,44 @@
       "sec": "Part I · Horticulture"
     },
     {
-      "qe": "In Plant Physiology, which statement accurately describes 'Coordinate District Credit Plans'?",
-      "qh": "Plant Physiology के संदर्भ में 'Coordinate District Credit Plans' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Plant Physiology",
+      "qe": "Synthesis of glucose from non-carbohydrate precursors (fats/amino acids) is known as:",
+      "qh": "गैर-कार्बोहाइड्रेट स्रोतों (वसा/अमीनो अम्ल) से ग्लूकोज के संश्लेषण को क्या कहते हैं?",
       "oe": [
-        "Integrate ICAR",
-        "Bending non-productive shoots creates a horizontal 'photosynthetic lung' that feeds the root system and stimulates thick, long-stemmed ",
-        "pF = log10(cm of water column). Saturation = 0; Field Capacity (~340 cm) = 2.53; PWP (~15,300 cm) = 4.18; Hygroscopic (−31 bar) = 4.5; ",
-        "Under the Service Area Approach / Lead Bank Scheme, the Lead Bank coordinates all financial institutions in the district to prepare and"
+        "Glycolysis",
+        "Gluconeogenesis",
+        "Photorespiration",
+        "Fermentation"
       ],
       "oh": [
-        "Integrate ICAR",
-        "Bending non-productive shoots creates a horizontal 'photosynthetic lung' that feeds the root system and stimulates thick, long-stemmed ",
-        "pF = log10(cm of water column). Saturation = 0; Field Capacity (~340 cm) = 2.53; PWP (~15,300 cm) = 4.18; Hygroscopic (−31 bar) = 4.5; ",
-        "Under the Service Area Approach / Lead Bank Scheme, the Lead Bank coordinates all financial institutions in the district to prepare and"
+        "ग्लाइकोलाइसिस",
+        "ग्लूकोनियोजेनेसिस",
+        "प्रकाश-श्वसन",
+        "किण्वन"
       ],
-      "a": 3,
-      "ee": "Verified fact: Coordinate District Credit Plans — Under the Service Area Approach / Lead Bank Scheme, the Lead Bank coordinates all financial institutions in the district to prepare and implement the District Credit Plan (DCP).",
-      "eh": "सत्यापित तथ्य: Coordinate District Credit Plans — Under the Service Area Approach / Lead Bank Scheme, the Lead Bank coordinates all financial institutions in the district to prepare and implement the District Credit Plan (DCP).",
-      "sec": "Part I · Plant Physiology"
+      "a": 1,
+      "ee": "Gluconeogenesis converts fatty acids (via glyoxylate cycle) into sucrose in germinating oilseeds.",
+      "eh": "ग्लूकोनियोजेनेसिस अंकुरित तिलहनी बीजों में वसा को शर्करा में बदलता है।"
     },
     {
       "sec": "Part I · Plant Physiology",
-      "qe": "Find the average of the five numbers: 110, 111, 112, 113, and 114.",
-      "qh": "पाँच संख्याओं 110, 111, 112, 113 और 114 का औसत ज्ञात कीजिए।",
+      "qe": "In photoperiodism, which pigment exists in two interconvertible forms (Pr and Pfr) and regulates flowering responses in plants?",
+      "qh": "दीप्तिकालिता (photoperiodism) में कौन-सा वर्णक दो अंतर-परिवर्तनीय रूपों (Pr और Pfr) में पाया जाता है और पौधों में पुष्पन को नियंत्रित करता है?",
       "oe": [
-        "111",
-        "113",
-        "114",
-        "112"
+        "Chlorophyll b",
+        "Carotene",
+        "Xanthophyll",
+        "Phytochrome"
       ],
       "oh": [
-        "111",
-        "113",
-        "114",
-        "112"
+        "क्लोरोफिल b",
+        "कैरोटीन",
+        "ज़ैंथोफिल",
+        "फाइटोक्रोम"
       ],
       "a": 3,
-      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 112.",
-      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 112।"
+      "ee": "Phytochrome absorbs red light (660 nm) converting Pr to active Pfr, and far-red light (730 nm) converting Pfr back to Pr.",
+      "eh": "फाइटोक्रोम लाल प्रकाश (660 nm) अवशोषित कर Pr से सक्रिय Pfr रूप में तथा दूर-लाल प्रकाश (730 nm) में पुनः Pr रूप में परिवर्तित हो जाता है।"
     },
     {
       "sec": "Part I · Soil Science",
@@ -251,43 +251,43 @@
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "In Agronomy, which statement accurately describes 'Rice gall midge'?",
-      "qh": "Agronomy के संदर्भ में 'Rice gall midge' के लिए कौन-सा कथन सही है?",
+      "qe": "In minimum tillage systems, what is the primary function of leaving crop residues on the soil surface?",
+      "qh": "न्यूनतम भूपरिष्करण प्रणाली में मिट्टी की सतह पर फसल अवशेष छोड़ने का मुख्य उद्देश्य क्या है?",
       "oe": [
-        "Rice gall midge (Orseolia oryzae, Diptera: Cecidomyiidae) maggots feed at the apical meristem, secreting cecidogen that turns the tille",
-        "(10/100) × 950 =",
-        "IBA is the most effective",
-        "Spraying NAA @ 200 ppm during October (flower bud differentiation) followed by single deblossoming at bud burst significantly reduces m"
+        "Increase soil compaction",
+        "Promote rapid surface runoff",
+        "Eliminate all soil microorganisms",
+        "Reduce soil erosion and conserve moisture"
       ],
       "oh": [
-        "Rice gall midge (Orseolia oryzae, Diptera: Cecidomyiidae) maggots feed at the apical meristem, secreting cecidogen that turns the tille",
-        "(10/100) × 950 =",
-        "IBA is the most effective",
-        "Spraying NAA @ 200 ppm during October (flower bud differentiation) followed by single deblossoming at bud burst significantly reduces m"
+        "मृदा संघनन बढ़ाना",
+        "तेज सतही अपवाह को बढ़ावा देना",
+        "सभी मृदा सूक्ष्मजीवों को नष्ट करना",
+        "मृदा अपरदन कम करना और नमी संरक्षित करना"
       ],
-      "a": 0,
-      "ee": "Verified fact: Rice gall midge — Rice gall midge (Orseolia oryzae, Diptera: Cecidomyiidae) maggots feed at the apical meristem, secreting cecidogen that turns the tiller into a sterile silver shoot.",
-      "eh": "सत्यापित तथ्य: Rice gall midge — Rice gall midge (Orseolia oryzae, Diptera: Cecidomyiidae) maggots feed at the apical meristem, secreting cecidogen that turns the tiller into a sterile silver shoot."
+      "a": 3,
+      "ee": "Surface residue mulch shields soil aggregates from raindrop impact, lowers evaporation loss, curbs wind/water erosion, and adds organic matter.",
+      "eh": "सतही फसल अवशेष वर्षा की बूंदों से मृदा समुच्चयों की रक्षा करते हैं, वाष्पीकरण व अपरदन घटाते हैं और कार्बनिक पदार्थ जोड़ते हैं।"
     },
     {
       "sec": "Part I · Agri Econ / Ext / Engg",
-      "qe": "In Agri Econ / Ext / Engg, which statement accurately describes 'Caryopsis'?",
-      "qh": "Agri Econ / Ext / Engg के संदर्भ में 'Caryopsis' के लिए कौन-सा कथन सही है?",
+      "qe": "The Training and Visit (T&V) agricultural extension system was introduced in India by:",
+      "qh": "भारत में प्रशिक्षण एवं भ्रमण (T&V) कृषि प्रसार प्रणाली किसके द्वारा शुरू की गई?",
       "oe": [
-        "(30/100) × 400 =",
-        "Neubauer seedling method grows 100 rye (Secale cereale) seedlings in 100 g soil for 17 days to exhaustively extract available P and K;",
-        "(25/100) × 350 =",
-        "Pericarp fused with"
+        "Daniel Benor (1974)",
+        "Albert Mayer (1948)",
+        "S.K. Dey (1952)",
+        "F.L. Brayne (1920)"
       ],
       "oh": [
-        "(30/100) × 400 =",
-        "Neubauer seedling method grows 100 rye (Secale cereale) seedlings in 100 g soil for 17 days to exhaustively extract available P and K;",
-        "(25/100) × 350 =",
-        "Pericarp fused with"
+        "डेनियल बेनोर (1974)",
+        "अल्बर्ट मेयर (1948)",
+        "एस.के. डे (1952)",
+        "एफ.एल. ब्रेन (1920)"
       ],
-      "a": 3,
-      "ee": "Verified fact: Caryopsis — Pericarp fused with",
-      "eh": "सत्यापित तथ्य: Caryopsis — Pericarp fused with"
+      "a": 0,
+      "ee": "Daniel Benor introduced the World Bank-assisted T&V system in Rajasthan & MP in 1974.",
+      "eh": "डेनियल बेनोर ने 1974 में विश्व बैंक की सहायता से T&V प्रसार प्रणाली शुरू की।"
     },
     {
       "sec": "Part I · Plant Physiology",
@@ -331,23 +331,23 @@
     },
     {
       "sec": "Part I · Plant Physiology",
-      "qe": "In Plant Physiology, which statement accurately describes 'Stale seedbed'?",
-      "qh": "Plant Physiology के संदर्भ में 'Stale seedbed' के लिए कौन-सा कथन सही है?",
+      "qe": "Under neutral to alkaline soil pH (6.5-8.0), which ionic form of inorganic orthophosphate is predominantly absorbed by plant roots?",
+      "qh": "उदासीन से क्षारीय मृदा pH (6.5-8.0) की स्थिति में पादप जड़ों द्वारा अकार्बनिक ऑर्थोफॉस्फेट का कौन सा आयनिक रूप मुख्यतः अवशोषित होता है?",
       "oe": [
-        "Eublemma amabilis (white lac predator) and Holcocera pulverea (black lac predator) are the two major lepidopteran predators of lac; Gal",
-        "CRD omits local control (blocking), maximizing error degrees of freedom when experimental units are completely uniform; RBD adds 1-way",
-        "Stale seedbed flushes and kills early weeds prior to sowing; blind tillage is performed after sowing but before crop emergence.",
-        "Fluchloralin (Basalin) and Trifluralin are dinitroaniline herbicides highly prone to volatilization and photodegradation, requiring imm"
+        "H3PO4 molecule",
+        "PO4³⁻ ion",
+        "HPO4²⁻ ion",
+        "P2O5 anhydride"
       ],
       "oh": [
-        "Eublemma amabilis (white lac predator) and Holcocera pulverea (black lac predator) are the two major lepidopteran predators of lac; Gal",
-        "CRD omits local control (blocking), maximizing error degrees of freedom when experimental units are completely uniform; RBD adds 1-way",
-        "Stale seedbed flushes and kills early weeds prior to sowing; blind tillage is performed after sowing but before crop emergence.",
-        "Fluchloralin (Basalin) and Trifluralin are dinitroaniline herbicides highly prone to volatilization and photodegradation, requiring imm"
+        "H3PO4 अणु",
+        "PO4³⁻ आयन",
+        "HPO4²⁻ आयन",
+        "P2O5 एनहाइड्राइड"
       ],
       "a": 2,
-      "ee": "Verified fact: Stale seedbed — Stale seedbed flushes and kills early weeds prior to sowing; blind tillage is performed after sowing but before crop emergence.",
-      "eh": "सत्यापित तथ्य: Stale seedbed — Stale seedbed flushes and kills early weeds prior to sowing; blind tillage is performed after sowing but before crop emergence."
+      "ee": "Below pH 7.2, H2PO4- dominates; above pH 7.2 (neutral-alkaline soils), HPO4^2- becomes the predominant plant-available orthophosphate species.",
+      "eh": "pH 7.2 से कम पर H2PO4⁻ और pH 7.2 से अधिक (उदासीन-क्षारीय मृदा) पर HPO4²⁻ प्रमुख पादप-उपलब्ध रूप होता है।"
     },
     {
       "sec": "Part I · Horticulture",
@@ -410,24 +410,24 @@
       "eh": "जैविक पदार्थ में ~58% कार्बन मानकर वैन बेमेलेन गुणांक 100/58 = 1.724 होता है (P×2.29 = P2O5, K×1.20 = K2O, N×6.25 = प्रोटीन)।"
     },
     {
-      "qe": "In Plant Physiology, which statement accurately describes 'Trash mulching and earthing up'?",
-      "qh": "Plant Physiology के संदर्भ में 'Trash mulching and earthing up' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which plant hormone is known as the 'Stress Hormone' because it triggers stomatal closure?",
+      "qh": "रंध्र बंद करने के कारण किस पादप हार्मोन को 'तनाव हार्मोन' (Stress Hormone) कहा जाता है?",
       "oe": [
-        "Trash mulching (10–15 cm thick) conserves moisture and lowers soil temperature, while timely earthing up and frequent irrigation preven",
-        "'Neither of + plural",
-        "Carotenoids (beta-carotene and xanthophylls like violaxanthin/zeaxanthin) harvest blue-green light and dissipate excess excitation ener",
-        "Under IMSCS, certified"
+        "Auxin",
+        "Gibberellin",
+        "Abscisic Acid (ABA)",
+        "Cytokinin"
       ],
       "oh": [
-        "Trash mulching (10–15 cm thick) conserves moisture and lowers soil temperature, while timely earthing up and frequent irrigation preven",
-        "'Neither of + plural",
-        "Carotenoids (beta-carotene and xanthophylls like violaxanthin/zeaxanthin) harvest blue-green light and dissipate excess excitation ener",
-        "Under IMSCS, certified"
+        "ऑक्सिन",
+        "जिबरेलिन",
+        "एब्सिसिक अम्ल (ABA)",
+        "साइटोकाइनिन"
       ],
-      "a": 0,
-      "ee": "Verified fact: Trash mulching and earthing up — Trash mulching (10–15 cm thick) conserves moisture and lowers soil temperature, while timely earthing up and frequent irrigation prevent Chilo infuscatellus buildup.",
-      "eh": "सत्यापित तथ्य: Trash mulching and earthing up — Trash mulching (10–15 cm thick) conserves moisture and lowers soil temperature, while timely earthing up and frequent irrigation prevent Chilo infuscatellus buildup.",
-      "sec": "Part I · Plant Physiology"
+      "a": 2,
+      "ee": "ABA accumulates rapidly during drought to close stomata and induce seed dormancy.",
+      "eh": "सूखे की स्थिति में ABA तेजी से संचित होकर रंध्र बंद करता है और जल हानि रोकता है।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -490,24 +490,24 @@
       "eh": "आयत का क्षेत्रफल = 31 × 33 = 1023 वर्ग मीटर।"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Intercepts raindrop kinetic energy'?",
-      "qh": "Seed Science के संदर्भ में 'Intercepts raindrop kinetic energy' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the official tag color prescribed under Indian Seed Certification for Nucleus Seed?",
+      "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत केंद्रक बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?",
       "oe": [
-        "Horizontal resistance is governed by multiple minor genes (polygenic), acts uniformly against all pathogen races (race-nonspecific), an",
-        "In Co-dominance (e.g., I^A I^B blood group), neither allele is recessive and both gene products appear simultaneously.",
-        "Spiny blue-black adult beetles scrape upper leaf chlorophyll leaving parallel white streaks, while grubs mine between epidermal layers ",
-        "Surface crop residue absorbs the kinetic energy of falling raindrops, preventing aggregate breakdown, surface crusting, and detachment "
+        "Golden Yellow",
+        "No Official Tag",
+        "White",
+        "Azure Blue"
       ],
       "oh": [
-        "Horizontal resistance is governed by multiple minor genes (polygenic), acts uniformly against all pathogen races (race-nonspecific), an",
-        "In Co-dominance (e.g., I^A I^B blood group), neither allele is recessive and both gene products appear simultaneously.",
-        "Spiny blue-black adult beetles scrape upper leaf chlorophyll leaving parallel white streaks, while grubs mine between epidermal layers ",
-        "Surface crop residue absorbs the kinetic energy of falling raindrops, preventing aggregate breakdown, surface crusting, and detachment "
+        "सुनहरा पीला",
+        "कोई आधिकारिक टैग नहीं",
+        "सफेद",
+        "आसमानी नीला"
       ],
-      "a": 3,
-      "ee": "Verified fact: Intercepts raindrop kinetic energy — Surface crop residue absorbs the kinetic energy of falling raindrops, preventing aggregate breakdown, surface crusting, and detachment while enhancing infiltration.",
-      "eh": "सत्यापित तथ्य: Intercepts raindrop kinetic energy — Surface crop residue absorbs the kinetic energy of falling raindrops, preventing aggregate breakdown, surface crusting, and detachment while enhancing infiltration.",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Initial genetically 100% pure seed maintained directly by the originating breeder.",
+      "eh": "केंद्रक बीज का आधिकारिक टैग रंग कोई आधिकारिक टैग नहीं होता है।"
     }
   ]
 }

@@ -27,10 +27,10 @@
       "a": 2,
       "ee": "SP = CP × (100 + 35)/100 = 200 × 135/100 = Rs. 270.",
       "eh": "SP = 200 × 135/100 = Rs. 270।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part I · Soil Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "An agricultural sprayer is marked at Rs. 2400 and sold at a discount of 10%. Find its selling price.",
       "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 2400 है और इसे 10% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
@@ -50,23 +50,23 @@
       "eh": "विक्रय मूल्य = 2400 × 90/100 = Rs. 2160।"
     },
     {
-      "qe": "In Horticulture, which statement accurately describes '98.44 percent'?",
-      "qh": "Horticulture के संदर्भ में '98.44 percent' के लिए कौन-सा कथन सही है?",
+      "qe": "Which fruit crop is known as the 'King of Arid Fruits'?",
+      "qh": "किस फल को 'शुष्क फलों का राजा' कहा जाता है?",
       "oe": [
-        "Incomplete dominance (Carl Correns) produces an intermediate phenotype (pink) with identical 1:2:1 phenotypic and genotypic ratios.",
-        "Southern blot (E.M. Southern, 1975) detects DNA; Northern blot detects RNA (mRNA expression); Western blot detects specific proteins us",
-        "'Essential for' expresses",
-        "Recurrent parent genome recovery after n backcrosses = [1 - (1/2)^(n+1)] × 100. For BC5 (n=5): [1 - 1/64] × 100 = 63/64 × 100 = 98.44%."
+        "Ber (Ziziphus mauritiana)",
+        "Banana",
+        "Litchi",
+        "Apple"
       ],
       "oh": [
-        "Incomplete dominance (Carl Correns) produces an intermediate phenotype (pink) with identical 1:2:1 phenotypic and genotypic ratios.",
-        "Southern blot (E.M. Southern, 1975) detects DNA; Northern blot detects RNA (mRNA expression); Western blot detects specific proteins us",
-        "'Essential for' expresses",
-        "Recurrent parent genome recovery after n backcrosses = [1 - (1/2)^(n+1)] × 100. For BC5 (n=5): [1 - 1/64] × 100 = 63/64 × 100 = 98.44%."
+        "बेर (Ziziphus mauritiana)",
+        "केला",
+        "लीची",
+        "सेब"
       ],
-      "a": 3,
-      "ee": "Verified fact: 98.44 percent — Recurrent parent genome recovery after n backcrosses = [1 - (1/2)^(n+1)] × 100. For BC5 (n=5): [1 - 1/64] × 100 = 63/64 × 100 = 98.44%.",
-      "eh": "सत्यापित तथ्य: 98.44 percent — Recurrent parent genome recovery after n backcrosses = [1 - (1/2)^(n+1)] × 100. For BC5 (n=5): [1 - 1/64] × 100 = 63/64 × 100 = 98.44%.",
+      "a": 0,
+      "ee": "Ber is extremely drought-hardy and salt-tolerant, thriving in arid and semi-arid tracts of Rajasthan and Gujarat.",
+      "eh": "बेर अत्यधिक सूखा एवं लवण सहिष्णु है और राजस्थान व गुजरात के शुष्क क्षेत्रों में खूब उगाया जाता है।",
       "sec": "Part I · Horticulture"
     },
     {
@@ -87,7 +87,7 @@
       "a": 2,
       "ee": "Ram's share = (3/(3+8)) × 1155 = Rs. 315.",
       "eh": "राम का हिस्सा = (3/11) × 1155 = Rs. 315।",
-      "sec": "Part I · Genetics & Breeding"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Least Common Multiple (LCM) of 100 and 125.",
@@ -107,7 +107,7 @@
       "a": 2,
       "ee": "HCF(100, 125) = 25; LCM = (100 × 125) / 25 = 500.",
       "eh": "LCM = (100 × 125) / 25 = 500।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Least Common Multiple (LCM) of 12 and 20.",
@@ -127,27 +127,27 @@
       "a": 1,
       "ee": "HCF(12, 20) = 4; LCM = (12 × 20) / 4 = 60.",
       "eh": "LCM = (12 × 20) / 4 = 60।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Moniliform antennae and broad waist'?",
-      "qh": "Seed Science के संदर्भ में 'Moniliform antennae and broad waist' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Which chemical amendment is most suitable for reclaiming a calcareous sodic soil (containing native free CaCO3) where elemental acid-formation mobilizes native calcium?",
+      "qh": "Which chemical amendment is most suitable for reclaiming a calcareous sodic soil (containing native free CaCO3) where elemental acid-formation mobilizes native calcium?",
       "oe": [
-        "Straight-Line Annual Depreciation = (Purchase Price − Salvage Value) / Useful Life = (8,00,000 − 80,000) / 10 = Rs 72,000 per year.",
-        "Ctrl + S saves the",
-        "(25/100) × 850 =",
-        "Termites have beaded (moniliform) antennae, broadly joined thorax–abdomen, and two pairs of equal wings; ants have geniculate antennae "
+        "Dolomitic Lime (CaMg(CO3)2)",
+        "Iron Pyrites (FeS2)",
+        "Rock Phosphate",
+        "Muriate of Potash (KCl)"
       ],
       "oh": [
-        "Straight-Line Annual Depreciation = (Purchase Price − Salvage Value) / Useful Life = (8,00,000 − 80,000) / 10 = Rs 72,000 per year.",
-        "Ctrl + S saves the",
-        "(25/100) × 850 =",
-        "Termites have beaded (moniliform) antennae, broadly joined thorax–abdomen, and two pairs of equal wings; ants have geniculate antennae "
+        "Dolomitic Lime (CaMg(CO3)2)",
+        "Iron Pyrites (FeS2)",
+        "Rock Phosphate",
+        "Muriate of Potash (KCl)"
       ],
-      "a": 3,
-      "ee": "Verified fact: Moniliform antennae and broad waist — Termites have beaded (moniliform) antennae, broadly joined thorax–abdomen, and two pairs of equal wings; ants have geniculate antennae and a narrow petiole.",
-      "eh": "सत्यापित तथ्य: Moniliform antennae and broad waist — Termites have beaded (moniliform) antennae, broadly joined thorax–abdomen, and two pairs of equal wings; ants have geniculate antennae and a narrow petiole.",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Iron Pyrites (FeS2) oxidize in moist soil to form sulphuric acid (H2SO4), which reacts with native free CaCO3 to release soluble Ca2+ that displaces exchangeable Na+.",
+      "eh": "Iron Pyrites (FeS2) oxidize in moist soil to form sulphuric acid (H2SO4), which reacts with native free CaCO3 to release soluble Ca2+ that displaces exchangeable Na+."
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 600 and sold at a discount of 5%. Find its selling price.",
@@ -167,7 +167,7 @@
       "a": 0,
       "ee": "SP = MP × (100 − 5)/100 = 600 × 95/100 = Rs. 570.",
       "eh": "विक्रय मूल्य = 600 × 95/100 = Rs. 570।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -210,24 +210,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "In Genetics & Breeding, which statement accurately describes 'Test (GOT)'?",
-      "qh": "Genetics & Breeding के संदर्भ में 'Test (GOT)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Gram pod borer (Helicoverpa armigera) is the key pest of chickpea and pigeonpea; what is the recommended field dose of HaNPV for its microbial management?",
+      "qh": "चना फली छेदक (Helicoverpa armigera) चना व अरहर का प्रमुख कीट है; इसके सूक्ष्मजैविक प्रबंधन हेतु HaNPV की अनुशंसित मात्रा प्रति हेक्टेयर कितनी है?",
       "oe": [
-        "Consecutive differences",
-        "Mandatory for hybrid cotton, castor, musk melon, and",
-        "Chicory / Kasni (Cichorium intybus) seeds float in 5% NaCl brine while heavier berseem seeds sink; Cuscuta is the objectionable weed of",
-        "Straight-Line Annual Depreciation = (Purchase Price − Salvage Value) / Useful Life = (8,00,000 − 80,000) / 10 = Rs 72,000 per year."
+        "250 LE per hectare",
+        "50 LE per hectare",
+        "1000 LE per hectare",
+        "25 LE per hectare"
       ],
       "oh": [
-        "Consecutive differences",
-        "Mandatory for hybrid cotton, castor, musk melon, and",
-        "Chicory / Kasni (Cichorium intybus) seeds float in 5% NaCl brine while heavier berseem seeds sink; Cuscuta is the objectionable weed of",
-        "Straight-Line Annual Depreciation = (Purchase Price − Salvage Value) / Useful Life = (8,00,000 − 80,000) / 10 = Rs 72,000 per year."
+        "250 LE प्रति हेक्टेयर",
+        "50 LE प्रति हेक्टेयर",
+        "1000 LE प्रति हेक्टेयर",
+        "25 LE प्रति हेक्टेयर"
       ],
-      "a": 1,
-      "ee": "Verified fact: Test (GOT) — Mandatory for hybrid cotton, castor, musk melon, and",
-      "eh": "सत्यापित तथ्य: Test (GOT) — Mandatory for hybrid cotton, castor, musk melon, and",
-      "sec": "Part I · Genetics & Breeding"
+      "a": 0,
+      "ee": "Spraying HaNPV @ 250 LE/ha (1.5 × 10¹² POBs) during evening hours with UV protectant (Robin blue/jaggery) effectively controls young Helicoverpa larvae.",
+      "eh": "सायं काल UV-रक्षक (गुड़/नील) के साथ 250 LE/हेक्टेयर HaNPV का छिड़काव चना फली छेदक के छोटे लार्वा को प्रभावी ढंग से नियंत्रित करता है।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 90 m long and 17 m wide. What is its area (in sq. m)?",
@@ -367,7 +367,7 @@
       "a": 3,
       "ee": "HCF(18, 27) = 9; LCM = (18 × 27) / 9 = 54.",
       "eh": "LCM = (18 × 27) / 9 = 54।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Person A can complete a field survey in 24 days and Person B can complete it in 120 days. In how many days will they complete it working together?",
@@ -407,10 +407,10 @@
       "a": 1,
       "ee": "HCF(80, 96) = 16; LCM = (80 × 96) / 16 = 480.",
       "eh": "LCM = (80 × 96) / 16 = 480।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the average of the five numbers: 175, 177, 179, 181, and 183.",
       "qh": "पाँच संख्याओं 175, 177, 179, 181 और 183 का औसत ज्ञात कीजिए।",
       "oe": [

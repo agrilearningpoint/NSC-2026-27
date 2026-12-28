@@ -351,23 +351,23 @@
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "In Agronomy, which statement accurately describes '2.53 and 4.18'?",
-      "qh": "Agronomy के संदर्भ में '2.53 and 4.18' के लिए कौन-सा कथन सही है?",
+      "qe": "Which herbicide is specifically recommended to control Phalaris minor in wheat?",
+      "qh": "गेहूँ में गेहूँसा (Phalaris minor) के नियंत्रण हेतु कौन सा शाकनाशी अनुशंसित है?",
       "oe": [
-        "Soil thermal damping causes diurnal temperature amplitude to decay exponentially with depth while the maximum temperature occurs progre",
-        "(15/100) × 750 =",
-        "pF = log10(cm of water column). Saturation = 0; Field Capacity (~340 cm) = 2.53; PWP (~15,300 cm) = 4.18; Hygroscopic (−31 bar) = 4.5;",
-        "ISTA (founded 1924)"
+        "Atrazine",
+        "Sulfosulfuron",
+        "Pendimethalin",
+        "Butachlor"
       ],
       "oh": [
-        "Soil thermal damping causes diurnal temperature amplitude to decay exponentially with depth while the maximum temperature occurs progre",
-        "(15/100) × 750 =",
-        "pF = log10(cm of water column). Saturation = 0; Field Capacity (~340 cm) = 2.53; PWP (~15,300 cm) = 4.18; Hygroscopic (−31 bar) = 4.5;",
-        "ISTA (founded 1924)"
+        "एट्राजीन",
+        "सल्फोसल्फ्यूरॉन",
+        "पेंडीमेथालिन",
+        "ब्यूटाक्लोर"
       ],
-      "a": 2,
-      "ee": "Verified fact: 2.53 and 4.18 — pF = log10(cm of water column). Saturation = 0; Field Capacity (~340 cm) = 2.53; PWP (~15,300 cm) = 4.18; Hygroscopic (−31 bar) = 4.5; Oven-dry = 7.0.",
-      "eh": "सत्यापित तथ्य: 2.53 and 4.18 — pF = log10(cm of water column). Saturation = 0; Field Capacity (~340 cm) = 2.53; PWP (~15,300 cm) = 4.18; Hygroscopic (−31 bar) = 4.5; Oven-dry = 7.0."
+      "a": 1,
+      "ee": "Sulfosulfuron (25 g a.i./ha) or Clodinafop controls isoproturon-resistant Phalaris minor.",
+      "eh": "सल्फोसल्फ्यूरॉन या क्लोडिनाफॉप गेहूँ में फेलैरिस माइनर के प्रभावी नियंत्रण हेतु उपयोगी है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -550,24 +550,24 @@
       "eh": "पीएम-कुसुम किसानों को सौर ऊर्जा सिंचाई पंप उपलब्ध कराने की योजना है।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Solution'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Solution' के लिए कौन-सा कथन सही है?",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "The International Year of Millets (Shree Anna) was celebrated globally in:",
+      "qh": "अंतर्राष्ट्रीय मोटा अनाज वर्ष (श्री अन्न) विश्व स्तर पर किस वर्ष मनाया गया?",
       "oe": [
-        "e-NAM networks",
-        "A biological model",
-        "Leeward Protected Zone = 20 × 12 m = 240 metres. Windward",
-        "How many grams of Carbendazim 50% WP are needed to"
+        "2023",
+        "2021",
+        "2025",
+        "2020"
       ],
       "oh": [
-        "e-NAM networks",
-        "A biological model",
-        "Leeward Protected Zone = 20 × 12 m = 240 metres. Windward",
-        "How many grams of Carbendazim 50% WP are needed to"
+        "2023",
+        "2021",
+        "2025",
+        "2020"
       ],
-      "a": 2,
-      "ee": "Verified fact: Solution — Leeward Protected Zone = 20 × 12 m = 240 metres. Windward",
-      "eh": "सत्यापित तथ्य: Solution — Leeward Protected Zone = 20 × 12 m = 240 metres. Windward",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 0,
+      "ee": "UN declared 2023 as the International Year of Millets on India's proposal.",
+      "eh": "भारत के प्रस्ताव पर संयुक्त राष्ट्र ने 2023 को अंतर्राष्ट्रीय मिलेट वर्ष घोषित किया।"
     },
     {
       "sec": "Part II · English",

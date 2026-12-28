@@ -430,24 +430,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "What is the 'Crowding-Out Effect' associated with persistently high government Fiscal Deficits?",
-      "qh": "What is the 'Crowding-Out Effect' associated with persistently high government Fiscal Deficits?",
+      "qe": "Evaluate the algebraic expression: (23 + 34)² − (23 − 34)².",
+      "qh": "बीजगणितीय व्यंजक (23 + 34)² − (23 − 34)² का मान ज्ञात कीजिए।",
       "oe": [
-        "Excessive private corporate saving forcing banks to shut down branches",
-        "Heavy government borrowing from the domestic bond market drives up interest rates, shrinking credit availability and discouraging private sector investment",
-        "Public capital expenditure on rural roads boosting private logistics startups",
-        "Foreign tourists overcrowding domestic hotels"
+        "3370",
+        "3128",
+        "3174",
+        "3060"
       ],
       "oh": [
-        "Excessive private corporate saving forcing banks to shut down branches",
-        "Heavy government borrowing from the domestic bond market drives up interest rates, shrinking credit availability and discouraging private sector investment",
-        "Public capital expenditure on rural roads boosting private logistics startups",
-        "Foreign tourists overcrowding domestic hotels"
+        "3370",
+        "3128",
+        "3174",
+        "3060"
       ],
       "a": 1,
-      "ee": "When large fiscal deficits absorb scarce domestic savings via G-Sec issuance, yields rise and private firms face higher borrowing costs, 'crowding out' private capex (whereas productive public capex can 'crowd in' private investment).",
-      "eh": "When large fiscal deficits absorb scarce domestic savings via G-Sec issuance, yields rise and private firms face higher borrowing costs, 'crowding out' private capex (whereas productive public capex can 'crowd in' private investment)."
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 23 × 34 = 3128.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 23 × 34 = 3128।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
       "sec": "Part II · Static GK",
@@ -750,23 +750,23 @@
       "sec": "Part II · MS Office & Computer"
     },
     {
-      "qe": "Evaluate the algebraic expression: (23 + 34)² − (23 − 34)².",
-      "qh": "बीजगणितीय व्यंजक (23 + 34)² − (23 − 34)² का मान ज्ञात कीजिए।",
+      "qe": "What is the unit digit of (38)^78?",
+      "qh": "(38)^78 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "3370",
-        "3128",
-        "3174",
-        "3060"
+        "4",
+        "7",
+        "0",
+        "9"
       ],
       "oh": [
-        "3370",
-        "3128",
-        "3174",
-        "3060"
+        "4",
+        "7",
+        "0",
+        "9"
       ],
-      "a": 1,
-      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 23 × 34 = 3128.",
-      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 23 × 34 = 3128।",
+      "a": 0,
+      "ee": "Cyclicity of 8 is 4. 78 mod 4 = 2 -> unit digit = 4.",
+      "eh": "इकाई अंक चक्र 4 है -> (38)^78 का इकाई अंक = 4।",
       "sec": "Part II · Agri Current Affairs"
     },
     {
@@ -990,23 +990,23 @@
       "sec": "Part II · Static GK"
     },
     {
-      "qe": "What is the unit digit of (38)^78?",
-      "qh": "(38)^78 का इकाई अंक (Unit Digit) क्या होगा?",
+      "qe": "An agricultural sprayer is marked at Rs. 1900 and sold at a discount of 10%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 1900 है और इसे 10% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "4",
-        "7",
-        "0",
-        "9"
+        "Rs. 1750",
+        "Rs. 1680",
+        "Rs. 1850",
+        "Rs. 1710"
       ],
       "oh": [
-        "4",
-        "7",
-        "0",
-        "9"
+        "Rs. 1750",
+        "Rs. 1680",
+        "Rs. 1850",
+        "Rs. 1710"
       ],
-      "a": 0,
-      "ee": "Cyclicity of 8 is 4. 78 mod 4 = 2 -> unit digit = 4.",
-      "eh": "इकाई अंक चक्र 4 है -> (38)^78 का इकाई अंक = 4।",
+      "a": 3,
+      "ee": "SP = MP × (100 − 10)/100 = 1900 × 90/100 = Rs. 1710.",
+      "eh": "विक्रय मूल्य = 1900 × 90/100 = Rs. 1710।",
       "sec": "Part II · Agri Current Affairs"
     }
   ]

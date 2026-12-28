@@ -150,24 +150,24 @@
       "eh": "अंगूर, नींबूवर्गीय और अनार नॉन-क्लाइमेक्टेरिक फल हैं जो टूटने के बाद नहीं पकते।"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Trichoderma viride'?",
-      "qh": "Agronomy के संदर्भ में 'Trichoderma viride' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "Retting is an essential microbial post-harvest process associated with:",
+      "qh": "रेटिंग (सड़ाना) एक आवश्यक सूक्ष्मजीवी फसल-उपरांत प्रक्रिया है जो किससे संबंधित है?",
       "oe": [
-        "Ctrl + S saves",
-        "'Essential for' expresses",
-        "Trichoderma viride / T. harzianum are fungal antagonists against soil-borne plant pathogens; Beauveria and Metarhizium are entomopathog",
-        "Bar-eye in Drosophila results from tandem duplication of the 16A region on the X-chromosome (position effect)."
+        "Cotton",
+        "Jute",
+        "Sugarcane",
+        "Tobacco"
       ],
       "oh": [
-        "Ctrl + S saves",
-        "'Essential for' expresses",
-        "Trichoderma viride / T. harzianum are fungal antagonists against soil-borne plant pathogens; Beauveria and Metarhizium are entomopathog",
-        "Bar-eye in Drosophila results from tandem duplication of the 16A region on the X-chromosome (position effect)."
+        "कपास",
+        "जूट",
+        "गन्ना",
+        "तंबाकू"
       ],
-      "a": 2,
-      "ee": "Verified fact: Trichoderma viride — Trichoderma viride / T. harzianum are fungal antagonists against soil-borne plant pathogens; Beauveria and Metarhizium are entomopathogenic fungi.",
-      "eh": "सत्यापित तथ्य: Trichoderma viride — Trichoderma viride / T. harzianum are fungal antagonists against soil-borne plant pathogens; Beauveria and Metarhizium are entomopathogenic fungi.",
-      "sec": "Part I · Agronomy"
+      "a": 1,
+      "ee": "Retting uses anaerobic bacteria to separate bast fibre cleanly from jute woody stems.",
+      "eh": "रेटिंग में सूक्ष्मजीवों द्वारा जूट के तने से रेशे को अलग किया जाता है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -231,23 +231,23 @@
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "In Agronomy, which statement accurately describes 'Recessive epistasis'?",
-      "qh": "Agronomy के संदर्भ में 'Recessive epistasis' के लिए कौन-सा कथन सही है?",
+      "qe": "Which herbicide is a non-selective, systemic, foliage-applied weed killer?",
+      "qh": "कौन सा शाकनाशी गैर-चयनात्मक, सर्वांगी (systemic) और पत्तियों पर प्रयुक्त होता है?",
       "oe": [
-        "Yellow stem borer kills central shoots in young plants (deadheart) and severs panicle bases at flowering, leaving empty white chaffy pa",
-        "Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of allel",
-        "(30/100) × 400 =",
-        "A rotavator (rotary tiller) driven by tractor PTO pulverizes soil, incorporates crop residue/green manure, and prepares a ready seedbed"
+        "Glyphosate",
+        "Paraquat",
+        "Atrazine",
+        "2,4-D"
       ],
       "oh": [
-        "Yellow stem borer kills central shoots in young plants (deadheart) and severs panicle bases at flowering, leaving empty white chaffy pa",
-        "Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of allel",
-        "(30/100) × 400 =",
-        "A rotavator (rotary tiller) driven by tractor PTO pulverizes soil, incorporates crop residue/green manure, and prepares a ready seedbed"
+        "ग्लाइफोसेट",
+        "पैराक्वाट",
+        "एट्राजीन",
+        "2,4-D"
       ],
-      "a": 1,
-      "ee": "Verified fact: Recessive epistasis — Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of alleles at the second locus.",
-      "eh": "सत्यापित तथ्य: Recessive epistasis — Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of alleles at the second locus."
+      "a": 0,
+      "ee": "Glyphosate inhibits EPSPS enzyme systemically; Paraquat is a non-selective contact herbicide.",
+      "eh": "ग्लाइफोसेट सर्वांगी गैर-चयनात्मक शाकनाशी है जबकि पैराक्वाट संपर्क शाकनाशी है।"
     },
     {
       "sec": "Part I · Entomology",

@@ -111,23 +111,23 @@
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "Find the Simple Interest on Rs. 7000 at 12% per annum for 4 years.",
-      "qh": "Rs. 7000 पर 12% वार्षिक ब्याज की दर से 4 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "qe": "In wheat, which is the single most critical growth stage for irrigation where moisture stress causes the maximum yield reduction?",
+      "qh": "गेहूं में सिंचाई के लिए सबसे अधिक संवेदनशील (क्रांतिक) अवस्था कौन-सी है, जिस समय नमी की कमी से उपज में सर्वाधिक गिरावट होती है?",
       "oe": [
-        "Rs. 4200",
-        "Rs. 3310",
-        "Rs. 3360",
-        "Rs. 3480"
+        "Tillering stage",
+        "Flowering stage",
+        "Crown Root Initiation (CRI) stage",
+        "Milk stage"
       ],
       "oh": [
-        "Rs. 4200",
-        "Rs. 3310",
-        "Rs. 3360",
-        "Rs. 3480"
+        "कल्ले निकलने की अवस्था (Tillering)",
+        "पुष्पन अवस्था (Flowering)",
+        "शीर्ष जड़ आरंभन अवस्था (CRI)",
+        "दुग्ध अवस्था (Milk stage)"
       ],
       "a": 2,
-      "ee": "SI = (P × R × T)/100 = (7000 × 12 × 4)/100 = Rs. 3360.",
-      "eh": "साधारण ब्याज = (7000 × 12 × 4)/100 = Rs. 3360।"
+      "ee": "Crown Root Initiation (CRI), occurring about 20–25 days after sowing in wheat, is the most critical stage for irrigation.",
+      "eh": "गेहूं में बुवाई के लगभग 20–25 दिन बाद आने वाली शीर्ष जड़ आरंभन (CRI) अवस्था सिंचाई की दृष्टि से सबसे अधिक क्रांतिक अवस्था होती है।"
     },
     {
       "sec": "Part I · Agri Econ / Ext / Engg",
@@ -250,64 +250,64 @@
       "eh": "A-B-R प्रणाली में A-लाइन नर बंध्य, B-लाइन सामान्य कोशिकाद्रव्य युक्त उर्वर अनुरक्षक (Maintainer) और R-लाइन पुनर्स्थापक होती है।"
     },
     {
-      "qe": "Sesame (Sesamum indicum) is known as the 'Queen of Oilseeds' because of its:",
-      "qh": "तिल (Sesamum indicum) को 'तिलहनों की रानी' मुख्यतः किस विशेषता के कारण कहा जाता है?",
+      "qe": "Which crop is commonly called the 'King of Coarse Cereals'?",
+      "qh": "किस फसल को 'मोटे अनाजों का राजा' कहा जाता है?",
       "oe": [
-        "High oil quality with natural antioxidants (sesamol and sesamin)",
-        "Highest acreage in India",
-        "Cold-season adaptability",
-        "Zero seed rate"
+        "Barley",
+        "Pearl millet (Bajra)",
+        "Sorghum (Jowar)",
+        "Finger millet (Ragi)"
       ],
       "oh": [
-        "प्राकृतिक एंटीऑक्सीडेंट (सीसेमोल व सीसेमिन) युक्त उच्च गुणवत्ता वाला तेल",
-        "भारत में सर्वाधिक क्षेत्रफल",
-        "शीतकालीन अनुकूलन",
-        "शून्य बीज दर"
+        "जौ",
+        "बाजरा",
+        "ज्वार (Sorghum)",
+        "रागी"
       ],
-      "a": 0,
-      "ee": "Sesame oil contains 48–52% oil and natural antioxidants sesamol and sesamin that prevent rancidity and extend shelf life.",
-      "eh": "तिल में 48–52% तेल और सीसेमोल/सीसेमिन जैसे प्राकृतिक एंटीऑक्सीडेंट होते हैं जो तेल को खराब होने से बचाते हैं।",
+      "a": 2,
+      "ee": "Sorghum (Sorghum bicolor) is widely drought-tolerant and known as the King of Coarse Cereals.",
+      "eh": "ज्वार को सूखा सहनशील गुणों के कारण मोटे अनाजों का राजा कहा जाता है।",
       "sec": "Part I · Agronomy"
     },
     {
-      "sec": "Part I · Genetics & Breeding",
-      "qe": "Find the average of the five numbers: 139, 142, 145, 148, and 151.",
-      "qh": "पाँच संख्याओं 139, 142, 145, 148 और 151 का औसत ज्ञात कीजिए।",
+      "sec": "Part I · Agronomy",
+      "qe": "Which herbicide is classified as a selective, pre-emergence herbicide widely recommended for weed control in soybean and pulses?",
+      "qh": "कौन-सा शाकनाशी एक चयनात्मक एवं पूर्व-उद्भव (pre-emergence) शाकनाशी है, जिसकी अनुशंसा सोयाबीन और दलहनी फसलों में खरपतवार नियंत्रण के लिए की जाती है?",
       "oe": [
-        "142",
-        "151",
-        "148",
-        "145"
+        "Glyphosate",
+        "Paraquat",
+        "2,4-D ethyl ester",
+        "Pendimethalin"
       ],
       "oh": [
-        "142",
-        "151",
-        "148",
-        "145"
+        "ग्लाइफोसेट",
+        "पैराक्वाट",
+        "2,4-डी एथिल एस्टर",
+        "पेंडीमेथालिन"
       ],
       "a": 3,
-      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 145.",
-      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 145।"
+      "ee": "Pendimethalin (a dinitroaniline) is a selective pre-emergence herbicide effective against annual grasses and certain broadleaf weeds in soybean and pulses.",
+      "eh": "पेंडीमेथालिन (डाइनाइट्रोएनिलिन समूह) एक चयनात्मक पूर्व-उद्भव शाकनाशी है जो सोयाबीन व दलहनी फसलों में वार्षिक घासों तथा कुछ चौड़ी पत्ती वाले खरपतवारों को नियंत्रित करता है।"
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "Find the Simple Interest on Rs. 15000 at 12% per annum for 2 years.",
-      "qh": "Rs. 15000 पर 12% वार्षिक ब्याज की दर से 2 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "qe": "The term 'zero tillage' in wheat cultivation primarily aims to conserve soil moisture and reduce the turnaround time after which preceding crop?",
+      "qh": "गेहूं की खेती में 'शून्य जुताई' (zero tillage) का मुख्य उद्देश्य मृदा नमी संरक्षण और किस पूर्ववर्ती फसल के बाद बुवाई के अंतराल समय को कम करना है?",
       "oe": [
-        "Rs. 3600",
-        "Rs. 5400",
-        "Rs. 3720",
-        "Rs. 3550"
+        "Rice",
+        "Sugarcane",
+        "Cotton",
+        "Groundnut"
       ],
       "oh": [
-        "Rs. 3600",
-        "Rs. 5400",
-        "Rs. 3720",
-        "Rs. 3550"
+        "धान",
+        "गन्ना",
+        "कपास",
+        "मूंगफली"
       ],
       "a": 0,
-      "ee": "SI = (P × R × T)/100 = (15000 × 12 × 2)/100 = Rs. 3600.",
-      "eh": "साधारण ब्याज = (15000 × 12 × 2)/100 = Rs. 3600।"
+      "ee": "Zero-tillage wheat in the rice-wheat cropping system allows timely sowing right after rice harvest, saves fuel, and reduces Phalaris minor infestation.",
+      "eh": "धान-गेहूं फसल चक्र में शून्य जुताई से धान की कटाई के तुरंत बाद गेहूं की समय पर बुवाई संभव होती है, ईंधन की बचत होती है और गेहूंसा (Phalaris minor) का प्रकोप घटता है।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -331,23 +331,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Barley and sugar beet'?",
-      "qh": "Seed Science के संदर्भ में 'Barley and sugar beet' के लिए कौन-सा कथन सही है?",
+      "qe": "A rectangular agricultural seed plot is 17 m long and 15 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 17 मीटर और चौड़ाई 15 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "NDVI = (NIR − Red) / (NIR + Red). Healthy green vegetation strongly reflects NIR and absorbs Red, giving values closer to +1.",
-        "Barley (Hordeum vulgare), sugar beet, cotton, and date palm are highly salt-tolerant; pulses (chickpea, mung, bean) and onion/strawberr",
-        "Consecutive differences",
-        "Nymphs and adults of Leptocorisa acuta suck sap exclusively from developing grains during the milky stage, emitting a characteristic fo"
+        "255 sq. m",
+        "272 sq. m",
+        "240 sq. m",
+        "64 sq. m"
       ],
       "oh": [
-        "NDVI = (NIR − Red) / (NIR + Red). Healthy green vegetation strongly reflects NIR and absorbs Red, giving values closer to +1.",
-        "Barley (Hordeum vulgare), sugar beet, cotton, and date palm are highly salt-tolerant; pulses (chickpea, mung, bean) and onion/strawberr",
-        "Consecutive differences",
-        "Nymphs and adults of Leptocorisa acuta suck sap exclusively from developing grains during the milky stage, emitting a characteristic fo"
+        "255 sq. m",
+        "272 sq. m",
+        "240 sq. m",
+        "64 sq. m"
       ],
-      "a": 1,
-      "ee": "Verified fact: Barley and sugar beet — Barley (Hordeum vulgare), sugar beet, cotton, and date palm are highly salt-tolerant; pulses (chickpea, mung, bean) and onion/strawberry are salt-sensitive.",
-      "eh": "सत्यापित तथ्य: Barley and sugar beet — Barley (Hordeum vulgare), sugar beet, cotton, and date palm are highly salt-tolerant; pulses (chickpea, mung, bean) and onion/strawberry are salt-sensitive."
+      "a": 0,
+      "ee": "Area of rectangle = Length × Breadth = 17 × 15 = 255 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 17 × 15 = 255 वर्ग मीटर।"
     },
     {
       "sec": "Part I · Horticulture",
@@ -370,23 +370,23 @@
       "eh": "आयत का क्षेत्रफल = 95 × 51 = 4845 वर्ग मीटर।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — KHARIF CEREALS'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — KHARIF CEREALS' के लिए कौन-सा कथन सही है?",
+      "qe": "Which nitrogen-fixing biofertilizer is most effective in lowland transplanted rice?",
+      "qh": "रोपित धान (निचली भूमि) में कौन-सा नाइट्रोजन स्थिरीकरण जैव उर्वरक सर्वाधिक प्रभावी होता है?",
       "oe": [
-        "Species, Castes, Hive &",
-        "RICE, MAIZE, SORGHUM & PEA",
-        "The subject right after the comma MUST be the",
-        "A 2.0 m wide tractor seed drill operates at a forward speed of"
+        "Rhizobium",
+        "Azolla / Blue-Green Algae",
+        "PSB",
+        "Azotobacter"
       ],
       "oh": [
-        "Species, Castes, Hive &",
-        "RICE, MAIZE, SORGHUM & PEA",
-        "The subject right after the comma MUST be the",
-        "A 2.0 m wide tractor seed drill operates at a forward speed of"
+        "राइज़ोबियम",
+        "अज़ोला / नील-हरित शैवाल",
+        "पी.एस.बी.",
+        "एज़ोटोबैक्टर"
       ],
       "a": 1,
-      "ee": "Verified fact: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — KHARIF CEREALS — RICE, MAIZE, SORGHUM & PEA",
-      "eh": "सत्यापित तथ्य: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — KHARIF CEREALS — RICE, MAIZE, SORGHUM & PEA",
+      "ee": "Azolla pinnata in symbiosis with Anabaena azollae fixes significant atmospheric nitrogen in flooded paddy fields.",
+      "eh": "अज़ोला एवं नील-हरित शैवाल जलभराव वाले धान के खेतों में प्रभावी रूप से वायुमंडलीय नाइट्रोजन स्थिर करते हैं।",
       "sec": "Part I · Agronomy"
     },
     {

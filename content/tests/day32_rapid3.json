@@ -30,7 +30,7 @@
       "eh": "ऋण के 3 R हैं: निवेश से प्रतिफल (Returns), पुनर्भुगतान क्षमता (Repayment capacity) और जोखिम वहन क्षमता (Risk-bearing ability)।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the average of the five numbers: 22, 27, 32, 37, and 42.",
       "qh": "पाँच संख्याओं 22, 27, 32, 37 और 42 का औसत ज्ञात कीजिए।",
       "oe": [
@@ -50,24 +50,24 @@
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 32।"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'J.L. Jensen (1888)'?",
-      "qh": "Seed Science के संदर्भ में 'J.L. Jensen (1888)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is 55% of 300?",
+      "qh": "300 का 55% कितना होगा?",
       "oe": [
-        "Danish scientist J.L. Jensen (1888) developed hot water treatment for loose smut of wheat and barley, later simplified in India by Luth",
-        "IMSCS prescribes",
-        "Long, dense trichomes (hairiness) on the abaxial leaf surface physically impede jassid oviposition and feeding; however, excessive hair",
-        "43°C for general field"
+        "165",
+        "200",
+        "145",
+        "180"
       ],
       "oh": [
-        "Danish scientist J.L. Jensen (1888) developed hot water treatment for loose smut of wheat and barley, later simplified in India by Luth",
-        "IMSCS prescribes",
-        "Long, dense trichomes (hairiness) on the abaxial leaf surface physically impede jassid oviposition and feeding; however, excessive hair",
-        "43°C for general field"
+        "165",
+        "200",
+        "145",
+        "180"
       ],
       "a": 0,
-      "ee": "Verified fact: J.L. Jensen (1888) — Danish scientist J.L. Jensen (1888) developed hot water treatment for loose smut of wheat and barley, later simplified in India by Luthra & Sattar's solar method.",
-      "eh": "सत्यापित तथ्य: J.L. Jensen (1888) — Danish scientist J.L. Jensen (1888) developed hot water treatment for loose smut of wheat and barley, later simplified in India by Luthra & Sattar's solar method.",
-      "sec": "Part I · Seed Science"
+      "ee": "55% of 300 = (55/100) × 300 = 165.",
+      "eh": "300 × 55/100 = 165।"
     },
     {
       "sec": "Part I · Entomology",
@@ -271,63 +271,63 @@
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "In Agronomy, which statement accurately describes 'Kusum; Aghani & Jethwi'?",
-      "qh": "Agronomy के संदर्भ में 'Kusum; Aghani & Jethwi' के लिए कौन-सा कथन सही है?",
+      "qe": "What is the unit digit of (2)^71?",
+      "qh": "(2)^71 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "(25/100) × 850 =",
-        "Each letter shifts +1",
-        "Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superior lac, and has two crops: Aghani and Jethwi. Rangeeni",
-        "Paraquat (contact) and Glyphosate (systemic) are non-selective burn-down herbicides with negligible soil residual activity, ideal befor"
+        "8",
+        "9",
+        "3",
+        "5"
       ],
       "oh": [
-        "(25/100) × 850 =",
-        "Each letter shifts +1",
-        "Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superior lac, and has two crops: Aghani and Jethwi. Rangeeni",
-        "Paraquat (contact) and Glyphosate (systemic) are non-selective burn-down herbicides with negligible soil residual activity, ideal befor"
+        "8",
+        "9",
+        "3",
+        "5"
       ],
-      "a": 2,
-      "ee": "Verified fact: Kusum; Aghani & Jethwi — Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superior lac, and has two crops: Aghani and Jethwi. Rangeeni strain grows on Palas/Ber with Baisakhi and Katki crops.",
-      "eh": "सत्यापित तथ्य: Kusum; Aghani & Jethwi — Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superior lac, and has two crops: Aghani and Jethwi. Rangeeni strain grows on Palas/Ber with Baisakhi and Katki crops."
+      "a": 0,
+      "ee": "Cyclicity of 2 is 4. 71 mod 4 = 3 -> unit digit = 8.",
+      "eh": "इकाई अंक चक्र 4 है -> (2)^71 का इकाई अंक = 8।"
     },
     {
-      "sec": "Part I · Horticulture",
-      "qe": "In Horticulture, which statement accurately describes 'Ridger plough'?",
-      "qh": "Horticulture के संदर्भ में 'Ridger plough' के लिए कौन-सा कथन सही है?",
+      "qe": "Which vitamin is most abundant in ripe mango (Mangifera indica) and papaya fruits?",
+      "qh": "पके आम और पपीते के फलों में कौन सा विटामिन सर्वाधिक मात्रा में पाया जाता है?",
       "oe": [
-        "IMSCS prescribes",
-        "A ridger (double mouldboard) plough throws soil equally to both left and right sides to form ridges and furrows; turn-wrest plough is a",
-        "Dolipore septum (with parenthesomes) is a diagnostic ultrastructural hallmark of most Basidiomycetes (except rusts & smuts); Ascomycete",
-        "Combined rate ="
+        "Vitamin A (beta-carotene)",
+        "Vitamin B12",
+        "Vitamin K",
+        "Vitamin D"
       ],
       "oh": [
-        "IMSCS prescribes",
-        "A ridger (double mouldboard) plough throws soil equally to both left and right sides to form ridges and furrows; turn-wrest plough is a",
-        "Dolipore septum (with parenthesomes) is a diagnostic ultrastructural hallmark of most Basidiomycetes (except rusts & smuts); Ascomycete",
-        "Combined rate ="
+        "विटामिन A (बीटा-कैरोटीन)",
+        "विटामिन B12",
+        "विटामिन K",
+        "विटामिन D"
       ],
-      "a": 1,
-      "ee": "Verified fact: Ridger plough — A ridger (double mouldboard) plough throws soil equally to both left and right sides to form ridges and furrows; turn-wrest plough is a one-way reversible plough.",
-      "eh": "सत्यापित तथ्य: Ridger plough — A ridger (double mouldboard) plough throws soil equally to both left and right sides to form ridges and furrows; turn-wrest plough is a one-way reversible plough."
+      "a": 0,
+      "ee": "Mango (~4,800 IU/100 g) is the richest fruit source of vitamin A (carotenoids), followed by papaya.",
+      "eh": "आम विटामिन A का सबसे समृद्ध फल स्रोत है, जिसके बाद पपीते का स्थान है।",
+      "sec": "Part I · Horticulture"
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "What is 'Nipping' (topping) in Chickpea cultivation, performed at 30–40 days after sowing?",
-      "qh": "What is 'Nipping' (topping) in Chickpea cultivation, performed at 30–40 days after sowing?",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Chilli?",
+      "qh": "मिर्च के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
       "oe": [
-        "Removing lower diseased roots manually",
-        "Plucking apical shoot tips to suppress apical dominance and promote lateral fruiting branches",
-        "Spraying herbicide to desiccate pods",
-        "Flooding furrows during pod maturity"
+        "10 m",
+        "3 m",
+        "400 m",
+        "50 m"
       ],
       "oh": [
-        "Removing lower diseased roots manually",
-        "Plucking apical shoot tips to suppress apical dominance and promote lateral fruiting branches",
-        "Spraying herbicide to desiccate pods",
-        "Flooding furrows during pod maturity"
+        "10 m",
+        "3 m",
+        "400 m",
+        "50 m"
       ],
-      "a": 1,
-      "ee": "Nipping removes the apical bud (or sprays TIBA @ 75 ppm) to stimulate axillary branching and boost pod count.",
-      "eh": "Nipping removes the apical bud (or sprays TIBA @ 75 ppm) to stimulate axillary branching and boost pod count."
+      "a": 2,
+      "ee": "IMSCS prescribes 400 m isolation for Foundation seed and 200 m for Certified seed of Chilli.",
+      "eh": "मिर्च में आधार बीज के लिए 400 m और प्रमाणित बीज के लिए 200 m पृथक्करण दूरी निर्धारित है।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -350,24 +350,24 @@
       "eh": "क्योरिंग से प्याज-लहसुन के बाहरी छिलके मजबूत होते हैं और गर्दन बंद होकर भंडारण सड़न से बचाव होता है।"
     },
     {
-      "qe": "In Plant Physiology, which statement accurately describes 'Paraquat'?",
-      "qh": "Plant Physiology के संदर्भ में 'Paraquat' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which gaseous plant growth regulator promotes fruit ripening and femaleness in cucurbits?",
+      "qh": "कौन सा गैसीय पादप वृद्धि नियामक फल पकाने और कद्दूवर्गीय फसलों में मादा पुष्प बढ़ाता है?",
       "oe": [
-        ".docx is Word, .xlsx",
-        "Crust emergence test.",
-        "Paraquat (bipyridylium cation) binds tightly to negatively charged soil clay colloids, leaving zero biological residual activity in soi",
-        "IMSCS prescribes 10"
+        "Ethylene",
+        "Kinetin",
+        "IBA",
+        "Maleic hydrazide"
       ],
       "oh": [
-        ".docx is Word, .xlsx",
-        "Crust emergence test.",
-        "Paraquat (bipyridylium cation) binds tightly to negatively charged soil clay colloids, leaving zero biological residual activity in soi",
-        "IMSCS prescribes 10"
+        "एथिलीन",
+        "काइनेटिन",
+        "IBA",
+        "मेलिक हाइड्राजाइड"
       ],
-      "a": 2,
-      "ee": "Verified fact: Paraquat — Paraquat (bipyridylium cation) binds tightly to negatively charged soil clay colloids, leaving zero biological residual activity in soil.",
-      "eh": "सत्यापित तथ्य: Paraquat — Paraquat (bipyridylium cation) binds tightly to negatively charged soil clay colloids, leaving zero biological residual activity in soil.",
-      "sec": "Part I · Plant Physiology"
+      "a": 0,
+      "ee": "Ethylene (commercial form: Ethephon/Ethrel) ripens climacteric fruits and breaks groundnut dormancy.",
+      "eh": "एथिलीन (एथ्रेल) फलों को पकाने और मूँगफली की सुषुप्तावस्था तोड़ने में प्रयुक्त होता है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -570,24 +570,24 @@
       "eh": "L.M. Singhvi Committee (1986) recommended constitutional recognition for PRIs."
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "[ARD] Which exotic poultry breed is the world's most popular commercial WHITE-EGG layer, laying 280–300+ eggs per year with minimal broodiness?",
-      "qh": "[ARD] Which exotic poultry breed is the world's most popular commercial WHITE-EGG layer, laying 280–300+ eggs per year with minimal broodiness?",
+      "qe": "In which year was the Food and Agriculture Organization (FAO) founded?",
+      "qh": "खाद्य एवं कृषि संगठन (FAO) की स्थापना किस वर्ष हुई थी?",
       "oe": [
-        "Plymouth Rock",
-        "White Leghorn",
-        "Cornish",
-        "Kadaknath"
+        "1950",
+        "1948",
+        "1961",
+        "1945"
       ],
       "oh": [
-        "Plymouth Rock",
-        "White Leghorn",
-        "Cornish",
-        "Kadaknath"
+        "1950",
+        "1948",
+        "1961",
+        "1945"
       ],
-      "a": 1,
-      "ee": "Mediterranean-class White Leghorn dominates commercial egg-laying farms; Cornish × Plymouth Rock crosses form commercial broilers; Aseel/Kadaknath are indigenous.",
-      "eh": "Mediterranean-class White Leghorn dominates commercial egg-laying farms; Cornish × Plymouth Rock crosses form commercial broilers; Aseel/Kadaknath are indigenous."
+      "a": 3,
+      "ee": "FAO was founded on 16 October 1945; World Food Day is celebrated every year on 16 October.",
+      "eh": "FAO की स्थापना 16 अक्टूबर 1945 को हुई थी और इसका मुख्यालय रोम (इटली) में है।",
+      "sec": "Part II · Static GK"
     },
     {
       "qe": "What is 18% of 2500?",

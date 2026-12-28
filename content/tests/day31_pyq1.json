@@ -31,23 +31,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "Find the Least Common Multiple (LCM) of 105 and 147.",
-      "qh": "105 और 147 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
+      "qe": "In India, which class of seed carries a 'golden yellow' tag as per the Indian Minimum Seed Certification Standards (IMSCS)?",
+      "qh": "भारत में भारतीय न्यूनतम बीज प्रमाणीकरण मानकों (IMSCS) के अनुसार किस श्रेणी के बीज पर 'सुनहरा पीला' (Golden Yellow) टैग लगाया जाता है?",
       "oe": [
-        "735",
-        "21",
-        "840",
-        "756"
+        "Breeder seed",
+        "Foundation seed",
+        "Certified seed",
+        "Truthfully labelled seed"
       ],
       "oh": [
-        "735",
-        "21",
-        "840",
-        "756"
+        "प्रजनक बीज (Breeder Seed)",
+        "आधार बीज (Foundation Seed)",
+        "प्रमाणित बीज (Certified Seed)",
+        "सत्य लेबल बीज (TL Seed)"
       ],
       "a": 0,
-      "ee": "HCF(105, 147) = 21; LCM = (105 × 147) / 21 = 735.",
-      "eh": "LCM = (105 × 147) / 21 = 735।"
+      "ee": "Breeder seed carries a golden yellow tag (No. 12 × 6 cm). Foundation seed has a white tag, Certified seed has an azur blue tag, and Truthfully labelled seed has an opal green tag.",
+      "eh": "प्रजनक बीज पर सुनहरा पीला (12 × 6 सेमी) टैग, आधार बीज पर सफेद, प्रमाणित बीज पर नीला (Azure Blue) तथा सत्य लेबल बीज पर ओपल हरा टैग होता है।"
     },
     {
       "qe": "Which instrument is commonly used to draw representative seed samples from free-flowing seeds in bags?",
@@ -150,24 +150,24 @@
       "eh": "ग्लबलर बी. ट्रिपलेट को आधुनिक शून्य जुताई का जनक माना जाता है, जबकि एडवर्ड फॉल्कनर ने 'प्लोमैन्स फॉली' लिखी थी।"
     },
     {
-      "sec": "Part I · Agronomy",
-      "qe": "An agricultural sprayer is marked at Rs. 600 and sold at a discount of 25%. Find its selling price.",
-      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 600 है और इसे 25% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance required for certified seed production of cross-pollinated Maize (single cross hybrid) under IMSCS?",
+      "qh": "IMSCS के अंतर्गत मक्का (सिंगल क्रॉस संकर) के प्रमाणित बीज उत्पादन के लिए न्यूनतम पृथक्करण दूरी (Isolation Distance) कितनी होनी चाहिए?",
       "oe": [
-        "Rs. 475",
-        "Rs. 420",
-        "Rs. 450",
-        "Rs. 490"
+        "100 m",
+        "200 m",
+        "400 m",
+        "50 m"
       ],
       "oh": [
-        "Rs. 475",
-        "Rs. 420",
-        "Rs. 450",
-        "Rs. 490"
+        "100 मीटर",
+        "200 मीटर",
+        "400 मीटर",
+        "50 मीटर"
       ],
-      "a": 2,
-      "ee": "SP = MP × (100 − 25)/100 = 600 × 75/100 = Rs. 450.",
-      "eh": "विक्रय मूल्य = 600 × 75/100 = Rs. 450।"
+      "a": 1,
+      "ee": "Under IMSCS, Maize certified hybrid seed production requires 200 m isolation distance, while foundation seed production requires 400 m.",
+      "eh": "IMSCS के अनुसार मक्का के प्रमाणित संकर बीज उत्पादन हेतु 200 मीटर और आधार बीज उत्पादन हेतु 400 मीटर की पृथक्करण दूरी आवश्यक है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -211,23 +211,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Poisson distribution'?",
-      "qh": "Seed Science के संदर्भ में 'Poisson distribution' के लिए कौन-सा कथन सही है?",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Pigeonpea (Arhar)?",
+      "qh": "अरहर के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
       "oe": [
-        "Pre-curing (defoliation leaving petioles intact) causes petioles to abscise cleanly, swells apical buds, and elevates C/N ratio, sharpl",
-        "Adhesion and capillarity lower the free energy of water in unsaturated soil pores relative to free water, producing a negative matric p",
-        "Poisson distribution has Mean = Variance = λ (for rare events, n large, p small); Binomial has Mean > Variance (np > npq).",
-        "Aonla contains ~600"
+        "250 m",
+        "3 m",
+        "10 m",
+        "50 m"
       ],
       "oh": [
-        "Pre-curing (defoliation leaving petioles intact) causes petioles to abscise cleanly, swells apical buds, and elevates C/N ratio, sharpl",
-        "Adhesion and capillarity lower the free energy of water in unsaturated soil pores relative to free water, producing a negative matric p",
-        "Poisson distribution has Mean = Variance = λ (for rare events, n large, p small); Binomial has Mean > Variance (np > npq).",
-        "Aonla contains ~600"
+        "250 m",
+        "3 m",
+        "10 m",
+        "50 m"
       ],
-      "a": 2,
-      "ee": "Verified fact: Poisson distribution — Poisson distribution has Mean = Variance = λ (for rare events, n large, p small); Binomial has Mean > Variance (np > npq).",
-      "eh": "सत्यापित तथ्य: Poisson distribution — Poisson distribution has Mean = Variance = λ (for rare events, n large, p small); Binomial has Mean > Variance (np > npq)."
+      "a": 0,
+      "ee": "IMSCS prescribes 250 m isolation for Foundation seed and 100 m for Certified seed of Pigeonpea (Arhar).",
+      "eh": "अरहर में आधार बीज के लिए 250 m और प्रमाणित बीज के लिए 100 m पृथक्करण दूरी निर्धारित है।"
     },
     {
       "sec": "Part I · Entomology",
@@ -271,23 +271,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE A'?",
-      "qh": "Seed Science के संदर्भ में 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE A' के लिए कौन-सा कथन सही है?",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Wheat?",
+      "qh": "गेहूँ के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
       "oe": [
-        "Cobalt-60 (60Co) and Cesium-137 (137Cs) are primary ionizing gamma-ray sources used for seed and plant irradiation in mutation breeding",
-        "PPV&FR Act was",
-        "F5 starts from slide 1;",
-        "ALL 6 NSC PART I"
+        "85%",
+        "60%",
+        "65%",
+        "70%"
       ],
       "oh": [
-        "Cobalt-60 (60Co) and Cesium-137 (137Cs) are primary ionizing gamma-ray sources used for seed and plant irradiation in mutation breeding",
-        "PPV&FR Act was",
-        "F5 starts from slide 1;",
-        "ALL 6 NSC PART I"
+        "85%",
+        "60%",
+        "65%",
+        "70%"
       ],
-      "a": 3,
-      "ee": "Verified fact: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE A — ALL 6 NSC PART I",
-      "eh": "सत्यापित तथ्य: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE A — ALL 6 NSC PART I"
+      "a": 0,
+      "ee": "Under IMSCS, certified Wheat seed requires at least 85% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित गेहूँ बीज के लिए न्यूनतम 85% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
     },
     {
       "qe": "What is the process of removing off-type, diseased, or undesirable plants from a seed production plot called?",
@@ -350,24 +350,24 @@
       "eh": "कुल समय = (20 × 60)/(20 + 60) = 15 दिन।"
     },
     {
-      "sec": "Part I · Agronomy",
-      "qe": "A grain merchant buys a seed lot for Rs. 4700 and sells it at a profit of 16%. What is the selling price?",
-      "qh": "एक बीज व्यापारी Rs. 4700 में बीज खरीदकर 16% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
+      "sec": "Part I · Seed Science",
+      "qe": "In the Tetrazolium (TZ) viability test, living embryonic tissues stain red due to reduction of colorless 2,3,5-triphenyl tetrazolium chloride into which insoluble compound?",
+      "qh": "टेट्राजोलियम (TZ) जीवनक्षमता परीक्षण में जीवित भ्रूण ऊतक रंगहीन 2,3,5-ट्राइफेनिल टेट्राजोलियम क्लोराइड के अपचयन से किस अघुलनशील यौगिक के बनने के कारण लाल रंग के हो जाते हैं?",
       "oe": [
-        "Rs. 5512",
-        "Rs. 5402",
-        "Rs. 5452",
-        "Rs. 4860"
+        "Tetrazole oxide",
+        "Carotene",
+        "Formazan",
+        "Indigo carmine"
       ],
       "oh": [
-        "Rs. 5512",
-        "Rs. 5402",
-        "Rs. 5452",
-        "Rs. 4860"
+        "टेट्राजोल ऑक्साइड",
+        "कैरोटीन",
+        "फॉर्मेजन (Formazan)",
+        "इंडिगो कारमाइन"
       ],
       "a": 2,
-      "ee": "SP = CP × (100 + 16)/100 = 4700 × 116/100 = Rs. 5452.",
-      "eh": "SP = 4700 × 116/100 = Rs. 5452।"
+      "ee": "Dehydrogenase enzymes in actively respiring (viable) cells reduce colorless TZ solution to red-colored, water-insoluble Formazan.",
+      "eh": "सक्रिय रूप से श्वसन करने वाली जीवित कोशिकाओं में उपस्थित डिहाइड्रोजनेज एंजाइम रंगहीन TZ घोल को लाल, अघुलनशील फॉर्मेजन में बदल देते हैं।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -411,63 +411,63 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Violaxanthin'?",
-      "qh": "Seed Science के संदर्भ में 'Violaxanthin' के लिए कौन-सा कथन सही है?",
+      "qe": "A rectangular agricultural seed plot is 25 m long and 15 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 25 मीटर और चौड़ाई 15 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Tasseling (male flowering) and silking (female emergence) are the most moisture-sensitive stages in maize.",
-        "(20/100) × 550 =",
-        "ABA is synthesized via the indirect carotenoid pathway in plastids through cleavage of 9-cis-violaxanthin/neoxanthin to xanthoxin by NC",
-        "life doubles per"
+        "360 sq. m",
+        "400 sq. m",
+        "80 sq. m",
+        "375 sq. m"
       ],
       "oh": [
-        "Tasseling (male flowering) and silking (female emergence) are the most moisture-sensitive stages in maize.",
-        "(20/100) × 550 =",
-        "ABA is synthesized via the indirect carotenoid pathway in plastids through cleavage of 9-cis-violaxanthin/neoxanthin to xanthoxin by NC",
-        "life doubles per"
+        "360 sq. m",
+        "400 sq. m",
+        "80 sq. m",
+        "375 sq. m"
       ],
-      "a": 2,
-      "ee": "Verified fact: Violaxanthin — ABA is synthesized via the indirect carotenoid pathway in plastids through cleavage of 9-cis-violaxanthin/neoxanthin to xanthoxin by NCED enzyme.",
-      "eh": "सत्यापित तथ्य: Violaxanthin — ABA is synthesized via the indirect carotenoid pathway in plastids through cleavage of 9-cis-violaxanthin/neoxanthin to xanthoxin by NCED enzyme."
+      "a": 3,
+      "ee": "Area of rectangle = Length × Breadth = 25 × 15 = 375 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 25 × 15 = 375 वर्ग मीटर।"
     },
     {
       "sec": "Part I · Plant Physiology",
-      "qe": "In Plant Physiology, which statement accurately describes 'Coordinate District Credit Plans'?",
-      "qh": "Plant Physiology के संदर्भ में 'Coordinate District Credit Plans' के लिए कौन-सा कथन सही है?",
+      "qe": "In plant tissue culture, the inherent capacity of a single differentiated somatic plant cell to dedifferentiate and regenerate an entire fertile plant is known as:",
+      "qh": "पादप ऊतक संवर्धन में एक एकल विभेदित कायिक पादप कोशिका की पूर्ण उर्वर पौधा पुनरुत्पादित करने की अंतर्निहित क्षमता क्या कहलाती है?",
       "oe": [
-        "Integrate ICAR",
-        "Bending non-productive shoots creates a horizontal 'photosynthetic lung' that feeds the root system and stimulates thick, long-stemmed",
-        "pF = log10(cm of water column). Saturation = 0; Field Capacity (~340 cm) = 2.53; PWP (~15,300 cm) = 4.18; Hygroscopic (−31 bar) = 4.5;",
-        "Under the Service Area Approach / Lead Bank Scheme, the Lead Bank coordinates all financial institutions in the district to prepare and"
+        "Somatic polyploidy",
+        "Cellular totipotency",
+        "Genetic pleiotropy",
+        "Apomictic sterility"
       ],
       "oh": [
-        "Integrate ICAR",
-        "Bending non-productive shoots creates a horizontal 'photosynthetic lung' that feeds the root system and stimulates thick, long-stemmed",
-        "pF = log10(cm of water column). Saturation = 0; Field Capacity (~340 cm) = 2.53; PWP (~15,300 cm) = 4.18; Hygroscopic (−31 bar) = 4.5;",
-        "Under the Service Area Approach / Lead Bank Scheme, the Lead Bank coordinates all financial institutions in the district to prepare and"
+        "कायिक बहुगुणिता",
+        "कोशिकीय पूर्णशक्तता",
+        "आनुवंशिक बहुप्रभाविता",
+        "असंगजनन बंध्यता"
       ],
-      "a": 3,
-      "ee": "Verified fact: Coordinate District Credit Plans — Under the Service Area Approach / Lead Bank Scheme, the Lead Bank coordinates all financial institutions in the district to prepare and implement the District Credit Plan (DCP).",
-      "eh": "सत्यापित तथ्य: Coordinate District Credit Plans — Under the Service Area Approach / Lead Bank Scheme, the Lead Bank coordinates all financial institutions in the district to prepare and implement the District Credit Plan (DCP)."
+      "a": 1,
+      "ee": "Gottlieb Haberlandt (1902, Father of Plant Tissue Culture) proposed cellular totipotency, later proved experimentally by F.C. Steward (1958) in carrot phloem cells.",
+      "eh": "कोशिकीय पूर्णशक्तता (Totipotency) की अवधारणा हैबरलैंड्ट (1902) ने दी और स्टीवर्ड (1958) ने गाजर में इसे सिद्ध किया।"
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Test (GOT)'?",
-      "qh": "Seed Science के संदर्भ में 'Test (GOT)' के लिए कौन-सा कथन सही है?",
+      "qe": "Which plantation crop of India is known as the 'Queen of Spices', whereas Black Pepper (Piper nigrum) is called the 'King of Spices'?",
+      "qh": "Which plantation crop of India is known as the 'Queen of Spices', whereas Black Pepper (Piper nigrum) is called the 'King of Spices'?",
       "oe": [
-        "Drip irrigation",
-        "Standard furrow planting uses 35,000–40,000 three-budded setts/ha (~7–8 tonnes cane); 2-budded setts require ~50,000–60,000/ha.",
-        "Mandatory for hybrid cotton, castor, musk melon, and",
-        "Outer integument"
+        "Small Cardamom (Elettaria cardamomum)",
+        "Cinnamon",
+        "Nutmeg",
+        "Turmeric"
       ],
       "oh": [
-        "Drip irrigation",
-        "Standard furrow planting uses 35,000–40,000 three-budded setts/ha (~7–8 tonnes cane); 2-budded setts require ~50,000–60,000/ha.",
-        "Mandatory for hybrid cotton, castor, musk melon, and",
-        "Outer integument"
+        "Small Cardamom (Elettaria cardamomum)",
+        "Cinnamon",
+        "Nutmeg",
+        "Turmeric"
       ],
-      "a": 2,
-      "ee": "Verified fact: Test (GOT) — Mandatory for hybrid cotton, castor, musk melon, and",
-      "eh": "सत्यापित तथ्य: Test (GOT) — Mandatory for hybrid cotton, castor, musk melon, and"
+      "a": 0,
+      "ee": "Small Cardamom (Kerala/Karnataka/TN) = Queen of Spices; Black Pepper = King of Spices ('Black Gold').",
+      "eh": "Small Cardamom (Kerala/Karnataka/TN) = Queen of Spices; Black Pepper = King of Spices ('Black Gold')."
     },
     {
       "sec": "Part I · Plant Pathology",
@@ -610,24 +610,24 @@
       "eh": "Isohyet = equal rainfall; Isotherm = equal temperature; Isobar = equal pressure; Isotach = equal wind speed; Isohel = equal sunshine duration."
     },
     {
-      "qe": "In Genetics & Breeding, which statement accurately describes 'Trichoderma viride'?",
-      "qh": "Genetics & Breeding के संदर्भ में 'Trichoderma viride' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "A rectangular agricultural seed plot is 33 m long and 50 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 33 मीटर और चौड़ाई 50 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Trichoderma viride / T. harzianum are fungal antagonists against soil-borne plant pathogens; Beauveria and Metarhizium are entomopathog",
-        "NAA (Planofix @ 10–20 ppm) prevents abscission layer formation at the pedicel base, reducing flower and young fruit drop in chilli, tom",
-        "(30/100) × 400 =",
-        "Zero-till wheat"
+        "166 sq. m",
+        "1683 sq. m",
+        "1650 sq. m",
+        "1600 sq. m"
       ],
       "oh": [
-        "Trichoderma viride / T. harzianum are fungal antagonists against soil-borne plant pathogens; Beauveria and Metarhizium are entomopathog",
-        "NAA (Planofix @ 10–20 ppm) prevents abscission layer formation at the pedicel base, reducing flower and young fruit drop in chilli, tom",
-        "(30/100) × 400 =",
-        "Zero-till wheat"
+        "166 sq. m",
+        "1683 sq. m",
+        "1650 sq. m",
+        "1600 sq. m"
       ],
-      "a": 0,
-      "ee": "Verified fact: Trichoderma viride — Trichoderma viride / T. harzianum are fungal antagonists against soil-borne plant pathogens; Beauveria and Metarhizium are entomopathogenic fungi.",
-      "eh": "सत्यापित तथ्य: Trichoderma viride — Trichoderma viride / T. harzianum are fungal antagonists against soil-borne plant pathogens; Beauveria and Metarhizium are entomopathogenic fungi.",
-      "sec": "Part I · Genetics & Breeding"
+      "a": 2,
+      "ee": "Area of rectangle = Length × Breadth = 33 × 50 = 1650 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 33 × 50 = 1650 वर्ग मीटर।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -810,24 +810,24 @@
       "eh": "अल्फीसोल्स और अल्टीसोल्स दोनों में आर्जिलिक (Bt) संस्तर होता है, किंतु अल्फीसोल्स में क्षार संतृप्ति ≥35% और अल्टीसोल्स में <35% होती है।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "Find the Simple Interest on Rs. 17000 at 4% per annum for 3 years.",
-      "qh": "Rs. 17000 पर 4% वार्षिक ब्याज की दर से 3 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "sec": "Part I · Agronomy",
+      "qe": "Which method of rice cultivation is characterized by transplanting very young seedlings (8–12 days old) singly at wide square spacing (25 × 25 cm) with intermittent aeration?",
+      "qh": "धान की खेती की किस विधि में बहुत कम उम्र (8–12 दिन) के एकल पौध को चौड़ी वर्गाकार दूरी (25 × 25 सेमी) पर रोपकर आंतरायिक वायुसंचार रखा जाता है?",
       "oe": [
-        "Rs. 1990",
-        "Rs. 2160",
-        "Rs. 2040",
-        "Rs. 2720"
+        "Dapog nursery method",
+        "Direct seeded rice (DSR)",
+        "Aerobic rice system",
+        "System of Rice Intensification (SRI)"
       ],
       "oh": [
-        "Rs. 1990",
-        "Rs. 2160",
-        "Rs. 2040",
-        "Rs. 2720"
+        "डैपोग नर्सरी विधि",
+        "सीधी बुवाई धान (DSR)",
+        "वायवीय धान प्रणाली",
+        "श्री विधि (SRI - System of Rice Intensification)"
       ],
-      "a": 2,
-      "ee": "SI = (P × R × T)/100 = (17000 × 4 × 3)/100 = Rs. 2040.",
-      "eh": "साधारण ब्याज = (17000 × 4 × 3)/100 = Rs. 2040।"
+      "a": 3,
+      "ee": "SRI uses 8–12 day-old single seedlings at 25 × 25 cm spacing, moist non-flooded soil, mechanical weeding with conoweeder, and heavy organic nutrition to boost tillering.",
+      "eh": "श्री (SRI) विधि में 8–12 दिन के एकल पौधे 25 × 25 सेमी पर रोपे जाते हैं, जलभराव के बजाय नम मृदा रखी जाती है और कोनोवीडर से निराई की जाती है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -1150,24 +1150,24 @@
       "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 30 × 20 = 2400।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "Find the Simple Interest on Rs. 10500 at 7% per annum for 3 years.",
-      "qh": "Rs. 10500 पर 7% वार्षिक ब्याज की दर से 3 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "sec": "Part I · Soil Science",
+      "qe": "Which soil order in USDA Soil Taxonomy represents the predominant black cotton soils (Regur) of Maharashtra and Madhya Pradesh known for deep cracks when dry?",
+      "qh": "USDA मृदा वर्गीकरण में महाराष्ट्र और मध्य प्रदेश की काली कपास मृदा (रेगुर), जो सूखने पर गहरी दरारें बनाती है, किस मृदा गण (Soil Order) में आती है?",
       "oe": [
-        "Rs. 2940",
-        "Rs. 2205",
-        "Rs. 2155",
-        "Rs. 2325"
+        "Vertisols",
+        "Inceptisols",
+        "Alfisols",
+        "Oxisols"
       ],
       "oh": [
-        "Rs. 2940",
-        "Rs. 2205",
-        "Rs. 2155",
-        "Rs. 2325"
+        "वर्टिसोल्स (Vertisols)",
+        "इनसेप्टिसोल्स (Inceptisols)",
+        "अल्फीसोल्स (Alfisols)",
+        "ऑक्सीसोल्स (Oxisols)"
       ],
-      "a": 1,
-      "ee": "SI = (P × R × T)/100 = (10500 × 7 × 3)/100 = Rs. 2205.",
-      "eh": "साधारण ब्याज = (10500 × 7 × 3)/100 = Rs. 2205।"
+      "a": 0,
+      "ee": "Vertisols contain >30% expanding 2:1 clay (montmorillonite), causing shrink–swell behavior, slickensides, gilgai microrelief, and deep dry-season cracks.",
+      "eh": "वर्टिसोल्स में 30% से अधिक फूलने-सिकुड़ने वाली 2:1 क्ले (मॉन्टमोरिलोनाइट) होती है, जिससे सूखने पर गहरी दरारें और गीली होने पर चिपचिपाहट आती है।"
     },
     {
       "sec": "Part I · Soil Science",
@@ -1250,64 +1250,64 @@
       "eh": "Rogers' bell curve: Innovators 2.5%, Early Adopters 13.5%, Early Majority 34%, Late Majority 34%, Laggards 16%."
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "An agricultural sprayer is marked at Rs. 3600 and sold at a discount of 30%. Find its selling price.",
-      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 3600 है और इसे 30% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
+      "sec": "Part I · Plant Pathology",
+      "qe": "Which fungus causes the 'Late Blight' of potato and tomato, historically responsible for the Irish Famine of 1845?",
+      "qh": "आलू और टमाटर में 'पछेती झुलसा' (Late Blight) रोग, जो 1845 के आयरिश अकाल का कारण था, किस कवक/ओओमाइसीट द्वारा होता है?",
       "oe": [
-        "Rs. 2490",
-        "Rs. 2560",
-        "Rs. 2520",
-        "Rs. 3450"
+        "Alternaria solani",
+        "Phytophthora infestans",
+        "Synchytrium endobioticum",
+        "Ralstonia solanacearum"
       ],
       "oh": [
-        "Rs. 2490",
-        "Rs. 2560",
-        "Rs. 2520",
-        "Rs. 3450"
-      ],
-      "a": 2,
-      "ee": "SP = MP × (100 − 30)/100 = 3600 × 70/100 = Rs. 2520.",
-      "eh": "विक्रय मूल्य = 3600 × 70/100 = Rs. 2520।"
-    },
-    {
-      "qe": "In Entomology, which statement accurately describes 'PKVY'?",
-      "qh": "Entomology के संदर्भ में 'PKVY' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "Leaky membranes.",
-        "Paramparagat Krishi Vikas Yojana (PKVY) promotes cluster-based organic farming with PGS-India certification.",
-        "IMSCS prescribes",
-        "The adjective 'proficient'"
-      ],
-      "oh": [
-        "Leaky membranes.",
-        "Paramparagat Krishi Vikas Yojana (PKVY) promotes cluster-based organic farming with PGS-India certification.",
-        "IMSCS prescribes",
-        "The adjective 'proficient'"
+        "अल्टरनेरिया सोलानी",
+        "फाइटोफ्थोरा इन्फेस्टैन्स",
+        "सिन्काइट्रियम एंडोबायोटिकम",
+        "राल्सटोनिया सोलानेसिएरम"
       ],
       "a": 1,
-      "ee": "Verified fact: PKVY — Paramparagat Krishi Vikas Yojana (PKVY) promotes cluster-based organic farming with PGS-India certification.",
-      "eh": "सत्यापित तथ्य: PKVY — Paramparagat Krishi Vikas Yojana (PKVY) promotes cluster-based organic farming with PGS-India certification.",
+      "ee": "Phytophthora infestans causes late blight (cool, humid weather; white downy growth on leaf undersides), whereas Alternaria solani causes early blight (concentric target rings).",
+      "eh": "फाइटोफ्थोरा इन्फेस्टैन्स पछेती झुलसा (ठंडे, नम मौसम में पत्ती के नीचे सफेद फफूंद) का कारण है, जबकि अल्टरनेरिया सोलानी अगेती झुलसा करता है।"
+    },
+    {
+      "qe": "Which insect order includes butterflies and moths, whose larval stage (caterpillar) has chewing mouthparts?",
+      "qh": "किस कीट गण में तितलियाँ और पतंगे आते हैं जिनके लार्वा (कैटरपिलर) में चबाने वाले मुखांग होते हैं?",
+      "oe": [
+        "Lepidoptera",
+        "Hemiptera",
+        "Coleoptera",
+        "Diptera"
+      ],
+      "oh": [
+        "लेपिडोप्टेरा",
+        "हेमिप्टेरा",
+        "कोलियोप्टेरा",
+        "डिप्टेरा"
+      ],
+      "a": 0,
+      "ee": "Lepidoptera larvae (caterpillars) damage crops by chewing leaves/borers, while adults have siphoning mouthparts.",
+      "eh": "लेपिडोप्टेरा के लार्वा पत्तियों को चबाकर या छेदकर नुकसान पहुँचाते हैं, जबकि वयस्कों में चूसने वाले (साइफनिंग) मुखांग होते हैं।",
       "sec": "Part I · Entomology"
     },
     {
       "sec": "Part I · Entomology",
-      "qe": "In Entomology, which statement accurately describes 'R.V. Gupta Committee'?",
-      "qh": "Entomology के संदर्भ में 'R.V. Gupta Committee' के लिए कौन-सा कथन सही है?",
+      "qe": "Khapra beetle (Trogoderma granarium) damages stored grains strictly in which life stage?",
+      "qh": "खपरा बीटल (Trogoderma granarium) अपने किस जीवन चरण में भंडारित अनाज को नुकसान पहुँचाता है?",
       "oe": [
-        "Consecutive differences",
-        "KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations (model scheme drafted by NABARD). In 2019, KCC was extende",
-        "Electrical conductivity is expressed in deciSiemens per metre (dS/m), which is numerically identical to the older unit mmhos/cm.",
-        "40–50 mesh insect-proof net blocks whiteflies, aphids, and leafminers while still allowing adequate natural airflow; 100+ mesh severely"
+        "Grub (Larval) stage only",
+        "Adult beetle only",
+        "Pupal stage",
+        "Egg stage"
       ],
       "oh": [
-        "Consecutive differences",
-        "KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations (model scheme drafted by NABARD). In 2019, KCC was extende",
-        "Electrical conductivity is expressed in deciSiemens per metre (dS/m), which is numerically identical to the older unit mmhos/cm.",
-        "40–50 mesh insect-proof net blocks whiteflies, aphids, and leafminers while still allowing adequate natural airflow; 100+ mesh severely"
+        "केवल लार्वा (ग्रब) अवस्था",
+        "केवल वयस्क भृंग",
+        "प्यूपा अवस्था",
+        "अंडा अवस्था"
       ],
-      "a": 1,
-      "ee": "Verified fact: R.V. Gupta Committee — KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations (model scheme drafted by NABARD). In 2019, KCC was extended to animal husbandry and fisheries farmers.",
-      "eh": "सत्यापित तथ्य: R.V. Gupta Committee — KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations (model scheme drafted by NABARD). In 2019, KCC was extended to animal husbandry and fisheries farmers."
+      "a": 0,
+      "ee": "Only the hairy grubs of Trogoderma granarium feed on grain embryos; adults do not feed.",
+      "eh": "खपरा बीटल के केवल रोयेदार लार्वा ही अनाज के भ्रूण को खाते हैं, वयस्क नहीं खाते।"
     },
     {
       "sec": "Part I · Seed Science",

@@ -11,23 +11,23 @@
   "questions": [
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes '2.53 and 4.18'?",
-      "qh": "Seed Science के संदर्भ में '2.53 and 4.18' के लिए कौन-सा कथन सही है?",
+      "qe": "Which of the following statements regarding Residual Sodium Carbonate (RSC) in irrigation water is correct?",
+      "qh": "Which of the following statements regarding Residual Sodium Carbonate (RSC) in irrigation water is correct?",
       "oe": [
-        "pF = log10(cm of water column). Saturation = 0; Field Capacity (~340 cm) = 2.53; PWP (~15,300 cm) = 4.18; Hygroscopic (−31 bar) = 4.5;",
-        "ISTA (founded 1924)",
-        "Hymenoptera (bees, wasps, ants, sawflies) are the most beneficial insect order (pollinators + parasitoids) with hamuli and haplodiploid",
-        "Sum of parts = 7; P"
+        "RSC is computed as (Ca2+ + Mg2+) minus (CO3 2- + HCO3-).",
+        "Water with RSC below 1.25 meq/L is classified as safe for irrigation.",
+        "Water with RSC above 2.5 meq/L prevents sodium adsorption on clay.",
+        "High RSC improves soil permeability by dissolving native gypsum."
       ],
       "oh": [
-        "pF = log10(cm of water column). Saturation = 0; Field Capacity (~340 cm) = 2.53; PWP (~15,300 cm) = 4.18; Hygroscopic (−31 bar) = 4.5;",
-        "ISTA (founded 1924)",
-        "Hymenoptera (bees, wasps, ants, sawflies) are the most beneficial insect order (pollinators + parasitoids) with hamuli and haplodiploid",
-        "Sum of parts = 7; P"
+        "RSC is computed as (Ca2+ + Mg2+) minus (CO3 2- + HCO3-).",
+        "Water with RSC below 1.25 meq/L is classified as safe for irrigation.",
+        "Water with RSC above 2.5 meq/L prevents sodium adsorption on clay.",
+        "High RSC improves soil permeability by dissolving native gypsum."
       ],
-      "a": 0,
-      "ee": "Verified fact: 2.53 and 4.18 — pF = log10(cm of water column). Saturation = 0; Field Capacity (~340 cm) = 2.53; PWP (~15,300 cm) = 4.18; Hygroscopic (−31 bar) = 4.5; Oven-dry = 7.0.",
-      "eh": "सत्यापित तथ्य: 2.53 and 4.18 — pF = log10(cm of water column). Saturation = 0; Field Capacity (~340 cm) = 2.53; PWP (~15,300 cm) = 4.18; Hygroscopic (−31 bar) = 4.5; Oven-dry = 7.0."
+      "a": 1,
+      "ee": "RSC = (CO3 2- + HCO3-) - (Ca2+ + Mg2+) in meq/L. Values < 1.25 meq/L are safe, 1.25–2.5 are marginal, and > 2.5 meq/L are unsuitable because excess carbonates precipitate Ca and Mg.",
+      "eh": "RSC = (CO3 2- + HCO3-) - (Ca2+ + Mg2+) in meq/L. Values < 1.25 meq/L are safe, 1.25–2.5 are marginal, and > 2.5 meq/L are unsuitable because excess carbonates precipitate Ca and Mg."
     },
     {
       "sec": "Part I · Seed Science",
@@ -50,24 +50,24 @@
       "eh": "Lactic acid fermentation stabilizes good silage at pH 3.8–4.2."
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Mango'?",
-      "qh": "Seed Science के संदर्भ में 'Mango' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Electronic Negotiable Warehouse Receipts (e-NWRs) in India are regulated by:",
+      "qh": "Electronic Negotiable Warehouse Receipts (e-NWRs) in India are regulated by:",
       "oe": [
-        "UN declared 2023 as",
-        "Bench terracing is used on steep slopes (16–33%); contour bunding is suited to <6% slope in low-rainfall (<600 mm) permeable soils; gra",
-        "Walter Sutton and Theodor Boveri (1902) proposed the Chromosomal Theory; T.H. Morgan later provided experimental proof using Drosophila",
-        "Epicotyl (stone) grafting allows rapid, inexpensive mass multiplication of mango (Alphonso, Kesar) during the humid monsoon season in K"
+        "CACP",
+        "WDRA",
+        "APEDA",
+        "NAFED"
       ],
       "oh": [
-        "UN declared 2023 as",
-        "Bench terracing is used on steep slopes (16–33%); contour bunding is suited to <6% slope in low-rainfall (<600 mm) permeable soils; gra",
-        "Walter Sutton and Theodor Boveri (1902) proposed the Chromosomal Theory; T.H. Morgan later provided experimental proof using Drosophila",
-        "Epicotyl (stone) grafting allows rapid, inexpensive mass multiplication of mango (Alphonso, Kesar) during the humid monsoon season in K"
+        "CACP",
+        "WDRA",
+        "APEDA",
+        "NAFED"
       ],
-      "a": 3,
-      "ee": "Verified fact: Mango — Epicotyl (stone) grafting allows rapid, inexpensive mass multiplication of mango (Alphonso, Kesar) during the humid monsoon season in Konkan, Maharashtra.",
-      "eh": "सत्यापित तथ्य: Mango — Epicotyl (stone) grafting allows rapid, inexpensive mass multiplication of mango (Alphonso, Kesar) during the humid monsoon season in Konkan, Maharashtra.",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "WDRA (Warehousing Development and Regulatory Authority) regulates accredited warehouses and e-NWRs.",
+      "eh": "WDRA (Warehousing Development and Regulatory Authority) regulates accredited warehouses and e-NWRs."
     },
     {
       "sec": "Part I · Horticulture",
@@ -130,64 +130,64 @@
       "eh": "SAR के विपरीत, लाभकारी राइजोबैक्टीरिया द्वारा प्रेरित ISR जैस्मोनिक अम्ल (JA) और एथिलीन (ET) संकेत मार्ग पर आधारित होता है।"
     },
     {
-      "qe": "In Horticulture, which statement accurately describes 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE A'?",
-      "qh": "Horticulture के संदर्भ में 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE A' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Horticulture",
+      "qe": "A rectangular agricultural seed plot is 95 m long and 51 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 95 मीटर और चौड़ाई 51 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "ALL 6 NSC PART I",
-        "(15/100) × 1000",
-        "Propping/wrapping ties adjacent sugarcane clumps together at 6–7 months age to prevent lodging and preserve sucrose content.",
-        "Combined rate ="
+        "4845 sq. m",
+        "4794 sq. m",
+        "4940 sq. m",
+        "292 sq. m"
       ],
       "oh": [
-        "ALL 6 NSC PART I",
-        "(15/100) × 1000",
-        "Propping/wrapping ties adjacent sugarcane clumps together at 6–7 months age to prevent lodging and preserve sucrose content.",
-        "Combined rate ="
+        "4845 sq. m",
+        "4794 sq. m",
+        "4940 sq. m",
+        "292 sq. m"
       ],
       "a": 0,
-      "ee": "Verified fact: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE A — ALL 6 NSC PART I",
-      "eh": "सत्यापित तथ्य: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE A — ALL 6 NSC PART I",
-      "sec": "Part I · Horticulture"
+      "ee": "Area of rectangle = Length × Breadth = 95 × 51 = 4845 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 95 × 51 = 4845 वर्ग मीटर।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "A grain merchant buys a seed lot for Rs. 4000 and sells it at a profit of 20%. What is the selling price?",
-      "qh": "एक बीज व्यापारी Rs. 4000 में बीज खरीदकर 20% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
+      "sec": "Part I · Horticulture",
+      "qe": "Which vegetative propagation method is commercially most successful for mango (Mangifera indica) in northern India?",
+      "qh": "उत्तर भारत में आम (Mangifera indica) के व्यावसायिक प्रवर्धन हेतु कौन-सी वानस्पतिक विधि सबसे अधिक सफल है?",
       "oe": [
-        "Rs. 4775",
-        "Rs. 4820",
-        "Rs. 4200",
-        "Rs. 4800"
+        "Air layering",
+        "Leaf cutting",
+        "T-budding",
+        "Veneer grafting"
       ],
       "oh": [
-        "Rs. 4775",
-        "Rs. 4820",
-        "Rs. 4200",
-        "Rs. 4800"
+        "गुटी बांधना (Air layering)",
+        "पत्ती कलम",
+        "टी-बडिंग (T-budding)",
+        "वेनियर ग्राफ्टिंग (Veneer grafting)"
       ],
       "a": 3,
-      "ee": "SP = CP × (100 + 20)/100 = 4000 × 120/100 = Rs. 4800.",
-      "eh": "SP = 4000 × 120/100 = Rs. 4800।"
+      "ee": "Veneer grafting is the most widely adopted commercial propagation method for mango in North India due to high success rate and ease of transport.",
+      "eh": "उच्च सफलता दर और सरल परिवहन के कारण उत्तर भारत में आम के व्यावसायिक प्रवर्धन के लिए वेनियर ग्राफ्टिंग सर्वाधिक प्रचलित विधि है।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "Calculate the Compound Interest on Rs. 9500 at 10% per annum compounded annually for 2 years.",
-      "qh": "Rs. 9500 पर 10% वार्षिक चक्रवृद्धि ब्याज दर से 2 वर्षों का चक्रवृद्धि ब्याज (CI) ज्ञात कीजिए।",
+      "sec": "Part I · Horticulture",
+      "qe": "Which physiological disorder in tomato is characterized by leathery, sunken black spots at the blossom end of the fruit and is caused by calcium deficiency?",
+      "qh": "टमाटर का कौन-सा शारीरिक विकार फल के शीर्ष (blossom end) पर चमड़े जैसे धंसे हुए काले धब्बों से पहचाना जाता है और कैल्शियम की कमी से होता है?",
       "oe": [
-        "Rs. 1995",
-        "Rs. 1900",
-        "Rs. 1970",
-        "Rs. 2045"
+        "Blossom-end rot",
+        "Catface",
+        "Sunscald",
+        "Puffiness"
       ],
       "oh": [
-        "Rs. 1995",
-        "Rs. 1900",
-        "Rs. 1970",
-        "Rs. 2045"
+        "ब्लॉसम-एंड रॉट (Blossom-end rot)",
+        "कैटफेस (Catface)",
+        "सनस्केल्ड (Sunscald)",
+        "पफीनेस (Puffiness)"
       ],
       "a": 0,
-      "ee": "A = 9500 × (1 + 10/100)^2 = Rs. 11495; CI = A − P = Rs. 1995.",
-      "eh": "मिश्रधन = Rs. 11495; चक्रवृद्धि ब्याज = 11495 − 9500 = Rs. 1995।"
+      "ee": "Blossom-end rot results from localized Ca2+ deficiency in the distal fruit tissue, often worsened by irregular irrigation.",
+      "eh": "ब्लॉसम-एंड रॉट फल के निचले सिरे में कैल्शियम की स्थानीय कमी के कारण होता है, जो अनियमित सिंचाई से और बढ़ जाता है।"
     },
     {
       "sec": "Part I · Soil Science",
@@ -210,24 +210,24 @@
       "eh": "BD-500 हॉर्न मैन्योर है (सर्दियों में जड़/ह्यूमस हेतु), जबकि BD-501 हॉर्न सिलिका है (गर्मियों में प्रकाश संश्लेषण हेतु)।"
     },
     {
-      "qe": "In Horticulture, which statement accurately describes 'Tasseling and silking'?",
-      "qh": "Horticulture के संदर्भ में 'Tasseling and silking' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Horticulture",
+      "qe": "What is the edible botanical part of Litchi (Litchi chinensis)?",
+      "qh": "लीची (Litchi chinensis) का खाने योग्य वानस्पतिक भाग कौन सा है?",
       "oe": [
-        "Tasseling (male flowering) and silking (female emergence) are the most moisture-sensitive stages in maize.",
-        "(20/100) × 550 =",
-        "Mallika (Neelum × Dashehari) is a semi-vigorous, late-maturing hybrid with large firm fruits, high TSS (~24°B), and very high Vitamin A",
-        "4 × 100 pure seeds."
+        "Fleshy aril",
+        "Mesocarp",
+        "Thalamus",
+        "Endosperm"
       ],
       "oh": [
-        "Tasseling (male flowering) and silking (female emergence) are the most moisture-sensitive stages in maize.",
-        "(20/100) × 550 =",
-        "Mallika (Neelum × Dashehari) is a semi-vigorous, late-maturing hybrid with large firm fruits, high TSS (~24°B), and very high Vitamin A",
-        "4 × 100 pure seeds."
+        "मांसल एरिल (Fleshy aril)",
+        "मध्यफलभित्ति",
+        "पुष्पासन",
+        "भ्रूणपोष"
       ],
       "a": 0,
-      "ee": "Verified fact: Tasseling and silking — Tasseling (male flowering) and silking (female emergence) are the most moisture-sensitive stages in maize.",
-      "eh": "सत्यापित तथ्य: Tasseling and silking — Tasseling (male flowering) and silking (female emergence) are the most moisture-sensitive stages in maize.",
-      "sec": "Part I · Horticulture"
+      "ee": "The juicy translucent edible portion of litchi is the fleshy aril (third integument).",
+      "eh": "लीची का रसीला खाने योग्य भाग मांसल एरिल होता है।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -250,24 +250,24 @@
       "eh": "रॉक फॉस्फेट पर H2SO4 की क्रिया से बना सिंगल सुपर फॉस्फेट (SSP) 16% P2O5 के साथ 12% सल्फर व 19% कैल्शियम देता है, जो तिलहन हेतु श्रेष्ठ है।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "Find the average of the five numbers: 228, 232, 236, 240, and 244.",
-      "qh": "पाँच संख्याओं 228, 232, 236, 240 और 244 का औसत ज्ञात कीजिए।",
+      "sec": "Part I · Horticulture",
+      "qe": "Which training system for grapes uses a horizontal overhead canopy resembling a pergola and is widely used for vigorous varieties like Anab-e-Shahi in South India?",
+      "qh": "अंगूर की कौन-सी प्रशिक्षण प्रणाली छतनुमा (pergola) क्षैतिज मंडप बनाती है और दक्षिण भारत में अनाब-ए-शाही जैसी ओजस्वी किस्मों के लिए लोकप्रिय है?",
       "oe": [
-        "240",
-        "244",
-        "236",
-        "232"
+        "Kniffin system",
+        "Bower (Pandal) system",
+        "Telephone system",
+        "Head system"
       ],
       "oh": [
-        "240",
-        "244",
-        "236",
-        "232"
+        "निफिन प्रणाली",
+        "बोवर / पंडाल प्रणाली (Bower system)",
+        "टेलीफोन प्रणाली",
+        "हेड प्रणाली"
       ],
-      "a": 2,
-      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 236.",
-      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 236।"
+      "a": 1,
+      "ee": "The Bower (Pandal) system provides high yield and protects grape bunches from direct sunburn in hot tropical climates.",
+      "eh": "बोवर (पंडाल) प्रणाली अधिक उपज देती है और उष्ण जलवायु में अंगूर के गुच्छों को सीधी धूप से झुलसने से बचाती है।"
     },
     {
       "sec": "Part I · Entomology",
@@ -330,24 +330,24 @@
       "eh": "अंगूर की व्यावसायिक खेती में बावर (पंडाल) और वाई-ट्रेलिस प्रणालियाँ अधिकतम प्रकाश और उपज प्रदान करती हैं।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "An agricultural sprayer is marked at Rs. 3000 and sold at a discount of 15%. Find its selling price.",
-      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 3000 है और इसे 15% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
+      "sec": "Part I · Horticulture",
+      "qe": "Which fruit is classified as a climacteric fruit that continues to ripen after harvest accompanied by a sharp surge in respiration and ethylene production?",
+      "qh": "निम्नलिखित में से कौन-सा फल क्लाइमैक्टेरिक फल की श्रेणी में आता है, जो तुड़ाई के बाद भी श्वसन एवं एथिलीन उत्पादन बढ़ने के साथ पकता रहता है?",
       "oe": [
-        "Rs. 2590",
-        "Rs. 2925",
-        "Rs. 2520",
-        "Rs. 2550"
+        "Citrus",
+        "Grape",
+        "Banana",
+        "Pomegranate"
       ],
       "oh": [
-        "Rs. 2590",
-        "Rs. 2925",
-        "Rs. 2520",
-        "Rs. 2550"
+        "नींबू वर्गीय फल",
+        "अंगूर",
+        "केला",
+        "अनार"
       ],
-      "a": 3,
-      "ee": "SP = MP × (100 − 15)/100 = 3000 × 85/100 = Rs. 2550.",
-      "eh": "विक्रय मूल्य = 3000 × 85/100 = Rs. 2550।"
+      "a": 2,
+      "ee": "Banana is a climacteric fruit; citrus, grape, and pomegranate are non-climacteric and do not ripen significantly after harvest.",
+      "eh": "केला एक क्लाइमैक्टेरिक फल है, जबकि नींबू वर्गीय फल, अंगूर और अनार नॉन-क्लाइमैक्टेरिक फल हैं।"
     },
     {
       "sec": "Part I · Horticulture",
@@ -370,24 +370,24 @@
       "eh": "कम्पोजिट क्रॉस में अनेक संकरणों के F2 बीजों को मिलाकर कई पीढ़ियों तक प्राकृतिक चयन के अंतर्गत बल्क में उगाया जाता है।"
     },
     {
-      "qe": "In Genetics & Breeding, which statement accurately describes 'Reducing initial effective inoculum'?",
-      "qh": "Genetics & Breeding के संदर्भ में 'Reducing initial effective inoculum' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Which parasitic weed of sorghum and pearl millet is stimulated to germinate ONLY by strigolactone exudates released from host cereal roots?",
+      "qh": "ज्वार और बाजरे का कौन सा परजीवी खरपतवार केवल पोषी अनाज की जड़ों से निकलने वाले स्ट्राइगोलैक्टोन रसायनों से ही अंकुरित होता है?",
       "oe": [
-        "(20/100) × 550 =",
-        "Arid means extremely",
-        "Vertical (oligogenic, race-specific) resistance reduces initial effective inoculum (X0) and delays epidemic onset, whereas horizontal r",
-        "IMSCS prescribes 3 m"
+        "Striga asiatica",
+        "Cuscuta chinensis",
+        "Orobanche aegyptiaca",
+        "Eichhornia crassipes"
       ],
       "oh": [
-        "(20/100) × 550 =",
-        "Arid means extremely",
-        "Vertical (oligogenic, race-specific) resistance reduces initial effective inoculum (X0) and delays epidemic onset, whereas horizontal r",
-        "IMSCS prescribes 3 m"
+        "स्ट्राइगा एशियाटिका",
+        "कस्कुटा चाइनेंसिस",
+        "ओरोबैंकी इजिप्टियाका",
+        "आइकोर्निया क्रैसिपस"
       ],
-      "a": 2,
-      "ee": "Verified fact: Reducing initial effective inoculum — Vertical (oligogenic, race-specific) resistance reduces initial effective inoculum (X0) and delays epidemic onset, whereas horizontal resistance reduces apparent infection rate (r).",
-      "eh": "सत्यापित तथ्य: Reducing initial effective inoculum — Vertical (oligogenic, race-specific) resistance reduces initial effective inoculum (X0) and delays epidemic onset, whereas horizontal resistance reduces apparent infection rate (r).",
-      "sec": "Part I · Genetics & Breeding"
+      "a": 0,
+      "ee": "Striga (witchweed, partial root parasite) requires host-derived strigolactones to break dormancy; trap crops like cotton, soybean, or Desmodium induce suicidal germination.",
+      "eh": "स्ट्राइगा (आंशिक जड़ परजीवी) पोषी जड़ों के स्ट्राइगोलैक्टोन से अंकुरित होता है; कपास या डेस्मोडियम जैसी ट्रैप फसलें इसका आत्मघाती अंकुरण कराती हैं।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -410,24 +410,24 @@
       "eh": "सत्य लेबल वाला बीज का आधिकारिक टैग रंग ओपल हरा होता है।"
     },
     {
-      "sec": "Part I · Genetics & Breeding",
-      "qe": "Find the Least Common Multiple (LCM) of 36 and 60.",
-      "qh": "36 और 60 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
+      "sec": "Part I · Horticulture",
+      "qe": "Which micronutrient deficiency causes 'Whip tail' disorder in cauliflower, particularly in acidic soils?",
+      "qh": "विशेषकर अम्लीय मृदाओं में फूलगोभी में 'व्हिप टेल' (Whip tail) विकार किस सूक्ष्म पोषक तत्व की कमी से होता है?",
       "oe": [
-        "12",
-        "90",
-        "180",
-        "216"
+        "Boron",
+        "Manganese",
+        "Iron",
+        "Molybdenum"
       ],
       "oh": [
-        "12",
-        "90",
-        "180",
-        "216"
+        "बोरॉन",
+        "मैंगनीज",
+        "लोहा",
+        "मोलिब्डेनम"
       ],
-      "a": 2,
-      "ee": "HCF(36, 60) = 12; LCM = (36 × 60) / 12 = 180.",
-      "eh": "LCM = (36 × 60) / 12 = 180।"
+      "a": 3,
+      "ee": "Molybdenum deficiency causes strap-like narrowed leaves ('whip tail') in cauliflower; liming acidic soils improves Mo availability.",
+      "eh": "मोलिब्डेनम की कमी से फूलगोभी की पत्तियां संकरी चाबुक जैसी ('व्हिप टेल') हो जाती हैं; अम्लीय मृदा में चूना डालने से इसकी उपलब्धता बढ़ती है।"
     },
     {
       "sec": "Part I · Agri Econ / Ext / Engg",
@@ -450,24 +450,24 @@
       "eh": "मोलिब्डेनम (MoO4²⁻) अम्लीय मृदा में Fe/Al ऑक्साइड से बंध जाता है और pH बढ़ने (चूना डालने) पर इसकी उपलब्धता बढ़ती है।"
     },
     {
-      "qe": "In Horticulture, which statement accurately describes 'Fixes'?",
-      "qh": "Horticulture के संदर्भ में 'Fixes' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Horticulture",
+      "qe": "Sprinkler irrigation (operating at 2.5–4.5 kg/cm²) is highly advantageous on undulating sandy soils, but is strongly DISCOURAGED when:",
+      "qh": "2.5–4.5 किग्रा/सेमी² दाब पर चलने वाली स्प्रिंकलर सिंचाई ऊँची-नीची बलुई मिट्टी में श्रेष्ठ है, परंतु किस स्थिति में इसका उपयोग अनुपयुक्त है?",
       "oe": [
-        "ICAR-NBPGR (National Bureau of Plant Genetic Resources, established 1976, New Delhi) manages plant germplasm exchange, quarantine, and ",
-        "PPV&FR Act was",
-        "(15/100) × 500 = 75",
-        "Hard coat → H2SO4 | Grasses"
+        "Soil infiltration rate is very high",
+        "Land slope is undulating without levelling",
+        "Wind speed exceeds 15 km/h or water is saline",
+        "Frost protection is needed in orchards"
       ],
       "oh": [
-        "ICAR-NBPGR (National Bureau of Plant Genetic Resources, established 1976, New Delhi) manages plant germplasm exchange, quarantine, and ",
-        "PPV&FR Act was",
-        "(15/100) × 500 = 75",
-        "Hard coat → H2SO4 | Grasses"
+        "मृदा की अंतःस्रवण दर बहुत अधिक हो",
+        "भूमि बिना समतलीकरण के ऊँची-नीची हो",
+        "हवा >15 किमी/घं. या पानी लवणीय हो",
+        "बागों में पाले से बचाव आवश्यक हो"
       ],
-      "a": 3,
-      "ee": "Verified fact: Fixes — Hard coat → H2SO4 | Grasses",
-      "eh": "सत्यापित तथ्य: Fixes — Hard coat → H2SO4 | Grasses",
-      "sec": "Part I · Horticulture"
+      "a": 2,
+      "ee": "High winds (>15 km/h) distort sprinkler spray distribution, and saline water sprayed on foliage causes severe leaf scorching.",
+      "eh": "तेज़ हवा (>15 किमी/घं.) से छिड़काव असमान हो जाता है और लवणीय पानी पत्तियों पर पड़ने से गंभीर झुलसाव (Leaf Scorch) करता है।"
     },
     {
       "qe": "Which chemical is most commonly used to induce polyploidy (chromosome doubling) in plants?",

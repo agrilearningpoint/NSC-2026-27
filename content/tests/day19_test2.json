@@ -11,23 +11,23 @@
   "questions": [
     {
       "sec": "Part II · Agri Current Affairs",
-      "qe": "Which two agencies compile India's headline Consumer Price Index (CPI-Combined) and Wholesale Price Index (WPI) respectively, and what is the major structural exclusion in WPI?",
-      "qh": "Which two agencies compile India's headline Consumer Price Index (CPI-Combined) and Wholesale Price Index (WPI) respectively, and what is the major structural exclusion in WPI?",
+      "qe": "Which Ministry is the nodal agency for the 'PM-eBus Sewa', 'PMAY-U 2.0', and 'AMRUT 2.0' schemes?",
+      "qh": "Which Ministry is the nodal agency for the 'PM-eBus Sewa', 'PMAY-U 2.0', and 'AMRUT 2.0' schemes?",
       "oe": [
-        "CPI-C: NSO (MoSPI, base 2012) | WPI: Office of the Economic Adviser (DPIIT, Ministry of Commerce & Industry, base 2011-12); WPI excludes SERVICES",
-        "CPI-C: Labour Bureau (Shimla) | WPI: RBI; WPI excludes manufactured goods",
-        "CPI-C: Ministry of Finance | WPI: NITI Aayog; WPI excludes fuel & power",
-        "Both CPI-C and WPI are compiled by the Labour Bureau and both include housing rent"
+        "Ministry of Rural Development",
+        "Ministry of Housing and Urban Affairs (MoHUA)",
+        "Ministry of Road Transport & Highways",
+        "Ministry of Finance"
       ],
       "oh": [
-        "CPI-C: NSO (MoSPI, base 2012) | WPI: Office of the Economic Adviser (DPIIT, Ministry of Commerce & Industry, base 2011-12); WPI excludes SERVICES",
-        "CPI-C: Labour Bureau (Shimla) | WPI: RBI; WPI excludes manufactured goods",
-        "CPI-C: Ministry of Finance | WPI: NITI Aayog; WPI excludes fuel & power",
-        "Both CPI-C and WPI are compiled by the Labour Bureau and both include housing rent"
+        "Ministry of Rural Development",
+        "Ministry of Housing and Urban Affairs (MoHUA)",
+        "Ministry of Road Transport & Highways",
+        "Ministry of Finance"
       ],
-      "a": 0,
-      "ee": "NSO compiles CPI-Combined (Rural+Urban, base 2012, includes goods + services; Food & Beverages ~45.86% weight), whereas OEA (DPIIT) compiles WPI (base 2011-12, goods only — Manufactured Products 64.23%, Primary Articles 22.62%, Fuel & Power 13.15%; excludes services).",
-      "eh": "NSO compiles CPI-Combined (Rural+Urban, base 2012, includes goods + services; Food & Beverages ~45.86% weight), whereas OEA (DPIIT) compiles WPI (base 2011-12, goods only — Manufactured Products 64.23%, Primary Articles 22.62%, Fuel & Power 13.15%; excludes services)."
+      "a": 1,
+      "ee": "MoHUA implements PM-eBus Sewa, PMAY-U 2.0 (1 crore urban houses, ₹10 lakh crore investment), AMRUT 2.0, SBM-U 2.0, and PM SVANidhi.",
+      "eh": "MoHUA implements PM-eBus Sewa, PMAY-U 2.0 (1 crore urban houses, ₹10 lakh crore investment), AMRUT 2.0, SBM-U 2.0, and PM SVANidhi."
     },
     {
       "sec": "Part II · MS Office & Computer",
@@ -111,23 +111,23 @@
     },
     {
       "sec": "Part II · Static GK",
-      "qe": "[Quant] The average of 6 numbers is 20. If one number is excluded, the average becomes 18. What is the excluded number?",
-      "qh": "[Quant] The average of 6 numbers is 20. If one number is excluded, the average becomes 18. What is the excluded number?",
+      "qe": "A rectangular agricultural seed plot is 47 m long and 37 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 47 मीटर और चौड़ाई 37 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "24",
-        "28",
-        "30",
-        "32"
+        "1702 sq. m",
+        "1786 sq. m",
+        "168 sq. m",
+        "1739 sq. m"
       ],
       "oh": [
-        "24",
-        "28",
-        "30",
-        "32"
+        "1702 sq. m",
+        "1786 sq. m",
+        "168 sq. m",
+        "1739 sq. m"
       ],
-      "a": 2,
-      "ee": "Sum of 6 numbers = 120 and sum of remaining 5 = 90; hence excluded number = 120 − 90 = 30.",
-      "eh": "Sum of 6 numbers = 120 and sum of remaining 5 = 90; hence excluded number = 120 − 90 = 30."
+      "a": 3,
+      "ee": "Area of rectangle = Length × Breadth = 47 × 37 = 1739 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 47 × 37 = 1739 वर्ग मीटर।"
     },
     {
       "sec": "Part II · MS Office & Computer",
@@ -231,23 +231,23 @@
     },
     {
       "sec": "Part II · MS Office & Computer",
-      "qe": "In DBMS transaction processing (essential for Core Banking Solutions), what does the 'ACID' acronym stand for?",
-      "qh": "In DBMS transaction processing (essential for Core Banking Solutions), what does the 'ACID' acronym stand for?",
+      "qe": "In Everett M. Rogers' classical 5-stage Innovation Adoption Process, which exact sequence do farmers follow from first hearing of a technology to full use?",
+      "qh": "एवरेट एम. रोजर्स की क्लासिक 5-चरणीय नवाचार अंगीकरण प्रक्रिया में किसान किसी तकनीक को सुनने से लेकर पूर्ण उपयोग तक किस क्रम का पालन करते हैं?",
       "oe": [
-        "Access, Control, Index, Data",
-        "Atomicity (all-or-nothing), Consistency (valid state), Isolation (concurrent transactions don't interfere), and Durability (committed data survives crashes)",
-        "Authentication, Compression, Integrity, Delivery",
-        "Algorithm, Cache, Input, Disk"
+        "Evaluation, Awareness, Interest, Trial, Adoption",
+        "Interest, Awareness, Trial, Evaluation, Adoption",
+        "Awareness, Trial, Interest, Adoption, Evaluation",
+        "Awareness, Interest, Evaluation, Trial, Adoption"
       ],
       "oh": [
-        "Access, Control, Index, Data",
-        "Atomicity (all-or-nothing), Consistency (valid state), Isolation (concurrent transactions don't interfere), and Durability (committed data survives crashes)",
-        "Authentication, Compression, Integrity, Delivery",
-        "Algorithm, Cache, Input, Disk"
+        "मूल्यांकन, जागरूकता, रुचि, परीक्षण, अंगीकरण",
+        "रुचि, जागरूकता, परीक्षण, मूल्यांकन, अंगीकरण",
+        "जागरूकता, परीक्षण, रुचि, अंगीकरण, मूल्यांकन",
+        "जागरूकता, रुचि, मूल्यांकन, परीक्षण, अंगीकरण"
       ],
-      "a": 1,
-      "ee": "ACID guarantees that a bank fund transfer never debits one account without crediting the other, even during power failure.",
-      "eh": "ACID guarantees that a bank fund transfer never debits one account without crediting the other, even during power failure."
+      "a": 3,
+      "ee": "Rogers' 5 adoption stages follow the mnemonic AIETA: Awareness → Interest → Evaluation → Trial → Adoption.",
+      "eh": "रोजर्स के 5 अंगीकरण चरण (AIETA): जागरूकता → रुचि → मूल्यांकन → परीक्षण → अंगीकरण।"
     },
     {
       "qe": "Select the most appropriate SYNONYM of the word 'ALACRITY' (used in the annual symposium):",

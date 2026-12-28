@@ -67,7 +67,7 @@
       "a": 2,
       "ee": "SP = CP × (100 + 16)/100 = 3600 × 116/100 = Rs. 4176.",
       "eh": "SP = 3600 × 116/100 = Rs. 4176।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is the unit digit of (2)^51?",
@@ -107,7 +107,7 @@
       "a": 3,
       "ee": "HCF(45, 54) = 9; LCM = (45 × 54) / 9 = 270.",
       "eh": "LCM = (45 × 54) / 9 = 270।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is the unit digit of (27)^23?",
@@ -147,7 +147,7 @@
       "a": 0,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 206.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 206।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is 65% of 2100?",
@@ -187,7 +187,7 @@
       "a": 1,
       "ee": "SP = CP × (100 + 8)/100 = 4200 × 108/100 = Rs. 4536.",
       "eh": "SP = 4200 × 108/100 = Rs. 4536।",
-      "sec": "Part I · Plant Physiology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A sum of Rs. 1200 is divided between Ram and Shyam in the ratio 3 : 5. Find Ram's share.",
@@ -207,7 +207,7 @@
       "a": 2,
       "ee": "Ram's share = (3/(3+5)) × 1200 = Rs. 450.",
       "eh": "राम का हिस्सा = (3/8) × 1200 = Rs. 450।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 34 m long and 52 m wide. What is its area (in sq. m)?",
@@ -291,23 +291,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Stefan-Boltzmann Law'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Stefan-Boltzmann Law' के लिए कौन-सा कथन सही है?",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Jute?",
+      "qh": "जूट के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
       "oe": [
-        "Male gamete (n) +",
-        "Total radiant energy emitted by a black",
-        "3, 7, 12, 18, 25, ?",
-        "Check sign carefully: (x−1/x) = k ⇒ x²+1/x² = k² + 2"
+        "60%",
+        "80%",
+        "65%",
+        "70%"
       ],
       "oh": [
-        "Male gamete (n) +",
-        "Total radiant energy emitted by a black",
-        "3, 7, 12, 18, 25, ?",
-        "Check sign carefully: (x−1/x) = k ⇒ x²+1/x² = k² + 2"
+        "60%",
+        "80%",
+        "65%",
+        "70%"
       ],
       "a": 1,
-      "ee": "Verified fact: Stefan-Boltzmann Law — Total radiant energy emitted by a black",
-      "eh": "सत्यापित तथ्य: Stefan-Boltzmann Law — Total radiant energy emitted by a black"
+      "ee": "Under IMSCS, certified Jute seed requires at least 80% germination and 97% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित जूट बीज के लिए न्यूनतम 80% अंकुरण और 97% भौतिक शुद्धता आवश्यक है।"
     },
     {
       "qe": "Find the Simple Interest on Rs. 12000 at 6% per annum for 5 years.",
@@ -327,27 +327,27 @@
       "a": 1,
       "ee": "SI = (P × R × T)/100 = (12000 × 6 × 5)/100 = Rs. 3600.",
       "eh": "साधारण ब्याज = (12000 × 6 × 5)/100 = Rs. 3600।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'sentence'?",
-      "qh": "Agronomy के संदर्भ में 'sentence' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "Sugarcane woolly aphid (Ceratovacuna lanigera), which forms dense white cottony colonies on leaf undersides and reduces sucrose recovery, is naturally controlled by:",
+      "qh": "गन्ने का ऊनी माहूँ (Ceratovacuna lanigera), जो पत्तियों की निचली सतह पर सफेद रूई जैसी कॉलोनी बनाकर शर्करा घटाता है, का प्रमुख जैविक परभक्षी कौन है?",
       "oe": [
-        ".docx is Word, .xlsx is",
-        "IMSCS prescribes",
-        "→ Ans: Neither of",
-        "SOD is the first line of ROS defense (2O₂•⁻ + 2H⁺ -> H₂O₂ + O₂); subsequently CAT (in peroxisomes) and APX (in chloroplasts/cytosol) de"
+        "Dipha aphidivora",
+        "Rodolia cardinalis",
+        "Trichogramma japonicum",
+        "Bracon hebetor"
       ],
       "oh": [
-        ".docx is Word, .xlsx is",
-        "IMSCS prescribes",
-        "→ Ans: Neither of",
-        "SOD is the first line of ROS defense (2O₂•⁻ + 2H⁺ -> H₂O₂ + O₂); subsequently CAT (in peroxisomes) and APX (in chloroplasts/cytosol) de"
+        "डिफा एफिडीवोरा",
+        "रोडोलिया कार्डिनैलिस",
+        "ट्राइकोग्रामा जैपोनिकम",
+        "ब्रैकॉन हेबेटर"
       ],
-      "a": 2,
-      "ee": "Verified fact: sentence — → Ans: Neither of",
-      "eh": "सत्यापित तथ्य: sentence — → Ans: Neither of",
-      "sec": "Part I · Agronomy"
+      "a": 0,
+      "ee": "Dipha aphidivora (pyralid predator) and Micromus igorotus (brown lacewing) @ 1,000 larvae/ha effectively suppress sugarcane woolly aphid across Maharashtra and Karnataka.",
+      "eh": "डिफा एफिडीवोरा और माइक्रोमस आइगोरोटस परभक्षी गन्ने के ऊनी माहूँ का अत्यंत प्रभावी जैविक नियंत्रण करते हैं।"
     },
     {
       "qe": "In a row of agriculture trainees, Ravi is 8th from the left end and 16th from the right end. How many trainees are in the row?",

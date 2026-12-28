@@ -11,23 +11,23 @@
   "questions": [
     {
       "sec": "Part II · Static GK",
-      "qe": "[Reasoning — Blood Relation] Introducing a woman, Vikram says, 'Her mother is the only daughter of my mother.' How is Vikram related to that woman?",
-      "qh": "[Reasoning — Blood Relation] Introducing a woman, Vikram says, 'Her mother is the only daughter of my mother.' How is Vikram related to that woman?",
+      "qe": "Which group decision-making technique collects independent written opinions from geographically dispersed experts over multiple anonymous rounds with controlled statistical feedback until consensus emerges, eliminating dominant-personality bias?",
+      "qh": "Which group decision-making technique collects independent written opinions from geographically dispersed experts over multiple anonymous rounds with controlled statistical feedback until consensus emerges, eliminating dominant-personality bias?",
       "oe": [
-        "Father",
-        "Maternal Uncle",
-        "Grandfather",
-        "Nephew"
+        "Brainstorming",
+        "Delphi Technique",
+        "Nominal Group Technique (face-to-face)",
+        "Majority Voice Vote"
       ],
       "oh": [
-        "Father",
-        "Maternal Uncle",
-        "Grandfather",
-        "Nephew"
+        "Brainstorming",
+        "Delphi Technique",
+        "Nominal Group Technique (face-to-face)",
+        "Majority Voice Vote"
       ],
       "a": 1,
-      "ee": "Only daughter of Vikram's mother is Vikram's sister; since she is the woman's mother, Vikram is the woman's Maternal Uncle.",
-      "eh": "Only daughter of Vikram's mother is Vikram's sister; since she is the woman's mother, Vikram is the woman's Maternal Uncle."
+      "ee": "The Delphi Technique uses iterative, anonymous questionnaires among remote experts with aggregated feedback, preventing groupthink and vocal dominance.",
+      "eh": "The Delphi Technique uses iterative, anonymous questionnaires among remote experts with aggregated feedback, preventing groupthink and vocal dominance."
     },
     {
       "qe": "Find the Simple Interest on Rs. 15000 at 10% per annum for 3 years.",
@@ -51,23 +51,23 @@
     },
     {
       "sec": "Part II · Static GK",
-      "qe": "[Computer] Which programming language translator converts an ENTIRE high-level source program into machine code BEFORE execution (producing an executable binary)?",
-      "qh": "[Computer] Which programming language translator converts an ENTIRE high-level source program into machine code BEFORE execution (producing an executable binary)?",
+      "qe": "Which digital platform developed by the Department of Land Resources (DoLR) under DILRMP standardizes property deed registration across Sub-Registrar Offices (SROs) nationwide under 'One Nation, One Registration Software'?",
+      "qh": "Which digital platform developed by the Department of Land Resources (DoLR) under DILRMP standardizes property deed registration across Sub-Registrar Offices (SROs) nationwide under 'One Nation, One Registration Software'?",
       "oe": [
-        "Interpreter",
-        "Compiler",
-        "Text Editor",
-        "Browser"
+        "Bhu-Naksha",
+        "NGDRS (National Generic Document Registration System)",
+        "e-Shram",
+        "MCA21"
       ],
       "oh": [
-        "Interpreter",
-        "Compiler",
-        "Text Editor",
-        "Browser"
+        "Bhu-Naksha",
+        "NGDRS (National Generic Document Registration System)",
+        "e-Shram",
+        "MCA21"
       ],
       "a": 1,
-      "ee": "A Compiler translates the entire source program into machine code up front (e.g., C/C++), whereas an Interpreter executes code line-by-line.",
-      "eh": "A Compiler translates the entire source program into machine code up front (e.g., C/C++), whereas an Interpreter executes code line-by-line."
+      "ee": "NGDRS provides a common configurable software for online property valuation, appointment booking, and deed registration across SROs, seamlessly linked with RoR and Bhu-Naksha cadastral maps.",
+      "eh": "NGDRS provides a common configurable software for online property valuation, appointment booking, and deed registration across SROs, seamlessly linked with RoR and Bhu-Naksha cadastral maps."
     },
     {
       "qe": "A rectangular agricultural seed plot is 35 m long and 58 m wide. What is its area (in sq. m)?",
@@ -110,44 +110,44 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "[Decision Making] Which structured conflict technique pairs two sub-teams to debate opposite thesis and antithesis positions before synthesising a policy?",
-      "qh": "[Decision Making] Which structured conflict technique pairs two sub-teams to debate opposite thesis and antithesis positions before synthesising a policy?",
+      "qe": "Where is the headquarters of the Indian Council of Agricultural Research (ICAR) located?",
+      "qh": "भारतीय कृषि अनुसंधान परिषद (ICAR) का मुख्यालय कहाँ स्थित है?",
       "oe": [
-        "Groupthink",
-        "Dialectical Inquiry",
-        "Incrementalism",
-        "Garbage Can Model"
+        "Pune",
+        "New Delhi",
+        "Kolkata",
+        "Hyderabad"
       ],
       "oh": [
-        "Groupthink",
-        "Dialectical Inquiry",
-        "Incrementalism",
-        "Garbage Can Model"
+        "पुणे",
+        "नई दिल्ली",
+        "कोलकाता",
+        "हैदराबाद"
       ],
       "a": 1,
-      "ee": "Dialectical Inquiry pits thesis against antithesis to surface hidden assumptions and build a stronger synthesis.",
-      "eh": "Dialectical Inquiry pits thesis against antithesis to surface hidden assumptions and build a stronger synthesis."
+      "ee": "ICAR is headquartered at Krishi Bhavan, New Delhi, and coordinates agricultural research across India.",
+      "eh": "ICAR का मुख्यालय कृषि भवन, नई दिल्ली में स्थित है।",
+      "sec": "Part II · Static GK"
     },
     {
       "sec": "Part II · Agri Current Affairs",
-      "qe": "[Reasoning — Blood Relation] If 'A + B' means A is the father of B, 'A − B' means A is the sister of B, and 'A × B' means A is the mother of B, then in 'P + Q − R × S', how is P related to S?",
-      "qh": "[Reasoning — Blood Relation] If 'A + B' means A is the father of B, 'A − B' means A is the sister of B, and 'A × B' means A is the mother of B, then in 'P + Q − R × S', how is P related to S?",
+      "qe": "PM Surya Ghar maximum subsidy cap (for ≥3 kW rooftop solar):",
+      "qh": "PM Surya Ghar maximum subsidy cap (for ≥3 kW rooftop solar):",
       "oe": [
-        "Father",
-        "Maternal Grandfather",
-        "Uncle",
-        "Brother"
+        "₹45,000",
+        "₹78,000",
+        "₹90,000",
+        "₹1,00,000"
       ],
       "oh": [
-        "Father",
-        "Maternal Grandfather",
-        "Uncle",
-        "Brother"
+        "₹45,000",
+        "₹78,000",
+        "₹90,000",
+        "₹1,00,000"
       ],
       "a": 1,
-      "ee": "P is father of Q; Q is sister of R (so P is also father of R); R is mother of S. Thus P is S's mother's father = Maternal Grandfather.",
-      "eh": "P is father of Q; Q is sister of R (so P is also father of R); R is mother of S. Thus P is S's mother's father = Maternal Grandfather."
+      "ee": "Subsidy is ₹30k (1 kW), ₹60k (2 kW), and capped at ₹78,000 for 3 kW and above.",
+      "eh": "Subsidy is ₹30k (1 kW), ₹60k (2 kW), and capped at ₹78,000 for 3 kW and above."
     },
     {
       "sec": "Part II · MS Office & Computer",
@@ -171,23 +171,23 @@
     },
     {
       "sec": "Part II · Static GK",
-      "qe": "[Reasoning] Directions (Circular Seating): Six analysts — P, Q, R, S, T, and U — sit around a circular table facing the centre:\n• S sits directly opposite P.\n• U sits to the immediate left of P, and T sits to the immediate right of P.\n• Q sits immediately between U and S.\n• R sits immediately between S and T.\n\nWho sits second to the LEFT of U?",
-      "qh": "[Reasoning] Directions (Circular Seating): Six analysts — P, Q, R, S, T, and U — sit around a circular table facing the centre:\n• S sits directly opposite P.\n• U sits to the immediate left of P, and T sits to the immediate right of P.\n• Q sits immediately between U and S.\n• R sits immediately between S and T.\n\nWho sits second to the LEFT of U?",
+      "qe": "Under RBI Circular dated December 4, 2026 (revision linked to Bank Rate hike to 6.25%), what are the revised penal interest rates on shortfalls in CRR and SLR requirements depending on duration?",
+      "qh": "Under RBI Circular dated December 4, 2026 (revision linked to Bank Rate hike to 6.25%), what are the revised penal interest rates on shortfalls in CRR and SLR requirements depending on duration?",
       "oe": [
-        "Q",
-        "S",
-        "R",
-        "T"
+        "8.75% or 10.75%",
+        "9.00% or 11.00%",
+        "9.25% or 11.25%",
+        "8.25% or 10.25%"
       ],
       "oh": [
-        "Q",
-        "S",
-        "R",
-        "T"
+        "8.75% or 10.75%",
+        "9.00% or 11.00%",
+        "9.25% or 11.25%",
+        "8.25% or 10.25%"
       ],
-      "a": 1,
-      "ee": "Facing centre, left is clockwise: U(1) → Q(2) → S(3). Thus S sits second to the left of U.",
-      "eh": "Facing centre, left is clockwise: U(1) → Q(2) → S(3). Thus S sits second to the left of U."
+      "a": 2,
+      "ee": "Penal interest is Bank Rate + 3% (6.25 + 3.00 = 9.25%) or Bank Rate + 5% (6.25 + 5.00 = 11.25%), revised up from 8.75% / 10.75%.",
+      "eh": "Penal interest is Bank Rate + 3% (6.25 + 3.00 = 9.25%) or Bank Rate + 5% (6.25 + 5.00 = 11.25%), revised up from 8.75% / 10.75%."
     },
     {
       "qe": "Select the related number from the given alternatives: 12 : 149 :: 15 : ?",
@@ -271,23 +271,23 @@
     },
     {
       "sec": "Part II · Static GK",
-      "qe": "[English] Choose the grammatically correct sentence:",
-      "qh": "[English] Choose the grammatically correct sentence:",
+      "qe": "What is the overall PSL target for RRBs and Small Finance Banks?",
+      "qh": "What is the overall PSL target for RRBs and Small Finance Banks?",
       "oe": [
-        "India entered the High Human Development category for the first time in 2026.",
-        "India entered in the High Human Development category for first time in 2026.",
-        "India have entered the High Human Development category for the first time in 2026.",
-        "India entering the High Human Development category for the first time in 2026."
+        "40%",
+        "50%",
+        "60%",
+        "75%"
       ],
       "oh": [
-        "India entered the High Human Development category for the first time in 2026.",
-        "India entered in the High Human Development category for first time in 2026.",
-        "India have entered the High Human Development category for the first time in 2026.",
-        "India entering the High Human Development category for the first time in 2026."
+        "40%",
+        "50%",
+        "60%",
+        "75%"
       ],
-      "a": 0,
-      "ee": "'Enter' is transitive (no 'in'), 'India' is singular, and simple past 'entered' fits the completed 2026 event.",
-      "eh": "'Enter' is transitive (no 'in'), 'India' is singular, and simple past 'entered' fits the completed 2026 event."
+      "a": 3,
+      "ee": "Both RRBs and SFBs have a 75% overall Priority Sector Lending target.",
+      "eh": "Both RRBs and SFBs have a 75% overall Priority Sector Lending target."
     },
     {
       "sec": "Part II · Static GK",
@@ -330,24 +330,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "[Reasoning] Find the odd one out: 181, 1098, 14567, 1551, 2025",
-      "qh": "[Reasoning] Find the odd one out: 181, 1098, 14567, 1551, 2025",
+      "qe": "Which constitutional amendment lowered the voting age in India from 21 to 18 years?",
+      "qh": "किस संविधान संशोधन ने भारत में मतदान की आयु 21 से घटाकर 18 वर्ष कर दी थी?",
       "oe": [
-        "181",
-        "1098",
-        "14567",
-        "2025"
+        "73rd Amendment Act, 1992",
+        "44th Amendment Act, 1978",
+        "61st Amendment Act, 1988",
+        "42nd Amendment Act, 1976"
       ],
       "oh": [
-        "181",
-        "1098",
-        "14567",
-        "2025"
+        "73वाँ संशोधन अधिनियम, 1992",
+        "44वाँ संशोधन अधिनियम, 1978",
+        "61वाँ संशोधन अधिनियम, 1988",
+        "42वाँ संशोधन अधिनियम, 1976"
       ],
-      "a": 3,
-      "ee": "181 (Women), 1098 (Childline), 14567 (Elder Line), and 1551 (Kisan Call Centre) are national Indian toll-free helplines, whereas 2025 is a calendar year.",
-      "eh": "181 (Women), 1098 (Childline), 14567 (Elder Line), and 1551 (Kisan Call Centre) are national Indian toll-free helplines, whereas 2025 is a calendar year."
+      "a": 2,
+      "ee": "The 61st Constitutional Amendment Act (effective 1989) reduced the voting age to 18 years.",
+      "eh": "61वें संविधान संशोधन द्वारा मतदान की न्यूनतम आयु 21 वर्ष से घटाकर 18 वर्ष की गई।",
+      "sec": "Part II · Static GK"
     },
     {
       "qe": "Person A can complete a field survey in 25 days and Person B can complete it in 100 days. In how many days will they complete it working together?",

@@ -171,23 +171,23 @@
     },
     {
       "sec": "Part II · Static GK",
-      "qe": "[Quant] Find the missing number in the series: 8, 17, 35, 71, 143, ?",
-      "qh": "[Quant] Find the missing number in the series: 8, 17, 35, 71, 143, ?",
+      "qe": "Which Constitutional Article mandates the President of India to constitute a Finance Commission every five years, and who chairs the 16th Finance Commission (award period 2026-27 to 2030-31)?",
+      "qh": "Which Constitutional Article mandates the President of India to constitute a Finance Commission every five years, and who chairs the 16th Finance Commission (award period 2026-27 to 2030-31)?",
       "oe": [
-        "267",
-        "285",
-        "287",
-        "289"
+        "Article 279A; chaired by N.K. Singh",
+        "Article 280; chaired by Dr. Arvind Panagariya",
+        "Article 112; chaired by Raghuram Rajan",
+        "Article 360; chaired by Vijay Kelkar"
       ],
       "oh": [
-        "267",
-        "285",
-        "287",
-        "289"
+        "Article 279A; chaired by N.K. Singh",
+        "Article 280; chaired by Dr. Arvind Panagariya",
+        "Article 112; chaired by Raghuram Rajan",
+        "Article 360; chaired by Vijay Kelkar"
       ],
-      "a": 2,
-      "ee": "Pattern: (Term x 2) + 1 -> 8x2+1=17, 17x2+1=35, 35x2+1=71, 71x2+1=143, 143x2+1=287.",
-      "eh": "Pattern: (Term x 2) + 1 -> 8x2+1=17, 17x2+1=35, 35x2+1=71, 71x2+1=143, 143x2+1=287."
+      "a": 1,
+      "ee": "Article 280 establishes the Finance Commission; the 16th Finance Commission (constituted Dec 2023 for 2026-31) is chaired by Dr. Arvind Panagariya (15th FC was chaired by N.K. Singh, recommending 41% vertical devolution).",
+      "eh": "Article 280 establishes the Finance Commission; the 16th Finance Commission (constituted Dec 2023 for 2026-31) is chaired by Dr. Arvind Panagariya (15th FC was chaired by N.K. Singh, recommending 41% vertical devolution)."
     },
     {
       "qe": "Select the most appropriate SYNONYM of the word 'CONCISE' (used in the national workshop):",
@@ -350,24 +350,24 @@
       "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "Which sub-sector is highlighted by Economic Survey 2025-26 as a 'bright spot' contributing approximately 33% of Agricultural GVA with production reaching 367.72 million tonnes in 2024-25 (surpassing foodgrains)?",
-      "qh": "Which sub-sector is highlighted by Economic Survey 2025-26 as a 'bright spot' contributing approximately 33% of Agricultural GVA with production reaching 367.72 million tonnes in 2024-25 (surpassing foodgrains)?",
+      "qe": "The Tropic of Cancer (23.5° N) passes through how many Indian states?",
+      "qh": "कर्क रेखा (23.5° उत्तरी अक्षांश) भारत के कितने राज्यों से होकर गुजरती है?",
       "oe": [
-        "Plantation spices alone",
-        "Horticulture sector (up from 280.70 MT in 2013-14 to 367.72 MT in 2024-25)",
-        "Marine capture fisheries",
-        "Jute and cotton fibre crops"
+        "8 states",
+        "6 states",
+        "10 states",
+        "12 states"
       ],
       "oh": [
-        "Plantation spices alone",
-        "Horticulture sector (up from 280.70 MT in 2013-14 to 367.72 MT in 2024-25)",
-        "Marine capture fisheries",
-        "Jute and cotton fibre crops"
+        "8 राज्य",
+        "6 राज्य",
+        "10 राज्य",
+        "12 राज्य"
       ],
-      "a": 1,
-      "ee": "Horticulture accounts for ~33% of Agricultural GVA and reached 367.72 MT in 2024-25 (117.65 MT fruits, 217.80 MT vegetables, 35.29 MT other horticulture crops per PIB estimates).",
-      "eh": "Horticulture accounts for ~33% of Agricultural GVA and reached 367.72 MT in 2024-25 (117.65 MT fruits, 217.80 MT vegetables, 35.29 MT other horticulture crops per PIB estimates)."
+      "a": 0,
+      "ee": "The 8 states are Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram.",
+      "eh": "ये 8 राज्य हैं: गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिजोरम।",
+      "sec": "Part II · Static GK"
     },
     {
       "qe": "Complete the number series: 8, 17, 35, 71, 143, ?",

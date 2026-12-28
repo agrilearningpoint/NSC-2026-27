@@ -27,7 +27,7 @@
       "a": 1,
       "ee": "HCF(70, 84) = 14; LCM = (70 × 84) / 14 = 420.",
       "eh": "LCM = (70 × 84) / 14 = 420।",
-      "sec": "Part I · Horticulture"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 74 m long and 57 m wide. What is its area (in sq. m)?",
@@ -87,10 +87,10 @@
       "a": 0,
       "ee": "SP = CP × (100 + 22)/100 = 3700 × 122/100 = Rs. 4514.",
       "eh": "SP = 3700 × 122/100 = Rs. 4514।",
-      "sec": "Part I · Entomology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part I · Soil Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Simple Interest on Rs. 7500 at 5% per annum for 2 years.",
       "qh": "Rs. 7500 पर 5% वार्षिक ब्याज की दर से 2 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
@@ -250,7 +250,7 @@
       "eh": "PMFBY में किसान प्रीमियम दर: खरीफ हेतु 2%, रबी हेतु 1.5% तथा वार्षिक वाणिज्यिक/बागवानी फसलों हेतु 5% निर्धारित है।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the average of the five numbers: 209, 211, 213, 215, and 217.",
       "qh": "पाँच संख्याओं 209, 211, 213, 215 और 217 का औसत ज्ञात कीजिए।",
       "oe": [
@@ -287,7 +287,7 @@
       "a": 0,
       "ee": "SP = CP × (100 + 16)/100 = 2400 × 116/100 = Rs. 2784.",
       "eh": "SP = 2400 × 116/100 = Rs. 2784।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -327,47 +327,47 @@
       "a": 2,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 135.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 135।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "In Agronomy, which statement accurately describes 'Syngamy'?",
-      "qh": "Agronomy के संदर्भ में 'Syngamy' के लिए कौन-सा कथन सही है?",
+      "qe": "In wheat, which is the single most critical growth stage for irrigation where moisture stress causes the maximum yield reduction?",
+      "qh": "गेहूं में सिंचाई के लिए सबसे अधिक संवेदनशील (क्रांतिक) अवस्था कौन-सी है, जिस समय नमी की कमी से उपज में सर्वाधिक गिरावट होती है?",
       "oe": [
-        "(20/100) × 300 =",
-        "Integrate ICAR",
-        "(10/100) × 950 = 95",
-        "Male gamete (n) +"
+        "Tillering stage",
+        "Flowering stage",
+        "Crown Root Initiation (CRI) stage",
+        "Milk stage"
       ],
       "oh": [
-        "(20/100) × 300 =",
-        "Integrate ICAR",
-        "(10/100) × 950 = 95",
-        "Male gamete (n) +"
+        "कल्ले निकलने की अवस्था (Tillering)",
+        "पुष्पन अवस्था (Flowering)",
+        "शीर्ष जड़ आरंभन अवस्था (CRI)",
+        "दुग्ध अवस्था (Milk stage)"
       ],
-      "a": 3,
-      "ee": "Verified fact: Syngamy — Male gamete (n) +",
-      "eh": "सत्यापित तथ्य: Syngamy — Male gamete (n) +"
+      "a": 2,
+      "ee": "Crown Root Initiation (CRI), occurring about 20–25 days after sowing in wheat, is the most critical stage for irrigation.",
+      "eh": "गेहूं में बुवाई के लगभग 20–25 दिन बाद आने वाली शीर्ष जड़ आरंभन (CRI) अवस्था सिंचाई की दृष्टि से सबसे अधिक क्रांतिक अवस्था होती है।"
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes '35,000–40,000 setts'?",
-      "qh": "Seed Science के संदर्भ में '35,000–40,000 setts' के लिए कौन-सा कथन सही है?",
+      "qe": "What is the unit digit of (28)^22?",
+      "qh": "(28)^22 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "PEP carboxylase has ultra-high affinity for HCO3− (CO2) and zero oxygenase activity, pumping high CO2 into bundle sheath cells around R",
-        "Germination :: Bud : ?",
-        "Under IMSCS, certified",
-        "Standard furrow planting uses 35,000–40,000 three-budded setts/ha (~7–8 tonnes cane); 2-budded setts require ~50,000–60,000/ha."
+        "4",
+        "9",
+        "0",
+        "5"
       ],
       "oh": [
-        "PEP carboxylase has ultra-high affinity for HCO3− (CO2) and zero oxygenase activity, pumping high CO2 into bundle sheath cells around R",
-        "Germination :: Bud : ?",
-        "Under IMSCS, certified",
-        "Standard furrow planting uses 35,000–40,000 three-budded setts/ha (~7–8 tonnes cane); 2-budded setts require ~50,000–60,000/ha."
+        "4",
+        "9",
+        "0",
+        "5"
       ],
-      "a": 3,
-      "ee": "Verified fact: 35,000–40,000 setts — Standard furrow planting uses 35,000–40,000 three-budded setts/ha (~7–8 tonnes cane); 2-budded setts require ~50,000–60,000/ha.",
-      "eh": "सत्यापित तथ्य: 35,000–40,000 setts — Standard furrow planting uses 35,000–40,000 three-budded setts/ha (~7–8 tonnes cane); 2-budded setts require ~50,000–60,000/ha."
+      "a": 0,
+      "ee": "Cyclicity of 8 is 4. 22 mod 4 = 2 -> unit digit = 4.",
+      "eh": "इकाई अंक चक्र 4 है -> (28)^22 का इकाई अंक = 4।"
     },
     {
       "qe": "Find the Simple Interest on Rs. 15500 at 9% per annum for 4 years.",

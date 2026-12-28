@@ -30,24 +30,24 @@
       "eh": "Ethephon releases ethylene (pineapple flowering, fruit ripening, rubber tapping). Paclobutrazol (soil drench) induces regular flowering in alternate-bearing mango; Maleic hydrazide prevents sprouting in stored onions/potatoes."
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "Find the Simple Interest on Rs. 17500 at 6% per annum for 5 years.",
-      "qh": "Rs. 17500 पर 6% वार्षिक ब्याज की दर से 5 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "In agricultural production economics, which law states that when increasing units of a variable input are added to fixed inputs, the marginal product eventually declines?",
+      "qh": "कृषि उत्पादन अर्थशास्त्र में कौन-सा नियम बताता है कि स्थिर आदानों पर परिवर्ती आदान की इकाइयाँ लगातार बढ़ाने पर अंततः सीमांत उत्पाद घटने लगता है?",
       "oe": [
-        "Rs. 6300",
-        "Rs. 5250",
-        "Rs. 5370",
-        "Rs. 5200"
+        "Law of Diminishing Marginal Returns",
+        "Law of Equi-Marginal Returns",
+        "Law of Supply",
+        "Law of Comparative Advantage"
       ],
       "oh": [
-        "Rs. 6300",
-        "Rs. 5250",
-        "Rs. 5370",
-        "Rs. 5200"
+        "ह्रासमान सीमांत प्रतिफल का नियम",
+        "सम-सीमांत प्रतिफल का नियम",
+        "आपूर्ति का नियम",
+        "तुलनात्मक लाभ का नियम"
       ],
-      "a": 1,
-      "ee": "SI = (P × R × T)/100 = (17500 × 6 × 5)/100 = Rs. 5250.",
-      "eh": "साधारण ब्याज = (17500 × 6 × 5)/100 = Rs. 5250।"
+      "a": 0,
+      "ee": "The Law of Diminishing Returns defines the three stages of production; rational farmers operate in Stage II where APP is falling but MPP ≥ 0.",
+      "eh": "ह्रासमान सीमांत प्रतिफल का नियम उत्पादन के तीन चरण निर्धारित करता है; विवेकशील किसान द्वितीय चरण में उत्पादन करते हैं जहाँ MPP ≥ 0 हो।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -170,64 +170,64 @@
       "eh": "BLITECAST आलू के पछेती झुलसा हेतु, EPIPRE गेहूँ रोगों हेतु, TOM-CAST टमाटर के अगेती झुलसा हेतु और MARYBLYT सेब के फायर ब्लाइट हेतु पूर्वानुमान प्रणाली है।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "Find the Simple Interest on Rs. 17500 at 4% per annum for 6 years.",
-      "qh": "Rs. 17500 पर 4% वार्षिक ब्याज की दर से 6 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Which agricultural extension method is best suited for demonstrating to farmers that a newly recommended technology performs better than their existing practice under local conditions?",
+      "qh": "स्थानीय परिस्थितियों में किसानों को यह दिखाने के लिए कि नई अनुशंसित तकनीक उनकी प्रचलित पद्धति से बेहतर है, कौन-सी प्रसार विधि सर्वाधिक उपयुक्त है?",
       "oe": [
-        "Rs. 4200",
-        "Rs. 4150",
-        "Rs. 4320",
-        "Rs. 4900"
+        "Method demonstration",
+        "Result demonstration",
+        "Farm clinic",
+        "Circular letter"
       ],
       "oh": [
-        "Rs. 4200",
-        "Rs. 4150",
-        "Rs. 4320",
-        "Rs. 4900"
+        "विधि प्रदर्शन (Method demonstration)",
+        "परिणाम प्रदर्शन (Result demonstration)",
+        "फार्म क्लिनिक",
+        "परिपत्र"
       ],
-      "a": 0,
-      "ee": "SI = (P × R × T)/100 = (17500 × 4 × 6)/100 = Rs. 4200.",
-      "eh": "साधारण ब्याज = (17500 × 4 × 6)/100 = Rs. 4200।"
+      "a": 1,
+      "ee": "Result demonstration follows the principle 'seeing is believing' by comparing the improved practice with the local check side by side.",
+      "eh": "परिणाम प्रदर्शन 'देखकर विश्वास करना' सिद्धांत पर आधारित है, जिसमें उन्नत पद्धति की तुलना स्थानीय पद्धति से खेत में प्रत्यक्ष रूप से की जाती है।"
     },
     {
       "sec": "Part I · Agri Econ / Ext / Engg",
-      "qe": "In Agri Econ / Ext / Engg, which statement accurately describes 'oryzae'?",
-      "qh": "Agri Econ / Ext / Engg के संदर्भ में 'oryzae' के लिए कौन-सा कथन सही है?",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Photorespiration (C2 cycle) spans Chloroplast (RuBP + O2 -> phosphoglycolate -> glycolate) -> Peroxisome (glycolate -> glyoxylate -> glycine) -> Mitochondr\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"प्रकाश-श्वसन (C2 चक्र) क्रमिक रूप से हरितलवक -> परॉक्सीसोम -> माइटोकॉन्ड्रिया में संपन्न होता है, जहाँ माइटोकॉन्ड्रिया में CO2 मुक्त होती है।\"?",
       "oe": [
-        "'Essential for' expresses",
-        "Xanthomonas oryzae",
-        "Bar-eye in Drosophila results from tandem duplication of the 16A region on the X-chromosome (position effect).",
-        "(20/100) × 550 ="
+        "Chloroplast, Peroxisome, Mitochondrion",
+        "-66.7 to -100",
+        "25–30:1 and pH 6.8–7.2",
+        "Malic acid"
       ],
       "oh": [
-        "'Essential for' expresses",
-        "Xanthomonas oryzae",
-        "Bar-eye in Drosophila results from tandem duplication of the 16A region on the X-chromosome (position effect).",
-        "(20/100) × 550 ="
+        "हरितलवक, परॉक्सीसोम, माइटोकॉन्ड्रिया",
+        "-66.7 से -100",
+        "25–30:1 और pH 6.8–7.2",
+        "मैलिक अम्ल"
       ],
-      "a": 1,
-      "ee": "Verified fact: oryzae — Xanthomonas oryzae",
-      "eh": "सत्यापित तथ्य: oryzae — Xanthomonas oryzae"
+      "a": 0,
+      "ee": "Verified concept: Chloroplast, Peroxisome, Mitochondrion — Photorespiration (C2 cycle) spans Chloroplast (RuBP + O2 -> phosphoglycolate -> glycolate) -> Peroxisome (glycolate -> glyoxylate -> glycine) -> Mitochondrion (2 glycine -> serine + CO2 + NH3).",
+      "eh": "सत्यापित तथ्य: हरितलवक, परॉक्सीसोम, माइटोकॉन्ड्रिया — प्रकाश-श्वसन (C2 चक्र) क्रमिक रूप से हरितलवक -> परॉक्सीसोम -> माइटोकॉन्ड्रिया में संपन्न होता है, जहाँ माइटोकॉन्ड्रिया में CO2 मुक्त होती है।"
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "Which of the following statements accurately describes 'Interaction A × B effect' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'अन्योन्यक्रिया A × B प्रभाव हेतु' के बारे में कौन-सा कथन सही है?",
+      "qe": "In the Walkley and Black rapid titration method for estimating Soil Organic Carbon (SOC), the recovery of oxidizable organic carbon is ~77%, and Soil Organic Matter (%) is obtained by multiplying SOC (%) by Bemmelen factor:",
+      "qh": "मृदा जैविक कार्बन (SOC) मापने की वॉक्ले-ब्लैक विधि में मृदा जैविक पदार्थ (SOM %) प्राप्त करने हेतु SOC (%) को किस बेमेलेन गुणांक से गुणा किया जाता है?",
       "oe": [
-        "Master horizons: O (organic), A (topsoil mineral + humus), E (eluviation), B (illuviation), C (weathered unconsolidated parent material), R",
-        "Sub1 QTL (Sub1A gene on chromosome 9) was introgressed from Odisha flood-tolerant landrace FR13A into Swarna; Pokkali is a donor for salinit",
-        "Strip-plot design sacrifices precision on both main effects (A and B) to achieve maximum precision on the A × B interaction.",
-        "Sulphur is 'sulphur-shy' on cucurbits and certain apple varieties, causing severe leaf scorching (phytotoxicity) at temperatures above 32–35"
+        "1.724",
+        "2.290",
+        "1.200",
+        "6.250"
       ],
       "oh": [
-        "R परत कठोर आधार चट्टान को, C संस्तर अपक्षयित पैतृक पदार्थ को तथा A+B मिलकर सोलम (Solum) को दर्शाते हैं।",
-        "ओडिशा की बाढ़-सहिष्णु स्थानीय किस्म FR13A से Sub1 QTL को स्वर्णा में स्थानांतरित किया गया; पोकाली लवणता और N22 सूखा सहिष्णु दाता हैं।",
-        "स्ट्रिप-प्लॉट अभिकल्प दोनों मुख्य प्रभावों की अपेक्षा A × B अन्योन्यक्रिया (Interaction) के सर्वाधिक सटीक आकलन हेतु बनाया जाता है।",
-        "कद्दूवर्गीय फसलें गंधक-संवेदनशील होती हैं; 35°C से ऊपर छिड़काव करने से पत्तियों में गंभीर झुलसन (फाइटो-टॉक्सिसिटी) होती है।"
+        "1.724",
+        "2.290",
+        "1.200",
+        "6.250"
       ],
-      "a": 2,
-      "ee": "Interaction A × B effect: Strip-plot design sacrifices precision on both main effects (A and B) to achieve maximum precision on the A × B interaction.",
-      "eh": "अन्योन्यक्रिया A × B प्रभाव हेतु: स्ट्रिप-प्लॉट अभिकल्प दोनों मुख्य प्रभावों की अपेक्षा A × B अन्योन्यक्रिया (Interaction) के सर्वाधिक सटीक आकलन हेतु बनाया जाता है।"
+      "a": 0,
+      "ee": "Assuming SOM contains ~58% organic carbon, Van Bemmelen factor = 100 / 58 = 1.724; P × 2.29 = P2O5; K × 1.20 = K2O; N × 6.25 = Crude protein.",
+      "eh": "जैविक पदार्थ में ~58% कार्बन मानकर वैन बेमेलेन गुणांक 100/58 = 1.724 होता है (P×2.29 = P2O5, K×1.20 = K2O, N×6.25 = प्रोटीन)।"
     },
     {
       "sec": "Part I · Agri Econ / Ext / Engg",
@@ -290,44 +290,44 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Prevents homoeologous chromosome pairing'?",
-      "qh": "Seed Science के संदर्भ में 'Prevents homoeologous chromosome pairing' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the unit digit of (33)^41?",
+      "qh": "(33)^41 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "Short-term 3-tier cooperative credit: PACS (village level) -> DCCB (district level) -> SCB (state level). Long-term cooperative credit ",
-        "Humus in cultivated mineral soils stabilizes at a C:N ratio of 10:1 to 12:1, whereas bacteria are ~5:1, fungi ~10:1, legumes ~20:1, and",
-        "Ph1 (Pairing homoeologous 1 on 5BL) suppresses pairing between related A, B, and D chromosomes so bread wheat forms 21 regular bivalent",
-        "Transferring 4 electrons from 2 H2O through both PS-II and PS-I requires at least 8 photons (experimentally 8–10 quanta per O2); Quantu"
+        "3",
+        "7",
+        "0",
+        "5"
       ],
       "oh": [
-        "Short-term 3-tier cooperative credit: PACS (village level) -> DCCB (district level) -> SCB (state level). Long-term cooperative credit ",
-        "Humus in cultivated mineral soils stabilizes at a C:N ratio of 10:1 to 12:1, whereas bacteria are ~5:1, fungi ~10:1, legumes ~20:1, and",
-        "Ph1 (Pairing homoeologous 1 on 5BL) suppresses pairing between related A, B, and D chromosomes so bread wheat forms 21 regular bivalent",
-        "Transferring 4 electrons from 2 H2O through both PS-II and PS-I requires at least 8 photons (experimentally 8–10 quanta per O2); Quantu"
+        "3",
+        "7",
+        "0",
+        "5"
       ],
-      "a": 2,
-      "ee": "Verified fact: Prevents homoeologous chromosome pairing — Ph1 (Pairing homoeologous 1 on 5BL) suppresses pairing between related A, B, and D chromosomes so bread wheat forms 21 regular bivalents like a diploid.",
-      "eh": "सत्यापित तथ्य: Prevents homoeologous chromosome pairing — Ph1 (Pairing homoeologous 1 on 5BL) suppresses pairing between related A, B, and D chromosomes so bread wheat forms 21 regular bivalents like a diploid.",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "Cyclicity of 3 is 4. 41 mod 4 = 1 -> unit digit = 3.",
+      "eh": "इकाई अंक चक्र 4 है -> (33)^41 का इकाई अंक = 3।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "An agricultural sprayer is marked at Rs. 1100 and sold at a discount of 25%. Find its selling price.",
-      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 1100 है और इसे 25% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "In farm machinery, what is the standard PTO (Power Take-Off) speed of most modern agricultural tractors in India?",
+      "qh": "भारत में अधिकांश आधुनिक कृषि ट्रैक्टरों की मानक पी.टी.ओ. (PTO - Power Take-Off) गति कितनी होती है?",
       "oe": [
-        "Rs. 795",
-        "Rs. 975",
-        "Rs. 865",
-        "Rs. 825"
+        "360 rpm",
+        "1200 rpm",
+        "540 rpm",
+        "1800 rpm"
       ],
       "oh": [
-        "Rs. 795",
-        "Rs. 975",
-        "Rs. 865",
-        "Rs. 825"
+        "360 आर.पी.एम.",
+        "1200 आर.पी.एम.",
+        "540 आर.पी.एम.",
+        "1800 आर.पी.एम."
       ],
-      "a": 3,
-      "ee": "SP = MP × (100 − 25)/100 = 1100 × 75/100 = Rs. 825.",
-      "eh": "विक्रय मूल्य = 1100 × 75/100 = Rs. 825।"
+      "a": 2,
+      "ee": "The standard tractor PTO speed is 540 rpm (6-spline shaft), with 1000 rpm (21-spline) used on higher-horsepower tractors for heavy implements.",
+      "eh": "मानक ट्रैक्टर PTO गति 540 rpm (6-स्प्लाइन शाफ्ट) होती है, जबकि अधिक हॉर्सपावर वाले भारी ट्रैक्टरों में 1000 rpm का भी प्रयोग होता है।"
     },
     {
       "sec": "Part I · Agri Econ / Ext / Engg",
@@ -391,83 +391,83 @@
     },
     {
       "sec": "Part I · Plant Physiology",
-      "qe": "In Plant Physiology, which statement accurately describes 'Prevents homoeologous chromosome pairing'?",
-      "qh": "Plant Physiology के संदर्भ में 'Prevents homoeologous chromosome pairing' के लिए कौन-सा कथन सही है?",
+      "qe": "Which persistent toxic compound found in cottonseed cake restricts its feeding to non-ruminants (poultry and swine)?",
+      "qh": "बिनौले की खली (Cottonseed cake) में पाया जाने वाला कौन सा विषाक्त यौगिक इसे मुर्गी व सूअर (गैर-जुगाली पशुओं) को खिलाने से रोकता है?",
       "oe": [
-        "Ph1 (Pairing homoeologous 1 on 5BL) suppresses pairing between related A, B, and D chromosomes so bread wheat forms 21 regular bivalent",
-        "Summer ploughing across the slope INCREASES rainwater infiltration and minimizes runoff; Statement I is true while Statement II is fals",
-        "Keeping the field weed-free during the first 1/4th to 1/3rd of crop duration (typically 15–45 DAS) prevents the bulk of economic yield",
-        "Humus in cultivated mineral soils stabilizes at a C:N ratio of 10:1 to 12:1, whereas bacteria are ~5:1, fungi ~10:1, legumes ~20:1, and"
+        "Gossypol",
+        "Dhurrin",
+        "Mimosine",
+        "Saponin"
       ],
       "oh": [
-        "Ph1 (Pairing homoeologous 1 on 5BL) suppresses pairing between related A, B, and D chromosomes so bread wheat forms 21 regular bivalent",
-        "Summer ploughing across the slope INCREASES rainwater infiltration and minimizes runoff; Statement I is true while Statement II is fals",
-        "Keeping the field weed-free during the first 1/4th to 1/3rd of crop duration (typically 15–45 DAS) prevents the bulk of economic yield",
-        "Humus in cultivated mineral soils stabilizes at a C:N ratio of 10:1 to 12:1, whereas bacteria are ~5:1, fungi ~10:1, legumes ~20:1, and"
+        "गॉसिपॉल",
+        "धुर्रिन",
+        "मिमोसिन",
+        "सैपोनिन"
       ],
       "a": 0,
-      "ee": "Verified fact: Prevents homoeologous chromosome pairing — Ph1 (Pairing homoeologous 1 on 5BL) suppresses pairing between related A, B, and D chromosomes so bread wheat forms 21 regular bivalents like a diploid.",
-      "eh": "सत्यापित तथ्य: Prevents homoeologous chromosome pairing — Ph1 (Pairing homoeologous 1 on 5BL) suppresses pairing between related A, B, and D chromosomes so bread wheat forms 21 regular bivalents like a diploid."
+      "ee": "Gossypol (polyphenolic pigment in cottonseed glands) is toxic to monogastrics; Mimosine is in Subabul; Saponin is in Lucerne.",
+      "eh": "बिनौले में गॉसिपॉल होता है; सुबबूल में मिमोसिन और रिजका में सैपोनिन पाया जाता है।"
     },
     {
-      "sec": "Part I · Agronomy",
-      "qe": "A grain merchant buys a seed lot for Rs. 4400 and sells it at a profit of 22%. What is the selling price?",
-      "qh": "एक बीज व्यापारी Rs. 4400 में बीज खरीदकर 22% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Which apex institution in India is responsible for recommending Minimum Support Prices (MSP) for major agricultural commodities to the Government of India?",
+      "qh": "भारत में प्रमुख कृषि उत्पादों के लिए न्यूनतम समर्थन मूल्य (MSP) की सिफारिश भारत सरकार से करने वाली शीर्ष संस्था कौन-सी है?",
       "oe": [
-        "Rs. 4620",
-        "Rs. 5368",
-        "Rs. 5318",
-        "Rs. 5408"
+        "NABARD",
+        "ICAR",
+        "APEDA",
+        "CACP"
       ],
       "oh": [
-        "Rs. 4620",
-        "Rs. 5368",
-        "Rs. 5318",
-        "Rs. 5408"
+        "नाबार्ड (NABARD)",
+        "आई.सी.ए.आर. (ICAR)",
+        "एपीडा (APEDA)",
+        "सी.ए.सी.पी. (CACP)"
+      ],
+      "a": 3,
+      "ee": "The Commission for Agricultural Costs and Prices (CACP) recommends MSP based on cost of cultivation, demand-supply, market trends, and inter-crop parity.",
+      "eh": "कृषि लागत और मूल्य आयोग (CACP) उत्पादन लागत, मांग-आपूर्ति, बाजार प्रवृत्तियों और फसल समता के आधार पर MSP की सिफारिश करता है।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Loose Smut of Wheat (Ustilago segetum var. tritici) is an INTERNALLY seed-borne disease; which systemic fungicide seed treatment is the specific gold-standard control?",
+      "qh": "गेहूँ का अनावृत कंडुआ (Loose Smut) एक आंतरिक बीज-जनित रोग है; इसके सटीक नियंत्रण हेतु कौन सा दैहिक फफूंदनाशी बीजोपचार मानक है?",
+      "oe": [
+        "Mancozeb (Dithane)",
+        "Carboxin (Vitavax)",
+        "Copper oxychloride",
+        "Wettable sulphur"
+      ],
+      "oh": [
+        "मैंकोजेब (डाइथेन)",
+        "कार्बॉक्सिन (विटावैक्स)",
+        "कॉपर ऑक्सीक्लोराइड",
+        "घुलनशील गंधक"
       ],
       "a": 1,
-      "ee": "SP = CP × (100 + 22)/100 = 4400 × 122/100 = Rs. 5368.",
-      "eh": "SP = 4400 × 122/100 = Rs. 5368।"
-    },
-    {
-      "qe": "In Agri Econ / Ext / Engg, which statement accurately describes 'Southern-DNA, Northern-RNA, Western-Protein'?",
-      "qh": "Agri Econ / Ext / Engg के संदर्भ में 'Southern-DNA, Northern-RNA, Western-Protein' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "Southern blot (E.M. Southern, 1975) detects DNA; Northern blot detects RNA (mRNA expression); Western blot detects specific proteins us",
-        "PEP carboxylase has ultra-high affinity for HCO3− (CO2) and zero oxygenase activity, pumping high CO2 into bundle sheath cells around R",
-        "Walkley-Black oxidizes about 77% of total organic carbon using heat of dilution alone, so a recovery correction factor of 100/77 = 1.30",
-        "Keeping the field weed-free during the first 1/4th to 1/3rd of crop duration (typically 15–45 DAS) prevents the bulk of economic yield "
-      ],
-      "oh": [
-        "Southern blot (E.M. Southern, 1975) detects DNA; Northern blot detects RNA (mRNA expression); Western blot detects specific proteins us",
-        "PEP carboxylase has ultra-high affinity for HCO3− (CO2) and zero oxygenase activity, pumping high CO2 into bundle sheath cells around R",
-        "Walkley-Black oxidizes about 77% of total organic carbon using heat of dilution alone, so a recovery correction factor of 100/77 = 1.30",
-        "Keeping the field weed-free during the first 1/4th to 1/3rd of crop duration (typically 15–45 DAS) prevents the bulk of economic yield "
-      ],
-      "a": 0,
-      "ee": "Verified fact: Southern-DNA, Northern-RNA, Western-Protein — Southern blot (E.M. Southern, 1975) detects DNA; Northern blot detects RNA (mRNA expression); Western blot detects specific proteins using antibodies.",
-      "eh": "सत्यापित तथ्य: Southern-DNA, Northern-RNA, Western-Protein — Southern blot (E.M. Southern, 1975) detects DNA; Northern blot detects RNA (mRNA expression); Western blot detects specific proteins using antibodies.",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "ee": "Carboxin (Vitavax @ 2–2.5 g/kg seed) or Tebuconazole penetrates the embryo to eradicate internal mycelium of Ustilago tritici; Luthra & Sattar's solar heat treatment also works.",
+      "eh": "कार्बॉक्सिन (विटावैक्स) एक दैहिक फफूंदनाशी है जो बीज भ्रूण के भीतर स्थित अनावृत कंडुआ कवक को नष्ट करता है।"
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Normal male'?",
-      "qh": "Seed Science के संदर्भ में 'Normal male' के लिए कौन-सा कथन सही है?",
+      "qe": "Under RBI's Priority Sector Lending (PSL) Master Directions, what are the overall PSL target and Small & Marginal Farmers (SMF) sub-target (as % of ANBC) for Domestic Scheduled Commercial Banks vs. Regional Rural Banks (RRBs)?",
+      "qh": "Under RBI's Priority Sector Lending (PSL) Master Directions, what are the overall PSL target and Small & Marginal Farmers (SMF) sub-target (as % of ANBC) for Domestic Scheduled Commercial Banks vs. Regional Rural Banks (RRBs)?",
       "oe": [
-        "Higher positive CTD (Air temp − Canopy temp) reflects sustained water uptake by deep roots and open stomata providing evaporative cooli",
-        "Combined rate =",
-        "F5 starts from slide 1;",
-        "Bridges X/A ratios: >=1.0 = Female (>1.0 metafemale), 0.5–1.0 = Intersex, 0.5 = Normal male, <0.5 = Metamale."
+        "SCBs: 40% total (10% SMF) | RRBs: 75% total (10% SMF)",
+        "SCBs: 50% total (18% SMF) | RRBs: 50% total (18% SMF)",
+        "SCBs: 40% total (8% SMF) | RRBs: 40% total (8% SMF)",
+        "SCBs: 75% total (15% SMF) | RRBs: 40% total (10% SMF)"
       ],
       "oh": [
-        "Higher positive CTD (Air temp − Canopy temp) reflects sustained water uptake by deep roots and open stomata providing evaporative cooli",
-        "Combined rate =",
-        "F5 starts from slide 1;",
-        "Bridges X/A ratios: >=1.0 = Female (>1.0 metafemale), 0.5–1.0 = Intersex, 0.5 = Normal male, <0.5 = Metamale."
+        "SCBs: 40% total (10% SMF) | RRBs: 75% total (10% SMF)",
+        "SCBs: 50% total (18% SMF) | RRBs: 50% total (18% SMF)",
+        "SCBs: 40% total (8% SMF) | RRBs: 40% total (8% SMF)",
+        "SCBs: 75% total (15% SMF) | RRBs: 40% total (10% SMF)"
       ],
-      "a": 3,
-      "ee": "Verified fact: Normal male — Bridges X/A ratios: >=1.0 = Female (>1.0 metafemale), 0.5–1.0 = Intersex, 0.5 = Normal male, <0.5 = Metamale.",
-      "eh": "सत्यापित तथ्य: Normal male — Bridges X/A ratios: >=1.0 = Female (>1.0 metafemale), 0.5–1.0 = Intersex, 0.5 = Normal male, <0.5 = Metamale."
+      "a": 0,
+      "ee": "Domestic SCBs must lend 40% of ANBC to Priority Sector (18% Agriculture including 10% SMF; 12% Weaker Sections), while RRBs and Small Finance Banks have a 75% overall PSL target (18% Agriculture, 10% SMF, 15% Weaker Sections).",
+      "eh": "Domestic SCBs must lend 40% of ANBC to Priority Sector (18% Agriculture including 10% SMF; 12% Weaker Sections), while RRBs and Small Finance Banks have a 75% overall PSL target (18% Agriculture, 10% SMF, 15% Weaker Sections)."
     },
     {
       "sec": "Part I · Agronomy",
@@ -490,24 +490,24 @@
       "eh": "पीला तना छेदक (Scirpophaga incertulas) डेड हार्ट व सफेद बाली बनाता है, जबकि गॉल मिज (Orseolia oryzae) सिल्वर शूट पैदा करता है।"
     },
     {
-      "qe": "In Agri Econ / Ext / Engg, which statement accurately describes '35,000–40,000 setts'?",
-      "qh": "Agri Econ / Ext / Engg के संदर्भ में '35,000–40,000 setts' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "The standard Power Take-Off (PTO) shaft speed of an agricultural tractor is:",
+      "qh": "कृषि ट्रैक्टर के मानक पावर टेक-ऑफ (PTO) शाफ्ट की गति कितनी होती है?",
       "oe": [
-        "Standard furrow planting uses 35,000–40,000 three-budded setts/ha (~7–8 tonnes cane); 2-budded setts require ~50,000–60,000/ha.",
-        "(25/100) × 350 = 87",
-        "PMFBY caps farmer",
-        "(30/100) × 400 ="
+        "540 rpm",
+        "1200 rpm",
+        "2400 rpm",
+        "180 rpm"
       ],
       "oh": [
-        "Standard furrow planting uses 35,000–40,000 three-budded setts/ha (~7–8 tonnes cane); 2-budded setts require ~50,000–60,000/ha.",
-        "(25/100) × 350 = 87",
-        "PMFBY caps farmer",
-        "(30/100) × 400 ="
+        "540 rpm",
+        "1200 rpm",
+        "2400 rpm",
+        "180 rpm"
       ],
       "a": 0,
-      "ee": "Verified fact: 35,000–40,000 setts — Standard furrow planting uses 35,000–40,000 three-budded setts/ha (~7–8 tonnes cane); 2-budded setts require ~50,000–60,000/ha.",
-      "eh": "सत्यापित तथ्य: 35,000–40,000 setts — Standard furrow planting uses 35,000–40,000 three-budded setts/ha (~7–8 tonnes cane); 2-budded setts require ~50,000–60,000/ha.",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "ee": "Standard agricultural tractor PTO operates at 540 rpm (or 1000 rpm on heavy tractors).",
+      "eh": "मानक कृषि ट्रैक्टर PTO 540 rpm पर संचालित होता है।"
     }
   ]
 }

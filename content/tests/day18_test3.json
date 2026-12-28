@@ -30,7 +30,7 @@
       "eh": "लीची का खाने योग्य भाग एरिल, नींबू का रसदार रोम, सेब का पुष्पासन (थैलेमस), आम का मध्यफलभित्ति तथा अनार का रसदार बीजावरण है।"
     },
     {
-      "sec": "Part I · Genetics & Breeding",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Simple Interest on Rs. 12500 at 12% per annum for 4 years.",
       "qh": "Rs. 12500 पर 12% वार्षिक ब्याज की दर से 4 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
@@ -90,24 +90,24 @@
       "eh": "इकाई अंक चक्र 4 है -> (17)^88 का इकाई अंक = 1।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Gravitational Water (0 to −1/3 bar)'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Gravitational Water (0 to −1/3 bar)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "High electrical conductivity (EC) of seed leachate in soybean indicates:",
+      "qh": "सोयाबीन के बीज स्राव (leachate) में उच्च विद्युत चालकता (EC) क्या दर्शाती है?",
       "oe": [
-        "Low Auxin → Shoot formation (Caulogenesis);",
-        "Drop If and start with Had: Had he studied",
-        "Drains rapidly under",
-        "3 Rice leaf colour (purple vs green) /"
+        "High seed vigour",
+        "Low seed vigour",
+        "High genetic purity",
+        "Physical dormancy"
       ],
       "oh": [
-        "Low Auxin → Shoot formation (Caulogenesis);",
-        "Drop If and start with Had: Had he studied",
-        "Drains rapidly under",
-        "3 Rice leaf colour (purple vs green) /"
+        "उच्च बीज ओज",
+        "निम्न बीज ओज",
+        "उच्च आनुवंशिक शुद्धता",
+        "भौतिक सुषुप्तावस्था"
       ],
-      "a": 2,
-      "ee": "Verified fact: Gravitational Water (0 to −1/3 bar) — Drains rapidly under",
-      "eh": "सत्यापित तथ्य: Gravitational Water (0 to −1/3 bar) — Drains rapidly under",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Aged seeds with damaged cell membranes leak electrolytes, resulting in high EC and low vigour.",
+      "eh": "क्षतिग्रस्त झिल्ली वाले पुराने बीज अधिक आयन छोड़ते हैं जिससे उच्च EC और निम्न ओज दिखता है।"
     },
     {
       "sec": "Part I · Genetics & Breeding",
@@ -130,7 +130,7 @@
       "eh": "इमर्सन प्रभाव ने सिद्ध किया कि प्रकाश-संश्लेषण में दो भिन्न प्रकाश-तंत्र (PS-II व PS-I) श्रेणीक्रम में मिलकर कार्य करते हैं।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Least Common Multiple (LCM) of 30 and 75.",
       "qh": "30 और 75 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
       "oe": [
@@ -150,24 +150,24 @@
       "eh": "LCM = (30 × 75) / 15 = 150।"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Atrazine'?",
-      "qh": "Seed Science के संदर्भ में 'Atrazine' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Minimum isolation distance for Certified Seed of Wheat is:",
+      "qh": "Minimum isolation distance for Certified Seed of Wheat is:",
       "oe": [
-        "Maize and sorghum possess high levels of benzoxazinone (DIMBOA) and GST enzymes that rapidly metabolize Atrazine into non-toxic hydroxy",
-        "IMSCS prescribes",
-        "Ganga-1, Ganga-101, Ranjit, and Deccan (1961) were India's first four maize hybrids; Amber, Jawahar, Kisan, Vikram, Sona, Vijay (1967) ",
-        "(98 × 85) / 100."
+        "3 m",
+        "50 m",
+        "200 m",
+        "400 m"
       ],
       "oh": [
-        "Maize and sorghum possess high levels of benzoxazinone (DIMBOA) and GST enzymes that rapidly metabolize Atrazine into non-toxic hydroxy",
-        "IMSCS prescribes",
-        "Ganga-1, Ganga-101, Ranjit, and Deccan (1961) were India's first four maize hybrids; Amber, Jawahar, Kisan, Vikram, Sona, Vijay (1967) ",
-        "(98 × 85) / 100."
+        "3 m",
+        "50 m",
+        "200 m",
+        "400 m"
       ],
       "a": 0,
-      "ee": "Verified fact: Atrazine — Maize and sorghum possess high levels of benzoxazinone (DIMBOA) and GST enzymes that rapidly metabolize Atrazine into non-toxic hydroxy-atrazine.",
-      "eh": "सत्यापित तथ्य: Atrazine — Maize and sorghum possess high levels of benzoxazinone (DIMBOA) and GST enzymes that rapidly metabolize Atrazine into non-toxic hydroxy-atrazine.",
-      "sec": "Part I · Seed Science"
+      "ee": "Strictly self-pollinated wheat/rice require 3 m isolation.",
+      "eh": "Strictly self-pollinated wheat/rice require 3 m isolation."
     },
     {
       "sec": "Part I · Entomology",
@@ -210,7 +210,7 @@
       "eh": "पीला तना छेदक प्रारंभिक अवस्था में डेडहार्ट और बाली निकलने पर सफेद खोखली बाली (व्हाइट ईयर) बनाता है।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A sum of Rs. 1640 is divided between Ram and Shyam in the ratio 3 : 5. Find Ram's share.",
       "qh": "Rs. 1640 की राशि को राम और श्याम के बीच 3 : 5 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
       "oe": [
@@ -270,24 +270,24 @@
       "eh": "Chicken = 21 days; Duck/Turkey = 28 days; Quail = 17–18 days."
     },
     {
-      "sec": "Part I · Horticulture",
-      "qe": "Which of the following statements accurately describes 'Decreasing ABA and increasing GA levels' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'ABA घटाकर और GA स्तर बढ़ाकर' के बारे में कौन-सा कथन सही है?",
+      "qe": "Which commercial propagation method is most widely used for mango in India?",
+      "qh": "भारत में आम के व्यावसायिक प्रवर्धन की सबसे प्रचलित विधि कौन-सी है?",
       "oe": [
-        "FAO defines conservation tillage/agriculture by maintaining >=30% permanent organic soil cover along with minimal mechanical soil disturbanc",
-        "Active phloem loading at the source lowers water potential, drawing in water and raising turgor pressure; unloading at the sink lowers turgo",
-        "Moist chilling (stratification) shifts the internal hormone balance by degrading dormancy-maintaining ABA while boosting GA biosynthesis; sc",
-        "The Grow-Out Test (GOT) raises a representative sample of the seed lot alongside an authentic control sample in the field to detect off-type"
+        "Veneer grafting",
+        "Seed sowing",
+        "Hardwood cutting",
+        "Air layering"
       ],
       "oh": [
-        "FAO के अनुसार संरक्षण कृषि में बुवाई के बाद मृदा सतह पर कम से कम 30% फसल अवशेष आवरण आवश्यक है।",
-        "स्रोत पर सक्रिय सुक्रोज़ लोडिंग से स्फीति दाब बढ़ता है और सिंक पर घटता है, यही स्फीति दाब प्रवणता फ्लोएम प्रवाह चलाती है।",
-        "स्तरीकरण (शीत-नम उपचार) से सुसुप्ति कारक ABA घटता है और अंकुरण प्रेरक जिबरेलिन (GA) बढ़ता है; कठोर आवरण हेतु स्केरीफिकेशन किया जाता है।",
-        "ग्रो-आउट टेस्ट (GOT) में बीज लॉट के नमूने को मानक नियंत्रित किस्म के साथ खेत में उगाकर विजातीय पौधों की पहचान व आनुवंशिक शुद्धता की जाँच होत"
+        "वेनीयर ग्राफ्टिंग",
+        "बीज बुवाई",
+        "कठोर काष्ठ कलम",
+        "एयर लेयरिंग (गूटी)"
       ],
-      "a": 2,
-      "ee": "Decreasing ABA and increasing GA levels: Moist chilling (stratification) shifts the internal hormone balance by degrading dormancy-maintaining ABA while boosting GA biosynthesis; scarification breaks hard seed coats.",
-      "eh": "ABA घटाकर और GA स्तर बढ़ाकर: स्तरीकरण (शीत-नम उपचार) से सुसुप्ति कारक ABA घटता है और अंकुरण प्रेरक जिबरेलिन (GA) बढ़ता है; कठोर आवरण हेतु स्केरीफिकेशन किया जाता है।"
+      "a": 0,
+      "ee": "Veneer grafting (along with softwood grafting in western India) gives high success rates and true-to-type plants in mango.",
+      "eh": "वेनीयर ग्राफ्टिंग आम में उच्च सफलता दर के साथ मातृ पौधे जैसे गुण वाले पौधे तैयार करती है।",
+      "sec": "Part I · Horticulture"
     },
     {
       "qe": "Which seed tag color represents Breeder Seed in India?",
@@ -331,23 +331,23 @@
     },
     {
       "sec": "Part I · Entomology",
-      "qe": "Which of the following statements accurately describes 'Cysteine and Methionine' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'सिस्टीन एवं मेथियोनीन' के बारे में कौन-सा कथन सही है?",
+      "qe": "The point on the Total Physical Product (TPP) curve where Marginal Physical Product (MPP) reaches its maximum and TPP shifts from increasing at an increasing rate to increasing at a diminishing rate is called the:",
+      "qh": "कुल भौतिक उत्पाद (TPP) वक्र का वह बिंदु जहाँ सीमांत भौतिक उत्पाद (MPP) अधिकतम होता है और TPP बढ़ती दर के बजाय घटती दर से बढ़ना शुरू करता है, क्या कहलाता है?",
       "oe": [
-        "Ganga-1, Ganga-101, Ranjit, and Deccan (1961) were India's first maize hybrids; CSH-1 (1964) was first sorghum hybrid; HB-1 (1965) was first",
-        "The foregut (ectodermal, cuticle-lined) comprises pharynx, oesophagus, crop, and proventriculus (gizzard), which grinds food and regulates e",
-        "Cysteine (thiol -SH group forms disulphide S-S bonds) and Methionine (thioether) are the two S-containing proteinogenic amino acids.",
-        "Khaira disease is caused by Zinc deficiency in submerged/alkaline rice soils and is corrected by foliar spraying 0.5% ZnSO4 + 0.25% slaked l"
+        "Point of satiety",
+        "Break-even point",
+        "Point of inflection",
+        "Ridge line point"
       ],
       "oh": [
-        "गंगा-1 (1961) भारत का पहला मक्का संकर था; CSH-1 (1964) पहला ज्वार संकर और HB-1 (1965) पहला बाजरा संकर था।",
-        "अग्रआंत्र (स्टोमोडियम) में ग्रसनी, ग्रासनली, क्रॉप और प्रोवेंट्रिकुलस (गिज़र्ड) होते हैं जो भोजन पीसकर मध्यआंत्र में प्रवेश नियंत्रित करते ह",
-        "सिस्टीन (-SH समूह द्वारा डाइसल्फाइड बंध) और मेथियोनीन दो सल्फर-युक्त अमीनो अम्ल हैं।",
-        "खैरा रोग जलमग्न व क्षारीय मृदा में जिंक की कमी से होता है; इसके उपचार हेतु 0.5% जिंक सल्फेट व 0.25% चूने का छिड़काव करते हैं।"
+        "तृप्ति बिंदु",
+        "सम-विच्छेद बिंदु",
+        "नति-परिवर्तन बिंदु",
+        "रिज लाइन बिंदु"
       ],
       "a": 2,
-      "ee": "Cysteine and Methionine: Cysteine (thiol -SH group forms disulphide S-S bonds) and Methionine (thioether) are the two S-containing proteinogenic amino acids.",
-      "eh": "सिस्टीन एवं मेथियोनीन: सिस्टीन (-SH समूह द्वारा डाइसल्फाइड बंध) और मेथियोनीन दो सल्फर-युक्त अमीनो अम्ल हैं।"
+      "ee": "At the Point of Inflection (inside Stage I), TPP changes curvature from concave upward to concave downward and MPP attains its maximum.",
+      "eh": "नति-परिवर्तन बिंदु (अवस्था I के भीतर) पर MPP अधिकतम होता है और TPP की ढाल बढ़ती दर से घटती दर में बदलती है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -390,24 +390,24 @@
       "eh": "मध्यम विषम बंटन में माध्य − बहुलक = 3(माध्य − माध्यिका) होता है, जिससे बहुलक = 3 माध्यिका − 2 माध्य प्राप्त होता है।"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Poisson distribution'?",
-      "qh": "Agronomy के संदर्भ में 'Poisson distribution' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "Which tillage operation specifically breaks hard subsurface soil pans without inverting the topsoil?",
+      "qh": "कौन सी भूपरिष्करण क्रिया ऊपरी मिट्टी को पलटे बिना कठोर उपसतही परत (hard pan) को तोड़ती है?",
       "oe": [
-        "Poisson distribution has Mean = Variance = λ (for rare events, n large, p small); Binomial has Mean > Variance (np > npq).",
-        "(10/100) × 1200",
-        "Total genotypes = n(n + 1)/2 (e.g., for ABO blood group n=3 -> 3×4/2 = 6 genotypes: 3 homozygotes + 3 heterozygotes).",
-        "Adhesion and capillarity lower the free energy of water in unsaturated soil pores relative to free water, producing a negative matric p"
+        "Ridging",
+        "Mouldboard ploughing",
+        "Subsoiling",
+        "Puddling"
       ],
       "oh": [
-        "Poisson distribution has Mean = Variance = λ (for rare events, n large, p small); Binomial has Mean > Variance (np > npq).",
-        "(10/100) × 1200",
-        "Total genotypes = n(n + 1)/2 (e.g., for ABO blood group n=3 -> 3×4/2 = 6 genotypes: 3 homozygotes + 3 heterozygotes).",
-        "Adhesion and capillarity lower the free energy of water in unsaturated soil pores relative to free water, producing a negative matric p"
+        "मेड़बंदी",
+        "मोल्डबोर्ड हल से जुताई",
+        "सब्सॉयलिंग (गहरी जुताई)",
+        "पडलिंग (कादो करना)"
       ],
-      "a": 0,
-      "ee": "Verified fact: Poisson distribution — Poisson distribution has Mean = Variance = λ (for rare events, n large, p small); Binomial has Mean > Variance (np > npq).",
-      "eh": "सत्यापित तथ्य: Poisson distribution — Poisson distribution has Mean = Variance = λ (for rare events, n large, p small); Binomial has Mean > Variance (np > npq).",
-      "sec": "Part I · Agronomy"
+      "a": 2,
+      "ee": "Subsoiling uses a chisel or subsoiler plough at 30–60 cm depth to shatter compacted hard pans, improving root penetration and infiltration without inversion.",
+      "eh": "सब्सॉयलिंग में 30–60 सेमी गहराई पर कठोर परत को बिना मिट्टी पलटे तोड़ा जाता है, जिससे जड़ वृद्धि और जल अंतःस्यंदन बढ़ता है।"
     },
     {
       "sec": "Part II · Static GK",
@@ -431,23 +431,23 @@
     },
     {
       "sec": "Part II · MS Office & Computer",
-      "qe": "In MS Excel, what does the '$' symbol inside a cell reference like '$B$4' signify?",
-      "qh": "In MS Excel, what does the '$' symbol inside a cell reference like '$B$4' signify?",
+      "qe": "What does HTTP stand for in web browsing?",
+      "qh": "वेब ब्राउज़िंग में HTTP का पूर्ण रूप क्या है?",
       "oe": [
-        "Absolute cell reference that stays fixed when copied across rows/columns",
-        "Error in syntax",
-        "Hidden worksheet",
-        "External web link"
+        "HyperText Transfer Protocol",
+        "High Tech Text Process",
+        "Hyper Transfer Text Path",
+        "Host Terminal Transfer Port"
       ],
       "oh": [
-        "Absolute cell reference that stays fixed when copied across rows/columns",
-        "Error in syntax",
-        "Hidden worksheet",
-        "External web link"
+        "हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल",
+        "हाई टेक टेक्स्ट प्रोसेस",
+        "हाइपर ट्रांसफर टेक्स्ट पाथ",
+        "होस्ट टर्मिनल पोर्ट"
       ],
       "a": 0,
-      "ee": "$B$4 locks both column B and row 4 during copy/fill operations.",
-      "eh": "$B$4 locks both column B and row 4 during copy/fill operations."
+      "ee": "HTTP is the foundational protocol for transferring web pages.",
+      "eh": "HTTP का पूर्ण रूप हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल है।"
     },
     {
       "qe": "Find the Simple Interest on Rs. 14500 at 10% per annum for 6 years.",
@@ -531,23 +531,23 @@
     },
     {
       "sec": "Part II · MS Office & Computer",
-      "qe": "What does a 'VPN (Virtual Private Network)' primarily provide when an employee accesses bank servers over public internet?",
-      "qh": "What does a 'VPN (Virtual Private Network)' primarily provide when an employee accesses bank servers over public internet?",
+      "qe": "In MS Excel, every formula must begin with which symbol?",
+      "qh": "MS Excel में प्रत्येक फॉर्मूला किस चिह्न से शुरू होना चाहिए?",
       "oe": [
-        "Free unlimited mobile data",
-        "An encrypted point-to-point tunnel over public networks that masks IP location and protects data confidentiality from eavesdropping",
-        "Faster monitor refresh rates",
-        "Removal of all local viruses"
+        "=",
+        "#",
+        "@",
+        "$"
       ],
       "oh": [
-        "Free unlimited mobile data",
-        "An encrypted point-to-point tunnel over public networks that masks IP location and protects data confidentiality from eavesdropping",
-        "Faster monitor refresh rates",
-        "Removal of all local viruses"
+        "=",
+        "#",
+        "@",
+        "$"
       ],
-      "a": 1,
-      "ee": "VPNs encapsulate and encrypt network traffic (IPsec/WireGuard/OpenVPN) for secure remote connectivity.",
-      "eh": "VPNs encapsulate and encrypt network traffic (IPsec/WireGuard/OpenVPN) for secure remote connectivity."
+      "a": 0,
+      "ee": "All Excel formulas start with the equals sign (=).",
+      "eh": "Excel में सभी फॉर्मूले (=) चिह्न से शुरू होते हैं।"
     },
     {
       "qe": "Find the average of the five numbers: 118, 120, 122, 124, and 126.",

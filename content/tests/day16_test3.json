@@ -10,24 +10,24 @@
   "duration_seconds": 1620,
   "questions": [
     {
-      "qe": "In Seed Science, which statement accurately describes 'Fluted roller mechanism'?",
-      "qh": "Seed Science के संदर्भ में 'Fluted roller mechanism' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the official tag color prescribed under Indian Seed Certification for Certified Seed?",
+      "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत प्रमाणित बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?",
       "oe": [
-        "Fluted feed rollers provide accurate, positive metering of free-flowing cereal seeds (wheat, barley, oats) by adjusting the exposed flu",
-        "Time to fruiting in pineapple: Suckers (15–18 months, fastest) < Slips (18–20 months, most uniform) < Crowns (22–24 months, slowest).",
-        "(15/100) × 1000",
-        "Bruchids lay white"
+        "Opal Green",
+        "Golden Yellow",
+        "White",
+        "Azure Blue"
       ],
       "oh": [
-        "Fluted feed rollers provide accurate, positive metering of free-flowing cereal seeds (wheat, barley, oats) by adjusting the exposed flu",
-        "Time to fruiting in pineapple: Suckers (15–18 months, fastest) < Slips (18–20 months, most uniform) < Crowns (22–24 months, slowest).",
-        "(15/100) × 1000",
-        "Bruchids lay white"
+        "ओपल हरा",
+        "सुनहरा पीला",
+        "सफेद",
+        "आसमानी नीला"
       ],
-      "a": 0,
-      "ee": "Verified fact: Fluted roller mechanism — Fluted feed rollers provide accurate, positive metering of free-flowing cereal seeds (wheat, barley, oats) by adjusting the exposed flute length.",
-      "eh": "सत्यापित तथ्य: Fluted roller mechanism — Fluted feed rollers provide accurate, positive metering of free-flowing cereal seeds (wheat, barley, oats) by adjusting the exposed flute length.",
-      "sec": "Part I · Seed Science"
+      "a": 3,
+      "ee": "Commercial seed distributed to farmers; progeny of Foundation seed.",
+      "eh": "प्रमाणित बीज का आधिकारिक टैग रंग आसमानी नीला होता है।"
     },
     {
       "sec": "Part I · Genetics & Breeding",
@@ -70,7 +70,7 @@
       "eh": "कथन I सही है (कार्बोक्सिन/टेबुकोनाजोल बीजोपचार व उथली बुवाई); कथन II में 8 ATP की विशेषता AUDPC पर गलत जोड़ी गई है।"
     },
     {
-      "sec": "Part I · Agronomy",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Simple Interest on Rs. 6500 at 10% per annum for 3 years.",
       "qh": "Rs. 6500 पर 10% वार्षिक ब्याज की दर से 3 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
@@ -170,7 +170,7 @@
       "eh": "आयत का क्षेत्रफल = 31 × 35 = 1085 वर्ग मीटर।"
     },
     {
-      "sec": "Part I · Genetics & Breeding",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A grain merchant buys a seed lot for Rs. 3950 and sells it at a profit of 18%. What is the selling price?",
       "qh": "एक बीज व्यापारी Rs. 3950 में बीज खरीदकर 18% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
@@ -190,24 +190,24 @@
       "eh": "SP = 3950 × 118/100 = Rs. 4661।"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'Slowest (minimal) factor'?",
-      "qh": "Soil Science के संदर्भ में 'Slowest (minimal) factor' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "Match the official ASRB syllabus crop disease with its causal pathogen: 'Kresek' symptom in Rice is caused by:",
+      "qh": "धान में 'क्रेसेक (Kresek)' लक्षण किस रोगजनक के कारण उत्पन्न होता है?",
       "oe": [
-        "Blackman's Law of Limiting Factors states that the rate of a multi-factor process is governed by whichever factor is nearest to its min",
-        "(15/100) × 500 = 75",
-        "Combined rate =",
-        "(15/100) × 1000"
+        "Magnaporthe oryzae (Fungus)",
+        "Xanthomonas oryzae pv. oryzae (Bacterium)",
+        "Bipolaris oryzae (Fungus)",
+        "Rice Tungro Virus"
       ],
       "oh": [
-        "Blackman's Law of Limiting Factors states that the rate of a multi-factor process is governed by whichever factor is nearest to its min",
-        "(15/100) × 500 = 75",
-        "Combined rate =",
-        "(15/100) × 1000"
+        "Magnaporthe oryzae (कवक)",
+        "Xanthomonas oryzae pv. oryzae (जीवाणु)",
+        "Bipolaris oryzae (कवक)",
+        "राइस टुंग्रो वायरस"
       ],
-      "a": 0,
-      "ee": "Verified fact: Slowest (minimal) factor — Blackman's Law of Limiting Factors states that the rate of a multi-factor process is governed by whichever factor is nearest to its minimum value.",
-      "eh": "सत्यापित तथ्य: Slowest (minimal) factor — Blackman's Law of Limiting Factors states that the rate of a multi-factor process is governed by whichever factor is nearest to its minimum value.",
-      "sec": "Part I · Soil Science"
+      "a": 1,
+      "ee": "Kresek (acute seedling wilting) is the most destructive phase of Bacterial Leaf Blight (BLB) caused by Xanthomonas oryzae pv. oryzae.",
+      "eh": "क्रेसेक धान के जीवाणु पत्ती झुलसा (BLB) रोग की सर्वाधिक विनाशकारी अवस्था है, जो X. oryzae pv. oryzae से होती है।"
     },
     {
       "sec": "Part I · Genetics & Breeding",
@@ -270,7 +270,7 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "An agricultural sprayer is marked at Rs. 900 and sold at a discount of 15%. Find its selling price.",
       "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 900 है और इसे 15% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
@@ -350,24 +350,24 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Nozzle Selection'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Nozzle Selection' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Horticulture",
+      "qe": "Flacherie, a major summer-season disease of silkworms characterized by lethargy, loss of appetite, vomiting of brownish fluid, and flaccid putrefying larvae, is caused by:",
+      "qh": "रेशमकीट का प्रमुख ग्रीष्मकालीन रोग 'फ्लैचेरी', जिसमें लार्वा सुस्त होकर भूरा द्रव उगलते हैं और शरीर ढीला पड़कर सड़ जाता है, किस कारण होता है?",
       "oe": [
-        "The trigger word 'divided' guarantees a Plural",
-        "Hollow Cone Nozzle = best for",
-        "(an − bn) is ALWAYS",
-        "A certified wheat seed lot has Physical Purity = 96% and"
+        "Tachinid fly maggots",
+        "Microsporidian spores",
+        "Entomopathogenic fungi",
+        "Bacteria and viruses"
       ],
       "oh": [
-        "The trigger word 'divided' guarantees a Plural",
-        "Hollow Cone Nozzle = best for",
-        "(an − bn) is ALWAYS",
-        "A certified wheat seed lot has Physical Purity = 96% and"
+        "टैकिनिड मक्खी मैगट",
+        "माइक्रोस्पोरिडियन बीजाणु",
+        "कीट-रोगजनक कवक",
+        "जीवाणु और विषाणु"
       ],
-      "a": 1,
-      "ee": "Verified fact: Nozzle Selection — Hollow Cone Nozzle = best for",
-      "eh": "सत्यापित तथ्य: Nozzle Selection — Hollow Cone Nozzle = best for",
-      "sec": "Part I · Horticulture"
+      "a": 3,
+      "ee": "Flacherie is a bacterial/viral complex (Infectious Flacherie Virus, Densovirus, Bacillus/Streptococcus) triggered by high temperature, humidity, and poor mulberry leaf quality.",
+      "eh": "फ्लैचेरी जीवाणु व विषाणु संक्रमण (IFV, बैसिलस/स्ट्रेप्टोकोकस) का संयुक्त रोग है जो उच्च ताप, आर्द्रता और खराब पत्तियों से बढ़ता है।"
     },
     {
       "sec": "Part I · Plant Physiology",

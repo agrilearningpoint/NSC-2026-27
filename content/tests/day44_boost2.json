@@ -11,23 +11,23 @@
   "questions": [
     {
       "sec": "Part I · Agronomy",
-      "qe": "In Agronomy, which statement accurately describes 'It permanently alters the sand-silt-clay percentage'?",
-      "qh": "Agronomy के संदर्भ में 'It permanently alters the sand-silt-clay percentage' के लिए कौन-सा कथन सही है?",
+      "qe": "In pigeonpea (Cajanus cajan), the world's first commercial CMS-based pigeonpea hybrid developed by ICRISAT in collaboration with ICAR is:",
+      "qh": "अरहर (Cajanus cajan) में ICAR के सहयोग से ICRISAT द्वारा विकसित विश्व का प्रथम व्यावसायिक CMS-आधारित अरहर संकर कौन सा है?",
       "oe": [
-        "Sand-silt-clay percentage is soil texture—an inherent, permanent property unaffected by tillage. All other statements accurately descri",
-        "A-line (male sterile, S rfrf) × B-line (maintainer, N rfrf) →",
-        "(30/100) × 650 =",
-        "USLE factors: A = annual soil loss, R = rainfall erosivity, K = soil erodibility, LS = slope length & steepness, C = crop/cover managem"
+        "ICPH 2671",
+        "ICPH 8",
+        "Pusa Arhar 16",
+        "UPAS 120"
       ],
       "oh": [
-        "Sand-silt-clay percentage is soil texture—an inherent, permanent property unaffected by tillage. All other statements accurately descri",
-        "A-line (male sterile, S rfrf) × B-line (maintainer, N rfrf) →",
-        "(30/100) × 650 =",
-        "USLE factors: A = annual soil loss, R = rainfall erosivity, K = soil erodibility, LS = slope length & steepness, C = crop/cover managem"
+        "ICPH 2671",
+        "ICPH 8",
+        "पूसा अरहर 16",
+        "यूपीएएस 120"
       ],
       "a": 0,
-      "ee": "Verified fact: It permanently alters the sand-silt-clay percentage — Sand-silt-clay percentage is soil texture—an inherent, permanent property unaffected by tillage. All other statements accurately describe soil tilth.",
-      "eh": "सत्यापित तथ्य: It permanently alters the sand-silt-clay percentage — Sand-silt-clay percentage is soil texture—an inherent, permanent property unaffected by tillage. All other statements accurately describe soil tilth."
+      "ee": "ICPH 2671 is the world's first CMS-based pigeonpea hybrid (released in MP, 2010); ICPH 8 (1991) was the world's first GMS-based pigeonpea hybrid.",
+      "eh": "ICPH 2671 विश्व का पहला CMS-आधारित अरहर संकर है, जबकि ICPH 8 (1991) पहला GMS-आधारित संकर था।"
     },
     {
       "qe": "What is the unit digit of (28)^55?",
@@ -50,24 +50,24 @@
       "sec": "Part I · Entomology"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'Penetrance'?",
-      "qh": "Soil Science के संदर्भ में 'Penetrance' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "What is the unit digit of (13)^96?",
+      "qh": "(13)^96 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "Hardwood cuttings taken during winter dormancy are the cheapest, easiest commercial propagation method for grape, pomegranate, fig, and",
-        "(25/100) × 850 =",
-        "Penetrance = proportion (%) of carriers expressing the trait (all-or-none); Expressivity = degree/severity of trait expression among th",
-        "Amaranthus (dicot C4), along with maize, sorghum, bajra, sugarcane, finger millet, and Bermuda grass, is a C4 plant; wheat, rice, barle"
+        "7",
+        "1",
+        "2",
+        "3"
       ],
       "oh": [
-        "Hardwood cuttings taken during winter dormancy are the cheapest, easiest commercial propagation method for grape, pomegranate, fig, and",
-        "(25/100) × 850 =",
-        "Penetrance = proportion (%) of carriers expressing the trait (all-or-none); Expressivity = degree/severity of trait expression among th",
-        "Amaranthus (dicot C4), along with maize, sorghum, bajra, sugarcane, finger millet, and Bermuda grass, is a C4 plant; wheat, rice, barle"
+        "7",
+        "1",
+        "2",
+        "3"
       ],
-      "a": 2,
-      "ee": "Verified fact: Penetrance — Penetrance = proportion (%) of carriers expressing the trait (all-or-none); Expressivity = degree/severity of trait expression among those showing it.",
-      "eh": "सत्यापित तथ्य: Penetrance — Penetrance = proportion (%) of carriers expressing the trait (all-or-none); Expressivity = degree/severity of trait expression among those showing it.",
-      "sec": "Part I · Soil Science"
+      "a": 1,
+      "ee": "Cyclicity of 3 is 4. 96 mod 4 = 4 -> unit digit = 1.",
+      "eh": "इकाई अंक चक्र 4 है -> (13)^96 का इकाई अंक = 1।"
     },
     {
       "qe": "Find the Simple Interest on Rs. 15500 at 7% per annum for 5 years.",
@@ -87,7 +87,7 @@
       "a": 3,
       "ee": "SI = (P × R × T)/100 = (15500 × 7 × 5)/100 = Rs. 5425.",
       "eh": "साधारण ब्याज = (15500 × 7 × 5)/100 = Rs. 5425।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Plant Physiology",
@@ -130,24 +130,24 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "qe": "In Agri Econ / Ext / Engg, which statement accurately describes 'Exposes resting pupae to sun and birds'?",
-      "qh": "Agri Econ / Ext / Engg के संदर्भ में 'Exposes resting pupae to sun and birds' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "In zero-till wheat sown into heavy paddy residue using a Happy Seeder, what is the primary microclimatic mechanism by which surface straw mulch improves grain yield?",
+      "qh": "हैप्पी सीडर से भारी धान पराली में बोई गई शून्य-जुताई गेहूँ में सतही पराली पलवार किस सूक्ष्म-जलवायुवीय तंत्र से दाना उपज बढ़ाती है?",
       "oe": [
-        "Kaolin reflects incoming solar radiation (higher albedo), reducing leaf temperature and vapor pressure deficit without blocking CO2 ent",
-        "IMSCS prescribes 50",
-        "In clonal crops, irradiated buds form mericlinal/sectorial chimeras; serial vegetative propagation (vM1 -> vM2 -> vM3) isolates solid h",
-        "Deep ploughing turns up soil-hibernating pupae (Helicoverpa, Spodoptera, red hairy caterpillar) and white grub stages, exposing them to"
+        "Accelerates nitrate leaching below root zone",
+        "Doubles soil bulk density in top layer",
+        "Moderates soil temperature and cuts evaporation",
+        "Eliminates need for basal phosphorus fertilizer"
       ],
       "oh": [
-        "Kaolin reflects incoming solar radiation (higher albedo), reducing leaf temperature and vapor pressure deficit without blocking CO2 ent",
-        "IMSCS prescribes 50",
-        "In clonal crops, irradiated buds form mericlinal/sectorial chimeras; serial vegetative propagation (vM1 -> vM2 -> vM3) isolates solid h",
-        "Deep ploughing turns up soil-hibernating pupae (Helicoverpa, Spodoptera, red hairy caterpillar) and white grub stages, exposing them to"
+        "जड़-क्षेत्र के नीचे नाइट्रेट निक्षालन बढ़ाती है",
+        "ऊपरी परत का मृदा स्थूल घनत्व दोगुना करती है",
+        "मृदा तापमान संतुलित व वाष्पीकरण कम करती है",
+        "आधारभूत फॉस्फोरस उर्वरक की जरूरत हटाती है"
       ],
-      "a": 3,
-      "ee": "Verified fact: Exposes resting pupae to sun and birds — Deep ploughing turns up soil-hibernating pupae (Helicoverpa, Spodoptera, red hairy caterpillar) and white grub stages, exposing them to lethal summer heat and avian predators.",
-      "eh": "सत्यापित तथ्य: Exposes resting pupae to sun and birds — Deep ploughing turns up soil-hibernating pupae (Helicoverpa, Spodoptera, red hairy caterpillar) and white grub stages, exposing them to lethal summer heat and avian predators.",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "a": 2,
+      "ee": "Paddy residue mulch lowers peak afternoon soil temperature by 2–4°C during terminal heat, suppresses Phalaris minor emergence, and conserves soil moisture.",
+      "eh": "पराली पलवार दोपहर के उच्च मृदा तापमान को 2–4°C कम करती है, वाष्पीकरण घटाती है और गेहूँसा खरपतवार का अंकुरण दबाती है।"
     },
     {
       "qe": "Evaluate the algebraic expression: (28 + 23)² − (28 − 23)².",
@@ -171,23 +171,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes '25–30 cm'?",
-      "qh": "Seed Science के संदर्भ में '25–30 cm' के लिए कौन-सा कथन सही है?",
+      "qe": "Evaluate the algebraic expression: (5 + 8)² − (5 − 8)².",
+      "qh": "बीजगणितीय व्यंजक (5 + 8)² − (5 − 8)² का मान ज्ञात कीजिए।",
       "oe": [
-        "43°C for general field",
-        "Commercial sulphuric acid (H2SO4 @ 100 ml/kg seed for 2–3 minutes followed by thorough washing & lime neutralization) delints cotton se",
-        "CRIDA classifies tillage depth as Shallow (5–6 cm), Medium (15–20 cm), and Deep (25–30 cm); depths beyond 35–45 cm correspond to sub-so",
-        "IMSCS prescribes 3 m"
+        "160",
+        "178",
+        "170",
+        "144"
       ],
       "oh": [
-        "43°C for general field",
-        "Commercial sulphuric acid (H2SO4 @ 100 ml/kg seed for 2–3 minutes followed by thorough washing & lime neutralization) delints cotton se",
-        "CRIDA classifies tillage depth as Shallow (5–6 cm), Medium (15–20 cm), and Deep (25–30 cm); depths beyond 35–45 cm correspond to sub-so",
-        "IMSCS prescribes 3 m"
+        "160",
+        "178",
+        "170",
+        "144"
       ],
-      "a": 2,
-      "ee": "Verified fact: 25–30 cm — CRIDA classifies tillage depth as Shallow (5–6 cm), Medium (15–20 cm), and Deep (25–30 cm); depths beyond 35–45 cm correspond to sub-soiling.",
-      "eh": "सत्यापित तथ्य: 25–30 cm — CRIDA classifies tillage depth as Shallow (5–6 cm), Medium (15–20 cm), and Deep (25–30 cm); depths beyond 35–45 cm correspond to sub-soiling."
+      "a": 0,
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 5 × 8 = 160.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 5 × 8 = 160।"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 1600 and sells it at a profit of 16%. What is the selling price?",
@@ -207,7 +207,7 @@
       "a": 1,
       "ee": "SP = CP × (100 + 16)/100 = 1600 × 116/100 = Rs. 1856.",
       "eh": "SP = 1600 × 116/100 = Rs. 1856।",
-      "sec": "Part I · Horticulture"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Evaluate the algebraic expression: (42 + 3)² − (42 − 3)².",
@@ -290,24 +290,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Thylakoid lumen'?",
-      "qh": "Seed Science के संदर्भ में 'Thylakoid lumen' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "What does 'Photosynthetically Active Radiation (PAR)' represent in the solar electromagnetic spectrum?",
+      "qh": "What does 'Photosynthetically Active Radiation (PAR)' represent in the solar electromagnetic spectrum?",
       "oe": [
-        "APX reduces H₂O₂ to H₂O using ascorbate as electron donor; monodehydroascorbate reductase, dehydroascorbate reductase, and glutathione ",
-        "IMSCS prescribes",
-        "F5 starts from slide 1;",
-        "Water splitting and plastoquinone (PQ) translocation pump H+ into the thylakoid lumen (acidifying it to pH ~5); H+ efflux back to the s"
+        "100–280 nm (UV-C)",
+        "280–400 nm (UV-A/B)",
+        "400–700 nm (Visible spectrum)",
+        "700–1,400 nm (Near Infrared)"
       ],
       "oh": [
-        "APX reduces H₂O₂ to H₂O using ascorbate as electron donor; monodehydroascorbate reductase, dehydroascorbate reductase, and glutathione ",
-        "IMSCS prescribes",
-        "F5 starts from slide 1;",
-        "Water splitting and plastoquinone (PQ) translocation pump H+ into the thylakoid lumen (acidifying it to pH ~5); H+ efflux back to the s"
+        "100–280 nm (UV-C)",
+        "280–400 nm (UV-A/B)",
+        "400–700 nm (Visible spectrum)",
+        "700–1,400 nm (Near Infrared)"
       ],
-      "a": 3,
-      "ee": "Verified fact: Thylakoid lumen — Water splitting and plastoquinone (PQ) translocation pump H+ into the thylakoid lumen (acidifying it to pH ~5); H+ efflux back to the stroma through CF0–CF1 drives ATP synthesis.",
-      "eh": "सत्यापित तथ्य: Thylakoid lumen — Water splitting and plastoquinone (PQ) translocation pump H+ into the thylakoid lumen (acidifying it to pH ~5); H+ efflux back to the stroma through CF0–CF1 drives ATP synthesis.",
-      "sec": "Part I · Seed Science"
+      "a": 2,
+      "ee": "PAR spans 400–700 nm, measured in µmol m⁻² s⁻¹ using a Quantum Sensor.",
+      "eh": "PAR spans 400–700 nm, measured in µmol m⁻² s⁻¹ using a Quantum Sensor."
     },
     {
       "sec": "Part I · Seed Science",
@@ -367,7 +367,7 @@
       "a": 0,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 183.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 183।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the average of the five numbers: 133, 134, 135, 136, and 137.",
@@ -390,24 +390,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "[Reasoning — Inequality] Statement: P > Q ≥ R = S < T ≤ U.\nConclusions: (I) P > S. (II) U > R.",
-      "qh": "[Reasoning — Inequality] Statement: P > Q ≥ R = S < T ≤ U.\nConclusions: (I) P > S. (II) U > R.",
+      "qe": "An agricultural sprayer is marked at Rs. 3800 and sold at a discount of 10%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 3800 है और इसे 10% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "Only I is true",
-        "Only II is true",
-        "Either I or II is true",
-        "Both I and II are true"
+        "Rs. 3750",
+        "Rs. 3390",
+        "Rs. 3420",
+        "Rs. 3460"
       ],
       "oh": [
-        "Only I is true",
-        "Only II is true",
-        "Either I or II is true",
-        "Both I and II are true"
+        "Rs. 3750",
+        "Rs. 3390",
+        "Rs. 3420",
+        "Rs. 3460"
       ],
-      "a": 3,
-      "ee": "From P > Q ≥ R = S we get P > S (I true). From R = S < T ≤ U we get R < U, i.e., U > R (II true). Hence both follow.",
-      "eh": "From P > Q ≥ R = S we get P > S (I true). From R = S < T ≤ U we get R < U, i.e., U > R (II true). Hence both follow."
+      "a": 2,
+      "ee": "SP = MP × (100 − 10)/100 = 3800 × 90/100 = Rs. 3420.",
+      "eh": "विक्रय मूल्य = 3800 × 90/100 = Rs. 3420।",
+      "sec": "Part II · Static GK"
     },
     {
       "qe": "In a certain code language, 'FLORA' is coded as 'JPSVE'. How will 'FRUIT' be coded in the same language?",

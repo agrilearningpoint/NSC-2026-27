@@ -90,24 +90,24 @@
       "eh": "इकाई अंक चक्र 4 है -> (12)^75 का इकाई अंक = 8।"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'One single generation'?",
-      "qh": "Agronomy के संदर्भ में 'One single generation' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "Under the Modified Interest Subvention Scheme (MISS) for short-term crop loans up to Rs 3 lakh via KCC, what is the effective annual interest rate paid by a farmer who repays promptly within the due date?",
+      "qh": "KCC के माध्यम से ₹3 लाख तक के अल्पकालिक फसल ऋण पर संशोधित ब्याज अनुदान योजना (MISS) के तहत समय पर पुनर्भुगतान करने वाले किसान को प्रभावी वार्षिक ब्याज दर कितनी चुकानी पड़ती है?",
       "oe": [
-        ".docx is Word, .xlsx is",
-        "Karnal bunt is an air- and soil-borne floral-infecting partial bunt whose teliospores produce trimethylamine, giving infected grain lot",
-        "Doubling the chromosomes of haploid embryos (colchicine treatment) produces 100% homozygous doubled haploid lines in a single generatio",
-        "Zygomycetes form thick-walled Zygospores by gametangial copulation; Oomycetes form Oospores; Ascomycetes form endogenous Ascospores; Ba"
+        "7.0% per annum",
+        "5.5% per annum",
+        "4.0% per annum",
+        "2.0% per annum"
       ],
       "oh": [
-        ".docx is Word, .xlsx is",
-        "Karnal bunt is an air- and soil-borne floral-infecting partial bunt whose teliospores produce trimethylamine, giving infected grain lot",
-        "Doubling the chromosomes of haploid embryos (colchicine treatment) produces 100% homozygous doubled haploid lines in a single generatio",
-        "Zygomycetes form thick-walled Zygospores by gametangial copulation; Oomycetes form Oospores; Ascomycetes form endogenous Ascospores; Ba"
+        "7.0% प्रति वर्ष",
+        "5.5% प्रति वर्ष",
+        "4.0% प्रति वर्ष",
+        "2.0% प्रति वर्ष"
       ],
       "a": 2,
-      "ee": "Verified fact: One single generation — Doubling the chromosomes of haploid embryos (colchicine treatment) produces 100% homozygous doubled haploid lines in a single generation, saving 5–6 years.",
-      "eh": "सत्यापित तथ्य: One single generation — Doubling the chromosomes of haploid embryos (colchicine treatment) produces 100% homozygous doubled haploid lines in a single generation, saving 5–6 years.",
-      "sec": "Part I · Agronomy"
+      "ee": "Crop loans up to Rs 3 lakh are offered at 7% p.a. (with interest subvention to banks), plus a 3% Prompt Repayment Incentive (PRI) for timely repayers, reducing the effective rate to 4% p.a.",
+      "eh": "₹3 लाख तक के फसल ऋण पर 7% ब्याज दर है, और समय पर भुगतान करने पर 3% अतिरिक्त प्रोत्साहन (PRI) मिलने से प्रभावी ब्याज दर केवल 4% प्रति वर्ष रह जाती है।"
     },
     {
       "qe": "Which breeding method is most commonly used to transfer a single dominant gene (e.g., disease resistance) into an elite variety?",
@@ -250,24 +250,24 @@
       "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 15 × 11 = 660।"
     },
     {
-      "qe": "In Plant Pathology, which statement accurately describes 'Molecular gas diffusion'?",
-      "qh": "Plant Pathology के संदर्भ में 'Molecular gas diffusion' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Plant Pathology",
+      "qe": "Late blight of potato (Irish Famine 1845) is caused by:",
+      "qh": "आलू का पछेती झुलसा (आयरिश अकाल 1845) किस रोगजनक के कारण होता है?",
       "oe": [
-        "Bemisia tabaci is the sole vector of Cotton Leaf Curl Virus (CLCuV, a begomovirus) causing vein thickening, upward leaf curling, and en",
-        "Poisson distribution has Mean = Variance = λ (for rare events, n large, p small); Binomial has Mean > Variance (np > npq).",
-        "(25/100) × 1100",
-        "Gaseous diffusion driven by partial-pressure gradients (governed by Fick's First Law) accounts for >90% of soil aeration; mass flow fro"
+        "Phytophthora infestans",
+        "Alternaria solani",
+        "Synchytrium endobioticum",
+        "Ralstonia solanacearum"
       ],
       "oh": [
-        "Bemisia tabaci is the sole vector of Cotton Leaf Curl Virus (CLCuV, a begomovirus) causing vein thickening, upward leaf curling, and en",
-        "Poisson distribution has Mean = Variance = λ (for rare events, n large, p small); Binomial has Mean > Variance (np > npq).",
-        "(25/100) × 1100",
-        "Gaseous diffusion driven by partial-pressure gradients (governed by Fick's First Law) accounts for >90% of soil aeration; mass flow fro"
+        "फाइटोफ्थोरा इन्फेस्टैंस",
+        "अल्टरनेरिया सोलेनाई",
+        "सिनकाइट्रियम एंडोबायोटिकम",
+        "रैल्स्टोनिया सोलेनेसियरम"
       ],
-      "a": 3,
-      "ee": "Verified fact: Molecular gas diffusion — Gaseous diffusion driven by partial-pressure gradients (governed by Fick's First Law) accounts for >90% of soil aeration; mass flow from wind/barometric changes is minor.",
-      "eh": "सत्यापित तथ्य: Molecular gas diffusion — Gaseous diffusion driven by partial-pressure gradients (governed by Fick's First Law) accounts for >90% of soil aeration; mass flow from wind/barometric changes is minor.",
-      "sec": "Part I · Plant Pathology"
+      "a": 0,
+      "ee": "Phytophthora infestans (an oomycete) caused the historic 1845 Irish potato famine.",
+      "eh": "फाइटोफ्थोरा इन्फेस्टैंस ने 1845 का ऐतिहासिक आयरिश आलू अकाल उत्पन्न किया।"
     },
     {
       "sec": "Part I · Entomology",
@@ -351,23 +351,23 @@
     },
     {
       "sec": "Part I · Entomology",
-      "qe": "In Entomology, which statement accurately describes 'PKVY'?",
-      "qh": "Entomology के संदर्भ में 'PKVY' के लिए कौन-सा कथन सही है?",
+      "qe": "Trichogramma chilonis is a widely used biological egg parasitoid against:",
+      "qh": "ट्राइकोग्रामा काइलोनिस किस कीट के विरुद्ध सर्वाधिक प्रयुक्त जैविक अंडा परजीवी है?",
       "oe": [
-        "Leaky membranes.",
-        "Paramparagat Krishi Vikas Yojana (PKVY) promotes cluster-based organic farming with PGS-India certification.",
-        "IMSCS prescribes",
-        "The adjective 'proficient'"
+        "Lepidopteran borers & bollworms",
+        "Sucking aphids & whiteflies",
+        "Termites & white grubs",
+        "Storage weevils"
       ],
       "oh": [
-        "Leaky membranes.",
-        "Paramparagat Krishi Vikas Yojana (PKVY) promotes cluster-based organic farming with PGS-India certification.",
-        "IMSCS prescribes",
-        "The adjective 'proficient'"
+        "लेपिडोप्टेरा छेदक व बॉलवर्म",
+        "रस चूसने वाले माहू व सफेद मक्खी",
+        "दीमक व सफेद गिडार",
+        "भंडारण घुन"
       ],
-      "a": 1,
-      "ee": "Verified fact: PKVY — Paramparagat Krishi Vikas Yojana (PKVY) promotes cluster-based organic farming with PGS-India certification.",
-      "eh": "सत्यापित तथ्य: PKVY — Paramparagat Krishi Vikas Yojana (PKVY) promotes cluster-based organic farming with PGS-India certification."
+      "a": 0,
+      "ee": "Trichogramma parasitizes eggs of sugarcane borers, cotton bollworms, and rice leaf folder.",
+      "eh": "ट्राइकोग्रामा गन्ना छेदक व कपास बॉलवर्म के अंडों को नष्ट करने वाला जैविक मित्र कीट है।"
     },
     {
       "sec": "Part I · Genetics & Breeding",
@@ -410,44 +410,44 @@
       "eh": "अक्टूबर में पुष्प कलिका विभेदन पर 200 ppm NAA छिड़काव और कलिका फूटते समय एक बार पुष्प हटाना (डिब्लॉसमिंग) प्रभावी है।"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'Frankia symbiosis'?",
-      "qh": "Soil Science के संदर्भ में 'Frankia symbiosis' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "Citrus greening (Huanglongbing), characterized by asymmetrical blotchy leaf mottle and lopsided bitter fruits that stay green at the stylar end, is vectored by:",
+      "qh": "असमान चित्तीदार पत्तियों व तिरछे कड़वे फलों वाले नींबू ग्रीनिंग (हुआंगलोंगबिंग) रोग का कीट वाहक कौन है?",
       "oe": [
-        "Houseflies regurgitate saliva to liquefy solid food and draw it up through capillary grooves called pseudotracheae on the spongy labell",
-        "First KVK was set",
-        "Frankia is a filamentous actinomycete forming N2-fixing root nodules on non-leguminous woody trees like Casuarina equisetifolia and Aln",
-        "IMSCS prescribes"
+        "Black citrus aphid (Toxoptera citricida)",
+        "Asian citrus psylla (Diaphorina citri)",
+        "Citrus leaf miner (Phyllocnistis citrella)",
+        "Citrus whitefly (Dialeurodes citri)"
       ],
       "oh": [
-        "Houseflies regurgitate saliva to liquefy solid food and draw it up through capillary grooves called pseudotracheae on the spongy labell",
-        "First KVK was set",
-        "Frankia is a filamentous actinomycete forming N2-fixing root nodules on non-leguminous woody trees like Casuarina equisetifolia and Aln",
-        "IMSCS prescribes"
+        "काला नींबू माहू (Toxoptera citricida)",
+        "एशियाई नींबू साइला (Diaphorina citri)",
+        "नींबू लीफ माइनर (Phyllocnistis citrella)",
+        "नींबू सफेद मक्खी (Dialeurodes citri)"
       ],
-      "a": 2,
-      "ee": "Verified fact: Frankia symbiosis — Frankia is a filamentous actinomycete forming N2-fixing root nodules on non-leguminous woody trees like Casuarina equisetifolia and Alnus.",
-      "eh": "सत्यापित तथ्य: Frankia symbiosis — Frankia is a filamentous actinomycete forming N2-fixing root nodules on non-leguminous woody trees like Casuarina equisetifolia and Alnus.",
-      "sec": "Part I · Soil Science"
+      "a": 1,
+      "ee": "Citrus greening is caused by phloem-limited bacterium Candidatus Liberibacter asiaticus and transmitted by Asian citrus psylla (Diaphorina citri).",
+      "eh": "नींबू ग्रीनिंग (Candidatus Liberibacter asiaticus) फ्लोएम-सीमित जीवाणु से होता है और एशियाई नींबू साइला द्वारा फैलता है।"
     },
     {
       "sec": "Part I · Genetics & Breeding",
-      "qe": "Which of the following statements accurately describes 'Genetic advance (% mean)' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'आनुवंशिक उन्नति (% माध्य)' के बारे में कौन-सा कथन सही है?",
+      "qe": "The first man-made cereal crop developed by crossing Wheat and Rye is:",
+      "qh": "गेहूँ और राई के संकरण से विकसित प्रथम मानव-निर्मित अनाज फसल कौन सी है?",
       "oe": [
-        "Chailakhyan (1936) proposed Florigen; modern molecular biology proved it is the mobile FT (Flowering Locus T) protein transported via phloem",
-        "Beyond 680 nm (far-red region), PS-II (P680) can no longer be excited, leaving only PS-I (P700) active and causing a sharp fall in O2 evolut",
-        "Genetic Advance as % of Mean (GAM) combined with high heritability (Johnson et al., 1955) is the most reliable indicator of additive gene ac",
-        "Danish scientist J.L. Jensen (1888) developed hot water treatment for loose smut of wheat and barley, later simplified in India by Luthra &"
+        "Triticale",
+        "Raphanobrassica",
+        "Pomato",
+        "Bollgard"
       ],
       "oh": [
-        "चाइलाख्यान (1936) द्वारा प्रस्तावित फ्लोरिजन की आधुनिक पहचान गतिशील FT (Flowering Locus T) प्रोटीन के रूप में हुई है।",
-        "680 nm से अधिक (सुदूर-लाल) तरंगदैर्ध्य पर PS-II (P680) उत्तेजित नहीं हो पाता, जिससे प्रकाश संश्लेषण अचानक गिर जाता है (रेड ड्रॉप)।",
-        "उच्च वंशागतित्व के साथ उच्च आनुवंशिक उन्नति (% माध्य) योगात्मक जीन क्रिया और प्रभावी चयन का सर्वोत्तम सूचक है।",
-        "डेनिश वैज्ञानिक जे.एल. जेनसन (1888) ने गर्म पानी बीजोपचार विकसित किया था, जिसे भारत में लूथरा व सत्तार ने सौर विधि से सरल बनाया।"
+        "ट्रिटिकेल",
+        "रैफेनोब्रेसिका",
+        "पोमैटो",
+        "बोलगार्ड"
       ],
-      "a": 2,
-      "ee": "Genetic advance (% mean): Genetic Advance as % of Mean (GAM) combined with high heritability (Johnson et al., 1955) is the most reliable indicator of additive gene action.",
-      "eh": "आनुवंशिक उन्नति (% माध्य): उच्च वंशागतित्व के साथ उच्च आनुवंशिक उन्नति (% माध्य) योगात्मक जीन क्रिया और प्रभावी चयन का सर्वोत्तम सूचक है।"
+      "a": 0,
+      "ee": "Triticale (Triticum × Secale) was first synthesized by Rimpau (1890).",
+      "eh": "ट्रिटिकेल (गेहूँ × राई) प्रथम मानव-निर्मित अनाज फसल है।"
     },
     {
       "sec": "Part I · Seed Science",

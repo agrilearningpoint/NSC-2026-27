@@ -30,24 +30,24 @@
       "eh": "कथन I सही है (प्रतिकृति के समय लैगिंग रज्जुक पर); कथन II में एलाइल आइसोथियोसाइनेट की विशेषता ब्रैसिका जंसिया (भारतीय सरसों) पर गलत जोड़ी गई है।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "Find the average of the five numbers: 163, 164, 165, 166, and 167.",
-      "qh": "पाँच संख्याओं 163, 164, 165, 166 और 167 का औसत ज्ञात कीजिए।",
+      "sec": "Part I · Plant Pathology",
+      "qe": "Which fungal pathogen causes the classic internally seed-borne disease 'loose smut' of wheat?",
+      "qh": "गेहूं का प्रसिद्ध अंतःबीज जनित (internally seed-borne) रोग 'अनावृत कंडवा' (Loose smut) किस कवक से होता है?",
       "oe": [
-        "167",
-        "166",
-        "164",
-        "165"
+        "Alternaria triticina",
+        "Puccinia graminis tritici",
+        "Tilletia indica",
+        "Ustilago segetum tritici"
       ],
       "oh": [
-        "167",
-        "166",
-        "164",
-        "165"
+        "ऑल्टरनेरिया ट्रिटिसिना",
+        "पक्सीनिया ग्रैमिनिस ट्रिटिसाई",
+        "टिलिशिया इंडिका",
+        "अस्टिलैगो सिगेटम ट्रिटिसाई"
       ],
       "a": 3,
-      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 165.",
-      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 165।"
+      "ee": "Ustilago segetum tritici persists as dormant mycelium inside the wheat embryo, making hot-water or solar seed treatment and systemic fungicides essential.",
+      "eh": "अस्टिलैगो सिगेटम ट्रिटिसाई गेहूं के भ्रूण के भीतर सुप्त कवकजाल के रूप में रहता है; इसके नियंत्रण हेतु सौर ताप उपचार या सर्वांगी कवकनाशी आवश्यक हैं।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -90,24 +90,24 @@
       "eh": "संकर मक्का में आधार बीज के लिए 400 m और प्रमाणित बीज के लिए 200 m पृथक्करण दूरी निर्धारित है।"
     },
     {
-      "qe": "In Plant Pathology, which statement accurately describes '18–20 kg/ha; 60×20 cm'?",
-      "qh": "Plant Pathology के संदर्भ में '18–20 kg/ha; 60×20 cm' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Plant Pathology",
+      "qe": "In the PCR (Polymerase Chain Reaction) amplification cycle invented by Kary Mullis (1983), the three repeating temperature steps proceed in which exact order?",
+      "qh": "कैरी मुलिस (1983) द्वारा आविष्कृत PCR (पॉलीमरेज़ चेन रिएक्शन) चक्र में तीन दोहराए जाने वाले तापमान चरण किस सटीक क्रम में चलते हैं?",
       "oe": [
-        "Striga asiatica / S. hermonthica (Witchweed) is a partial root parasite of sorghum, bajra, maize, and sugarcane.",
-        "Integrate ICAR",
-        "IMSCS prescribes",
-        "Grain maize requires 18–20 kg/ha seed at 60×20 cm (~83,333 plants/ha); fodder maize requires 40–50 kg/ha."
+        "Denaturation -> Extension -> Annealing",
+        "Annealing -> Denaturation -> Extension",
+        "Extension -> Annealing -> Denaturation",
+        "Denaturation -> Annealing -> Extension"
       ],
       "oh": [
-        "Striga asiatica / S. hermonthica (Witchweed) is a partial root parasite of sorghum, bajra, maize, and sugarcane.",
-        "Integrate ICAR",
-        "IMSCS prescribes",
-        "Grain maize requires 18–20 kg/ha seed at 60×20 cm (~83,333 plants/ha); fodder maize requires 40–50 kg/ha."
+        "विकृतीकरण → विस्तारण → एनीलिंग",
+        "एनीलिंग → विकृतीकरण → विस्तारण",
+        "विस्तारण → एनीलिंग → विकृतीकरण",
+        "विकृतीकरण → एनीलिंग → विस्तारण"
       ],
       "a": 3,
-      "ee": "Verified fact: 18–20 kg/ha; 60×20 cm — Grain maize requires 18–20 kg/ha seed at 60×20 cm (~83,333 plants/ha); fodder maize requires 40–50 kg/ha.",
-      "eh": "सत्यापित तथ्य: 18–20 kg/ha; 60×20 cm — Grain maize requires 18–20 kg/ha seed at 60×20 cm (~83,333 plants/ha); fodder maize requires 40–50 kg/ha.",
-      "sec": "Part I · Plant Pathology"
+      "ee": "PCR cycle: Denaturation (~94-95°C separates dsDNA), Annealing (~50-65°C binds primers), and Extension (~72°C Taq DNA polymerase synthesizes new strands).",
+      "eh": "PCR चक्र क्रम: विकृतीकरण (94-95°C) → प्राइमर एनीलिंग (50-65°C) → टैक पॉलीमरेज़ द्वारा विस्तारण (72°C)।"
     },
     {
       "qe": "Which fungal pathogen causes stem (black) rust of wheat?",
@@ -270,24 +270,24 @@
       "eh": "सूरजमुखी पर-परागित है; पुष्पन पर कोमल हस्त-परागण (या मधुमक्खी पालन) तथा 0.2% बोरेक्स छिड़काव से मध्य भाग के दाने पूर्ण भरते हैं।"
     },
     {
-      "sec": "Part I · Plant Physiology",
-      "qe": "An agricultural sprayer is marked at Rs. 600 and sold at a discount of 12%. Find its selling price.",
-      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 600 है और इसे 12% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
+      "sec": "Part I · Plant Pathology",
+      "qe": "Late blight of potato and tomato, responsible for the Irish potato famine, is caused by which oomycete?",
+      "qh": "आलू व टमाटर का पछेती अंगमारी (Late blight) रोग किस ऊमाइसीट (oomycete) के कारण होता है?",
       "oe": [
-        "Rs. 540",
-        "Rs. 498",
-        "Rs. 528",
-        "Rs. 568"
+        "Phytophthora infestans",
+        "Alternaria solani",
+        "Fusarium oxysporum",
+        "Pythium aphanidermatum"
       ],
       "oh": [
-        "Rs. 540",
-        "Rs. 498",
-        "Rs. 528",
-        "Rs. 568"
+        "फाइटोफ्थोरा इन्फेस्टैन्स",
+        "ऑल्टरनेरिया सोलेनाई",
+        "फ्यूजेरियम ऑक्सीस्पोरम",
+        "पीथियम एफानिडर्मेटम"
       ],
-      "a": 2,
-      "ee": "SP = MP × (100 − 12)/100 = 600 × 88/100 = Rs. 528.",
-      "eh": "विक्रय मूल्य = 600 × 88/100 = Rs. 528।"
+      "a": 0,
+      "ee": "Phytophthora infestans thrives under cool, humid conditions and forms sporangia with white downy growth on the underside of infected leaves.",
+      "eh": "फाइटोफ्थोरा इन्फेस्टैन्स ठंडे व आर्द्र मौसम में फैलता है और पत्तियों की निचली सतह पर सफेद रुई जैसी वृद्धि बनाता है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -331,43 +331,43 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In agricultural economics, what does the 'Cobweb Theorem' explain?",
-      "qh": "In agricultural economics, what does the 'Cobweb Theorem' explain?",
+      "qe": "In three-line (CGMS) hybrid seed production of rice, what is the primary role of the B-line?",
+      "qh": "धान के त्रि-वंशक्रम (CGMS) संकर बीज उत्पादन में B-लाइन (अनुरक्षक वंशक्रम) की मुख्य भूमिका क्या है?",
       "oe": [
-        "The progressive decline in food budget share as GDP per capita increases",
-        "Cyclical fluctuations in agricultural prices and output caused by a time lag between planting decisions (based on last season's price) and actual harvest supply",
-        "The relationship between farm size and tractor horsepower utilization",
-        "The distribution of rural cooperative credit across three tiers"
+        "Maintaining male sterility of the A-line",
+        "Restoring fertility in the F1 hybrid",
+        "Acting as the female parent for commercial hybrid seed",
+        "Preventing cross-pollination from foreign pollen"
       ],
       "oh": [
-        "The progressive decline in food budget share as GDP per capita increases",
-        "Cyclical fluctuations in agricultural prices and output caused by a time lag between planting decisions (based on last season's price) and actual harvest supply",
-        "The relationship between farm size and tractor horsepower utilization",
-        "The distribution of rural cooperative credit across three tiers"
+        "A-लाइन की नर बंध्यता को बनाए रखना",
+        "F1 संकर में उर्वरता पुनर्स्थापित करना",
+        "व्यावसायिक संकर बीज के लिए मादा जनक के रूप में कार्य करना",
+        "बाहरी पराग से पर-परागण को रोकना"
       ],
-      "a": 1,
-      "ee": "The Cobweb Theorem (Ezekiel) explains recurring boom-bust price-output cycles in perishable/seasonal crops (e.g., onion, potato, tomato) due to lagged supply response.",
-      "eh": "The Cobweb Theorem (Ezekiel) explains recurring boom-bust price-output cycles in perishable/seasonal crops (e.g., onion, potato, tomato) due to lagged supply response."
+      "a": 0,
+      "ee": "The B-line (maintainer line) is isogenic to the A-line except it possesses normal fertile cytoplasm; crossing A x B produces male-sterile A-line seed for the next cycle.",
+      "eh": "B-लाइन (अनुरक्षक) A-लाइन के समजीनी होती है पर इसमें सामान्य उर्वर कोशिकाद्रव्य होता है; A x B संकरण से अगले चक्र हेतु नर-बंध्य A-लाइन बीज मिलता है।"
     },
     {
-      "sec": "Part I · Agri Econ / Ext / Engg",
-      "qe": "A grain merchant buys a seed lot for Rs. 4400 and sells it at a profit of 15%. What is the selling price?",
-      "qh": "एक बीज व्यापारी Rs. 4400 में बीज खरीदकर 15% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
+      "sec": "Part I · Plant Pathology",
+      "qe": "Karnal bunt of wheat, identified in 1931 in Haryana, is caused by which smut fungus?",
+      "qh": "हरियाणा में 1931 में खोजा गया गेहूं का 'करनाल बंट' रोग किस कवक से होता है?",
       "oe": [
-        "Rs. 4550",
-        "Rs. 5110",
-        "Rs. 5060",
-        "Rs. 5010"
+        "Ustilago nuda",
+        "Tilletia indica (Neovossia indica)",
+        "Urocystis agropyri",
+        "Bipolaris sorokiniana"
       ],
       "oh": [
-        "Rs. 4550",
-        "Rs. 5110",
-        "Rs. 5060",
-        "Rs. 5010"
+        "अस्टिलैगो न्यूडा",
+        "टिलिशिया इंडिका (निओवोसिया इंडिका)",
+        "यूरोसिस्टिस एग्रोपाइरी",
+        "बाइपोलारिस सोरोकिनियाना"
       ],
-      "a": 2,
-      "ee": "SP = CP × (100 + 15)/100 = 4400 × 115/100 = Rs. 5060.",
-      "eh": "SP = 4400 × 115/100 = Rs. 5060।"
+      "a": 1,
+      "ee": "Tilletia indica infects developing wheat florets at heading, turning kernels partially into black powdery teliospores emitting a fishy trimethylamine odour.",
+      "eh": "टिलिशिया इंडिका फूल आने के समय दाने को आंशिक रूप से काले बीजाणु चूर्ण में बदल देता है और इसमें सड़ी मछली जैसी गंध आती है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -451,23 +451,23 @@
     },
     {
       "sec": "Part I · Plant Pathology",
-      "qe": "Find the Simple Interest on Rs. 4500 at 4% per annum for 4 years.",
-      "qh": "Rs. 4500 पर 4% वार्षिक ब्याज की दर से 4 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "qe": "Which fungal genus produces aflatoxins in improperly dried groundnut and maize seeds during storage?",
+      "qh": "भंडारण के दौरान अनुचित रूप से सुखाई गई मूंगफली और मक्का में एफ्लाटॉक्सिन किस कवक वंश द्वारा उत्पन्न होते हैं?",
       "oe": [
-        "Rs. 670",
-        "Rs. 720",
-        "Rs. 840",
-        "Rs. 900"
+        "Rhizopus",
+        "Mucor",
+        "Aspergillus",
+        "Sclerotium"
       ],
       "oh": [
-        "Rs. 670",
-        "Rs. 720",
-        "Rs. 840",
-        "Rs. 900"
+        "राइजोपस",
+        "म्यूकर",
+        "एस्परजिलस (Aspergillus)",
+        "स्क्लेरोशियम"
       ],
-      "a": 1,
-      "ee": "SI = (P × R × T)/100 = (4500 × 4 × 4)/100 = Rs. 720.",
-      "eh": "साधारण ब्याज = (4500 × 4 × 4)/100 = Rs. 720।"
+      "a": 2,
+      "ee": "Aspergillus flavus and A. parasiticus colonize moist seeds (high RH/moisture) and synthesize hepatotoxic, carcinogenic aflatoxins.",
+      "eh": "एस्परजिलस फ्लेवस और ए. पैरासिटिकस नम बीजों पर उगकर यकृत-विषाक्त व कैंसरकारी एफ्लाटॉक्सिन उत्पन्न करते हैं।"
     },
     {
       "sec": "Part I · Seed Science",

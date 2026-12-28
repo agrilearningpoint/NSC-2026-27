@@ -67,7 +67,7 @@
       "a": 1,
       "ee": "SI = (P × R × T)/100 = (10000 × 5 × 2)/100 = Rs. 1000.",
       "eh": "साधारण ब्याज = (10000 × 5 × 2)/100 = Rs. 1000।",
-      "sec": "Part I · Genetics & Breeding"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -167,10 +167,10 @@
       "a": 1,
       "ee": "SI = (P × R × T)/100 = (15500 × 8 × 4)/100 = Rs. 4960.",
       "eh": "साधारण ब्याज = (15500 × 8 × 4)/100 = Rs. 4960।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A grain merchant buys a seed lot for Rs. 3200 and sells it at a profit of 18%. What is the selling price?",
       "qh": "एक बीज व्यापारी Rs. 3200 में बीज खरीदकर 18% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
@@ -230,24 +230,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'forward'?",
-      "qh": "Agronomy के संदर्भ में 'forward' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "In agricultural economics, 'Consumer Surplus' (introduced by Dupuit and popularized by Alfred Marshall) is graphically represented on a standard demand diagram as the area:",
+      "qh": "कृषि अर्थशास्त्र में 'उपभोक्ता अधिशेष' (अल्फ्रेड मार्शल) को मानक मांग आरेख पर किस क्षेत्रफल के रूप में दर्शाया जाता है?",
       "oe": [
-        "Integrate ICAR",
-        "C→D, R→S, O→P, P→Q",
-        "Boron deficiency causes browning of curds and hollow stem in cauliflower (excess N worsens hollow stem); soil application of 10–15 kg/h",
-        "IMSCS prescribes 3 m"
+        "Between marginal cost and average cost",
+        "Above supply curve and below equilibrium price",
+        "Below market price and above horizontal axis",
+        "Below demand curve and above market price"
       ],
       "oh": [
-        "Integrate ICAR",
-        "C→D, R→S, O→P, P→Q",
-        "Boron deficiency causes browning of curds and hollow stem in cauliflower (excess N worsens hollow stem); soil application of 10–15 kg/h",
-        "IMSCS prescribes 3 m"
+        "सीमांत लागत और औसत लागत के बीच",
+        "पूर्ति वक्र के ऊपर और संतुलन मूल्य के नीचे",
+        "बाजार मूल्य के नीचे और क्षैतिज अक्ष के ऊपर",
+        "मांग वक्र के नीचे और बाजार मूल्य के ऊपर"
       ],
-      "a": 1,
-      "ee": "Verified fact: forward — C→D, R→S, O→P, P→Q",
-      "eh": "सत्यापित तथ्य: forward — C→D, R→S, O→P, P→Q",
-      "sec": "Part I · Agronomy"
+      "a": 3,
+      "ee": "Consumer Surplus = Total willingness to pay minus actual amount paid = area under the demand curve above the horizontal market price line; Producer Surplus is above supply curve below price.",
+      "eh": "उपभोक्ता अधिशेष = देने की तत्परता − वास्तविक भुगतान = मांग वक्र के नीचे और बाजार मूल्य रेखा के ऊपर का क्षेत्रफल।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -270,24 +270,24 @@
       "eh": "आयत का क्षेत्रफल = 32 × 58 = 1856 वर्ग मीटर।"
     },
     {
-      "qe": "In Entomology, which statement accurately describes 'MIXED APTITUDE CAPSULE I'?",
-      "qh": "Entomology के संदर्भ में 'MIXED APTITUDE CAPSULE I' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Entomology",
+      "qe": "In insect physiology, the endocrine gland located in the thorax that secretes the moulting hormone Ecdysone (20-hydroxyecdysone precursor) in response to PTTH is the:",
+      "qh": "कीट कार्यिकी में वक्ष में स्थित कौन सी अंतःस्रावी ग्रंथि PTTH के संकेत पर निर्मोचन हार्मोन एक्डाइसोन (Ecdysone) का स्राव करती है?",
       "oe": [
-        "(25/100) × 350 =",
-        "GA3 elongates grape clusters (reducing compactness and rot) and enlarges seedless berries via cell elongation and division.",
-        "Kosi river frequently",
-        "ERROR SPOTTING"
+        "Corpora allata",
+        "Prothoracic gland",
+        "Corpora cardiaca",
+        "Suboesophageal ganglion"
       ],
       "oh": [
-        "(25/100) × 350 =",
-        "GA3 elongates grape clusters (reducing compactness and rot) and enlarges seedless berries via cell elongation and division.",
-        "Kosi river frequently",
-        "ERROR SPOTTING"
+        "कॉर्पोरा एलाटा",
+        "प्रोथोरेसिक ग्रंथि",
+        "कॉर्पोरा कार्डियाका",
+        "सब-ईसोफेजियल गैंग्लियन"
       ],
-      "a": 3,
-      "ee": "Verified fact: MIXED APTITUDE CAPSULE I — ERROR SPOTTING",
-      "eh": "सत्यापित तथ्य: MIXED APTITUDE CAPSULE I — ERROR SPOTTING",
-      "sec": "Part I · Entomology"
+      "a": 1,
+      "ee": "Brain neurosecretory cells -> PTTH (via corpora cardiaca) -> stimulates Prothoracic gland to secrete Ecdysone; Corpora allata secretes Juvenile Hormone.",
+      "eh": "मस्तिष्क का PTTH प्रोथोरेसिक ग्रंथि को एक्डाइसोन स्रावित करने हेतु प्रेरित करता है, जबकि कॉर्पोरा एलाटा जुवेनाइल हार्मोन बनाती है।"
     },
     {
       "qe": "What is 55% of 2800?",
@@ -387,7 +387,7 @@
       "a": 1,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 203.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 203।",
-      "sec": "Part I · Horticulture"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 3700 and sells it at a profit of 10%. What is the selling price?",
@@ -407,7 +407,7 @@
       "a": 0,
       "ee": "SP = CP × (100 + 10)/100 = 3700 × 110/100 = Rs. 4070.",
       "eh": "SP = 3700 × 110/100 = Rs. 4070।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Evaluate the algebraic expression: (24 + 19)² − (24 − 19)².",
@@ -487,7 +487,7 @@
       "a": 1,
       "ee": "SP = MP × (100 − 15)/100 = 2800 × 85/100 = Rs. 2380.",
       "eh": "विक्रय मूल्य = 2800 × 85/100 = Rs. 2380।",
-      "sec": "Part I · Plant Pathology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the average of the five numbers: 97, 101, 105, 109, and 113.",
@@ -507,7 +507,7 @@
       "a": 3,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 105.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 105।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the average of the five numbers: 53, 58, 63, 68, and 73.",
@@ -527,7 +527,7 @@
       "a": 3,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 63.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 63।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is 15% of 700?",
@@ -567,7 +567,7 @@
       "a": 3,
       "ee": "SP = MP × (100 − 15)/100 = 900 × 85/100 = Rs. 765.",
       "eh": "विक्रय मूल्य = 900 × 85/100 = Rs. 765।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the average of the five numbers: 172, 175, 178, 181, and 184.",
@@ -587,7 +587,7 @@
       "a": 0,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 178.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 178।",
-      "sec": "Part I · Genetics & Breeding"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Evaluate the algebraic expression: (32 + 23)² − (32 − 23)².",
@@ -647,7 +647,7 @@
       "a": 0,
       "ee": "SI = (P × R × T)/100 = (2000 × 15 × 3)/100 = Rs. 900.",
       "eh": "साधारण ब्याज = (2000 × 15 × 3)/100 = Rs. 900।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A sum of Rs. 2160 is divided between Ram and Shyam in the ratio 5 : 7. Find Ram's share.",
@@ -667,7 +667,7 @@
       "a": 2,
       "ee": "Ram's share = (5/(5+7)) × 2160 = Rs. 900.",
       "eh": "राम का हिस्सा = (5/12) × 2160 = Rs. 900।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Simple Interest on Rs. 16000 at 5% per annum for 6 years.",
@@ -687,7 +687,7 @@
       "a": 3,
       "ee": "SI = (P × R × T)/100 = (16000 × 5 × 6)/100 = Rs. 4800.",
       "eh": "साधारण ब्याज = (16000 × 5 × 6)/100 = Rs. 4800।",
-      "sec": "Part I · Horticulture"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is the unit digit of (2)^53?",
@@ -727,7 +727,7 @@
       "a": 0,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 110.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 110।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Evaluate the algebraic expression: (25 + 29)² − (25 − 29)².",
@@ -767,7 +767,7 @@
       "a": 1,
       "ee": "SP = MP × (100 − 30)/100 = 3000 × 70/100 = Rs. 2100.",
       "eh": "विक्रय मूल्य = 3000 × 70/100 = Rs. 2100।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is 25% of 800?",
@@ -807,7 +807,7 @@
       "a": 2,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 213.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 213।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 44 m long and 54 m wide. What is its area (in sq. m)?",
@@ -847,7 +847,7 @@
       "a": 1,
       "ee": "SP = MP × (100 − 30)/100 = 600 × 70/100 = Rs. 420.",
       "eh": "विक्रय मूल्य = 600 × 70/100 = Rs. 420।",
-      "sec": "Part I · Plant Physiology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Plant Pathology",
@@ -887,7 +887,7 @@
       "a": 1,
       "ee": "Ram's share = (5/(5+9)) × 2800 = Rs. 1000.",
       "eh": "राम का हिस्सा = (5/14) × 2800 = Rs. 1000।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the average of the five numbers: 213, 216, 219, 222, and 225.",
@@ -907,7 +907,7 @@
       "a": 0,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 219.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 219।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is 24% of 3000?",
@@ -967,27 +967,27 @@
       "a": 3,
       "ee": "SI = (P × R × T)/100 = (5500 × 7 × 3)/100 = Rs. 1155.",
       "eh": "साधारण ब्याज = (5500 × 7 × 3)/100 = Rs. 1155।",
-      "sec": "Part I · Entomology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'Adventitious shoot formation'?",
-      "qh": "Soil Science के संदर्भ में 'Adventitious shoot formation' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "Which free-living, aerobic nitrogen-fixing bacterium is widely used as a biofertilizer for non-leguminous upland crops such as wheat, maize, and vegetables?",
+      "qh": "गेहूं, मक्का और सब्जियों जैसी गैर-दलहनी फसलों के लिए जैव-उर्वरक के रूप में किस मुक्तजीवी, वायवीय नाइट्रोजन स्थिरीकरण जीवाणु का उपयोग किया जाता है?",
       "oe": [
-        "Pure CCE values: CaO (burned/quick lime) = 179%, Ca(OH)2 (slaked lime) = 136%, Dolomite = 109%, Pure CaCO3 = 100%, Basic slag = 60–70%.",
-        "SOD is the first line of ROS defense (2O₂•⁻ + 2H⁺ -> H₂O₂ + O₂); subsequently CAT (in peroxisomes) and APX (in chloroplasts/cytosol) de",
-        "High cytokinin:auxin induces caulogenesis (shoot differentiation); high auxin:cytokinin induces rhizogenesis (rooting); balanced ratio ",
-        "UN declared 2023 as"
+        "Azotobacter",
+        "Rhizobium",
+        "Bradyrhizobium",
+        "Frankia"
       ],
       "oh": [
-        "Pure CCE values: CaO (burned/quick lime) = 179%, Ca(OH)2 (slaked lime) = 136%, Dolomite = 109%, Pure CaCO3 = 100%, Basic slag = 60–70%.",
-        "SOD is the first line of ROS defense (2O₂•⁻ + 2H⁺ -> H₂O₂ + O₂); subsequently CAT (in peroxisomes) and APX (in chloroplasts/cytosol) de",
-        "High cytokinin:auxin induces caulogenesis (shoot differentiation); high auxin:cytokinin induces rhizogenesis (rooting); balanced ratio ",
-        "UN declared 2023 as"
+        "एजोटोबैक्टर (Azotobacter)",
+        "राइजोबियम (Rhizobium)",
+        "ब्रेडीराइजोबियम (Bradyrhizobium)",
+        "फ्रैंकिया (Frankia)"
       ],
-      "a": 2,
-      "ee": "Verified fact: Adventitious shoot formation — High cytokinin:auxin induces caulogenesis (shoot differentiation); high auxin:cytokinin induces rhizogenesis (rooting); balanced ratio maintains callus.",
-      "eh": "सत्यापित तथ्य: Adventitious shoot formation — High cytokinin:auxin induces caulogenesis (shoot differentiation); high auxin:cytokinin induces rhizogenesis (rooting); balanced ratio maintains callus.",
-      "sec": "Part I · Soil Science"
+      "a": 0,
+      "ee": "Azotobacter is a free-living aerobic N-fixer suitable for neutral to alkaline upland non-legume crops; it also synthesizes plant growth-promoting substances.",
+      "eh": "एजोटोबैक्टर एक मुक्तजीवी वायवीय जीवाणु है जो गैर-दलहनी फसलों के लिए उपयुक्त है और नाइट्रोजन स्थिरीकरण के साथ वृद्धि हार्मोन भी बनाता है।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 59 m long and 56 m wide. What is its area (in sq. m)?",
@@ -1187,7 +1187,7 @@
       "a": 0,
       "ee": "SP = CP × (100 + 18)/100 = 4650 × 118/100 = Rs. 5487.",
       "eh": "SP = 4650 × 118/100 = Rs. 5487।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Evaluate the algebraic expression: (27 + 33)² − (27 − 33)².",
@@ -1227,7 +1227,7 @@
       "a": 3,
       "ee": "SI = (P × R × T)/100 = (7500 × 10 × 5)/100 = Rs. 3750.",
       "eh": "साधारण ब्याज = (7500 × 10 × 5)/100 = Rs. 3750।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 19 m long and 12 m wide. What is its area (in sq. m)?",
@@ -1250,24 +1250,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "In Entomology, which statement accurately describes 'Phalaris minor'?",
-      "qh": "Entomology के संदर्भ में 'Phalaris minor' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Entomology",
+      "qe": "In plant cell biology, 70S ribosomes found inside chloroplasts and mitochondria dissociate into which two subunits?",
+      "qh": "क्लोरोप्लास्ट और माइटोकॉन्ड्रिया के भीतर पाए जाने वाले 70S राइबोसोम किन दो उप-इकाइयों में विभक्त होते हैं?",
       "oe": [
-        "IMSCS prescribes 50",
-        "Leaving the soil undisturbed in zero-till wheat prevents buried Phalaris minor seeds from being brought to the top germination zone and",
-        "1-MCP (1-Methylcyclopropene) binds irreversibly to ethylene receptors, blocking ethylene signaling and delaying ripening/senescence; TI",
-        "IMSCS prescribes"
+        "60S and 40S",
+        "50S and 30S",
+        "50S and 20S",
+        "40S and 30S"
       ],
       "oh": [
-        "IMSCS prescribes 50",
-        "Leaving the soil undisturbed in zero-till wheat prevents buried Phalaris minor seeds from being brought to the top germination zone and",
-        "1-MCP (1-Methylcyclopropene) binds irreversibly to ethylene receptors, blocking ethylene signaling and delaying ripening/senescence; TI",
-        "IMSCS prescribes"
+        "60S और 40S",
+        "50S और 30S",
+        "50S और 20S",
+        "40S और 30S"
       ],
       "a": 1,
-      "ee": "Verified fact: Phalaris minor — Leaving the soil undisturbed in zero-till wheat prevents buried Phalaris minor seeds from being brought to the top germination zone and advances sowing by 10–15 days.",
-      "eh": "सत्यापित तथ्य: Phalaris minor — Leaving the soil undisturbed in zero-till wheat prevents buried Phalaris minor seeds from being brought to the top germination zone and advances sowing by 10–15 days.",
-      "sec": "Part I · Entomology"
+      "ee": "70S prokaryotic/organellar ribosomes = 50S + 30S subunits; 80S eukaryotic cytoplasmic ribosomes = 60S + 40S subunits (Mg²⁺ dependent).",
+      "eh": "70S राइबोसोम = 50S + 30S उप-इकाइयाँ; 80S कोशिकाद्रव्यी राइबोसोम = 60S + 40S उप-इकाइयाँ।"
     },
     {
       "sec": "Part I · Plant Pathology",
@@ -1307,7 +1307,7 @@
       "a": 3,
       "ee": "SP = MP × (100 − 30)/100 = 3300 × 70/100 = Rs. 2310.",
       "eh": "विक्रय मूल्य = 3300 × 70/100 = Rs. 2310।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A sum of Rs. 1610 is divided between Ram and Shyam in the ratio 2 : 5. Find Ram's share.",
@@ -1327,7 +1327,7 @@
       "a": 0,
       "ee": "Ram's share = (2/(2+5)) × 1610 = Rs. 460.",
       "eh": "राम का हिस्सा = (2/7) × 1610 = Rs. 460।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Plant Physiology",
@@ -1367,7 +1367,7 @@
       "a": 1,
       "ee": "SP = CP × (100 + 24)/100 = 550 × 124/100 = Rs. 682.",
       "eh": "SP = 550 × 124/100 = Rs. 682।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -1830,24 +1830,24 @@
       "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "[Decision Making] In Irving Janis's theory of 'Groupthink', which symptom occurs when cohesive team members suppress personal doubts to preserve apparent unanimity?",
-      "qh": "[Decision Making] In Irving Janis's theory of 'Groupthink', which symptom occurs when cohesive team members suppress personal doubts to preserve apparent unanimity?",
+      "qe": "Which soil type in India is most suitable for growing cotton?",
+      "qh": "भारत में कपास की खेती के लिए कौन-सी मिट्टी सर्वाधिक उपयुक्त मानी जाती है?",
       "oe": [
-        "Constructive Dissent",
-        "Self-Censorship",
-        "Brainwriting",
-        "Zero-Based Budgeting"
+        "Arid soil",
+        "Black soil (Regur)",
+        "Laterite soil",
+        "Peaty soil"
       ],
       "oh": [
-        "Constructive Dissent",
-        "Self-Censorship",
-        "Brainwriting",
-        "Zero-Based Budgeting"
+        "मरुस्थलीय मिट्टी",
+        "काली मिट्टी (रेगुर)",
+        "लैटेराइट मिट्टी",
+        "पीटमय मिट्टी"
       ],
       "a": 1,
-      "ee": "Self-censorship, illusion of unanimity, and pressure on dissenters are classic Groupthink symptoms that degrade critical risk evaluation.",
-      "eh": "Self-censorship, illusion of unanimity, and pressure on dissenters are classic Groupthink symptoms that degrade critical risk evaluation."
+      "ee": "Black cotton soil retains moisture well and is rich in calcium, magnesium, and potash.",
+      "eh": "काली मिट्टी में नमी धारण करने की उच्च क्षमता होती है जो कपास के लिए सर्वोत्तम है।",
+      "sec": "Part II · Static GK"
     },
     {
       "qe": "A rectangular agricultural seed plot is 92 m long and 52 m wide. What is its area (in sq. m)?",
@@ -1870,24 +1870,24 @@
       "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "[English] Fill in the blank: 'No recipient was selected for the Khel Ratna, ______ the first such occasion since 2014.'",
-      "qh": "[English] Fill in the blank: 'No recipient was selected for the Khel Ratna, ______ the first such occasion since 2014.'",
+      "qe": "Which is the largest freshwater lake in India?",
+      "qh": "भारत में मीठे पानी की सबसे बड़ी झील कौन-सी है?",
       "oe": [
-        "marking",
-        "denying",
-        "concealing",
-        "erasing"
+        "Wular Lake",
+        "Pulicat Lake",
+        "Sambhar Lake",
+        "Chilika Lake"
       ],
       "oh": [
-        "marking",
-        "denying",
-        "concealing",
-        "erasing"
+        "वूलर झील",
+        "पुलिकट झील",
+        "सांभर झील",
+        "चिल्का झील"
       ],
       "a": 0,
-      "ee": "'Marking' correctly indicates that the event represents or signals a notable milestone.",
-      "eh": "'Marking' correctly indicates that the event represents or signals a notable milestone."
+      "ee": "Wular Lake in Jammu & Kashmir is India's largest freshwater lake; Chilika is the largest brackish lagoon.",
+      "eh": "जम्मू-कश्मीर स्थित वूलर झील भारत की सबसे बड़ी मीठे पानी की झील है।",
+      "sec": "Part II · Static GK"
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 4300 and sold at a discount of 5%. Find its selling price.",

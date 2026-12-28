@@ -10,7 +10,7 @@
   "duration_seconds": 1620,
   "questions": [
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the average of the five numbers: 34, 35, 36, 37, and 38.",
       "qh": "पाँच संख्याओं 34, 35, 36, 37 और 38 का औसत ज्ञात कीजिए।",
       "oe": [
@@ -70,24 +70,24 @@
       "eh": "स्ट्रोबिल्यूरिन (Strobilurus tenacellus से व्युत्पन्न) माइटोकॉन्ड्रियल कॉम्प्लेक्स-III में इलेक्ट्रॉन परिवहन रोककर ATP निर्माण बंद कर देते हैं।"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'Boron'?",
-      "qh": "Soil Science के संदर्भ में 'Boron' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "Which biofertilizer is a free-living aerobic nitrogen fixer used in cereals and vegetables?",
+      "qh": "अनाज व सब्जियों में प्रयुक्त मुक्त-जीवी वायवीय नाइट्रोजन स्थिरीकरण जैव-उर्वरक कौन सा है?",
       "oe": [
-        "Exposed potato",
-        "In bromeliads like pineapple, NAA induces ACC synthase to produce endogenous ethylene, which triggers synchronous floral initiation; Et",
-        "Boron deficiency impairs pollen tube growth and fertilization in grapes, producing uneven clusters with large ('hen') and small seedles",
-        "Sum of parts = 7; P"
+        "Rhizobium",
+        "Azotobacter",
+        "Frankia",
+        "Azolla"
       ],
       "oh": [
-        "Exposed potato",
-        "In bromeliads like pineapple, NAA induces ACC synthase to produce endogenous ethylene, which triggers synchronous floral initiation; Et",
-        "Boron deficiency impairs pollen tube growth and fertilization in grapes, producing uneven clusters with large ('hen') and small seedles",
-        "Sum of parts = 7; P"
+        "राइजोबियम",
+        "एजोटोबैक्टर",
+        "फ्रैंकिया",
+        "अजोला"
       ],
-      "a": 2,
-      "ee": "Verified fact: Boron — Boron deficiency impairs pollen tube growth and fertilization in grapes, producing uneven clusters with large ('hen') and small seedless ('chicken') berries.",
-      "eh": "सत्यापित तथ्य: Boron — Boron deficiency impairs pollen tube growth and fertilization in grapes, producing uneven clusters with large ('hen') and small seedless ('chicken') berries.",
-      "sec": "Part I · Soil Science"
+      "a": 1,
+      "ee": "Azotobacter fixes atmospheric N non-symbiotically in non-legume crops.",
+      "eh": "एजोटोबैक्टर गैर-दलहनी फसलों में स्वतंत्र रूप से नाइट्रोजन स्थिरीकरण करता है।"
     },
     {
       "sec": "Part I · Plant Pathology",
@@ -131,23 +131,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Fixes'?",
-      "qh": "Seed Science के संदर्भ में 'Fixes' के लिए कौन-सा कथन सही है?",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Carrot?",
+      "qh": "गाजर के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
       "oe": [
-        "Hard coat → H2SO4 | Grasses",
-        "F7 launches the Spelling",
-        "Student's t-test (W.S. Gosset, 1908) applies to small samples (n < 30) with unknown population σ; Z-test applies when n >= 30 or σ is k",
-        "4 × 100 pure seeds."
+        "75%",
+        "65%",
+        "70%",
+        "60%"
       ],
       "oh": [
-        "Hard coat → H2SO4 | Grasses",
-        "F7 launches the Spelling",
-        "Student's t-test (W.S. Gosset, 1908) applies to small samples (n < 30) with unknown population σ; Z-test applies when n >= 30 or σ is k",
-        "4 × 100 pure seeds."
+        "75%",
+        "65%",
+        "70%",
+        "60%"
       ],
-      "a": 0,
-      "ee": "Verified fact: Fixes — Hard coat → H2SO4 | Grasses",
-      "eh": "सत्यापित तथ्य: Fixes — Hard coat → H2SO4 | Grasses"
+      "a": 3,
+      "ee": "Under IMSCS, certified Carrot seed requires at least 60% germination and 95% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित गाजर बीज के लिए न्यूनतम 60% अंकुरण और 95% भौतिक शुद्धता आवश्यक है।"
     },
     {
       "sec": "Part I · Horticulture",
@@ -230,44 +230,44 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes '2.53 and 4.18'?",
-      "qh": "Agronomy के संदर्भ में '2.53 and 4.18' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "Which implement is most suitable for secondary tillage to break clods and level the seedbed before sowing?",
+      "qh": "बुवाई से पूर्व ढेले तोड़ने और बीज शैय्या समतल करने के लिए द्वितीयक भूपरिष्करण का कौन सा यंत्र सबसे उपयुक्त है?",
       "oe": [
-        "Soil thermal damping causes diurnal temperature amplitude to decay exponentially with depth while the maximum temperature occurs progre",
-        "(15/100) × 750 =",
-        "pF = log10(cm of water column). Saturation = 0; Field Capacity (~340 cm) = 2.53; PWP (~15,300 cm) = 4.18; Hygroscopic (−31 bar) = 4.5; ",
-        "ISTA (founded 1924)"
+        "Spike-tooth harrow",
+        "Chisel plough",
+        "Disc plough",
+        "Subsoiler"
       ],
       "oh": [
-        "Soil thermal damping causes diurnal temperature amplitude to decay exponentially with depth while the maximum temperature occurs progre",
-        "(15/100) × 750 =",
-        "pF = log10(cm of water column). Saturation = 0; Field Capacity (~340 cm) = 2.53; PWP (~15,300 cm) = 4.18; Hygroscopic (−31 bar) = 4.5; ",
-        "ISTA (founded 1924)"
+        "स्पाइक-टूथ हैरो",
+        "चिजेल हल",
+        "डिस्क हल",
+        "सब्सॉयलर"
       ],
-      "a": 2,
-      "ee": "Verified fact: 2.53 and 4.18 — pF = log10(cm of water column). Saturation = 0; Field Capacity (~340 cm) = 2.53; PWP (~15,300 cm) = 4.18; Hygroscopic (−31 bar) = 4.5; Oven-dry = 7.0.",
-      "eh": "सत्यापित तथ्य: 2.53 and 4.18 — pF = log10(cm of water column). Saturation = 0; Field Capacity (~340 cm) = 2.53; PWP (~15,300 cm) = 4.18; Hygroscopic (−31 bar) = 4.5; Oven-dry = 7.0.",
-      "sec": "Part I · Agronomy"
+      "a": 0,
+      "ee": "Spike-tooth harrow is a secondary tillage implement used after primary ploughing to pulverize clods, uproot small weeds, and smooth the seedbed.",
+      "eh": "स्पाइक-टूथ हैरो द्वितीयक भूपरिष्करण यंत्र है, जिसका उपयोग ढेले तोड़ने, छोटे खरपतवार उखाड़ने और बीज शैय्या समतल करने में होता है।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'SOIL CHEMISTRY'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'SOIL CHEMISTRY' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Entomology",
+      "qe": "Which breeding method is exclusively used to transfer ONE or TWO simply inherited traits (such as rust resistance from a wild relative) into an otherwise elite adapted cultivar without altering its background?",
+      "qh": "किसी उत्कृष्ट प्रचलित किस्म की पृष्ठभूमि बदले बिना उसमें एक या दो सरलता से वंशागत लक्षण (जैसे रस्ट प्रतिरोधकता) स्थानांतरित करने हेतु कौन सी प्रजनन विधि प्रयुक्त होती है?",
       "oe": [
-        "0.47̄ = 43/90; 0.503̄ =",
-        "CLAY MINERALS, CEC, SOIL pH &",
-        "Use 'an' before vowel sounds (a, e, i, o, u sound);",
-        "r = √(12² + 5²) ="
+        "Pedigree selection method",
+        "Recurrent selection method",
+        "Bulk population method",
+        "Backcross breeding method"
       ],
       "oh": [
-        "0.47̄ = 43/90; 0.503̄ =",
-        "CLAY MINERALS, CEC, SOIL pH &",
-        "Use 'an' before vowel sounds (a, e, i, o, u sound);",
-        "r = √(12² + 5²) ="
+        "वंशावली चयन विधि",
+        "आवर्ती चयन विधि",
+        "पुंज समष्टि विधि",
+        "प्रतीप संकरण (बैक्रॉस) विधि"
       ],
-      "a": 1,
-      "ee": "Verified fact: SOIL CHEMISTRY — CLAY MINERALS, CEC, SOIL pH &",
-      "eh": "सत्यापित तथ्य: SOIL CHEMISTRY — CLAY MINERALS, CEC, SOIL pH &",
-      "sec": "Part I · Entomology"
+      "a": 3,
+      "ee": "Backcross breeding repeatedly crosses F1 and subsequent resistant progenies to the Recurrent Parent, recovering >98% of its genome by BC6 while retaining the donor gene.",
+      "eh": "प्रतीप संकरण (Backcross) विधि में आवर्ती जनक से बार-बार संकरण कर BC6 तक >98% मूल जीनोम के साथ वांछित प्रतिरोधी जीन स्थानांतरित हो जाता है।"
     },
     {
       "sec": "Part I · Plant Physiology",
@@ -290,7 +290,7 @@
       "eh": "CAM पौधों में रात में रंध्र खुलते हैं और मैलिक अम्ल केंद्रीय रिक्तिका (Vacuole) में संचित होता है; दिन में रंध्र बंद रहकर इसी CO2 से कैल्विन चक्र चलता है।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A grain merchant buys a seed lot for Rs. 4400 and sells it at a profit of 40%. What is the selling price?",
       "qh": "एक बीज व्यापारी Rs. 4400 में बीज खरीदकर 40% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
@@ -371,23 +371,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "Under the Forest Survey of India (FSI) canopy density classification, what defines a 'Very Dense Forest (VDF)', 'Moderately Dense Forest (MDF)', and 'Open Forest (OF)'?",
-      "qh": "Under the Forest Survey of India (FSI) canopy density classification, what defines a 'Very Dense Forest (VDF)', 'Moderately Dense Forest (MDF)', and 'Open Forest (OF)'?",
+      "qe": "Which nutrient's deficiency causes 'Whiptail' in cauliflower?",
+      "qh": "Which nutrient's deficiency causes 'Whiptail' in cauliflower?",
       "oe": [
-        "VDF: >=70% | MDF: 40% to <70% | OF: 10% to <40% canopy density (minimum 1 ha patch)",
-        "VDF: >=90% | MDF: 60–90% | OF: 30–60%",
-        "VDF: >=50% | MDF: 25–50% | OF: 5–25%",
-        "VDF: 100% only | MDF: 50% | OF: 20%"
+        "Boron",
+        "Molybdenum",
+        "Iron",
+        "Sulphur"
       ],
       "oh": [
-        "VDF: >=70% | MDF: 40% to <70% | OF: 10% to <40% canopy density (minimum 1 ha patch)",
-        "VDF: >=90% | MDF: 60–90% | OF: 30–60%",
-        "VDF: >=50% | MDF: 25–50% | OF: 5–25%",
-        "VDF: 100% only | MDF: 50% | OF: 20%"
+        "Boron",
+        "Molybdenum",
+        "Iron",
+        "Sulphur"
       ],
-      "a": 0,
-      "ee": "FSI standards (patch >=1 ha): VDF >=70%, MDF 40–70%, Open Forest 10–40%, Scrub <10% canopy density.",
-      "eh": "FSI standards (patch >=1 ha): VDF >=70%, MDF 40–70%, Open Forest 10–40%, Scrub <10% canopy density."
+      "a": 1,
+      "ee": "Molybdenum deficiency restricts leaf lamina development, producing whiptail.",
+      "eh": "Molybdenum deficiency restricts leaf lamina development, producing whiptail."
     },
     {
       "sec": "Part I · Soil Science",
@@ -551,23 +551,23 @@
     },
     {
       "sec": "Part II · Agri Current Affairs",
-      "qe": "Which distinction between 'Programmed Decisions' and 'Non-Programmed Decisions' is CORRECT?",
-      "qh": "Which distinction between 'Programmed Decisions' and 'Non-Programmed Decisions' is CORRECT?",
+      "qe": "What is the overall Priority Sector Lending (PSL) target for RRBs and SFBs?",
+      "qh": "What is the overall Priority Sector Lending (PSL) target for RRBs and SFBs?",
       "oe": [
-        "Programmed decisions are routine, repetitive, and governed by established SOPs/rules, whereas non-programmed decisions are novel, complex, and require custom judgment",
-        "Non-programmed decisions can always be automated via a simple checklist",
-        "Loan sanction for a routine ₹50,000 KCC renewal is a non-programmed strategic decision",
-        "Responding to an unprecedented multi-state cyclone relief restructuring is a programmed decision"
+        "40% ANBC",
+        "50% ANBC",
+        "75% ANBC",
+        "90% ANBC"
       ],
       "oh": [
-        "Programmed decisions are routine, repetitive, and governed by established SOPs/rules, whereas non-programmed decisions are novel, complex, and require custom judgment",
-        "Non-programmed decisions can always be automated via a simple checklist",
-        "Loan sanction for a routine ₹50,000 KCC renewal is a non-programmed strategic decision",
-        "Responding to an unprecedented multi-state cyclone relief restructuring is a programmed decision"
+        "40% ANBC",
+        "50% ANBC",
+        "75% ANBC",
+        "90% ANBC"
       ],
-      "a": 0,
-      "ee": "Programmed decisions handle recurring structured situations via SOPs (e.g., routine KCC renewal); non-programmed decisions tackle unique unstructured challenges.",
-      "eh": "Programmed decisions handle recurring structured situations via SOPs (e.g., routine KCC renewal); non-programmed decisions tackle unique unstructured challenges."
+      "a": 2,
+      "ee": "Both Regional Rural Banks and Small Finance Banks must meet a 75% ANBC overall PSL target.",
+      "eh": "Both Regional Rural Banks and Small Finance Banks must meet a 75% ANBC overall PSL target."
     },
     {
       "qe": "Find the next number in the series: 54, 57, 63, 72, 84, ?",

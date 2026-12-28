@@ -110,7 +110,7 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Simple Interest on Rs. 17000 at 15% per annum for 5 years.",
       "qh": "Rs. 17000 पर 15% वार्षिक ब्याज की दर से 5 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
@@ -150,27 +150,27 @@
       "eh": "सत्यापित तथ्य: धान का झोंका (Magnaporthe oryzae) — धान का झोंका (ब्लास्ट) पत्ती पर आँख/नाव जैसे धब्बे और बाली के आधार पर गर्दन सड़न पैदा करता है जिससे दाने खोखले रह जाते हैं।"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Primary Credit Society'?",
-      "qh": "Seed Science के संदर्भ में 'Primary Credit Society' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Evaluate the algebraic expression: (25 + 4)² − (25 − 4)².",
+      "qh": "बीजगणितीय व्यंजक (25 + 4)² − (25 − 4)² का मान ज्ञात कीजिए।",
       "oe": [
-        "Site of glyoxylate",
-        "Short-term 3-tier cooperative credit: PACS (village level) -> DCCB (district level) -> SCB (state level). Long-term cooperative credit ",
-        "(25/100) × 350 = 87",
-        "Economic viability criteria: NPW > 0, BCR > 1, and IRR > opportunity cost of capital / discount rate (r)."
+        "1282",
+        "392",
+        "400",
+        "450"
       ],
       "oh": [
-        "Site of glyoxylate",
-        "Short-term 3-tier cooperative credit: PACS (village level) -> DCCB (district level) -> SCB (state level). Long-term cooperative credit ",
-        "(25/100) × 350 = 87",
-        "Economic viability criteria: NPW > 0, BCR > 1, and IRR > opportunity cost of capital / discount rate (r)."
+        "1282",
+        "392",
+        "400",
+        "450"
       ],
-      "a": 1,
-      "ee": "Verified fact: Primary Credit Society — Short-term 3-tier cooperative credit: PACS (village level) -> DCCB (district level) -> SCB (state level). Long-term cooperative credit is handled by SCARDB/PCARDB (Land Development Banks).",
-      "eh": "सत्यापित तथ्य: Primary Credit Society — Short-term 3-tier cooperative credit: PACS (village level) -> DCCB (district level) -> SCB (state level). Long-term cooperative credit is handled by SCARDB/PCARDB (Land Development Banks).",
-      "sec": "Part I · Seed Science"
+      "a": 2,
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 25 × 4 = 400.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 25 × 4 = 400।"
     },
     {
-      "sec": "Part I · Agronomy",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Simple Interest on Rs. 8500 at 6% per annum for 5 years.",
       "qh": "Rs. 8500 पर 6% वार्षिक ब्याज की दर से 5 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
@@ -190,7 +190,7 @@
       "eh": "साधारण ब्याज = (8500 × 6 × 5)/100 = Rs. 2550।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Simple Interest on Rs. 6000 at 8% per annum for 2 years.",
       "qh": "Rs. 6000 पर 8% वार्षिक ब्याज की दर से 2 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
@@ -250,7 +250,7 @@
       "eh": "पाथ गुणांक विश्लेषण (सीवेल राइट, 1921) सहसंबंध को प्रत्यक्ष और अप्रत्यक्ष प्रभावों में विभाजित करता है।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the average of the five numbers: 97, 101, 105, 109, and 113.",
       "qh": "पाँच संख्याओं 97, 101, 105, 109 और 113 का औसत ज्ञात कीजिए।",
       "oe": [
@@ -270,7 +270,7 @@
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 105।"
     },
     {
-      "sec": "Part I · Genetics & Breeding",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the average of the five numbers: 172, 175, 178, 181, and 184.",
       "qh": "पाँच संख्याओं 172, 175, 178, 181 और 184 का औसत ज्ञात कीजिए।",
       "oe": [
@@ -311,23 +311,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Molecular gas diffusion'?",
-      "qh": "Seed Science के संदर्भ में 'Molecular gas diffusion' के लिए कौन-सा कथन सही है?",
+      "qe": "In seed processing, which equipment is specifically used to separate seeds on the basis of differences in specific gravity (density) rather than size?",
+      "qh": "बीज प्रसंस्करण (Seed Processing) में आकार के बजाय विशिष्ट गुरुत्व (घनत्व) के अंतर के आधार पर बीजों को अलग करने के लिए किस मशीन का उपयोग किया जाता है?",
       "oe": [
-        "PMFBY caps farmer",
-        "All Excel formulas start",
-        "Bemisia tabaci is the sole vector of Cotton Leaf Curl Virus (CLCuV, a begomovirus) causing vein thickening, upward leaf curling, and en",
-        "Gaseous diffusion driven by partial-pressure gradients (governed by Fick's First Law) accounts for >90% of soil aeration; mass flow fro"
+        "Air-screen cleaner",
+        "Specific gravity separator",
+        "Indent cylinder separator",
+        "Spiral separator"
       ],
       "oh": [
-        "PMFBY caps farmer",
-        "All Excel formulas start",
-        "Bemisia tabaci is the sole vector of Cotton Leaf Curl Virus (CLCuV, a begomovirus) causing vein thickening, upward leaf curling, and en",
-        "Gaseous diffusion driven by partial-pressure gradients (governed by Fick's First Law) accounts for >90% of soil aeration; mass flow fro"
+        "एयर-स्क्रीन क्लीनर",
+        "स्पेसिफिक ग्रेविटी सेपरेटर",
+        "इंडेंट सिलेंडर सेपरेटर",
+        "स्पाइरल सेपरेटर"
       ],
-      "a": 3,
-      "ee": "Verified fact: Molecular gas diffusion — Gaseous diffusion driven by partial-pressure gradients (governed by Fick's First Law) accounts for >90% of soil aeration; mass flow from wind/barometric changes is minor.",
-      "eh": "सत्यापित तथ्य: Molecular gas diffusion — Gaseous diffusion driven by partial-pressure gradients (governed by Fick's First Law) accounts for >90% of soil aeration; mass flow from wind/barometric changes is minor."
+      "a": 1,
+      "ee": "A specific gravity separator uses a vibrating deck and upward air flow to stratify and separate seeds of similar size but differing bulk density or specific gravity.",
+      "eh": "स्पेसिफिक ग्रेविटी सेपरेटर कंपन करने वाले डेक और ऊपर की ओर हवा के प्रवाह का उपयोग करके समान आकार लेकिन भिन्न विशिष्ट गुरुत्व वाले बीजों को अलग करता है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -390,7 +390,7 @@
       "eh": "One standard jute bale weighs 180 kg."
     },
     {
-      "sec": "Part I · Agri Econ / Ext / Engg",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "An agricultural sprayer is marked at Rs. 700 and sold at a discount of 30%. Find its selling price.",
       "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 700 है और इसे 30% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [

@@ -47,7 +47,7 @@
       "a": 1,
       "ee": "Ram's share = (3/(3+7)) × 1750 = Rs. 525.",
       "eh": "राम का हिस्सा = (3/10) × 1750 = Rs. 525।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Simple Interest on Rs. 15000 at 6% per annum for 2 years.",
@@ -67,10 +67,10 @@
       "a": 0,
       "ee": "SI = (P × R × T)/100 = (15000 × 6 × 2)/100 = Rs. 1800.",
       "eh": "साधारण ब्याज = (15000 × 6 × 2)/100 = Rs. 1800।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Simple Interest on Rs. 13000 at 10% per annum for 3 years.",
       "qh": "Rs. 13000 पर 10% वार्षिक ब्याज की दर से 3 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
@@ -90,24 +90,24 @@
       "eh": "साधारण ब्याज = (13000 × 10 × 3)/100 = Rs. 3900।"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes '18–20 kg/ha; 60×20 cm'?",
-      "qh": "Agronomy के संदर्भ में '18–20 kg/ha; 60×20 cm' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "In cotton, what is the standard botanical term for the operation of removing the terminal growing bud at 80–90 days after sowing to curb excessive vegetative growth?",
+      "qh": "कपास में अत्यधिक वानस्पतिक वृद्धि को रोकने के लिए बुवाई के 80–90 दिन बाद शीर्ष कलिका को हटाने की क्रिया को क्या कहते हैं?",
       "oe": [
-        "IMSCS prescribes",
-        "PMA, ABA, and atrazine (low dose) are metabolic stomata-closing antitranspirants; Mobileaf/hexadecanol/silicone are film-forming; Kaoli",
-        "Grain maize requires 18–20 kg/ha seed at 60×20 cm (~83,333 plants/ha); fodder maize requires 40–50 kg/ha.",
-        "F7 launches the"
+        "Topping (Nipping)",
+        "Ginning",
+        "Retting",
+        "Detasseling"
       ],
       "oh": [
-        "IMSCS prescribes",
-        "PMA, ABA, and atrazine (low dose) are metabolic stomata-closing antitranspirants; Mobileaf/hexadecanol/silicone are film-forming; Kaoli",
-        "Grain maize requires 18–20 kg/ha seed at 60×20 cm (~83,333 plants/ha); fodder maize requires 40–50 kg/ha.",
-        "F7 launches the"
+        "टॉपिंग (निपिंग / शीर्ष कर्तन)",
+        "जिनिंग (ओटाई)",
+        "रेटिंग (सड़ाना)",
+        "डिटैसलिंग"
       ],
-      "a": 2,
-      "ee": "Verified fact: 18–20 kg/ha; 60×20 cm — Grain maize requires 18–20 kg/ha seed at 60×20 cm (~83,333 plants/ha); fodder maize requires 40–50 kg/ha.",
-      "eh": "सत्यापित तथ्य: 18–20 kg/ha; 60×20 cm — Grain maize requires 18–20 kg/ha seed at 60×20 cm (~83,333 plants/ha); fodder maize requires 40–50 kg/ha.",
-      "sec": "Part I · Agronomy"
+      "a": 0,
+      "ee": "Topping/nipping in cotton removes apical dominance, diverting photosynthates toward boll retention and development.",
+      "eh": "कपास में टॉपिंग/निपिंग करने से शीर्ष प्रभाविता समाप्त होती है और प्रकाश-संश्लेषित पदार्थ टिंडों (बॉल) के विकास में लगते हैं।"
     },
     {
       "qe": "What is the unit digit of (27)^84?",
@@ -130,24 +130,24 @@
       "sec": "Part I · Plant Pathology"
     },
     {
-      "qe": "In Horticulture, which statement accurately describes 'Xenorhabdus and Photorhabdus'?",
-      "qh": "Horticulture के संदर्भ में 'Xenorhabdus and Photorhabdus' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Horticulture",
+      "qe": "Which viral entomopathogen is host-specific to Spodoptera litura (tobacco caterpillar) and Helicoverpa armigera, killing larvae so they hang upside down from plant tops ('Tree-top disease')?",
+      "qh": "कौन सा परपोषी-विशिष्ट विषाणु जैव-कीटनाशी स्पोडोप्टेरा लिटुरा और हेलिकोवर्पा आर्मीजेरा लार्वा को मारकर उन्हें पौधे के शीर्ष से उल्टा लटका ('ट्री-टॉप रोग') देता है?",
       "oe": [
-        "(15/100) × 750 =",
-        "'Essential for'",
-        "Gerbera is harvested by pulling (not cutting) stems when 2 outer whorls of disc florets show pollen; its crown must sit 1–2 cm above so",
-        "Infective juveniles (IJs) enter insect spiracles/anus and release Xenorhabdus (Steinernema) or Photorhabdus (Heterorhabditis), causing "
+        "Beauveria bassiana",
+        "Bacillus thuringiensis",
+        "Nuclear Polyhedrosis Virus",
+        "Metarhizium anisopliae"
       ],
       "oh": [
-        "(15/100) × 750 =",
-        "'Essential for'",
-        "Gerbera is harvested by pulling (not cutting) stems when 2 outer whorls of disc florets show pollen; its crown must sit 1–2 cm above so",
-        "Infective juveniles (IJs) enter insect spiracles/anus and release Xenorhabdus (Steinernema) or Photorhabdus (Heterorhabditis), causing "
+        "ब्यूवेरिया बैसियाना",
+        "बैसिलस थुरिंजिएंसिस",
+        "न्यूक्लियर पॉलीहेड्रोसिस वायरस",
+        "मेटाराइजियम एनिसोप्ली"
       ],
-      "a": 3,
-      "ee": "Verified fact: Xenorhabdus and Photorhabdus — Infective juveniles (IJs) enter insect spiracles/anus and release Xenorhabdus (Steinernema) or Photorhabdus (Heterorhabditis), causing rapid septicaemia.",
-      "eh": "सत्यापित तथ्य: Xenorhabdus and Photorhabdus — Infective juveniles (IJs) enter insect spiracles/anus and release Xenorhabdus (Steinernema) or Photorhabdus (Heterorhabditis), causing rapid septicaemia.",
-      "sec": "Part I · Horticulture"
+      "a": 2,
+      "ee": "NPV (HaNPV / SlNPV, Baculoviridae) causes 'Wipfelkrankheit' (tree-top disease) where infected caterpillars climb to the shoot apex, liquefy, and hang inverted by their prolegs.",
+      "eh": "NPV (HaNPV / SlNPV) से संक्रमित लार्वा पौधे के शीर्ष पर चढ़कर उल्टे लटक जाते हैं और द्रवित होकर मर जाते हैं।"
     },
     {
       "qe": "What is the unit digit of (32)^85?",
@@ -307,7 +307,7 @@
       "a": 3,
       "ee": "SI = (P × R × T)/100 = (17500 × 9 × 5)/100 = Rs. 7875.",
       "eh": "साधारण ब्याज = (17500 × 9 × 5)/100 = Rs. 7875।",
-      "sec": "Part I · Plant Pathology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is the unit digit of (18)^48?",
@@ -350,24 +350,24 @@
       "sec": "Part I · Plant Pathology"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'About 10 to 100 times higher'?",
-      "qh": "Soil Science के संदर्भ में 'About 10 to 100 times higher' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Cost C2 = Cost B2 + imputed value of family labour (i.e., A2 + FL + rental value of owned land + interest on owned fixed capital); Cost C3 = Cost C2 + 10% \"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"लागत C2 = लागत B2 + पारिवारिक श्रम का आरोपित मूल्य; लागत C3 = लागत C2 + 10% प्रबंधकीय लागत होती है।\"?",
       "oe": [
-        "(25/100) × 350 =",
-        "Cropping Intensity",
-        "Pericarp fused with",
-        "Root and microbial respiration elevate soil air CO2 to ~0.3–3.0% (roughly 10–100× higher than ~0.04% in atmosphere), while O2 drops sli"
+        "Cost C2",
+        "Stubble mulch tillage",
+        "LD50 dose",
+        "Soil texture"
       ],
       "oh": [
-        "(25/100) × 350 =",
-        "Cropping Intensity",
-        "Pericarp fused with",
-        "Root and microbial respiration elevate soil air CO2 to ~0.3–3.0% (roughly 10–100× higher than ~0.04% in atmosphere), while O2 drops sli"
+        "लागत C2",
+        "स्टबल मल्च टिलेज",
+        "LD50 खुराक",
+        "मृदा कणाकार (टेक्सचर)"
       ],
-      "a": 3,
-      "ee": "Verified fact: About 10 to 100 times higher — Root and microbial respiration elevate soil air CO2 to ~0.3–3.0% (roughly 10–100× higher than ~0.04% in atmosphere), while O2 drops slightly to ~18–20%.",
-      "eh": "सत्यापित तथ्य: About 10 to 100 times higher — Root and microbial respiration elevate soil air CO2 to ~0.3–3.0% (roughly 10–100× higher than ~0.04% in atmosphere), while O2 drops slightly to ~18–20%.",
-      "sec": "Part I · Soil Science"
+      "a": 0,
+      "ee": "Verified concept: Cost C2 — Cost C2 = Cost B2 + imputed value of family labour (i.e., A2 + FL + rental value of owned land + interest on owned fixed capital); Cost C3 = Cost C2 + 10% managerial cost.",
+      "eh": "सत्यापित तथ्य: लागत C2 — लागत C2 = लागत B2 + पारिवारिक श्रम का आरोपित मूल्य; लागत C3 = लागत C2 + 10% प्रबंधकीय लागत होती है।"
     },
     {
       "qe": "What is the unit digit of (3)^98?",
@@ -547,7 +547,7 @@
       "a": 2,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 241.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 241।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Simple Interest on Rs. 7500 at 7% per annum for 3 years.",
@@ -567,7 +567,7 @@
       "a": 2,
       "ee": "SI = (P × R × T)/100 = (7500 × 7 × 3)/100 = Rs. 1575.",
       "eh": "साधारण ब्याज = (7500 × 7 × 3)/100 = Rs. 1575।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the average of the five numbers: 33, 37, 41, 45, and 49.",
@@ -587,7 +587,7 @@
       "a": 3,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 41.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 41।",
-      "sec": "Part I · Entomology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the average of the five numbers: 225, 226, 227, 228, and 229.",
@@ -607,7 +607,7 @@
       "a": 2,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 227.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 227।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the average of the five numbers: 237, 242, 247, 252, and 257.",
@@ -627,7 +627,7 @@
       "a": 2,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 247.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 247।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -690,24 +690,24 @@
       "eh": "शाखा मोड़ने (बेंडिंग) से नीचे का पर्ण क्षेत्र बढ़ता है जो प्रकाश संश्लेषण द्वारा लंबे और मोटे फूलों वाले डंठल पैदा करने में मदद करता है।"
     },
     {
-      "qe": "In Plant Physiology, which statement accurately describes 'Stale seedbed'?",
-      "qh": "Plant Physiology के संदर्भ में 'Stale seedbed' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Plant Physiology",
+      "qe": "In the Walkley and Black rapid titration method for estimating Soil Organic Carbon (SOC), the recovery of oxidizable organic carbon is ~77%, and Soil Organic Matter (%) is obtained by multiplying SOC (%) by Bemmelen factor:",
+      "qh": "मृदा जैविक कार्बन (SOC) मापने की वॉक्ले-ब्लैक विधि में मृदा जैविक पदार्थ (SOM %) प्राप्त करने हेतु SOC (%) को किस बेमेलेन गुणांक से गुणा किया जाता है?",
       "oe": [
-        "Eublemma amabilis (white lac predator) and Holcocera pulverea (black lac predator) are the two major lepidopteran predators of lac; Gal",
-        "CRD omits local control (blocking), maximizing error degrees of freedom when experimental units are completely uniform; RBD adds 1-way ",
-        "Stale seedbed flushes and kills early weeds prior to sowing; blind tillage is performed after sowing but before crop emergence.",
-        "Fluchloralin (Basalin) and Trifluralin are dinitroaniline herbicides highly prone to volatilization and photodegradation, requiring imm"
+        "1.724",
+        "2.290",
+        "1.200",
+        "6.250"
       ],
       "oh": [
-        "Eublemma amabilis (white lac predator) and Holcocera pulverea (black lac predator) are the two major lepidopteran predators of lac; Gal",
-        "CRD omits local control (blocking), maximizing error degrees of freedom when experimental units are completely uniform; RBD adds 1-way ",
-        "Stale seedbed flushes and kills early weeds prior to sowing; blind tillage is performed after sowing but before crop emergence.",
-        "Fluchloralin (Basalin) and Trifluralin are dinitroaniline herbicides highly prone to volatilization and photodegradation, requiring imm"
+        "1.724",
+        "2.290",
+        "1.200",
+        "6.250"
       ],
-      "a": 2,
-      "ee": "Verified fact: Stale seedbed — Stale seedbed flushes and kills early weeds prior to sowing; blind tillage is performed after sowing but before crop emergence.",
-      "eh": "सत्यापित तथ्य: Stale seedbed — Stale seedbed flushes and kills early weeds prior to sowing; blind tillage is performed after sowing but before crop emergence.",
-      "sec": "Part I · Plant Physiology"
+      "a": 0,
+      "ee": "Assuming SOM contains ~58% organic carbon, Van Bemmelen factor = 100 / 58 = 1.724; P × 2.29 = P2O5; K × 1.20 = K2O; N × 6.25 = Crude protein.",
+      "eh": "जैविक पदार्थ में ~58% कार्बन मानकर वैन बेमेलेन गुणांक 100/58 = 1.724 होता है (P×2.29 = P2O5, K×1.20 = K2O, N×6.25 = प्रोटीन)।"
     },
     {
       "sec": "Part I · Plant Pathology",
@@ -807,27 +807,27 @@
       "a": 3,
       "ee": "SP = MP × (100 − 15)/100 = 4400 × 85/100 = Rs. 3740.",
       "eh": "विक्रय मूल्य = 4400 × 85/100 = Rs. 3740।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'Fluchloralin'?",
-      "qh": "Soil Science के संदर्भ में 'Fluchloralin' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "Engel's Law of family expenditure, widely tested in agricultural economics, states that as household income increases, the percentage (proportion) of total income spent on food:",
+      "qh": "कृषि अर्थशास्त्र में प्रसिद्ध 'एंजेल का नियम' बताता है कि जैसे-जैसे पारिवारिक आय बढ़ती है, कुल आय में से भोजन पर व्यय होने वाला प्रतिशत (अनुपात):",
       "oe": [
-        "Unlike hemipteran bugs whose beak is a sucking labium, a weevil's rostrum is an elongation of the head carrying tiny biting-chewing man",
-        "Epicotyl (stone) grafting allows rapid, inexpensive mass multiplication of mango (Alphonso, Kesar) during the humid monsoon season in K",
-        "Fluchloralin (Basalin) and Trifluralin are dinitroaniline herbicides highly prone to volatilization and photodegradation, requiring imm",
-        "TZ Test (Left) & Rolled Towel BP Assay"
+        "Increases proportionally",
+        "Decreases progressively",
+        "Remains strictly constant",
+        "First falls then rises"
       ],
       "oh": [
-        "Unlike hemipteran bugs whose beak is a sucking labium, a weevil's rostrum is an elongation of the head carrying tiny biting-chewing man",
-        "Epicotyl (stone) grafting allows rapid, inexpensive mass multiplication of mango (Alphonso, Kesar) during the humid monsoon season in K",
-        "Fluchloralin (Basalin) and Trifluralin are dinitroaniline herbicides highly prone to volatilization and photodegradation, requiring imm",
-        "TZ Test (Left) & Rolled Towel BP Assay"
+        "आनुपातिक रूप से बढ़ता है",
+        "क्रमशः घटता जाता है",
+        "बिल्कुल स्थिर रहता है",
+        "पहले घटकर फिर बढ़ता है"
       ],
-      "a": 2,
-      "ee": "Verified fact: Fluchloralin — Fluchloralin (Basalin) and Trifluralin are dinitroaniline herbicides highly prone to volatilization and photodegradation, requiring immediate soil incorporation (PPI).",
-      "eh": "सत्यापित तथ्य: Fluchloralin — Fluchloralin (Basalin) and Trifluralin are dinitroaniline herbicides highly prone to volatilization and photodegradation, requiring immediate soil incorporation (PPI).",
-      "sec": "Part I · Soil Science"
+      "a": 1,
+      "ee": "Engel's Law (Ernst Engel, 1857): absolute food spending may rise, but the proportion (%) of income spent on food decreases as income rises because food has income elasticity < 1.",
+      "eh": "एंजेल के नियम के अनुसार आय बढ़ने पर भोजन पर कुल खर्च बढ़ सकता है, किंतु कुल आय का प्रतिशत हिस्सा घटता जाता है क्योंकि भोजन की आय लोच < 1 होती है।"
     },
     {
       "sec": "Part I · Entomology",
@@ -987,7 +987,7 @@
       "a": 3,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 60.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 60।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -1027,7 +1027,7 @@
       "a": 3,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 239.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 239।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Person A can complete a field survey in 21 days and Person B can complete it in 42 days. In how many days will they complete it working together?",
@@ -1127,7 +1127,7 @@
       "a": 2,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 54.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 54।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 49 m long and 59 m wide. What is its area (in sq. m)?",
@@ -1167,7 +1167,7 @@
       "a": 2,
       "ee": "SI = (P × R × T)/100 = (10000 × 6 × 4)/100 = Rs. 2400.",
       "eh": "साधारण ब्याज = (10000 × 6 × 4)/100 = Rs. 2400।",
-      "sec": "Part I · Entomology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Simple Interest on Rs. 6000 at 6% per annum for 6 years.",
@@ -1187,7 +1187,7 @@
       "a": 1,
       "ee": "SI = (P × R × T)/100 = (6000 × 6 × 6)/100 = Rs. 2160.",
       "eh": "साधारण ब्याज = (6000 × 6 × 6)/100 = Rs. 2160।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Agronomy",
@@ -1250,24 +1250,24 @@
       "sec": "Part I · Plant Pathology"
     },
     {
-      "qe": "In Plant Physiology, which statement accurately describes 'Moniliform antennae and broad waist'?",
-      "qh": "Plant Physiology के संदर्भ में 'Moniliform antennae and broad waist' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Plant Physiology",
+      "qe": "In transplanted lowland rice cultivation, puddling is performed in standing water primarily to induce which soil physical change?",
+      "qh": "रोपाई वाले निचले धान की खेती में खड़े पानी में पडलिंग (कद्दू करना) मुख्य रूप से किस मृदा भौतिक परिवर्तन को प्रेरित करने के लिए की जाती है?",
       "oe": [
-        "Each letter shifts",
-        "9:7 = Complementary; 9:3:4 = Recessive epistasis (Supplementary); 12:3:1 = Dominant epistasis; 15:1 = Duplicate dominant genes.",
-        "Termites have beaded (moniliform) antennae, broadly joined thorax–abdomen, and two pairs of equal wings; ants have geniculate antennae ",
-        "Stubble mulch tillage undercuts weed roots with sweep/blade implements while keeping crop residues upright on the surface to reduce win"
+        "Macropore expansion and deep leaching",
+        "Aggregate stabilization and faster drainage",
+        "Bulk density reduction and higher aeration",
+        "Aggregate breakdown and reduced percolation"
       ],
       "oh": [
-        "Each letter shifts",
-        "9:7 = Complementary; 9:3:4 = Recessive epistasis (Supplementary); 12:3:1 = Dominant epistasis; 15:1 = Duplicate dominant genes.",
-        "Termites have beaded (moniliform) antennae, broadly joined thorax–abdomen, and two pairs of equal wings; ants have geniculate antennae ",
-        "Stubble mulch tillage undercuts weed roots with sweep/blade implements while keeping crop residues upright on the surface to reduce win"
+        "स्थूल रंध्र विस्तार और गहरा निक्षालन",
+        "मृदा समुच्चय स्थिरीकरण और तेज जल निकास",
+        "स्थूल घनत्व घटना और उच्च वायु संचार",
+        "मृदा समुच्चय टूटना और कम रिसाव"
       ],
-      "a": 2,
-      "ee": "Verified fact: Moniliform antennae and broad waist — Termites have beaded (moniliform) antennae, broadly joined thorax–abdomen, and two pairs of equal wings; ants have geniculate antennae and a narrow petiole.",
-      "eh": "सत्यापित तथ्य: Moniliform antennae and broad waist — Termites have beaded (moniliform) antennae, broadly joined thorax–abdomen, and two pairs of equal wings; ants have geniculate antennae and a narrow petiole.",
-      "sec": "Part I · Plant Physiology"
+      "a": 3,
+      "ee": "Puddling destroys soil aggregates under saturated conditions, lowering hydraulic conductivity and creating an impervious plough pan that cuts percolation losses.",
+      "eh": "पडलिंग संतृप्त अवस्था में मृदा समुच्चय तोड़कर नीचे एक अभेद्य परत बनाती है, जिससे जल रिसाव (Percolation) कम होता है।"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 3200 and sells it at a profit of 18%. What is the selling price?",
@@ -1287,7 +1287,7 @@
       "a": 1,
       "ee": "SP = CP × (100 + 18)/100 = 3200 × 118/100 = Rs. 3776.",
       "eh": "SP = 3200 × 118/100 = Rs. 3776।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 500 and sells it at a profit of 8%. What is the selling price?",
@@ -1307,27 +1307,27 @@
       "a": 3,
       "ee": "SP = CP × (100 + 8)/100 = 500 × 108/100 = Rs. 540.",
       "eh": "SP = 500 × 108/100 = Rs. 540।",
-      "sec": "Part I · Plant Physiology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'Cow horn ash'?",
-      "qh": "Soil Science के संदर्भ में 'Cow horn ash' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "In the Pressure Flow (Mass Flow) hypothesis of phloem translocation proposed by Ernst Munch (1930), sucrose moves from source (leaf) to sink (grain/root) along a gradient of:",
+      "qh": "अर्न्स्ट मुंच (1930) की फ्लोएम स्थानांतरण की दाब प्रवाह परिकल्पना के अनुसार, सुक्रोज स्रोत (पत्ती) से सिंक (दाना/जड़) की ओर किस प्रवणता के सहारे चलता है?",
       "oe": [
-        "(25/100) × 850 =",
-        "PEP carboxylase has ultra-high affinity for HCO3− (CO2) and zero oxygenase activity, pumping high CO2 into bundle sheath cells around R",
-        "Humus in cultivated mineral soils stabilizes at a C:N ratio of 10:1 to 12:1, whereas bacteria are ~5:1, fungi ~10:1, legumes ~20:1, and",
-        "Panchagavya consists of cow dung, cow urine, milk, curd, and ghee—cow horn ash is NOT part of Panchagavya."
+        "Negative xylem tension",
+        "Hydrostatic turgor pressure",
+        "Root capillarity force",
+        "Atmospheric barometric pressure"
       ],
       "oh": [
-        "(25/100) × 850 =",
-        "PEP carboxylase has ultra-high affinity for HCO3− (CO2) and zero oxygenase activity, pumping high CO2 into bundle sheath cells around R",
-        "Humus in cultivated mineral soils stabilizes at a C:N ratio of 10:1 to 12:1, whereas bacteria are ~5:1, fungi ~10:1, legumes ~20:1, and",
-        "Panchagavya consists of cow dung, cow urine, milk, curd, and ghee—cow horn ash is NOT part of Panchagavya."
+        "ऋणात्मक जाइलम तनाव",
+        "द्रवस्थैतिक स्फीति दाब",
+        "जड़ केशिकत्व बल",
+        "वायुमंडलीय बैरोमेट्रिक दाब"
       ],
-      "a": 3,
-      "ee": "Verified fact: Cow horn ash — Panchagavya consists of cow dung, cow urine, milk, curd, and ghee—cow horn ash is NOT part of Panchagavya.",
-      "eh": "सत्यापित तथ्य: Cow horn ash — Panchagavya consists of cow dung, cow urine, milk, curd, and ghee—cow horn ash is NOT part of Panchagavya.",
-      "sec": "Part I · Soil Science"
+      "a": 1,
+      "ee": "Active phloem loading of sucrose at the source lowers Ψw, drawing water from xylem to build high turgor pressure (Ψp); unloading at the sink lowers Ψp, driving bulk mass flow.",
+      "eh": "स्रोत पर सुक्रोज लदान से जल प्रवेश कर उच्च स्फीति दाब बनाता है और सिंक पर सुक्रोज उतरने से दाब घटता है, जिससे द्रवस्थैतिक दाब प्रवणता द्वारा प्रवाह होता है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -1390,7 +1390,7 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A grain merchant buys a seed lot for Rs. 350 and sells it at a profit of 8%. What is the selling price?",
       "qh": "एक बीज व्यापारी Rs. 350 में बीज खरीदकर 8% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
@@ -1611,23 +1611,23 @@
     },
     {
       "sec": "Part II · MS Office & Computer",
-      "qe": "In MS PowerPoint, what is the difference between 'Slide Transition' and 'Animation'?",
-      "qh": "In MS PowerPoint, what is the difference between 'Slide Transition' and 'Animation'?",
+      "qe": "Find the Least Common Multiple (LCM) of 36 and 84.",
+      "qh": "36 और 84 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
       "oe": [
-        "Transition applies to text fonts; Animation applies to printing",
-        "Slide Transition controls the visual effect when moving FROM ONE SLIDE TO THE NEXT, whereas Animation controls motion/entry/exit effects applied to individual objects (text, charts, shapes) WITHIN a slide",
-        "Both terms mean the exact same thing",
-        "Transitions delete hidden slides"
+        "252",
+        "12",
+        "126",
+        "288"
       ],
       "oh": [
-        "Transition applies to text fonts; Animation applies to printing",
-        "Slide Transition controls the visual effect when moving FROM ONE SLIDE TO THE NEXT, whereas Animation controls motion/entry/exit effects applied to individual objects (text, charts, shapes) WITHIN a slide",
-        "Both terms mean the exact same thing",
-        "Transitions delete hidden slides"
+        "252",
+        "12",
+        "126",
+        "288"
       ],
-      "a": 1,
-      "ee": "Transition = slide-to-slide movement; Animation = object-level movement inside a slide.",
-      "eh": "Transition = slide-to-slide movement; Animation = object-level movement inside a slide."
+      "a": 0,
+      "ee": "HCF(36, 84) = 12; LCM = (36 × 84) / 12 = 252.",
+      "eh": "LCM = (36 × 84) / 12 = 252।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 50 m long and 17 m wide. What is its area (in sq. m)?",
@@ -1810,44 +1810,44 @@
       "sec": "Part II · English"
     },
     {
-      "qe": "In Static GK, which statement accurately describes 'Example'?",
-      "qh": "Static GK के संदर्भ में 'Example' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "UN declared 2023",
-        "Maize is sown at a spacing of 60 cm × 20 cm. Calculate the",
-        "✗ I have passed my graduation in 2022. → ✓ I passed",
-        "OFFICE SUITE + E"
-      ],
-      "oh": [
-        "UN declared 2023",
-        "Maize is sown at a spacing of 60 cm × 20 cm. Calculate the",
-        "✗ I have passed my graduation in 2022. → ✓ I passed",
-        "OFFICE SUITE + E"
-      ],
-      "a": 2,
-      "ee": "Verified fact: Example — ✗ I have passed my graduation in 2022. → ✓ I passed",
-      "eh": "सत्यापित तथ्य: Example — ✗ I have passed my graduation in 2022. → ✓ I passed",
-      "sec": "Part II · Static GK"
-    },
-    {
       "sec": "Part II · Static GK",
-      "qe": "[English] Spot the grammatical error:\n(A) One of the newly formed FPOs / (B) in the district / (C) have secured / (D) a ₹1.5 crore warehouse loan. / (E) No error",
-      "qh": "[English] Spot the grammatical error:\n(A) One of the newly formed FPOs / (B) in the district / (C) have secured / (D) a ₹1.5 crore warehouse loan. / (E) No error",
+      "qe": "PM Vishwakarma covers how many traditional artisan trades?",
+      "qh": "PM Vishwakarma covers how many traditional artisan trades?",
       "oe": [
-        "Segment B",
-        "Segment C",
-        "Segment D",
-        "No error"
+        "15 trades",
+        "18 trades",
+        "24 trades",
+        "30 trades"
       ],
       "oh": [
-        "Segment B",
-        "Segment C",
-        "Segment D",
-        "No error"
+        "15 trades",
+        "18 trades",
+        "24 trades",
+        "30 trades"
       ],
       "a": 1,
-      "ee": "'One of the + plural noun' takes a singular verb: 'has secured' instead of 'have secured'.",
-      "eh": "'One of the + plural noun' takes a singular verb: 'has secured' instead of 'have secured'."
+      "ee": "PM Vishwakarma covers 18 trades with ₹1L + ₹2L loans at 5% interest and ₹15,000 toolkit voucher.",
+      "eh": "PM Vishwakarma covers 18 trades with ₹1L + ₹2L loans at 5% interest and ₹15,000 toolkit voucher."
+    },
+    {
+      "qe": "Find the Simple Interest on Rs. 3000 at 7% per annum for 3 years.",
+      "qh": "Rs. 3000 पर 7% वार्षिक ब्याज की दर से 3 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "oe": [
+        "Rs. 580",
+        "Rs. 630",
+        "Rs. 840",
+        "Rs. 750"
+      ],
+      "oh": [
+        "Rs. 580",
+        "Rs. 630",
+        "Rs. 840",
+        "Rs. 750"
+      ],
+      "a": 1,
+      "ee": "SI = (P × R × T)/100 = (3000 × 7 × 3)/100 = Rs. 630.",
+      "eh": "साधारण ब्याज = (3000 × 7 × 3)/100 = Rs. 630।",
+      "sec": "Part II · Static GK"
     },
     {
       "qe": "A sum of Rs. 1820 is divided between Ram and Shyam in the ratio 5 : 9. Find Ram's share.",
@@ -1970,24 +1970,24 @@
       "sec": "Part II · Agri Current Affairs"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "In polity, which statement accurately describes 'Essentiality'?",
-      "qh": "polity के संदर्भ में 'Essentiality' के लिए कौन-सा कथन सही है?",
+      "qe": "An agricultural sprayer is marked at Rs. 2700 and sold at a discount of 15%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 2700 है और इसे 15% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "(1) the plant cannot complete its vegetative or",
-        "Completely ignore the power of 2 ⇒ (b + 1)(c + 1)",
-        "Apply Frustum Vol = (1/3)πh(R² + r² + Rr).",
-        "A newborn Sahiwal calf weighs 25 kg at birth. How much"
+        "Rs. 2265",
+        "Rs. 2295",
+        "Rs. 2625",
+        "Rs. 2335"
       ],
       "oh": [
-        "(1) the plant cannot complete its vegetative or",
-        "Completely ignore the power of 2 ⇒ (b + 1)(c + 1)",
-        "Apply Frustum Vol = (1/3)πh(R² + r² + Rr).",
-        "A newborn Sahiwal calf weighs 25 kg at birth. How much"
+        "Rs. 2265",
+        "Rs. 2295",
+        "Rs. 2625",
+        "Rs. 2335"
       ],
-      "a": 0,
-      "ee": "Verified fact: Essentiality — (1) the plant cannot complete its vegetative or",
-      "eh": "सत्यापित तथ्य: Essentiality — (1) the plant cannot complete its vegetative or"
+      "a": 1,
+      "ee": "SP = MP × (100 − 15)/100 = 2700 × 85/100 = Rs. 2295.",
+      "eh": "विक्रय मूल्य = 2700 × 85/100 = Rs. 2295।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
       "sec": "Part II · Agri Current Affairs",

@@ -191,23 +191,23 @@
     },
     {
       "sec": "Part II · Static GK",
-      "qe": "[GA] Where is the headquarters of the Asian Development Bank (ADB) situated?",
-      "qh": "[GA] Where is the headquarters of the Asian Development Bank (ADB) situated?",
+      "qe": "A rectangular agricultural seed plot is 68 m long and 44 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 68 मीटर और चौड़ाई 44 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Tokyo, Japan",
-        "Singapore",
-        "Mandaluyong (Metro Manila), Philippines",
-        "Seoul, South Korea"
+        "2948 sq. m",
+        "3060 sq. m",
+        "224 sq. m",
+        "2992 sq. m"
       ],
       "oh": [
-        "Tokyo, Japan",
-        "Singapore",
-        "Mandaluyong (Metro Manila), Philippines",
-        "Seoul, South Korea"
+        "2948 sq. m",
+        "3060 sq. m",
+        "224 sq. m",
+        "2992 sq. m"
       ],
-      "a": 2,
-      "ee": "ADB (established 1966) is headquartered in Mandaluyong, Metro Manila, Philippines.",
-      "eh": "ADB (established 1966) is headquartered in Mandaluyong, Metro Manila, Philippines."
+      "a": 3,
+      "ee": "Area of rectangle = Length × Breadth = 68 × 44 = 2992 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 68 × 44 = 2992 वर्ग मीटर।"
     },
     {
       "qe": "In a row of agriculture trainees, Ravi is 36th from the left end and 28th from the right end. How many trainees are in the row?",
@@ -291,23 +291,23 @@
     },
     {
       "sec": "Part II · Agri Current Affairs",
-      "qe": "[ESI] Under the 'Aspirational Districts Programme (ADP)' launched by NITI Aayog in 2018 (covering 112 districts), which theme carries the HIGHEST weightage (30% each alongside Education)?",
-      "qh": "[ESI] Under the 'Aspirational Districts Programme (ADP)' launched by NITI Aayog in 2018 (covering 112 districts), which theme carries the HIGHEST weightage (30% each alongside Education)?",
+      "qe": "Which aggregate is officially known as 'National Income'?",
+      "qh": "Which aggregate is officially known as 'National Income'?",
       "oe": [
-        "Health & Nutrition (30%)",
-        "Financial Inclusion & Skill Development (10%)",
-        "Basic Infrastructure (10%)",
-        "Tourism (5%)"
+        "GDP_MP",
+        "NNP at Factor Cost",
+        "NDP_MP",
+        "Personal Income"
       ],
       "oh": [
-        "Health & Nutrition (30%)",
-        "Financial Inclusion & Skill Development (10%)",
-        "Basic Infrastructure (10%)",
-        "Tourism (5%)"
+        "GDP_MP",
+        "NNP at Factor Cost",
+        "NDP_MP",
+        "Personal Income"
       ],
-      "a": 0,
-      "ee": "ADP weights: Health & Nutrition (30%), Education (30%), Agriculture & Water Resources (20%), Financial Inclusion & Skill Dev (10%), Basic Infrastructure (10%).",
-      "eh": "ADP weights: Health & Nutrition (30%), Education (30%), Agriculture & Water Resources (20%), Financial Inclusion & Skill Dev (10%), Basic Infrastructure (10%)."
+      "a": 1,
+      "ee": "National Income is formally Net National Product at Factor Cost (NNP_FC).",
+      "eh": "National Income is formally Net National Product at Factor Cost (NNP_FC)."
     },
     {
       "qe": "What is 25% of 1700?",
@@ -390,24 +390,24 @@
       "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 37 × 26 = 3848।"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "In the Alkire-Foster Multidimensional Poverty Index (MPI = H x A), what do 'H', 'A', and the standard deprivation cut-off (k) represent?",
-      "qh": "In the Alkire-Foster Multidimensional Poverty Index (MPI = H x A), what do 'H', 'A', and the standard deprivation cut-off (k) represent?",
+      "qe": "Which Indian state has the longest coastline?",
+      "qh": "भारत के किस राज्य की तटरेखा सबसे लंबी है?",
       "oe": [
-        "H = Household income | A = Asset value | k = 50%",
-        "H = Headcount Ratio (incidence of poverty) | A = Intensity of Poverty (average share of weighted deprivations among the poor) | k = 33.33% (one-third weighted deprivation cut-off)",
-        "H = Human Development Index | A = Adult literacy rate | k = 25%",
-        "H = Healthcare spending | A = Annual inflation | k = 60%"
+        "Gujarat",
+        "Andhra Pradesh",
+        "Tamil Nadu",
+        "Maharashtra"
       ],
       "oh": [
-        "H = Household income | A = Asset value | k = 50%",
-        "H = Headcount Ratio (incidence of poverty) | A = Intensity of Poverty (average share of weighted deprivations among the poor) | k = 33.33% (one-third weighted deprivation cut-off)",
-        "H = Human Development Index | A = Adult literacy rate | k = 25%",
-        "H = Healthcare spending | A = Annual inflation | k = 60%"
+        "गुजरात",
+        "आंध्र प्रदेश",
+        "तमिलनाडु",
+        "महाराष्ट्र"
       ],
-      "a": 1,
-      "ee": "MPI = H x A: a household is classified as multidimensionally poor if its weighted deprivation score is >= 33.33% (1/3rd). H is the proportion of poor people; A is their average deprivation intensity.",
-      "eh": "MPI = H x A: a household is classified as multidimensionally poor if its weighted deprivation score is >= 33.33% (1/3rd). H is the proportion of poor people; A is their average deprivation intensity."
+      "a": 0,
+      "ee": "Gujarat has India's longest mainland coastline, stretching roughly 1,600 km.",
+      "eh": "गुजरात की तटरेखा भारत के सभी राज्यों में सबसे लंबी (लगभग 1,600 किमी) है।",
+      "sec": "Part II · Static GK"
     },
     {
       "qe": "Find the next number in the series: 38, 50, 74, 110, 158, ?",
@@ -711,23 +711,23 @@
     },
     {
       "sec": "Part II · Static GK",
-      "qe": "[Computer] In MS Windows, which shortcut immediately locks the computer screen?",
-      "qh": "[Computer] In MS Windows, which shortcut immediately locks the computer screen?",
+      "qe": "What is the unit digit of (32)^29?",
+      "qh": "(32)^29 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "Win + L",
-        "Alt + L",
-        "Shift + L",
-        "Win + D"
+        "6",
+        "7",
+        "2",
+        "0"
       ],
       "oh": [
-        "Win + L",
-        "Alt + L",
-        "Shift + L",
-        "Win + D"
+        "6",
+        "7",
+        "2",
+        "0"
       ],
-      "a": 0,
-      "ee": "Pressing Windows Key + L immediately locks the user session.",
-      "eh": "Pressing Windows Key + L immediately locks the user session."
+      "a": 2,
+      "ee": "Cyclicity of 2 is 4. 29 mod 4 = 1 -> unit digit = 2.",
+      "eh": "इकाई अंक चक्र 4 है -> (32)^29 का इकाई अंक = 2।"
     },
     {
       "qe": "What is 65% of 400?",
@@ -890,24 +890,24 @@
       "eh": "DICGC (wholly owned subsidiary of RBI) insures eligible deposits up to ₹5 lakh per depositor per bank in the same right and capacity."
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "[ESI] Which Constitutional Amendment Act inserted Part IXB ('The Co-operative Societies') and made forming cooperative societies a Fundamental Right under Article 19(1)(c)?",
-      "qh": "[ESI] Which Constitutional Amendment Act inserted Part IXB ('The Co-operative Societies') and made forming cooperative societies a Fundamental Right under Article 19(1)(c)?",
+      "qe": "Find the Simple Interest on Rs. 5500 at 7% per annum for 6 years.",
+      "qh": "Rs. 5500 पर 7% वार्षिक ब्याज की दर से 6 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
-        "73rd Amendment Act",
-        "86th Amendment Act",
-        "97th Amendment Act, 2011",
-        "103rd Amendment Act, 2019"
+        "Rs. 2695",
+        "Rs. 2310",
+        "Rs. 2430",
+        "Rs. 2260"
       ],
       "oh": [
-        "73rd Amendment Act",
-        "86th Amendment Act",
-        "97th Amendment Act, 2011",
-        "103rd Amendment Act, 2019"
+        "Rs. 2695",
+        "Rs. 2310",
+        "Rs. 2430",
+        "Rs. 2260"
       ],
-      "a": 2,
-      "ee": "The 97th Constitutional Amendment Act, 2011 added cooperative societies to Article 19(1)(c), DPSP Article 43B, and Part IXB.",
-      "eh": "The 97th Constitutional Amendment Act, 2011 added cooperative societies to Article 19(1)(c), DPSP Article 43B, and Part IXB."
+      "a": 1,
+      "ee": "SI = (P × R × T)/100 = (5500 × 7 × 6)/100 = Rs. 2310.",
+      "eh": "साधारण ब्याज = (5500 × 7 × 6)/100 = Rs. 2310।",
+      "sec": "Part II · Static GK"
     },
     {
       "qe": "In a certain code language, 'MULCH' is coded as 'RZQHM'. How will 'WATER' be coded in the same language?",
@@ -970,24 +970,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "[English — Cloze] Fill in the blank: 'The regulator issued a ______ directive warning banks against mis-selling complex insurance products to rural borrowers.'",
-      "qh": "[English — Cloze] Fill in the blank: 'The regulator issued a ______ directive warning banks against mis-selling complex insurance products to rural borrowers.'",
+      "qe": "What is the flagship mission aimed at promoting natural farming without synthetic chemical inputs in India?",
+      "qh": "भारत में रासायनिक आदानों के बिना प्राकृतिक खेती को बढ़ावा देने वाला प्रमुख मिशन कौन-सा है?",
       "oe": [
-        "lenient",
-        "stringent",
-        "ambiguous",
-        "trivial"
+        "Operation Green",
+        "Blue Revolution",
+        "National Mission on Natural Farming (NMNF)",
+        "Silver Revolution"
       ],
       "oh": [
-        "lenient",
-        "stringent",
-        "ambiguous",
-        "trivial"
+        "ऑपरेशन ग्रीन",
+        "नीली क्रांति",
+        "राष्ट्रीय प्राकृतिक कृषि मिशन (NMNF)",
+        "रजत क्रांति"
       ],
-      "a": 1,
-      "ee": "'Stringent' (strict/rigorous) matches a regulatory warning designed to halt mis-selling.",
-      "eh": "'Stringent' (strict/rigorous) matches a regulatory warning designed to halt mis-selling."
+      "a": 2,
+      "ee": "NMNF promotes chemical-free, cow-based and bio-input natural farming to restore soil health and reduce input costs.",
+      "eh": "NMNF मृदा स्वास्थ्य सुधारने और लागत घटाने के लिए रसायन-मुक्त प्राकृतिक खेती को प्रोत्साहित करता है।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
       "qe": "Person A can complete a field survey in 15 days and Person B can complete it in 60 days. In how many days will they complete it working together?",

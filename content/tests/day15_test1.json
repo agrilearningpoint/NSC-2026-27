@@ -30,24 +30,24 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes '12.0 cm'?",
-      "qh": "Seed Science के संदर्भ में '12.0 cm' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Which seed vigour test exposes seeds to 40–45°C and ~100% RH for 48–72 hours?",
+      "qh": "कौन सा बीज ओज परीक्षण बीजों को 48–72 घंटे तक 40–45°C और ~100% आर्द्रता में रखता है?",
       "oe": [
-        "Low Constant Temp (103°C for 17 h) for oilseeds/onion;",
-        "Available Water Depth = [(FC − PWP) / 100] × BD × Depth = [(28 − 12) / 100] × 1.50 × 50 = 0.16 × 75 = 12.0 cm (120 mm).",
-        "Pericentric inversion includes the centromere (can change chromosome arm ratio/shape); Paracentric inversion lies entirely within one a",
-        "BD-500 is Horn Manure (buried in winter to stimulate root/soil humus); BD-501 is Horn Silica (buried in summer to boost photosynthesis)"
+        "Cold test",
+        "Accelerated ageing test",
+        "Brick gravel test",
+        "Electrical conductivity test"
       ],
       "oh": [
-        "Low Constant Temp (103°C for 17 h) for oilseeds/onion;",
-        "Available Water Depth = [(FC − PWP) / 100] × BD × Depth = [(28 − 12) / 100] × 1.50 × 50 = 0.16 × 75 = 12.0 cm (120 mm).",
-        "Pericentric inversion includes the centromere (can change chromosome arm ratio/shape); Paracentric inversion lies entirely within one a",
-        "BD-500 is Horn Manure (buried in winter to stimulate root/soil humus); BD-501 is Horn Silica (buried in summer to boost photosynthesis)"
+        "कोल्ड टेस्ट",
+        "त्वरित जरावस्था परीक्षण",
+        "ब्रिक ग्रेवल टेस्ट",
+        "विद्युत चालकता परीक्षण"
       ],
       "a": 1,
-      "ee": "Verified fact: 12.0 cm — Available Water Depth = [(FC − PWP) / 100] × BD × Depth = [(28 − 12) / 100] × 1.50 × 50 = 0.16 × 75 = 12.0 cm (120 mm).",
-      "eh": "सत्यापित तथ्य: 12.0 cm — Available Water Depth = [(FC − PWP) / 100] × BD × Depth = [(28 − 12) / 100] × 1.50 × 50 = 0.16 × 75 = 12.0 cm (120 mm).",
-      "sec": "Part I · Seed Science"
+      "ee": "Accelerated Ageing (AA) test predicts relative storability and carryover potential of seed lots.",
+      "eh": "त्वरित जरावस्था (AA) परीक्षण बीज लॉट की सापेक्ष भंडारण क्षमता का पूर्वानुमान लगाता है।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -170,24 +170,24 @@
       "eh": "इकाई अंक चक्र 4 है -> (13)^96 का इकाई अंक = 1।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "Calculate the Compound Interest on Rs. 7000 at 20% per annum compounded annually for 2 years.",
-      "qh": "Rs. 7000 पर 20% वार्षिक चक्रवृद्धि ब्याज दर से 2 वर्षों का चक्रवृद्धि ब्याज (CI) ज्ञात कीजिए।",
+      "sec": "Part I · Soil Science",
+      "qe": "Which soil order in USDA Soil Taxonomy represents the most extensive black cotton soils (Vertisols) of central and southern India known for shrink-swell properties?",
+      "qh": "USDA मृदा वर्गीकरण में कौन-सा मृदा गण मध्य व दक्षिण भारत की काली कपास मिट्टी को दर्शाता है, जो सिकुड़ने-फैलने (shrink-swell) के गुण के लिए जानी जाती है?",
       "oe": [
-        "Rs. 2800",
-        "Rs. 3055",
-        "Rs. 3130",
-        "Rs. 3080"
+        "Alfisols",
+        "Aridisols",
+        "Inceptisols",
+        "Vertisols"
       ],
       "oh": [
-        "Rs. 2800",
-        "Rs. 3055",
-        "Rs. 3130",
-        "Rs. 3080"
+        "एल्फीसोल्स (Alfisols)",
+        "एरिडीसोल्स (Aridisols)",
+        "इन्सेप्टीसोल्स (Inceptisols)",
+        "वर्टीसोल्स (Vertisols)"
       ],
       "a": 3,
-      "ee": "A = 7000 × (1 + 20/100)^2 = Rs. 10080; CI = A − P = Rs. 3080.",
-      "eh": "मिश्रधन = Rs. 10080; चक्रवृद्धि ब्याज = 10080 − 7000 = Rs. 3080।"
+      "ee": "Vertisols are rich in 2:1 expanding clay mineral montmorillonite, causing deep cracks during dry seasons and swelling when wet.",
+      "eh": "वर्टीसोल्स में 2:1 विस्तारशील क्ले खनिज मॉन्टमोरिलोनाइट अधिक होता है, जिससे सूखे में गहरी दरारें पड़ती हैं और भीगने पर मृदा फूलती है।"
     },
     {
       "sec": "Part I · Soil Science",
@@ -230,24 +230,24 @@
       "eh": "आँवला (~600-750 मिग्रा/100 ग्रा) बारबाडोस चेरी के बाद विटामिन-C का सबसे समृद्ध स्रोत है; NA-7, चकैया व फ्रांसिस इसकी प्रमुख किस्में हैं।"
     },
     {
-      "sec": "Part I · Agronomy",
-      "qe": "Find the average of the five numbers: 125, 129, 133, 137, and 141.",
-      "qh": "पाँच संख्याओं 125, 129, 133, 137 और 141 का औसत ज्ञात कीजिए।",
+      "sec": "Part I · Soil Science",
+      "qe": "Which amendment is most commonly recommended for the reclamation of sodic (alkali) soils with Exchangeable Sodium Percentage (ESP) greater than 15?",
+      "qh": "15 से अधिक विनिमयशील सोडियम प्रतिशत (ESP) वाली क्षारीय (Sodic/Alkali) मृदाओं के सुधार हेतु सामान्यतः किस मृदा सुधारक की अनुशंसा की जाती है?",
       "oe": [
-        "137",
-        "141",
-        "129",
-        "133"
+        "Gypsum (CaSO4·2H2O)",
+        "Agricultural lime (CaCO3)",
+        "Single super phosphate",
+        "Potassium chloride"
       ],
       "oh": [
-        "137",
-        "141",
-        "129",
-        "133"
+        "जिप्सम (CaSO4·2H2O)",
+        "कृषि चूना (CaCO3)",
+        "सिंगल सुपर फॉस्फेट",
+        "पोटैशियम क्लोराइड"
       ],
-      "a": 3,
-      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 133.",
-      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 133।"
+      "a": 0,
+      "ee": "Gypsum supplies soluble Ca2+ ions that displace Na+ from the clay exchange complex; the resulting Na2SO4 is leached out with irrigation water.",
+      "eh": "जिप्सम घुलनशील Ca2+ आयन प्रदान करता है जो क्ले संकुल से Na+ आयनों को विस्थापित कर देते हैं, और बना हुआ Na2SO4 सिंचाई के पानी से धुलकर नीचे चला जाता है।"
     },
     {
       "sec": "Part I · Soil Science",
@@ -350,64 +350,64 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'NAA 200 ppm in October'?",
-      "qh": "Soil Science के संदर्भ में 'NAA 200 ppm in October' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "The average particle density of normal mineral agricultural soil is:",
+      "qh": "सामान्य खनिज कृषि मृदा का औसत कण घनत्व (Particle Density) कितना होता है?",
       "oe": [
-        "A seed develops",
-        "Water splitting and plastoquinone (PQ) translocation pump H+ into the thylakoid lumen (acidifying it to pH ~5); H+ efflux back to the s",
-        "Spraying NAA @ 200 ppm during October (flower bud differentiation) followed by single deblossoming at bud burst significantly reduces m",
-        "BD-500 is Horn Manure (buried in winter to stimulate root/soil humus); BD-501 is Horn Silica (buried in summer to boost photosynthesis)"
+        "1.33 g/cm³",
+        "2.65 g/cm³",
+        "3.45 g/cm³",
+        "1.95 g/cm³"
       ],
       "oh": [
-        "A seed develops",
-        "Water splitting and plastoquinone (PQ) translocation pump H+ into the thylakoid lumen (acidifying it to pH ~5); H+ efflux back to the s",
-        "Spraying NAA @ 200 ppm during October (flower bud differentiation) followed by single deblossoming at bud burst significantly reduces m",
-        "BD-500 is Horn Manure (buried in winter to stimulate root/soil humus); BD-501 is Horn Silica (buried in summer to boost photosynthesis)"
+        "1.33 g/cm³",
+        "2.65 g/cm³",
+        "3.45 g/cm³",
+        "1.95 g/cm³"
       ],
-      "a": 2,
-      "ee": "Verified fact: NAA 200 ppm in October — Spraying NAA @ 200 ppm during October (flower bud differentiation) followed by single deblossoming at bud burst significantly reduces malformation.",
-      "eh": "सत्यापित तथ्य: NAA 200 ppm in October — Spraying NAA @ 200 ppm during October (flower bud differentiation) followed by single deblossoming at bud burst significantly reduces malformation.",
-      "sec": "Part I · Soil Science"
+      "a": 1,
+      "ee": "Particle density averages 2.65 g/cm³ (quartz density), while bulk density averages 1.33 g/cm³.",
+      "eh": "मृदा का औसत कण घनत्व 2.65 g/cm³ तथा स्थूल घनत्व 1.33 g/cm³ होता है।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "A sum of Rs. 1200 is divided between Ram and Shyam in the ratio 3 : 5. Find Ram's share.",
-      "qh": "Rs. 1200 की राशि को राम और श्याम के बीच 3 : 5 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
+      "sec": "Part I · Soil Science",
+      "qe": "Which soil nutrient is essential for biological nitrogen fixation as a component of the nitrogenase enzyme complex along with molybdenum?",
+      "qh": "मोलिब्डेनम के साथ नाइट्रोजिनेज एंजाइम संकुल के घटक के रूप में जैविक नाइट्रोजन स्थिरीकरण के लिए कौन-सा पोषक तत्व आवश्यक है?",
       "oe": [
-        "Rs. 750",
-        "Rs. 600",
-        "Rs. 450",
-        "Rs. 300"
+        "Potassium (K)",
+        "Iron (Fe)",
+        "Sodium (Na)",
+        "Silicon (Si)"
       ],
       "oh": [
-        "Rs. 750",
-        "Rs. 600",
-        "Rs. 450",
-        "Rs. 300"
+        "पोटैशियम (K)",
+        "लोहा (Fe)",
+        "सोडियम (Na)",
+        "सिलिकॉन (Si)"
       ],
-      "a": 2,
-      "ee": "Ram's share = (3/(3+5)) × 1200 = Rs. 450.",
-      "eh": "राम का हिस्सा = (3/8) × 1200 = Rs. 450।"
+      "a": 1,
+      "ee": "The nitrogenase enzyme contains a Mo-Fe protein (dinitrogenase) and an Fe protein (dinitrogenase reductase), making both Fe and Mo essential.",
+      "eh": "नाइट्रोजिनेज एंजाइम में Mo-Fe प्रोटीन तथा Fe प्रोटीन होते हैं, इसलिए जैविक नाइट्रोजन स्थिरीकरण के लिए लोहा (Fe) और मोलिब्डेनम (Mo) दोनों आवश्यक हैं।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "Find the Simple Interest on Rs. 3000 at 12% per annum for 3 years.",
-      "qh": "Rs. 3000 पर 12% वार्षिक ब्याज की दर से 3 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "sec": "Part I · Soil Science",
+      "qe": "Which cation exchange capacity (CEC) range is typical for kaolinite, a 1:1 non-expanding clay mineral?",
+      "qh": "केओलिनाइट (एक 1:1 अविस्तारशील क्ले खनिज) की विशिष्ट धनायन विनिमय क्षमता (CEC) कितनी होती है?",
       "oe": [
-        "Rs. 1080",
-        "Rs. 1440",
-        "Rs. 1200",
-        "Rs. 1030"
+        "80–150 cmol(p+)/kg",
+        "40–60 cmol(p+)/kg",
+        "3–15 cmol(p+)/kg",
+        "200–300 cmol(p+)/kg"
       ],
       "oh": [
-        "Rs. 1080",
-        "Rs. 1440",
-        "Rs. 1200",
-        "Rs. 1030"
+        "80–150 cmol(p+)/kg",
+        "40–60 cmol(p+)/kg",
+        "3–15 cmol(p+)/kg",
+        "200–300 cmol(p+)/kg"
       ],
-      "a": 0,
-      "ee": "SI = (P × R × T)/100 = (3000 × 12 × 3)/100 = Rs. 1080.",
-      "eh": "साधारण ब्याज = (3000 × 12 × 3)/100 = Rs. 1080।"
+      "a": 2,
+      "ee": "Kaolinite has a low CEC of 3–15 cmol(p+)/kg due to little isomorphous substitution, unlike montmorillonite (80–150 cmol/kg).",
+      "eh": "न्यून समआकृतिक प्रतिस्थापन के कारण केओलिनाइट की CEC केवल 3–15 cmol(p+)/kg होती है, जबकि मॉन्टमोरिलोनाइट की 80–150 cmol/kg होती है।"
     },
     {
       "qe": "According to BIS/FCO standards, the maximum permissible biuret content in urea for foliar spraying on crops is:",
@@ -430,24 +430,24 @@
       "sec": "Part I · Soil Science"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'CK-60A'?",
-      "qh": "Seed Science के संदर्भ में 'CK-60A' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Which precooling technique is fastest and most suitable for leafy vegetables with a high surface-area-to-volume ratio (such as lettuce and spinach)?",
+      "qh": "Which precooling technique is fastest and most suitable for leafy vegetables with a high surface-area-to-volume ratio (such as lettuce and spinach)?",
       "oe": [
-        "Green mirid bug (Cyrtorhinus lividipennis) tracks BPH populations closely; a ratio of 1 mirid bug per 2–5 BPH often eliminates the need",
-        "Water splitting and plastoquinone (PQ) translocation pump H+ into the thylakoid lumen (acidifying it to pH ~5); H+ efflux back to the s",
-        "Kaolin reflects incoming solar radiation (higher albedo), reducing leaf temperature and vapor pressure deficit without blocking CO2 ent",
-        "CSH-1 = CK-60A (Combine Kafir-60A) × IS-84; released in 1964 as India's first sorghum hybrid."
+        "Room cooling in ambient warehouses",
+        "Vacuum cooling",
+        "Top-icing with crushed brine blocks",
+        "Solar shade-net drying"
       ],
       "oh": [
-        "Green mirid bug (Cyrtorhinus lividipennis) tracks BPH populations closely; a ratio of 1 mirid bug per 2–5 BPH often eliminates the need",
-        "Water splitting and plastoquinone (PQ) translocation pump H+ into the thylakoid lumen (acidifying it to pH ~5); H+ efflux back to the s",
-        "Kaolin reflects incoming solar radiation (higher albedo), reducing leaf temperature and vapor pressure deficit without blocking CO2 ent",
-        "CSH-1 = CK-60A (Combine Kafir-60A) × IS-84; released in 1964 as India's first sorghum hybrid."
+        "Room cooling in ambient warehouses",
+        "Vacuum cooling",
+        "Top-icing with crushed brine blocks",
+        "Solar shade-net drying"
       ],
-      "a": 3,
-      "ee": "Verified fact: CK-60A — CSH-1 = CK-60A (Combine Kafir-60A) × IS-84; released in 1964 as India's first sorghum hybrid.",
-      "eh": "सत्यापित तथ्य: CK-60A — CSH-1 = CK-60A (Combine Kafir-60A) × IS-84; released in 1964 as India's first sorghum hybrid.",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Vacuum cooling lowers ambient pressure so free surface water evaporates rapidly, cooling high surface-to-volume leafy greens uniformly in 20-30 minutes.",
+      "eh": "Vacuum cooling lowers ambient pressure so free surface water evaporates rapidly, cooling high surface-to-volume leafy greens uniformly in 20-30 minutes."
     },
     {
       "sec": "Part I · Soil Science",
@@ -471,23 +471,23 @@
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "In Agronomy, which statement accurately describes 'Seed'?",
-      "qh": "Agronomy के संदर्भ में 'Seed' के लिए कौन-सा कथन सही है?",
+      "qe": "What is the unit digit of (22)^50?",
+      "qh": "(22)^50 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "(20/100) × 550 =",
-        "Banana Bunchy Top Virus (BBTV) is persistently transmitted by banana aphid (Pentalonia nigronervosa) and causes classic Morse-code stre",
-        "National Seeds",
-        "100% genetically pure"
+        "2",
+        "4",
+        "0",
+        "5"
       ],
       "oh": [
-        "(20/100) × 550 =",
-        "Banana Bunchy Top Virus (BBTV) is persistently transmitted by banana aphid (Pentalonia nigronervosa) and causes classic Morse-code stre",
-        "National Seeds",
-        "100% genetically pure"
+        "2",
+        "4",
+        "0",
+        "5"
       ],
-      "a": 3,
-      "ee": "Verified fact: Seed — 100% genetically pure",
-      "eh": "सत्यापित तथ्य: Seed — 100% genetically pure"
+      "a": 1,
+      "ee": "Cyclicity of 2 is 4. 50 mod 4 = 2 -> unit digit = 4.",
+      "eh": "इकाई अंक चक्र 4 है -> (22)^50 का इकाई अंक = 4।"
     },
     {
       "sec": "Part I · Soil Science",

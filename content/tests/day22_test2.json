@@ -371,23 +371,23 @@
     },
     {
       "sec": "Part II · MS Office & Computer",
-      "qe": "What is the key difference between 'HTTP' and 'HTTPS'?",
-      "qh": "What is the key difference between 'HTTP' and 'HTTPS'?",
+      "qe": "Which shortcut checks spelling and grammar in MS Word?",
+      "qh": "MS Word में स्पेलिंग और ग्रामर जाँचने की शॉर्टकट कुंजी कौन सी है?",
       "oe": [
-        "HTTPS layers HTTP over TLS/SSL encryption (Port 443) with digital certificates to authenticate servers and encrypt data in transit, whereas HTTP (Port 80) sends plaintext",
-        "HTTPS is only for government websites",
-        "HTTP uses RSA while HTTPS uses plaintext",
-        "There is no security difference"
+        "F5",
+        "F7",
+        "F9",
+        "F11"
       ],
       "oh": [
-        "HTTPS layers HTTP over TLS/SSL encryption (Port 443) with digital certificates to authenticate servers and encrypt data in transit, whereas HTTP (Port 80) sends plaintext",
-        "HTTPS is only for government websites",
-        "HTTP uses RSA while HTTPS uses plaintext",
-        "There is no security difference"
+        "F5",
+        "F7",
+        "F9",
+        "F11"
       ],
-      "a": 0,
-      "ee": "HTTPS = HTTP + TLS/SSL, providing confidentiality, integrity, and server authentication via CA-issued certificates.",
-      "eh": "HTTPS = HTTP + TLS/SSL, providing confidentiality, integrity, and server authentication via CA-issued certificates."
+      "a": 1,
+      "ee": "F7 launches the Spelling & Grammar check tool.",
+      "eh": "F7 स्पेलिंग और ग्रामर चेक खोलती है।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 49 m long and 37 m wide. What is its area (in sq. m)?",

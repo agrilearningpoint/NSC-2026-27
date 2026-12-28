@@ -67,7 +67,7 @@
       "a": 2,
       "ee": "HCF(36, 60) = 12; LCM = (36 × 60) / 12 = 180.",
       "eh": "LCM = (36 × 60) / 12 = 180।",
-      "sec": "Part I · Genetics & Breeding"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Evaluate the algebraic expression: (45 + 3)² − (45 − 3)².",
@@ -127,7 +127,7 @@
       "a": 0,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 75.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 75।",
-      "sec": "Part I · Plant Physiology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 90 m long and 56 m wide. What is its area (in sq. m)?",
@@ -150,24 +150,24 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Inhibiting mitotic spindle microtubule formation'?",
-      "qh": "Agronomy के संदर्भ में 'Inhibiting mitotic spindle microtubule formation' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "To induce off-season flowering and regulate biennial bearing in commercial mango orchards (e.g., Dashehari, Alphonso), soil drenching is practiced with:",
+      "qh": "व्यावसायिक आम के बागों में एकांतर फलन नियंत्रित करने और नियमित पुष्पन प्रेरित करने हेतु मृदा में किस वृद्धि नियामक का प्रयोग किया जाता है?",
       "oe": [
-        "High cytokinin:auxin induces caulogenesis (shoot differentiation); high auxin:cytokinin induces rhizogenesis (rooting); balanced ratio ",
-        ".docx is Word, .xlsx is",
-        "(15/100) × 250 = 37",
-        "Colchicine binds tubulin dimers, preventing spindle fiber assembly at metaphase; replicated sister chromatids separate but fail to move"
+        "Paclobutrazol",
+        "Naphthalene acetic acid",
+        "Gibberellic acid",
+        "2,4-Dichlorophenoxyacetic acid"
       ],
       "oh": [
-        "High cytokinin:auxin induces caulogenesis (shoot differentiation); high auxin:cytokinin induces rhizogenesis (rooting); balanced ratio ",
-        ".docx is Word, .xlsx is",
-        "(15/100) × 250 = 37",
-        "Colchicine binds tubulin dimers, preventing spindle fiber assembly at metaphase; replicated sister chromatids separate but fail to move"
+        "पैक्लोब्यूट्राज़ोल",
+        "नेफ्थलीन एसिटिक अम्ल",
+        "जिबरेलिक अम्ल",
+        "2,4-डाइक्लोरोफेनॉक्सीएसिटिक अम्ल"
       ],
-      "a": 3,
-      "ee": "Verified fact: Inhibiting mitotic spindle microtubule formation — Colchicine binds tubulin dimers, preventing spindle fiber assembly at metaphase; replicated sister chromatids separate but fail to move to poles, doubling chromosome number.",
-      "eh": "सत्यापित तथ्य: Inhibiting mitotic spindle microtubule formation — Colchicine binds tubulin dimers, preventing spindle fiber assembly at metaphase; replicated sister chromatids separate but fail to move to poles, doubling chromosome number.",
-      "sec": "Part I · Agronomy"
+      "a": 0,
+      "ee": "Paclobutrazol (Cultar) inhibits gibberellin biosynthesis, restricting vegetative flush and promoting uniform floral induction in alternate-bearing mangoes.",
+      "eh": "पैक्लोब्यूट्राज़ोल जिबरेलिन संश्लेषण रोककर वानस्पतिक वृद्धि सीमित करता है और आम में नियमित पुष्पन प्रेरित करता है।"
     },
     {
       "sec": "Part I · Plant Physiology",
@@ -227,7 +227,7 @@
       "a": 3,
       "ee": "A = 14000 × (1 + 10/100)^2 = Rs. 16940; CI = A − P = Rs. 2940.",
       "eh": "मिश्रधन = Rs. 16940; चक्रवृद्धि ब्याज = 16940 − 14000 = Rs. 2940।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A sum of Rs. 3290 is divided between Ram and Shyam in the ratio 5 : 9. Find Ram's share.",
@@ -247,7 +247,7 @@
       "a": 3,
       "ee": "Ram's share = (5/(5+9)) × 3290 = Rs. 1175.",
       "eh": "राम का हिस्सा = (5/14) × 3290 = Rs. 1175।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is 35% of 1100?",
@@ -327,7 +327,7 @@
       "a": 3,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 45.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 45।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Soil Science",
@@ -367,7 +367,7 @@
       "a": 0,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 21.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 21।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Genetics & Breeding",
@@ -390,24 +390,24 @@
       "eh": "एंजेल के नियम के अनुसार आय बढ़ने पर भोजन पर कुल खर्च बढ़ सकता है, किंतु कुल आय का प्रतिशत हिस्सा घटता जाता है क्योंकि भोजन की आय लोच < 1 होती है।"
     },
     {
-      "qe": "In Entomology, which statement accurately describes 'sentence'?",
-      "qh": "Entomology के संदर्भ में 'sentence' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Entomology",
+      "qe": "A rectangular agricultural seed plot is 53 m long and 10 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 53 मीटर और चौड़ाई 10 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "In C4 plants, PEP carboxylase fixes CO2 into 4-carbon oxaloacetate (OAA) in mesophyll cells (which lack RuBisCO); malate/aspartate move",
-        ".docx is Word, .xlsx is",
-        "Stale seedbed flushes and kills early weeds prior to sowing; blind tillage is performed after sowing but before crop emergence.",
-        "→ Ans: Neither of"
+        "530 sq. m",
+        "583 sq. m",
+        "126 sq. m",
+        "520 sq. m"
       ],
       "oh": [
-        "In C4 plants, PEP carboxylase fixes CO2 into 4-carbon oxaloacetate (OAA) in mesophyll cells (which lack RuBisCO); malate/aspartate move",
-        ".docx is Word, .xlsx is",
-        "Stale seedbed flushes and kills early weeds prior to sowing; blind tillage is performed after sowing but before crop emergence.",
-        "→ Ans: Neither of"
+        "530 sq. m",
+        "583 sq. m",
+        "126 sq. m",
+        "520 sq. m"
       ],
-      "a": 3,
-      "ee": "Verified fact: sentence — → Ans: Neither of",
-      "eh": "सत्यापित तथ्य: sentence — → Ans: Neither of",
-      "sec": "Part I · Entomology"
+      "a": 0,
+      "ee": "Area of rectangle = Length × Breadth = 53 × 10 = 530 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 53 × 10 = 530 वर्ग मीटर।"
     },
     {
       "qe": "What is the unit digit of (22)^94?",

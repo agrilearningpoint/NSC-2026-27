@@ -170,24 +170,24 @@
       "eh": "1600 × 40/100 = 640।"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Precipitate Ca2+ and Mg2+, raising SAR'?",
-      "qh": "Seed Science के संदर्भ में 'Precipitate Ca2+ and Mg2+, raising SAR' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Which instrument measures global shortwave solar radiation?",
+      "qh": "Which instrument measures global shortwave solar radiation?",
       "oe": [
-        "(25/100) × 350 =",
-        "Excess CO3²⁻ and HCO3⁻ precipitate Ca2+ and Mg2+ as insoluble carbonates, increasing the relative proportion of Na+ (SAR) and inducing ",
-        "Veneer grafting is the commercial standard for mango in North India; softwood grafting (Wedge) is preferred in Western/South India and ",
-        "Cyperus rotundus is a perennial sedge (solid triangular stem) of family Cyperaceae; grasses belong to Poaceae (hollow cylindrical stem)"
+        "Anemometer",
+        "Pyranometer",
+        "Barometer",
+        "Tensiometer"
       ],
       "oh": [
-        "(25/100) × 350 =",
-        "Excess CO3²⁻ and HCO3⁻ precipitate Ca2+ and Mg2+ as insoluble carbonates, increasing the relative proportion of Na+ (SAR) and inducing ",
-        "Veneer grafting is the commercial standard for mango in North India; softwood grafting (Wedge) is preferred in Western/South India and ",
-        "Cyperus rotundus is a perennial sedge (solid triangular stem) of family Cyperaceae; grasses belong to Poaceae (hollow cylindrical stem)"
+        "Anemometer",
+        "Pyranometer",
+        "Barometer",
+        "Tensiometer"
       ],
       "a": 1,
-      "ee": "Verified fact: Precipitate Ca2+ and Mg2+, raising SAR — Excess CO3²⁻ and HCO3⁻ precipitate Ca2+ and Mg2+ as insoluble carbonates, increasing the relative proportion of Na+ (SAR) and inducing sodicity.",
-      "eh": "सत्यापित तथ्य: Precipitate Ca2+ and Mg2+, raising SAR — Excess CO3²⁻ and HCO3⁻ precipitate Ca2+ and Mg2+ as insoluble carbonates, increasing the relative proportion of Na+ (SAR) and inducing sodicity.",
-      "sec": "Part I · Seed Science"
+      "ee": "Pyranometer measures direct + diffuse shortwave solar radiation.",
+      "eh": "Pyranometer measures direct + diffuse shortwave solar radiation."
     },
     {
       "sec": "Part I · Seed Science",
@@ -231,23 +231,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Recessive epistasis'?",
-      "qh": "Seed Science के संदर्भ में 'Recessive epistasis' के लिए कौन-सा कथन सही है?",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Pea?",
+      "qh": "मटर के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
       "oe": [
-        "Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of allel",
-        "A rotavator (rotary tiller) driven by tractor PTO pulverizes soil, incorporates crop residue/green manure, and prepares a ready seedbed",
-        "Each letter shifts +1",
-        "Heteroptera have hemelytra (leathery basal corium + membranous apical zone) overlapping flat on the back with a prominent triangular sc"
+        "65%",
+        "60%",
+        "75%",
+        "70%"
       ],
       "oh": [
-        "Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of allel",
-        "A rotavator (rotary tiller) driven by tractor PTO pulverizes soil, incorporates crop residue/green manure, and prepares a ready seedbed",
-        "Each letter shifts +1",
-        "Heteroptera have hemelytra (leathery basal corium + membranous apical zone) overlapping flat on the back with a prominent triangular sc"
+        "65%",
+        "60%",
+        "75%",
+        "70%"
       ],
-      "a": 0,
-      "ee": "Verified fact: Recessive epistasis — Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of alleles at the second locus.",
-      "eh": "सत्यापित तथ्य: Recessive epistasis — Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of alleles at the second locus."
+      "a": 2,
+      "ee": "Under IMSCS, certified Pea seed requires at least 75% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित मटर बीज के लिए न्यूनतम 75% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -270,7 +270,7 @@
       "eh": "60-day dry period maximizes udder regeneration and next-lactation yield."
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A grain merchant buys a seed lot for Rs. 2650 and sells it at a profit of 20%. What is the selling price?",
       "qh": "एक बीज व्यापारी Rs. 2650 में बीज खरीदकर 20% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
@@ -310,24 +310,24 @@
       "sec": "Part I · Plant Physiology"
     },
     {
-      "qe": "In Plant Pathology, which statement accurately describes 'Caryopsis'?",
-      "qh": "Plant Pathology के संदर्भ में 'Caryopsis' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Plant Pathology",
+      "qe": "Bordeaux mixture, the first commercial fungicide, was discovered by Millardet (1885) using:",
+      "qh": "प्रथम व्यावसायिक कवकनाशी बोर्डो मिश्रण की खोज मिलार्डेट (1885) ने किनसे की थी?",
       "oe": [
-        "(30/100) × 400 =",
-        "The Australian Vedalia ladybird beetle (Rodolia cardinalis) imported by Albert Koebele completely suppressed Icerya purchasi within 18 ",
-        "Pericarp fused with",
-        "Echinochloa crus-galli (barnyard grass) mimics rice seedlings; Phalaris minor and Avena fatua are mimicry weeds of wheat."
+        "Copper sulphate + Lime + Water",
+        "Sulphur + Lime + Water",
+        "Zinc sulphate + Urea",
+        "Mercury + Talc"
       ],
       "oh": [
-        "(30/100) × 400 =",
-        "The Australian Vedalia ladybird beetle (Rodolia cardinalis) imported by Albert Koebele completely suppressed Icerya purchasi within 18 ",
-        "Pericarp fused with",
-        "Echinochloa crus-galli (barnyard grass) mimics rice seedlings; Phalaris minor and Avena fatua are mimicry weeds of wheat."
+        "कॉपर सल्फेट + चूना + पानी",
+        "सल्फर + चूना + पानी",
+        "जिंक सल्फेट + यूरिया",
+        "पारा + टैल्क"
       ],
-      "a": 2,
-      "ee": "Verified fact: Caryopsis — Pericarp fused with",
-      "eh": "सत्यापित तथ्य: Caryopsis — Pericarp fused with",
-      "sec": "Part I · Plant Pathology"
+      "a": 0,
+      "ee": "Bordeaux mixture (CuSO4 : CaO : Water) was discovered against downy mildew of grape.",
+      "eh": "बोर्डो मिश्रण (नीला थोथा + चूना + पानी) अंगूर के मृदुरोमिल आसिता रोग हेतु खोजा गया।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -350,7 +350,7 @@
       "eh": "आयत का क्षेत्रफल = 85 × 16 = 1360 वर्ग मीटर।"
     },
     {
-      "sec": "Part I · Agronomy",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the average of the five numbers: 194, 199, 204, 209, and 214.",
       "qh": "पाँच संख्याओं 194, 199, 204, 209 और 214 का औसत ज्ञात कीजिए।",
       "oe": [
@@ -390,7 +390,7 @@
       "eh": "Anadromous = Sea → Freshwater to spawn (Hilsa, Salmon). Catadromous = Freshwater → Sea to spawn (Freshwater Eel, Anguilla)."
     },
     {
-      "sec": "Part I · Soil Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A grain merchant buys a seed lot for Rs. 2350 and sells it at a profit of 22%. What is the selling price?",
       "qh": "एक बीज व्यापारी Rs. 2350 में बीज खरीदकर 22% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [

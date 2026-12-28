@@ -30,44 +30,44 @@
       "eh": "3100 × 35/100 = 1085।"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'Zero tillage'?",
-      "qh": "Soil Science के संदर्भ में 'Zero tillage' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "Black cotton soils (Vertisols) swell when wet and crack deeply when dry due to:",
+      "qh": "काली कपास मिट्टी (वर्टिसोल) गीली होने पर फूलती है और सूखने पर दरारें पड़ती हैं, जिसका कारण है:",
       "oe": [
-        "Zero tillage (No-till) avoids all primary tillage and opens only a narrow slit for seed placement; minimum tillage reduces passes but d",
-        "UN declared 2023",
-        "1    (b) 1:2:1    (c) 9:3:3:1    (d)",
-        "Ginning % = (Weight of lint / Weight of seed cotton) × 100, typically 30–35% in G. hirsutum (up to 38–42% in some desi types)."
+        "Kaolinite clay",
+        "Montmorillonite clay",
+        "Illite clay",
+        "Chlorite clay"
       ],
       "oh": [
-        "Zero tillage (No-till) avoids all primary tillage and opens only a narrow slit for seed placement; minimum tillage reduces passes but d",
-        "UN declared 2023",
-        "1    (b) 1:2:1    (c) 9:3:3:1    (d)",
-        "Ginning % = (Weight of lint / Weight of seed cotton) × 100, typically 30–35% in G. hirsutum (up to 38–42% in some desi types)."
-      ],
-      "a": 0,
-      "ee": "Verified fact: Zero tillage — Zero tillage (No-till) avoids all primary tillage and opens only a narrow slit for seed placement; minimum tillage reduces passes but does not eliminate primary tillage completely.",
-      "eh": "सत्यापित तथ्य: Zero tillage — Zero tillage (No-till) avoids all primary tillage and opens only a narrow slit for seed placement; minimum tillage reduces passes but does not eliminate primary tillage completely.",
-      "sec": "Part I · Soil Science"
-    },
-    {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Stefan-Boltzmann Law'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Stefan-Boltzmann Law' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "Male gamete (n) +",
-        "Total radiant energy emitted by a black",
-        "3, 7, 12, 18, 25, ?",
-        "Check sign carefully: (x−1/x) = k ⇒ x²+1/x² = k² + 2"
-      ],
-      "oh": [
-        "Male gamete (n) +",
-        "Total radiant energy emitted by a black",
-        "3, 7, 12, 18, 25, ?",
-        "Check sign carefully: (x−1/x) = k ⇒ x²+1/x² = k² + 2"
+        "काओलिनाइट क्ले",
+        "मॉन्टमोरिलोनाइट क्ले",
+        "इलाइट क्ले",
+        "क्लोराइट क्ले"
       ],
       "a": 1,
-      "ee": "Verified fact: Stefan-Boltzmann Law — Total radiant energy emitted by a black",
-      "eh": "सत्यापित तथ्य: Stefan-Boltzmann Law — Total radiant energy emitted by a black",
-      "sec": "Part I · Seed Science"
+      "ee": "2:1 expanding-type Montmorillonite clay gives Vertisols high CEC and self-mulching cracks.",
+      "eh": "2:1 विस्तारशील मॉन्टमोरिलोनाइट क्ले के कारण काली मिट्टी में गहरी दरारें पड़ती हैं।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Pearl Millet (Hybrid)?",
+      "qh": "संकर बाजरा के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
+      "oe": [
+        "60%",
+        "75%",
+        "65%",
+        "70%"
+      ],
+      "oh": [
+        "60%",
+        "75%",
+        "65%",
+        "70%"
+      ],
+      "a": 1,
+      "ee": "Under IMSCS, certified Pearl Millet (Hybrid) seed requires at least 75% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित संकर बाजरा बीज के लिए न्यूनतम 75% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
     },
     {
       "qe": "Which insect order includes butterflies and moths, whose larval stage (caterpillar) has chewing mouthparts?",
@@ -90,7 +90,7 @@
       "sec": "Part I · Entomology"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the average of the five numbers: 165, 167, 169, 171, and 173.",
       "qh": "पाँच संख्याओं 165, 167, 169, 171 और 173 का औसत ज्ञात कीजिए।",
       "oe": [
@@ -251,23 +251,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Repeated vegetative cutting back to vM3'?",
-      "qh": "Seed Science के संदर्भ में 'Repeated vegetative cutting back to vM3' के लिए कौन-सा कथन सही है?",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Mustard / Rapeseed?",
+      "qh": "सरसों / राई के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
       "oe": [
-        "In clonal crops, irradiated buds form mericlinal/sectorial chimeras; serial vegetative propagation (vM1 -> vM2 -> vM3) isolates solid h",
-        "Zeatin is the first natural cytokinin isolated from immature maize endosperm (Letham, 1963); Kinetin was first isolated artificially fr",
-        "(25/100) × 1100 =",
-        "IMSCS prescribes"
+        "50 m",
+        "3 m",
+        "10 m",
+        "100 m"
       ],
       "oh": [
-        "In clonal crops, irradiated buds form mericlinal/sectorial chimeras; serial vegetative propagation (vM1 -> vM2 -> vM3) isolates solid h",
-        "Zeatin is the first natural cytokinin isolated from immature maize endosperm (Letham, 1963); Kinetin was first isolated artificially fr",
-        "(25/100) × 1100 =",
-        "IMSCS prescribes"
+        "50 m",
+        "3 m",
+        "10 m",
+        "100 m"
       ],
-      "a": 0,
-      "ee": "Verified fact: Repeated vegetative cutting back to vM3 — In clonal crops, irradiated buds form mericlinal/sectorial chimeras; serial vegetative propagation (vM1 -> vM2 -> vM3) isolates solid homohistont mutant shoots.",
-      "eh": "सत्यापित तथ्य: Repeated vegetative cutting back to vM3 — In clonal crops, irradiated buds form mericlinal/sectorial chimeras; serial vegetative propagation (vM1 -> vM2 -> vM3) isolates solid homohistont mutant shoots."
+      "a": 3,
+      "ee": "IMSCS prescribes 100 m isolation for Foundation seed and 50 m for Certified seed of Mustard / Rapeseed.",
+      "eh": "सरसों / राई में आधार बीज के लिए 100 m और प्रमाणित बीज के लिए 50 m पृथक्करण दूरी निर्धारित है।"
     },
     {
       "sec": "Part I · Genetics & Breeding",
@@ -311,23 +311,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Discard inferior crosses before heavy work'?",
-      "qh": "Seed Science के संदर्भ में 'Discard inferior crosses before heavy work' के लिए कौन-सा कथन सही है?",
+      "qe": "The 'Training and Visit (T&V) System' of agricultural extension — characterized by a single line of command, fortnightly training of Village Extension Workers, and fixed visit schedules to Contact Farmers — was developed by:",
+      "qh": "The 'Training and Visit (T&V) System' of agricultural extension — characterized by a single line of command, fortnightly training of Village Extension Workers, and fixed visit schedules to Contact Farmers — was developed by:",
       "oe": [
-        "Early generation testing identifies superior cross combinations in F2/F3 so breeders can discard poor crosses early and focus pedigree",
-        "Female mosquitoes have 6 stylets: labrum-epipharynx, hypopharynx, 2 mandibles, and 2 maxillae; male mosquitoes lack functional mandible",
-        "Shut-down point in the short run occurs where Price = minimum Average Variable Cost (AVC). Fixed costs are sunk in the short run, so co",
-        "Sum of parts = 7; P"
+        "M.S. Swaminathan (1966)",
+        "Daniel Benor (World Bank, 1974)",
+        "Spencer Hatch (1921)",
+        "F.L. Brayne (1920)"
       ],
       "oh": [
-        "Early generation testing identifies superior cross combinations in F2/F3 so breeders can discard poor crosses early and focus pedigree",
-        "Female mosquitoes have 6 stylets: labrum-epipharynx, hypopharynx, 2 mandibles, and 2 maxillae; male mosquitoes lack functional mandible",
-        "Shut-down point in the short run occurs where Price = minimum Average Variable Cost (AVC). Fixed costs are sunk in the short run, so co",
-        "Sum of parts = 7; P"
+        "M.S. Swaminathan (1966)",
+        "Daniel Benor (World Bank, 1974)",
+        "Spencer Hatch (1921)",
+        "F.L. Brayne (1920)"
       ],
-      "a": 0,
-      "ee": "Verified fact: Discard inferior crosses before heavy work — Early generation testing identifies superior cross combinations in F2/F3 so breeders can discard poor crosses early and focus pedigree effort on promising populations.",
-      "eh": "सत्यापित तथ्य: Discard inferior crosses before heavy work — Early generation testing identifies superior cross combinations in F2/F3 so breeders can discard poor crosses early and focus pedigree effort on promising populations."
+      "a": 1,
+      "ee": "Daniel Benor formulated the World Bank-assisted T&V system (first piloted in India in 1974 in Rajasthan Canal and Chambal command areas) to professionalize field extension.",
+      "eh": "Daniel Benor formulated the World Bank-assisted T&V system (first piloted in India in 1974 in Rajasthan Canal and Chambal command areas) to professionalize field extension."
     },
     {
       "qe": "Dead heart in vegetative stage and white earhead in reproductive stage of rice are classic symptoms of:",
@@ -350,24 +350,24 @@
       "sec": "Part I · Entomology"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'R.V. Gupta Committee'?",
-      "qh": "Agronomy के संदर्भ में 'R.V. Gupta Committee' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "The Land Equivalent Ratio (LER) greater than 1.0 in intercropping indicates:",
+      "qh": "अंतरफसली खेती में 1.0 से अधिक भूमि समतुल्य अनुपात (LER) क्या दर्शाता है?",
       "oe": [
-        "KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations (model scheme drafted by NABARD). In 2019, KCC was extende",
-        "2023 was celebrated globally as the International Year of Millets (IYM 2023); India branded millets as 'Shree Anna'.",
-        "Linear Programming (developed by George Dantzig, 1947; Simplex method) optimizes a linear objective function (e.g., max gross margin) s",
-        "Consecutive differences"
+        "Yield disadvantage",
+        "Yield advantage over sole crop",
+        "Equal yield to monocrop",
+        "Complete crop failure"
       ],
       "oh": [
-        "KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations (model scheme drafted by NABARD). In 2019, KCC was extende",
-        "2023 was celebrated globally as the International Year of Millets (IYM 2023); India branded millets as 'Shree Anna'.",
-        "Linear Programming (developed by George Dantzig, 1947; Simplex method) optimizes a linear objective function (e.g., max gross margin) s",
-        "Consecutive differences"
+        "उपज हानि",
+        "एकल फसल से अधिक उपज लाभ",
+        "एकल फसल के बराबर उपज",
+        "फसल विफलता"
       ],
-      "a": 0,
-      "ee": "Verified fact: R.V. Gupta Committee — KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations (model scheme drafted by NABARD). In 2019, KCC was extended to animal husbandry and fisheries farmers.",
-      "eh": "सत्यापित तथ्य: R.V. Gupta Committee — KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations (model scheme drafted by NABARD). In 2019, KCC was extended to animal husbandry and fisheries farmers.",
-      "sec": "Part I · Agronomy"
+      "a": 1,
+      "ee": "LER > 1.0 signifies higher biological efficiency and yield advantage of intercropping.",
+      "eh": "1.0 से अधिक LER अंतरफसली खेती में अधिक जैविक दक्षता व उपज लाभ को दर्शाता है।"
     },
     {
       "sec": "Part I · Agri Econ / Ext / Engg",
@@ -390,7 +390,7 @@
       "eh": "सत्यापित तथ्य: हरितलवक, परॉक्सीसोम, माइटोकॉन्ड्रिया — प्रकाश-श्वसन (C2 चक्र) क्रमिक रूप से हरितलवक -> परॉक्सीसोम -> माइटोकॉन्ड्रिया में संपन्न होता है, जहाँ माइटोकॉन्ड्रिया में CO2 मुक्त होती है।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A sum of Rs. 495 is divided between Ram and Shyam in the ratio 3 : 8. Find Ram's share.",
       "qh": "Rs. 495 की राशि को राम और श्याम के बीच 3 : 8 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
       "oe": [
@@ -450,44 +450,44 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "[ARD] Which essential plant nutrient is classified as 'immobile' inside the plant phloem, causing deficiency symptoms (chlorosis/dieback) to appear FIRST on the youngest emerging terminal leaves?",
-      "qh": "[ARD] Which essential plant nutrient is classified as 'immobile' inside the plant phloem, causing deficiency symptoms (chlorosis/dieback) to appear FIRST on the youngest emerging terminal leaves?",
+      "qe": "Under Pradhan Mantri Fasal Bima Yojana (PMFBY), what is the uniform premium rate payable by farmers for Kharif crops?",
+      "qh": "प्रधानमंत्री फसल बीमा योजना (PMFBY) में खरीफ फसलों के लिए किसानों द्वारा देय एकसमान प्रीमियम दर क्या है?",
       "oe": [
-        "Nitrogen",
-        "Phosphorus",
-        "Calcium (and Boron)",
-        "Magnesium"
+        "1.5%",
+        "5%",
+        "2%",
+        "10%"
       ],
       "oh": [
-        "Nitrogen",
-        "Phosphorus",
-        "Calcium (and Boron)",
-        "Magnesium"
+        "1.5%",
+        "5%",
+        "2%",
+        "10%"
       ],
       "a": 2,
-      "ee": "Calcium and Boron are phloem-immobile, so their deficiency strikes growing tips and youngest leaves first; N, P, K, and Mg are mobile (older leaves first).",
-      "eh": "Calcium and Boron are phloem-immobile, so their deficiency strikes growing tips and youngest leaves first; N, P, K, and Mg are mobile (older leaves first)."
+      "ee": "PMFBY farmer premiums are 2% for Kharif, 1.5% for Rabi, and 5% for annual commercial/horticultural crops.",
+      "eh": "PMFBY में खरीफ के लिए 2%, रबी के लिए 1.5% और बागवानी/वाणिज्यिक फसलों के लिए 5% प्रीमियम तय है।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
       "sec": "Part II · Agri Current Affairs",
-      "qe": "[ARD] Which breed of buffalo is native to Gujarat, known for its sickle-shaped horns and high butterfat content (~7.5%–8%)?",
-      "qh": "[ARD] Which breed of buffalo is native to Gujarat, known for its sickle-shaped horns and high butterfat content (~7.5%–8%)?",
+      "qe": "Which Indian state shares the longest international border with Bangladesh, and which river forms the India–Nepal western boundary?",
+      "qh": "कौन सा भारतीय राज्य बांग्लादेश के साथ सबसे लंबी सीमा साझा करता है और भारत-नेपाल पश्चिमी सीमा कौन सी नदी बनाती है?",
       "oe": [
-        "Murrah",
-        "Surti",
-        "Mehsana",
-        "Nili-Ravi"
+        "Assam; Gandak",
+        "West Bengal; Kali (Sharda)",
+        "Tripura; Kosi",
+        "Meghalaya; Teesta"
       ],
       "oh": [
-        "Murrah",
-        "Surti",
-        "Mehsana",
-        "Nili-Ravi"
+        "असम; गंडक",
+        "पश्चिम बंगाल; काली (शारदा)",
+        "त्रिपुरा; कोसी",
+        "मेघालय; तीस्ता"
       ],
       "a": 1,
-      "ee": "Surti (from Kaira/Baroda, Gujarat) has characteristic sickle-shaped flat horns and high milk fat content.",
-      "eh": "Surti (from Kaira/Baroda, Gujarat) has characteristic sickle-shaped flat horns and high milk fat content."
+      "ee": "West Bengal shares the longest border (~2,217 km) with Bangladesh; the Kali (Sharda/Mahakali) river forms India's western border with Nepal.",
+      "eh": "पश्चिम बंगाल बांग्लादेश से सबसे लंबी सीमा (~2,217 किमी) बनाता है तथा काली (शारदा) नदी भारत-नेपाल पश्चिमी सीमा बनाती है।"
     },
     {
       "sec": "Part II · MS Office & Computer",

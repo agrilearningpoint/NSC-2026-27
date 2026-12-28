@@ -50,44 +50,44 @@
       "eh": "मिर्च में थ्रिप्स से पत्तियाँ ऊपर की ओर मुड़ती हैं, जबकि पीली मकड़ी (माइट) से पत्तियाँ नीचे की ओर मुड़ती हैं और डंठल लंबे हो जाते हैं।"
     },
     {
-      "qe": "In Entomology, which statement accurately describes 'Transmits shortwave sunlight and traps longwave heat'?",
-      "qh": "Entomology के संदर्भ में 'Transmits shortwave sunlight and traps longwave heat' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Entomology",
+      "qe": "Which stored-grain pest is an internal feeder of whole wheat and rice grains with a prominent snout?",
+      "qh": "कौन सा भंडारण कीट लंबी सूंड के साथ साबुत गेहूँ व चावल के दानों के भीतर भोजन करता है?",
       "oe": [
-        "SELF & CROSS-POLLI",
-        "Clear polyethylene creates a greenhouse effect by transmitting shortwave solar radiation directly to the soil surface while trapping ou",
-        "Epigeal = Hypocotyl |",
-        "Consecutive differences"
+        "Sitophilus oryzae (Rice weevil)",
+        "Tribolium castaneum",
+        "Oryzaephilus surinamensis",
+        "Corcyra cephalonica"
       ],
       "oh": [
-        "SELF & CROSS-POLLI",
-        "Clear polyethylene creates a greenhouse effect by transmitting shortwave solar radiation directly to the soil surface while trapping ou",
-        "Epigeal = Hypocotyl |",
-        "Consecutive differences"
+        "सिटोफिलस ओराइजी (चावल घुन)",
+        "ट्राइबोलियम कैस्टेनियम",
+        "ओराइजेफिलस सुरिनामेंसिस",
+        "कोरसायरा सिफैलोनिका"
       ],
-      "a": 1,
-      "ee": "Verified fact: Transmits shortwave sunlight and traps longwave heat — Clear polyethylene creates a greenhouse effect by transmitting shortwave solar radiation directly to the soil surface while trapping outgoing longwave heat and moisture.",
-      "eh": "सत्यापित तथ्य: Transmits shortwave sunlight and traps longwave heat — Clear polyethylene creates a greenhouse effect by transmitting shortwave solar radiation directly to the soil surface while trapping outgoing longwave heat and moisture.",
-      "sec": "Part I · Entomology"
+      "a": 0,
+      "ee": "Rice weevil (Sitophilus oryzae) is a primary internal feeder; Tribolium is a secondary feeder.",
+      "eh": "चावल घुन (सिटोफिलस ओराइजी) प्रमुख आंतरिक भंडारण कीट है।"
     },
     {
       "sec": "Part I · Agri Econ / Ext / Engg",
-      "qe": "Which of the following statements accurately describes 'Mollisols' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'मॉलीसोल्स' के बारे में कौन-सा कथन सही है?",
+      "qe": "Krishi Vigyan Kendra (KVK) — the first one in India — was established in 1974 at:",
+      "qh": "भारत का प्रथम कृषि विज्ञान केंद्र (KVK) वर्ष 1974 में कहाँ स्थापित किया गया था?",
       "oe": [
-        "Mollisols (found in Uttarakhand Terai and temperate grasslands) have dark fertile Mollic epipedons; Oxisols are heavily weathered tropical s",
-        "Spo11 (a topoisomerase-like endonuclease) creates programmed double-strand breaks that initiate homologous recombination in meiosis.",
-        "Leaf Colour Chart (LCC, developed by IRRI) matches leaf greenness visually (4-panel/6-panel); SPAD meter measures chlorophyll digitally.",
-        "Diapause is neurohormonally programmed in advance by token stimuli (especially photoperiod/day length) before adverse weather arrives, and r"
+        "Puducherry",
+        "Pantnagar",
+        "Ludhiana",
+        "Karnal"
       ],
       "oh": [
-        "मॉलीसोल्स (तराई व प्रेयरी घास मैदान) गहरे, जैविक-समृद्ध व सर्वाधिक उपजाऊ मृदा गण हैं।",
-        "Spo11 एंडोन्यूक्लिएज अर्धसूत्री विभाजन में क्रॉसिंग ओवर शुरू करने हेतु DNA में नियंत्रित द्वि-तंतु कट लगाता है।",
-        "लीफ कलर चार्ट (LCC) पत्ती के हरेपन की रंग पट्टिका से तुलना करता है, जबकि स्पैड मीटर डिजिटल क्लोरोफिल रीडिंग देता है।",
-        "डायपॉज प्रतिकूल मौसम आने से पहले ही दीप्तिकाल जैसे संकेत उद्दीपनों से हार्मोन द्वारा पूर्व-निर्धारित होता है और तुरंत नहीं टूटता।"
+        "पुडुचेरी",
+        "पंतनगर",
+        "लुधियाना",
+        "करनाल"
       ],
       "a": 0,
-      "ee": "Mollisols: Mollisols (found in Uttarakhand Terai and temperate grasslands) have dark fertile Mollic epipedons; Oxisols are heavily weathered tropical soils; Aridisols are desert soils; Ultisols are strongly leached acid soils.",
-      "eh": "मॉलीसोल्स: मॉलीसोल्स (तराई व प्रेयरी घास मैदान) गहरे, जैविक-समृद्ध व सर्वाधिक उपजाऊ मृदा गण हैं।"
+      "ee": "First KVK was set up in 1974 at Puducherry under TNAU based on Mohan Singh Mehta Committee.",
+      "eh": "मोहन सिंह मेहता समिति की सिफारिश पर प्रथम KVK 1974 में पुडुचेरी में स्थापित हुआ।"
     },
     {
       "sec": "Part I · Plant Physiology",
@@ -130,23 +130,23 @@
       "eh": "Rabindranath Tagore launched Sriniketan (1921, aided by L.K. Elmhirst); Albert Mayer led the Etawah Pilot Project (1948, UP), which became the direct blueprint for India's Community Development Programme (1952)."
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'Aonla and bael'?",
-      "qh": "Soil Science के संदर्भ में 'Aonla and bael' के लिए कौन-सा कथन सही है?",
+      "qe": "Black cotton soils (Regur) belong primarily to which USDA soil order?",
+      "qh": "काली कपास मिट्टी (रेगुर) मुख्य रूप से किस USDA मृदा गण से संबंधित है?",
       "oe": [
-        "3:3:1: Independent",
-        "IMSCS prescribes 3 m",
-        "Patch budding is commercial for thick-barked fruits like aonla, bael, jackfruit, walnut, and pecan; T-budding (shield budding) is stand",
-        "Olsen's method uses 0.5 M NaHCO3 (pH 8.5) for neutral/alkaline/calcareous soils; Bray & Kurtz No. 1 (0.03 N NH4F + 0.025 N HCl) is used"
+        "Ultisols",
+        "Histosols",
+        "Vertisols",
+        "Entisols"
       ],
       "oh": [
-        "3:3:1: Independent",
-        "IMSCS prescribes 3 m",
-        "Patch budding is commercial for thick-barked fruits like aonla, bael, jackfruit, walnut, and pecan; T-budding (shield budding) is stand",
-        "Olsen's method uses 0.5 M NaHCO3 (pH 8.5) for neutral/alkaline/calcareous soils; Bray & Kurtz No. 1 (0.03 N NH4F + 0.025 N HCl) is used"
+        "अल्टीसोल",
+        "हिस्टोसोल",
+        "वर्टीसोल",
+        "एन्टीसोल"
       ],
       "a": 2,
-      "ee": "Verified fact: Aonla and bael — Patch budding is commercial for thick-barked fruits like aonla, bael, jackfruit, walnut, and pecan; T-budding (shield budding) is standard for citrus, rose, ber, peach, and plum.",
-      "eh": "सत्यापित तथ्य: Aonla and bael — Patch budding is commercial for thick-barked fruits like aonla, bael, jackfruit, walnut, and pecan; T-budding (shield budding) is standard for citrus, rose, ber, peach, and plum.",
+      "ee": "Vertisols are rich in swelling 2:1 clay (montmorillonite), causing deep cracks in dry season.",
+      "eh": "वर्टीसोल में फूलने वाली मोंटमोरिलोनाइट मृत्तिका होती है, जिससे सूखे में गहरी दरारें पड़ती हैं।",
       "sec": "Part I · Soil Science"
     },
     {
@@ -310,24 +310,24 @@
       "sec": "Part I · Plant Pathology"
     },
     {
-      "sec": "Part I · Agronomy",
-      "qe": "Find the average of the five numbers: 81, 84, 87, 90, and 93.",
-      "qh": "पाँच संख्याओं 81, 84, 87, 90 और 93 का औसत ज्ञात कीजिए।",
+      "sec": "Part I · Plant Pathology",
+      "qe": "Which bacterial pathogen causes 'citrus canker' characterized by raised corky lesions with yellow halos on leaves and fruits?",
+      "qh": "पत्तियों व फलों पर पीले घेरे युक्त उभरे कॉर्की धब्बों वाला 'सिट्रस कैंकर' किस जीवाणु से होता है?",
       "oe": [
-        "87",
-        "90",
-        "84",
-        "93"
+        "Pseudomonas syringae",
+        "Ralstonia solanacearum",
+        "Agrobacterium tumefaciens",
+        "Xanthomonas citri subsp. citri"
       ],
       "oh": [
-        "87",
-        "90",
-        "84",
-        "93"
+        "स्यूडोमोनास सिरिंजी",
+        "रैल्स्टोनिया सोलेनेसियरम",
+        "एग्रोबैक्टीरियम ट्यूमेफेसिएंस",
+        "जैंथोमोनास सिट्राई उपप्रजाति सिट्राई"
       ],
-      "a": 0,
-      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 87.",
-      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 87।"
+      "a": 3,
+      "ee": "Xanthomonas citri subsp. citri enters through stomata and wounds (often aggravated by citrus leaf miner) and spreads via wind-blown rain.",
+      "eh": "जैंथोमोनास सिट्राई रंध्रों और लीफ माइनर के घावों से प्रवेश करता है तथा हवा के साथ वर्षा की बौछारों से फैलता है।"
     },
     {
       "sec": "Part I · Plant Pathology",
@@ -390,24 +390,24 @@
       "eh": "फाइटोप्लाज्मा (पूर्व नाम MLO) कोशिका-भित्ति-रहित, फ्लोएम-निवासी व टेट्रासाइक्लिन-संवेदनशील जीव हैं जो तिल फाइलोडी व बैंगन लिटिल लीफ करते हैं।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "An agricultural sprayer is marked at Rs. 1200 and sold at a discount of 10%. Find its selling price.",
-      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 1200 है और इसे 10% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
+      "sec": "Part I · Plant Pathology",
+      "qe": "Bordeaux mixture, the historic protective fungicide discovered by Millardet, consists of which ingredients?",
+      "qh": "मिलार्डेट द्वारा खोजा गया ऐतिहासिक सुरक्षात्मक कवकनाशी 'बोर्डो मिश्रण' किन घटकों से बनता है?",
       "oe": [
-        "Rs. 1120",
-        "Rs. 1050",
-        "Rs. 1080",
-        "Rs. 1150"
+        "Copper sulphate, quick lime, and water",
+        "Zinc sulphate, urea, and water",
+        "Sulphur powder, kerosene, and soap",
+        "Mercuric chloride, lime, and ash"
       ],
       "oh": [
-        "Rs. 1120",
-        "Rs. 1050",
-        "Rs. 1080",
-        "Rs. 1150"
+        "कॉपर सल्फेट (नीला थोथा), कली चूना और पानी",
+        "जिंक सल्फेट, यूरिया और पानी",
+        "गंधक चूर्ण, मिट्टी तेल और साबुन",
+        "मर्क्यूरिक क्लोराइड, चूना और राख"
       ],
-      "a": 2,
-      "ee": "SP = MP × (100 − 10)/100 = 1200 × 90/100 = Rs. 1080.",
-      "eh": "विक्रय मूल्य = 1200 × 90/100 = Rs. 1080।"
+      "a": 0,
+      "ee": "Standard 5:5:50 Bordeaux mixture contains 5 lb copper sulphate, 5 lb quicklime, and 50 gallons water; lime neutralizes excess copper to prevent phytotoxicity.",
+      "eh": "मानक बोर्डो मिश्रण में कॉपर सल्फेट, बुझा/कली चूना और पानी होता है; चूना अतिरिक्त तांबे की अम्लता को निष्क्रिय कर पौधे को जलने से बचाता है।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -450,24 +450,24 @@
       "eh": "रिज लाइन्स उन बिंदुओं को जोड़ती हैं जहाँ एक आदान का MPP शून्य (MRTS = 0 या ∞) होता है और आर्थिक क्षेत्र की सीमा बनाती हैं।"
     },
     {
-      "qe": "In Plant Pathology, which statement accurately describes 'About 10 to 100 times higher'?",
-      "qh": "Plant Pathology के संदर्भ में 'About 10 to 100 times higher' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Plant Pathology",
+      "qe": "Which flagship ICAR frontline extension project launched in 1979 on ICAR's Golden Jubilee directly transferred proven farm technologies to 50,000 small and marginal farm families?",
+      "qh": "1979 में ICAR की स्वर्ण जयंती पर प्रारंभ किस प्रमुख अग्रिम पंक्ति प्रसार परियोजना ने 50,000 लघु व सीमांत किसान परिवारों को सीधे कृषि तकनीक पहुँचाई?",
       "oe": [
-        "Crop loans up to Rs 3 lakh are offered at 7% p.a. (with interest subvention to banks), plus a 3% Prompt Repayment Incentive (PRI) for t",
-        "Root and microbial respiration elevate soil air CO2 to ~0.3–3.0% (roughly 10–100× higher than ~0.04% in atmosphere), while O2 drops sli",
-        "Cropping Intensity =",
-        "F7 launches the Spelling"
+        "Operational Research Project",
+        "National Demonstration Project",
+        "Lab-to-Land Programme (LLP)",
+        "Institution-Village Linkage"
       ],
       "oh": [
-        "Crop loans up to Rs 3 lakh are offered at 7% p.a. (with interest subvention to banks), plus a 3% Prompt Repayment Incentive (PRI) for t",
-        "Root and microbial respiration elevate soil air CO2 to ~0.3–3.0% (roughly 10–100× higher than ~0.04% in atmosphere), while O2 drops sli",
-        "Cropping Intensity =",
-        "F7 launches the Spelling"
+        "परिचालन अनुसंधान परियोजना",
+        "राष्ट्रीय प्रदर्शन परियोजना",
+        "प्रयोगशाला से खेत कार्यक्रम (LLP)",
+        "संस्थान-ग्राम संपर्क कार्यक्रम"
       ],
-      "a": 1,
-      "ee": "Verified fact: About 10 to 100 times higher — Root and microbial respiration elevate soil air CO2 to ~0.3–3.0% (roughly 10–100× higher than ~0.04% in atmosphere), while O2 drops slightly to ~18–20%.",
-      "eh": "सत्यापित तथ्य: About 10 to 100 times higher — Root and microbial respiration elevate soil air CO2 to ~0.3–3.0% (roughly 10–100× higher than ~0.04% in atmosphere), while O2 drops slightly to ~18–20%.",
-      "sec": "Part I · Plant Pathology"
+      "a": 2,
+      "ee": "Lab-to-Land Programme (1979) marked ICAR's Golden Jubilee (1929-1979); National Demonstration began in 1964, ORP in 1974-75, and IVLP in 1995.",
+      "eh": "ICAR की स्वर्ण जयंती पर 1979 में प्रारंभ प्रयोगशाला से खेत (Lab-to-Land) कार्यक्रम ने 50,000 छोटे किसान परिवारों तक तकनीक पहुँचाई।"
     },
     {
       "sec": "Part I · Agronomy",

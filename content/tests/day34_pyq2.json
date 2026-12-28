@@ -51,23 +51,23 @@
     },
     {
       "sec": "Part II · Agri Current Affairs",
-      "qe": "[Quant] If 10 men finish a work in 12 days, in how many days will 15 men finish the same work?",
-      "qh": "[Quant] If 10 men finish a work in 12 days, in how many days will 15 men finish the same work?",
+      "qe": "Find the average of the five numbers: 52, 57, 62, 67, and 72.",
+      "qh": "पाँच संख्याओं 52, 57, 62, 67 और 72 का औसत ज्ञात कीजिए।",
       "oe": [
-        "7 days",
-        "8 days",
-        "9 days",
-        "10 days"
+        "67",
+        "72",
+        "62",
+        "57"
       ],
       "oh": [
-        "7 days",
-        "8 days",
-        "9 days",
-        "10 days"
+        "67",
+        "72",
+        "62",
+        "57"
       ],
-      "a": 1,
-      "ee": "M₁D₁ = M₂D₂ ⇒ 10 × 12 = 15 × D₂ ⇒ D₂ = 8 days.",
-      "eh": "M₁D₁ = M₂D₂ ⇒ 10 × 12 = 15 × D₂ ⇒ D₂ = 8 days."
+      "a": 2,
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 62.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 62।"
     },
     {
       "sec": "Part II · Static GK",
@@ -391,23 +391,23 @@
     },
     {
       "sec": "Part II · MS Office & Computer",
-      "qe": "In breeding, which statement accurately describes 'Isopleth'?",
-      "qh": "breeding के संदर्भ में 'Isopleth' के लिए कौन-सा कथन सही है?",
+      "qe": "In wheat agronomy, the 'FIRB (Furrow Irrigated Raised Bed)' planting system saves 25-30% irrigation water and reduces lodging mainly because:",
+      "qh": "गेहूँ शस्य विज्ञान में 'FIRB (नाली सिंचित उठी क्यारी)' बुवाई प्रणाली 25-30% सिंचाई जल बचाती है और फसल गिरना रोकती है क्योंकि:",
       "oe": [
-        "Equal depth/value (e.g., water table)  |",
-        "Art 21 Life, Art 21A Free Education 6–",
-        "How many grams of Carbendazim 50% WP are needed to",
-        "r = a/(2√3), R"
+        "Water flows only in narrow furrows between beds",
+        "Seeds are sown 12 cm deep inside wet furrows",
+        "Surface soil is puddled tightly before sowing",
+        "Row spacing is widened to 60 cm uniformly"
       ],
       "oh": [
-        "Equal depth/value (e.g., water table)  |",
-        "Art 21 Life, Art 21A Free Education 6–",
-        "How many grams of Carbendazim 50% WP are needed to",
-        "r = a/(2√3), R"
+        "जल केवल क्यारियों के बीच संकरी नालियों में बहता है",
+        "बीज गीली नालियों में 12 सेमी गहरे बोए जाते हैं",
+        "बुवाई से पहले ऊपरी मृदा की सख्त पडलिंग होती है",
+        "कतार दूरी एक समान 60 सेमी रखी जाती है"
       ],
       "a": 0,
-      "ee": "Verified fact: Isopleth — Equal depth/value (e.g., water table)  |",
-      "eh": "सत्यापित तथ्य: Isopleth — Equal depth/value (e.g., water table)  |"
+      "ee": "FIRB sows 2-3 rows of wheat atop 37-40 cm raised beds while irrigation runs solely in furrows, reducing evaporative surface, crusting, and Phalaris minor infestation.",
+      "eh": "FIRB में 2-3 कतारें उठी क्यारियों पर बोई जाती हैं और सिंचाई केवल नालियों में होती है, जिससे जल बचत, कम पपड़ी और कम फसल गिरना मिलता है।"
     },
     {
       "qe": "Find the Least Common Multiple (LCM) of 105 and 126.",
@@ -651,23 +651,23 @@
     },
     {
       "sec": "Part II · Agri Current Affairs",
-      "qe": "Find the average of the five numbers: 52, 57, 62, 67, and 72.",
-      "qh": "पाँच संख्याओं 52, 57, 62, 67 और 72 का औसत ज्ञात कीजिए।",
+      "qe": "What is 25% of 3300?",
+      "qh": "3300 का 25% कितना होगा?",
       "oe": [
-        "67",
-        "72",
-        "62",
-        "57"
+        "840",
+        "805",
+        "825",
+        "860"
       ],
       "oh": [
-        "67",
-        "72",
-        "62",
-        "57"
+        "840",
+        "805",
+        "825",
+        "860"
       ],
       "a": 2,
-      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 62.",
-      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 62।"
+      "ee": "25% of 3300 = (25/100) × 3300 = 825.",
+      "eh": "3300 × 25/100 = 825।"
     },
     {
       "qe": "Choose the appropriate preposition to fill in the blank:\n\"One of the research fellows must deficient _____ available zinc and organic carbon.\"",
@@ -691,23 +691,23 @@
     },
     {
       "sec": "Part II · Static GK",
-      "qe": "[GA] Which bank is the apex national cooperative development body headquartered in New Delhi that implements FPO and cooperative infrastructure schemes?",
-      "qh": "[GA] Which bank is the apex national cooperative development body headquartered in New Delhi that implements FPO and cooperative infrastructure schemes?",
+      "qe": "A train 180 m long crosses a pole in 9 seconds. What is its speed in km/h?",
+      "qh": "A train 180 m long crosses a pole in 9 seconds. What is its speed in km/h?",
       "oe": [
-        "NCDC (National Cooperative Development Corporation)",
-        "SIDBI",
-        "NHB",
-        "EXIM Bank"
+        "54 km/h",
+        "60 km/h",
+        "72 km/h",
+        "80 km/h"
       ],
       "oh": [
-        "NCDC (National Cooperative Development Corporation)",
-        "SIDBI",
-        "NHB",
-        "EXIM Bank"
+        "54 km/h",
+        "60 km/h",
+        "72 km/h",
+        "80 km/h"
       ],
-      "a": 0,
-      "ee": "NCDC (statutory corporation under Ministry of Cooperation, HQ New Delhi) finances agricultural and rural cooperatives.",
-      "eh": "NCDC (statutory corporation under Ministry of Cooperation, HQ New Delhi) finances agricultural and rural cooperatives."
+      "a": 2,
+      "ee": "Speed = 180/9 = 20 m/s = 20 × 18/5 = 72 km/h.",
+      "eh": "Speed = 180/9 = 20 m/s = 20 × 18/5 = 72 km/h."
     },
     {
       "qe": "In a row of agriculture trainees, Ravi is 35th from the left end and 22th from the right end. How many trainees are in the row?",
@@ -851,23 +851,23 @@
     },
     {
       "sec": "Part II · Static GK",
-      "qe": "Under the 'GOBARdhan (Galvanizing Organic Bio-Agro Resources Dhan)' umbrella initiative coordinated by the Department of Drinking Water & Sanitation (MoJS), what is the core economic-environmental objective?",
-      "qh": "Under the 'GOBARdhan (Galvanizing Organic Bio-Agro Resources Dhan)' umbrella initiative coordinated by the Department of Drinking Water & Sanitation (MoJS), what is the core economic-environmental objective?",
+      "qe": "Three-tier Panchayati Raj was first inaugurated in India on 2 Oct 1959 at:",
+      "qh": "Three-tier Panchayati Raj was first inaugurated in India on 2 Oct 1959 at:",
       "oe": [
-        "Exporting raw cattle dung overseas as dry fuel",
-        "Converting biodegradable organic waste (cattle dung, agri-residue, municipal organic waste) into Compressed Biogas (CBG), biogas, and organic bio-slurry/fertilizer under a circular Waste-to-Wealth economy",
-        "Replacing all chemical urea factories by 2026",
-        "Providing free diesel tractors to dairy cooperatives"
+        "Anantapur (AP)",
+        "Nagaur (Rajasthan)",
+        "Etawah (UP)",
+        "Anand (Gujarat)"
       ],
       "oh": [
-        "Exporting raw cattle dung overseas as dry fuel",
-        "Converting biodegradable organic waste (cattle dung, agri-residue, municipal organic waste) into Compressed Biogas (CBG), biogas, and organic bio-slurry/fertilizer under a circular Waste-to-Wealth economy",
-        "Replacing all chemical urea factories by 2026",
-        "Providing free diesel tractors to dairy cooperatives"
+        "Anantapur (AP)",
+        "Nagaur (Rajasthan)",
+        "Etawah (UP)",
+        "Anand (Gujarat)"
       ],
       "a": 1,
-      "ee": "GOBARdhan drives India's Waste-to-Wealth circular economy by converting livestock dung and agri-waste into biogas/CBG and fermented organic manure (FOM), generating rural income and clean energy.",
-      "eh": "GOBARdhan drives India's Waste-to-Wealth circular economy by converting livestock dung and agri-waste into biogas/CBG and fermented organic manure (FOM), generating rural income and clean energy."
+      "ee": "PM Nehru inaugurated India's first 3-tier PRI at Nagaur (Rajasthan) on 2 Oct 1959 (Balwant Rai Mehta Committee).",
+      "eh": "PM Nehru inaugurated India's first 3-tier PRI at Nagaur (Rajasthan) on 2 Oct 1959 (Balwant Rai Mehta Committee)."
     },
     {
       "sec": "Part II · MS Office & Computer",

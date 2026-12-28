@@ -311,23 +311,23 @@
     },
     {
       "sec": "Part II · Agri Current Affairs",
-      "qe": "[Quant — Number Series] Find the missing term: 12, 18, 30, 48, 72, ?",
-      "qh": "[Quant — Number Series] Find the missing term: 12, 18, 30, 48, 72, ?",
+      "qe": "Kisan Credit Card (KCC) scheme was introduced in 1998 based on the committee of:",
+      "qh": "किसान क्रेडिट कार्ड (KCC) योजना 1998 में किस समिति की सिफारिश पर शुरू हुई?",
       "oe": [
-        "96",
-        "100",
-        "102",
-        "112"
+        "R.V. Gupta Committee",
+        "Swaminathan Committee",
+        "Ashok Dalwai Committee",
+        "Shanta Kumar Committee"
       ],
       "oh": [
-        "96",
-        "100",
-        "102",
-        "112"
+        "आर.वी. गुप्ता समिति",
+        "स्वामीनाथन समिति",
+        "अशोक दलवई समिति",
+        "शांता कुमार समिति"
       ],
-      "a": 2,
-      "ee": "Differences increase by +6 each step: +6, +12, +18, +24, so next difference is +30 ⇒ 72 + 30 = 102.",
-      "eh": "Differences increase by +6 each step: +6, +12, +18, +24, so next difference is +30 ⇒ 72 + 30 = 102."
+      "a": 0,
+      "ee": "KCC was introduced in August 1998 by NABARD on R.V. Gupta Committee recommendations.",
+      "eh": "आर.वी. गुप्ता समिति की सिफारिश पर अगस्त 1998 में KCC योजना प्रारंभ हुई।"
     },
     {
       "qe": "Choose the appropriate preposition to fill in the blank:\n\"Either of the two hybrids must insist _____ strict roguing prior to anthesis.\"",
@@ -350,24 +350,24 @@
       "sec": "Part II · English"
     },
     {
-      "qe": "Select the most appropriate SYNONYM of the word 'CORROBORATE' (used in the research council):",
-      "qh": "Select the most appropriate SYNONYM of the word 'CORROBORATE' (used in the research council):",
+      "sec": "Part II · English",
+      "qe": "Choose the passive voice of: 'Farmers sow wheat in November.'",
+      "qh": "Passive voice चुनें: 'Farmers sow wheat in November.'",
       "oe": [
-        "Disprove",
-        "Contradict or refute",
-        "Deny",
-        "Confirm or give support to"
+        "Wheat is sown by farmers in November.",
+        "Wheat was sown by farmers in November.",
+        "Wheat is sowing by farmers.",
+        "Wheat has been sow by farmers."
       ],
       "oh": [
-        "Disprove",
-        "Contradict or refute",
-        "Deny",
-        "Confirm or give support to"
+        "Wheat is sown by farmers in November.",
+        "Wheat was sown by farmers in November.",
+        "Wheat is sowing by farmers.",
+        "Wheat has been sow by farmers."
       ],
-      "a": 3,
-      "ee": "'CORROBORATE' means 'Confirm or give support to'.",
-      "eh": "'CORROBORATE' means 'Confirm or give support to'.",
-      "sec": "Part II · English"
+      "a": 0,
+      "ee": "Simple present active converts to 'is/are + V3 (sown)'.",
+      "eh": "Simple Present का Passive 'is + V3 (sown)' होता है।"
     },
     {
       "qe": "Fill in the blank with the grammatically correct verb form:\n\"One of the research fellows _____ the foundation seed plot carefully in the annual symposium.\"",

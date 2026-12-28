@@ -10,64 +10,64 @@
   "duration_seconds": 1350,
   "questions": [
     {
-      "sec": "Part I · Agronomy",
-      "qe": "Find the average of the five numbers: 146, 149, 152, 155, and 158.",
-      "qh": "पाँच संख्याओं 146, 149, 152, 155 और 158 का औसत ज्ञात कीजिए।",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "In farm management economics, which principle helps decide the optimum level of a single variable input to maximize profit?",
+      "qh": "प्रक्षेत्र प्रबंध अर्थशास्त्र में लाभ अधिकतम करने हेतु किसी एक परिवर्ती आदान (variable input) का इष्टतम स्तर किस सिद्धांत से तय होता है?",
       "oe": [
-        "152",
-        "149",
-        "158",
-        "155"
+        "Principle of diminishing marginal returns",
+        "Law of demand",
+        "Principle of comparative advantage",
+        "Engel's law of consumption"
       ],
       "oh": [
-        "152",
-        "149",
-        "158",
-        "155"
+        "ह्रासमान सीमांत प्रतिफल का सिद्धांत",
+        "मांग का नियम",
+        "तुलनात्मक लाभ का सिद्धांत",
+        "एंगेल का उपभोग नियम"
       ],
       "a": 0,
-      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 152.",
-      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 152।"
-    },
-    {
-      "qe": "In Seed Science, which statement accurately describes 'Sulfosulfuron'?",
-      "qh": "Seed Science के संदर्भ में 'Sulfosulfuron' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "Sulfosulfuron (25 g a.i./ha) and Clodinafop-propargyl (60 g a.i./ha) at 30–35 DAS effectively control isoproturon-resistant Phalaris mi",
-        "Sum of parts = 7; P",
-        "IMSCS prescribes",
-        "Early generation testing identifies superior cross combinations in F2/F3 so breeders can discard poor crosses early and focus pedigree "
-      ],
-      "oh": [
-        "Sulfosulfuron (25 g a.i./ha) and Clodinafop-propargyl (60 g a.i./ha) at 30–35 DAS effectively control isoproturon-resistant Phalaris mi",
-        "Sum of parts = 7; P",
-        "IMSCS prescribes",
-        "Early generation testing identifies superior cross combinations in F2/F3 so breeders can discard poor crosses early and focus pedigree "
-      ],
-      "a": 0,
-      "ee": "Verified fact: Sulfosulfuron — Sulfosulfuron (25 g a.i./ha) and Clodinafop-propargyl (60 g a.i./ha) at 30–35 DAS effectively control isoproturon-resistant Phalaris minor in wheat.",
-      "eh": "सत्यापित तथ्य: Sulfosulfuron — Sulfosulfuron (25 g a.i./ha) and Clodinafop-propargyl (60 g a.i./ha) at 30–35 DAS effectively control isoproturon-resistant Phalaris minor in wheat.",
-      "sec": "Part I · Seed Science"
+      "ee": "Under diminishing marginal returns, profit is maximized when the Value of Marginal Product (VMP) equals the price of the variable input (Px).",
+      "eh": "ह्रासमान सीमांत प्रतिफल के अंतर्गत अधिकतम लाभ तब मिलता है जब सीमांत उत्पाद का मूल्य (VMP) आदान के मूल्य (Px) के बराबर होता है।"
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "A grain merchant buys a seed lot for Rs. 4200 and sells it at a profit of 18%. What is the selling price?",
-      "qh": "एक बीज व्यापारी Rs. 4200 में बीज खरीदकर 18% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
+      "qe": "What is the standard NPK rating threshold (low / medium / high) for 'Medium' available Phosphorus (Olsen's P) in Indian soil testing laboratories?",
+      "qh": "What is the standard NPK rating threshold (low / medium / high) for 'Medium' available Phosphorus (Olsen's P) in Indian soil testing laboratories?",
       "oe": [
-        "Rs. 4956",
-        "Rs. 4380",
-        "Rs. 4911",
-        "Rs. 4996"
+        "10 to 25 kg P/ha",
+        "25 to 50 kg P/ha",
+        "110 to 280 kg P/ha",
+        "280 to 560 kg P/ha"
       ],
       "oh": [
-        "Rs. 4956",
-        "Rs. 4380",
-        "Rs. 4911",
-        "Rs. 4996"
+        "10 to 25 kg P/ha",
+        "25 to 50 kg P/ha",
+        "110 to 280 kg P/ha",
+        "280 to 560 kg P/ha"
       ],
       "a": 0,
-      "ee": "SP = CP × (100 + 18)/100 = 4200 × 118/100 = Rs. 4956.",
-      "eh": "SP = 4200 × 118/100 = Rs. 4956।"
+      "ee": "Standard Indian soil fertility rating (kg/ha): Available N (<280 low, 280–560 med, >560 high); Available P (<10 low, 10–25 med, >25 high); Available K (<110 low, 110–280 med, >280 high).",
+      "eh": "Standard Indian soil fertility rating (kg/ha): Available N (<280 low, 280–560 med, >560 high); Available P (<10 low, 10–25 med, >25 high); Available K (<110 low, 110–280 med, >280 high)."
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "What does 'marketable surplus' differ from 'marketed surplus' primarily by?",
+      "qh": "'विक्रय योग्य अधिशेष' (marketable surplus) मुख्य रूप से 'विक्रीत अधिशेष' (marketed surplus) से कैसे भिन्न होता है?",
+      "oe": [
+        "Cost of irrigation water only",
+        "Distress sales or voluntary retention/carry-over stocks",
+        "Total farm labor wages paid",
+        "Government seed subsidy rate"
+      ],
+      "oh": [
+        "केवल सिंचाई जल की लागत",
+        "मजबूरी में बिक्री (distress sale) या स्वैच्छिक भंडारण/रोककर रखना",
+        "कुल कृषि श्रमिक मजदूरी",
+        "सरकारी बीज सब्सिडी दर"
+      ],
+      "a": 1,
+      "ee": "Marketable surplus is residual output after meeting family, seed, feed, and payment-in-kind needs; marketed surplus is the actual quantity sold (which can exceed marketable surplus in distress sales).",
+      "eh": "विक्रय योग्य अधिशेष घरेलू, बीज व पशुचारे की आवश्यकता घटाकर बचती उपज है; बिक्रीत अधिशेष वास्तव में बेची गई मात्रा है, जो मजबूरी की बिक्री में अधिक भी हो सकती है।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -90,23 +90,23 @@
       "eh": "दोनों कथन सत्य हैं: प्रॉस्थेटिक समूह और क्षेत्र-विशिष्ट मात्रा में आदान प्रयोग।"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes '0.005 M DTPA (pH 7.3)'?",
-      "qh": "Seed Science के संदर्भ में '0.005 M DTPA (pH 7.3)' के लिए कौन-सा कथन सही है?",
+      "qe": "What is the minimum isolation distance required for certified seed production of self-pollinated wheat?",
+      "qh": "स्व-परागित गेहूँ के प्रमाणित बीज उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी होती है?",
       "oe": [
-        "Integrate ICAR",
-        "Nitrogenase (Mo–Fe protein complex) is irreversibly inactivated by free O2; leghaemoglobin acts as an oxygen scavenger/buffer, keeping ",
-        "PGS-India Green denotes produce under the conversion period, whereas PGS-India Organic denotes fully certified organic produce.",
-        "DTPA (0.005 M DTPA + 0.01 M CaCl2 + 0.1 M TEA, pH 7.3) extracts Zn, Fe, Cu, Mn; hot water extracts B; 0.15% CaCl2 extracts S; acid ammo"
+        "100 metres",
+        "50 metres",
+        "200 metres",
+        "3 metres"
       ],
       "oh": [
-        "Integrate ICAR",
-        "Nitrogenase (Mo–Fe protein complex) is irreversibly inactivated by free O2; leghaemoglobin acts as an oxygen scavenger/buffer, keeping ",
-        "PGS-India Green denotes produce under the conversion period, whereas PGS-India Organic denotes fully certified organic produce.",
-        "DTPA (0.005 M DTPA + 0.01 M CaCl2 + 0.1 M TEA, pH 7.3) extracts Zn, Fe, Cu, Mn; hot water extracts B; 0.15% CaCl2 extracts S; acid ammo"
+        "100 मीटर",
+        "50 मीटर",
+        "200 मीटर",
+        "3 मीटर"
       ],
       "a": 3,
-      "ee": "Verified fact: 0.005 M DTPA (pH 7.3) — DTPA (0.005 M DTPA + 0.01 M CaCl2 + 0.1 M TEA, pH 7.3) extracts Zn, Fe, Cu, Mn; hot water extracts B; 0.15% CaCl2 extracts S; acid ammonium oxalate extracts Mo.",
-      "eh": "सत्यापित तथ्य: 0.005 M DTPA (pH 7.3) — DTPA (0.005 M DTPA + 0.01 M CaCl2 + 0.1 M TEA, pH 7.3) extracts Zn, Fe, Cu, Mn; hot water extracts B; 0.15% CaCl2 extracts S; acid ammonium oxalate extracts Mo.",
+      "ee": "For self-pollinated wheat, the minimum isolation distance is 3 m for both foundation and certified seed (150 m against loose smut).",
+      "eh": "स्व-परागित गेहूँ में आधार व प्रमाणित बीज दोनों के लिए न्यूनतम पृथक्करण दूरी 3 मीटर होती है (लूज़ स्मट के विरुद्ध 150 मीटर)।",
       "sec": "Part I · Seed Science"
     },
     {
@@ -130,24 +130,24 @@
       "eh": "E संस्तर निक्षालन (Eluviation) और B संस्तर संचयन (Illuviation) का क्षेत्र है; A + B मिलकर सोलम (Solum) बनाते हैं।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "A grain merchant buys a seed lot for Rs. 1800 and sells it at a profit of 5%. What is the selling price?",
-      "qh": "एक बीज व्यापारी Rs. 1800 में बीज खरीदकर 5% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Which national apex cooperative federation in India primarily procures and distributes agricultural produce and stabilizes prices?",
+      "qh": "भारत में कौन सा राष्ट्रीय शीर्ष सहकारी संघ मुख्यतः कृषि उपज की खरीद, वितरण और मूल्य स्थिरीकरण का कार्य करता है?",
       "oe": [
-        "Rs. 1890",
-        "Rs. 1930",
-        "Rs. 1850",
-        "Rs. 1865"
+        "FCI",
+        "NABARD",
+        "NAFED",
+        "APEDA"
       ],
       "oh": [
-        "Rs. 1890",
-        "Rs. 1930",
-        "Rs. 1850",
-        "Rs. 1865"
+        "एफसीआई (FCI)",
+        "नाबार्ड (NABARD)",
+        "नेफेड (NAFED)",
+        "एपीडा (APEDA)"
       ],
-      "a": 0,
-      "ee": "SP = CP × (100 + 5)/100 = 1800 × 105/100 = Rs. 1890.",
-      "eh": "SP = 1800 × 105/100 = Rs. 1890।"
+      "a": 2,
+      "ee": "National Agricultural Cooperative Marketing Federation of India (NAFED), established in 1958, promotes cooperative marketing and undertakes price support operations for pulses and oilseeds.",
+      "eh": "1958 में स्थापित नेफेड (NAFED) सहकारी विपणन को बढ़ावा देता है और दलहन व तिलहन हेतु मूल्य समर्थन खरीद करता है।"
     },
     {
       "qe": "What is the key threshold in IPM where control measures must be applied to prevent economic loss?",
@@ -211,63 +211,63 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Zero tillage'?",
-      "qh": "Seed Science के संदर्भ में 'Zero tillage' के लिए कौन-सा कथन सही है?",
+      "qe": "Protection of Plant Varieties and Farmers' Rights (PPV&FR) Act was enacted in:",
+      "qh": "पौध किस्म और कृषक अधिकार संरक्षण (PPV&FR) अधिनियम किस वर्ष पारित हुआ?",
       "oe": [
-        "Linear Programming (developed by George Dantzig, 1947; Simplex method) optimizes a linear objective function (e.g., max gross margin) s",
-        "(25/100) × 600 =",
-        "Zero tillage (No-till) avoids all primary tillage and opens only a narrow slit for seed placement; minimum tillage reduces passes but d",
-        "Consecutive differences"
+        "1995",
+        "2001",
+        "2004",
+        "2008"
       ],
       "oh": [
-        "Linear Programming (developed by George Dantzig, 1947; Simplex method) optimizes a linear objective function (e.g., max gross margin) s",
-        "(25/100) × 600 =",
-        "Zero tillage (No-till) avoids all primary tillage and opens only a narrow slit for seed placement; minimum tillage reduces passes but d",
-        "Consecutive differences"
+        "1995",
+        "2001",
+        "2004",
+        "2008"
       ],
-      "a": 2,
-      "ee": "Verified fact: Zero tillage — Zero tillage (No-till) avoids all primary tillage and opens only a narrow slit for seed placement; minimum tillage reduces passes but does not eliminate primary tillage completely.",
-      "eh": "सत्यापित तथ्य: Zero tillage — Zero tillage (No-till) avoids all primary tillage and opens only a narrow slit for seed placement; minimum tillage reduces passes but does not eliminate primary tillage completely."
+      "a": 1,
+      "ee": "PPV&FR Act was enacted in 2001 to protect breeders' and farmers' rights over plant varieties.",
+      "eh": "PPV&FR अधिनियम वर्ष 2001 में पौध किस्मों और किसानों के अधिकारों की सुरक्षा हेतु पारित हुआ।"
     },
     {
       "sec": "Part I · Agri Econ / Ext / Engg",
-      "qe": "Which of the following statements accurately describes 'Genetic advance (% mean)' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'आनुवंशिक उन्नति (% माध्य)' के बारे में कौन-सा कथन सही है?",
+      "qe": "Sorghum is known to cause 'Sorghum Sickness' (temporary nitrogen immobilization) in the succeeding crop primarily because of its:",
+      "qh": "ज्वार की कटाई के बाद अगली फसल में 'ज्वार प्रभाव' (अस्थायी नाइट्रोजन स्थिरीकरण) मुख्यतः किस कारण से होता है?",
       "oe": [
-        "Chailakhyan (1936) proposed Florigen; modern molecular biology proved it is the mobile FT (Flowering Locus T) protein transported via phloem",
-        "Beyond 680 nm (far-red region), PS-II (P680) can no longer be excited, leaving only PS-I (P700) active and causing a sharp fall in O2 evolut",
-        "Genetic Advance as % of Mean (GAM) combined with high heritability (Johnson et al., 1955) is the most reliable indicator of additive gene ac",
-        "Danish scientist J.L. Jensen (1888) developed hot water treatment for loose smut of wheat and barley, later simplified in India by Luthra &"
+        "High C:N ratio stubbles",
+        "Low C:N ratio stubbles",
+        "High root exudate acidity",
+        "Deep taproot compaction"
       ],
       "oh": [
-        "चाइलाख्यान (1936) द्वारा प्रस्तावित फ्लोरिजन की आधुनिक पहचान गतिशील FT (Flowering Locus T) प्रोटीन के रूप में हुई है।",
-        "680 nm से अधिक (सुदूर-लाल) तरंगदैर्ध्य पर PS-II (P680) उत्तेजित नहीं हो पाता, जिससे प्रकाश संश्लेषण अचानक गिर जाता है (रेड ड्रॉप)।",
-        "उच्च वंशागतित्व के साथ उच्च आनुवंशिक उन्नति (% माध्य) योगात्मक जीन क्रिया और प्रभावी चयन का सर्वोत्तम सूचक है।",
-        "डेनिश वैज्ञानिक जे.एल. जेनसन (1888) ने गर्म पानी बीजोपचार विकसित किया था, जिसे भारत में लूथरा व सत्तार ने सौर विधि से सरल बनाया।"
-      ],
-      "a": 2,
-      "ee": "Genetic advance (% mean): Genetic Advance as % of Mean (GAM) combined with high heritability (Johnson et al., 1955) is the most reliable indicator of additive gene action.",
-      "eh": "आनुवंशिक उन्नति (% माध्य): उच्च वंशागतित्व के साथ उच्च आनुवंशिक उन्नति (% माध्य) योगात्मक जीन क्रिया और प्रभावी चयन का सर्वोत्तम सूचक है।"
-    },
-    {
-      "qe": "In Seed Science, which statement accurately describes 'Discard inferior crosses before heavy work'?",
-      "qh": "Seed Science के संदर्भ में 'Discard inferior crosses before heavy work' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "Early generation testing identifies superior cross combinations in F2/F3 so breeders can discard poor crosses early and focus pedigree ",
-        "Female mosquitoes have 6 stylets: labrum-epipharynx, hypopharynx, 2 mandibles, and 2 maxillae; male mosquitoes lack functional mandible",
-        "Shut-down point in the short run occurs where Price = minimum Average Variable Cost (AVC). Fixed costs are sunk in the short run, so co",
-        "Sum of parts = 7; P"
-      ],
-      "oh": [
-        "Early generation testing identifies superior cross combinations in F2/F3 so breeders can discard poor crosses early and focus pedigree ",
-        "Female mosquitoes have 6 stylets: labrum-epipharynx, hypopharynx, 2 mandibles, and 2 maxillae; male mosquitoes lack functional mandible",
-        "Shut-down point in the short run occurs where Price = minimum Average Variable Cost (AVC). Fixed costs are sunk in the short run, so co",
-        "Sum of parts = 7; P"
+        "उच्च C:N अनुपात ठूंठ",
+        "कम C:N अनुपात ठूंठ",
+        "अम्लीय जड़ स्राव",
+        "गहरी मूसला जड़ जमाव"
       ],
       "a": 0,
-      "ee": "Verified fact: Discard inferior crosses before heavy work — Early generation testing identifies superior cross combinations in F2/F3 so breeders can discard poor crosses early and focus pedigree effort on promising populations.",
-      "eh": "सत्यापित तथ्य: Discard inferior crosses before heavy work — Early generation testing identifies superior cross combinations in F2/F3 so breeders can discard poor crosses early and focus pedigree effort on promising populations.",
-      "sec": "Part I · Seed Science"
+      "ee": "Sorghum stubbles have a wide C:N ratio (~60–80:1), causing soil microbes to immobilize available N during decomposition (needs +25% extra N for next crop).",
+      "eh": "ज्वार के ठूंठों का C:N अनुपात उच्च होता है, जिससे अपघटन के समय सूक्ष्मजीव मिट्टी का उपलब्ध N बाँध लेते हैं।"
+    },
+    {
+      "sec": "Part I · Seed Science",
+      "qe": "What is the official tag color prescribed under Indian Seed Certification for Breeder Seed?",
+      "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत प्रजनक बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?",
+      "oe": [
+        "Golden Yellow",
+        "White",
+        "Azure Blue",
+        "Opal Green"
+      ],
+      "oh": [
+        "सुनहरा पीला",
+        "सफेद",
+        "आसमानी नीला",
+        "ओपल हरा"
+      ],
+      "a": 0,
+      "ee": "100% genetic purity; produced by originating plant breeder/ICAR institute.",
+      "eh": "प्रजनक बीज का आधिकारिक टैग रंग सुनहरा पीला होता है।"
     },
     {
       "sec": "Part I · Entomology",
@@ -331,23 +331,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'resistance'?",
-      "qh": "Seed Science के संदर्भ में 'resistance' के लिए कौन-सा कथन सही है?",
+      "qe": "With reference to nutrient mobility inside plants, which pair of elements exhibits IMMOBILITY in the plant tissue, causing deficiency symptoms to appear first on young terminal leaves and growing buds?",
+      "qh": "With reference to nutrient mobility inside plants, which pair of elements exhibits IMMOBILITY in the plant tissue, causing deficiency symptoms to appear first on young terminal leaves and growing buds?",
       "oe": [
-        "Integrate ICAR",
-        "(30/100) × 650 =",
-        "A seed develops",
-        "Backcrossing cleanly"
+        "Phosphorus and Potassium",
+        "Calcium and Boron",
+        "Molybdenum and Nitrogen",
+        "Magnesium and Potassium"
       ],
       "oh": [
-        "Integrate ICAR",
-        "(30/100) × 650 =",
-        "A seed develops",
-        "Backcrossing cleanly"
+        "Phosphorus and Potassium",
+        "Calcium and Boron",
+        "Molybdenum and Nitrogen",
+        "Magnesium and Potassium"
       ],
-      "a": 3,
-      "ee": "Verified fact: resistance — Backcrossing cleanly",
-      "eh": "सत्यापित तथ्य: resistance — Backcrossing cleanly"
+      "a": 1,
+      "ee": "Calcium (Ca) and Boron (B) are immobile in the phloem, so deficiency symptoms appear first on meristematic tips and young emerging leaves (e.g., blossom-end rot in tomato, heart rot in sugarbeet).",
+      "eh": "Calcium (Ca) and Boron (B) are immobile in the phloem, so deficiency symptoms appear first on meristematic tips and young emerging leaves (e.g., blossom-end rot in tomato, heart rot in sugarbeet)."
     },
     {
       "sec": "Part I · Plant Pathology",
@@ -390,44 +390,44 @@
       "eh": "Sodic/Alkali (Black Alkali) soils are defined by high exchangeable sodium (ESP > 15%) and pH > 8.5."
     },
     {
-      "qe": "In Agri Econ / Ext / Engg, which statement accurately describes 'Phalaris minor'?",
-      "qh": "Agri Econ / Ext / Engg के संदर्भ में 'Phalaris minor' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Which primary tillage implement cuts, lifts, and completely inverts the furrow slice?",
+      "qh": "कौन सा प्राथमिक जुताई यंत्र मिट्टी को काटकर, उठाकर पूरी तरह पलट देता है?",
       "oe": [
-        "Under IMSCS, certified",
-        "Leaving the soil undisturbed in zero-till wheat prevents buried Phalaris minor seeds from being brought to the top germination zone and",
-        "1-MCP (1-Methylcyclopropene) binds irreversibly to ethylene receptors, blocking ethylene signaling and delaying ripening/senescence; TI",
-        "IMSCS prescribes 50"
+        "Mould board plough",
+        "Cultivator",
+        "Disc harrow",
+        "Seed drill"
       ],
       "oh": [
-        "Under IMSCS, certified",
-        "Leaving the soil undisturbed in zero-till wheat prevents buried Phalaris minor seeds from being brought to the top germination zone and",
-        "1-MCP (1-Methylcyclopropene) binds irreversibly to ethylene receptors, blocking ethylene signaling and delaying ripening/senescence; TI",
-        "IMSCS prescribes 50"
-      ],
-      "a": 1,
-      "ee": "Verified fact: Phalaris minor — Leaving the soil undisturbed in zero-till wheat prevents buried Phalaris minor seeds from being brought to the top germination zone and advances sowing by 10–15 days.",
-      "eh": "सत्यापित तथ्य: Phalaris minor — Leaving the soil undisturbed in zero-till wheat prevents buried Phalaris minor seeds from being brought to the top germination zone and advances sowing by 10–15 days.",
-      "sec": "Part I · Agri Econ / Ext / Engg"
-    },
-    {
-      "sec": "Part I · Seed Science",
-      "qe": "Find the Simple Interest on Rs. 11000 at 6% per annum for 4 years.",
-      "qh": "Rs. 11000 पर 6% वार्षिक ब्याज की दर से 4 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
-      "oe": [
-        "Rs. 2640",
-        "Rs. 2760",
-        "Rs. 3300",
-        "Rs. 2590"
-      ],
-      "oh": [
-        "Rs. 2640",
-        "Rs. 2760",
-        "Rs. 3300",
-        "Rs. 2590"
+        "मोल्ड बोर्ड हल",
+        "कल्टीवेटर",
+        "डिस्क हैरो",
+        "सीड ड्रिल"
       ],
       "a": 0,
-      "ee": "SI = (P × R × T)/100 = (11000 × 6 × 4)/100 = Rs. 2640.",
-      "eh": "साधारण ब्याज = (11000 × 6 × 4)/100 = Rs. 2640।"
+      "ee": "Mould board plough achieves complete soil inversion and residue burial.",
+      "eh": "मोल्ड बोर्ड हल मिट्टी की परत को काटकर पूरी तरह पलट देता है।"
+    },
+    {
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Which financial statement summarizes a farm's assets, liabilities, and net worth at a single specific date?",
+      "qh": "कौन सा वित्तीय विवरण किसी निश्चित तिथि पर खेत की परिसंपत्तियों, देयताओं और शुद्ध मूल्य (net worth) को दर्शाता है?",
+      "oe": [
+        "Partial budget",
+        "Income statement",
+        "Cash flow statement",
+        "Balance sheet (Net worth statement)"
+      ],
+      "oh": [
+        "आंशिक बजट",
+        "आय विवरण (Income statement)",
+        "नकदी प्रवाह विवरण",
+        "तुलन-पत्र (Balance sheet)"
+      ],
+      "a": 3,
+      "ee": "The balance sheet is a snapshot of financial position showing Assets = Liabilities + Net Worth (Owner's Equity) on a given date.",
+      "eh": "तुलन-पत्र किसी निश्चित तिथि पर वित्तीय स्थिति का विवरण है, जहाँ परिसंपत्तियाँ = देयताएँ + शुद्ध मूल्य (Net Worth) होता है।"
     },
     {
       "sec": "Part I · Agri Econ / Ext / Engg",
@@ -470,24 +470,24 @@
       "eh": "MOP contains about 60% K2O and ~47% chloride."
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "Find the average of the five numbers: 131, 136, 141, 146, and 151.",
-      "qh": "पाँच संख्याओं 131, 136, 141, 146 और 151 का औसत ज्ञात कीजिए।",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Radopholus similis causes blackhead/toppling disease of banana (and slow wilt of black pepper & spreading decline of citrus); managed by paring and hot-wat\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"रैडोफोलस सिमिलिस केले का ब्लैकहेड/टॉपलिंग रोग करता है; प्रकंद छीलने व 55°C गर्म जल उपचार से इसका प्रबंधन होता है।\"?",
       "oe": [
-        "141",
-        "146",
-        "151",
-        "136"
+        "Cohesion-tension theory",
+        "Papaya Ringspot Virus (PRSV)",
+        "Phosphogypsum (CaSO4·2H2O)",
+        "Blackhead / Toppling disease"
       ],
       "oh": [
-        "141",
-        "146",
-        "151",
-        "136"
+        "ससंजन-तनाव सिद्धांत",
+        "पपीता रिंगस्पॉट वायरस (PRSV)",
+        "फॉस्फोजिप्सम (CaSO4·2H2O)",
+        "ब्लैकहेड / टॉपलिंग रोग"
       ],
-      "a": 0,
-      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 141.",
-      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 141।"
+      "a": 3,
+      "ee": "Verified concept: Blackhead / Toppling disease — Radopholus similis causes blackhead/toppling disease of banana (and slow wilt of black pepper & spreading decline of citrus); managed by paring and hot-water dipping (55°C, 20 min) of suckers.",
+      "eh": "सत्यापित तथ्य: ब्लैकहेड / टॉपलिंग रोग — रैडोफोलस सिमिलिस केले का ब्लैकहेड/टॉपलिंग रोग करता है; प्रकंद छीलने व 55°C गर्म जल उपचार से इसका प्रबंधन होता है।"
     },
     {
       "sec": "Part I · Agri Econ / Ext / Engg",

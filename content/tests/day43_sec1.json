@@ -230,24 +230,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "A sum of Rs. 660 is divided between Ram and Shyam in the ratio 3 : 8. Find Ram's share.",
-      "qh": "Rs. 660 की राशि को राम और श्याम के बीच 3 : 8 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
+      "sec": "Part I · Seed Science",
+      "qe": "Which seed storage fungus genus is notorious for producing carcinogenic aflatoxins in improperly dried groundnut and maize seeds?",
+      "qh": "ठीक से न सुखाए गए मूंगफली और मक्का के बीजों में कैंसरजन्य अफ्लाटॉक्सिन (Aflatoxin) उत्पन्न करने वाला प्रमुख भंडारण कवक कौन-सा है?",
       "oe": [
-        "Rs. 180",
-        "Rs. 120",
-        "Rs. 480",
-        "Rs. 240"
+        "Fusarium",
+        "Aspergillus (A. flavus)",
+        "Alternaria",
+        "Pythium"
       ],
       "oh": [
-        "Rs. 180",
-        "Rs. 120",
-        "Rs. 480",
-        "Rs. 240"
+        "फ्यूजेरियम",
+        "एस्परजिलस (A. flavus)",
+        "अल्टरनेरिया",
+        "पाइथियम"
       ],
-      "a": 0,
-      "ee": "Ram's share = (3/(3+8)) × 660 = Rs. 180.",
-      "eh": "राम का हिस्सा = (3/11) × 660 = Rs. 180।",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Aspergillus flavus (and A. parasiticus) thrives in high-moisture (>9–10% in oilseeds) warm storage and produces potent aflatoxin B1.",
+      "eh": "एस्परजिलस फ्लेवस अधिक नमी व गर्म भंडारण में पनपता है और मूंगफली व मक्का में घातक अफ्लाटॉक्सिन B1 पैदा करता है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -290,24 +290,24 @@
       "eh": "Pacific whiteleg shrimp (L. vannamei) leads Indian seafood exports."
     },
     {
-      "qe": "A grain merchant buys a seed lot for Rs. 2850 and sells it at a profit of 30%. What is the selling price?",
-      "qh": "एक बीज व्यापारी Rs. 2850 में बीज खरीदकर 30% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance specified by IMSCS for foundation seed production of self-pollinated Wheat (Triticum aestivum)?",
+      "qh": "IMSCS के अनुसार स्व-परागित गेहूं के आधार बीज (Foundation Seed) उत्पादन हेतु न्यूनतम पृथक्करण दूरी कितनी है?",
       "oe": [
-        "Rs. 3630",
-        "Rs. 3705",
-        "Rs. 3765",
-        "Rs. 3150"
+        "1 m",
+        "2 m",
+        "3 m",
+        "50 m"
       ],
       "oh": [
-        "Rs. 3630",
-        "Rs. 3705",
-        "Rs. 3765",
-        "Rs. 3150"
+        "1 मीटर",
+        "2 मीटर",
+        "3 मीटर",
+        "50 मीटर"
       ],
-      "a": 1,
-      "ee": "SP = CP × (100 + 30)/100 = 2850 × 130/100 = Rs. 3705.",
-      "eh": "SP = 2850 × 130/100 = Rs. 3705।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "a": 2,
+      "ee": "Wheat is strictly self-pollinated; IMSCS requires only 3 m isolation for both foundation and certified seed (150 m if loose smut infection exceeds 0.1% / 0.5%).",
+      "eh": "गेहूं स्व-परागित फसल है, अतः आधार और प्रमाणित दोनों बीजों के लिए सामान्यतः केवल 3 मीटर की पृथक्करण दूरी आवश्यक होती है।"
     },
     {
       "sec": "Part I · Horticulture",
@@ -350,23 +350,23 @@
       "eh": "Nickel is the essential metallic component of urease, enabling plants to convert urea into usable ammonium and preventing toxic urea accumulation (mouse-ear disorder in pecan)."
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Vertical continuous ridge vents along roof spans'?",
-      "qh": "Agronomy के संदर्भ में 'Vertical continuous ridge vents along roof spans' के लिए कौन-सा कथन सही है?",
+      "qe": "What is the recommended seed rate for transplanted rice (normal spacing) using medium-grain varieties?",
+      "qh": "मध्यम दाने वाली किस्मों के रोपित धान (सामान्य अंतराल) के लिए संस्तुत बीज दर कितनी होती है?",
       "oe": [
-        "Integrate ICAR",
-        "RRB equity shareholding ratio is strictly 50% Central Government : 35% Sponsor Bank : 15% State Government (under the RRB Act, 1976).",
-        "Sawtooth polyhouses feature vertical roof openings along each span ridge, allowing rising hot air to escape rapidly by natural buoyancy",
-        "Brick kiln fumes (SO2, CO, ethylene) cause black tip; spraying 0.6–0.8% borax or 0.8% washing soda at marble stage effectively prevents"
+        "25–30 kg/ha (or 40–50 g/m² nursery)",
+        "100–120 kg/ha",
+        "5–6 kg/ha",
+        "150–175 kg/ha"
       ],
       "oh": [
-        "Integrate ICAR",
-        "RRB equity shareholding ratio is strictly 50% Central Government : 35% Sponsor Bank : 15% State Government (under the RRB Act, 1976).",
-        "Sawtooth polyhouses feature vertical roof openings along each span ridge, allowing rising hot air to escape rapidly by natural buoyancy",
-        "Brick kiln fumes (SO2, CO, ethylene) cause black tip; spraying 0.6–0.8% borax or 0.8% washing soda at marble stage effectively prevents"
+        "25–30 किग्रा/हेक्टेयर",
+        "100–120 किग्रा/हेक्टेयर",
+        "5–6 किग्रा/हेक्टेयर",
+        "150–175 किग्रा/हेक्टेयर"
       ],
-      "a": 2,
-      "ee": "Verified fact: Vertical continuous ridge vents along roof spans — Sawtooth polyhouses feature vertical roof openings along each span ridge, allowing rising hot air to escape rapidly by natural buoyancy (stack effect).",
-      "eh": "सत्यापित तथ्य: Vertical continuous ridge vents along roof spans — Sawtooth polyhouses feature vertical roof openings along each span ridge, allowing rising hot air to escape rapidly by natural buoyancy (stack effect).",
+      "a": 0,
+      "ee": "Transplanted rice requires 25–30 kg/ha seed (direct-seeded rice needs 80–100 kg/ha; hybrid rice 15 kg/ha; SRI just 5–6 kg/ha).",
+      "eh": "रोपित धान हेतु 25–30 किग्रा/हेक्टेयर बीज पर्याप्त होता है (सीधी बुवाई 80–100 किग्रा, संकर धान 15 किग्रा, SRI 5–6 किग्रा/हेक्टेयर)।",
       "sec": "Part I · Agronomy"
     },
     {
@@ -410,24 +410,24 @@
       "eh": "कैस्पेरियन पट्टी अंतस्त्वचा पर एपोप्लास्ट मार्ग को रोकती है, जिससे जल व आयन चयनात्मक रूप से जीवित सिम्प्लास्ट पथ में प्रवेश करते हैं।"
     },
     {
-      "qe": "A grain merchant buys a seed lot for Rs. 1700 and sells it at a profit of 12%. What is the selling price?",
-      "qh": "एक बीज व्यापारी Rs. 1700 में बीज खरीदकर 12% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
+      "sec": "Part I · Seed Science",
+      "qe": "Consider the following statements regarding the Soil Health Card (SHC) Scheme:\n1. It was launched on 19 February 2015 from Suratgarh, Rajasthan with the slogan 'Swasth Dharaa, Khet Haraa'.\n2. From 2022–23 onwards, it has been merged into Rashtriya Krishi Vikas Yojana (RKVY) as 'Soil Health & Fertility'.\n3. One percent (1%) of collected soil samples are cross-checked in referral labs for quality assurance.\nWhich of the statements given above is/are correct?",
+      "qh": "Consider the following statements regarding the Soil Health Card (SHC) Scheme:\n1. It was launched on 19 February 2015 from Suratgarh, Rajasthan with the slogan 'Swasth Dharaa, Khet Haraa'.\n2. From 2022–23 onwards, it has been merged into Rashtriya Krishi Vikas Yojana (RKVY) as 'Soil Health & Fertility'.\n3. One percent (1%) of collected soil samples are cross-checked in referral labs for quality assurance.\nWhich of the statements given above is/are correct?",
       "oe": [
-        "Rs. 1904",
-        "Rs. 1854",
-        "Rs. 1820",
-        "Rs. 1954"
+        "1 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2, and 3"
       ],
       "oh": [
-        "Rs. 1904",
-        "Rs. 1854",
-        "Rs. 1820",
-        "Rs. 1954"
+        "1 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2, and 3"
       ],
-      "a": 0,
-      "ee": "SP = CP × (100 + 12)/100 = 1700 × 112/100 = Rs. 1904.",
-      "eh": "SP = 1700 × 112/100 = Rs. 1904।",
-      "sec": "Part I · Seed Science"
+      "a": 3,
+      "ee": "All three operational facts are verified under the MoA&FW Soil Health & Fertility component of PM-RKVY.",
+      "eh": "All three operational facts are verified under the MoA&FW Soil Health & Fertility component of PM-RKVY."
     },
     {
       "sec": "Part I · Seed Science",
@@ -470,24 +470,24 @@
       "sec": "Part I · Entomology"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'It permanently alters the sand-silt-clay percentage'?",
-      "qh": "Agronomy के संदर्भ में 'It permanently alters the sand-silt-clay percentage' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "What is 18% of 300?",
+      "qh": "300 का 18% कितना होगा?",
       "oe": [
-        "Sand-silt-clay percentage is soil texture—an inherent, permanent property unaffected by tillage. All other statements accurately descri",
-        "A-line (male sterile, S rfrf) × B-line (maintainer, N rfrf) →",
-        "(30/100) × 650 =",
-        "USLE factors: A = annual soil loss, R = rainfall erosivity, K = soil erodibility, LS = slope length & steepness, C = crop/cover managem"
+        "34",
+        "89",
+        "69",
+        "54"
       ],
       "oh": [
-        "Sand-silt-clay percentage is soil texture—an inherent, permanent property unaffected by tillage. All other statements accurately descri",
-        "A-line (male sterile, S rfrf) × B-line (maintainer, N rfrf) →",
-        "(30/100) × 650 =",
-        "USLE factors: A = annual soil loss, R = rainfall erosivity, K = soil erodibility, LS = slope length & steepness, C = crop/cover managem"
+        "34",
+        "89",
+        "69",
+        "54"
       ],
-      "a": 0,
-      "ee": "Verified fact: It permanently alters the sand-silt-clay percentage — Sand-silt-clay percentage is soil texture—an inherent, permanent property unaffected by tillage. All other statements accurately describe soil tilth.",
-      "eh": "सत्यापित तथ्य: It permanently alters the sand-silt-clay percentage — Sand-silt-clay percentage is soil texture—an inherent, permanent property unaffected by tillage. All other statements accurately describe soil tilth.",
-      "sec": "Part I · Agronomy"
+      "a": 3,
+      "ee": "18% of 300 = (18/100) × 300 = 54.",
+      "eh": "300 × 18/100 = 54।"
     },
     {
       "qe": "What is 18% of 400?",
@@ -510,24 +510,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "Calculate the Compound Interest on Rs. 9500 at 20% per annum compounded annually for 2 years.",
-      "qh": "Rs. 9500 पर 20% वार्षिक चक्रवृद्धि ब्याज दर से 2 वर्षों का चक्रवृद्धि ब्याज (CI) ज्ञात कीजिए।",
+      "sec": "Part I · Seed Science",
+      "qe": "Which chemical compound is widely used in seed science to break physiological dormancy in freshly harvested seeds of cereal and vegetable crops?",
+      "qh": "ताजा कटे अनाज व सब्जी के बीजों की कायिक सुप्तावस्था (Physiological Dormancy) तोड़ने के लिए किस रसायन का व्यापक उपयोग किया जाता है?",
       "oe": [
-        "Rs. 4180",
-        "Rs. 4155",
-        "Rs. 3800",
-        "Rs. 4230"
+        "Potassium nitrate (KNO3) or Gibberellic acid (GA3)",
+        "Sodium chloride (NaCl)",
+        "Abscisic acid (ABA)",
+        "Calcium carbonate (CaCO3)"
       ],
       "oh": [
-        "Rs. 4180",
-        "Rs. 4155",
-        "Rs. 3800",
-        "Rs. 4230"
+        "पोटैशियम नाइट्रेट (KNO3) या जिबरेलिक अम्ल (GA3)",
+        "सोडियम क्लोराइड (NaCl)",
+        "एब्सिसिक अम्ल (ABA)",
+        "कैल्शियम कार्बोनेट (CaCO3)"
       ],
       "a": 0,
-      "ee": "A = 9500 × (1 + 20/100)^2 = Rs. 13680; CI = A − P = Rs. 4180.",
-      "eh": "मिश्रधन = Rs. 13680; चक्रवृद्धि ब्याज = 13680 − 9500 = Rs. 4180।",
-      "sec": "Part I · Agronomy"
+      "ee": "0.2% KNO3 solution and GA3 promote germination in light- or hormone-dormant seeds, whereas ABA induces and maintains dormancy.",
+      "eh": "0.2% KNO3 घोल और GA3 सुप्त बीजों में अंकुरण को प्रेरित करते हैं, जबकि ABA सुप्तावस्था को बनाए रखता है।"
     },
     {
       "qe": "Evaluate the algebraic expression: (7 + 35)² − (7 − 35)².",
@@ -550,64 +550,64 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "An agricultural sprayer is marked at Rs. 2400 and sold at a discount of 15%. Find its selling price.",
-      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 2400 है और इसे 15% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
+      "sec": "Part I · Agronomy",
+      "qe": "Which crop is referred to as the 'King of Coarse Cereals' or 'Camel Crop' because of its extraordinary drought tolerance?",
+      "qh": "असाधारण सूखा सहनशीलता के कारण किस फसल को 'मोटे अनाजों का राजा' या 'ऊंट फसल' (Camel Crop) कहा जाता है?",
       "oe": [
-        "Rs. 2080",
-        "Rs. 2040",
-        "Rs. 2325",
-        "Rs. 2010"
+        "Maize",
+        "Sorghum (Jowar)",
+        "Barley",
+        "Rice"
       ],
       "oh": [
-        "Rs. 2080",
-        "Rs. 2040",
-        "Rs. 2325",
-        "Rs. 2010"
+        "मक्का",
+        "ज्वार (Sorghum)",
+        "जौ",
+        "धान"
       ],
       "a": 1,
-      "ee": "SP = MP × (100 − 15)/100 = 2400 × 85/100 = Rs. 2040.",
-      "eh": "विक्रय मूल्य = 2400 × 85/100 = Rs. 2040।",
-      "sec": "Part I · Seed Science"
+      "ee": "Sorghum (Sorghum bicolor) has a waxy leaf cuticle, deep fibrous roots, and can pause growth during drought and resume when rain arrives ('camel crop').",
+      "eh": "ज्वार में मोम जैसी पत्ती परत और गहरी जड़ प्रणाली होती है; सूखे में वृद्धि रोककर वर्षा आने पर पुनः बढ़ सकने के कारण इसे 'ऊंट फसल' कहते हैं।"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Treatment Mean Square / Error Mean Square'?",
-      "qh": "Agronomy के संदर्भ में 'Treatment Mean Square / Error Mean Square' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "Which cropping system involves growing two or more crops simultaneously on the same piece of land during the same growing season without a distinct row arrangement?",
+      "qh": "किस फसल प्रणाली में एक ही मौसम में एक ही खेत में बिना किसी निश्चित पंक्ति व्यवस्था के दो या अधिक फसलें एक साथ उगाई जाती हैं?",
       "oe": [
-        "F-ratio = Treatment Mean Square (MST) / Error Mean Square (MSE); if F_calculated exceeds F_table, at least one treatment mean differs s",
-        "Wounded dicot tissues release acetosyringone (and hydroxy-acetosyringone), which binds the VirA sensor kinase and activates the vir reg",
-        "A-line (male sterile, S rfrf) × B-line (maintainer, N rfrf) →",
-        "Exopterygota (Hemimetabola) develop wing pads externally (Orthoptera, Hemiptera, Isoptera, Thysanoptera); Endopterygota (Holometabola) "
+        "Intercropping",
+        "Strip cropping",
+        "Relay cropping",
+        "Mixed cropping"
       ],
       "oh": [
-        "F-ratio = Treatment Mean Square (MST) / Error Mean Square (MSE); if F_calculated exceeds F_table, at least one treatment mean differs s",
-        "Wounded dicot tissues release acetosyringone (and hydroxy-acetosyringone), which binds the VirA sensor kinase and activates the vir reg",
-        "A-line (male sterile, S rfrf) × B-line (maintainer, N rfrf) →",
-        "Exopterygota (Hemimetabola) develop wing pads externally (Orthoptera, Hemiptera, Isoptera, Thysanoptera); Endopterygota (Holometabola) "
-      ],
-      "a": 0,
-      "ee": "Verified fact: Treatment Mean Square / Error Mean Square — F-ratio = Treatment Mean Square (MST) / Error Mean Square (MSE); if F_calculated exceeds F_table, at least one treatment mean differs significantly.",
-      "eh": "सत्यापित तथ्य: Treatment Mean Square / Error Mean Square — F-ratio = Treatment Mean Square (MST) / Error Mean Square (MSE); if F_calculated exceeds F_table, at least one treatment mean differs significantly.",
-      "sec": "Part I · Agronomy"
-    },
-    {
-      "qe": "Find the average of the five numbers: 147, 152, 157, 162, and 167.",
-      "qh": "पाँच संख्याओं 147, 152, 157, 162 और 167 का औसत ज्ञात कीजिए।",
-      "oe": [
-        "167",
-        "162",
-        "152",
-        "157"
-      ],
-      "oh": [
-        "167",
-        "162",
-        "152",
-        "157"
+        "अंतरफसल (Intercropping)",
+        "पट्टीदार फसल (Strip cropping)",
+        "रिले फसल (Relay cropping)",
+        "मिश्रित फसल (Mixed cropping)"
       ],
       "a": 3,
-      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 157.",
-      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 157।",
-      "sec": "Part I · Seed Science"
+      "ee": "Mixed cropping uses a mixture of seeds broadcast or sown without a definite row pattern to minimize risk of total crop failure.",
+      "eh": "मिश्रित फसल में बीजों को बिना निश्चित पंक्ति अनुपात के मिलाकर बोया जाता है ताकि प्रतिकूल मौसम में पूर्ण फसल विफलता का जोखिम कम हो सके।"
+    },
+    {
+      "sec": "Part I · Agronomy",
+      "qe": "What is the scientific name of the parasitic root weed 'Striga' (Witchweed) that severely affects sorghum, pearl millet, and maize?",
+      "qh": "ज्वार, बाजरा और मक्का को गंभीर नुकसान पहुंचाने वाले जड़-परजीवी खरपतवार 'स्ट्राइगा' (रूखड़ी/विचवीड) का प्रमुख प्रकार क्या है?",
+      "oe": [
+        "Total stem parasite",
+        "Total root parasite",
+        "Partial (semi) root parasite",
+        "Partial stem parasite"
+      ],
+      "oh": [
+        "पूर्ण तना परजीवी",
+        "पूर्ण जड़ परजीवी",
+        "आंशिक (अर्ध) जड़ परजीवी",
+        "आंशिक तना परजीवी"
+      ],
+      "a": 2,
+      "ee": "Remember the classic mnemonic CL-OS: Cuscuta (total stem), Loranthus (partial stem), Orobanche (total root), Striga (partial root parasite).",
+      "eh": "प्रसिद्ध सूत्र CL-OS के अनुसार: Cuscuta (पूर्ण तना), Loranthus (आंशिक तना), Orobanche (पूर्ण जड़), Striga (आंशिक जड़ परजीवी)।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -690,44 +690,44 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "A grain merchant buys a seed lot for Rs. 1200 and sells it at a profit of 16%. What is the selling price?",
-      "qh": "एक बीज व्यापारी Rs. 1200 में बीज खरीदकर 16% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
+      "sec": "Part I · Agronomy",
+      "qe": "In jute cultivation, the microbial process of immersing harvested bundles in slow-flowing water to separate bast fibers from woody stalks is called:",
+      "qh": "जूट की खेती में काटे गए पौधों के बंडलों को पानी में भिगोकर सूक्ष्मजीवों द्वारा रेशा अलग करने की प्रक्रिया को क्या कहते हैं?",
       "oe": [
-        "Rs. 1392",
-        "Rs. 1360",
-        "Rs. 1442",
-        "Rs. 1367"
+        "Ginning",
+        "Curing",
+        "Stripping",
+        "Retting"
       ],
       "oh": [
-        "Rs. 1392",
-        "Rs. 1360",
-        "Rs. 1442",
-        "Rs. 1367"
-      ],
-      "a": 0,
-      "ee": "SP = CP × (100 + 16)/100 = 1200 × 116/100 = Rs. 1392.",
-      "eh": "SP = 1200 × 116/100 = Rs. 1392।"
-    },
-    {
-      "qe": "Find the Simple Interest on Rs. 4500 at 5% per annum for 4 years.",
-      "qh": "Rs. 4500 पर 5% वार्षिक ब्याज की दर से 4 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
-      "oe": [
-        "Rs. 850",
-        "Rs. 1020",
-        "Rs. 1125",
-        "Rs. 900"
-      ],
-      "oh": [
-        "Rs. 850",
-        "Rs. 1020",
-        "Rs. 1125",
-        "Rs. 900"
+        "जिनिंग (ओटाई)",
+        "क्योरिंग",
+        "स्ट्रिपिंग",
+        "रेटिंग (सड़ाना)"
       ],
       "a": 3,
-      "ee": "SI = (P × R × T)/100 = (4500 × 5 × 4)/100 = Rs. 900.",
-      "eh": "साधारण ब्याज = (4500 × 5 × 4)/100 = Rs. 900।",
-      "sec": "Part I · Plant Pathology"
+      "ee": "Retting breaks down pectin holding the bast fibers to the core stick; optimum water temperature for jute retting is about 34°C.",
+      "eh": "रेटिंग (लगभग 34°C जल तापमान पर) पेक्टिन को गलाकर जूट के रेशों को तने की लकड़ी से अलग करने की सूक्ष्मजैविक प्रक्रिया है।"
+    },
+    {
+      "sec": "Part I · Soil Science",
+      "qe": "Which soil texture class contains roughly balanced proportions of sand, silt, and clay and is considered ideal for most arable crops?",
+      "qh": "कौन-सा मृदा कणाकार (Texture) वर्ग बालू, गाद और क्ले का संतुलित मिश्रण रखता है और अधिकांश फसलों के लिए आदर्श माना जाता है?",
+      "oe": [
+        "Loam",
+        "Heavy clay",
+        "Coarse sand",
+        "Gravel"
+      ],
+      "oh": [
+        "दोमट (Loam)",
+        "भारी क्ले (मटियार)",
+        "मोटी बालू",
+        "कंकड़"
+      ],
+      "a": 0,
+      "ee": "Loam (~40% sand, 40% silt, 20% clay) combines good water retention, nutrient holding capacity, aeration, and easy workability.",
+      "eh": "दोमट मृदा (~40% बालू, 40% गाद, 20% क्ले) में जल धारण क्षमता, वायुसंचार और जुताई की सुगमता का सर्वोत्तम संतुलन होता है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -871,23 +871,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Saponins'?",
-      "qh": "Seed Science के संदर्भ में 'Saponins' के लिए कौन-सा कथन सही है?",
+      "qe": "What is the unit digit of (18)^56?",
+      "qh": "(18)^56 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "Combined rate =",
-        "Bollgard-I contained single-gene cry1Ac; Bollgard-II pyramids cry1Ac + cry2Ab, whose protoxins activate in the alkaline midgut of lepid",
-        "Soluble proteins and saponins in lush young lucerne create stable foam trapping rumen gases (frothy bloat).",
-        "29 December 1966;"
+        "2",
+        "9",
+        "3",
+        "6"
       ],
       "oh": [
-        "Combined rate =",
-        "Bollgard-I contained single-gene cry1Ac; Bollgard-II pyramids cry1Ac + cry2Ab, whose protoxins activate in the alkaline midgut of lepid",
-        "Soluble proteins and saponins in lush young lucerne create stable foam trapping rumen gases (frothy bloat).",
-        "29 December 1966;"
+        "2",
+        "9",
+        "3",
+        "6"
       ],
-      "a": 2,
-      "ee": "Verified fact: Saponins — Soluble proteins and saponins in lush young lucerne create stable foam trapping rumen gases (frothy bloat).",
-      "eh": "सत्यापित तथ्य: Saponins — Soluble proteins and saponins in lush young lucerne create stable foam trapping rumen gases (frothy bloat)."
+      "a": 3,
+      "ee": "Cyclicity of 8 is 4. 56 mod 4 = 4 -> unit digit = 6.",
+      "eh": "इकाई अंक चक्र 4 है -> (18)^56 का इकाई अंक = 6।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -910,24 +910,24 @@
       "eh": "Grey speck of oats is a hallmark symptom of Manganese (Mn) deficiency, common in high-pH calcareous or over-limed soils where Mn oxidizes to unavailable forms."
     },
     {
-      "qe": "An agricultural sprayer is marked at Rs. 3400 and sold at a discount of 5%. Find its selling price.",
-      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 3400 है और इसे 5% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
+      "sec": "Part I · Soil Science",
+      "qe": "In the pH scale of soils, what is the optimum pH range where the availability of MOST essential plant nutrients is maximized simultaneously?",
+      "qh": "अधिकांश आवश्यक पादप पोषक तत्वों की अधिकतम उपलब्धता मृदा के किस pH परिसर में एक साथ होती है?",
       "oe": [
-        "Rs. 3270",
-        "Rs. 3200",
-        "Rs. 3230",
-        "Rs. 3375"
+        "4.0–5.0",
+        "6.0–7.5",
+        "8.5–9.5",
+        "10.0–11.0"
       ],
       "oh": [
-        "Rs. 3270",
-        "Rs. 3200",
-        "Rs. 3230",
-        "Rs. 3375"
+        "4.0–5.0",
+        "6.0–7.5",
+        "8.5–9.5",
+        "10.0–11.0"
       ],
-      "a": 2,
-      "ee": "SP = MP × (100 − 5)/100 = 3400 × 95/100 = Rs. 3230.",
-      "eh": "विक्रय मूल्य = 3400 × 95/100 = Rs. 3230।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "a": 1,
+      "ee": "Between pH 6.0 and 7.5, phosphorus fixation by Fe/Al (acid soils) and Ca (alkaline soils) is minimized and both macronutrients and micronutrients stay balanced.",
+      "eh": "pH 6.0–7.5 के बीच फॉस्फोरस का स्थिरीकरण न्यूनतम होता है और मुख्य व सूक्ष्म दोनों पोषक तत्व पौधों को आसानी से उपलब्ध रहते हैं।"
     },
     {
       "qe": "What is 15% of 3300?",
@@ -1010,44 +1010,44 @@
       "eh": "3000 × 24/100 = 720।"
     },
     {
-      "qe": "Find the Simple Interest on Rs. 6500 at 15% per annum for 6 years.",
-      "qh": "Rs. 6500 पर 15% वार्षिक ब्याज की दर से 6 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Who is hailed as the 'Father of Green Revolution in India' for introducing and adapting semi-dwarf high-yielding wheat varieties?",
+      "qh": "अर्ध-बौनी उच्च उपज वाली गेहूं की किस्मों को भारत में लोकप्रिय बनाने के कारण किसे 'भारत में हरित क्रांति का जनक' कहा जाता है?",
       "oe": [
-        "Rs. 5800",
-        "Rs. 5850",
-        "Rs. 5970",
-        "Rs. 6825"
+        "Norman E. Borlaug",
+        "C.T. Patel",
+        "M.S. Swaminathan",
+        "V. Kurien"
       ],
       "oh": [
-        "Rs. 5800",
-        "Rs. 5850",
-        "Rs. 5970",
-        "Rs. 6825"
+        "नॉर्मन ई. बोरलॉग",
+        "सी.टी. पटेल",
+        "एम.एस. स्वामीनाथन",
+        "वर्गीज कुरियन"
       ],
-      "a": 1,
-      "ee": "SI = (P × R × T)/100 = (6500 × 15 × 6)/100 = Rs. 5850.",
-      "eh": "साधारण ब्याज = (6500 × 15 × 6)/100 = Rs. 5850।",
-      "sec": "Part I · Seed Science"
+      "a": 2,
+      "ee": "Dr. M.S. Swaminathan led India's Green Revolution; Dr. Norman Borlaug is the Father of the Green Revolution globally, C.T. Patel developed H-4 cotton, and V. Kurien led the White Revolution.",
+      "eh": "डॉ. एम.एस. स्वामीनाथन भारत में हरित क्रांति के जनक हैं; नॉर्मन बोरलॉग विश्व स्तर पर जनक हैं और वर्गीज कुरियन श्वेत क्रांति से जुड़े हैं।"
     },
     {
-      "qe": "Find the Simple Interest on Rs. 15000 at 5% per annum for 3 years.",
-      "qh": "Rs. 15000 पर 5% वार्षिक ब्याज की दर से 3 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "sec": "Part I · Genetics & Breeding",
+      "qe": "Which scientist established the concept of 'Pure Line Theory' in 1903 by working on seed weight in French bean (Phaseolus vulgaris)?",
+      "qh": "1903 में फ्रेंच बीन के बीज भार पर कार्य करके 'शुद्ध वंशक्रम सिद्धांत' (Pure Line Theory) किसने प्रतिपादित किया?",
       "oe": [
-        "Rs. 2250",
-        "Rs. 2370",
-        "Rs. 3000",
-        "Rs. 2200"
+        "Gregor Mendel",
+        "Hugo de Vries",
+        "T.H. Morgan",
+        "W. Johannsen"
       ],
       "oh": [
-        "Rs. 2250",
-        "Rs. 2370",
-        "Rs. 3000",
-        "Rs. 2200"
+        "ग्रेगर मेंडेल",
+        "ह्यूगो डी ब्रीज",
+        "टी.एच. मॉर्गन",
+        "डब्ल्यू. जोहानसन (W. Johannsen)"
       ],
-      "a": 0,
-      "ee": "SI = (P × R × T)/100 = (15000 × 5 × 3)/100 = Rs. 2250.",
-      "eh": "साधारण ब्याज = (15000 × 5 × 3)/100 = Rs. 2250।",
-      "sec": "Part I · Seed Science"
+      "a": 3,
+      "ee": "Wilhelm Johannsen proposed pure-line theory in 1903, showing that selection within a genetically homozygous pure line is ineffective because variation is purely environmental.",
+      "eh": "डब्ल्यू. जोहानसन ने 1903 में दिखाया कि पूर्णतः समयुग्मज शुद्ध वंशक्रम के भीतर चयन प्रभावी नहीं होता क्योंकि भिन्नता केवल वातावरणीय होती है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -1070,24 +1070,24 @@
       "eh": "इकाई अंक चक्र 4 है -> (17)^24 का इकाई अंक = 1।"
     },
     {
-      "qe": "A sum of Rs. 1430 is divided between Ram and Shyam in the ratio 3 : 8. Find Ram's share.",
-      "qh": "Rs. 1430 की राशि को राम और श्याम के बीच 3 : 8 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
+      "sec": "Part I · Horticulture",
+      "qe": "The 'Kesar' mango variety, renowned for its saffron-colored pulp and export quality, is primarily cultivated in which Indian state?",
+      "qh": "अपने केसरिया गूदे और निर्यात गुणवत्ता के लिए प्रसिद्ध 'केसर' आम की किस्म मुख्यतः किस राज्य में उगाई जाती है?",
       "oe": [
-        "Rs. 1040",
-        "Rs. 260",
-        "Rs. 520",
-        "Rs. 390"
+        "Gujarat",
+        "Uttar Pradesh",
+        "Maharashtra",
+        "Bihar"
       ],
       "oh": [
-        "Rs. 1040",
-        "Rs. 260",
-        "Rs. 520",
-        "Rs. 390"
+        "गुजरात",
+        "उत्तर प्रदेश",
+        "महाराष्ट्र",
+        "बिहार"
       ],
-      "a": 3,
-      "ee": "Ram's share = (3/(3+8)) × 1430 = Rs. 390.",
-      "eh": "राम का हिस्सा = (3/11) × 1430 = Rs. 390।",
-      "sec": "Part I · Agronomy"
+      "a": 0,
+      "ee": "Gir Kesar (GI-tagged) is grown around Junagadh/Gir in Gujarat. Alphonso is iconic to Maharashtra, Dashehari to UP, and Shahi litchi to Bihar.",
+      "eh": "गिर केसर (GI टैग प्राप्त) गुजरात के जूनागढ़ क्षेत्र की प्रमुख किस्म है, जबकि अल्फांसो महाराष्ट्र और दशहरी उत्तर प्रदेश में प्रसिद्ध हैं।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -1150,24 +1150,24 @@
       "eh": "Pearl millet (Bajra) holds the largest area among millets in India, thriving in arid Rajasthan/Gujarat. Finger millet (Ragi) is richest in Calcium (~344 mg/100g)."
     },
     {
-      "qe": "Find the Simple Interest on Rs. 14000 at 5% per annum for 3 years.",
-      "qh": "Rs. 14000 पर 5% वार्षिक ब्याज की दर से 3 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "sec": "Part I · Horticulture",
+      "qe": "Which plant hormone is sprayed commercially on pineapple plantations to synchronize uniform flowering and fruiting?",
+      "qh": "अनानास के बागानों में एकसमान पुष्पन और फलन (Synchronized Flowering) के लिए किस हार्मोन का व्यावसायिक छिड़काव किया जाता है?",
       "oe": [
-        "Rs. 2220",
-        "Rs. 2800",
-        "Rs. 2100",
-        "Rs. 2050"
+        "ABA",
+        "Ethephon (Ethylene) / NAA",
+        "CCC",
+        "Kinetin"
       ],
       "oh": [
-        "Rs. 2220",
-        "Rs. 2800",
-        "Rs. 2100",
-        "Rs. 2050"
+        "ABA",
+        "इथेफोन (एथिलीन) / NAA",
+        "CCC",
+        "काइनेटिन"
       ],
-      "a": 2,
-      "ee": "SI = (P × R × T)/100 = (14000 × 5 × 3)/100 = Rs. 2100.",
-      "eh": "साधारण ब्याज = (14000 × 5 × 3)/100 = Rs. 2100।",
-      "sec": "Part I · Agronomy"
+      "a": 1,
+      "ee": "Ethephon (releasing ethylene) or NAA triggers uniform floral induction in pineapple, enabling synchronized harvest schedules.",
+      "eh": "इथेफोन (एथिलीन मुक्त करने वाला) या NAA के छिड़काव से अनानास में एक साथ फूल आते हैं जिससे कटाई आसान हो जाती है।"
     },
     {
       "sec": "Part I · Genetics & Breeding",
@@ -1190,24 +1190,24 @@
       "eh": "प्रॉस्थेटिक समूह (जैसे हीम, FAD) एपोएंजाइम से स्थायी रूप से बंधे होते हैं, जबकि सह-एंजाइम (NAD+) अस्थायी रूप से जुड़ते हैं।"
     },
     {
-      "qe": "An agricultural sprayer is marked at Rs. 3200 and sold at a discount of 20%. Find its selling price.",
-      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 3200 है और इसे 20% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
+      "sec": "Part I · Plant Pathology",
+      "qe": "How does the typical carbon dioxide (CO₂) concentration of well-aerated agricultural soil air compare with that of ambient atmospheric air (~0.04%)?",
+      "qh": "सुवातित कृषि मृदा की वायु में कार्बन डाइऑक्साइड (CO₂) की सामान्य सांद्रता वायुमंडलीय हवा (~0.04%) की तुलना में कैसी होती है?",
       "oe": [
-        "Rs. 2600",
-        "Rs. 2560",
-        "Rs. 2530",
-        "Rs. 3100"
+        "Identical at 0.04 percent",
+        "About 10 to 100 times lower",
+        "About 10 to 100 times higher",
+        "Completely absent below 10 cm"
       ],
       "oh": [
-        "Rs. 2600",
-        "Rs. 2560",
-        "Rs. 2530",
-        "Rs. 3100"
+        "0.04 प्रतिशत के बिल्कुल समान",
+        "लगभग 10 से 100 गुना कम",
+        "लगभग 10 से 100 गुना अधिक",
+        "10 सेमी से नीचे पूर्णतः अनुपस्थित"
       ],
-      "a": 1,
-      "ee": "SP = MP × (100 − 20)/100 = 3200 × 80/100 = Rs. 2560.",
-      "eh": "विक्रय मूल्य = 3200 × 80/100 = Rs. 2560।",
-      "sec": "Part I · Seed Science"
+      "a": 2,
+      "ee": "Root and microbial respiration elevate soil air CO2 to ~0.3–3.0% (roughly 10–100× higher than ~0.04% in atmosphere), while O2 drops slightly to ~18–20%.",
+      "eh": "जड़ और सूक्ष्मजीव श्वसन के कारण मृदा वायु में CO2 ~0.3–3.0% (वायुमंडल से 10–100 गुना अधिक) होती है, जबकि O2 थोड़ी घटकर ~18–20% रह जाती है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -1230,64 +1230,64 @@
       "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 13 × 21 = 1092।"
     },
     {
-      "qe": "Find the Simple Interest on Rs. 2000 at 15% per annum for 5 years.",
-      "qh": "Rs. 2000 पर 15% वार्षिक ब्याज की दर से 5 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "sec": "Part I · Entomology",
+      "qe": "Which insect undergoes 'complete metamorphosis' (Holometabolous) with four distinct life stages: Egg → Larva → Pupa → Adult?",
+      "qh": "कौन-सा कीट 'पूर्ण कायांतरण' (Holometabolous: अंडा → लार्वा → प्यूपा → वयस्क) से होकर गुजरता है?",
       "oe": [
-        "Rs. 1800",
-        "Rs. 1500",
-        "Rs. 1620",
-        "Rs. 1450"
+        "Grasshopper",
+        "Aphid",
+        "Cockroach",
+        "Helicoverpa armigera (Gram pod borer)"
       ],
       "oh": [
-        "Rs. 1800",
-        "Rs. 1500",
-        "Rs. 1620",
-        "Rs. 1450"
+        "टिड्डा",
+        "माहू (एफिड)",
+        "तिलचट्टा",
+        "हेलिकोवर्पा आर्मीजेरा (चना फली छेदक)"
       ],
-      "a": 1,
-      "ee": "SI = (P × R × T)/100 = (2000 × 15 × 5)/100 = Rs. 1500.",
-      "eh": "साधारण ब्याज = (2000 × 15 × 5)/100 = Rs. 1500।",
-      "sec": "Part I · Seed Science"
+      "a": 3,
+      "ee": "Lepidoptera, Coleoptera, Diptera, and Hymenoptera undergo complete metamorphosis (holometabolous), whereas grasshoppers, aphids, and cockroaches are hemimetabolous (no pupa).",
+      "eh": "चना फली छेदक (लेपिडोप्टेरा) पूर्ण कायांतरण दर्शाता है जिसमें प्यूपा अवस्था होती है, जबकि टिड्डा, माहू और तिलचट्टा अपूर्ण कायांतरण दर्शाते हैं।"
     },
     {
-      "qe": "In Plant Pathology, which statement accurately describes 'NAA 200 ppm in October'?",
-      "qh": "Plant Pathology के संदर्भ में 'NAA 200 ppm in October' के लिए कौन-सा कथन सही है?",
+      "qe": "Late blight of potato, which caused the historic Irish Famine (1845), is caused by:",
+      "qh": "आलू का पछेती झुलसा रोग (Late blight), जो ऐतिहासिक आयरिश अकाल (1845) का कारण था, किससे होता है?",
       "oe": [
-        "Penetrance = proportion (%) of carriers expressing the trait (all-or-none); Expressivity = degree/severity of trait expression among th",
-        "Commission for",
-        "Spraying NAA @ 200 ppm during October (flower bud differentiation) followed by single deblossoming at bud burst significantly reduces m",
-        "'Germination' is the"
+        "Phytophthora infestans (oomycete)",
+        "Alternaria solani",
+        "Puccinia graminis",
+        "Xanthomonas oryzae"
       ],
       "oh": [
-        "Penetrance = proportion (%) of carriers expressing the trait (all-or-none); Expressivity = degree/severity of trait expression among th",
-        "Commission for",
-        "Spraying NAA @ 200 ppm during October (flower bud differentiation) followed by single deblossoming at bud burst significantly reduces m",
-        "'Germination' is the"
+        "फाइटोफ्थोरा इन्फेस्टैंस (ऊमाइसीट)",
+        "अल्टरनेरिया सोलेनाई",
+        "पक्सिनिया ग्रैमिनिस",
+        "जैंथोमोनास ओराइजी"
       ],
-      "a": 2,
-      "ee": "Verified fact: NAA 200 ppm in October — Spraying NAA @ 200 ppm during October (flower bud differentiation) followed by single deblossoming at bud burst significantly reduces malformation.",
-      "eh": "सत्यापित तथ्य: NAA 200 ppm in October — Spraying NAA @ 200 ppm during October (flower bud differentiation) followed by single deblossoming at bud burst significantly reduces malformation.",
+      "a": 0,
+      "ee": "Phytophthora infestans causes late blight under cool, humid weather; Alternaria solani causes early blight with concentric rings.",
+      "eh": "फाइटोफ्थोरा इन्फेस्टैंस ठंडे व आर्द्र मौसम में पछेती झुलसा पैदा करता है, जबकि अल्टरनेरिया सोलेनाई अगेती झुलसा फैलाता है।",
       "sec": "Part I · Plant Pathology"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "Find the average of the five numbers: 65, 68, 71, 74, and 77.",
-      "qh": "पाँच संख्याओं 65, 68, 71, 74 और 77 का औसत ज्ञात कीजिए।",
+      "sec": "Part I · Plant Physiology",
+      "qe": "The phenomenon of 'Photoperiodism' (flowering response to day/night length) is perceived in plants by which organ and photoreceptor pigment?",
+      "qh": "पौधों में 'दीप्तिकालिता' (Photoperiodism - पुष्पन पर दिन/रात की लंबाई का प्रभाव) किस अंग और वर्णक द्वारा ग्रहण की जाती है?",
       "oe": [
-        "68",
-        "71",
-        "74",
-        "77"
+        "Leaves, via Phytochrome",
+        "Roots, via Chlorophyll",
+        "Stems, via Carotene",
+        "Flowers, via Anthocyanin"
       ],
       "oh": [
-        "68",
-        "71",
-        "74",
-        "77"
+        "पत्तियां, फाइटोक्रोम द्वारा",
+        "जड़ें, क्लोरोफिल द्वारा",
+        "तने, कैरोटीन द्वारा",
+        "फूल, एंथोसाइनिन द्वारा"
       ],
-      "a": 1,
-      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 71.",
-      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 71।"
+      "a": 0,
+      "ee": "Leaves sense photoperiodic light/dark duration via the red/far-red photoreceptor phytochrome and transmit the flowering signal (florigen / FT protein) to the shoot apex.",
+      "eh": "पत्तियां फाइटोक्रोम वर्णक की सहायता से दिन-रात की अवधि को पहचानती हैं और फ्लोरिजन (FT प्रोटीन) संकेत प्ररोह शीर्ष तक भेजती हैं।"
     },
     {
       "qe": "What is the process of removing anthers from a bisexual flower before pollen shedding called?",
@@ -1310,24 +1310,24 @@
       "sec": "Part I · Genetics & Breeding"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'CK-60A'?",
-      "qh": "Agronomy के संदर्भ में 'CK-60A' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "In the 'Alley Cropping' agroforestry system practiced on sloping drylands, arable food crops are grown between contour-planted hedgerows of fast-growing nitrogen-fixing shrubs such as:",
+      "qh": "ढलानदार शुष्क भूमियों में 'एली क्रॉपिंग' कृषि वानिकी प्रणाली में खाद्य फसलें किन शीघ्र बढ़ने वाले नाइट्रोजन-स्थिरीकारी झाड़ियों की कतारों के बीच उगाई जाती हैं?",
       "oe": [
-        "CSH-1 = CK-60A (Combine Kafir-60A) × IS-84; released in 1964 as India's first sorghum hybrid.",
-        "Hardwood cuttings taken during winter dormancy are the cheapest, easiest commercial propagation method for grape, pomegranate, fig, and",
-        "Deep ploughing turns up soil-hibernating pupae (Helicoverpa, Spodoptera, red hairy caterpillar) and white grub stages, exposing them to",
-        "Kaolin reflects incoming solar radiation (higher albedo), reducing leaf temperature and vapor pressure deficit without blocking CO2 ent"
+        "Pinus roxburghii (Chir pine)",
+        "Eucalyptus tereticornis (Safeda)",
+        "Tectona grandis (Teak wood)",
+        "Leucaena leucocephala (Subabul)"
       ],
       "oh": [
-        "CSH-1 = CK-60A (Combine Kafir-60A) × IS-84; released in 1964 as India's first sorghum hybrid.",
-        "Hardwood cuttings taken during winter dormancy are the cheapest, easiest commercial propagation method for grape, pomegranate, fig, and",
-        "Deep ploughing turns up soil-hibernating pupae (Helicoverpa, Spodoptera, red hairy caterpillar) and white grub stages, exposing them to",
-        "Kaolin reflects incoming solar radiation (higher albedo), reducing leaf temperature and vapor pressure deficit without blocking CO2 ent"
+        "पाइनस रॉक्सबर्घाई (चीड़ वृक्ष)",
+        "यूकेलिप्टस टेरेटिकॉर्निस (सफेदा)",
+        "टेक्टोना ग्रैंडिस (सागौन वृक्ष)",
+        "ल्यूसीना ल्यूकोसेफाला (सुबबूल)"
       ],
-      "a": 0,
-      "ee": "Verified fact: CK-60A — CSH-1 = CK-60A (Combine Kafir-60A) × IS-84; released in 1964 as India's first sorghum hybrid.",
-      "eh": "सत्यापित तथ्य: CK-60A — CSH-1 = CK-60A (Combine Kafir-60A) × IS-84; released in 1964 as India's first sorghum hybrid.",
-      "sec": "Part I · Agronomy"
+      "a": 3,
+      "ee": "Subabul (Leucaena leucocephala) and Gliricidia sepium are pruned periodically in alley cropping to supply N-rich green leaf mulch, fodder, and soil erosion barriers.",
+      "eh": "एली क्रॉपिंग में सुबबूल (Leucaena) व ग्लिरिसिडिया की कतारों के बीच फसलें उगाई जाती हैं; इनकी कटाई से हरी खाद मल्च व चारा मिलता है।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 85 m long and 57 m wide. What is its area (in sq. m)?",
@@ -1351,63 +1351,63 @@
     },
     {
       "sec": "Part I · Soil Science",
-      "qe": "In Soil Science, which statement accurately describes 'Stale seedbed'?",
-      "qh": "Soil Science के संदर्भ में 'Stale seedbed' के लिए कौन-सा कथन सही है?",
+      "qe": "Which crop growth parameter integrates Leaf Area Index over the entire crop growth duration (expressed in days) to reflect total photosynthetic persistence?",
+      "qh": "कौन सा फसल वृद्धि मापदंड पूरी फसल अवधि में पत्ती क्षेत्र सूचकांक का समाकलन (दिनों में) कर कुल प्रकाश-संश्लेषण स्थायित्व दर्शाता है?",
       "oe": [
-        "Eublemma amabilis (white lac predator) and Holcocera pulverea (black lac predator) are the two major lepidopteran predators of lac; Gal",
-        "Stale seedbed flushes and kills early weeds prior to sowing; blind tillage is performed after sowing but before crop emergence.",
-        "All Excel formulas start",
-        "HIGH-ACCURACY 30"
+        "Leaf Weight Ratio (LWR)",
+        "Leaf Area Duration (LAD)",
+        "Relative Growth Rate (RGR)",
+        "Crop Growth Rate (CGR)"
       ],
       "oh": [
-        "Eublemma amabilis (white lac predator) and Holcocera pulverea (black lac predator) are the two major lepidopteran predators of lac; Gal",
-        "Stale seedbed flushes and kills early weeds prior to sowing; blind tillage is performed after sowing but before crop emergence.",
-        "All Excel formulas start",
-        "HIGH-ACCURACY 30"
+        "पत्ती भार अनुपात (LWR)",
+        "पत्ती क्षेत्र अवधि (LAD)",
+        "सापेक्ष वृद्धि दर (RGR)",
+        "फसल वृद्धि दर (CGR)"
       ],
       "a": 1,
-      "ee": "Verified fact: Stale seedbed — Stale seedbed flushes and kills early weeds prior to sowing; blind tillage is performed after sowing but before crop emergence.",
-      "eh": "सत्यापित तथ्य: Stale seedbed — Stale seedbed flushes and kills early weeds prior to sowing; blind tillage is performed after sowing but before crop emergence."
+      "ee": "LAD = [(LAI1 + LAI2) / 2] × (t2 − t1), expressed in days; grain yield in cereals correlates strongly with post-anthesis LAD.",
+      "eh": "LAD = [(LAI1 + LAI2)/2] × (t2 − t1) दिनों में व्यक्त होती है; पुष्पन के बाद उच्च LAD अनाज की उपज से सीधे जुड़ा होता है।"
     },
     {
-      "qe": "Find the average of the five numbers: 191, 196, 201, 206, and 211.",
-      "qh": "पाँच संख्याओं 191, 196, 201, 206 और 211 का औसत ज्ञात कीजिए।",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "In India, the Krishi Vigyan Kendra (KVK) network was first launched in 1974 at which location based on the Mohan Singh Mehta Committee report?",
+      "qh": "मोहन सिंह मेहता समिति की सिफारिश पर वर्ष 1974 में भारत का पहला कृषि विज्ञान केंद्र (KVK) कहां स्थापित किया गया था?",
       "oe": [
-        "201",
-        "196",
-        "211",
-        "206"
+        "Ludhiana",
+        "Puducherry (Pondicherry)",
+        "Pantnagar",
+        "Hisar"
       ],
       "oh": [
-        "201",
-        "196",
-        "211",
-        "206"
+        "लुधियाना",
+        "पुदुचेरी (पांडिचेरी)",
+        "पंतनगर",
+        "हिसार"
       ],
-      "a": 0,
-      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 201.",
-      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 201।",
-      "sec": "Part I · Agronomy"
+      "a": 1,
+      "ee": "India's first KVK was established in 1974 in Puducherry under the administrative control of Tamil Nadu Agricultural University (TNAU), Coimbatore.",
+      "eh": "भारत का पहला कृषि विज्ञान केंद्र (KVK) 1974 में पुदुचेरी में तमिलनाडु कृषि विश्वविद्यालय (TNAU) के अंतर्गत स्थापित किया गया था।"
     },
     {
-      "qe": "Calculate the Compound Interest on Rs. 9500 at 10% per annum compounded annually for 2 years.",
-      "qh": "Rs. 9500 पर 10% वार्षिक चक्रवृद्धि ब्याज दर से 2 वर्षों का चक्रवृद्धि ब्याज (CI) ज्ञात कीजिए।",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "What is the standard power requirement equivalent of 1 metric horsepower (hp) in watts?",
+      "qh": "कृषि अभियांत्रिकी में 1 मीट्रिक हॉर्सपावर (hp) कितने वाट के बराबर होता है?",
       "oe": [
-        "Rs. 1995",
-        "Rs. 1900",
-        "Rs. 1970",
-        "Rs. 2045"
+        "550 W",
+        "646 W",
+        "735.5 W (approx 746 W electrical)",
+        "1000 W"
       ],
       "oh": [
-        "Rs. 1995",
-        "Rs. 1900",
-        "Rs. 1970",
-        "Rs. 2045"
+        "550 वाट",
+        "646 वाट",
+        "735.5 वाट (लगभग 746 वाट इलेक्ट्रिकल)",
+        "1000 वाट"
       ],
-      "a": 0,
-      "ee": "A = 9500 × (1 + 10/100)^2 = Rs. 11495; CI = A − P = Rs. 1995.",
-      "eh": "मिश्रधन = Rs. 11495; चक्रवृद्धि ब्याज = 11495 − 9500 = Rs. 1995।",
-      "sec": "Part I · Seed Science"
+      "a": 2,
+      "ee": "1 metric horsepower = 735.5 W (75 kgf·m/s), while 1 mechanical/imperial horsepower = 746 W (550 ft·lbf/s).",
+      "eh": "1 मीट्रिक हॉर्सपावर = 735.5 वाट और 1 यांत्रिक हॉर्सपावर = 746 वाट होता है।"
     }
   ]
 }

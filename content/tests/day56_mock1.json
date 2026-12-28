@@ -27,7 +27,7 @@
       "a": 0,
       "ee": "A = 13000 × (1 + 20/100)^2 = Rs. 18720; CI = A − P = Rs. 5720.",
       "eh": "मिश्रधन = Rs. 18720; चक्रवृद्धि ब्याज = 18720 − 13000 = Rs. 5720।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -87,7 +87,7 @@
       "a": 0,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 89.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 89।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Simple Interest on Rs. 11000 at 6% per annum for 2 years.",
@@ -107,7 +107,7 @@
       "a": 2,
       "ee": "SI = (P × R × T)/100 = (11000 × 6 × 2)/100 = Rs. 1320.",
       "eh": "साधारण ब्याज = (11000 × 6 × 2)/100 = Rs. 1320।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 33 m long and 50 m wide. What is its area (in sq. m)?",
@@ -150,7 +150,7 @@
       "sec": "Part I · Horticulture"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the average of the five numbers: 218, 222, 226, 230, and 234.",
       "qh": "पाँच संख्याओं 218, 222, 226, 230 और 234 का औसत ज्ञात कीजिए।",
       "oe": [
@@ -187,7 +187,7 @@
       "a": 1,
       "ee": "SP = MP × (100 − 10)/100 = 2300 × 90/100 = Rs. 2070.",
       "eh": "विक्रय मूल्य = 2300 × 90/100 = Rs. 2070।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is the unit digit of (28)^73?",
@@ -227,7 +227,7 @@
       "a": 3,
       "ee": "SP = CP × (100 + 25)/100 = 3700 × 125/100 = Rs. 4625.",
       "eh": "SP = 3700 × 125/100 = Rs. 4625।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 2100 and sells it at a profit of 24%. What is the selling price?",
@@ -247,27 +247,27 @@
       "a": 3,
       "ee": "SP = CP × (100 + 24)/100 = 2100 × 124/100 = Rs. 2604.",
       "eh": "SP = 2100 × 124/100 = Rs. 2604।",
-      "sec": "Part I · Plant Physiology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Entomology, which statement accurately describes 'Inhibiting mitotic spindle microtubule formation'?",
-      "qh": "Entomology के संदर्भ में 'Inhibiting mitotic spindle microtubule formation' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Entomology",
+      "qe": "In a Maize + Soybean intercropping trial, sole maize yields 40 q/ha and sole soybean yields 20 q/ha. In intercropping, maize yields 30 q/ha and soybean yields 10 q/ha. What is the Land Equivalent Ratio (LER)?",
+      "qh": "मक्का + सोयाबीन अंतरफसल परीक्षण में एकल मक्का 40 क्विं/हे और एकल सोयाबीन 20 क्विं/हे उपज देती है। अंतरफसल में मक्का 30 क्विं/हे और सोयाबीन 10 क्विं/हे मिलती है। LER कितना होगा?",
       "oe": [
-        "Colchicine binds tubulin dimers, preventing spindle fiber assembly at metaphase; replicated sister chromatids separate but fail to move",
-        "Integrate ICAR",
-        ".docx is Word, .xlsx is",
-        "Retting uses anaerobic"
+        "1.00",
+        "1.25",
+        "1.15",
+        "1.50"
       ],
       "oh": [
-        "Colchicine binds tubulin dimers, preventing spindle fiber assembly at metaphase; replicated sister chromatids separate but fail to move",
-        "Integrate ICAR",
-        ".docx is Word, .xlsx is",
-        "Retting uses anaerobic"
+        "1.00",
+        "1.25",
+        "1.15",
+        "1.50"
       ],
-      "a": 0,
-      "ee": "Verified fact: Inhibiting mitotic spindle microtubule formation — Colchicine binds tubulin dimers, preventing spindle fiber assembly at metaphase; replicated sister chromatids separate but fail to move to poles, doubling chromosome number.",
-      "eh": "सत्यापित तथ्य: Inhibiting mitotic spindle microtubule formation — Colchicine binds tubulin dimers, preventing spindle fiber assembly at metaphase; replicated sister chromatids separate but fail to move to poles, doubling chromosome number.",
-      "sec": "Part I · Entomology"
+      "a": 1,
+      "ee": "LER = (30/40) + (10/20) = 0.75 + 0.50 = 1.25, indicating a 25% land-use efficiency advantage over sole cropping.",
+      "eh": "LER = (30/40) + (10/20) = 0.75 + 0.50 = 1.25, जो एकल फसल पर 25% भूमि बचत दर्शाता है।"
     },
     {
       "qe": "What is 32% of 300?",
@@ -307,27 +307,27 @@
       "a": 0,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 114.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 114।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "Under what real-world economic circumstance does a smallholder farmer's 'Marketed Surplus' EXCEED their 'Marketable Surplus'?",
-      "qh": "Under what real-world economic circumstance does a smallholder farmer's 'Marketed Surplus' EXCEED their 'Marketable Surplus'?",
+      "qe": "A rectangular agricultural seed plot is 74 m long and 43 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 74 मीटर और चौड़ाई 43 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "When the farmer engages in distress sale immediately after harvest to repay urgent debts, later buying back grain for family consumption",
-        "When the farmer retains extra produce for seed and livestock feed",
-        "When MSP is doubled before sowing",
-        "When zero-till farming eliminates harvesting losses"
+        "3182 sq. m",
+        "234 sq. m",
+        "3139 sq. m",
+        "3256 sq. m"
       ],
       "oh": [
-        "When the farmer engages in distress sale immediately after harvest to repay urgent debts, later buying back grain for family consumption",
-        "When the farmer retains extra produce for seed and livestock feed",
-        "When MSP is doubled before sowing",
-        "When zero-till farming eliminates harvesting losses"
+        "3182 sq. m",
+        "234 sq. m",
+        "3139 sq. m",
+        "3256 sq. m"
       ],
       "a": 0,
-      "ee": "Marketable Surplus = Total output minus on-farm/family needs; Marketed Surplus = actual quantity sold. In distress sale, small farmers sell more than their true surplus (Marketed > Marketable).",
-      "eh": "Marketable Surplus = Total output minus on-farm/family needs; Marketed Surplus = actual quantity sold. In distress sale, small farmers sell more than their true surplus (Marketed > Marketable)."
+      "ee": "Area of rectangle = Length × Breadth = 74 × 43 = 3182 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 74 × 43 = 3182 वर्ग मीटर।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -367,27 +367,27 @@
       "a": 1,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 202.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 202।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In the classical three-stage agricultural production function (Law of Diminishing Marginal Returns), which stage constitutes the 'Rational Zone of Production' and what are its exact elasticity boundaries?",
-      "qh": "In the classical three-stage agricultural production function (Law of Diminishing Marginal Returns), which stage constitutes the 'Rational Zone of Production' and what are its exact elasticity boundaries?",
+      "qe": "Which crop uses 'Alternate Wetting and Drying' (AWD) to save water?",
+      "qh": "Which crop uses 'Alternate Wetting and Drying' (AWD) to save water?",
       "oe": [
-        "Stage I, where Marginal Product > Average Product and Elasticity of Production (Ep) > 1",
-        "Stage II, bounded between maximum Average Product (MP = AP, Ep = 1) and maximum Total Product (MP = 0, Ep = 0)",
-        "Stage I and Stage III combined, where Marginal Product is negative or rising",
-        "Stage II, where Elasticity of Production (Ep) is strictly greater than 2"
+        "Cotton",
+        "Wheat",
+        "Transplanted rice",
+        "Sugarcane"
       ],
       "oh": [
-        "Stage I, where Marginal Product > Average Product and Elasticity of Production (Ep) > 1",
-        "Stage II, bounded between maximum Average Product (MP = AP, Ep = 1) and maximum Total Product (MP = 0, Ep = 0)",
-        "Stage I and Stage III combined, where Marginal Product is negative or rising",
-        "Stage II, where Elasticity of Production (Ep) is strictly greater than 2"
+        "Cotton",
+        "Wheat",
+        "Transplanted rice",
+        "Sugarcane"
       ],
-      "a": 1,
-      "ee": "Stage II (0 <= Ep <= 1) is the Rational Zone: it begins where AP peaks (MP = AP, Ep = 1) and ends where TP peaks (MP = 0, Ep = 0). Profit is maximized inside Stage II where MVP = MIC.",
-      "eh": "Stage II (0 <= Ep <= 1) is the Rational Zone: it begins where AP peaks (MP = AP, Ep = 1) and ends where TP peaks (MP = 0, Ep = 0). Profit is maximized inside Stage II where MVP = MIC."
+      "a": 2,
+      "ee": "AWD saves 15–30% water and reduces methane in transplanted rice.",
+      "eh": "AWD saves 15–30% water and reduces methane in transplanted rice."
     },
     {
       "qe": "A rectangular agricultural seed plot is 80 m long and 17 m wide. What is its area (in sq. m)?",
@@ -427,7 +427,7 @@
       "a": 0,
       "ee": "SP = CP × (100 + 25)/100 = 4400 × 125/100 = Rs. 5500.",
       "eh": "SP = 4400 × 125/100 = Rs. 5500।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Agronomy",
@@ -467,27 +467,27 @@
       "a": 1,
       "ee": "SI = (P × R × T)/100 = (7000 × 6 × 4)/100 = Rs. 1680.",
       "eh": "साधारण ब्याज = (7000 × 6 × 4)/100 = Rs. 1680।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "What is the exact difference between 'Deep Litter System' and 'Battery Cage System' in poultry housing?",
-      "qh": "What is the exact difference between 'Deep Litter System' and 'Battery Cage System' in poultry housing?",
+      "qe": "Which digital livestock database platform assigns a unique 12-digit Pashu Aadhaar ear-tag ID to every bovine animal in India for tracking vaccination, breeding, and milk yield?",
+      "qh": "Which digital livestock database platform assigns a unique 12-digit Pashu Aadhaar ear-tag ID to every bovine animal in India for tracking vaccination, breeding, and milk yield?",
       "oe": [
-        "Deep litter raises birds on 4–6 inch dry bedding (sawdust/rice husk) floor; cages house layers in elevated wire compartments maximizing stocking density and clean eggs",
-        "Deep litter is strictly for ducks; cages are strictly for goats",
-        "Both require 100% open free-range pasture",
-        "Cages are banned for broilers because of low egg count"
+        "Bharat Pashudhan (NDLM — National Digital Livestock Mission)",
+        "e-GOPALA only",
+        "PM-KISAN",
+        "e-NAM"
       ],
       "oh": [
-        "Deep litter raises birds on 4–6 inch dry bedding (sawdust/rice husk) floor; cages house layers in elevated wire compartments maximizing stocking density and clean eggs",
-        "Deep litter is strictly for ducks; cages are strictly for goats",
-        "Both require 100% open free-range pasture",
-        "Cages are banned for broilers because of low egg count"
+        "Bharat Pashudhan (NDLM — National Digital Livestock Mission)",
+        "e-GOPALA only",
+        "PM-KISAN",
+        "e-NAM"
       ],
       "a": 0,
-      "ee": "Deep litter is standard for broilers and backyard flocks; elevated wire cages maximize space, hygiene, and feed efficiency in commercial egg layers.",
-      "eh": "Deep litter is standard for broilers and backyard flocks; elevated wire cages maximize space, hygiene, and feed efficiency in commercial egg layers."
+      "ee": "Bharat Pashudhan (NDLM) integrates 12-digit Pashu Aadhaar IDs across vaccination (NADCP), AI, and productivity recording; e-GOPALA is the farmer-facing companion app.",
+      "eh": "Bharat Pashudhan (NDLM) integrates 12-digit Pashu Aadhaar IDs across vaccination (NADCP), AI, and productivity recording; e-GOPALA is the farmer-facing companion app."
     },
     {
       "sec": "Part I · Seed Science",
@@ -527,10 +527,10 @@
       "a": 3,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 229.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 229।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A grain merchant buys a seed lot for Rs. 4700 and sells it at a profit of 8%. What is the selling price?",
       "qh": "एक बीज व्यापारी Rs. 4700 में बीज खरीदकर 8% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
@@ -551,23 +551,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "Under the Modified Interest Subvention Scheme (MISS) for short-term crop loans up to Rs 3 lakh availed through Kisan Credit Card (KCC), what is the effective annual interest rate paid by a farmer who repays promptly?",
-      "qh": "Under the Modified Interest Subvention Scheme (MISS) for short-term crop loans up to Rs 3 lakh availed through Kisan Credit Card (KCC), what is the effective annual interest rate paid by a farmer who repays promptly?",
+      "qe": "In December 2024 (effective 1 January 2025), the Reserve Bank of India revised the collateral-free agricultural loan limit (including Kisan Credit Card loans) per borrower from Rs 1.6 lakh to:",
+      "qh": "In December 2024 (effective 1 January 2025), the Reserve Bank of India revised the collateral-free agricultural loan limit (including Kisan Credit Card loans) per borrower from Rs 1.6 lakh to:",
       "oe": [
-        "7.0% per annum",
-        "5.5% per annum",
-        "4.0% per annum (7% base rate minus 3% Prompt Repayment Incentive)",
-        "2.0% per annum"
+        "Rs 1.8 lakh",
+        "Rs 2.0 lakh",
+        "Rs 3.0 lakh",
+        "Rs 5.0 lakh"
       ],
       "oh": [
-        "7.0% per annum",
-        "5.5% per annum",
-        "4.0% per annum (7% base rate minus 3% Prompt Repayment Incentive)",
-        "2.0% per annum"
+        "Rs 1.8 lakh",
+        "Rs 2.0 lakh",
+        "Rs 3.0 lakh",
+        "Rs 5.0 lakh"
       ],
-      "a": 2,
-      "ee": "Under MISS, banks receive 1.5% interest subvention to lend at 7% p.a. up to Rs 3 lakh, and farmers who repay on time get a 3% Prompt Repayment Incentive (PRI), reducing the effective rate to 4% p.a.",
-      "eh": "Under MISS, banks receive 1.5% interest subvention to lend at 7% p.a. up to Rs 3 lakh, and farmers who repay on time get a 3% Prompt Repayment Incentive (PRI), reducing the effective rate to 4% p.a."
+      "a": 1,
+      "ee": "RBI raised the limit for collateral-free agriculture loans (including KCC) from Rs 1.6 lakh to Rs 2.0 lakh per borrower effective 1 January 2025 to cover rising input costs.",
+      "eh": "RBI raised the limit for collateral-free agriculture loans (including KCC) from Rs 1.6 lakh to Rs 2.0 lakh per borrower effective 1 January 2025 to cover rising input costs."
     },
     {
       "sec": "Part I · Genetics & Breeding",
@@ -627,7 +627,7 @@
       "a": 0,
       "ee": "Ram's share = (3/(3+5)) × 840 = Rs. 315.",
       "eh": "राम का हिस्सा = (3/8) × 840 = Rs. 315।",
-      "sec": "Part I · Horticulture"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the average of the five numbers: 101, 103, 105, 107, and 109.",
@@ -647,10 +647,10 @@
       "a": 2,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 105.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 105।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Simple Interest on Rs. 2000 at 15% per annum for 3 years.",
       "qh": "Rs. 2000 पर 15% वार्षिक ब्याज की दर से 3 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
@@ -727,10 +727,10 @@
       "a": 3,
       "ee": "SP = CP × (100 + 20)/100 = 1200 × 120/100 = Rs. 1440.",
       "eh": "SP = 1200 × 120/100 = Rs. 1440।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the average of the five numbers: 134, 135, 136, 137, and 138.",
       "qh": "पाँच संख्याओं 134, 135, 136, 137 और 138 का औसत ज्ञात कीजिए।",
       "oe": [
@@ -750,24 +750,24 @@
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 136।"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Mango'?",
-      "qh": "Agronomy के संदर्भ में 'Mango' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "The dwarf mango hybrid 'Amrapali', developed at IARI for high-density planting (2.5 m × 2.5 m, 1600 plants/ha), is a cross between:",
+      "qh": "IARI द्वारा सघन रोपण (2.5 मी × 2.5 मी, 1600 पौधे/हेक्टेयर) हेतु विकसित बौनी आम संकर 'आम्रपाली' किसका संकरण है?",
       "oe": [
-        "Epicotyl (stone) grafting allows rapid, inexpensive mass multiplication of mango (Alphonso, Kesar) during the humid monsoon season in K",
-        "Intermediate class",
-        "Under IMSCS, certified",
-        "Propping/wrapping ties adjacent sugarcane clumps together at 6–7 months age to prevent lodging and preserve sucrose content."
+        "Dashehari × Neelum",
+        "Neelum × Dashehari",
+        "Neelum × Alphonso",
+        "Ratna × Alphonso"
       ],
       "oh": [
-        "Epicotyl (stone) grafting allows rapid, inexpensive mass multiplication of mango (Alphonso, Kesar) during the humid monsoon season in K",
-        "Intermediate class",
-        "Under IMSCS, certified",
-        "Propping/wrapping ties adjacent sugarcane clumps together at 6–7 months age to prevent lodging and preserve sucrose content."
+        "दशहरी × नीलम",
+        "नीलम × दशहरी",
+        "नीलम × अल्फांसो",
+        "रत्ना × अल्फांसो"
       ],
       "a": 0,
-      "ee": "Verified fact: Mango — Epicotyl (stone) grafting allows rapid, inexpensive mass multiplication of mango (Alphonso, Kesar) during the humid monsoon season in Konkan, Maharashtra.",
-      "eh": "सत्यापित तथ्य: Mango — Epicotyl (stone) grafting allows rapid, inexpensive mass multiplication of mango (Alphonso, Kesar) during the humid monsoon season in Konkan, Maharashtra.",
-      "sec": "Part I · Agronomy"
+      "ee": "Amrapali = Dashehari × Neelum (dwarf, regular bearer, high beta-carotene); its reciprocal cross Neelum × Dashehari produced Mallika.",
+      "eh": "आम्रपाली = दशहरी × नीलम (बौनी, नियमित फलन); इसके व्युत्क्रम संकरण नीलम × दशहरी से मल्लिका विकसित हुई।"
     },
     {
       "qe": "Evaluate the algebraic expression: (36 + 20)² − (36 − 20)².",
@@ -810,24 +810,24 @@
       "sec": "Part I · Entomology"
     },
     {
-      "qe": "In Agri Econ / Ext / Engg, which statement accurately describes 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE A'?",
-      "qh": "Agri Econ / Ext / Engg के संदर्भ में 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE A' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "In the biological defense of plants against oxidative stress (drought, salinity, UV), which key antioxidant enzyme directly dismutates toxic superoxide radicals (O2•-) into H2O2 and O2?",
+      "qh": "सूखा, लवणता और UV तनाव में ऑक्सीकारी क्षति से पौधों की रक्षा करते हुए कौन सा प्रमुख एंटीऑक्सीडेंट एंजाइम विषाक्त सुपरऑक्साइड (O2•⁻) को H2O2 और O2 में बदलता है?",
       "oe": [
-        "Combined rate =",
-        "Walter Sutton and Theodor Boveri (1902) proposed the Chromosomal Theory; T.H. Morgan later provided experimental proof using Drosophila",
-        "Vertical (oligogenic, race-specific) resistance reduces initial effective inoculum (X0) and delays epidemic onset, whereas horizontal r",
-        "ALL 6 NSC PART I"
+        "Invertase hydrolase",
+        "Nitrate reductase (NR)",
+        "RuBisCO activase (RCA)",
+        "Superoxide dismutase (SOD)"
       ],
       "oh": [
-        "Combined rate =",
-        "Walter Sutton and Theodor Boveri (1902) proposed the Chromosomal Theory; T.H. Morgan later provided experimental proof using Drosophila",
-        "Vertical (oligogenic, race-specific) resistance reduces initial effective inoculum (X0) and delays epidemic onset, whereas horizontal r",
-        "ALL 6 NSC PART I"
+        "इनवर्टेज़ हाइड्रोलेज़",
+        "नाइट्रेट रिडक्टेज़ (NR)",
+        "रुबिस्को एक्टिवेज़ (RCA)",
+        "सुपरऑक्साइड डिसम्यूटेज़ (SOD)"
       ],
       "a": 3,
-      "ee": "Verified fact: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE A — ALL 6 NSC PART I",
-      "eh": "सत्यापित तथ्य: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE A — ALL 6 NSC PART I",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "ee": "SOD is the first line of enzymatic ROS defense (2 O2•- + 2 H+ -> H2O2 + O2), after which Catalase (CAT) and Ascorbate Peroxidase (APX) detoxify H2O2 into H2O.",
+      "eh": "सुपरऑक्साइड डिसम्यूटेज़ (SOD) प्रथम रक्षा पंक्ति के रूप में O2•⁻ को H2O2 में बदलता है, जिसे बाद में कैटालेज़ व परॉक्सीडेज़ जल में बदलते हैं।"
     },
     {
       "qe": "What is 45% of 900?",
@@ -887,7 +887,7 @@
       "a": 0,
       "ee": "SP = CP × (100 + 12)/100 = 300 × 112/100 = Rs. 336.",
       "eh": "SP = 300 × 112/100 = Rs. 336।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Simple Interest on Rs. 1500 at 5% per annum for 4 years.",
@@ -907,27 +907,27 @@
       "a": 1,
       "ee": "SI = (P × R × T)/100 = (1500 × 5 × 4)/100 = Rs. 300.",
       "eh": "साधारण ब्याज = (1500 × 5 × 4)/100 = Rs. 300।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Plant Physiology, which statement accurately describes 'Normal male'?",
-      "qh": "Plant Physiology के संदर्भ में 'Normal male' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Plant Physiology",
+      "qe": "In photoperiodism, which pigment exists in two interconvertible forms (Pr and Pfr) and regulates flowering responses in plants?",
+      "qh": "दीप्तिकालिता (photoperiodism) में कौन-सा वर्णक दो अंतर-परिवर्तनीय रूपों (Pr और Pfr) में पाया जाता है और पौधों में पुष्पन को नियंत्रित करता है?",
       "oe": [
-        "Bridges X/A ratios: >=1.0 = Female (>1.0 metafemale), 0.5–1.0 = Intersex, 0.5 = Normal male, <0.5 = Metamale.",
-        "Higher positive CTD (Air temp − Canopy temp) reflects sustained water uptake by deep roots and open stomata providing evaporative cooli",
-        "Polyembryonic seeds produce apomictic nucellar seedlings genetically identical to the mother plant, ensuring uniform orchard vigor and ",
-        "High EC = low vigour"
+        "Chlorophyll b",
+        "Carotene",
+        "Xanthophyll",
+        "Phytochrome"
       ],
       "oh": [
-        "Bridges X/A ratios: >=1.0 = Female (>1.0 metafemale), 0.5–1.0 = Intersex, 0.5 = Normal male, <0.5 = Metamale.",
-        "Higher positive CTD (Air temp − Canopy temp) reflects sustained water uptake by deep roots and open stomata providing evaporative cooli",
-        "Polyembryonic seeds produce apomictic nucellar seedlings genetically identical to the mother plant, ensuring uniform orchard vigor and ",
-        "High EC = low vigour"
+        "क्लोरोफिल b",
+        "कैरोटीन",
+        "ज़ैंथोफिल",
+        "फाइटोक्रोम"
       ],
-      "a": 0,
-      "ee": "Verified fact: Normal male — Bridges X/A ratios: >=1.0 = Female (>1.0 metafemale), 0.5–1.0 = Intersex, 0.5 = Normal male, <0.5 = Metamale.",
-      "eh": "सत्यापित तथ्य: Normal male — Bridges X/A ratios: >=1.0 = Female (>1.0 metafemale), 0.5–1.0 = Intersex, 0.5 = Normal male, <0.5 = Metamale.",
-      "sec": "Part I · Plant Physiology"
+      "a": 3,
+      "ee": "Phytochrome absorbs red light (660 nm) converting Pr to active Pfr, and far-red light (730 nm) converting Pfr back to Pr.",
+      "eh": "फाइटोक्रोम लाल प्रकाश (660 nm) अवशोषित कर Pr से सक्रिय Pfr रूप में तथा दूर-लाल प्रकाश (730 nm) में पुनः Pr रूप में परिवर्तित हो जाता है।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 39 m long and 38 m wide. What is its area (in sq. m)?",
@@ -987,27 +987,27 @@
       "a": 1,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 197.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 197।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "In Agronomy, which statement accurately describes 'Whiteflies, aphids, and leafminers'?",
-      "qh": "Agronomy के संदर्भ में 'Whiteflies, aphids, and leafminers' के लिए कौन-सा कथन सही है?",
+      "qe": "Which nutrient is critically required during pegging and pod development in groundnut to prevent 'pops' (empty pods)?",
+      "qh": "मूंगफली में पेगिंग और फली विकास के दौरान खाली फली ('पॉप्स') बनने से रोकने के लिए कौन-सा पोषक तत्व अत्यंत आवश्यक है?",
       "oe": [
-        "Yellow sticky traps attract phototactic whiteflies, winged aphids, jassids, and serpentine leafminers, whereas blue sticky traps specif",
-        "F5 starts from slide 1;",
-        "Separates seeds by",
-        "Each letter shifts"
+        "Nitrogen",
+        "Potassium",
+        "Molybdenum",
+        "Calcium"
       ],
       "oh": [
-        "Yellow sticky traps attract phototactic whiteflies, winged aphids, jassids, and serpentine leafminers, whereas blue sticky traps specif",
-        "F5 starts from slide 1;",
-        "Separates seeds by",
-        "Each letter shifts"
+        "नाइट्रोजन",
+        "पोटैशियम",
+        "मोलिब्डेनम",
+        "कैल्शियम"
       ],
-      "a": 0,
-      "ee": "Verified fact: Whiteflies, aphids, and leafminers — Yellow sticky traps attract phototactic whiteflies, winged aphids, jassids, and serpentine leafminers, whereas blue sticky traps specifically attract thrips.",
-      "eh": "सत्यापित तथ्य: Whiteflies, aphids, and leafminers — Yellow sticky traps attract phototactic whiteflies, winged aphids, jassids, and serpentine leafminers, whereas blue sticky traps specifically attract thrips."
+      "a": 3,
+      "ee": "Groundnut absorbs calcium directly through the developing peg and pod from the podding zone; gypsum (CaSO4·2H2O) applied at flowering prevents empty pods ('pops').",
+      "eh": "मूंगफली में विकसित होते पेग और फली द्वारा सीधे मृदा से कैल्शियम का अवशोषण होता है; फूल आने पर जिप्सम देने से खाली फली ('पॉप्स') नहीं बनती।"
     },
     {
       "qe": "A sum of Rs. 1520 is divided between Ram and Shyam in the ratio 3 : 5. Find Ram's share.",
@@ -1027,7 +1027,7 @@
       "a": 0,
       "ee": "Ram's share = (3/(3+5)) × 1520 = Rs. 570.",
       "eh": "राम का हिस्सा = (3/8) × 1520 = Rs. 570।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 89 m long and 40 m wide. What is its area (in sq. m)?",
@@ -1067,7 +1067,7 @@
       "a": 2,
       "ee": "SI = (P × R × T)/100 = (14500 × 12 × 4)/100 = Rs. 6960.",
       "eh": "साधारण ब्याज = (14500 × 12 × 4)/100 = Rs. 6960।",
-      "sec": "Part I · Entomology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Simple Interest on Rs. 9000 at 10% per annum for 3 years.",
@@ -1087,7 +1087,7 @@
       "a": 0,
       "ee": "SI = (P × R × T)/100 = (9000 × 10 × 3)/100 = Rs. 2700.",
       "eh": "साधारण ब्याज = (9000 × 10 × 3)/100 = Rs. 2700।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the average of the five numbers: 67, 70, 73, 76, and 79.",
@@ -1107,7 +1107,7 @@
       "a": 0,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 73.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 73।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 3000 and sells it at a profit of 20%. What is the selling price?",
@@ -1127,7 +1127,7 @@
       "a": 1,
       "ee": "SP = CP × (100 + 20)/100 = 3000 × 120/100 = Rs. 3600.",
       "eh": "SP = 3000 × 120/100 = Rs. 3600।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 17 m long and 11 m wide. What is its area (in sq. m)?",
@@ -1327,7 +1327,7 @@
       "a": 2,
       "ee": "SP = MP × (100 − 12)/100 = 2200 × 88/100 = Rs. 1936.",
       "eh": "विक्रय मूल्य = 2200 × 88/100 = Rs. 1936।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -1367,7 +1367,7 @@
       "a": 1,
       "ee": "SP = CP × (100 + 40)/100 = 3450 × 140/100 = Rs. 4830.",
       "eh": "SP = 3450 × 140/100 = Rs. 4830।",
-      "sec": "Part I · Horticulture"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Evaluate the algebraic expression: (24 + 30)² − (24 − 30)².",
@@ -1390,24 +1390,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Cow horn ash'?",
-      "qh": "Seed Science के संदर्भ में 'Cow horn ash' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Tag colour for Certified Seed in India is:",
+      "qh": "Tag colour for Certified Seed in India is:",
       "oe": [
-        "3:3:1: Independent",
-        "Panchagavya consists of cow dung, cow urine, milk, curd, and ghee—cow horn ash is NOT part of Panchagavya.",
-        "PMFBY caps farmer",
-        "The donor parent need NOT be high-yielding or agronomically superior (it can even be a wild relative), because its background genome is"
+        "White",
+        "Azur Blue",
+        "Golden Yellow",
+        "Opal Green"
       ],
       "oh": [
-        "3:3:1: Independent",
-        "Panchagavya consists of cow dung, cow urine, milk, curd, and ghee—cow horn ash is NOT part of Panchagavya.",
-        "PMFBY caps farmer",
-        "The donor parent need NOT be high-yielding or agronomically superior (it can even be a wild relative), because its background genome is"
+        "White",
+        "Azur Blue",
+        "Golden Yellow",
+        "Opal Green"
       ],
       "a": 1,
-      "ee": "Verified fact: Cow horn ash — Panchagavya consists of cow dung, cow urine, milk, curd, and ghee—cow horn ash is NOT part of Panchagavya.",
-      "eh": "सत्यापित तथ्य: Cow horn ash — Panchagavya consists of cow dung, cow urine, milk, curd, and ghee—cow horn ash is NOT part of Panchagavya.",
-      "sec": "Part I · Seed Science"
+      "ee": "Certified seed carries an Azur Blue tag (15 × 7.5 cm).",
+      "eh": "Certified seed carries an Azur Blue tag (15 × 7.5 cm)."
     },
     {
       "qe": "In a certain code language, 'SOILS' is coded as 'WSMPW'. How will 'PADDY' be coded in the same language?",
@@ -1910,24 +1910,24 @@
       "eh": "PMFBY caps farmer premium at 2% of sum insured for Kharif food/oilseed crops, 1.5% for Rabi crops, and 5% for annual commercial/horticultural crops."
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "[Decision Making] In decision theory, what distinguishes a decision made under 'Risk' from a decision made under 'Uncertainty'?",
-      "qh": "[Decision Making] In decision theory, what distinguishes a decision made under 'Risk' from a decision made under 'Uncertainty'?",
+      "qe": "Which initiative promotes drone usage by women Self-Help Groups (SHGs) for liquid fertilizer and pesticide spraying?",
+      "qh": "तरल उर्वरक व कीटनाशक छिड़काव हेतु महिला स्वयं सहायता समूहों (SHGs) को ड्रोन उपलब्ध कराने वाली पहल कौन-सी है?",
       "oe": [
-        "Under Risk, outcomes are 100% known with zero variance",
-        "Under Risk, objective or reliable probabilities of possible outcomes are known; under Uncertainty, probabilities of future states cannot be reliably assigned",
-        "Under Uncertainty, only one outcome is possible",
-        "Risk applies only to agriculture while Uncertainty applies only to banking"
+        "UDAN Scheme",
+        "Namo Drone Didi",
+        "PM-SVANidhi",
+        "Atal Pension Yojana"
       ],
       "oh": [
-        "Under Risk, outcomes are 100% known with zero variance",
-        "Under Risk, objective or reliable probabilities of possible outcomes are known; under Uncertainty, probabilities of future states cannot be reliably assigned",
-        "Under Uncertainty, only one outcome is possible",
-        "Risk applies only to agriculture while Uncertainty applies only to banking"
+        "उड़ान योजना",
+        "नमो ड्रोन दीदी",
+        "पीएम-स्वनिधि",
+        "अटल पेंशन योजना"
       ],
       "a": 1,
-      "ee": "Knightian distinction: Risk involves known probability distributions (allowing Expected Value calculation), whereas Uncertainty lacks reliable probabilities (requiring Maximax/Maximin/Minimax Regret criteria).",
-      "eh": "Knightian distinction: Risk involves known probability distributions (allowing Expected Value calculation), whereas Uncertainty lacks reliable probabilities (requiring Maximax/Maximin/Minimax Regret criteria)."
+      "ee": "Namo Drone Didi equips selected women SHGs with agricultural drones to earn service income and modernize spraying.",
+      "eh": "नमो ड्रोन दीदी योजना महिला स्वयं सहायता समूहों को कृषि ड्रोन देकर आधुनिक छिड़काव व आय के अवसर देती है।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
       "qe": "What is 35% of 3400?",
@@ -1990,24 +1990,24 @@
       "sec": "Part II · Agri Current Affairs"
     },
     {
-      "qe": "What is the primary aim of the Digital Agriculture Mission (DAM)?",
-      "qh": "डिजिटल कृषि मिशन (DAM) का मुख्य उद्देश्य क्या है?",
+      "sec": "Part II · Agri Current Affairs",
+      "qe": "A grain merchant buys a seed lot for Rs. 4050 and sells it at a profit of 16%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 4050 में बीज खरीदकर 16% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "Replace all mandis with crypto",
-        "Build Digital Public Infrastructure like AgriStack for farming",
-        "Mandate organic farming overnight",
-        "Stop agricultural exports"
+        "Rs. 4623",
+        "Rs. 4748",
+        "Rs. 4698",
+        "Rs. 4210"
       ],
       "oh": [
-        "क्रिप्टो से मंडी चलाना",
-        "कृषि के लिए एग्रीस्टैक जैसा डिजिटल पब्लिक इंफ्रास्ट्रक्चर बनाना",
-        "अचानक पूर्ण जैविक खेती",
-        "निर्यात बंद करना"
+        "Rs. 4623",
+        "Rs. 4748",
+        "Rs. 4698",
+        "Rs. 4210"
       ],
-      "a": 1,
-      "ee": "DAM builds AgriStack (farmer ID, geo-referenced land records, digital crop surveys) to deliver targeted services.",
-      "eh": "DAM एग्रीस्टैक (किसान आईडी व डिजिटल फसल सर्वेक्षण) के माध्यम से सटीक कृषि सेवाएँ प्रदान करता है।",
-      "sec": "Part II · Agri Current Affairs"
+      "a": 2,
+      "ee": "SP = CP × (100 + 16)/100 = 4050 × 116/100 = Rs. 4698.",
+      "eh": "SP = 4050 × 116/100 = Rs. 4698।"
     }
   ]
 }

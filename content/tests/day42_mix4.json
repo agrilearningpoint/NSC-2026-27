@@ -27,7 +27,7 @@
       "a": 3,
       "ee": "SI = (P × R × T)/100 = (6000 × 7 × 6)/100 = Rs. 2520.",
       "eh": "साधारण ब्याज = (6000 × 7 × 6)/100 = Rs. 2520।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 29 m long and 38 m wide. What is its area (in sq. m)?",
@@ -70,7 +70,7 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Simple Interest on Rs. 9000 at 8% per annum for 3 years.",
       "qh": "Rs. 9000 पर 8% वार्षिक ब्याज की दर से 3 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
@@ -90,7 +90,7 @@
       "eh": "साधारण ब्याज = (9000 × 8 × 3)/100 = Rs. 2160।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A sum of Rs. 1160 is divided between Ram and Shyam in the ratio 3 : 5. Find Ram's share.",
       "qh": "Rs. 1160 की राशि को राम और श्याम के बीच 3 : 5 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
       "oe": [
@@ -187,7 +187,7 @@
       "a": 3,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 189.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 189।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 95 m long and 57 m wide. What is its area (in sq. m)?",
@@ -230,7 +230,7 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Least Common Multiple (LCM) of 18 and 27.",
       "qh": "18 और 27 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
       "oe": [
@@ -267,7 +267,7 @@
       "a": 1,
       "ee": "SI = (P × R × T)/100 = (17500 × 15 × 4)/100 = Rs. 10500.",
       "eh": "साधारण ब्याज = (17500 × 15 × 4)/100 = Rs. 10500।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A vehicle travels at a uniform speed of 81 km/h for 8 hours. What total distance does it cover?",
@@ -290,27 +290,27 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Early blight (Alternaria solani)'?",
-      "qh": "Agronomy के संदर्भ में 'Early blight (Alternaria solani)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "In Everett M. Rogers' classical 5-stage Innovation Adoption Process, which exact sequence do farmers follow from first hearing of a technology to full use?",
+      "qh": "एवरेट एम. रोजर्स की क्लासिक 5-चरणीय नवाचार अंगीकरण प्रक्रिया में किसान किसी तकनीक को सुनने से लेकर पूर्ण उपयोग तक किस क्रम का पालन करते हैं?",
       "oe": [
-        "IMSCS prescribes 3 m",
-        "Early blight (Alternaria solani) produces dry necrotic lesions with concentric ridges (target-board effect) on senescing lower foliage ",
-        "Neuropteran larvae have sickle-shaped hollow jaws formed by grooved mandibles and maxillae (mandibulo-suctorial) that inject digestive ",
-        "Denitrification is anaerobic nitrate respiration (NO3− -> NO2− -> NO -> N2O -> N2) by Pseudomonas, Bacillus, and Paracoccus in waterlog"
+        "Evaluation, Awareness, Interest, Trial, Adoption",
+        "Interest, Awareness, Trial, Evaluation, Adoption",
+        "Awareness, Trial, Interest, Adoption, Evaluation",
+        "Awareness, Interest, Evaluation, Trial, Adoption"
       ],
       "oh": [
-        "IMSCS prescribes 3 m",
-        "Early blight (Alternaria solani) produces dry necrotic lesions with concentric ridges (target-board effect) on senescing lower foliage ",
-        "Neuropteran larvae have sickle-shaped hollow jaws formed by grooved mandibles and maxillae (mandibulo-suctorial) that inject digestive ",
-        "Denitrification is anaerobic nitrate respiration (NO3− -> NO2− -> NO -> N2O -> N2) by Pseudomonas, Bacillus, and Paracoccus in waterlog"
+        "मूल्यांकन, जागरूकता, रुचि, परीक्षण, अंगीकरण",
+        "रुचि, जागरूकता, परीक्षण, मूल्यांकन, अंगीकरण",
+        "जागरूकता, परीक्षण, रुचि, अंगीकरण, मूल्यांकन",
+        "जागरूकता, रुचि, मूल्यांकन, परीक्षण, अंगीकरण"
       ],
-      "a": 1,
-      "ee": "Verified fact: Early blight (Alternaria solani) — Early blight (Alternaria solani) produces dry necrotic lesions with concentric ridges (target-board effect) on senescing lower foliage under warm alternating wet-dry spells.",
-      "eh": "सत्यापित तथ्य: Early blight (Alternaria solani) — Early blight (Alternaria solani) produces dry necrotic lesions with concentric ridges (target-board effect) on senescing lower foliage under warm alternating wet-dry spells.",
-      "sec": "Part I · Agronomy"
+      "a": 3,
+      "ee": "Rogers' 5 adoption stages follow the mnemonic AIETA: Awareness → Interest → Evaluation → Trial → Adoption.",
+      "eh": "रोजर्स के 5 अंगीकरण चरण (AIETA): जागरूकता → रुचि → मूल्यांकन → परीक्षण → अंगीकरण।"
     },
     {
-      "sec": "Part I · Horticulture",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A grain merchant buys a seed lot for Rs. 900 and sells it at a profit of 16%. What is the selling price?",
       "qh": "एक बीज व्यापारी Rs. 900 में बीज खरीदकर 16% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
@@ -347,7 +347,7 @@
       "a": 2,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 67.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 67।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "In a row of agriculture trainees, Ravi is 29th from the left end and 22th from the right end. How many trainees are in the row?",
@@ -410,24 +410,24 @@
       "sec": "Part II · MS Office & Computer"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "[Reasoning] Statements: Only a few seeds are hybrid. All hybrid are certified. Conclusions: I. Some seeds are certified. II. All seeds can be hybrid.",
-      "qh": "[Reasoning] Statements: Only a few seeds are hybrid. All hybrid are certified. Conclusions: I. Some seeds are certified. II. All seeds can be hybrid.",
+      "qe": "Find the Simple Interest on Rs. 3000 at 7% per annum for 6 years.",
+      "qh": "Rs. 3000 पर 7% वार्षिक ब्याज की दर से 6 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
-        "Only I follows",
-        "Either I or II follows",
-        "Neither I nor II follows",
-        "Both I and II follow"
+        "Rs. 1260",
+        "Rs. 1470",
+        "Rs. 1380",
+        "Rs. 1210"
       ],
       "oh": [
-        "Only I follows",
-        "Either I or II follows",
-        "Neither I nor II follows",
-        "Both I and II follow"
+        "Rs. 1260",
+        "Rs. 1470",
+        "Rs. 1380",
+        "Rs. 1210"
       ],
       "a": 0,
-      "ee": "Some seeds are hybrid (hence certified → I follows). 'Only a few' excludes 'All seeds can be hybrid' (II fails).",
-      "eh": "Some seeds are hybrid (hence certified → I follows). 'Only a few' excludes 'All seeds can be hybrid' (II fails)."
+      "ee": "SI = (P × R × T)/100 = (3000 × 7 × 6)/100 = Rs. 1260.",
+      "eh": "साधारण ब्याज = (3000 × 7 × 6)/100 = Rs. 1260।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
       "qe": "Fill in the blank with the grammatically correct verb form:\n\"The newly appointed inspector _____ the drip irrigation pressure gauges in the national workshop.\"",
@@ -450,24 +450,24 @@
       "sec": "Part II · English"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "[English — Connectors] Combine the sentences using the best connector: 'The FPO lacked working capital. It still managed to aggregate 400 tonnes of turmeric.'",
-      "qh": "[English — Connectors] Combine the sentences using the best connector: 'The FPO lacked working capital. It still managed to aggregate 400 tonnes of turmeric.'",
+      "sec": "Part II · General English",
+      "qe": "Combine the sentences using the most appropriate connector: 'The FPO lacked working capital. It still managed to aggregate 400 tonnes of turmeric.'",
+      "qh": "सबसे उपयुक्त संयोजक (Connector) का प्रयोग करके वाक्यों को जोड़ें: 'The FPO lacked working capital. It still managed to aggregate 400 tonnes of turmeric.'",
       "oe": [
         "Although the FPO lacked working capital, it managed to aggregate 400 tonnes of turmeric.",
-        "Therefore the FPO lacked working capital, it managed...",
-        "Unless the FPO lacked working capital, it managed...",
-        "Since the FPO lacked working capital, it managed..."
+        "Therefore, the FPO lacked working capital, so it managed to aggregate 400 tonnes of turmeric.",
+        "Unless the FPO lacked working capital, it managed to aggregate 400 tonnes of turmeric.",
+        "Since the FPO lacked working capital, it managed to aggregate 400 tonnes of turmeric."
       ],
       "oh": [
         "Although the FPO lacked working capital, it managed to aggregate 400 tonnes of turmeric.",
-        "Therefore the FPO lacked working capital, it managed...",
-        "Unless the FPO lacked working capital, it managed...",
-        "Since the FPO lacked working capital, it managed..."
+        "Therefore, the FPO lacked working capital, so it managed to aggregate 400 tonnes of turmeric.",
+        "Unless the FPO lacked working capital, it managed to aggregate 400 tonnes of turmeric.",
+        "Since the FPO lacked working capital, it managed to aggregate 400 tonnes of turmeric."
       ],
       "a": 0,
-      "ee": "'Although' properly expresses concession/contrast between lacking working capital and succeeding in aggregation (note: never pair 'Although' with 'but').",
-      "eh": "'Although' properly expresses concession/contrast between lacking working capital and succeeding in aggregation (note: never pair 'Although' with 'but')."
+      "ee": "'Although' correctly expresses contrast/concession between lacking working capital and still aggregating 400 tonnes of turmeric. Never pair 'Although' with 'but'.",
+      "eh": "'Although' कार्यशील पूंजी की कमी और फिर भी 400 टन हल्दी एकत्र करने की सफलता के बीच विरोधाभास (contrast/concession) को सही ढंग से व्यक्त करता है। 'Although' के साथ कभी भी 'but' का प्रयोग नहीं करते हैं।"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 2600 and sells it at a profit of 22%. What is the selling price?",

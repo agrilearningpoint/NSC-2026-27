@@ -27,7 +27,7 @@
       "a": 1,
       "ee": "SP = CP × (100 + 16)/100 = 900 × 116/100 = Rs. 1044.",
       "eh": "SP = 900 × 116/100 = Rs. 1044।",
-      "sec": "Part I · Horticulture"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 350 and sells it at a profit of 12%. What is the selling price?",
@@ -47,7 +47,7 @@
       "a": 2,
       "ee": "SP = CP × (100 + 12)/100 = 350 × 112/100 = Rs. 392.",
       "eh": "SP = 350 × 112/100 = Rs. 392।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 79 m long and 21 m wide. What is its area (in sq. m)?",
@@ -267,7 +267,7 @@
       "a": 2,
       "ee": "SP = MP × (100 − 15)/100 = 400 × 85/100 = Rs. 340.",
       "eh": "विक्रय मूल्य = 400 × 85/100 = Rs. 340।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is 25% of 700?",
@@ -330,24 +330,24 @@
       "eh": "जी. अर्बोरियम व जी. हर्बेसियम द्विगुणित (2n=26) देसी कपास हैं, जबकि जी. हिरसुटम व जी. बार्बेडेंस चतुर्गुणित (2n=52) हैं।"
     },
     {
-      "qe": "In Plant Pathology, which statement accurately describes 'Filamentous actinomycetes'?",
-      "qh": "Plant Pathology के संदर्भ में 'Filamentous actinomycetes' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Plant Pathology",
+      "qe": "Green lacewing larvae ('aphid lions', Chrysoperla carnea) belong to order Neuroptera and kill soft-bodied pests using which specialized mouthpart type?",
+      "qh": "ग्रीन लेसविंग लार्वा ('एफिड लायन', Chrysoperla carnea) न्यूरोप्टेरा गण से संबंधित हैं और कोमल कीटों का शिकार किस विशिष्ट मुखांग से करते हैं?",
       "oe": [
-        "Black layer marks PM.",
-        "Consecutive differences",
-        "Actinomycetes (especially Streptomyces species) produce geosmin; they are transitional filamentous bacteria thriving in neutral-to-alka",
-        "Urea [CO(NH2)2]"
+        "Sponging mouthparts",
+        "Mandibulo-suctorial mouthparts",
+        "Siphoning mouthparts",
+        "Chewing-lapping mouthparts"
       ],
       "oh": [
-        "Black layer marks PM.",
-        "Consecutive differences",
-        "Actinomycetes (especially Streptomyces species) produce geosmin; they are transitional filamentous bacteria thriving in neutral-to-alka",
-        "Urea [CO(NH2)2]"
+        "स्पंजिंग मुखांग",
+        "मैंडिबुलो-सक्टोरियल मुखांग",
+        "साइफनिंग मुखांग",
+        "चबाने-चाटने वाले मुखांग"
       ],
-      "a": 2,
-      "ee": "Verified fact: Filamentous actinomycetes — Actinomycetes (especially Streptomyces species) produce geosmin; they are transitional filamentous bacteria thriving in neutral-to-alkaline, well-aerated, dry/warm soils.",
-      "eh": "सत्यापित तथ्य: Filamentous actinomycetes — Actinomycetes (especially Streptomyces species) produce geosmin; they are transitional filamentous bacteria thriving in neutral-to-alkaline, well-aerated, dry/warm soils.",
-      "sec": "Part I · Plant Pathology"
+      "a": 1,
+      "ee": "Neuropteran larvae have sickle-shaped hollow jaws formed by grooved mandibles and maxillae (mandibulo-suctorial) that inject digestive enzymes and suck out prey fluids.",
+      "eh": "न्यूरोप्टेरा लार्वा में हँसियाकार खोखले जबड़े (मैंडिबुलो-सक्टोरियल) होते हैं जिनसे वे शिकार का रस चूस लेते हैं।"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 2400 and sells it at a profit of 30%. What is the selling price?",
@@ -367,7 +367,7 @@
       "a": 1,
       "ee": "SP = CP × (100 + 30)/100 = 2400 × 130/100 = Rs. 3120.",
       "eh": "SP = 2400 × 130/100 = Rs. 3120।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 1800 and sells it at a profit of 5%. What is the selling price?",
@@ -387,7 +387,7 @@
       "a": 0,
       "ee": "SP = CP × (100 + 5)/100 = 1800 × 105/100 = Rs. 1890.",
       "eh": "SP = 1800 × 105/100 = Rs. 1890।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 2000 and sells it at a profit of 24%. What is the selling price?",
@@ -407,7 +407,7 @@
       "a": 2,
       "ee": "SP = CP × (100 + 24)/100 = 2000 × 124/100 = Rs. 2480.",
       "eh": "SP = 2000 × 124/100 = Rs. 2480।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the average of the five numbers: 240, 244, 248, 252, and 256.",
@@ -427,7 +427,7 @@
       "a": 0,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 248.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 248।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Horticulture",
@@ -467,7 +467,7 @@
       "a": 0,
       "ee": "SI = (P × R × T)/100 = (7500 × 8 × 2)/100 = Rs. 1200.",
       "eh": "साधारण ब्याज = (7500 × 8 × 2)/100 = Rs. 1200।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the Simple Interest on Rs. 10000 at 5% per annum for 5 years.",
@@ -487,7 +487,7 @@
       "a": 2,
       "ee": "SI = (P × R × T)/100 = (10000 × 5 × 5)/100 = Rs. 2500.",
       "eh": "साधारण ब्याज = (10000 × 5 × 5)/100 = Rs. 2500।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is the unit digit of (12)^83?",
@@ -567,7 +567,7 @@
       "a": 1,
       "ee": "SI = (P × R × T)/100 = (2500 × 15 × 2)/100 = Rs. 750.",
       "eh": "साधारण ब्याज = (2500 × 15 × 2)/100 = Rs. 750।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Evaluate the algebraic expression: (12 + 18)² − (12 − 18)².",
@@ -607,7 +607,7 @@
       "a": 2,
       "ee": "Ram's share = (3/(3+5)) × 920 = Rs. 345.",
       "eh": "राम का हिस्सा = (3/8) × 920 = Rs. 345।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A sum of Rs. 1550 is divided between Ram and Shyam in the ratio 3 : 7. Find Ram's share.",
@@ -627,7 +627,7 @@
       "a": 0,
       "ee": "Ram's share = (3/(3+7)) × 1550 = Rs. 465.",
       "eh": "राम का हिस्सा = (3/10) × 1550 = Rs. 465।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the average of the five numbers: 131, 136, 141, 146, and 151.",
@@ -647,7 +647,7 @@
       "a": 0,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 141.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 141।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is the nitrogen and P2O5 composition of Di-Ammonium Phosphate (DAP)?",
@@ -707,10 +707,10 @@
       "a": 0,
       "ee": "SP = CP × (100 + 24)/100 = 4300 × 124/100 = Rs. 5332.",
       "eh": "SP = 4300 × 124/100 = Rs. 5332।",
-      "sec": "Part I · Horticulture"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the average of the five numbers: 164, 165, 166, 167, and 168.",
       "qh": "पाँच संख्याओं 164, 165, 166, 167 और 168 का औसत ज्ञात कीजिए।",
       "oe": [
@@ -767,7 +767,7 @@
       "a": 2,
       "ee": "SI = (P × R × T)/100 = (13500 × 4 × 3)/100 = Rs. 1620.",
       "eh": "साधारण ब्याज = (13500 × 4 × 3)/100 = Rs. 1620।",
-      "sec": "Part I · Horticulture"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A sum of Rs. 1190 is divided between Ram and Shyam in the ratio 5 : 9. Find Ram's share.",
@@ -787,7 +787,7 @@
       "a": 0,
       "ee": "Ram's share = (5/(5+9)) × 1190 = Rs. 425.",
       "eh": "राम का हिस्सा = (5/14) × 1190 = Rs. 425।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is the unit digit of (2)^22?",
@@ -810,24 +810,24 @@
       "sec": "Part I · Entomology"
     },
     {
-      "qe": "In Entomology, which statement accurately describes 'Echinochloa crus-galli'?",
-      "qh": "Entomology के संदर्भ में 'Echinochloa crus-galli' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Entomology",
+      "qe": "In maize (Zea mays), moisture stress occurring specifically during which reproductive window causes the steepest grain yield reduction due to silk desiccation and barrenness?",
+      "qh": "मक्का (Zea mays) में किस प्रजनन अवस्था के दौरान नमी की कमी से रेशम (सिल्क) सूखने और भुट्टे खाली रहने से सर्वाधिक उपज हानि होती है?",
       "oe": [
-        "The actively dividing apical meristem lacks differentiated xylem/phloem vascular conduits and divides faster than cell-to-cell viral tr",
-        "Sum of parts = 7; P",
-        "Bacteria are highest in population numbers, whereas Fungi have the highest total biomass (especially in forest/acidic soils pH < 5.5) a",
-        "Echinochloa crus-galli (barnyard grass) mimics rice seedlings; Phalaris minor and Avena fatua are mimicry weeds of wheat."
+        "Seedling emergence stage",
+        "Knee-high vegetative stage",
+        "Physiological black-layer stage",
+        "Tasseling and silking stage"
       ],
       "oh": [
-        "The actively dividing apical meristem lacks differentiated xylem/phloem vascular conduits and divides faster than cell-to-cell viral tr",
-        "Sum of parts = 7; P",
-        "Bacteria are highest in population numbers, whereas Fungi have the highest total biomass (especially in forest/acidic soils pH < 5.5) a",
-        "Echinochloa crus-galli (barnyard grass) mimics rice seedlings; Phalaris minor and Avena fatua are mimicry weeds of wheat."
+        "पौध अंकुरण अवस्था",
+        "घुटने तक वानस्पतिक अवस्था",
+        "दैहिक काली-परत अवस्था",
+        "नर मंजरी व सिल्किंग अवस्था"
       ],
       "a": 3,
-      "ee": "Verified fact: Echinochloa crus-galli — Echinochloa crus-galli (barnyard grass) mimics rice seedlings; Phalaris minor and Avena fatua are mimicry weeds of wheat.",
-      "eh": "सत्यापित तथ्य: Echinochloa crus-galli — Echinochloa crus-galli (barnyard grass) mimics rice seedlings; Phalaris minor and Avena fatua are mimicry weeds of wheat.",
-      "sec": "Part I · Entomology"
+      "ee": "Water deficit at tasseling and silking widens the anthesis-silking interval (ASI), causing poor pollination, barren cobs, and up to 50% yield loss.",
+      "eh": "टैसलिंग और सिल्किंग अवस्था में सूखा पड़ने से परागण विफल होता है और भुट्टे खाली रह जाते हैं, जिससे सर्वाधिक उपज हानि होती है।"
     },
     {
       "qe": "A sum of Rs. 1250 is divided between Ram and Shyam in the ratio 3 : 7. Find Ram's share.",
@@ -847,7 +847,7 @@
       "a": 3,
       "ee": "Ram's share = (3/(3+7)) × 1250 = Rs. 375.",
       "eh": "राम का हिस्सा = (3/10) × 1250 = Rs. 375।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Horticulture",
@@ -947,7 +947,7 @@
       "a": 2,
       "ee": "Ram's share = (3/(3+8)) × 825 = Rs. 225.",
       "eh": "राम का हिस्सा = (3/11) × 825 = Rs. 225।",
-      "sec": "Part I · Plant Pathology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Plant Pathology",
@@ -1027,7 +1027,7 @@
       "a": 0,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 74.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 74।",
-      "sec": "Part I · Genetics & Breeding"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is the unit digit of (22)^50?",
@@ -1067,7 +1067,7 @@
       "a": 3,
       "ee": "HCF(72, 168) = 24; LCM = (72 × 168) / 24 = 504.",
       "eh": "LCM = (72 × 168) / 24 = 504।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 600 and sold at a discount of 20%. Find its selling price.",
@@ -1087,7 +1087,7 @@
       "a": 3,
       "ee": "SP = MP × (100 − 20)/100 = 600 × 80/100 = Rs. 480.",
       "eh": "विक्रय मूल्य = 600 × 80/100 = Rs. 480।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Agri Econ / Ext / Engg",
@@ -1167,7 +1167,7 @@
       "a": 3,
       "ee": "SI = (P × R × T)/100 = (12500 × 12 × 4)/100 = Rs. 6000.",
       "eh": "साधारण ब्याज = (12500 × 12 × 4)/100 = Rs. 6000।",
-      "sec": "Part I · Genetics & Breeding"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is the unit digit of (3)^97?",
@@ -1190,24 +1190,24 @@
       "sec": "Part I · Agri Econ / Ext / Engg"
     },
     {
-      "qe": "In Entomology, which statement accurately describes 'Adventitious shoot formation'?",
-      "qh": "Entomology के संदर्भ में 'Adventitious shoot formation' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Entomology",
+      "qe": "The 'One Gene–One Enzyme' hypothesis, later refined to 'One Gene–One Polypeptide', was formulated using auxotrophic mutants of Neurospora crassa by:",
+      "qh": "न्यूरोस्पोरा क्रैसा के ऑक्सोट्रॉफिक उत्परिवर्तितों पर प्रयोग कर 'एक जीन–एक एंजाइम' परिकल्पना किसने प्रतिपादित की थी?",
       "oe": [
-        "High cytokinin:auxin induces caulogenesis (shoot differentiation); high auxin:cytokinin induces rhizogenesis (rooting); balanced ratio ",
-        "Farm Business Income = Gross Income − Cost A1 (or A2 for tenant farmers); Family Labour Income = Gross Income − Cost B2; Net Farm Incom",
-        "(15/100) × 250 = 37",
-        "(25/100) × 850 ="
+        "Beadle and Tatum",
+        "Hershey and Chase",
+        "Avery and MacLeod",
+        "Sutton and Boveri"
       ],
       "oh": [
-        "High cytokinin:auxin induces caulogenesis (shoot differentiation); high auxin:cytokinin induces rhizogenesis (rooting); balanced ratio ",
-        "Farm Business Income = Gross Income − Cost A1 (or A2 for tenant farmers); Family Labour Income = Gross Income − Cost B2; Net Farm Incom",
-        "(15/100) × 250 = 37",
-        "(25/100) × 850 ="
+        "बीडल एवं टैटम",
+        "हर्षे एवं चेज़",
+        "एवरी एवं मैकलियॉड",
+        "सटन एवं बोवेरी"
       ],
       "a": 0,
-      "ee": "Verified fact: Adventitious shoot formation — High cytokinin:auxin induces caulogenesis (shoot differentiation); high auxin:cytokinin induces rhizogenesis (rooting); balanced ratio maintains callus.",
-      "eh": "सत्यापित तथ्य: Adventitious shoot formation — High cytokinin:auxin induces caulogenesis (shoot differentiation); high auxin:cytokinin induces rhizogenesis (rooting); balanced ratio maintains callus.",
-      "sec": "Part I · Entomology"
+      "ee": "George Beadle and Edward Tatum (1941) used X-ray-induced nutritional mutants of pink bread mould (Neurospora crassa) to prove genes specify enzymes.",
+      "eh": "जॉर्ज बीडल और एडवर्ड टैटम (1941) ने न्यूरोस्पोरा क्रैसा पर प्रयोग कर एक जीन–एक एंजाइम सिद्धांत दिया था।"
     },
     {
       "qe": "What is 75% of 2400?",
@@ -1327,7 +1327,7 @@
       "a": 3,
       "ee": "SP = CP × (100 + 20)/100 = 4600 × 120/100 = Rs. 5520.",
       "eh": "SP = 4600 × 120/100 = Rs. 5520।",
-      "sec": "Part I · Plant Pathology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -1370,24 +1370,24 @@
       "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 20 × 12 = 960।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "Which of the following is NOT one of India's updated Nationally Determined Contributions (NDCs) / Panchamrit commitments under the UNFCCC Paris Agreement?",
-      "qh": "Which of the following is NOT one of India's updated Nationally Determined Contributions (NDCs) / Panchamrit commitments under the UNFCCC Paris Agreement?",
+      "qe": "Which seed tag color represents Breeder Seed in India?",
+      "qh": "भारत में प्रजनक बीज (Breeder Seed) को किस रंग के टैग से पहचाना जाता है?",
       "oe": [
-        "Reduce emissions intensity of GDP by 45% by 2030 from 2005 levels",
-        "Achieve about 50% cumulative electric power installed capacity from non-fossil fuel sources by 2030",
-        "Create an additional carbon sink of 2.5 to 3.0 billion tonnes of CO2 equivalent through forest and tree cover by 2030",
-        "Phase out all irrigated rice and dairy production nationwide by 2035"
+        "Azure Blue",
+        "Golden Yellow",
+        "Red",
+        "White"
       ],
       "oh": [
-        "Reduce emissions intensity of GDP by 45% by 2030 from 2005 levels",
-        "Achieve about 50% cumulative electric power installed capacity from non-fossil fuel sources by 2030",
-        "Create an additional carbon sink of 2.5 to 3.0 billion tonnes of CO2 equivalent through forest and tree cover by 2030",
-        "Phase out all irrigated rice and dairy production nationwide by 2035"
+        "आसमानी नीला",
+        "सुनहरा पीला",
+        "लाल",
+        "सफ़ेद"
       ],
-      "a": 3,
-      "ee": "India's Panchamrit/updated NDCs commit to Net-Zero by 2070, 45% GDP emissions-intensity cut by 2030, 50% non-fossil power capacity by 2030, and 2.5-3.0 Bt CO2e sink — never phasing out rice or dairy.",
-      "eh": "India's Panchamrit/updated NDCs commit to Net-Zero by 2070, 45% GDP emissions-intensity cut by 2030, 50% non-fossil power capacity by 2030, and 2.5-3.0 Bt CO2e sink — never phasing out rice or dairy."
+      "a": 1,
+      "ee": "Breeder seed carries a Golden Yellow tag (12 cm × 6 cm) issued and signed by the concerned plant breeder.",
+      "eh": "प्रजनक बीज पर सुनहरे पीले रंग का टैग होता है, जिस पर संबंधित पादप प्रजनक के हस्ताक्षर होते हैं।",
+      "sec": "Part I · Seed Science"
     },
     {
       "qe": "A rectangular agricultural seed plot is 62 m long and 36 m wide. What is its area (in sq. m)?",
@@ -1830,24 +1830,24 @@
       "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "[ARD] 'Alley Cropping' (Hedgerow Intercropping) is an agroforestry practice in which:",
-      "qh": "[ARD] 'Alley Cropping' (Hedgerow Intercropping) is an agroforestry practice in which:",
+      "qe": "Find the average of the five numbers: 89, 91, 93, 95, and 97.",
+      "qh": "पाँच संख्याओं 89, 91, 93, 95 और 97 का औसत ज्ञात कीजिए।",
       "oe": [
-        "Arable food crops are grown in wide alleys between pruned rows of fast-growing nitrogen-fixing trees/shrubs",
-        "Trees are planted only around fish ponds",
-        "Natural forests are cleared permanently for grazing",
-        "Timber logs are floated down rivers"
+        "95",
+        "93",
+        "97",
+        "91"
       ],
       "oh": [
-        "Arable food crops are grown in wide alleys between pruned rows of fast-growing nitrogen-fixing trees/shrubs",
-        "Trees are planted only around fish ponds",
-        "Natural forests are cleared permanently for grazing",
-        "Timber logs are floated down rivers"
+        "95",
+        "93",
+        "97",
+        "91"
       ],
-      "a": 0,
-      "ee": "Alley cropping (e.g., Leucaena leucocephala or Gliricidia hedges with crops) supplies green-leaf mulch, curbs erosion, and fixes atmospheric nitrogen.",
-      "eh": "Alley cropping (e.g., Leucaena leucocephala or Gliricidia hedges with crops) supplies green-leaf mulch, curbs erosion, and fixes atmospheric nitrogen."
+      "a": 1,
+      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 93.",
+      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 93।",
+      "sec": "Part II · Static GK"
     },
     {
       "qe": "Find the average of the five numbers: 220, 224, 228, 232, and 236.",
@@ -1970,44 +1970,44 @@
       "sec": "Part II · Agri Current Affairs"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "What is the exact difference between a 'MAC Address' and an 'IP Address'?",
-      "qh": "What is the exact difference between a 'MAC Address' and an 'IP Address'?",
+      "qe": "A grain merchant buys a seed lot for Rs. 450 and sells it at a profit of 20%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 450 में बीज खरीदकर 20% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "MAC is 32-bit logical; IP is 48-bit hardware",
-        "MAC address is a 48-bit (6-byte hex) permanent physical hardware identifier burned into the NIC (Layer 2), whereas IP address is a logical network identifier (32-bit IPv4 / 128-bit IPv6, Layer 3) used for routing across networks",
-        "Both change every time a webpage refreshes",
-        "MAC addresses are used for internet-wide BGP routing"
+        "Rs. 650",
+        "Rs. 490",
+        "Rs. 540",
+        "Rs. 560"
       ],
       "oh": [
-        "MAC is 32-bit logical; IP is 48-bit hardware",
-        "MAC address is a 48-bit (6-byte hex) permanent physical hardware identifier burned into the NIC (Layer 2), whereas IP address is a logical network identifier (32-bit IPv4 / 128-bit IPv6, Layer 3) used for routing across networks",
-        "Both change every time a webpage refreshes",
-        "MAC addresses are used for internet-wide BGP routing"
+        "Rs. 650",
+        "Rs. 490",
+        "Rs. 540",
+        "Rs. 560"
       ],
-      "a": 1,
-      "ee": "MAC = 48-bit physical Layer-2 NIC address; IP = logical Layer-3 routable address (resolved via ARP on LANs).",
-      "eh": "MAC = 48-bit physical Layer-2 NIC address; IP = logical Layer-3 routable address (resolved via ARP on LANs)."
+      "a": 2,
+      "ee": "SP = CP × (100 + 20)/100 = 450 × 120/100 = Rs. 540.",
+      "eh": "SP = 450 × 120/100 = Rs. 540।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "[Reasoning] Find the missing number in the series: 5, 11, 23, 47, 95, ?",
-      "qh": "[Reasoning] Find the missing number in the series: 5, 11, 23, 47, 95, ?",
+      "qe": "A grain merchant buys a seed lot for Rs. 4650 and sells it at a profit of 12%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 4650 में बीज खरीदकर 12% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "189",
-        "191",
-        "193",
-        "195"
+        "Rs. 5258",
+        "Rs. 4770",
+        "Rs. 5158",
+        "Rs. 5208"
       ],
       "oh": [
-        "189",
-        "191",
-        "193",
-        "195"
+        "Rs. 5258",
+        "Rs. 4770",
+        "Rs. 5158",
+        "Rs. 5208"
       ],
-      "a": 1,
-      "ee": "Pattern: (Previous term x 2) + 1 -> 95 x 2 + 1 = 191.",
-      "eh": "Pattern: (Previous term x 2) + 1 -> 95 x 2 + 1 = 191."
+      "a": 3,
+      "ee": "SP = CP × (100 + 12)/100 = 4650 × 112/100 = Rs. 5208.",
+      "eh": "SP = 4650 × 112/100 = Rs. 5208।",
+      "sec": "Part II · Agri Current Affairs"
     }
   ]
 }

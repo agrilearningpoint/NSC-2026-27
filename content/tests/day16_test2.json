@@ -131,43 +131,43 @@
     },
     {
       "sec": "Part II · Static GK",
-      "qe": "In ca, which statement accurately describes 'Chola Imperial Zenith (9th–13th c.)'?",
-      "qh": "ca के संदर्भ में 'Chola Imperial Zenith (9th–13th c.)' के लिए कौन-सा कथन सही है?",
+      "qe": "A rectangular agricultural seed plot is 92 m long and 18 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 92 मीटर और चौड़ाई 18 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "15 cutoff will be",
-        "h = (40 / 2) × √3 = 20√3",
-        "Laconic / Reticent / Taciturn = Brief &",
-        "Rajaraja Chola I built"
+        "1748 sq. m",
+        "1656 sq. m",
+        "220 sq. m",
+        "1638 sq. m"
       ],
       "oh": [
-        "15 cutoff will be",
-        "h = (40 / 2) × √3 = 20√3",
-        "Laconic / Reticent / Taciturn = Brief &",
-        "Rajaraja Chola I built"
+        "1748 sq. m",
+        "1656 sq. m",
+        "220 sq. m",
+        "1638 sq. m"
       ],
-      "a": 3,
-      "ee": "Verified fact: Chola Imperial Zenith (9th–13th c.) — Rajaraja Chola I built",
-      "eh": "सत्यापित तथ्य: Chola Imperial Zenith (9th–13th c.) — Rajaraja Chola I built"
+      "a": 1,
+      "ee": "Area of rectangle = Length × Breadth = 92 × 18 = 1656 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 92 × 18 = 1656 वर्ग मीटर।"
     },
     {
       "sec": "Part II · Agri Current Affairs",
-      "qe": "What is 'BIOS / UEFI' and what process executes immediately when a computer is powered on (Cold Boot)?",
-      "qh": "What is 'BIOS / UEFI' and what process executes immediately when a computer is powered on (Cold Boot)?",
+      "qe": "Choose the pair of words that best completes the sentence:\nA ______ fiscal glide path helps ______ sovereign borrowing costs and crowd in private infrastructure investment.",
+      "qh": "Choose the pair of words that best completes the sentence:\nA ______ fiscal glide path helps ______ sovereign borrowing costs and crowd in private infrastructure investment.",
       "oe": [
-        "Disk Defragmentation",
-        "Firmware stored in non-volatile ROM/Flash that runs POST (Power-On Self-Test) to check hardware integrity and loads the Operating System bootloader into RAM",
-        "Email synchronization",
-        "Antivirus full scan"
+        "reckless ... inflate",
+        "credible ... anchor",
+        "erratic ... stabilize",
+        "volatile ... eliminate"
       ],
       "oh": [
-        "Disk Defragmentation",
-        "Firmware stored in non-volatile ROM/Flash that runs POST (Power-On Self-Test) to check hardware integrity and loads the Operating System bootloader into RAM",
-        "Email synchronization",
-        "Antivirus full scan"
+        "reckless ... inflate",
+        "credible ... anchor",
+        "erratic ... stabilize",
+        "volatile ... eliminate"
       ],
       "a": 1,
-      "ee": "Power-on → BIOS/UEFI runs POST → Bootloader loads OS kernel into RAM.",
-      "eh": "Power-on → BIOS/UEFI runs POST → Bootloader loads OS kernel into RAM."
+      "ee": "A 'credible' fiscal glide path helps 'anchor' (stabilize/keep low) borrowing costs and encourage private investment.",
+      "eh": "A 'credible' fiscal glide path helps 'anchor' (stabilize/keep low) borrowing costs and encourage private investment."
     },
     {
       "sec": "Part II · MS Office & Computer",
@@ -291,23 +291,23 @@
     },
     {
       "sec": "Part II · Agri Current Affairs",
-      "qe": "[ARD] In Agricultural Economics, if the price elasticity of demand for a staple cereal like rice or wheat is less than 1 (|Ed| < 1, inelastic), what happens to total farmer revenue during a sudden bumper harvest?",
-      "qh": "[ARD] In Agricultural Economics, if the price elasticity of demand for a staple cereal like rice or wheat is less than 1 (|Ed| < 1, inelastic), what happens to total farmer revenue during a sudden bumper harvest?",
+      "qe": "As per the October 2026 PIB PRISM review of Swachh Bharat Mission (Grameen) Phase II, approximately how many Indian villages had achieved 'ODF Plus (Model)' status?",
+      "qh": "As per the October 2026 PIB PRISM review of Swachh Bharat Mission (Grameen) Phase II, approximately how many Indian villages had achieved 'ODF Plus (Model)' status?",
       "oe": [
-        "Total revenue falls because the percentage drop in market price exceeds the percentage increase in quantity sold (King's Law / Paradox of Plenty)",
-        "Demand becomes perfectly horizontal",
-        "Consumer spending doubles automatically",
-        "Marginal cost drops to zero"
+        "2.50 lakh villages",
+        "3.80 lakh villages",
+        "5.25 lakh villages",
+        "1.75 lakh villages"
       ],
       "oh": [
-        "Total revenue falls because the percentage drop in market price exceeds the percentage increase in quantity sold (King's Law / Paradox of Plenty)",
-        "Demand becomes perfectly horizontal",
-        "Consumer spending doubles automatically",
-        "Marginal cost drops to zero"
+        "2.50 lakh villages",
+        "3.80 lakh villages",
+        "5.25 lakh villages",
+        "1.75 lakh villages"
       ],
-      "a": 0,
-      "ee": "Under inelastic demand (|Ed| < 1), a bumper supply glut depresses prices disproportionately, reducing total farm revenue—the core rationale for MSP procurement.",
-      "eh": "Under inelastic demand (|Ed| < 1), a bumper supply glut depresses prices disproportionately, reducing total farm revenue—the core rationale for MSP procurement."
+      "a": 2,
+      "ee": "According to Ministry of Jal Shakti data cited in October 2026, 5.25 lakh villages (nearly 9 in 10) achieved ODF Plus (Model) status.",
+      "eh": "According to Ministry of Jal Shakti data cited in October 2026, 5.25 lakh villages (nearly 9 in 10) achieved ODF Plus (Model) status."
     },
     {
       "qe": "Person A can complete a field survey in 72 days and Person B can complete it in 144 days. In how many days will they complete it working together?",

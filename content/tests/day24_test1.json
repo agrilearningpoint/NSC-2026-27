@@ -10,24 +10,24 @@
   "duration_seconds": 1350,
   "questions": [
     {
-      "sec": "Part I · Agronomy",
-      "qe": "An agricultural sprayer is marked at Rs. 1900 and sold at a discount of 12%. Find its selling price.",
-      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 1900 है और इसे 12% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance required for Foundation Seed production of self-pollinated wheat (Triticum aestivum) to maintain genetic purity?",
+      "qh": "आनुवंशिक शुद्धता बनाए रखने हेतु स्व-परागित गेहूं (Triticum aestivum) के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी होनी चाहिए?",
       "oe": [
-        "Rs. 1712",
-        "Rs. 1840",
-        "Rs. 1672",
-        "Rs. 1642"
+        "3 metres",
+        "10 metres",
+        "50 metres",
+        "200 metres"
       ],
       "oh": [
-        "Rs. 1712",
-        "Rs. 1840",
-        "Rs. 1672",
-        "Rs. 1642"
+        "3 मीटर",
+        "10 मीटर",
+        "50 मीटर",
+        "200 मीटर"
       ],
-      "a": 2,
-      "ee": "SP = MP × (100 − 12)/100 = 1900 × 88/100 = Rs. 1672.",
-      "eh": "विक्रय मूल्य = 1900 × 88/100 = Rs. 1672।"
+      "a": 0,
+      "ee": "Per IMSCS, wheat requires a minimum isolation distance of 3 m for both Foundation and Certified seed (and 150 m when loose smut infection exceeds 0.1%).",
+      "eh": "IMSCS के अनुसार गेहूं में आधार व प्रमाणित दोनों बीजों के लिए न्यूनतम 3 मीटर पृथक्करण दूरी आवश्यक है (ढीला कंडुवा रोग 0.1% से अधिक होने पर 150 मीटर)।"
     },
     {
       "qe": "Mango, litchi, and coconut belong to which seed storage behavior group?",
@@ -70,24 +70,24 @@
       "eh": "मिर्च में थ्रिप्स से पत्तियाँ ऊपर की ओर मुड़ती हैं, जबकि पीली मकड़ी (माइट) से पत्तियाँ नीचे की ओर मुड़ती हैं और डंठल लंबे हो जाते हैं।"
     },
     {
-      "qe": "In Plant Pathology, which statement accurately describes 'Agronomic Efficiency'?",
-      "qh": "Plant Pathology के संदर्भ में 'Agronomic Efficiency' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Plant Pathology",
+      "qe": "To prevent collapse under negative pressure during respiration, the chitinous intima of insect tracheae is spirally thickened into rings called:",
+      "qh": "श्वसन के दौरान दबाव में पिचकने से बचाने हेतु कीटों की श्वासनलियों (Tracheae) के भीतर काइटिन के सर्पिलाकार वलय क्या कहलाते हैं?",
       "oe": [
-        "A seed develops",
-        "Each letter shifts +1",
-        "Stifling kills the pupa to preserve continuous filament; Reeling unwinds filaments from cocoons; Degumming removes sericin gum; Throwin",
-        "Agronomic Efficiency (AE) = (Yield_fertilized − Yield_control) / Nutrient_applied (kg grain per kg nutrient). PFP = Yield_fertilized / "
+        "Spiracles",
+        "Peritreme",
+        "Tracheoles",
+        "Taenidia"
       ],
       "oh": [
-        "A seed develops",
-        "Each letter shifts +1",
-        "Stifling kills the pupa to preserve continuous filament; Reeling unwinds filaments from cocoons; Degumming removes sericin gum; Throwin",
-        "Agronomic Efficiency (AE) = (Yield_fertilized − Yield_control) / Nutrient_applied (kg grain per kg nutrient). PFP = Yield_fertilized / "
+        "स्पाइरेकल्स",
+        "पेरिट्रीम",
+        "ट्रैकियोल्स",
+        "टीनीडिया"
       ],
       "a": 3,
-      "ee": "Verified fact: Agronomic Efficiency — Agronomic Efficiency (AE) = (Yield_fertilized − Yield_control) / Nutrient_applied (kg grain per kg nutrient). PFP = Yield_fertilized / Nutrient_applied.",
-      "eh": "सत्यापित तथ्य: Agronomic Efficiency — Agronomic Efficiency (AE) = (Yield_fertilized − Yield_control) / Nutrient_applied (kg grain per kg nutrient). PFP = Yield_fertilized / Nutrient_applied.",
-      "sec": "Part I · Plant Pathology"
+      "ee": "Taenidia are spiral cuticular thickenings keeping tracheae open; gaseous exchange with tissues occurs at the fine, fluid-filled blind ends called tracheoles.",
+      "eh": "टीनीडिया सर्पिलाकार काइटिन वलय हैं जो श्वासनली को खुला रखते हैं; वास्तविक गैस विनिमय सूक्ष्म ट्रैकियोल्स पर होता है।"
     },
     {
       "sec": "Part I · Entomology",
@@ -131,43 +131,43 @@
     },
     {
       "sec": "Part I · Plant Physiology",
-      "qe": "Which of the following statements accurately describes 'Imbibition' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'अंतःशोषण क्रिया' के बारे में कौन-सा कथन सही है?",
+      "qe": "The phenomenon of flowering induction by prolonged exposure to low temperature is:",
+      "qh": "लंबे समय तक कम तापमान के प्रभाव से पुष्पन प्रेरित होने की प्रक्रिया क्या कहलाती है?",
       "oe": [
-        "AUDPC (Area Under the Disease Progress Curve) integrates disease intensity across multiple observation dates using the trapezoidal rule to c",
-        "At sea level, 1 atm supports 10.33 m water column; subtracting vapour pressure, friction losses, and NPSH leaves a practical suction limit o",
-        "Imbibition is the first essential step of seed germination (proteins imbibe most water > starch > cellulose), generating enormous imbibition",
-        "Relative weeds are other crop species growing out of place (e.g., wheat in chickpea); rogues are off-type plants of the SAME crop species."
+        "Photoperiodism",
+        "Vernalization",
+        "Etiolation",
+        "Abscission"
       ],
       "oh": [
-        "AUDPC (रोग प्रगति वक्र के अंतर्गत क्षेत्रफल) समलंब नियम द्वारा पूरी अवधि की संचयी रोग गंभीरता का आकलन करता है।",
-        "समुद्र तल पर वायुमंडलीय दाब 10.33 मी जल स्तंभ के बराबर है; वाष्प दाब व घर्षण हानि घटाने पर ~6.5 मी से अधिक ऊंचाई पर कैविटेशन होने लगता है।",
-        "अंतःशोषण (Imbibition) बीज अंकुरण का पहला चरण है; इसमें प्रोटीन सर्वाधिक और सेल्यूलोज सबसे कम जल सोखता है।",
-        "दूसरे फसल के पौधे सापेक्ष खरपतवार (Relative weed) कहलाते हैं, जबकि उसी फसल की अन्य किस्म के पौधे रोग (Rogue) कहलाते हैं।"
+        "दीप्तिकालिता",
+        "वसंतीकरण (Vernalization)",
+        "पांडुरता",
+        "विलगन"
       ],
-      "a": 2,
-      "ee": "Imbibition: Imbibition is the first essential step of seed germination (proteins imbibe most water > starch > cellulose), generating enormous imbibition pressure (>1000 atm).",
-      "eh": "अंतःशोषण क्रिया: अंतःशोषण (Imbibition) बीज अंकुरण का पहला चरण है; इसमें प्रोटीन सर्वाधिक और सेल्यूलोज सबसे कम जल सोखता है।"
+      "a": 1,
+      "ee": "Vernalization (chilling treatment) accelerates flowering in winter wheat, cabbage, and beet.",
+      "eh": "वसंतीकरण (शीत उपचार) शीतकालीन गेहूँ, पत्तागोभी आदि में पुष्पन को प्रेरित करता है।"
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "What is the standard salinity classification of Brackishwater used in shrimp/bhetki coastal aquaculture?",
-      "qh": "What is the standard salinity classification of Brackishwater used in shrimp/bhetki coastal aquaculture?",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Sunflower (Hybrid)?",
+      "qh": "संकर सूरजमुखी के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
       "oe": [
-        "0 ppt (pure freshwater)",
-        "0.5 to 30 ppt (intermediate between freshwater and seawater ~35 ppt)",
-        "150 ppt",
-        "Zero dissolved salts"
+        "75%",
+        "60%",
+        "65%",
+        "70%"
       ],
       "oh": [
-        "0 ppt (pure freshwater)",
-        "0.5 to 30 ppt (intermediate between freshwater and seawater ~35 ppt)",
-        "150 ppt",
-        "Zero dissolved salts"
+        "75%",
+        "60%",
+        "65%",
+        "70%"
       ],
-      "a": 1,
-      "ee": "Freshwater <0.5 ppt; Brackishwater 0.5–30 ppt; Marine seawater ~30–35 ppt.",
-      "eh": "Freshwater <0.5 ppt; Brackishwater 0.5–30 ppt; Marine seawater ~30–35 ppt."
+      "a": 3,
+      "ee": "Under IMSCS, certified Sunflower (Hybrid) seed requires at least 70% germination and 98% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित संकर सूरजमुखी बीज के लिए न्यूनतम 70% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -231,43 +231,43 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "Find the average of the five numbers: 186, 187, 188, 189, and 190.",
-      "qh": "पाँच संख्याओं 186, 187, 188, 189 और 190 का औसत ज्ञात कीजिए।",
+      "qe": "Which seed class is produced directly by the originating plant breeder or sponsoring research institution under strict supervision and serves as the source of Foundation Seed?",
+      "qh": "कौन-सी बीज श्रेणी मूल पादप प्रजनक या शोध संस्थान की प्रत्यक्ष देखरेख में उत्पादित होती है और आधार बीज का स्रोत होती है?",
       "oe": [
-        "188",
-        "187",
-        "189",
-        "190"
+        "Nucleus Seed",
+        "Breeder Seed",
+        "Certified Seed",
+        "Registered Seed"
       ],
       "oh": [
-        "188",
-        "187",
-        "189",
-        "190"
+        "नाभिकीय बीज (Nucleus Seed)",
+        "प्रजनक बीज (Breeder Seed)",
+        "प्रमाणित बीज (Certified Seed)",
+        "पंजीकृत बीज (Registered Seed)"
       ],
-      "a": 0,
-      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 188.",
-      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 188।"
+      "a": 1,
+      "ee": "Breeder seed is the progeny of Nucleus seed, carries a golden yellow tag, and is used directly to produce Foundation seed.",
+      "eh": "प्रजनक बीज, नाभिकीय बीज की संतति है जिस पर सुनहरा पीला टैग लगा होता है और इससे सीधे आधार बीज का उत्पादन किया जाता है।"
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'installments'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'installments' के लिए कौन-सा कथन सही है?",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Chickpea (Gram)?",
+      "qh": "चना के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
       "oe": [
-        "1 ratio; air heats to ~600°C) → (3) Power (atomized diesel",
-        "PM-KISAN provides",
-        "√(10² − 6²) = 8 cm.",
-        "He said, 'I visited IARI.' → He said that he visited"
+        "100 m",
+        "3 m",
+        "50 m",
+        "10 m"
       ],
       "oh": [
-        "1 ratio; air heats to ~600°C) → (3) Power (atomized diesel",
-        "PM-KISAN provides",
-        "√(10² − 6²) = 8 cm.",
-        "He said, 'I visited IARI.' → He said that he visited"
+        "100 m",
+        "3 m",
+        "50 m",
+        "10 m"
       ],
-      "a": 1,
-      "ee": "Verified fact: installments — PM-KISAN provides",
-      "eh": "सत्यापित तथ्य: installments — PM-KISAN provides"
+      "a": 3,
+      "ee": "IMSCS prescribes 10 m isolation for Foundation seed and 5 m for Certified seed of Chickpea (Gram).",
+      "eh": "चना में आधार बीज के लिए 10 m और प्रमाणित बीज के लिए 5 m पृथक्करण दूरी निर्धारित है।"
     },
     {
       "sec": "Part I · Genetics & Breeding",
@@ -390,24 +390,24 @@
       "eh": "कम्पोजिट क्रॉस में अनेक संकरणों के F2 बीजों को मिलाकर कई पीढ़ियों तक प्राकृतिक चयन के अंतर्गत बल्क में उगाया जाता है।"
     },
     {
-      "sec": "Part I · Agronomy",
-      "qe": "Find the Simple Interest on Rs. 7000 at 12% per annum for 3 years.",
-      "qh": "Rs. 7000 पर 12% वार्षिक ब्याज की दर से 3 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "sec": "Part I · Seed Science",
+      "qe": "Under the Seed Act, 1966, which authority is established by the Central Government to advise on matters arising out of the administration of the Act?",
+      "qh": "बीज अधिनियम, 1966 के अंतर्गत अधिनियम के प्रशासन से जुड़े विषयों पर केंद्र सरकार को सलाह देने हेतु किस निकाय की स्थापना की गई है?",
       "oe": [
-        "Rs. 2520",
-        "Rs. 2470",
-        "Rs. 2640",
-        "Rs. 3360"
+        "Commission for Agricultural Costs and Prices",
+        "Food Corporation of India",
+        "Central Seed Committee",
+        "Protection of Plant Varieties Authority"
       ],
       "oh": [
-        "Rs. 2520",
-        "Rs. 2470",
-        "Rs. 2640",
-        "Rs. 3360"
+        "कृषि लागत और मूल्य आयोग",
+        "भारतीय खाद्य निगम",
+        "केंद्रीय बीज समिति (Central Seed Committee)",
+        "पौधा किस्म संरक्षण प्राधिकरण"
       ],
-      "a": 0,
-      "ee": "SI = (P × R × T)/100 = (7000 × 12 × 3)/100 = Rs. 2520.",
-      "eh": "साधारण ब्याज = (7000 × 12 × 3)/100 = Rs. 2520।"
+      "a": 2,
+      "ee": "Section 3 of the Seed Act, 1966 provides for the constitution of the Central Seed Committee to advise the Central and State Governments.",
+      "eh": "बीज अधिनियम, 1966 की धारा 3 के तहत केंद्र व राज्य सरकारों को सलाह देने के लिए केंद्रीय बीज समिति (Central Seed Committee) का गठन किया गया है।"
     },
     {
       "sec": "Part I · Entomology",

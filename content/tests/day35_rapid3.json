@@ -10,7 +10,7 @@
   "duration_seconds": 1500,
   "questions": [
     {
-      "sec": "Part I · Agri Econ / Ext / Engg",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Simple Interest on Rs. 9500 at 7% per annum for 5 years.",
       "qh": "Rs. 9500 पर 7% वार्षिक ब्याज की दर से 5 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
@@ -51,23 +51,23 @@
     },
     {
       "sec": "Part I · Soil Science",
-      "qe": "In Soil Science, which statement accurately describes 'Cow horn ash'?",
-      "qh": "Soil Science के संदर्भ में 'Cow horn ash' के लिए कौन-सा कथन सही है?",
+      "qe": "Which soil moisture constant corresponds approximately to a matric potential of −0.33 bar (−33 kPa) in medium-textured soils?",
+      "qh": "मध्यम बनावट वाली मृदाओं में लगभग −0.33 बार (−33 kPa) मैट्रिक विभव के अनुरूप कौन-सा मृदा नमी स्थिरांक होता है?",
       "oe": [
-        "(25/100) × 850 =",
-        "PEP carboxylase has ultra-high affinity for HCO3− (CO2) and zero oxygenase activity, pumping high CO2 into bundle sheath cells around R",
-        "Humus in cultivated mineral soils stabilizes at a C:N ratio of 10:1 to 12:1, whereas bacteria are ~5:1, fungi ~10:1, legumes ~20:1, and",
-        "Panchagavya consists of cow dung, cow urine, milk, curd, and ghee—cow horn ash is NOT part of Panchagavya."
+        "Permanent wilting point",
+        "Field capacity",
+        "Hygroscopic coefficient",
+        "Saturation point"
       ],
       "oh": [
-        "(25/100) × 850 =",
-        "PEP carboxylase has ultra-high affinity for HCO3− (CO2) and zero oxygenase activity, pumping high CO2 into bundle sheath cells around R",
-        "Humus in cultivated mineral soils stabilizes at a C:N ratio of 10:1 to 12:1, whereas bacteria are ~5:1, fungi ~10:1, legumes ~20:1, and",
-        "Panchagavya consists of cow dung, cow urine, milk, curd, and ghee—cow horn ash is NOT part of Panchagavya."
+        "स्थायी मुरझान बिंदु (PWP)",
+        "क्षेत्र धारिता (Field Capacity)",
+        "आर्द्रताग्राही गुणांक",
+        "संतृप्ति बिंदु"
       ],
-      "a": 3,
-      "ee": "Verified fact: Cow horn ash — Panchagavya consists of cow dung, cow urine, milk, curd, and ghee—cow horn ash is NOT part of Panchagavya.",
-      "eh": "सत्यापित तथ्य: Cow horn ash — Panchagavya consists of cow dung, cow urine, milk, curd, and ghee—cow horn ash is NOT part of Panchagavya."
+      "a": 1,
+      "ee": "Field capacity is the water held after gravitational drainage stops (about −0.1 to −0.33 bar). Permanent wilting point occurs near −15 bar.",
+      "eh": "गुरुत्वीय जल निकलने के बाद मृदा में रुकी नमी क्षेत्र धारिता (लगभग −0.1 से −0.33 बार) कहलाती है, जबकि स्थायी मुरझान बिंदु लगभग −15 बार पर होता है।"
     },
     {
       "sec": "Part I · Soil Science",
@@ -91,23 +91,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'CK-60A'?",
-      "qh": "Seed Science के संदर्भ में 'CK-60A' के लिए कौन-सा कथन सही है?",
+      "qe": "Which index measures the efficiency of a cropping system by accounting for BOTH number of crops grown and their duration in the field (days occupied out of 365)?",
+      "qh": "Which index measures the efficiency of a cropping system by accounting for BOTH number of crops grown and their duration in the field (days occupied out of 365)?",
       "oe": [
-        "Green mirid bug (Cyrtorhinus lividipennis) tracks BPH populations closely; a ratio of 1 mirid bug per 2–5 BPH often eliminates the need",
-        "Water splitting and plastoquinone (PQ) translocation pump H+ into the thylakoid lumen (acidifying it to pH ~5); H+ efflux back to the s",
-        "Kaolin reflects incoming solar radiation (higher albedo), reducing leaf temperature and vapor pressure deficit without blocking CO2 ent",
-        "CSH-1 = CK-60A (Combine Kafir-60A) × IS-84; released in 1964 as India's first sorghum hybrid."
+        "Cultivated Land Utilization Index (CLUI)",
+        "Harvest Index (HI)",
+        "Leaf Area Index (LAI)",
+        "Moisture Availability Index (MAI)"
       ],
       "oh": [
-        "Green mirid bug (Cyrtorhinus lividipennis) tracks BPH populations closely; a ratio of 1 mirid bug per 2–5 BPH often eliminates the need",
-        "Water splitting and plastoquinone (PQ) translocation pump H+ into the thylakoid lumen (acidifying it to pH ~5); H+ efflux back to the s",
-        "Kaolin reflects incoming solar radiation (higher albedo), reducing leaf temperature and vapor pressure deficit without blocking CO2 ent",
-        "CSH-1 = CK-60A (Combine Kafir-60A) × IS-84; released in 1964 as India's first sorghum hybrid."
+        "Cultivated Land Utilization Index (CLUI)",
+        "Harvest Index (HI)",
+        "Leaf Area Index (LAI)",
+        "Moisture Availability Index (MAI)"
       ],
-      "a": 3,
-      "ee": "Verified fact: CK-60A — CSH-1 = CK-60A (Combine Kafir-60A) × IS-84; released in 1964 as India's first sorghum hybrid.",
-      "eh": "सत्यापित तथ्य: CK-60A — CSH-1 = CK-60A (Combine Kafir-60A) × IS-84; released in 1964 as India's first sorghum hybrid."
+      "a": 0,
+      "ee": "CLUI = Sum(ai × di) / (A × 365), capturing both spatial area and temporal occupancy across the 365-day year.",
+      "eh": "CLUI = Sum(ai × di) / (A × 365), capturing both spatial area and temporal occupancy across the 365-day year."
     },
     {
       "sec": "Part I · Seed Science",
@@ -150,24 +150,24 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Solar heat seed treatment'?",
-      "qh": "Seed Science के संदर्भ में 'Solar heat seed treatment' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is 18% of 3000?",
+      "qh": "3000 का 18% कितना होगा?",
       "oe": [
-        "Induced on mother",
-        "Male gamete (n) +",
-        "IMSCS prescribes 10",
-        "Luthra and Sattar (1934) soaked wheat seed in water for 4 hours in the morning and sun-dried it on a hot summer afternoon to kill dorma"
+        "520",
+        "540",
+        "555",
+        "575"
       ],
       "oh": [
-        "Induced on mother",
-        "Male gamete (n) +",
-        "IMSCS prescribes 10",
-        "Luthra and Sattar (1934) soaked wheat seed in water for 4 hours in the morning and sun-dried it on a hot summer afternoon to kill dorma"
+        "520",
+        "540",
+        "555",
+        "575"
       ],
-      "a": 3,
-      "ee": "Verified fact: Solar heat seed treatment — Luthra and Sattar (1934) soaked wheat seed in water for 4 hours in the morning and sun-dried it on a hot summer afternoon to kill dormant mycelium of Ustilago segetum var. tritici.",
-      "eh": "सत्यापित तथ्य: Solar heat seed treatment — Luthra and Sattar (1934) soaked wheat seed in water for 4 hours in the morning and sun-dried it on a hot summer afternoon to kill dormant mycelium of Ustilago segetum var. tritici.",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "18% of 3000 = (18/100) × 3000 = 540.",
+      "eh": "3000 × 18/100 = 540।"
     },
     {
       "qe": "Evaluate the algebraic expression: (34 + 24)² − (34 − 24)².",
@@ -230,7 +230,7 @@
       "eh": "Alphonso suffers from convective-heat-induced spongy tissue."
     },
     {
-      "sec": "Part I · Genetics & Breeding",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Least Common Multiple (LCM) of 24 and 32.",
       "qh": "24 और 32 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
       "oe": [
@@ -270,7 +270,7 @@
       "eh": "थ्रिप्स में दायाँ मैंडिबल पूर्णतः अनुपस्थित होता है और केवल बायाँ मैंडिबल व दो मैक्सिलरी स्टाइलेट भोजन खुरचकर रस चूसते हैं।"
     },
     {
-      "sec": "Part I · Soil Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the average of the five numbers: 172, 177, 182, 187, and 192.",
       "qh": "पाँच संख्याओं 172, 177, 182, 187 और 192 का औसत ज्ञात कीजिए।",
       "oe": [
@@ -330,24 +330,24 @@
       "eh": "सक्सीनेट डिहाइड्रोजनेज क्रेब्स चक्र का एकमात्र झिल्ली-बद्ध एंजाइम है जो सीधे इलेक्ट्रॉन परिवहन श्रृंखला के कॉम्प्लेक्स II के रूप में कार्य करता है।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "In tractor hydraulics, what is the role of the Three-Point Hitch (Category I/II) equipped with Draft Control?",
-      "qh": "In tractor hydraulics, what is the role of the Three-Point Hitch (Category I/II) equipped with Draft Control?",
+      "qe": "The standard minimum germination percentage required for certified seed of wheat (Triticum aestivum) under IMSCS is:",
+      "qh": "IMSCS मानकों के अनुसार गेहूँ के प्रमाणित बीज के लिए न्यूनतम अंकुरण प्रतिशत कितना होता है?",
       "oe": [
-        "It cools the radiator water during summer ploughing",
-        "It automatically raises or lowers a mounted implement to maintain uniform draft resistance across varying soil hardness",
-        "It converts diesel into biodiesel inside the fuel tank",
-        "It regulates PTO speed independently of engine throttle"
+        "85%",
+        "65%",
+        "70%",
+        "95%"
       ],
       "oh": [
-        "It cools the radiator water during summer ploughing",
-        "It automatically raises or lowers a mounted implement to maintain uniform draft resistance across varying soil hardness",
-        "It converts diesel into biodiesel inside the fuel tank",
-        "It regulates PTO speed independently of engine throttle"
+        "85%",
+        "65%",
+        "70%",
+        "95%"
       ],
-      "a": 1,
-      "ee": "Automatic Draft Control (Ferguson system) senses draft force via the top link and hydraulically adjusts implement depth so tractor load stays uniform across hard and soft soil patches.",
-      "eh": "Automatic Draft Control (Ferguson system) senses draft force via the top link and hydraulically adjusts implement depth so tractor load stays uniform across hard and soft soil patches."
+      "a": 0,
+      "ee": "Minimum germination standards: Wheat 85%, Paddy 80%, Maize 90%, Groundnut 70%, Soybean 70%.",
+      "eh": "न्यूनतम अंकुरण मानक: गेहूँ 85%, धान 80%, मक्का 90%, मूँगफली 70%, सोयाबीन 70%।",
+      "sec": "Part I · Seed Science"
     },
     {
       "qe": "A vehicle travels at a uniform speed of 108 km/h for 3 hours. What total distance does it cover?",
@@ -470,24 +470,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "Under the 'ULLAS (Understanding of Lifelong Learning for All in Society / New India Literacy Programme, FY 2022-27)', who is the exact target beneficiary group and what is the 5-year national coverage target?",
-      "qh": "Under the 'ULLAS (Understanding of Lifelong Learning for All in Society / New India Literacy Programme, FY 2022-27)', who is the exact target beneficiary group and what is the 5-year national coverage target?",
+      "qe": "Person A can complete a field survey in 10 days and Person B can complete it in 15 days. In how many days will they complete it working together?",
+      "qh": "व्यक्ति A एक कार्य को 10 दिनों में और B उसे 15 दिनों में पूरा करता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
       "oe": [
-        "Non-literate adults aged 15 years and above (target 5 crore learners via volunteer-driven 'Jan-Jan Sakshar' covering Foundational Literacy/Numeracy, Critical Life Skills, Digital & Financial Literacy)",
-        "Retired professors aged 65+ (10 lakh target)",
-        "Urban IT professionals seeking AI diplomas",
-        "Preschool Anganwadi children aged 3-6 years"
+        "8 days",
+        "10 days",
+        "4 days",
+        "6 days"
       ],
       "oh": [
-        "Non-literate adults aged 15 years and above (target 5 crore learners via volunteer-driven 'Jan-Jan Sakshar' covering Foundational Literacy/Numeracy, Critical Life Skills, Digital & Financial Literacy)",
-        "Retired professors aged 65+ (10 lakh target)",
-        "Urban IT professionals seeking AI diplomas",
-        "Preschool Anganwadi children aged 3-6 years"
+        "8 days",
+        "10 days",
+        "4 days",
+        "6 days"
       ],
-      "a": 0,
-      "ee": "ULLAS (outlay Rs 1,037.90 Cr) replaces 'Adult Education' with 'Education for All', targeting 5 crore non-literates aged 15+ using mobile app-based volunteer teaching ('Kartavya Bodh').",
-      "eh": "ULLAS (outlay Rs 1,037.90 Cr) replaces 'Adult Education' with 'Education for All', targeting 5 crore non-literates aged 15+ using mobile app-based volunteer teaching ('Kartavya Bodh')."
+      "a": 3,
+      "ee": "Combined time = (A × B)/(A + B) = (10 × 15)/(10 + 15) = 6 days.",
+      "eh": "कुल समय = (10 × 15)/(10 + 15) = 6 दिन।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
       "qe": "Complete the number series: 14, 33, 71, 147, 299, ?",
@@ -511,43 +511,43 @@
     },
     {
       "sec": "Part II · Static GK",
-      "qe": "[Decision Making] Which ethical framework judges an action strictly by whether it produces 'the greatest good for the greatest number'?",
-      "qh": "[Decision Making] Which ethical framework judges an action strictly by whether it produces 'the greatest good for the greatest number'?",
+      "qe": "After how many overdue crop seasons does a SHORT-duration farm loan turn NPA?",
+      "qh": "After how many overdue crop seasons does a SHORT-duration farm loan turn NPA?",
       "oe": [
-        "Utilitarianism",
-        "Virtue Ethics",
-        "Egoism",
-        "Relativism"
+        "1 crop season",
+        "2 crop seasons",
+        "3 crop seasons",
+        "4 crop seasons"
       ],
       "oh": [
-        "Utilitarianism",
-        "Virtue Ethics",
-        "Egoism",
-        "Relativism"
+        "1 crop season",
+        "2 crop seasons",
+        "3 crop seasons",
+        "4 crop seasons"
       ],
-      "a": 0,
-      "ee": "Utilitarianism (Bentham, Mill) evaluates decisions by aggregate net social welfare/utility.",
-      "eh": "Utilitarianism (Bentham, Mill) evaluates decisions by aggregate net social welfare/utility."
+      "a": 1,
+      "ee": "RBI norms classify short-duration crop loans as NPA after 2 crop seasons overdue (long-duration = 1).",
+      "eh": "RBI norms classify short-duration crop loans as NPA after 2 crop seasons overdue (long-duration = 1)."
     },
     {
-      "qe": "In MS Office & Computer, which statement accurately describes '✗ Incorrect / Trap'?",
-      "qh": "MS Office & Computer के संदर्भ में '✗ Incorrect / Trap' के लिए कौन-सा कथन सही है?",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "In MS Excel, which symbol is used to create an absolute cell reference so that the row and column do not change when a formula is copied?",
+      "qh": "MS Excel में एब्सोल्यूट सेल रेफरेंस (Absolute Cell Reference) बनाने के लिए किस चिह्न का उपयोग किया जाता है ताकि फ़ॉर्मूला कॉपी करने पर रो और कॉलम न बदलें?",
       "oe": [
-        "Shallow intercultivation (hoeing) breaks",
-        "(20/100) × 800 =",
-        "Whenever numerator is 1 or 2 less",
-        "Who wrote this book? → By whom this book was"
+        "Hash (#)",
+        "Dollar ($)",
+        "Percent (%)",
+        "Ampersand (&)"
       ],
       "oh": [
-        "Shallow intercultivation (hoeing) breaks",
-        "(20/100) × 800 =",
-        "Whenever numerator is 1 or 2 less",
-        "Who wrote this book? → By whom this book was"
+        "हैश (#)",
+        "डॉलर ($)",
+        "प्रतिशत (%)",
+        "एम्परसेंड (&)"
       ],
-      "a": 3,
-      "ee": "Verified fact: ✗ Incorrect / Trap — Who wrote this book? → By whom this book was",
-      "eh": "सत्यापित तथ्य: ✗ Incorrect / Trap — Who wrote this book? → By whom this book was",
-      "sec": "Part II · MS Office & Computer"
+      "a": 1,
+      "ee": "The dollar sign ($) locks the column and/or row in MS Excel (e.g., $A$1 is a fully absolute reference, $A1 locks the column, and A$1 locks the row).",
+      "eh": "MS Excel में डॉलर चिह्न ($) कॉलम और/या रो को लॉक करता है (जैसे $A$1 पूर्ण एब्सोल्यूट रेफरेंस है, $A1 कॉलम को और A$1 रो को लॉक करता है)।"
     },
     {
       "qe": "Find the next number in the series: 44, 55, 77, 110, 154, ?",

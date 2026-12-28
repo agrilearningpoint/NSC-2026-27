@@ -90,44 +90,44 @@
       "eh": "खीरे में गायनोसियस लाइनों (जिन्हें AgNO3 या GA3 से नर फूल बनाकर अनुरक्षित किया जाता है) से सस्ता F1 संकर बीज तैयार होता है।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "A sum of Rs. 1620 is divided between Ram and Shyam in the ratio 5 : 7. Find Ram's share.",
-      "qh": "Rs. 1620 की राशि को राम और श्याम के बीच 5 : 7 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which plant hormone is primarily responsible for stomatal closure during drought stress by inducing K+ efflux from guard cells?",
+      "qh": "सूखे (Drought) के तनाव में रक्षक कोशिकाओं (Guard Cells) से K+ आयन बाहर निकालकर रंध्र (Stomata) बंद करने के लिए मुख्यतः कौन-सा पादप हार्मोन उत्तरदायी है?",
       "oe": [
-        "Rs. 945",
-        "Rs. 675",
-        "Rs. 540",
-        "Rs. 810"
+        "Auxin",
+        "Gibberellin",
+        "Cytokinin",
+        "Abscisic acid (ABA)"
       ],
       "oh": [
-        "Rs. 945",
-        "Rs. 675",
-        "Rs. 540",
-        "Rs. 810"
+        "ऑक्सिन",
+        "जिबरेलिन",
+        "साइटोकाइनिन",
+        "एब्सिसिक अम्ल (ABA)"
       ],
-      "a": 1,
-      "ee": "Ram's share = (5/(5+7)) × 1620 = Rs. 675.",
-      "eh": "राम का हिस्सा = (5/12) × 1620 = Rs. 675।"
+      "a": 3,
+      "ee": "ABA is the classic stress hormone; it triggers Ca2+-mediated ion efflux (K+, Cl−) from guard cells, reducing turgor pressure and closing stomata to conserve water.",
+      "eh": "ABA मुख्य तनाव हार्मोन है; यह रक्षक कोशिकाओं से K+ व Cl− आयनों को बाहर निकालकर स्फीति दाब कम करता है, जिससे रंध्र बंद होकर जल की बचत होती है।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "A sum of Rs. 1330 is divided between Ram and Shyam in the ratio 2 : 5. Find Ram's share.",
-      "qh": "Rs. 1330 की राशि को राम और श्याम के बीच 2 : 5 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which gaseous plant growth regulator promotes fruit ripening, leaf abscission, and the 'triple response' in etiolated seedlings?",
+      "qh": "कौन-सा गैसीय पादप वृद्धि नियामक फलों के पकने, पत्तियों के झड़ने (Abscission) और अंकुरों में 'ट्रिपल रिस्पांस' को प्रेरित करता है?",
       "oe": [
-        "Rs. 950",
-        "Rs. 190",
-        "Rs. 380",
-        "Rs. 570"
+        "Ethylene",
+        "Indole-3-acetic acid (IAA)",
+        "Kinetin",
+        "Brassinosteroid"
       ],
       "oh": [
-        "Rs. 950",
-        "Rs. 190",
-        "Rs. 380",
-        "Rs. 570"
+        "एथिलीन (Ethylene)",
+        "इंडोल-3-एसिटिक अम्ल (IAA)",
+        "काइनेटिन",
+        "ब्रासिनोस्टेरॉइड"
       ],
-      "a": 2,
-      "ee": "Ram's share = (2/(2+5)) × 1330 = Rs. 380.",
-      "eh": "राम का हिस्सा = (2/7) × 1330 = Rs. 380।"
+      "a": 0,
+      "ee": "Ethylene (C2H4) is the only naturally occurring gaseous phytohormone; it regulates climacteric fruit ripening, senescence, abscission, and the triple response.",
+      "eh": "एथिलीन (C2H4) एकमात्र प्राकृतिक गैसीय पादप हार्मोन है जो क्लाइमैक्टेरिक फलों के पकने, जीर्णता, विलगन और ट्रिपल रिस्पांस को नियंत्रित करता है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -150,24 +150,24 @@
       "eh": "इकाई अंक चक्र 4 है -> (28)^36 का इकाई अंक = 6।"
     },
     {
-      "qe": "In Plant Physiology, which statement accurately describes 'germinated.'?",
-      "qh": "Plant Physiology के संदर्भ में 'germinated.' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Plant Physiology",
+      "qe": "In the Krebs (TCA / Citric Acid) cycle operating in the mitochondrial matrix, which enzyme is uniquely embedded in the INNER mitochondrial membrane as Complex II of the ETC?",
+      "qh": "माइटोकॉन्ड्रियल मैट्रिक्स में चलने वाले क्रेब्स (TCA) चक्र का कौन सा एंजाइम अद्वितीय रूप से आंतरिक झिल्ली में ETC के कॉम्प्लेक्स II के रूप में धँसा होता है?",
       "oe": [
-        "(20/100) × 1050",
-        "Urea [CO(NH2)2]",
-        "Boron deficiency causes browning of curds and hollow stem in cauliflower (excess N worsens hollow stem); soil application of 10–15 kg/h",
-        "'Neither of + plural"
+        "Malate dehydrogenase",
+        "Citrate synthase",
+        "Isocitrate dehydrogenase",
+        "Succinate dehydrogenase"
       ],
       "oh": [
-        "(20/100) × 1050",
-        "Urea [CO(NH2)2]",
-        "Boron deficiency causes browning of curds and hollow stem in cauliflower (excess N worsens hollow stem); soil application of 10–15 kg/h",
-        "'Neither of + plural"
+        "मैलेट डिहाइड्रोजनेज",
+        "सिट्रेट सिंथेज़",
+        "आइसोसिट्रेट डिहाइड्रोजनेज",
+        "सक्सीनेट डिहाइड्रोजनेज"
       ],
       "a": 3,
-      "ee": "Verified fact: germinated. — 'Neither of + plural",
-      "eh": "सत्यापित तथ्य: germinated. — 'Neither of + plural",
-      "sec": "Part I · Plant Physiology"
+      "ee": "Succinate dehydrogenase (catalyzing succinate -> fumarate with FADH2 generation) is the only membrane-bound TCA enzyme, functioning directly as Complex II.",
+      "eh": "सक्सीनेट डिहाइड्रोजनेज क्रेब्स चक्र का एकमात्र झिल्ली-बद्ध एंजाइम है जो सीधे इलेक्ट्रॉन परिवहन श्रृंखला के कॉम्प्लेक्स II के रूप में कार्य करता है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -190,84 +190,84 @@
       "eh": "IMD Meteorological Drought: Moderate Drought = rainfall deficiency 26–50% below normal; Severe Drought = deficiency > 50% below normal."
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "Find the average of the five numbers: 132, 136, 140, 144, and 148.",
-      "qh": "पाँच संख्याओं 132, 136, 140, 144 और 148 का औसत ज्ञात कीजिए।",
+      "sec": "Part I · Plant Physiology",
+      "qe": "Bolting (rapid stem elongation before flowering) in rosette plants such as cabbage and sugar beet is strongly induced by which hormone?",
+      "qh": "पत्तागोभी और चुकंदर जैसे रोजेट पौधों में बोल्टिंग (फूल आने से पहले तने का अचानक लंबा होना) किस हार्मोन द्वारा प्रेरित होता है?",
       "oe": [
-        "144",
-        "140",
-        "136",
-        "148"
+        "Ethylene",
+        "Gibberellic acid (GA3)",
+        "Abscisic acid",
+        "CCC (Chlormequat)"
       ],
       "oh": [
-        "144",
-        "140",
-        "136",
-        "148"
+        "एथिलीन",
+        "जिबरेलिक अम्ल (GA3)",
+        "एब्सिसिक अम्ल",
+        "CCC (क्लोरमेक्वाट)"
       ],
       "a": 1,
-      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 140.",
-      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 140।"
-    },
-    {
-      "sec": "Part I · Seed Science",
-      "qe": "Find the average of the five numbers: 198, 200, 202, 204, and 206.",
-      "qh": "पाँच संख्याओं 198, 200, 202, 204 और 206 का औसत ज्ञात कीजिए।",
-      "oe": [
-        "200",
-        "202",
-        "206",
-        "204"
-      ],
-      "oh": [
-        "200",
-        "202",
-        "206",
-        "204"
-      ],
-      "a": 1,
-      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 202.",
-      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 202।"
+      "ee": "Gibberellins promote internodal elongation and can substitute for cold (vernalization) or long-day requirements to trigger bolting in rosette biennials.",
+      "eh": "जिबरेलिन पर्व-दीर्घीकरण को बढ़ाता है और द्विवर्षी रोजेट पौधों में शीत-आवश्यकता (Vernalization) का विकल्प बनकर बोल्टिंग प्रेरित करता है।"
     },
     {
       "sec": "Part I · Plant Physiology",
-      "qe": "An agricultural sprayer is marked at Rs. 600 and sold at a discount of 30%. Find its selling price.",
-      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 600 है और इसे 30% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
+      "qe": "The Richmond–Lang effect, referring to the delay of leaf senescence (yellowing) by retaining chlorophyll and proteins, is demonstrated by which hormone?",
+      "qh": "क्लोरोफिल व प्रोटीन को सुरक्षित रखकर पत्तियों की जीर्णता (पीला पड़ना) में देरी करने वाला 'रिचमंड–लैंग प्रभाव' किस हार्मोन से संबंधित है?",
       "oe": [
-        "Rs. 450",
-        "Rs. 420",
-        "Rs. 460",
-        "Rs. 390"
+        "Auxin",
+        "Ethylene",
+        "Cytokinin",
+        "Jasmonic acid"
       ],
       "oh": [
-        "Rs. 450",
-        "Rs. 420",
-        "Rs. 460",
-        "Rs. 390"
+        "ऑक्सिन",
+        "एथिलीन",
+        "साइटोकाइनिन",
+        "जैस्मोनिक अम्ल"
       ],
-      "a": 1,
-      "ee": "SP = MP × (100 − 30)/100 = 600 × 70/100 = Rs. 420.",
-      "eh": "विक्रय मूल्य = 600 × 70/100 = Rs. 420।"
+      "a": 2,
+      "ee": "Cytokinins delay senescence by mobilizing nutrients toward treated tissues and preserving chlorophyll and protein integrity (Richmond–Lang effect).",
+      "eh": "साइटोकाइनिन पोषक तत्वों का संचयन करके तथा क्लोरोफिल और प्रोटीन को बचाकर जीर्णता में देरी करता है, जिसे रिचमंड–लैंग प्रभाव कहते हैं।"
+    },
+    {
+      "sec": "Part I · Plant Physiology",
+      "qe": "Which synthetic growth retardant is widely used in wheat and cotton as an anti-gibberellin to shorten stem height and prevent lodging?",
+      "qh": "गेहूं और कपास में तने की ऊंचाई कम करने तथा फसल गिरने (Lodging) से बचाने के लिए किस संश्लेषित वृद्धि अवरोधक (Anti-gibberellin) का उपयोग किया जाता है?",
+      "oe": [
+        "2,4-D",
+        "NAA (Naphthalene acetic acid)",
+        "Ethephon",
+        "Chlormequat chloride (CCC / Cycocel)"
+      ],
+      "oh": [
+        "2,4-D",
+        "NAA (नेफ्थलीन एसिटिक अम्ल)",
+        "इथेफोन",
+        "क्लोरमेक्वाट क्लोराइड (CCC / साइकोसेल)"
+      ],
+      "a": 3,
+      "ee": "CCC (Cycocel) inhibits early steps of gibberellin biosynthesis, yielding shorter, thicker stalks resistant to lodging.",
+      "eh": "CCC (साइकोसेल) जिबरेलिन के जैव-संश्लेषण को अवरुद्ध करता है, जिससे तना छोटा व मजबूत बनता है और फसल गिरती नहीं है।"
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "Which pioneering policy adopted in 2014 made India the FIRST country in the world to adopt a dedicated National Agroforestry Policy (NAP)?",
-      "qh": "Which pioneering policy adopted in 2014 made India the FIRST country in the world to adopt a dedicated National Agroforestry Policy (NAP)?",
+      "qe": "Evaluate the algebraic expression: (43 + 21)² − (43 − 21)².",
+      "qh": "बीजगणितीय व्यंजक (43 + 21)² − (43 − 21)² का मान ज्ञात कीजिए।",
       "oe": [
-        "National Agroforestry Policy (NAP), 2014 (accompanied by SMAF — Sub-Mission on Agroforestry 'Har Medh Par Ped')",
-        "Wildlife Protection Act, 1972",
-        "Biological Diversity Act, 2002",
-        "Air Act, 1981"
+        "3698",
+        "4580",
+        "3612",
+        "3570"
       ],
       "oh": [
-        "National Agroforestry Policy (NAP), 2014 (accompanied by SMAF — Sub-Mission on Agroforestry 'Har Medh Par Ped')",
-        "Wildlife Protection Act, 1972",
-        "Biological Diversity Act, 2002",
-        "Air Act, 1981"
+        "3698",
+        "4580",
+        "3612",
+        "3570"
       ],
-      "a": 0,
-      "ee": "India became the first nation to launch a comprehensive National Agroforestry Policy (Feb 2014), operationalized via SMAF ('Har Medh Par Ped', now integrated into RKVY).",
-      "eh": "India became the first nation to launch a comprehensive National Agroforestry Policy (Feb 2014), operationalized via SMAF ('Har Medh Par Ped', now integrated into RKVY)."
+      "a": 2,
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 43 × 21 = 3612.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 43 × 21 = 3612।"
     },
     {
       "sec": "Part I · Plant Pathology",
@@ -290,24 +290,24 @@
       "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 9 × 19 = 684।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "Find the Simple Interest on Rs. 11000 at 12% per annum for 2 years.",
-      "qh": "Rs. 11000 पर 12% वार्षिक ब्याज की दर से 2 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "sec": "Part I · Plant Physiology",
+      "qe": "During osmotic adjustment under drought or salinity stress, which compatible solute commonly accumulates in high concentration inside plant cells?",
+      "qh": "सूखे या लवणता तनाव में परासरणी समायोजन (Osmotic Adjustment) हेतु पादप कोशिकाओं में कौन-सा संगत विलेय (Compatible Solute) अधिक मात्रा में संचित होता है?",
       "oe": [
-        "Rs. 2640",
-        "Rs. 2590",
-        "Rs. 2760",
-        "Rs. 3960"
+        "Proline",
+        "Lignin",
+        "Cellulose",
+        "Suberin"
       ],
       "oh": [
-        "Rs. 2640",
-        "Rs. 2590",
-        "Rs. 2760",
-        "Rs. 3960"
+        "प्रोलीन (Proline)",
+        "लिग्निन",
+        "सेल्यूलोज",
+        "सुबेरिन"
       ],
       "a": 0,
-      "ee": "SI = (P × R × T)/100 = (11000 × 12 × 2)/100 = Rs. 2640.",
-      "eh": "साधारण ब्याज = (11000 × 12 × 2)/100 = Rs. 2640।"
+      "ee": "Proline (along with glycine betaine and soluble sugars) acts as an osmoprotectant that maintains cell turgor and stabilizes proteins/membranes under water or salt stress.",
+      "eh": "प्रोलीन (ग्लाइसीन बीटेन व घुलनशील शर्करा के साथ) एक ऑस्मोप्रोटेक्टेंट है जो जल या लवण तनाव में कोशिका स्फीति और झिल्ली स्थिरता बनाए रखता है।"
     },
     {
       "sec": "Part I · Entomology",
@@ -450,24 +450,24 @@
       "sec": "Part I · Seed Science"
     },
     {
-      "qe": "In Plant Physiology, which statement accurately describes 'Destructive Insects and Pests Act, 1914'?",
-      "qh": "Plant Physiology के संदर्भ में 'Destructive Insects and Pests Act, 1914' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Plant Physiology",
+      "qe": "In pomegranate (Punica granatum) cultivation in Maharashtra, 'Mrig bahar' flowering (June-July) is regulated to harvest fruits in winter by withholding irrigation during:",
+      "qh": "महाराष्ट्र में अनार की खेती में शीतकालीन फसल हेतु 'मृग बहार' पुष्पन (जून-जुलाई) नियंत्रित करने के लिए किस अवधि में सिंचाई रोकी जाती है?",
       "oe": [
-        "Grain maize requires 18–20 kg/ha seed at 60×20 cm (~83,333 plants/ha); fodder maize requires 40–50 kg/ha.",
-        "The Destructive Insects and Pests (DIP) Act, 1914 is the statutory foundation for domestic and international plant quarantine in India.",
-        "(20/100) × 1050",
-        "(30/100) × 900 ="
+        "December and January",
+        "August and September",
+        "April and May",
+        "October and November"
       ],
       "oh": [
-        "Grain maize requires 18–20 kg/ha seed at 60×20 cm (~83,333 plants/ha); fodder maize requires 40–50 kg/ha.",
-        "The Destructive Insects and Pests (DIP) Act, 1914 is the statutory foundation for domestic and international plant quarantine in India.",
-        "(20/100) × 1050",
-        "(30/100) × 900 ="
+        "दिसंबर और जनवरी में",
+        "अगस्त और सितंबर में",
+        "अप्रैल और मई में",
+        "अक्टूबर और नवंबर में"
       ],
-      "a": 1,
-      "ee": "Verified fact: Destructive Insects and Pests Act, 1914 — The Destructive Insects and Pests (DIP) Act, 1914 is the statutory foundation for domestic and international plant quarantine in India.",
-      "eh": "सत्यापित तथ्य: Destructive Insects and Pests Act, 1914 — The Destructive Insects and Pests (DIP) Act, 1914 is the statutory foundation for domestic and international plant quarantine in India.",
-      "sec": "Part I · Plant Physiology"
+      "a": 2,
+      "ee": "To induce Mrig bahar (flowering June-July, harvest Nov-Jan), water stress (bahar treatment) is imposed in April-May followed by pruning, manuring, and irrigation.",
+      "eh": "मृग बहार (जून-जुलाई पुष्पन) के लिए अप्रैल-मई में सिंचाई रोककर विश्राम (बहार उपचार) दिया जाता है, जिससे शीतकाल में उच्च गुणवत्ता के फल मिलते हैं।"
     },
     {
       "sec": "Part I · Soil Science",

@@ -271,23 +271,23 @@
     },
     {
       "sec": "Part II · MS Office & Computer",
-      "qe": "In MS Excel, what is the exact difference between Relative (`A1`), Absolute (`$A$1`), and Mixed (`$A1` or `A$1`) cell references when copying a formula across cells?",
-      "qh": "In MS Excel, what is the exact difference between Relative (`A1`), Absolute (`$A$1`), and Mixed (`$A1` or `A$1`) cell references when copying a formula across cells?",
+      "qe": "In transplanted lowland rice cultivation, puddling is performed in standing water primarily to induce which soil physical change?",
+      "qh": "रोपाई वाले निचले धान की खेती में खड़े पानी में पडलिंग (कद्दू करना) मुख्य रूप से किस मृदा भौतिक परिवर्तन को प्रेरित करने के लिए की जाती है?",
       "oe": [
-        "Dollar signs ($) format the cell as US currency only",
-        "Relative (`A1`) adjusts both row and column; Absolute (`$A$1`) locks BOTH column and row; Mixed (`$A1` / `A$1`) locks only the prefixed column or row (toggled via F4 key)",
-        "Absolute references delete formulas when copied",
-        "Mixed references work only in MS Word"
+        "Macropore expansion and deep leaching",
+        "Aggregate stabilization and faster drainage",
+        "Bulk density reduction and higher aeration",
+        "Aggregate breakdown and reduced percolation"
       ],
       "oh": [
-        "Dollar signs ($) format the cell as US currency only",
-        "Relative (`A1`) adjusts both row and column; Absolute (`$A$1`) locks BOTH column and row; Mixed (`$A1` / `A$1`) locks only the prefixed column or row (toggled via F4 key)",
-        "Absolute references delete formulas when copied",
-        "Mixed references work only in MS Word"
+        "स्थूल रंध्र विस्तार और गहरा निक्षालन",
+        "मृदा समुच्चय स्थिरीकरण और तेज जल निकास",
+        "स्थूल घनत्व घटना और उच्च वायु संचार",
+        "मृदा समुच्चय टूटना और कम रिसाव"
       ],
-      "a": 1,
-      "ee": "Pressing F4 inside the formula bar cycles through A1 → $A$1 → A$1 → $A1.",
-      "eh": "Pressing F4 inside the formula bar cycles through A1 → $A$1 → A$1 → $A1."
+      "a": 3,
+      "ee": "Puddling destroys soil aggregates under saturated conditions, lowering hydraulic conductivity and creating an impervious plough pan that cuts percolation losses.",
+      "eh": "पडलिंग संतृप्त अवस्था में मृदा समुच्चय तोड़कर नीचे एक अभेद्य परत बनाती है, जिससे जल रिसाव (Percolation) कम होता है।"
     },
     {
       "qe": "Find the next number in the series: 5, 16, 38, 71, 115, ?",
@@ -571,23 +571,23 @@
     },
     {
       "sec": "Part II · Static GK",
-      "qe": "What is the 'APAAR ID' (Automated Permanent Academic Account Registry) rolled out under NEP 2020 as 'One Nation, One Student ID'?",
-      "qh": "What is the 'APAAR ID' (Automated Permanent Academic Account Registry) rolled out under NEP 2020 as 'One Nation, One Student ID'?",
+      "qe": "In Dairy Cattle Nutrition, what is the standard thumb rule for feeding concentrate mixture to a lactating cow/buffalo in addition to its maintenance ration?",
+      "qh": "In Dairy Cattle Nutrition, what is the standard thumb rule for feeding concentrate mixture to a lactating cow/buffalo in addition to its maintenance ration?",
       "oe": [
-        "A 10-digit bank account number for school principals",
-        "A unique 12-digit lifelong digital academic ID linked to DigiLocker and Academic Bank of Credits (ABC) storing every student's mark sheets, degrees, skills, and transfer records",
-        "A teacher attendance biometric badge",
-        "A hostel mess ration card"
+        "1 kg concentrate for every 10 litres of milk produced",
+        "1 kg concentrate for every 2.5 kg of cow milk (or every 2.0 kg of higher-fat buffalo milk)",
+        "5 kg concentrate per litre of milk regardless of species",
+        "Zero green fodder is allowed once concentrate feeding starts"
       ],
       "oh": [
-        "A 10-digit bank account number for school principals",
-        "A unique 12-digit lifelong digital academic ID linked to DigiLocker and Academic Bank of Credits (ABC) storing every student's mark sheets, degrees, skills, and transfer records",
-        "A teacher attendance biometric badge",
-        "A hostel mess ration card"
+        "1 kg concentrate for every 10 litres of milk produced",
+        "1 kg concentrate for every 2.5 kg of cow milk (or every 2.0 kg of higher-fat buffalo milk)",
+        "5 kg concentrate per litre of milk regardless of species",
+        "Zero green fodder is allowed once concentrate feeding starts"
       ],
       "a": 1,
-      "ee": "APAAR assigns a unique 12-digit lifelong student ID integrated with ABC and DigiLocker, enabling seamless credit transfer, verification, and dropout tracking.",
-      "eh": "APAAR assigns a unique 12-digit lifelong student ID integrated with ABC and DigiLocker, enabling seamless credit transfer, verification, and dropout tracking."
+      "ee": "Standard dairy thumb rule provides 1–1.5 kg maintenance concentrate plus 1 kg production concentrate per 2.5 kg cow milk or 2.0 kg buffalo milk.",
+      "eh": "Standard dairy thumb rule provides 1–1.5 kg maintenance concentrate plus 1 kg production concentrate per 2.5 kg cow milk or 2.0 kg buffalo milk."
     },
     {
       "qe": "A sum of Rs. 1150 is divided between Ram and Shyam in the ratio 3 : 7. Find Ram's share.",
@@ -611,23 +611,23 @@
     },
     {
       "sec": "Part II · Static GK",
-      "qe": "[Reasoning] Find the missing term: 4, 12, 36, 108, 324, ?",
-      "qh": "[Reasoning] Find the missing term: 4, 12, 36, 108, 324, ?",
+      "qe": "What is the exact binary equivalent of the decimal number 45?",
+      "qh": "What is the exact binary equivalent of the decimal number 45?",
       "oe": [
-        "648",
-        "972",
-        "962",
-        "729"
+        "101100",
+        "101101",
+        "110101",
+        "101011"
       ],
       "oh": [
-        "648",
-        "972",
-        "962",
-        "729"
+        "101100",
+        "101101",
+        "110101",
+        "101011"
       ],
       "a": 1,
-      "ee": "Geometric progression ×3 each step: 324 × 3 = 972.",
-      "eh": "Geometric progression ×3 each step: 324 × 3 = 972."
+      "ee": "45 = 32 + 8 + 4 + 1 = 2⁵ + 2³ + 2² + 2⁰ = 101101 in binary.",
+      "eh": "45 = 32 + 8 + 4 + 1 = 2⁵ + 2³ + 2² + 2⁰ = 101101 in binary."
     },
     {
       "qe": "In a row of agriculture trainees, Ravi is 45th from the left end and 18th from the right end. How many trainees are in the row?",
@@ -691,43 +691,43 @@
     },
     {
       "sec": "Part II · Agri Current Affairs",
-      "qe": "[Quant] Find the missing number: 3, 8, 15, 24, 35, ?",
-      "qh": "[Quant] Find the missing number: 3, 8, 15, 24, 35, ?",
+      "qe": "What is the maximum deposit insurance cover per depositor per bank (for both principal and interest combined) provided by DICGC?",
+      "qh": "What is the maximum deposit insurance cover per depositor per bank (for both principal and interest combined) provided by DICGC?",
       "oe": [
-        "44",
-        "46",
-        "48",
-        "50"
+        "₹2 lakh",
+        "₹5 lakh",
+        "₹10 lakh",
+        "₹15 lakh"
       ],
       "oh": [
-        "44",
-        "46",
-        "48",
-        "50"
-      ],
-      "a": 2,
-      "ee": "Differences are +5, +7, +9, +11, +13 (or n² − 1: 2²−1, 3²−1, ..., 7²−1 = 48).",
-      "eh": "Differences are +5, +7, +9, +11, +13 (or n² − 1: 2²−1, 3²−1, ..., 7²−1 = 48)."
-    },
-    {
-      "sec": "Part II · Static GK",
-      "qe": "The Panchayats (Extension to Scheduled Areas) Act, 1996 (PESA) — enacted on the recommendations of the Dileep Singh Bhuria Committee (1995) — extends Part IX with special tribal self-governance powers to Fifth Schedule Areas across how many Indian States?",
-      "qh": "The Panchayats (Extension to Scheduled Areas) Act, 1996 (PESA) — enacted on the recommendations of the Dileep Singh Bhuria Committee (1995) — extends Part IX with special tribal self-governance powers to Fifth Schedule Areas across how many Indian States?",
-      "oe": [
-        "4 North-Eastern States (Assam, Meghalaya, Tripura, Mizoram)",
-        "10 Fifth Schedule States (AP, Telangana, Chhattisgarh, Gujarat, HP, Jharkhand, MP, Maharashtra, Odisha, Rajasthan)",
-        "All 28 States and 8 UTs",
-        "6 Himalayan States only"
-      ],
-      "oh": [
-        "4 North-Eastern States (Assam, Meghalaya, Tripura, Mizoram)",
-        "10 Fifth Schedule States (AP, Telangana, Chhattisgarh, Gujarat, HP, Jharkhand, MP, Maharashtra, Odisha, Rajasthan)",
-        "All 28 States and 8 UTs",
-        "6 Himalayan States only"
+        "₹2 lakh",
+        "₹5 lakh",
+        "₹10 lakh",
+        "₹15 lakh"
       ],
       "a": 1,
-      "ee": "PESA 1996 applies strictly to Fifth Schedule Areas in 10 States (whereas the 4 NE states — Assam, Meghalaya, Tripura, Mizoram — are governed under the Sixth Schedule Autonomous District Councils).",
-      "eh": "PESA 1996 applies strictly to Fifth Schedule Areas in 10 States (whereas the 4 NE states — Assam, Meghalaya, Tripura, Mizoram — are governed under the Sixth Schedule Autonomous District Councils)."
+      "ee": "DICGC (wholly owned subsidiary of RBI) insures eligible deposits up to ₹5 lakh per depositor per bank in the same right and capacity.",
+      "eh": "DICGC (wholly owned subsidiary of RBI) insures eligible deposits up to ₹5 lakh per depositor per bank in the same right and capacity."
+    },
+    {
+      "qe": "Which planet is known as the 'Red Planet'?",
+      "qh": "किस ग्रह को 'लाल ग्रह' के नाम से जाना जाता है?",
+      "oe": [
+        "Jupiter",
+        "Saturn",
+        "Mars",
+        "Venus"
+      ],
+      "oh": [
+        "बृहस्पति",
+        "शनि",
+        "मंगल",
+        "शुक्र"
+      ],
+      "a": 2,
+      "ee": "Mars appears reddish due to iron oxide (rust) on its surface.",
+      "eh": "सतह पर आयरन ऑक्साइड की अधिकता के कारण मंगल ग्रह लाल दिखाई देता है।",
+      "sec": "Part II · Static GK"
     },
     {
       "qe": "Find the Simple Interest on Rs. 10500 at 12% per annum for 3 years.",

@@ -31,23 +31,23 @@
     },
     {
       "sec": "Part I · Horticulture",
-      "qe": "In Horticulture, which statement accurately describes '98.44 percent'?",
-      "qh": "Horticulture के संदर्भ में '98.44 percent' के लिए कौन-सा कथन सही है?",
+      "qe": "Blossom-end rot (BER) of tomato is a physiological disorder caused by deficiency of:",
+      "qh": "टमाटर का ब्लॉसम-एंड रॉट (BER) किस पोषक तत्व की कमी से होने वाला कायिक विकार है?",
       "oe": [
-        "Incomplete dominance (Carl Correns) produces an intermediate phenotype (pink) with identical 1:2:1 phenotypic and genotypic ratios.",
-        "Southern blot (E.M. Southern, 1975) detects DNA; Northern blot detects RNA (mRNA expression); Western blot detects specific proteins us",
-        "'Essential for' expresses",
-        "Recurrent parent genome recovery after n backcrosses = [1 - (1/2)^(n+1)] × 100. For BC5 (n=5): [1 - 1/64] × 100 = 63/64 × 100 = 98.44%."
+        "Calcium (Ca)",
+        "Boron (B)",
+        "Potassium (K)",
+        "Zinc (Zn)"
       ],
       "oh": [
-        "Incomplete dominance (Carl Correns) produces an intermediate phenotype (pink) with identical 1:2:1 phenotypic and genotypic ratios.",
-        "Southern blot (E.M. Southern, 1975) detects DNA; Northern blot detects RNA (mRNA expression); Western blot detects specific proteins us",
-        "'Essential for' expresses",
-        "Recurrent parent genome recovery after n backcrosses = [1 - (1/2)^(n+1)] × 100. For BC5 (n=5): [1 - 1/64] × 100 = 63/64 × 100 = 98.44%."
+        "कैल्शियम (Ca)",
+        "बोरॉन (B)",
+        "पोटेशियम (K)",
+        "जस्ता (Zn)"
       ],
-      "a": 3,
-      "ee": "Verified fact: 98.44 percent — Recurrent parent genome recovery after n backcrosses = [1 - (1/2)^(n+1)] × 100. For BC5 (n=5): [1 - 1/64] × 100 = 63/64 × 100 = 98.44%.",
-      "eh": "सत्यापित तथ्य: 98.44 percent — Recurrent parent genome recovery after n backcrosses = [1 - (1/2)^(n+1)] × 100. For BC5 (n=5): [1 - 1/64] × 100 = 63/64 × 100 = 98.44%."
+      "a": 0,
+      "ee": "Irregular moisture and localized Ca deficiency cause dark sunken lesions at tomato blossom end.",
+      "eh": "कैल्शियम की कमी और अनियमित सिंचाई से टमाटर में ब्लॉसम-एंड रॉट होता है।"
     },
     {
       "sec": "Part I · Genetics & Breeding",
@@ -90,7 +90,7 @@
       "eh": "नति-परिवर्तन बिंदु (अवस्था I के भीतर) पर MPP अधिकतम होता है और TPP की ढाल बढ़ती दर से घटती दर में बदलती है।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A sum of Rs. 2250 is divided between Ram and Shyam in the ratio 3 : 7. Find Ram's share.",
       "qh": "Rs. 2250 की राशि को राम और श्याम के बीच 3 : 7 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
       "oe": [
@@ -110,24 +110,24 @@
       "eh": "राम का हिस्सा = (3/10) × 2250 = Rs. 675।"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Indole-3-butyric acid'?",
-      "qh": "Agronomy के संदर्भ में 'Indole-3-butyric acid' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "If a farmer grows Rice (Kharif) and Wheat (Rabi) on the same 2 ha field, what is the Cropping Intensity?",
+      "qh": "यदि किसान 2 हेक्टेयर खेत में खरीफ में धान और रबी में गेहूँ उगाता है, तो फसल सघनता कितनी होगी?",
       "oe": [
-        "Mendel studied 7 contrasting traits in Pisum sativum (2n = 14, haploid n = 7; located on 4 different chromosomes: 1, 4, 5, and 7).",
-        "IBA (Indole-3-butyric acid) is the most effective rooting hormone because it resists enzymatic degradation by IAA oxidase and remains l",
-        "IMSCS prescribes 10",
-        "For shallow-rooted arable crops, soil is sampled at 0–15 cm (plough layer); for deep-rooted crops like sugarcane/cotton 0–30 cm; for or"
+        "100%",
+        "150%",
+        "200%",
+        "300%"
       ],
       "oh": [
-        "Mendel studied 7 contrasting traits in Pisum sativum (2n = 14, haploid n = 7; located on 4 different chromosomes: 1, 4, 5, and 7).",
-        "IBA (Indole-3-butyric acid) is the most effective rooting hormone because it resists enzymatic degradation by IAA oxidase and remains l",
-        "IMSCS prescribes 10",
-        "For shallow-rooted arable crops, soil is sampled at 0–15 cm (plough layer); for deep-rooted crops like sugarcane/cotton 0–30 cm; for or"
+        "100%",
+        "150%",
+        "200%",
+        "300%"
       ],
-      "a": 1,
-      "ee": "Verified fact: Indole-3-butyric acid — IBA (Indole-3-butyric acid) is the most effective rooting hormone because it resists enzymatic degradation by IAA oxidase and remains localized at the cut base.",
-      "eh": "सत्यापित तथ्य: Indole-3-butyric acid — IBA (Indole-3-butyric acid) is the most effective rooting hormone because it resists enzymatic degradation by IAA oxidase and remains localized at the cut base.",
-      "sec": "Part I · Agronomy"
+      "a": 2,
+      "ee": "Cropping Intensity = (Gross Cropped Area / Net Sown Area) × 100 = (4 / 2) × 100 = 200%.",
+      "eh": "फसल सघनता = (सकल बोया क्षेत्र / शुद्ध बोया क्षेत्र) × 100 = (4/2) × 100 = 200%।"
     },
     {
       "qe": "Which pathogen caused the historic Irish Potato Famine of 1845?",
@@ -190,24 +190,24 @@
       "eh": "प्रजनक बीज का आधिकारिक टैग रंग सुनहरा पीला होता है।"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Rice–Fish–Duck Synergy'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Rice–Fish–Duck Synergy' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the IMSCS minimum germination percentage required for certified seed of Okra (Bhindi)?",
+      "qh": "भिंडी के प्रमाणित बीज के लिए IMSCS द्वारा निर्धारित न्यूनतम अंकुरण प्रतिशत कितना है?",
       "oe": [
-        "Stocking 200–300 ducks/ha in",
-        "Diagonals = n(n−3)/2 =",
-        "Deciduous winter-leafless tree ideal",
-        "Orthodox (5–7%) |"
+        "60%",
+        "65%",
+        "70%",
+        "75%"
       ],
       "oh": [
-        "Stocking 200–300 ducks/ha in",
-        "Diagonals = n(n−3)/2 =",
-        "Deciduous winter-leafless tree ideal",
-        "Orthodox (5–7%) |"
+        "60%",
+        "65%",
+        "70%",
+        "75%"
       ],
-      "a": 0,
-      "ee": "Verified fact: Rice–Fish–Duck Synergy — Stocking 200–300 ducks/ha in",
-      "eh": "सत्यापित तथ्य: Rice–Fish–Duck Synergy — Stocking 200–300 ducks/ha in",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Under IMSCS, certified Okra (Bhindi) seed requires at least 65% germination and 99% physical purity.",
+      "eh": "IMSCS के अनुसार प्रमाणित भिंडी बीज के लिए न्यूनतम 65% अंकुरण और 99% भौतिक शुद्धता आवश्यक है।"
     },
     {
       "sec": "Part I · Seed Science",

@@ -131,23 +131,23 @@
     },
     {
       "sec": "Part II · Agri Current Affairs",
-      "qe": "[Quant] A 150 m long train passes a pole in 6 seconds. What is its speed in km/h?",
-      "qh": "[Quant] A 150 m long train passes a pole in 6 seconds. What is its speed in km/h?",
+      "qe": "Under Pradhan Mantri Fasal Bima Yojana (PMFBY), the uniform farmer premium for Kharif crops is:",
+      "qh": "प्रधानमंत्री फसल बीमा योजना (PMFBY) में खरीफ फसलों हेतु किसान प्रीमियम दर कितनी है?",
       "oe": [
-        "72 km/h",
-        "90 km/h",
-        "96 km/h",
-        "108 km/h"
+        "2.0%",
+        "1.5%",
+        "5.0%",
+        "3.5%"
       ],
       "oh": [
-        "72 km/h",
-        "90 km/h",
-        "96 km/h",
-        "108 km/h"
+        "2.0%",
+        "1.5%",
+        "5.0%",
+        "3.5%"
       ],
-      "a": 1,
-      "ee": "Speed = 150 / 6 = 25 m/s = 25 × (18/5) = 90 km/h.",
-      "eh": "Speed = 150 / 6 = 25 m/s = 25 × (18/5) = 90 km/h."
+      "a": 0,
+      "ee": "PMFBY caps farmer premium at 2% for Kharif, 1.5% for Rabi, and 5% for commercial/horticultural crops.",
+      "eh": "PMFBY में खरीफ हेतु 2%, रबी हेतु 1.5% और बागवानी फसलों हेतु 5% प्रीमियम है।"
     },
     {
       "sec": "Part II · Reasoning",
@@ -250,24 +250,24 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Poplar (Populus deltoides)'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Poplar (Populus deltoides)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which keyboard shortcut is used to 'Undo' the last action in MS Office?",
+      "qh": "MS Office में अंतिम कार्य को 'Undo' करने की शॉर्टकट कुंजी क्या है?",
       "oe": [
-        "Deciduous winter-leafless tree ideal",
-        "Thumb Rule: Storage",
-        "In CI, equal time intervals produce equal",
-        "Golden age of Mughal painting;"
+        "Ctrl + Z",
+        "Ctrl + Y",
+        "Ctrl + X",
+        "Ctrl + C"
       ],
       "oh": [
-        "Deciduous winter-leafless tree ideal",
-        "Thumb Rule: Storage",
-        "In CI, equal time intervals produce equal",
-        "Golden age of Mughal painting;"
+        "Ctrl + Z",
+        "Ctrl + Y",
+        "Ctrl + X",
+        "Ctrl + C"
       ],
       "a": 0,
-      "ee": "Verified fact: Poplar (Populus deltoides) — Deciduous winter-leafless tree ideal",
-      "eh": "सत्यापित तथ्य: Poplar (Populus deltoides) — Deciduous winter-leafless tree ideal",
-      "sec": "Part II · MS Office & Computer"
+      "ee": "Ctrl + Z undoes the last action; Ctrl + Y redoes it.",
+      "eh": "Ctrl + Z से Undo तथा Ctrl + Y से Redo होता है।"
     },
     {
       "sec": "Part II · MS Office & Computer",

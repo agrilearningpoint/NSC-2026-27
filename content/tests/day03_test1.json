@@ -231,43 +231,43 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "Find the average of the five numbers: 176, 177, 178, 179, and 180.",
-      "qh": "पाँच संख्याओं 176, 177, 178, 179 और 180 का औसत ज्ञात कीजिए।",
+      "qe": "Under the Seeds Act, 1966, which authority is empowered to notify a kind or variety of seed for regulation under Section 5?",
+      "qh": "बीज अधिनियम, 1966 की धारा 5 के अंतर्गत किसी बीज की किस्म या प्रजाति को अधिसूचित (Notify) करने का अधिकार किसे प्राप्त है?",
       "oe": [
-        "177",
-        "179",
-        "180",
-        "178"
+        "Central Government (in consultation with the Central Seed Committee)",
+        "State Seed Certification Agency",
+        "National Seeds Corporation Board",
+        "Director of Agriculture of the concerned State"
       ],
       "oh": [
-        "177",
-        "179",
-        "180",
-        "178"
+        "केंद्र सरकार (केंद्रीय बीज समिति के परामर्श से)",
+        "राज्य बीज प्रमाणीकरण एजेंसी",
+        "राष्ट्रीय बीज निगम बोर्ड",
+        "संबंधित राज्य के कृषि निदेशक"
       ],
-      "a": 3,
-      "ee": "For an arithmetic progression of 5 terms, Average = middle term = 178.",
-      "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 178।"
+      "a": 0,
+      "ee": "Under Section 5 of the Seeds Act, 1966, the Central Government may notify any kind or variety of seed by Official Gazette after consulting the Central Seed Committee.",
+      "eh": "बीज अधिनियम, 1966 की धारा 5 के तहत केंद्र सरकार केंद्रीय बीज समिति से परामर्श के बाद राजपत्र में किसी किस्म या प्रजाति को अधिसूचित करती है।"
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "In Agronomy, which statement accurately describes 'KHARIF CEREALS'?",
-      "qh": "Agronomy के संदर्भ में 'KHARIF CEREALS' के लिए कौन-सा कथन सही है?",
+      "qe": "The System of Rice Intensification (SRI) was first developed in which country?",
+      "qh": "धान सघनीकरण प्रणाली (SRI) का विकास सर्वप्रथम किस देश में हुआ था?",
       "oe": [
-        "A pureline is the progeny of a single homozygous self-pollinated plant; all individuals share identical genotypes, so observed variatio",
-        "RICE, MAIZE, SORGHUM &",
-        "LER > 1.0 signifies higher",
-        "Potato wart (Synchytrium endobioticum) is confined to Darjeeling hills; domestic quarantine under the DIP Act prevents its spread to th"
+        "Philippines",
+        "Madagascar",
+        "Japan",
+        "India"
       ],
       "oh": [
-        "A pureline is the progeny of a single homozygous self-pollinated plant; all individuals share identical genotypes, so observed variatio",
-        "RICE, MAIZE, SORGHUM &",
-        "LER > 1.0 signifies higher",
-        "Potato wart (Synchytrium endobioticum) is confined to Darjeeling hills; domestic quarantine under the DIP Act prevents its spread to th"
+        "फिलीपींस",
+        "मेडागास्कर",
+        "जापान",
+        "भारत"
       ],
       "a": 1,
-      "ee": "Verified fact: KHARIF CEREALS — RICE, MAIZE, SORGHUM &",
-      "eh": "सत्यापित तथ्य: KHARIF CEREALS — RICE, MAIZE, SORGHUM &"
+      "ee": "SRI was developed in Madagascar in the 1980s by Fr. Henri de Laulanie.",
+      "eh": "SRI का विकास 1980 के दशक में मेडागास्कर में फादर हेनरी डी लौलानी द्वारा किया गया।"
     },
     {
       "sec": "Part I · Seed Science",

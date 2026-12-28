@@ -27,27 +27,27 @@
       "a": 1,
       "ee": "SI = (P × R × T)/100 = (5000 × 9 × 4)/100 = Rs. 1800.",
       "eh": "साधारण ब्याज = (5000 × 9 × 4)/100 = Rs. 1800।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Protects nitrogenase from free O2'?",
-      "qh": "Seed Science के संदर्भ में 'Protects nitrogenase from free O2' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Which FSSAI statutory milk standard applies to 'Toned Milk' vs. 'Double Toned Milk' sold in India?",
+      "qh": "Which FSSAI statutory milk standard applies to 'Toned Milk' vs. 'Double Toned Milk' sold in India?",
       "oe": [
-        "IMSCS prescribes 50",
-        "Terminating the crop by December (avoiding extended ratoon growth), grazing sheep/goats on leftover bolls, and destroying stalks elimin",
-        "Nitrogenase (Mo–Fe protein complex) is irreversibly inactivated by free O2; leghaemoglobin acts as an oxygen scavenger/buffer, keeping ",
-        "Standard fungal rank suffixes: Division = -mycota; Subdivision = -mycotina; Class = -mycetes; Order = -ales; Family = -aceae."
+        "Toned: Min 3.0% Fat & 8.5% SNF | Double Toned: Min 1.5% Fat & 9.0% SNF",
+        "Toned: Min 6.0% Fat & 9.0% SNF | Double Toned: Min 4.5% Fat & 8.5% SNF",
+        "Toned: Min 1.5% Fat & 9.0% SNF | Double Toned: Min 3.0% Fat & 8.5% SNF",
+        "Both require 4.5% Fat and 8.5% SNF"
       ],
       "oh": [
-        "IMSCS prescribes 50",
-        "Terminating the crop by December (avoiding extended ratoon growth), grazing sheep/goats on leftover bolls, and destroying stalks elimin",
-        "Nitrogenase (Mo–Fe protein complex) is irreversibly inactivated by free O2; leghaemoglobin acts as an oxygen scavenger/buffer, keeping ",
-        "Standard fungal rank suffixes: Division = -mycota; Subdivision = -mycotina; Class = -mycetes; Order = -ales; Family = -aceae."
+        "Toned: Min 3.0% Fat & 8.5% SNF | Double Toned: Min 1.5% Fat & 9.0% SNF",
+        "Toned: Min 6.0% Fat & 9.0% SNF | Double Toned: Min 4.5% Fat & 8.5% SNF",
+        "Toned: Min 1.5% Fat & 9.0% SNF | Double Toned: Min 3.0% Fat & 8.5% SNF",
+        "Both require 4.5% Fat and 8.5% SNF"
       ],
-      "a": 2,
-      "ee": "Verified fact: Protects nitrogenase from free O2 — Nitrogenase (Mo–Fe protein complex) is irreversibly inactivated by free O2; leghaemoglobin acts as an oxygen scavenger/buffer, keeping free O2 ultra-low while delivering O2 for respiration.",
-      "eh": "सत्यापित तथ्य: Protects nitrogenase from free O2 — Nitrogenase (Mo–Fe protein complex) is irreversibly inactivated by free O2; leghaemoglobin acts as an oxygen scavenger/buffer, keeping free O2 ultra-low while delivering O2 for respiration.",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "FSSAI benchmarks: Full Cream (6.0% Fat, 9.0% SNF), Standardized (4.5% Fat, 8.5% SNF), Toned (3.0% Fat, 8.5% SNF), Double Toned (1.5% Fat, 9.0% SNF), Skimmed (<=0.5% Fat, 8.7% SNF).",
+      "eh": "FSSAI benchmarks: Full Cream (6.0% Fat, 9.0% SNF), Standardized (4.5% Fat, 8.5% SNF), Toned (3.0% Fat, 8.5% SNF), Double Toned (1.5% Fat, 9.0% SNF), Skimmed (<=0.5% Fat, 8.7% SNF)."
     },
     {
       "qe": "A vehicle travels at a uniform speed of 90 km/h for 8 hours. What total distance does it cover?",
@@ -87,7 +87,7 @@
       "a": 2,
       "ee": "SI = (P × R × T)/100 = (14000 × 12 × 2)/100 = Rs. 3360.",
       "eh": "साधारण ब्याज = (14000 × 12 × 2)/100 = Rs. 3360।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is 15% of 1700?",
@@ -127,7 +127,7 @@
       "a": 2,
       "ee": "SP = MP × (100 − 12)/100 = 1600 × 88/100 = Rs. 1408.",
       "eh": "विक्रय मूल्य = 1600 × 88/100 = Rs. 1408।",
-      "sec": "Part I · Plant Physiology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A vehicle travels at a uniform speed of 81 km/h for 4 hours. What total distance does it cover?",
@@ -150,7 +150,7 @@
       "sec": "Part I · Plant Physiology"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the average of the five numbers: 179, 181, 183, 185, and 187.",
       "qh": "पाँच संख्याओं 179, 181, 183, 185 और 187 का औसत ज्ञात कीजिए।",
       "oe": [
@@ -247,7 +247,7 @@
       "a": 2,
       "ee": "A = 2500 × (1 + 20/100)^2 = Rs. 3600; CI = A − P = Rs. 1100.",
       "eh": "मिश्रधन = Rs. 3600; चक्रवृद्धि ब्याज = 3600 − 2500 = Rs. 1100।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -270,7 +270,7 @@
       "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 36 × 4 = 576।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the average of the five numbers: 88, 92, 96, 100, and 104.",
       "qh": "पाँच संख्याओं 88, 92, 96, 100 और 104 का औसत ज्ञात कीजिए।",
       "oe": [
@@ -307,7 +307,7 @@
       "a": 3,
       "ee": "SI = (P × R × T)/100 = (5000 × 4 × 3)/100 = Rs. 600.",
       "eh": "साधारण ब्याज = (5000 × 4 × 3)/100 = Rs. 600।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is the unit digit of (32)^50?",
@@ -347,7 +347,7 @@
       "a": 1,
       "ee": "SP = MP × (100 − 5)/100 = 400 × 95/100 = Rs. 380.",
       "eh": "विक्रय मूल्य = 400 × 95/100 = Rs. 380।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Choose the appropriate preposition to fill in the blank:\n\"Neither of the two varieties must rely _____ verified meteorological forecasts.\"",

@@ -10,44 +10,44 @@
   "duration_seconds": 1620,
   "questions": [
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Power-Sum Divisibility Identities'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Power-Sum Divisibility Identities' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Sunflower (Hybrid)?",
+      "qh": "संकर सूरजमुखी के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
       "oe": [
-        "Taj Mahal, Red Fort, Jama",
-        "Hard coat → H2SO4 | Grasses",
-        "is/am/are/was/were + V-ing ➜ is/am/are/was/were +",
-        "(an − bn) is ALWAYS"
+        "600 m",
+        "3 m",
+        "10 m",
+        "50 m"
       ],
       "oh": [
-        "Taj Mahal, Red Fort, Jama",
-        "Hard coat → H2SO4 | Grasses",
-        "is/am/are/was/were + V-ing ➜ is/am/are/was/were +",
-        "(an − bn) is ALWAYS"
+        "600 m",
+        "3 m",
+        "10 m",
+        "50 m"
       ],
-      "a": 3,
-      "ee": "Verified fact: Power-Sum Divisibility Identities — (an − bn) is ALWAYS",
-      "eh": "सत्यापित तथ्य: Power-Sum Divisibility Identities — (an − bn) is ALWAYS",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "IMSCS prescribes 600 m isolation for Foundation seed and 400 m for Certified seed of Sunflower (Hybrid).",
+      "eh": "संकर सूरजमुखी में आधार बीज के लिए 600 m और प्रमाणित बीज के लिए 400 m पृथक्करण दूरी निर्धारित है।"
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "In Agronomy, which statement accurately describes 'Avoidance of the pathogen'?",
-      "qh": "Agronomy के संदर्भ में 'Avoidance of the pathogen' के लिए कौन-सा कथन सही है?",
+      "qe": "Which crop is classified as a 'pseudo-cereal' rather than a true cereal of the Poaceae family?",
+      "qh": "निम्नलिखित में से कौन सी फसल पोएसी (Poaceae) कुल के वास्तविक अनाज के बजाय 'छद्म-अनाज' (pseudo-cereal) कहलाती है?",
       "oe": [
-        "Autotriploids (3x) form irregular trivalents/univalents during meiosis, producing unbalanced sterile gametes and seedless fruits.",
-        "Profit = 160; Profit %",
-        "Avoidance (disease escape) prevents contact between a susceptible host stage and favorable environment by altering sowing date, site, o",
-        "Hypopharyngeal (brood food) glands in the head of young nurse workers (6–12 days old) secrete royal jelly; wax glands lie on abdominal"
+        "Barley",
+        "Buckwheat",
+        "Oat",
+        "Sorghum"
       ],
       "oh": [
-        "Autotriploids (3x) form irregular trivalents/univalents during meiosis, producing unbalanced sterile gametes and seedless fruits.",
-        "Profit = 160; Profit %",
-        "Avoidance (disease escape) prevents contact between a susceptible host stage and favorable environment by altering sowing date, site, o",
-        "Hypopharyngeal (brood food) glands in the head of young nurse workers (6–12 days old) secrete royal jelly; wax glands lie on abdominal"
+        "जौ",
+        "कुट्टू (बकव्हीट)",
+        "जई",
+        "ज्वार"
       ],
-      "a": 2,
-      "ee": "Verified fact: Avoidance of the pathogen — Avoidance (disease escape) prevents contact between a susceptible host stage and favorable environment by altering sowing date, site, or early-maturing varieties.",
-      "eh": "सत्यापित तथ्य: Avoidance of the pathogen — Avoidance (disease escape) prevents contact between a susceptible host stage and favorable environment by altering sowing date, site, or early-maturing varieties."
+      "a": 1,
+      "ee": "Buckwheat (Fagopyrum esculentum) belongs to Polygonaceae and is a dicot pseudo-cereal, whereas barley, oat, and sorghum are true Poaceae cereals.",
+      "eh": "कुट्टू (Fagopyrum esculentum) पॉलीगोनेसी कुल का द्विबीजपत्री छद्म-अनाज है, जबकि जौ, जई और ज्वार पोएसी कुल के वास्तविक अनाज हैं।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -70,24 +70,24 @@
       "eh": "इकाई अंक चक्र 4 है -> (28)^58 का इकाई अंक = 4।"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Syngamy'?",
-      "qh": "Seed Science के संदर्भ में 'Syngamy' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Paddy (Rice)?",
+      "qh": "धान (चावल) के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
       "oe": [
-        "Each cell has a unique",
-        "(20/100) × 300 =",
-        "Male gamete (n) +",
-        "(15/100) × 500 ="
+        "50 m",
+        "10 m",
+        "3 m",
+        "100 m"
       ],
       "oh": [
-        "Each cell has a unique",
-        "(20/100) × 300 =",
-        "Male gamete (n) +",
-        "(15/100) × 500 ="
+        "50 m",
+        "10 m",
+        "3 m",
+        "100 m"
       ],
       "a": 2,
-      "ee": "Verified fact: Syngamy — Male gamete (n) +",
-      "eh": "सत्यापित तथ्य: Syngamy — Male gamete (n) +",
-      "sec": "Part I · Seed Science"
+      "ee": "IMSCS prescribes 3 m isolation for Foundation seed and 3 m for Certified seed of Paddy (Rice).",
+      "eh": "धान (चावल) में आधार बीज के लिए 3 m और प्रमाणित बीज के लिए 3 m पृथक्करण दूरी निर्धारित है।"
     },
     {
       "qe": "Which order of insects is the largest and includes beetles and weevils?",
@@ -230,24 +230,24 @@
       "eh": "Anthrax forms long-lived soil spores upon exposure to oxygen."
     },
     {
-      "qe": "In Entomology, which statement accurately describes 'Agriculture Insurance Company of India'?",
-      "qh": "Entomology के संदर्भ में 'Agriculture Insurance Company of India' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Entomology",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Azoxystrobin, Azoxystrobin (and pyraclostrobin, trifloxystrobin) binds the Qo site of cytochrome bc1 (Complex III), blocking ATP synthesis .\nStatement II: Regarding Elytra, Elytra are rigid, non-flying protective wing covers in Coleoptera meeting in a straight middorsal suture, shielding the folde.",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: एज़ॉक्सीस्ट्रोबिन के संदर्भ में, एज़ॉक्सीस्ट्रोबिन (स्ट्रोबिल्यूरिन वर्ग) माइटोकॉन्ड्रिया के संकुल-III (साइटोक्रोम bc1) पर इलेक्ट्रॉन प्रवाह रोककर व्यापक कवक ।\nकथन II: एलिट्रा के संदर्भ में, कोलियोप्टेरा में कठोर सुरक्षात्मक अग्रपंख एलिट्रा कहलाते हैं जो पीठ के मध्य सीधी रेखा में मिलकर पश्चपंखों को ढकते हैं।।",
       "oe": [
-        "Teleomorph = sexual state; Anamorph = asexual state; Holomorph = the whole fungus in all its morphs. Since 2013 (Melbourne Code), dual ",
-        "(20/100) × 300 =",
-        "Agriculture Insurance Company of India Ltd. (AIC, HQ New Delhi) took over NAIS in 2003 and is the flagship dedicated crop insurer under",
-        "(15/100) × 500 ="
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct, Statement II is incorrect",
+        "Both Statement I and Statement II are correct",
+        "Statement I is incorrect, Statement II is correct"
       ],
       "oh": [
-        "Teleomorph = sexual state; Anamorph = asexual state; Holomorph = the whole fungus in all its morphs. Since 2013 (Melbourne Code), dual ",
-        "(20/100) × 300 =",
-        "Agriculture Insurance Company of India Ltd. (AIC, HQ New Delhi) took over NAIS in 2003 and is the flagship dedicated crop insurer under",
-        "(15/100) × 500 ="
+        "कथन I और कथन II दोनों गलत हैं",
+        "कथन I सही है, कथन II गलत है",
+        "कथन I और कथन II दोनों सही हैं",
+        "कथन I गलत है, कथन II सही है"
       ],
       "a": 2,
-      "ee": "Verified fact: Agriculture Insurance Company of India — Agriculture Insurance Company of India Ltd. (AIC, HQ New Delhi) took over NAIS in 2003 and is the flagship dedicated crop insurer under PMFBY and RWBCIS.",
-      "eh": "सत्यापित तथ्य: Agriculture Insurance Company of India — Agriculture Insurance Company of India Ltd. (AIC, HQ New Delhi) took over NAIS in 2003 and is the flagship dedicated crop insurer under PMFBY and RWBCIS.",
-      "sec": "Part I · Entomology"
+      "ee": "Both statements are verified: Azoxystrobin & Elytra.",
+      "eh": "दोनों कथन सत्य हैं: एज़ॉक्सीस्ट्रोबिन और एलिट्रा।"
     },
     {
       "sec": "Part I · Plant Pathology",
@@ -331,26 +331,26 @@
     },
     {
       "sec": "Part I · Plant Physiology",
-      "qe": "In Plant Physiology, which statement accurately describes 'Poisson distribution'?",
-      "qh": "Plant Physiology के संदर्भ में 'Poisson distribution' के लिए कौन-सा कथन सही है?",
+      "qe": "Which PGR is commercially used as a rooting hormone in hardwood stem cuttings?",
+      "qh": "कठोर तना कलमों में जड़ें निकालने हेतु कौन सा PGR व्यावसायिक रूप से प्रयुक्त होता है?",
       "oe": [
-        "Poisson distribution has Mean = Variance = λ (for rare events, n large, p small); Binomial has Mean > Variance (np > npq).",
-        "Pre-curing (defoliation leaving petioles intact) causes petioles to abscise cleanly, swells apical buds, and elevates C/N ratio, sharpl",
-        "Adhesion and capillarity lower the free energy of water in unsaturated soil pores relative to free water, producing a negative matric p",
-        "Late Embryogenesis Abundant (LEA) proteins—especially Group 2 dehydrins—bind water, stabilize membranes/proteins, and prevent collapse"
+        "IBA (Indole Butyric Acid)",
+        "ABA",
+        "Ethylene",
+        "Cycocel"
       ],
       "oh": [
-        "Poisson distribution has Mean = Variance = λ (for rare events, n large, p small); Binomial has Mean > Variance (np > npq).",
-        "Pre-curing (defoliation leaving petioles intact) causes petioles to abscise cleanly, swells apical buds, and elevates C/N ratio, sharpl",
-        "Adhesion and capillarity lower the free energy of water in unsaturated soil pores relative to free water, producing a negative matric p",
-        "Late Embryogenesis Abundant (LEA) proteins—especially Group 2 dehydrins—bind water, stabilize membranes/proteins, and prevent collapse"
+        "IBA (इंडोल ब्यूटिरिक अम्ल)",
+        "ABA",
+        "एथिलीन",
+        "साइकोसेल"
       ],
       "a": 0,
-      "ee": "Verified fact: Poisson distribution — Poisson distribution has Mean = Variance = λ (for rare events, n large, p small); Binomial has Mean > Variance (np > npq).",
-      "eh": "सत्यापित तथ्य: Poisson distribution — Poisson distribution has Mean = Variance = λ (for rare events, n large, p small); Binomial has Mean > Variance (np > npq)."
+      "ee": "IBA is the most effective auxin for inducing adventitious roots in stem cuttings.",
+      "eh": "IBA तना कलमों में अपस्थानिक जड़ें विकसित करने हेतु सर्वश्रेष्ठ ऑक्सिन है।"
     },
     {
-      "sec": "Part I · Agronomy",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "An agricultural sprayer is marked at Rs. 4400 and sold at a discount of 30%. Find its selling price.",
       "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 4400 है और इसे 30% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [

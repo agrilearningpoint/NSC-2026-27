@@ -11,23 +11,23 @@
   "questions": [
     {
       "sec": "Part II · Static GK",
-      "qe": "[ARD] Which marine fishing zone is reserved exclusively for traditional non-mechanized and small artisanal fishers under Indian state Marine Fishing Regulation Acts?",
-      "qh": "[ARD] Which marine fishing zone is reserved exclusively for traditional non-mechanized and small artisanal fishers under Indian state Marine Fishing Regulation Acts?",
+      "qe": "A rectangular agricultural seed plot is 33 m long and 23 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 33 मीटर और चौड़ाई 23 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "0 to 5–10 km (or up to 3–5 nautical miles) inshore belt",
-        "12 to 200 nautical miles EEZ",
-        "Beyond 200 nautical miles High Seas",
-        "50 to 100 nautical miles"
+        "112 sq. m",
+        "792 sq. m",
+        "736 sq. m",
+        "759 sq. m"
       ],
       "oh": [
-        "0 to 5–10 km (or up to 3–5 nautical miles) inshore belt",
-        "12 to 200 nautical miles EEZ",
-        "Beyond 200 nautical miles High Seas",
-        "50 to 100 nautical miles"
+        "112 sq. m",
+        "792 sq. m",
+        "736 sq. m",
+        "759 sq. m"
       ],
-      "a": 0,
-      "ee": "State MFRAs demarcate the near-shore coastal belt (typically 5–10 km / 3–5 nautical miles) exclusively for traditional artisanal craft.",
-      "eh": "State MFRAs demarcate the near-shore coastal belt (typically 5–10 km / 3–5 nautical miles) exclusively for traditional artisanal craft."
+      "a": 3,
+      "ee": "Area of rectangle = Length × Breadth = 33 × 23 = 759 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 33 × 23 = 759 वर्ग मीटर।"
     },
     {
       "qe": "In a row of agriculture trainees, Ravi is 14th from the left end and 20th from the right end. How many trainees are in the row?",
@@ -50,24 +50,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "Select the most appropriate SYNONYM of the word 'CORROBORATE' (used during the field trial):",
-      "qh": "Select the most appropriate SYNONYM of the word 'CORROBORATE' (used during the field trial):",
+      "sec": "Part II · English",
+      "qe": "Select the antonym of 'ARID':",
+      "qh": "'ARID' का विलोम शब्द चुनें:",
       "oe": [
-        "Contradict or refute",
-        "Deny",
-        "Disprove",
-        "Confirm or give support to"
+        "Humid",
+        "Dry",
+        "Barren",
+        "Parched"
       ],
       "oh": [
-        "Contradict or refute",
-        "Deny",
-        "Disprove",
-        "Confirm or give support to"
+        "Humid (आर्द्र)",
+        "Dry",
+        "Barren",
+        "Parched"
       ],
-      "a": 3,
-      "ee": "'CORROBORATE' means 'Confirm or give support to'.",
-      "eh": "'CORROBORATE' means 'Confirm or give support to'.",
-      "sec": "Part II · English"
+      "a": 0,
+      "ee": "Arid means extremely dry; its antonym is humid/moist.",
+      "eh": "Arid (शुष्क) का विलोम Humid (आर्द्र) है।"
     },
     {
       "sec": "Part II · MS Office & Computer",
@@ -91,23 +91,23 @@
     },
     {
       "sec": "Part II · Static GK",
-      "qe": "[Computer Awareness] What does 'GIS (Geographic Information System)' enable in land-record modernization platforms like Bhu-Naksha and AgriStack?",
-      "qh": "[Computer Awareness] What does 'GIS (Geographic Information System)' enable in land-record modernization platforms like Bhu-Naksha and AgriStack?",
+      "qe": "What is India's CPI flexible inflation targeting band?",
+      "qh": "What is India's CPI flexible inflation targeting band?",
       "oe": [
-        "Voice-to-text transcription of parliamentary debates",
-        "Capturing, storing, analyzing, and visualizing spatially referenced (latitude/longitude) map layers linked with attribute databases",
-        "Encrypting ATM PINs during cash withdrawal",
-        "Accelerating CPU clock frequency"
+        "3% ± 1%",
+        "4% ± 2%",
+        "5% ± 2%",
+        "4% ± 1%"
       ],
       "oh": [
-        "Voice-to-text transcription of parliamentary debates",
-        "Capturing, storing, analyzing, and visualizing spatially referenced (latitude/longitude) map layers linked with attribute databases",
-        "Encrypting ATM PINs during cash withdrawal",
-        "Accelerating CPU clock frequency"
+        "3% ± 1%",
+        "4% ± 2%",
+        "5% ± 2%",
+        "4% ± 1%"
       ],
       "a": 1,
-      "ee": "GIS integrates spatial geo-coordinates (polygons/boundaries) with tabular attribute data (owner, crop, soil, ULPIN).",
-      "eh": "GIS integrates spatial geo-coordinates (polygons/boundaries) with tabular attribute data (owner, crop, soil, ULPIN)."
+      "ee": "The target is 4% CPI headline inflation with a ±2% tolerance band (2%–6%).",
+      "eh": "The target is 4% CPI headline inflation with a ±2% tolerance band (2%–6%)."
     },
     {
       "qe": "Choose the appropriate preposition to fill in the blank:\n\"Either of the two hybrids must cope _____ erratic monsoon dry spells effectively.\"",
@@ -291,23 +291,23 @@
     },
     {
       "sec": "Part II · MS Office & Computer",
-      "qe": "In DBMS (Database Management Systems), what do 'Primary Key' and 'Foreign Key' enforce?",
-      "qh": "In DBMS (Database Management Systems), what do 'Primary Key' and 'Foreign Key' enforce?",
+      "qe": "In binary number system, what is the decimal equivalent of binary 10110?",
+      "qh": "In binary number system, what is the decimal equivalent of binary 10110?",
       "oe": [
-        "Both allow duplicate NULL values",
-        "A Primary Key uniquely identifies each record in a table (NOT NULL, unique — Entity Integrity), whereas a Foreign Key references the Primary Key of another table to link tables (Referential Integrity)",
-        "Foreign Key must always be unique in its own table",
-        "Primary Key is only used for sorting text alphabetically"
+        "18",
+        "20",
+        "22",
+        "26"
       ],
       "oh": [
-        "Both allow duplicate NULL values",
-        "A Primary Key uniquely identifies each record in a table (NOT NULL, unique — Entity Integrity), whereas a Foreign Key references the Primary Key of another table to link tables (Referential Integrity)",
-        "Foreign Key must always be unique in its own table",
-        "Primary Key is only used for sorting text alphabetically"
+        "18",
+        "20",
+        "22",
+        "26"
       ],
-      "a": 1,
-      "ee": "Primary Key = Entity Integrity (unique, non-null); Foreign Key = Referential Integrity across related tables.",
-      "eh": "Primary Key = Entity Integrity (unique, non-null); Foreign Key = Referential Integrity across related tables."
+      "a": 2,
+      "ee": "1×16 + 0×8 + 1×4 + 1×2 + 0×1 = 16 + 4 + 2 = 22.",
+      "eh": "1×16 + 0×8 + 1×4 + 1×2 + 0×1 = 16 + 4 + 2 = 22."
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 3400 and sold at a discount of 30%. Find its selling price.",

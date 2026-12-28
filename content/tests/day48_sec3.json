@@ -470,24 +470,24 @@
       "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "[ARD] In Agricultural Extension, which early rural reconstruction experiment (1921) was initiated by Rabindranath Tagore in West Bengal to foster self-reliant village crafts and farming?",
-      "qh": "[ARD] In Agricultural Extension, which early rural reconstruction experiment (1921) was initiated by Rabindranath Tagore in West Bengal to foster self-reliant village crafts and farming?",
+      "qe": "A rectangular agricultural seed plot is 24 m long and 44 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 24 मीटर और चौड़ाई 44 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Martandam Project",
-        "Sriniketan Experiment",
-        "Etawah Pilot Project",
-        "Nilokheri Project"
+        "136 sq. m",
+        "1080 sq. m",
+        "1012 sq. m",
+        "1056 sq. m"
       ],
       "oh": [
-        "Martandam Project",
-        "Sriniketan Experiment",
-        "Etawah Pilot Project",
-        "Nilokheri Project"
+        "136 sq. m",
+        "1080 sq. m",
+        "1012 sq. m",
+        "1056 sq. m"
       ],
-      "a": 1,
-      "ee": "Tagore's Sriniketan Institute of Rural Reconstruction (1921) focused on holistic village upliftment; Gurgaon was F.L. Brayne and Etawah was Albert Mayer.",
-      "eh": "Tagore's Sriniketan Institute of Rural Reconstruction (1921) focused on holistic village upliftment; Gurgaon was F.L. Brayne and Etawah was Albert Mayer."
+      "a": 3,
+      "ee": "Area of rectangle = Length × Breadth = 24 × 44 = 1056 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 24 × 44 = 1056 वर्ग मीटर।",
+      "sec": "Part II · Static GK"
     },
     {
       "qe": "Find the Simple Interest on Rs. 7500 at 6% per annum for 4 years.",
@@ -551,23 +551,23 @@
     },
     {
       "sec": "Part II · Agri Current Affairs",
-      "qe": "[ARD] In Drip Irrigation (Trickle Irrigation), typical application efficiency achieved at the field level is approximately:",
-      "qh": "[ARD] In Drip Irrigation (Trickle Irrigation), typical application efficiency achieved at the field level is approximately:",
+      "qe": "What is the unit digit of (32)^42?",
+      "qh": "(32)^42 का इकाई अंक (Unit Digit) क्या होगा?",
       "oe": [
-        "30%–40%",
-        "60%–65%",
-        "85%–95%",
-        "20%–25%"
+        "4",
+        "5",
+        "9",
+        "2"
       ],
       "oh": [
-        "30%–40%",
-        "60%–65%",
-        "85%–95%",
-        "20%–25%"
+        "4",
+        "5",
+        "9",
+        "2"
       ],
-      "a": 2,
-      "ee": "Drip irrigation delivers water directly to the root zone at low pressure, achieving 85%–95% application efficiency compared to 35%–50% in surface flooding.",
-      "eh": "Drip irrigation delivers water directly to the root zone at low pressure, achieving 85%–95% application efficiency compared to 35%–50% in surface flooding."
+      "a": 0,
+      "ee": "Cyclicity of 2 is 4. 42 mod 4 = 2 -> unit digit = 4.",
+      "eh": "इकाई अंक चक्र 4 है -> (32)^42 का इकाई अंक = 4।"
     },
     {
       "qe": "Evaluate the algebraic expression: (6 + 33)² − (6 − 33)².",

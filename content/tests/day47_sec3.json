@@ -330,24 +330,24 @@
       "sec": "Part II · English"
     },
     {
-      "qe": "Select the most appropriate ANTONYM of the word 'CORROBORATE' (used in the annual symposium):",
-      "qh": "Select the most appropriate ANTONYM of the word 'CORROBORATE' (used in the annual symposium):",
+      "sec": "Part II · English",
+      "qe": "Identify the grammatically correct sentence:",
+      "qh": "व्याकरण की दृष्टि से शुद्ध वाक्य चुनें:",
       "oe": [
-        "Deny",
-        "Confirm or give support to",
-        "Disprove",
-        "Contradict or refute"
+        "Neither of the seeds has germinated.",
+        "Neither of the seeds have germinated.",
+        "Neither of the seed are germinated.",
+        "Neither seeds were germinate."
       ],
       "oh": [
-        "Deny",
-        "Confirm or give support to",
-        "Disprove",
-        "Contradict or refute"
+        "Neither of the seeds has germinated.",
+        "Neither of the seeds have germinated.",
+        "Neither of the seed are germinated.",
+        "Neither seeds were germinate."
       ],
-      "a": 3,
-      "ee": "The opposite (antonym) of 'CORROBORATE' is 'Contradict or refute'.",
-      "eh": "The opposite (antonym) of 'CORROBORATE' is 'Contradict or refute'.",
-      "sec": "Part II · English"
+      "a": 0,
+      "ee": "'Neither of + plural noun' takes a singular verb ('has').",
+      "eh": "'Neither of' के साथ एकवचन क्रिया ('has') प्रयुक्त होती है।"
     },
     {
       "qe": "Choose the appropriate preposition to fill in the blank:\n\"Many progressive farmers must comply _____ the Seeds Act 1966 regulations.\"",
@@ -430,24 +430,24 @@
       "eh": "PM SVANidhi offers 7% p.a. interest subsidy across Rs 10k / Rs 20k / Rs 50k collateral-free tranches."
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "[Quant] What is 12.5% of 640?",
-      "qh": "[Quant] What is 12.5% of 640?",
+      "qe": "What is 45% of 300?",
+      "qh": "300 का 45% कितना होगा?",
       "oe": [
-        "64",
-        "72",
-        "80",
-        "96"
+        "150",
+        "135",
+        "115",
+        "170"
       ],
       "oh": [
-        "64",
-        "72",
-        "80",
-        "96"
+        "150",
+        "135",
+        "115",
+        "170"
       ],
-      "a": 2,
-      "ee": "12.5% = 1/8; 640 ÷ 8 = 80.",
-      "eh": "12.5% = 1/8; 640 ÷ 8 = 80."
+      "a": 1,
+      "ee": "45% of 300 = (45/100) × 300 = 135.",
+      "eh": "300 × 45/100 = 135।",
+      "sec": "Part II · Static GK"
     },
     {
       "qe": "Evaluate the algebraic expression: (29 + 16)² − (29 − 16)².",
@@ -510,24 +510,24 @@
       "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "According to NABARD's All India Rural Financial Inclusion Survey (NAFIS 2021-22, released October 2024), what happened to the share of rural households accessing credit from INSTITUTIONAL sources and average monthly income of agricultural households compared to NAFIS 2016-17?",
-      "qh": "According to NABARD's All India Rural Financial Inclusion Survey (NAFIS 2021-22, released October 2024), what happened to the share of rural households accessing credit from INSTITUTIONAL sources and average monthly income of agricultural households compared to NAFIS 2016-17?",
+      "qe": "What does 'Sathi' portal developed by the Ministry of Agriculture & Farmers Welfare track?",
+      "qh": "कृषि एवं किसान कल्याण मंत्रालय द्वारा विकसित 'साथी' (SATHI) पोर्टल किसकी ट्रैकिंग करता है?",
       "oe": [
-        "Institutional credit share among indebted agricultural households rose significantly (to ~75.5% from ~60.5%), and average monthly income of agricultural households rose to Rs 13,661 (from Rs 8,931 in 2016-17)",
-        "Non-institutional moneylenders increased their share to 85%",
-        "KCC penetration dropped to zero",
-        "Only urban households were surveyed in NAFIS 2021-22"
+        "Fisheries export permits",
+        "Dairy milk pricing",
+        "Seed production, certification, and traceability",
+        "Soil moisture telemetry"
       ],
       "oh": [
-        "Institutional credit share among indebted agricultural households rose significantly (to ~75.5% from ~60.5%), and average monthly income of agricultural households rose to Rs 13,661 (from Rs 8,931 in 2016-17)",
-        "Non-institutional moneylenders increased their share to 85%",
-        "KCC penetration dropped to zero",
-        "Only urban households were surveyed in NAFIS 2021-22"
+        "मत्स्य निर्यात परमिट",
+        "दुग्ध मूल्य",
+        "बीज उत्पादन, प्रमाणीकरण एवं ट्रैसेबिलिटी",
+        "मृदा नमी मापन"
       ],
-      "a": 0,
-      "ee": "NAFIS 2021-22 (released Oct 2024, covering 1 lakh rural households) confirmed strong financial deepening: institutional credit share jumped to ~75.5% and average monthly agricultural household income rose ~53% to Rs 13,661 (all rural households Rs 12,698).",
-      "eh": "NAFIS 2021-22 (released Oct 2024, covering 1 lakh rural households) confirmed strong financial deepening: institutional credit share jumped to ~75.5% and average monthly agricultural household income rose ~53% to Rs 13,661 (all rural households Rs 12,698)."
+      "a": 2,
+      "ee": "SATHI (Seed Authentication, Traceability & Holistic Inventory) strengthens transparency across India's seed supply chain.",
+      "eh": "SATHI पोर्टल भारत की बीज आपूर्ति श्रृंखला में उत्पादन, प्रमाणीकरण और ट्रैसेबिलिटी सुनिश्चित करता है।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
       "qe": "Find the average of the five numbers: 107, 111, 115, 119, and 123.",

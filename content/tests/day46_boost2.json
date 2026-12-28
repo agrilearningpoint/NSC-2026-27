@@ -27,7 +27,7 @@
       "a": 0,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 151.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 151।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Evaluate the algebraic expression: (26 + 15)² − (26 − 15)².",
@@ -50,24 +50,24 @@
       "sec": "Part I · Agronomy"
     },
     {
-      "qe": "In Agri Econ / Ext / Engg, which statement accurately describes 'Caryopsis'?",
-      "qh": "Agri Econ / Ext / Engg के संदर्भ में 'Caryopsis' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "In potato (Solanum tuberosum), which processing-grade variety developed by ICAR-CPRI Shimla possesses >20% dry matter and low reducing sugars (<0.1%), making it ideal for French fries and chips?",
+      "qh": "ICAR-CPRI शिमला द्वारा विकसित किस प्रसंस्करण-ग्रेड आलू किस्म में >20% शुष्क पदार्थ और कम अपचायक शर्करा (<0.1%) होती है, जो चिप्स हेतु सर्वोत्तम है?",
       "oe": [
-        "(30/100) × 400 =",
-        "Neubauer seedling method grows 100 rye (Secale cereale) seedlings in 100 g soil for 17 days to exhaustively extract available P and K; ",
-        "(25/100) × 350 =",
-        "Pericarp fused with"
+        "Kufri Chipsona-1",
+        "Kufri Chandramukhi",
+        "Kufri Sinduri",
+        "Kufri Jyoti"
       ],
       "oh": [
-        "(30/100) × 400 =",
-        "Neubauer seedling method grows 100 rye (Secale cereale) seedlings in 100 g soil for 17 days to exhaustively extract available P and K; ",
-        "(25/100) × 350 =",
-        "Pericarp fused with"
+        "कुफरी चिप्सोना-1",
+        "कुफरी चंद्रमुखी",
+        "कुफरी सिंदूरी",
+        "कुफरी ज्योति"
       ],
-      "a": 3,
-      "ee": "Verified fact: Caryopsis — Pericarp fused with",
-      "eh": "सत्यापित तथ्य: Caryopsis — Pericarp fused with",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "a": 0,
+      "ee": "Kufri Chipsona-1, Chipsona-3, and Kufri Frysona (CPRI) are specialized processing cultivars with high dry matter and low reducing sugars (preventing dark Maillard browning when fried).",
+      "eh": "कुफरी चिप्सोना-1 में उच्च शुष्क पदार्थ (>20%) व कम अपचायक शर्करा होने से तलने पर चिप्स काले नहीं पड़ते।"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 4350 and sells it at a profit of 16%. What is the selling price?",
@@ -87,7 +87,7 @@
       "a": 2,
       "ee": "SP = CP × (100 + 16)/100 = 4350 × 116/100 = Rs. 5046.",
       "eh": "SP = 4350 × 116/100 = Rs. 5046।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 3800 and sold at a discount of 15%. Find its selling price.",
@@ -107,7 +107,7 @@
       "a": 0,
       "ee": "SP = MP × (100 − 15)/100 = 3800 × 85/100 = Rs. 3230.",
       "eh": "विक्रय मूल्य = 3800 × 85/100 = Rs. 3230।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 46 m long and 65 m wide. What is its area (in sq. m)?",
@@ -130,24 +130,24 @@
       "sec": "Part I · Horticulture"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Agronomic Efficiency'?",
-      "qh": "Seed Science के संदर्भ में 'Agronomic Efficiency' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Under USSL irrigation water classes, EC > 2.25 dS/m is classified as:",
+      "qh": "Under USSL irrigation water classes, EC > 2.25 dS/m is classified as:",
       "oe": [
-        "Agronomic Efficiency (AE) = (Yield_fertilized − Yield_control) / Nutrient_applied (kg grain per kg nutrient). PFP = Yield_fertilized / ",
-        "A seed develops",
-        "(10/100) × 1200 =",
-        "When species A cannot cross directly with species C due to ploidy/incompatibility barriers, a compatible intermediate species B bridges"
+        "C1 class",
+        "C2 class",
+        "C3 class",
+        "C4 class"
       ],
       "oh": [
-        "Agronomic Efficiency (AE) = (Yield_fertilized − Yield_control) / Nutrient_applied (kg grain per kg nutrient). PFP = Yield_fertilized / ",
-        "A seed develops",
-        "(10/100) × 1200 =",
-        "When species A cannot cross directly with species C due to ploidy/incompatibility barriers, a compatible intermediate species B bridges"
+        "C1 class",
+        "C2 class",
+        "C3 class",
+        "C4 class"
       ],
-      "a": 0,
-      "ee": "Verified fact: Agronomic Efficiency — Agronomic Efficiency (AE) = (Yield_fertilized − Yield_control) / Nutrient_applied (kg grain per kg nutrient). PFP = Yield_fertilized / Nutrient_applied.",
-      "eh": "सत्यापित तथ्य: Agronomic Efficiency — Agronomic Efficiency (AE) = (Yield_fertilized − Yield_control) / Nutrient_applied (kg grain per kg nutrient). PFP = Yield_fertilized / Nutrient_applied.",
-      "sec": "Part I · Seed Science"
+      "a": 3,
+      "ee": "C4 (>2.25 dS/m) denotes very high salinity water unsuitable for irrigation under ordinary conditions.",
+      "eh": "C4 (>2.25 dS/m) denotes very high salinity water unsuitable for irrigation under ordinary conditions."
     },
     {
       "qe": "A rectangular agricultural seed plot is 35 m long and 61 m wide. What is its area (in sq. m)?",
@@ -227,7 +227,7 @@
       "a": 2,
       "ee": "SP = MP × (100 − 30)/100 = 2000 × 70/100 = Rs. 1400.",
       "eh": "विक्रय मूल्य = 2000 × 70/100 = Rs. 1400।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 33 m long and 58 m wide. What is its area (in sq. m)?",
@@ -267,7 +267,7 @@
       "a": 2,
       "ee": "SI = (P × R × T)/100 = (14000 × 5 × 5)/100 = Rs. 3500.",
       "eh": "साधारण ब्याज = (14000 × 5 × 5)/100 = Rs. 3500।",
-      "sec": "Part I · Plant Pathology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 33 m long and 20 m wide. What is its area (in sq. m)?",
@@ -327,7 +327,7 @@
       "a": 2,
       "ee": "HCF(40, 56) = 8; LCM = (40 × 56) / 8 = 280.",
       "eh": "LCM = (40 × 56) / 8 = 280।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 1900 and sold at a discount of 25%. Find its selling price.",
@@ -347,27 +347,27 @@
       "a": 3,
       "ee": "SP = MP × (100 − 25)/100 = 1900 × 75/100 = Rs. 1425.",
       "eh": "विक्रय मूल्य = 1900 × 75/100 = Rs. 1425।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Rye seedlings'?",
-      "qh": "Seed Science के संदर्भ में 'Rye seedlings' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "A rectangular agricultural seed plot is 79 m long and 21 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 79 मीटर और चौड़ाई 21 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Under IMSCS, certified",
-        "Wind erosion modes: Saltation (0.1–0.5 mm, 50–75% of loss, triggers both suspension and creep), Surface creep (>0.5 mm, 5–25%), Suspens",
-        "Neubauer seedling method grows 100 rye (Secale cereale) seedlings in 100 g soil for 17 days to exhaustively extract available P and K; ",
-        "Retting (microbial decomposition of pectin by Clostridium/Bacillus spp. at 34 °C for 8–20 days) separates bast fibres cleanly from jute"
+        "1738 sq. m",
+        "200 sq. m",
+        "1659 sq. m",
+        "1638 sq. m"
       ],
       "oh": [
-        "Under IMSCS, certified",
-        "Wind erosion modes: Saltation (0.1–0.5 mm, 50–75% of loss, triggers both suspension and creep), Surface creep (>0.5 mm, 5–25%), Suspens",
-        "Neubauer seedling method grows 100 rye (Secale cereale) seedlings in 100 g soil for 17 days to exhaustively extract available P and K; ",
-        "Retting (microbial decomposition of pectin by Clostridium/Bacillus spp. at 34 °C for 8–20 days) separates bast fibres cleanly from jute"
+        "1738 sq. m",
+        "200 sq. m",
+        "1659 sq. m",
+        "1638 sq. m"
       ],
       "a": 2,
-      "ee": "Verified fact: Rye seedlings — Neubauer seedling method grows 100 rye (Secale cereale) seedlings in 100 g soil for 17 days to exhaustively extract available P and K; Aspergillus niger is used in biological K/P/Mg assays.",
-      "eh": "सत्यापित तथ्य: Rye seedlings — Neubauer seedling method grows 100 rye (Secale cereale) seedlings in 100 g soil for 17 days to exhaustively extract available P and K; Aspergillus niger is used in biological K/P/Mg assays.",
-      "sec": "Part I · Seed Science"
+      "ee": "Area of rectangle = Length × Breadth = 79 × 21 = 1659 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 79 × 21 = 1659 वर्ग मीटर।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 77 m long and 46 m wide. What is its area (in sq. m)?",

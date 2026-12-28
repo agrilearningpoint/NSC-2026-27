@@ -31,23 +31,23 @@
     },
     {
       "sec": "Part II · MS Office & Computer",
-      "qe": "In Operating Systems, what is a 'Deadlock'?",
-      "qh": "In Operating Systems, what is a 'Deadlock'?",
+      "qe": "Which shortcut key is used to save a document in MS Word?",
+      "qh": "MS Word में दस्तावेज़ सेव करने की शॉर्टकट कुंजी क्या है?",
       "oe": [
-        "Locking the screen with Windows + L",
-        "A state where two or more processes are permanently blocked because each holds a resource needed by the other and waits indefinitely for the other to release it",
-        "Shutting down Windows normally",
-        "A fast SSD read cycle"
+        "Ctrl + S",
+        "Ctrl + P",
+        "Ctrl + V",
+        "Ctrl + Z"
       ],
       "oh": [
-        "Locking the screen with Windows + L",
-        "A state where two or more processes are permanently blocked because each holds a resource needed by the other and waits indefinitely for the other to release it",
-        "Shutting down Windows normally",
-        "A fast SSD read cycle"
+        "Ctrl + S",
+        "Ctrl + P",
+        "Ctrl + V",
+        "Ctrl + Z"
       ],
-      "a": 1,
-      "ee": "Deadlock occurs under Coffman's 4 conditions: Mutual Exclusion, Hold & Wait, No Preemption, and Circular Wait.",
-      "eh": "Deadlock occurs under Coffman's 4 conditions: Mutual Exclusion, Hold & Wait, No Preemption, and Circular Wait."
+      "a": 0,
+      "ee": "Ctrl + S saves the active file; Ctrl + P prints; Ctrl + Z undoes.",
+      "eh": "Ctrl + S से फाइल सेव होती है।"
     },
     {
       "qe": "A farmer walks 15 m towards South, then turns and walks 20 m towards West. What is the shortest distance from the starting point?",
@@ -131,23 +131,23 @@
     },
     {
       "sec": "Part II · MS Office & Computer",
-      "qe": "Which shortcut key is used to save a document in MS Word?",
-      "qh": "MS Word में दस्तावेज़ सेव करने की शॉर्टकट कुंजी क्या है?",
+      "qe": "Which function key starts a Slide Show from the beginning in MS PowerPoint?",
+      "qh": "MS PowerPoint में शुरुआत से स्लाइड शो चलाने हेतु कौन सी फंक्शन कुंजी है?",
       "oe": [
-        "Ctrl + S",
-        "Ctrl + P",
-        "Ctrl + V",
-        "Ctrl + Z"
+        "F2",
+        "F5",
+        "F7",
+        "F12"
       ],
       "oh": [
-        "Ctrl + S",
-        "Ctrl + P",
-        "Ctrl + V",
-        "Ctrl + Z"
+        "F2",
+        "F5",
+        "F7",
+        "F12"
       ],
-      "a": 0,
-      "ee": "Ctrl + S saves the active file; Ctrl + P prints; Ctrl + Z undoes.",
-      "eh": "Ctrl + S से फाइल सेव होती है।"
+      "a": 1,
+      "ee": "F5 starts from slide 1; Shift+F5 starts from current slide.",
+      "eh": "F5 से पहली स्लाइड से स्लाइड शो शुरू होता है।"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 2250 and sells it at a profit of 40%. What is the selling price?",
@@ -190,24 +190,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Dryland agronomy hinges on a simple rule'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Dryland agronomy hinges on a simple rule' के लिए कौन-सा कथन सही है?",
+      "sec": "Part II · MS Office & Computer",
+      "qe": "Which shortcut aligns selected text to 'Justify' in MS Word?",
+      "qh": "MS Word में चयनित टेक्स्ट को 'Justify' करने की शॉर्टकट कुंजी क्या है?",
       "oe": [
-        "Catla = 20% of 5,000 = 1,000 fingerlings; Rohu = 20% of",
-        "Major export menace in Alphonso",
-        "1 Cotton bale = 170 kg lint; 1 Jute/Mesta bale = 180 kg fibre.",
-        "capture every drop of"
+        "Ctrl + J",
+        "Ctrl + E",
+        "Ctrl + L",
+        "Ctrl + R"
       ],
       "oh": [
-        "Catla = 20% of 5,000 = 1,000 fingerlings; Rohu = 20% of",
-        "Major export menace in Alphonso",
-        "1 Cotton bale = 170 kg lint; 1 Jute/Mesta bale = 180 kg fibre.",
-        "capture every drop of"
+        "Ctrl + J",
+        "Ctrl + E",
+        "Ctrl + L",
+        "Ctrl + R"
       ],
-      "a": 3,
-      "ee": "Verified fact: Dryland agronomy hinges on a simple rule — capture every drop of",
-      "eh": "सत्यापित तथ्य: Dryland agronomy hinges on a simple rule — capture every drop of",
-      "sec": "Part II · MS Office & Computer"
+      "a": 0,
+      "ee": "Ctrl+J Justify, Ctrl+E Center, Ctrl+L Left, Ctrl+R Right.",
+      "eh": "Ctrl + J से टेक्स्ट दोनों किनारों पर बराबर (Justify) होता है।"
     },
     {
       "sec": "Part II · Agri Current Affairs",
@@ -231,23 +231,23 @@
     },
     {
       "sec": "Part II · MS Office & Computer",
-      "qe": "In a 'DDoS (Distributed Denial of Service)' attack against an online banking portal, what is the attacker's primary objective and mechanism?",
-      "qh": "In a 'DDoS (Distributed Denial of Service)' attack against an online banking portal, what is the attacker's primary objective and mechanism?",
+      "qe": "In MS Excel, the intersection of a row and a column is called a:",
+      "qh": "MS Excel में एक पंक्ति (row) और एक स्तंभ (column) के प्रतिच्छेदन को क्या कहते हैं?",
       "oe": [
-        "Secretly reading encrypted SQL records without slowing the site",
-        "Overwhelming the target server's bandwidth or CPU using thousands of hijacked devices (a Botnet) so legitimate customers cannot access the service (attacking Availability)",
-        "Installing a free OS update",
-        "Cracking SHA-256 hashes offline"
+        "Cell",
+        "Sheet",
+        "Formula",
+        "Ribbon"
       ],
       "oh": [
-        "Secretly reading encrypted SQL records without slowing the site",
-        "Overwhelming the target server's bandwidth or CPU using thousands of hijacked devices (a Botnet) so legitimate customers cannot access the service (attacking Availability)",
-        "Installing a free OS update",
-        "Cracking SHA-256 hashes offline"
+        "सेल (Cell)",
+        "शीट",
+        "फॉर्मूला",
+        "रिबन"
       ],
-      "a": 1,
-      "ee": "DDoS leverages a distributed Botnet of zombie machines to exhaust server/network capacity, violating the Availability pillar of the CIA triad.",
-      "eh": "DDoS leverages a distributed Botnet of zombie machines to exhaust server/network capacity, violating the Availability pillar of the CIA triad."
+      "a": 0,
+      "ee": "Each cell has a unique address like A1 or C5.",
+      "eh": "पंक्ति और स्तंभ का मिलन बिंदु सेल (Cell) कहलाता है।"
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 3400 and sold at a discount of 12%. Find its selling price.",
@@ -331,23 +331,23 @@
     },
     {
       "sec": "Part II · MS Office & Computer",
-      "qe": "In MS Word, what do the keyboard shortcuts `Ctrl + Enter`, `Ctrl + Shift + C`, and `Shift + F3` perform respectively?",
-      "qh": "In MS Word, what do the keyboard shortcuts `Ctrl + Enter`, `Ctrl + Shift + C`, and `Shift + F3` perform respectively?",
+      "qe": "What is the default file extension of modern MS Word documents?",
+      "qh": "आधुनिक MS Word दस्तावेज़ों का डिफ़ॉल्ट फाइल एक्सटेंशन क्या है?",
       "oe": [
-        "Save, Close, and Print",
-        "Insert Page Break (`Ctrl + Enter`) | Copy Formatting (`Ctrl + Shift + C`) | Toggle Text Case — UPPER/lower/Title (`Shift + F3`)",
-        "Insert Table, Bold, and Spell Check",
-        "Zoom In, Center Align, and Track Changes"
+        ".docx",
+        ".xlsx",
+        ".pptx",
+        ".pdf"
       ],
       "oh": [
-        "Save, Close, and Print",
-        "Insert Page Break (`Ctrl + Enter`) | Copy Formatting (`Ctrl + Shift + C`) | Toggle Text Case — UPPER/lower/Title (`Shift + F3`)",
-        "Insert Table, Bold, and Spell Check",
-        "Zoom In, Center Align, and Track Changes"
+        ".docx",
+        ".xlsx",
+        ".pptx",
+        ".pdf"
       ],
-      "a": 1,
-      "ee": "`Ctrl+Enter` = Page Break; `Ctrl+Shift+C` / `V` = Copy/Paste Format Painter; `Shift+F3` = Change Case.",
-      "eh": "`Ctrl+Enter` = Page Break; `Ctrl+Shift+C` / `V` = Copy/Paste Format Painter; `Shift+F3` = Change Case."
+      "a": 0,
+      "ee": ".docx is Word, .xlsx is Excel, and .pptx is PowerPoint.",
+      "eh": "MS Word का डिफ़ॉल्ट एक्सटेंशन .docx है।"
     },
     {
       "qe": "Choose the appropriate preposition to fill in the blank:\n\"The newly appointed inspector must susceptible _____ stem rust and lodging under high humidity.\"",

@@ -191,23 +191,23 @@
     },
     {
       "sec": "Part II · Agri Current Affairs",
-      "qe": "Under the Agriculture Infrastructure Fund (AIF — ₹1 lakh crore Central Sector financing facility extended up to FY 2032-33), what are the exact interest subvention rate, loan ceiling, maximum subvention tenure, and credit guarantee coverage?",
-      "qh": "Under the Agriculture Infrastructure Fund (AIF — ₹1 lakh crore Central Sector financing facility extended up to FY 2032-33), what are the exact interest subvention rate, loan ceiling, maximum subvention tenure, and credit guarantee coverage?",
+      "qe": "Find the Simple Interest on Rs. 14500 at 8% per annum for 4 years.",
+      "qh": "Rs. 14500 पर 8% वार्षिक ब्याज की दर से 4 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
-        "5% subvention up to ₹5 crore for 10 years",
-        "3% p.a. interest subvention on loans up to ₹2 crore for a maximum period of 7 years, plus CGTMSE credit guarantee fee reimbursement for eligible borrowers up to ₹2 crore",
-        "2% subvention up to ₹1 crore for 3 years with no credit guarantee",
-        "1.5% subvention up to ₹50 lakh for 15 years"
+        "Rs. 5800",
+        "Rs. 4760",
+        "Rs. 4640",
+        "Rs. 4590"
       ],
       "oh": [
-        "5% subvention up to ₹5 crore for 10 years",
-        "3% p.a. interest subvention on loans up to ₹2 crore for a maximum period of 7 years, plus CGTMSE credit guarantee fee reimbursement for eligible borrowers up to ₹2 crore",
-        "2% subvention up to ₹1 crore for 3 years with no credit guarantee",
-        "1.5% subvention up to ₹50 lakh for 15 years"
+        "Rs. 5800",
+        "Rs. 4760",
+        "Rs. 4640",
+        "Rs. 4590"
       ],
-      "a": 1,
-      "ee": "AIF provides 3% p.a. interest subvention up to ₹2 crore for up to 7 years plus CGTMSE credit guarantee support for post-harvest infrastructure and community farming assets (expanded in 2024 to include viable farming assets & PM-KUSUM Component-A).",
-      "eh": "AIF provides 3% p.a. interest subvention up to ₹2 crore for up to 7 years plus CGTMSE credit guarantee support for post-harvest infrastructure and community farming assets (expanded in 2024 to include viable farming assets & PM-KUSUM Component-A)."
+      "a": 2,
+      "ee": "SI = (P × R × T)/100 = (14500 × 8 × 4)/100 = Rs. 4640.",
+      "eh": "साधारण ब्याज = (14500 × 8 × 4)/100 = Rs. 4640।"
     },
     {
       "sec": "Part II · Agri Current Affairs",
@@ -271,23 +271,23 @@
     },
     {
       "sec": "Part II · Static GK",
-      "qe": "What is the primary difference between TCP (Transmission Control Protocol) and UDP (User Datagram Protocol)?",
-      "qh": "What is the primary difference between TCP (Transmission Control Protocol) and UDP (User Datagram Protocol)?",
+      "qe": "A rectangular agricultural seed plot is 89 m long and 12 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 89 मीटर और चौड़ाई 12 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "TCP is connection-oriented with error checking and guaranteed ordered delivery, while UDP is connectionless and faster with lower overhead",
-        "Both TCP and UDP operate at the Physical Layer",
-        "TCP is used exclusively for live video gaming while UDP is used for banking emails",
-        "UDP uses a 3-way handshake whereas TCP does not"
+        "1056 sq. m",
+        "1157 sq. m",
+        "202 sq. m",
+        "1068 sq. m"
       ],
       "oh": [
-        "TCP is connection-oriented with error checking and guaranteed ordered delivery, while UDP is connectionless and faster with lower overhead",
-        "Both TCP and UDP operate at the Physical Layer",
-        "TCP is used exclusively for live video gaming while UDP is used for banking emails",
-        "UDP uses a 3-way handshake whereas TCP does not"
+        "1056 sq. m",
+        "1157 sq. m",
+        "202 sq. m",
+        "1068 sq. m"
       ],
-      "a": 0,
-      "ee": "TCP uses a 3-way handshake and acknowledgements for reliable delivery; UDP skips handshakes for low-latency streaming/DNS/VoIP.",
-      "eh": "TCP uses a 3-way handshake and acknowledgements for reliable delivery; UDP skips handshakes for low-latency streaming/DNS/VoIP."
+      "a": 3,
+      "ee": "Area of rectangle = Length × Breadth = 89 × 12 = 1068 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 89 × 12 = 1068 वर्ग मीटर।"
     },
     {
       "qe": "Find the average of the five numbers: 183, 188, 193, 198, and 203.",
@@ -311,23 +311,23 @@
     },
     {
       "sec": "Part II · Static GK",
-      "qe": "[Computer Awareness] Which type of software translates an ENTIRE high-level program (such as C or C++) into machine code at once BEFORE execution, producing an executable binary?",
-      "qh": "[Computer Awareness] Which type of software translates an ENTIRE high-level program (such as C or C++) into machine code at once BEFORE execution, producing an executable binary?",
+      "qe": "A shrimp export firm sells a consignment for Rs 9,60,000 at a 20% profit. What was the cost price of the consignment?",
+      "qh": "A shrimp export firm sells a consignment for Rs 9,60,000 at a 20% profit. What was the cost price of the consignment?",
       "oe": [
-        "Interpreter",
-        "Compiler",
-        "Word Processor",
-        "Browser Plugin"
+        "Rs 7,50,000",
+        "Rs 7,80,000",
+        "Rs 8,00,000",
+        "Rs 8,20,000"
       ],
       "oh": [
-        "Interpreter",
-        "Compiler",
-        "Word Processor",
-        "Browser Plugin"
+        "Rs 7,50,000",
+        "Rs 7,80,000",
+        "Rs 8,00,000",
+        "Rs 8,20,000"
       ],
-      "a": 1,
-      "ee": "A Compiler translates the entire source program into machine code before execution (faster runtime), whereas an Interpreter translates and executes line by line.",
-      "eh": "A Compiler translates the entire source program into machine code before execution (faster runtime), whereas an Interpreter translates and executes line by line."
+      "a": 2,
+      "ee": "CP = 9,60,000 / 1.20 = Rs 8,00,000.",
+      "eh": "CP = 9,60,000 / 1.20 = Rs 8,00,000."
     },
     {
       "qe": "A sum of Rs. 660 is divided between Ram and Shyam in the ratio 4 : 7. Find Ram's share.",
@@ -351,43 +351,43 @@
     },
     {
       "sec": "Part II · English",
-      "qe": "Select the most appropriate SYNONYM of the word 'CORROBORATE' (used for the rabi review):",
-      "qh": "Select the most appropriate SYNONYM of the word 'CORROBORATE' (used for the rabi review):",
+      "qe": "Select the synonym of 'DORMANT':",
+      "qh": "'DORMANT' का पर्यायवाची शब्द चुनें:",
       "oe": [
-        "Confirm or give support to",
-        "Disprove",
-        "Contradict or refute",
-        "Deny"
+        "Inactive",
+        "Vigorous",
+        "Rapid",
+        "Fertile"
       ],
       "oh": [
-        "Confirm or give support to",
-        "Disprove",
-        "Contradict or refute",
-        "Deny"
+        "Inactive (निष्क्रिय)",
+        "Vigorous",
+        "Rapid",
+        "Fertile"
       ],
       "a": 0,
-      "ee": "'CORROBORATE' means 'Confirm or give support to'.",
-      "eh": "'CORROBORATE' means 'Confirm or give support to'."
+      "ee": "Dormant means temporarily inactive or resting.",
+      "eh": "Dormant का अर्थ निष्क्रिय या सुषुप्त होता है।"
     },
     {
       "sec": "Part II · Agri Current Affairs",
-      "qe": "Find the Simple Interest on Rs. 14500 at 8% per annum for 4 years.",
-      "qh": "Rs. 14500 पर 8% वार्षिक ब्याज की दर से 4 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
+      "qe": "An agricultural sprayer is marked at Rs. 2800 and sold at a discount of 5%. Find its selling price.",
+      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 2800 है और इसे 5% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
-        "Rs. 5800",
-        "Rs. 4760",
-        "Rs. 4640",
-        "Rs. 4590"
+        "Rs. 2660",
+        "Rs. 2630",
+        "Rs. 2700",
+        "Rs. 2775"
       ],
       "oh": [
-        "Rs. 5800",
-        "Rs. 4760",
-        "Rs. 4640",
-        "Rs. 4590"
+        "Rs. 2660",
+        "Rs. 2630",
+        "Rs. 2700",
+        "Rs. 2775"
       ],
-      "a": 2,
-      "ee": "SI = (P × R × T)/100 = (14500 × 8 × 4)/100 = Rs. 4640.",
-      "eh": "साधारण ब्याज = (14500 × 8 × 4)/100 = Rs. 4640।"
+      "a": 0,
+      "ee": "SP = MP × (100 − 5)/100 = 2800 × 95/100 = Rs. 2660.",
+      "eh": "विक्रय मूल्य = 2800 × 95/100 = Rs. 2660।"
     },
     {
       "qe": "Find the average of the five numbers: 180, 183, 186, 189, and 192.",

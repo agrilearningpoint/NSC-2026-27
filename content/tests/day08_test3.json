@@ -10,24 +10,24 @@
   "duration_seconds": 1620,
   "questions": [
     {
-      "qe": "In Entomology, which statement accurately describes 'Directly toward the sun'?",
-      "qh": "Entomology के संदर्भ में 'Directly toward the sun' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Entomology",
+      "qe": "Which fumigant tablet (releasing phosphine gas) is standard for commercial seed godown fumigation?",
+      "qh": "व्यावसायिक बीज गोदामों में धूम्रीकरण हेतु फॉस्फीन गैस छोड़ने वाली कौन सी गोली प्रयुक्त होती है?",
       "oe": [
-        "In the waggle dance (for food >100 m away), straight upward means fly directly toward the sun's azimuth; downward means away from the s",
-        "UN declared 2023 as",
-        "IMSCS prescribes",
-        "Danish scientist J.L. Jensen (1888) developed hot water treatment for loose smut of wheat and barley, later simplified in India by Luth"
+        "Aluminium phosphide",
+        "Malathion dust",
+        "Chlorpyrifos",
+        "Imidacloprid"
       ],
       "oh": [
-        "In the waggle dance (for food >100 m away), straight upward means fly directly toward the sun's azimuth; downward means away from the s",
-        "UN declared 2023 as",
-        "IMSCS prescribes",
-        "Danish scientist J.L. Jensen (1888) developed hot water treatment for loose smut of wheat and barley, later simplified in India by Luth"
+        "एल्युमिनियम फॉस्फाइड",
+        "मैलाथियान चूर्ण",
+        "क्लोरपायरीफॉस",
+        "इमिडाक्लोप्रिड"
       ],
       "a": 0,
-      "ee": "Verified fact: Directly toward the sun — In the waggle dance (for food >100 m away), straight upward means fly directly toward the sun's azimuth; downward means away from the sun; round dance indicates food within ~50–100 m.",
-      "eh": "सत्यापित तथ्य: Directly toward the sun — In the waggle dance (for food >100 m away), straight upward means fly directly toward the sun's azimuth; downward means away from the sun; round dance indicates food within ~50–100 m.",
-      "sec": "Part I · Entomology"
+      "ee": "Aluminium phosphide (3 g tablet per tonne) releases PH3 gas without impairing seed germination.",
+      "eh": "एल्युमिनियम फॉस्फाइड (3 ग्राम/टन) अंकुरण को नुकसान पहुँचाए बिना भंडारण कीट नष्ट करता है।"
     },
     {
       "sec": "Part I · Horticulture",
@@ -50,7 +50,7 @@
       "eh": "निम्नस्तरीय वस्तुओं के लिए आय लोच ऋणात्मक (Ey < 0), आवश्यक वस्तुओं के लिए 0 से 1 के बीच और विलासिता वस्तुओं के लिए Ey > 1 होती है।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Least Common Multiple (LCM) of 24 and 56.",
       "qh": "24 और 56 का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
       "oe": [
@@ -90,7 +90,7 @@
       "eh": "IMSCS के अनुसार प्रमाणित संकर कपास बीज के लिए न्यूनतम 75% अंकुरण और 98% भौतिक शुद्धता आवश्यक है।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the average of the five numbers: 53, 56, 59, 62, and 65.",
       "qh": "पाँच संख्याओं 53, 56, 59, 62 और 65 का औसत ज्ञात कीजिए।",
       "oe": [
@@ -211,23 +211,23 @@
     },
     {
       "sec": "Part I · Entomology",
-      "qe": "In Entomology, which statement accurately describes 'Section 5'?",
-      "qh": "Entomology के संदर्भ में 'Section 5' के लिए कौन-सा कथन सही है?",
+      "qe": "Evaluate the algebraic expression: (31 + 25)² − (31 − 25)².",
+      "qh": "बीजगणितीय व्यंजक (31 + 25)² − (31 − 25)² का मान ज्ञात कीजिए।",
       "oe": [
-        "IMSCS prescribes 3 m",
-        "Single-stem (tomato) or 2-to-4-stem (capsicum) pruning with vertical trellising optimizes light, air circulation, fruit size, and verti",
-        "Notification of",
-        "9, 19, 30, 42, 55, ? →"
+        "3100",
+        "3162",
+        "3172",
+        "3050"
       ],
       "oh": [
-        "IMSCS prescribes 3 m",
-        "Single-stem (tomato) or 2-to-4-stem (capsicum) pruning with vertical trellising optimizes light, air circulation, fruit size, and verti",
-        "Notification of",
-        "9, 19, 30, 42, 55, ? →"
+        "3100",
+        "3162",
+        "3172",
+        "3050"
       ],
-      "a": 2,
-      "ee": "Verified fact: Section 5 — Notification of",
-      "eh": "सत्यापित तथ्य: Section 5 — Notification of"
+      "a": 0,
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 31 × 25 = 3100.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 31 × 25 = 3100।"
     },
     {
       "qe": "What is the recommended seed rate for transplanted rice (normal spacing) using medium-grain varieties?",
@@ -270,7 +270,7 @@
       "eh": "National Seeds Corporation (NSC) was established in 1963 under MoA&FW to develop India's organized seed industry."
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Simple Interest on Rs. 2000 at 15% per annum for 5 years.",
       "qh": "Rs. 2000 पर 15% वार्षिक ब्याज की दर से 5 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
@@ -290,24 +290,24 @@
       "eh": "साधारण ब्याज = (2000 × 15 × 5)/100 = Rs. 1500।"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Potassium (K⁺)'?",
-      "qh": "Seed Science के संदर्भ में 'Potassium (K⁺)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Evaluate the algebraic expression: (23 + 17)² − (23 − 17)².",
+      "qh": "बीजगणितीय व्यंजक (23 + 17)² − (23 − 17)² का मान ज्ञात कीजिए।",
       "oe": [
-        "CRIDA classifies tillage depth as Shallow (5–6 cm), Medium (15–20 cm), and Deep (25–30 cm); depths beyond 35–45 cm correspond to sub-so",
-        "Na⁺ has a similar hydrated ionic radius to K⁺, disrupting cytosolic K⁺/Na⁺ homeostasis and inhibiting K⁺-dependent enzymes like pyruvat",
-        "(20/100) × 800 =",
-        "IMSCS prescribes 3 m"
+        "1564",
+        "1530",
+        "1610",
+        "1636"
       ],
       "oh": [
-        "CRIDA classifies tillage depth as Shallow (5–6 cm), Medium (15–20 cm), and Deep (25–30 cm); depths beyond 35–45 cm correspond to sub-so",
-        "Na⁺ has a similar hydrated ionic radius to K⁺, disrupting cytosolic K⁺/Na⁺ homeostasis and inhibiting K⁺-dependent enzymes like pyruvat",
-        "(20/100) × 800 =",
-        "IMSCS prescribes 3 m"
+        "1564",
+        "1530",
+        "1610",
+        "1636"
       ],
-      "a": 1,
-      "ee": "Verified fact: Potassium (K⁺) — Na⁺ has a similar hydrated ionic radius to K⁺, disrupting cytosolic K⁺/Na⁺ homeostasis and inhibiting K⁺-dependent enzymes like pyruvate kinase and protein synthesis.",
-      "eh": "सत्यापित तथ्य: Potassium (K⁺) — Na⁺ has a similar hydrated ionic radius to K⁺, disrupting cytosolic K⁺/Na⁺ homeostasis and inhibiting K⁺-dependent enzymes like pyruvate kinase and protein synthesis.",
-      "sec": "Part I · Seed Science"
+      "a": 0,
+      "ee": "Using identity (a + b)² − (a − b)² = 4ab = 4 × 23 × 17 = 1564.",
+      "eh": "सूत्र (a+b)² − (a−b)² = 4ab = 4 × 23 × 17 = 1564।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -350,7 +350,7 @@
       "eh": "300 × 18/100 = 54।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "An agricultural sprayer is marked at Rs. 4400 and sold at a discount of 12%. Find its selling price.",
       "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 4400 है और इसे 12% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
@@ -370,44 +370,44 @@
       "eh": "विक्रय मूल्य = 4400 × 88/100 = Rs. 3872।"
     },
     {
-      "qe": "In Entomology, which statement accurately describes 'Early blight (Alternaria solani)'?",
-      "qh": "Entomology के संदर्भ में 'Early blight (Alternaria solani)' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Entomology",
+      "qe": "Which insect order includes the largest number of agricultural crop pests (beetles & weevils)?",
+      "qh": "किस कीट गण (Order) में सर्वाधिक संख्या में कृषि कीट (भृंग व घुन) शामिल हैं?",
       "oe": [
-        "Neuropteran larvae have sickle-shaped hollow jaws formed by grooved mandibles and maxillae (mandibulo-suctorial) that inject digestive ",
-        "Early blight (Alternaria solani) produces dry necrotic lesions with concentric ridges (target-board effect) on senescing lower foliage ",
-        "The glossa (part of the labium) forms a hairy retractable tongue tipped by a spoon-like flabellum that laps nectar inside a tube formed",
-        "IMSCS prescribes 3 m"
+        "Coleoptera",
+        "Hemiptera",
+        "Diptera",
+        "Orthoptera"
       ],
       "oh": [
-        "Neuropteran larvae have sickle-shaped hollow jaws formed by grooved mandibles and maxillae (mandibulo-suctorial) that inject digestive ",
-        "Early blight (Alternaria solani) produces dry necrotic lesions with concentric ridges (target-board effect) on senescing lower foliage ",
-        "The glossa (part of the labium) forms a hairy retractable tongue tipped by a spoon-like flabellum that laps nectar inside a tube formed",
-        "IMSCS prescribes 3 m"
+        "कोलियोप्टेरा",
+        "हेमिप्टेरा",
+        "डिप्टेरा",
+        "ऑर्थोप्टेरा"
       ],
-      "a": 1,
-      "ee": "Verified fact: Early blight (Alternaria solani) — Early blight (Alternaria solani) produces dry necrotic lesions with concentric ridges (target-board effect) on senescing lower foliage under warm alternating wet-dry spells.",
-      "eh": "सत्यापित तथ्य: Early blight (Alternaria solani) — Early blight (Alternaria solani) produces dry necrotic lesions with concentric ridges (target-board effect) on senescing lower foliage under warm alternating wet-dry spells.",
-      "sec": "Part I · Entomology"
+      "a": 0,
+      "ee": "Coleoptera is the largest insect order (~40% of all insects), characterized by hard elytra.",
+      "eh": "कोलियोप्टेरा सबसे बड़ा कीट गण है जिसमें कठोर अग्रपंख (एलाइट्रा) होते हैं।"
     },
     {
       "sec": "Part I · Agronomy",
-      "qe": "In Agronomy, which statement accurately describes 'Hypersensitive response'?",
-      "qh": "Agronomy के संदर्भ में 'Hypersensitive response' के लिए कौन-सा कथन सही है?",
+      "qe": "The dwarfing gene used to develop semi-dwarf high-yielding rice varieties like IR-8 is:",
+      "qh": "IR-8 जैसी अर्ध-बौनी अधिक उपज वाली धान किस्मों में कौन सा बौनापन जीन प्रयुक्त हुआ?",
       "oe": [
-        "Sardar (Lucknow-49 / L-49) was selected by Dr. G.S. Cheema from Allahabad Safeda seedlings in Pune (1927) and is India's most widely gr",
-        "Hypersensitive Response (HR) sacrifices a few host cells at the entry point via programmed cell death, starving obligate biotrophs like",
-        "AIF offers 3% p.a. interest subvention on loans up to Rs 2 crore for a maximum period of 7 years, plus CGTMSE credit guarantee coverage",
-        "Dicer cleaves dsRNA into short interfering RNAs (siRNAs), which guide the RISC complex to degrade complementary target mRNA molecules."
+        "Norin-10",
+        "Dee-geo-woo-gen",
+        "Kafir-60",
+        "Rht-3"
       ],
       "oh": [
-        "Sardar (Lucknow-49 / L-49) was selected by Dr. G.S. Cheema from Allahabad Safeda seedlings in Pune (1927) and is India's most widely gr",
-        "Hypersensitive Response (HR) sacrifices a few host cells at the entry point via programmed cell death, starving obligate biotrophs like",
-        "AIF offers 3% p.a. interest subvention on loans up to Rs 2 crore for a maximum period of 7 years, plus CGTMSE credit guarantee coverage",
-        "Dicer cleaves dsRNA into short interfering RNAs (siRNAs), which guide the RISC complex to degrade complementary target mRNA molecules."
+        "नोरिन-10",
+        "डी-जियो-वू-जेन",
+        "काफिर-60",
+        "Rht-3"
       ],
       "a": 1,
-      "ee": "Verified fact: Hypersensitive response — Hypersensitive Response (HR) sacrifices a few host cells at the entry point via programmed cell death, starving obligate biotrophs like rusts and powdery mildews.",
-      "eh": "सत्यापित तथ्य: Hypersensitive response — Hypersensitive Response (HR) sacrifices a few host cells at the entry point via programmed cell death, starving obligate biotrophs like rusts and powdery mildews."
+      "ee": "Dee-geo-woo-gen (sd1 gene) was crossed with Peta to produce miracle rice IR-8.",
+      "eh": "डी-जियो-वू-जेन (sd1 जीन) और पेटा के संकरण से चमत्कारी धान IR-8 विकसित किया गया।"
     },
     {
       "qe": "Person A can complete a field survey in 24 days and Person B can complete it in 48 days. In how many days will they complete it working together?",
@@ -591,23 +591,23 @@
     },
     {
       "sec": "Part II · Static GK",
-      "qe": "[ARD] Which meteorological instrument measures Relative Humidity (RH) using wet-bulb and dry-bulb thermometers?",
-      "qh": "[ARD] Which meteorological instrument measures Relative Humidity (RH) using wet-bulb and dry-bulb thermometers?",
+      "qe": "Who is revered as the 'Father of the Green Revolution in India'?",
+      "qh": "भारत में 'हरित क्रांति के जनक' किसे कहा जाता है?",
       "oe": [
-        "Anemometer",
-        "Psychrometer / Hygrometer",
-        "Barometer",
-        "Lysimeter"
+        "Dr. M.S. Swaminathan",
+        "Dr. Verghese Kurien",
+        "Dr. B.P. Pal",
+        "Dr. Norman Borlaug"
       ],
       "oh": [
-        "Anemometer",
-        "Psychrometer / Hygrometer",
-        "Barometer",
-        "Lysimeter"
+        "डॉ. एम.एस. स्वामीनाथन",
+        "डॉ. वर्गीज कुरियन",
+        "डॉ. बी.पी. पाल",
+        "डॉ. नॉर्मन बोरलॉग"
       ],
-      "a": 1,
-      "ee": "A Psychrometer (Assmann/Sling) measures dry- and wet-bulb temperatures to compute Relative Humidity; a Lysimeter measures evapotranspiration.",
-      "eh": "A Psychrometer (Assmann/Sling) measures dry- and wet-bulb temperatures to compute Relative Humidity; a Lysimeter measures evapotranspiration."
+      "a": 0,
+      "ee": "Dr. M.S. Swaminathan (Bharat Ratna) spearheaded India's Green Revolution.",
+      "eh": "भारत रत्न डॉ. एम.एस. स्वामीनाथन भारत में हरित क्रांति के जनक हैं।"
     }
   ]
 }

@@ -10,27 +10,27 @@
   "duration_seconds": 1500,
   "questions": [
     {
-      "qe": "In Seed Science, which statement accurately describes 'Boron deficiency'?",
-      "qh": "Seed Science के संदर्भ में 'Boron deficiency' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "In a seed lot with 96% physical purity and 85% germination, what is the Real Value (%)?",
+      "qh": "यदि किसी बीज लॉट की भौतिक शुद्धता 96% और अंकुरण 85% है, तो उसका वास्तविक मान (Real Value %) क्या होगा?",
       "oe": [
-        "Consecutive differences",
-        "Bean, Corn & Pine Seed Structures",
-        "Saline soils have ECe > 4 dS/m, ESP < 15%, and pH < 8.5. Sodic soils have ECe < 4, ESP > 15, pH > 8.5; Saline-sodic soils have ECe > 4 ",
-        "Boron deficiency causes brown necrotic tissues inside aonla (Francis) and mango fruits; foliar spray of 0.6% borax twice in Sept–Oct co"
+        "79.4%",
+        "81.6%",
+        "84.2%",
+        "90.5%"
       ],
       "oh": [
-        "Consecutive differences",
-        "Bean, Corn & Pine Seed Structures",
-        "Saline soils have ECe > 4 dS/m, ESP < 15%, and pH < 8.5. Sodic soils have ECe < 4, ESP > 15, pH > 8.5; Saline-sodic soils have ECe > 4 ",
-        "Boron deficiency causes brown necrotic tissues inside aonla (Francis) and mango fruits; foliar spray of 0.6% borax twice in Sept–Oct co"
+        "79.4%",
+        "81.6%",
+        "84.2%",
+        "90.5%"
       ],
-      "a": 3,
-      "ee": "Verified fact: Boron deficiency — Boron deficiency causes brown necrotic tissues inside aonla (Francis) and mango fruits; foliar spray of 0.6% borax twice in Sept–Oct corrects it.",
-      "eh": "सत्यापित तथ्य: Boron deficiency — Boron deficiency causes brown necrotic tissues inside aonla (Francis) and mango fruits; foliar spray of 0.6% borax twice in Sept–Oct corrects it.",
-      "sec": "Part I · Seed Science"
+      "a": 1,
+      "ee": "Real Value = (Purity % × Germination %) / 100 = (96 × 85) / 100 = 81.6%.",
+      "eh": "वास्तविक मान = (शुद्धता % × अंकुरण %) / 100 = (96 × 85) / 100 = 81.6%।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A grain merchant buys a seed lot for Rs. 2000 and sells it at a profit of 24%. What is the selling price?",
       "qh": "एक बीज व्यापारी Rs. 2000 में बीज खरीदकर 24% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
@@ -51,23 +51,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Southern-DNA, Northern-RNA, Western-Protein'?",
-      "qh": "Seed Science के संदर्भ में 'Southern-DNA, Northern-RNA, Western-Protein' के लिए कौन-सा कथन सही है?",
+      "qe": "Consider the following pairs of Indian Seed Certification classes and their mandatory tag colours under the Seeds Act, 1966:\nI. Breeder Seed — Golden Yellow (12 × 6 cm)\nII. Foundation Seed — White (15 × 7.5 cm)\nIII. Certified Seed — Azur Blue (15 × 7.5 cm)\nIV. Truthfully Labelled (TL) Seed — Opal Green\nWhich of the pairs given above are correctly matched?",
+      "qh": "Consider the following pairs of Indian Seed Certification classes and their mandatory tag colours under the Seeds Act, 1966:\nI. Breeder Seed — Golden Yellow (12 × 6 cm)\nII. Foundation Seed — White (15 × 7.5 cm)\nIII. Certified Seed — Azur Blue (15 × 7.5 cm)\nIV. Truthfully Labelled (TL) Seed — Opal Green\nWhich of the pairs given above are correctly matched?",
       "oe": [
-        "Mass-selected varieties consist of a mixture of several homozygous purelines, making them genetically heterogeneous with wider adaptabi",
-        "Keeping the field weed-free during the first 1/4th to 1/3rd of crop duration (typically 15–45 DAS) prevents the bulk of economic yield",
-        "Southern blot (E.M. Southern, 1975) detects DNA; Northern blot detects RNA (mRNA expression); Western blot detects specific proteins us",
-        "Total drops by 10 q"
+        "Only I and II",
+        "Only II and III",
+        "Only I, III and IV",
+        "All I, II, III and IV"
       ],
       "oh": [
-        "Mass-selected varieties consist of a mixture of several homozygous purelines, making them genetically heterogeneous with wider adaptabi",
-        "Keeping the field weed-free during the first 1/4th to 1/3rd of crop duration (typically 15–45 DAS) prevents the bulk of economic yield",
-        "Southern blot (E.M. Southern, 1975) detects DNA; Northern blot detects RNA (mRNA expression); Western blot detects specific proteins us",
-        "Total drops by 10 q"
+        "Only I and II",
+        "Only II and III",
+        "Only I, III and IV",
+        "All I, II, III and IV"
       ],
-      "a": 2,
-      "ee": "Verified fact: Southern-DNA, Northern-RNA, Western-Protein — Southern blot (E.M. Southern, 1975) detects DNA; Northern blot detects RNA (mRNA expression); Western blot detects specific proteins using antibodies.",
-      "eh": "सत्यापित तथ्य: Southern-DNA, Northern-RNA, Western-Protein — Southern blot (E.M. Southern, 1975) detects DNA; Northern blot detects RNA (mRNA expression); Western blot detects specific proteins using antibodies."
+      "a": 3,
+      "ee": "All four seed tag colour pairings are standard Indian Minimum Seed Certification Standards (IMSCS): Breeder = Golden Yellow, Foundation = White, Certified = Azur Blue, Truthfully Labelled = Opal Green (Registered = Purple).",
+      "eh": "All four seed tag colour pairings are standard Indian Minimum Seed Certification Standards (IMSCS): Breeder = Golden Yellow, Foundation = White, Certified = Azur Blue, Truthfully Labelled = Opal Green (Registered = Purple)."
     },
     {
       "sec": "Part I · Seed Science",
@@ -110,47 +110,47 @@
       "eh": "बहुचक्रीय (चक्रवृद्धि ब्याज) रोगों में एक ही मौसम में अनेक द्वितीयक संक्रमण चक्र चलते हैं, जबकि एकचक्रीय रोगों (कंडुआ, उकठा) में केवल एक चक्र होता है।"
     },
     {
-      "sec": "Part I · Soil Science",
-      "qe": "In Soil Science, which statement accurately describes 'Teliospores'?",
-      "qh": "Soil Science के संदर्भ में 'Teliospores' के लिए कौन-सा कथन सही है?",
+      "qe": "Which amendment is most commonly used to reclaim sodic (alkali) soils with high exchangeable sodium percentage (ESP > 15%)?",
+      "qh": "उच्च विनिमेय सोडियम (ESP > 15%) वाली क्षारीय (Sodic) मृदा के सुधार हेतु सामान्यतः किसका प्रयोग किया जाता है?",
       "oe": [
-        "A Brix reading of 16–18% (with top-to-bottom Brix ratio near 1.0) and Fehling's test glucose <0.5% confirms cane maturity.",
-        "Smut fungi (Ustilaginomycetes, Basidiomycota) form dark thick-walled Teliospores (also called brand spores/chlamydospores) which underg",
-        "'Essential for' expresses",
-        "Slow-emerging crops like sugarcane and potato benefit from blind hoeing after planting but before emergence to break surface crust and"
+        "Gypsum (CaSO4·2H2O)",
+        "Quicklime (CaO)",
+        "Urea",
+        "MOP (KCl)"
       ],
       "oh": [
-        "A Brix reading of 16–18% (with top-to-bottom Brix ratio near 1.0) and Fehling's test glucose <0.5% confirms cane maturity.",
-        "Smut fungi (Ustilaginomycetes, Basidiomycota) form dark thick-walled Teliospores (also called brand spores/chlamydospores) which underg",
-        "'Essential for' expresses",
-        "Slow-emerging crops like sugarcane and potato benefit from blind hoeing after planting but before emergence to break surface crust and"
-      ],
-      "a": 1,
-      "ee": "Verified fact: Teliospores — Smut fungi (Ustilaginomycetes, Basidiomycota) form dark thick-walled Teliospores (also called brand spores/chlamydospores) which undergo karyogamy and meiosis to yield a basidium with basidiospores.",
-      "eh": "सत्यापित तथ्य: Teliospores — Smut fungi (Ustilaginomycetes, Basidiomycota) form dark thick-walled Teliospores (also called brand spores/chlamydospores) which undergo karyogamy and meiosis to yield a basidium with basidiospores."
-    },
-    {
-      "qe": "In Seed Science, which statement accurately describes 'Berseem (Egyptian clover)'?",
-      "qh": "Seed Science के संदर्भ में 'Berseem (Egyptian clover)' के लिए कौन-सा कथन सही है?",
-      "oe": [
-        "Berseem (Trifolium alexandrinum) is the King of Fodder Crops; Lucerne (Medicago sativa) is the Queen of Fodder Crops.",
-        "Consecutive differences",
-        "Whip smut (Sporisorium scitamineum, formerly Ustilago scitaminea) replaces the apical meristem with a black teliospore whip, severe in ",
-        "Each letter shifts +1"
-      ],
-      "oh": [
-        "Berseem (Trifolium alexandrinum) is the King of Fodder Crops; Lucerne (Medicago sativa) is the Queen of Fodder Crops.",
-        "Consecutive differences",
-        "Whip smut (Sporisorium scitamineum, formerly Ustilago scitaminea) replaces the apical meristem with a black teliospore whip, severe in ",
-        "Each letter shifts +1"
+        "जिप्सम (CaSO4·2H2O)",
+        "बुझा बिना चूना (CaO)",
+        "यूरिया",
+        "म्यूरेट ऑफ पोटाश"
       ],
       "a": 0,
-      "ee": "Verified fact: Berseem (Egyptian clover) — Berseem (Trifolium alexandrinum) is the King of Fodder Crops; Lucerne (Medicago sativa) is the Queen of Fodder Crops.",
-      "eh": "सत्यापित तथ्य: Berseem (Egyptian clover) — Berseem (Trifolium alexandrinum) is the King of Fodder Crops; Lucerne (Medicago sativa) is the Queen of Fodder Crops.",
-      "sec": "Part I · Seed Science"
+      "ee": "Gypsum supplies soluble Ca2+ ions that replace Na+ on the clay exchange complex; leached Na2SO4 is then flushed out by irrigation.",
+      "eh": "जिप्सम घुलनशील Ca2+ आयन देता है जो क्ले से Na+ को प्रतिस्थापित करता है, जिसे सिंचाई जल से बहा दिया जाता है।",
+      "sec": "Part I · Soil Science"
     },
     {
-      "sec": "Part I · Agronomy",
+      "sec": "Part I · Seed Science",
+      "qe": "Which statutory agency established in 1963 is the nodal Government of India undertaking responsible for nationwide production and distribution of Foundation and Certified seeds?",
+      "qh": "Which statutory agency established in 1963 is the nodal Government of India undertaking responsible for nationwide production and distribution of Foundation and Certified seeds?",
+      "oe": [
+        "National Seeds Corporation (NSC)",
+        "Food Corporation of India (FCI)",
+        "CWC",
+        "APEDA"
+      ],
+      "oh": [
+        "National Seeds Corporation (NSC)",
+        "Food Corporation of India (FCI)",
+        "CWC",
+        "APEDA"
+      ],
+      "a": 0,
+      "ee": "National Seeds Corporation (NSC) was established in 1963 under MoA&FW to develop India's organized seed industry.",
+      "eh": "National Seeds Corporation (NSC) was established in 1963 under MoA&FW to develop India's organized seed industry."
+    },
+    {
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Simple Interest on Rs. 16500 at 10% per annum for 5 years.",
       "qh": "Rs. 16500 पर 10% वार्षिक ब्याज की दर से 5 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
@@ -170,7 +170,7 @@
       "eh": "साधारण ब्याज = (16500 × 10 × 5)/100 = Rs. 8250।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A grain merchant buys a seed lot for Rs. 3000 and sells it at a profit of 24%. What is the selling price?",
       "qh": "एक बीज व्यापारी Rs. 3000 में बीज खरीदकर 24% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
@@ -250,7 +250,7 @@
       "eh": "सत्यापित तथ्य: क्षारीय KMnO4 — सुब्बैया एवं असिजा विधि में क्षारीय पोटैशियम परमैंगनेट (KMnO4) से प्राप्य नाइट्रोजन का आकलन किया जाता है।"
     },
     {
-      "sec": "Part I · Horticulture",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the average of the five numbers: 66, 70, 74, 78, and 82.",
       "qh": "पाँच संख्याओं 66, 70, 74, 78 और 82 का औसत ज्ञात कीजिए।",
       "oe": [
@@ -370,7 +370,7 @@
       "eh": "शीत स्तरीकरण (0–5°C पर नम शीतलन) कार्यिकीय सुषुप्तावस्था तोड़ता है, जबकि खुरचन (Scarification) कठोर बीजावरण को तोड़ती है।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "Find the Simple Interest on Rs. 13000 at 8% per annum for 6 years.",
       "qh": "Rs. 13000 पर 8% वार्षिक ब्याज की दर से 6 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
@@ -391,23 +391,23 @@
     },
     {
       "sec": "Part I · Soil Science",
-      "qe": "In Soil Science, which statement accurately describes 'Fungi'?",
-      "qh": "Soil Science के संदर्भ में 'Fungi' के लिए कौन-सा कथन सही है?",
+      "qe": "A rectangular agricultural seed plot is 49 m long and 59 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 49 मीटर और चौड़ाई 59 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Bacteria are highest in population numbers, whereas Fungi have the highest total biomass (especially in forest/acidic soils pH < 5.5) a",
-        "Dwarf wheat has",
-        "(15/100) × 500 =",
-        "3, 7, 12, 18, 25, ?"
+        "2940 sq. m",
+        "2832 sq. m",
+        "216 sq. m",
+        "2891 sq. m"
       ],
       "oh": [
-        "Bacteria are highest in population numbers, whereas Fungi have the highest total biomass (especially in forest/acidic soils pH < 5.5) a",
-        "Dwarf wheat has",
-        "(15/100) × 500 =",
-        "3, 7, 12, 18, 25, ?"
+        "2940 sq. m",
+        "2832 sq. m",
+        "216 sq. m",
+        "2891 sq. m"
       ],
-      "a": 0,
-      "ee": "Verified fact: Fungi — Bacteria are highest in population numbers, whereas Fungi have the highest total biomass (especially in forest/acidic soils pH < 5.5) and degrade recalcitrant lignin/cellulose.",
-      "eh": "सत्यापित तथ्य: Fungi — Bacteria are highest in population numbers, whereas Fungi have the highest total biomass (especially in forest/acidic soils pH < 5.5) and degrade recalcitrant lignin/cellulose."
+      "a": 3,
+      "ee": "Area of rectangle = Length × Breadth = 49 × 59 = 2891 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 49 × 59 = 2891 वर्ग मीटर।"
     },
     {
       "sec": "Part I · Seed Science",

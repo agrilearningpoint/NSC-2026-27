@@ -27,7 +27,7 @@
       "a": 3,
       "ee": "SP = MP × (100 − 5)/100 = 1900 × 95/100 = Rs. 1805.",
       "eh": "विक्रय मूल्य = 1900 × 95/100 = Rs. 1805।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 2550 and sells it at a profit of 24%. What is the selling price?",
@@ -47,7 +47,7 @@
       "a": 2,
       "ee": "SP = CP × (100 + 24)/100 = 2550 × 124/100 = Rs. 3162.",
       "eh": "SP = 2550 × 124/100 = Rs. 3162।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 3600 and sold at a discount of 5%. Find its selling price.",
@@ -67,7 +67,7 @@
       "a": 3,
       "ee": "SP = MP × (100 − 5)/100 = 3600 × 95/100 = Rs. 3420.",
       "eh": "विक्रय मूल्य = 3600 × 95/100 = Rs. 3420।",
-      "sec": "Part I · Soil Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Evaluate the algebraic expression: (9 + 26)² − (9 − 26)².",
@@ -250,24 +250,24 @@
       "sec": "Part I · Genetics & Breeding"
     },
     {
-      "qe": "In Soil Science, which statement accurately describes 'Rogue out off-types and bulk true plants'?",
-      "qh": "Soil Science के संदर्भ में 'Rogue out off-types and bulk true plants' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Soil Science",
+      "qe": "Which tropical fruit crop — known as 'Indian Gooseberry' (family Euphorbiaceae/Phyllanthaceae) — is one of the richest natural sources of heat-stable Vitamin C (~600-750 mg/100 g)?",
+      "qh": "कौन सी उष्णकटिबंधीय फल फसल ('इंडियन गूजबेरी') ताप-स्थायी विटामिन-C (~600-750 मिग्रा/100 ग्राम) के सर्वाधिक समृद्ध प्राकृतिक स्रोतों में से एक है?",
       "oe": [
-        "For variety purification (maintenance breeding), mass selection removes off-types and bulks phenotypically true-to-type plants without ",
-        "Notification of",
-        "Zero-till wheat",
-        "Infiltration = entry at soil surface; Percolation = vertical downward flow through saturated soil layers; Seepage = lateral water movem"
+        "Papaya (Carica papaya)",
+        "Guava (Psidium guajava)",
+        "Aonla (Emblica officinalis)",
+        "Sapota (Manilkara zapota)"
       ],
       "oh": [
-        "For variety purification (maintenance breeding), mass selection removes off-types and bulks phenotypically true-to-type plants without ",
-        "Notification of",
-        "Zero-till wheat",
-        "Infiltration = entry at soil surface; Percolation = vertical downward flow through saturated soil layers; Seepage = lateral water movem"
+        "पपीता (Carica papaya)",
+        "अमरूद (Psidium guajava)",
+        "आँवला (Emblica officinalis)",
+        "चीकू (Manilkara zapota)"
       ],
-      "a": 0,
-      "ee": "Verified fact: Rogue out off-types and bulk true plants — For variety purification (maintenance breeding), mass selection removes off-types and bulks phenotypically true-to-type plants without requiring separate progeny rows.",
-      "eh": "सत्यापित तथ्य: Rogue out off-types and bulk true plants — For variety purification (maintenance breeding), mass selection removes off-types and bulks phenotypically true-to-type plants without requiring separate progeny rows.",
-      "sec": "Part I · Soil Science"
+      "a": 2,
+      "ee": "Aonla (600-750 mg/100 g, stabilized by polyphenols/tannins) ranks second only to Barbados cherry (acerola, ~1500-2000 mg/100 g) in vitamin C; popular cultivars: NA-7, Chakaiya, Francis.",
+      "eh": "आँवला (~600-750 मिग्रा/100 ग्रा) बारबाडोस चेरी के बाद विटामिन-C का सबसे समृद्ध स्रोत है; NA-7, चकैया व फ्रांसिस इसकी प्रमुख किस्में हैं।"
     },
     {
       "qe": "A rectangular agricultural seed plot is 36 m long and 40 m wide. What is its area (in sq. m)?",
@@ -327,7 +327,7 @@
       "a": 3,
       "ee": "SP = MP × (100 − 30)/100 = 1600 × 70/100 = Rs. 1120.",
       "eh": "विक्रय मूल्य = 1600 × 70/100 = Rs. 1120।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is the unit digit of (28)^46?",
@@ -430,24 +430,24 @@
       "sec": "Part II · English"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "[Decision Making] Under certainty, risk, and uncertainty in quantitative decision theory, which criterion chooses the alternative with the BEST of the WORST possible payoffs (conservative pessimism)?",
-      "qh": "[Decision Making] Under certainty, risk, and uncertainty in quantitative decision theory, which criterion chooses the alternative with the BEST of the WORST possible payoffs (conservative pessimism)?",
+      "qe": "A grain merchant buys a seed lot for Rs. 1400 and sells it at a profit of 18%. What is the selling price?",
+      "qh": "एक बीज व्यापारी Rs. 1400 में बीज खरीदकर 18% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
-        "Maximax",
-        "Maximin (Wald's criterion)",
-        "Hurwicz optimism",
-        "Expected Monetary Value"
+        "Rs. 1580",
+        "Rs. 1672",
+        "Rs. 1602",
+        "Rs. 1652"
       ],
       "oh": [
-        "Maximax",
-        "Maximin (Wald's criterion)",
-        "Hurwicz optimism",
-        "Expected Monetary Value"
+        "Rs. 1580",
+        "Rs. 1672",
+        "Rs. 1602",
+        "Rs. 1652"
       ],
-      "a": 1,
-      "ee": "The Maximin criterion identifies the worst outcome for each strategy and picks the option that maximizes that minimum guaranteed payoff.",
-      "eh": "The Maximin criterion identifies the worst outcome for each strategy and picks the option that maximizes that minimum guaranteed payoff."
+      "a": 3,
+      "ee": "SP = CP × (100 + 18)/100 = 1400 × 118/100 = Rs. 1652.",
+      "eh": "SP = 1400 × 118/100 = Rs. 1652।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
       "qe": "What is 35% of 200?",

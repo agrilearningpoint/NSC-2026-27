@@ -131,23 +131,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "Why must Urea-Molasses-Mineral Blocks (UMMB) or urea-treated wheat straw NEVER be fed to poultry, pigs, or young preruminant calves (<6 months)?",
-      "qh": "Why must Urea-Molasses-Mineral Blocks (UMMB) or urea-treated wheat straw NEVER be fed to poultry, pigs, or young preruminant calves (<6 months)?",
+      "qe": "What is the minimum isolation distance for Foundation Seed production of Cabbage?",
+      "qh": "पत्तागोभी के आधार बीज (Foundation Seed) उत्पादन के लिए न्यूनतम पृथक्करण दूरी कितनी है?",
       "oe": [
-        "Urea is toxic to monogastrics lacking functional rumen microbial urease systems to synthesize microbial protein",
-        "Poultry cannot swallow solid blocks",
-        "Urea causes instant blindness in pigs",
-        "Urea only dissolves at 80°C"
+        "10 m",
+        "3 m",
+        "1600 m",
+        "50 m"
       ],
       "oh": [
-        "Urea is toxic to monogastrics lacking functional rumen microbial urease systems to synthesize microbial protein",
-        "Poultry cannot swallow solid blocks",
-        "Urea causes instant blindness in pigs",
-        "Urea only dissolves at 80°C"
+        "10 m",
+        "3 m",
+        "1600 m",
+        "50 m"
       ],
-      "a": 0,
-      "ee": "Only mature ruminants with active rumen microbes can convert Non-Protein Nitrogen (NPN like urea, max 1% of concentrate / 3% of DM) into microbial amino acids.",
-      "eh": "Only mature ruminants with active rumen microbes can convert Non-Protein Nitrogen (NPN like urea, max 1% of concentrate / 3% of DM) into microbial amino acids."
+      "a": 2,
+      "ee": "IMSCS prescribes 1600 m isolation for Foundation seed and 1000 m for Certified seed of Cabbage.",
+      "eh": "पत्तागोभी में आधार बीज के लिए 1600 m और प्रमाणित बीज के लिए 1000 m पृथक्करण दूरी निर्धारित है।"
     },
     {
       "sec": "Part I · Agronomy",
@@ -270,24 +270,24 @@
       "eh": "Under IMSCS, strictly self-pollinated Wheat/Rice need only 3 m isolation (Foundation & Certified), whereas cross-pollinated Maize composites need 400 m (Foundation) and 200 m (Certified)."
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'oryzae'?",
-      "qh": "Seed Science के संदर्भ में 'oryzae' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "What is the official tag color prescribed under Indian Seed Certification for Registered Seed?",
+      "qh": "भारतीय बीज प्रमाणीकरण के अंतर्गत पंजीकृत बीज के लिए निर्धारित आधिकारिक टैग का रंग क्या है?",
       "oe": [
-        "'Essential for' expresses",
-        "Xanthomonas oryzae",
-        "Bar-eye in Drosophila results from tandem duplication of the 16A region on the X-chromosome (position effect).",
-        "National Seeds"
+        "White",
+        "Golden Yellow",
+        "Purple",
+        "Azure Blue"
       ],
       "oh": [
-        "'Essential for' expresses",
-        "Xanthomonas oryzae",
-        "Bar-eye in Drosophila results from tandem duplication of the 16A region on the X-chromosome (position effect).",
-        "National Seeds"
+        "सफेद",
+        "सुनहरा पीला",
+        "बैंगनी",
+        "आसमानी नीला"
       ],
-      "a": 1,
-      "ee": "Verified fact: oryzae — Xanthomonas oryzae",
-      "eh": "सत्यापित तथ्य: oryzae — Xanthomonas oryzae",
-      "sec": "Part I · Seed Science"
+      "a": 2,
+      "ee": "Intermediate class between Foundation and Certified seed (generally omitted in India).",
+      "eh": "पंजीकृत बीज का आधिकारिक टैग रंग बैंगनी होता है।"
     },
     {
       "sec": "Part I · Seed Science",
@@ -470,24 +470,24 @@
       "eh": "मटर में आधार बीज के लिए 10 m और प्रमाणित बीज के लिए 5 m पृथक्करण दूरी निर्धारित है।"
     },
     {
-      "sec": "Part I · Soil Science",
-      "qe": "An agricultural sprayer is marked at Rs. 3600 and sold at a discount of 5%. Find its selling price.",
-      "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 3600 है और इसे 5% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
+      "sec": "Part I · Seed Science",
+      "qe": "In three-line (CGMS) hybrid seed production of rice, what is the primary role of the B-line?",
+      "qh": "धान के त्रि-वंशक्रम (CGMS) संकर बीज उत्पादन में B-लाइन (अनुरक्षक वंशक्रम) की मुख्य भूमिका क्या है?",
       "oe": [
-        "Rs. 3460",
-        "Rs. 3390",
-        "Rs. 3575",
-        "Rs. 3420"
+        "Maintaining male sterility of the A-line",
+        "Restoring fertility in the F1 hybrid",
+        "Acting as the female parent for commercial hybrid seed",
+        "Preventing cross-pollination from foreign pollen"
       ],
       "oh": [
-        "Rs. 3460",
-        "Rs. 3390",
-        "Rs. 3575",
-        "Rs. 3420"
+        "A-लाइन की नर बंध्यता को बनाए रखना",
+        "F1 संकर में उर्वरता पुनर्स्थापित करना",
+        "व्यावसायिक संकर बीज के लिए मादा जनक के रूप में कार्य करना",
+        "बाहरी पराग से पर-परागण को रोकना"
       ],
-      "a": 3,
-      "ee": "SP = MP × (100 − 5)/100 = 3600 × 95/100 = Rs. 3420.",
-      "eh": "विक्रय मूल्य = 3600 × 95/100 = Rs. 3420।"
+      "a": 0,
+      "ee": "The B-line (maintainer line) is isogenic to the A-line except it possesses normal fertile cytoplasm; crossing A x B produces male-sterile A-line seed for the next cycle.",
+      "eh": "B-लाइन (अनुरक्षक) A-लाइन के समजीनी होती है पर इसमें सामान्य उर्वर कोशिकाद्रव्य होता है; A x B संकरण से अगले चक्र हेतु नर-बंध्य A-लाइन बीज मिलता है।"
     },
     {
       "sec": "Part I · Seed Science",

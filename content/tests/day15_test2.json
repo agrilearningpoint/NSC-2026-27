@@ -10,24 +10,24 @@
   "duration_seconds": 1200,
   "questions": [
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "[Quant — DI] Data (SHG Credit Linkage across 4 Blocks in a District, in ₹ Lakh): Block A: 120 SHGs, Avg Loan = ₹2.5 Lakh | Block B: 100 SHGs, Avg Loan = ₹3.0 Lakh | Block C: 80 SHGs, Avg Loan = ₹2.0 Lakh | Block D: 150 SHGs, Avg Loan = ₹2.0 Lakh.\n\nWhat is the total number of SHGs credit-linked across all four blocks?",
-      "qh": "[Quant — DI] Data (SHG Credit Linkage across 4 Blocks in a District, in ₹ Lakh): Block A: 120 SHGs, Avg Loan = ₹2.5 Lakh | Block B: 100 SHGs, Avg Loan = ₹3.0 Lakh | Block C: 80 SHGs, Avg Loan = ₹2.0 Lakh | Block D: 150 SHGs, Avg Loan = ₹2.0 Lakh.\n\nWhat is the total number of SHGs credit-linked across all four blocks?",
+      "qe": "Which countries form the original core members of BRICS (established in 2009 with South Africa joining in 2010)?",
+      "qh": "BRICS के मूल पाँच सदस्य देश कौन से हैं?",
       "oe": [
-        "420",
-        "440",
-        "450",
-        "480"
+        "Brazil, Russia, India, China, South Africa",
+        "Brazil, Romania, India, Canada, Spain",
+        "Britain, Russia, Indonesia, China, Singapore",
+        "Belgium, Russia, Italy, China, Sweden"
       ],
       "oh": [
-        "420",
-        "440",
-        "450",
-        "480"
+        "ब्राजील, रूस, भारत, चीन, दक्षिण अफ्रीका",
+        "ब्राजील, रोमानिया, भारत, कनाडा, स्पेन",
+        "ब्रिटेन, रूस, इंडोनेशिया, चीन, सिंगापुर",
+        "बेल्जियम, रूस, इटली, चीन, स्वीडन"
       ],
-      "a": 2,
-      "ee": "Total SHGs = 120 (A) + 100 (B) + 80 (C) + 150 (D) = 450 SHGs.",
-      "eh": "Total SHGs = 120 (A) + 100 (B) + 80 (C) + 150 (D) = 450 SHGs."
+      "a": 0,
+      "ee": "BRIC began in 2009 with Brazil, Russia, India, and China; South Africa joined in 2010 to form BRICS.",
+      "eh": "BRIC की शुरुआत 2009 में ब्राजील, रूस, भारत व चीन से हुई; 2010 में दक्षिण अफ्रीका जुड़ने से यह BRICS बना।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
       "sec": "Part II · Agri Current Affairs",
@@ -70,23 +70,23 @@
       "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Agriculture & Seed Science, which statement accurately describes 'Half-chord = 12 cm. By Pythagoras'?",
-      "qh": "Agriculture & Seed Science के संदर्भ में 'Half-chord = 12 cm. By Pythagoras' के लिए कौन-सा कथन सही है?",
+      "qe": "Which two neighboring countries share open-border cultural ties and use the Rupee/Ngultrum currencies with India?",
+      "qh": "भारत के किन दो पड़ोसी देशों की सीमा पर मुक्त आवागमन व्यवस्था है और जिनकी राजधानियाँ काठमांडू व थिम्फू हैं?",
       "oe": [
-        "Solar radiation",
-        "r = √(12² + 5²) = √(144 + 25) = 13 cm.  •",
-        "Equal rainfall  |  Isobar: Equal atmospheric pressure  |",
-        "Cytokinin → Undifferentiated"
+        "Nepal and Bhutan",
+        "Sri Lanka and Maldives",
+        "Myanmar and Thailand",
+        "China and Pakistan"
       ],
       "oh": [
-        "Solar radiation",
-        "r = √(12² + 5²) = √(144 + 25) = 13 cm.  •",
-        "Equal rainfall  |  Isobar: Equal atmospheric pressure  |",
-        "Cytokinin → Undifferentiated"
+        "नेपाल और भूटान",
+        "श्रीलंका और मालदीव",
+        "म्यांमार और थाईलैंड",
+        "चीन और पाकिस्तान"
       ],
-      "a": 1,
-      "ee": "Verified fact: Half-chord = 12 cm. By Pythagoras — r = √(12² + 5²) = √(144 + 25) = 13 cm.  •",
-      "eh": "सत्यापित तथ्य: Half-chord = 12 cm. By Pythagoras — r = √(12² + 5²) = √(144 + 25) = 13 cm.  •",
+      "a": 0,
+      "ee": "Nepal (capital Kathmandu, ~1,751 km border) and Bhutan (capital Thimphu, ~699 km border) share open borders with India.",
+      "eh": "नेपाल (काठमांडू, ~1,751 किमी सीमा) और भूटान (थिम्फू, ~699 किमी सीमा) भारत के साथ मुक्त सीमा साझा करते हैं।",
       "sec": "Part II · Static GK"
     },
     {
@@ -150,24 +150,24 @@
       "sec": "Part II · Reasoning"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "[English — Error Spotting] Identify the segment containing a grammatical error: 'Despite of heavy unseasonal rain (A) / across western Maharashtra, (B) / pomegranate exports stayed resilient (C) / during the third quarter. (D) / No Error (E)'",
-      "qh": "[English — Error Spotting] Identify the segment containing a grammatical error: 'Despite of heavy unseasonal rain (A) / across western Maharashtra, (B) / pomegranate exports stayed resilient (C) / during the third quarter. (D) / No Error (E)'",
+      "qe": "PM-KISAN Samman Nidhi provides eligible landholding farmer families an annual income support of:",
+      "qh": "PM-KISAN सम्मान निधि योजना के तहत पात्र किसान परिवारों को प्रति वर्ष कितनी आर्थिक सहायता दी जाती है?",
       "oe": [
-        "Segment A",
-        "Segment C",
-        "Segment D",
-        "No Error (E)"
+        "Rs. 6,000 in three equal instalments",
+        "Rs. 12,000 in four instalments",
+        "Rs. 3,000 in one instalment",
+        "Rs. 10,000 in two instalments"
       ],
       "oh": [
-        "Segment A",
-        "Segment C",
-        "Segment D",
-        "No Error (E)"
+        "तीन समान किस्तों में ₹6,000",
+        "चार किस्तों में ₹12,000",
+        "एक किस्त में ₹3,000",
+        "दो किस्तों में ₹10,000"
       ],
       "a": 0,
-      "ee": "'Despite' is never followed by 'of' (use either 'Despite heavy...' or 'In spite of heavy...').",
-      "eh": "'Despite' is never followed by 'of' (use either 'Despite heavy...' or 'In spite of heavy...')."
+      "ee": "PM-KISAN transfers Rs. 6,000 per year directly into farmers' bank accounts in three instalments of Rs. 2,000 every four months.",
+      "eh": "PM-KISAN के अंतर्गत प्रति वर्ष ₹6,000 तीन किस्तों (₹2,000 प्रत्येक चार माह) में सीधे बैंक खाते में भेजे जाते हैं।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
       "qe": "Complete the number series: 10, 23, 49, 101, 205, ?",
@@ -211,43 +211,43 @@
     },
     {
       "sec": "Part II · MS Office & Computer",
-      "qe": "Decision Trees are most useful in managerial decision-making when:",
-      "qh": "Decision Trees are most useful in managerial decision-making when:",
+      "qe": "Which soil conservation agronomy measure involves ploughing, sowing, and inter-cultivating across the natural land slope along lines of equal elevation?",
+      "qh": "कौन सा सस्य मृदा संरक्षण उपाय प्राकृतिक भूमि ढलान के आर-पार समान ऊँचाई वाली रेखाओं के साथ जुताई, बुवाई और अंतरा-कृषि करने से संबंधित है?",
       "oe": [
-        "Decisions are sequential with probabilistic branches and monetary payoffs",
-        "No alternatives exist",
-        "Only emotional values matter",
-        "Group harmony is the sole goal"
+        "Subsoiling",
+        "Strip cropping",
+        "Mulch tillage",
+        "Contour farming"
       ],
       "oh": [
-        "Decisions are sequential with probabilistic branches and monetary payoffs",
-        "No alternatives exist",
-        "Only emotional values matter",
-        "Group harmony is the sole goal"
+        "सबसॉइलिंग",
+        "पट्टीदार खेती",
+        "पलवार भूपरिष्करण",
+        "समोच्च खेती (कंटूर)"
       ],
-      "a": 0,
-      "ee": "Decision trees map multi-stage sequential decisions, chance nodes (probabilities), and Expected Monetary Value (EMV).",
-      "eh": "Decision trees map multi-stage sequential decisions, chance nodes (probabilities), and Expected Monetary Value (EMV)."
+      "a": 3,
+      "ee": "Contour farming creates miniature ridges/furrows perpendicular to slope, slowing runoff velocity, increasing infiltration, and reducing erosion up to 50% on gentle slopes.",
+      "eh": "समोच्च खेती (Contour farming) ढलान के आर-पार समान ऊँचाई पर जुताई कर अपवाह वेग घटाती है और अपरदन ~50% कम करती है।"
     },
     {
       "sec": "Part II · Agri Current Affairs",
-      "qe": "[English] Identify the error: 'Each of the district managers (A) / were instructed to audit (B) / the SHG credit linkages (C) / before Friday evening. (D) / No Error (E)'",
-      "qh": "[English] Identify the error: 'Each of the district managers (A) / were instructed to audit (B) / the SHG credit linkages (C) / before Friday evening. (D) / No Error (E)'",
+      "qe": "Consider the following statements regarding High-Density Planting (HDP) in fruit orchards:\n1. Dwarfing rootstocks such as M-9 in apple and Vellaikolamban in mango are used to restrict canopy vigor.\n2. Amrapali mango (Dashehari × Neelum) is suited to HDP at 2.5 m × 2.5 m (1,600 plants/ha).\n3. HDP eliminates the need for pruning, training, and fertigation throughout orchard life.\nWhich of the statements given above are correct?",
+      "qh": "Consider the following statements regarding High-Density Planting (HDP) in fruit orchards:\n1. Dwarfing rootstocks such as M-9 in apple and Vellaikolamban in mango are used to restrict canopy vigor.\n2. Amrapali mango (Dashehari × Neelum) is suited to HDP at 2.5 m × 2.5 m (1,600 plants/ha).\n3. HDP eliminates the need for pruning, training, and fertigation throughout orchard life.\nWhich of the statements given above are correct?",
       "oe": [
-        "Segment A",
-        "Segment B",
-        "Segment D",
-        "No Error (E)"
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
       ],
       "oh": [
-        "Segment A",
-        "Segment B",
-        "Segment D",
-        "No Error (E)"
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
       ],
-      "a": 1,
-      "ee": "'Each of + plural noun' takes a singular verb, so 'were instructed' in Segment B must be 'was instructed'.",
-      "eh": "'Each of + plural noun' takes a singular verb, so 'were instructed' in Segment B must be 'was instructed'."
+      "a": 0,
+      "ee": "Dwarfing rootstocks (M-9, Vellaikolamban) and compact hybrids like Amrapali enable HDP, but intensive canopy management (pruning/training) and fertigation are essential.",
+      "eh": "Dwarfing rootstocks (M-9, Vellaikolamban) and compact hybrids like Amrapali enable HDP, but intensive canopy management (pruning/training) and fertigation are essential."
     },
     {
       "qe": "A farmer walks 10 m towards East, then turns and walks 24 m towards North. What is the shortest distance from the starting point?",
@@ -331,23 +331,23 @@
     },
     {
       "sec": "Part II · Agri Current Affairs",
-      "qe": "[Quant] The ratio of agricultural to non-agricultural household monthly income in a village is 13:11. If their combined average is ₹12,000, what is the agricultural household income?",
-      "qh": "[Quant] The ratio of agricultural to non-agricultural household monthly income in a village is 13:11. If their combined average is ₹12,000, what is the agricultural household income?",
+      "qe": "Which bank/agency funds NABARD's RIDF through PSL target shortfalls?",
+      "qh": "Which bank/agency funds NABARD's RIDF through PSL target shortfalls?",
       "oe": [
-        "₹12,500",
-        "₹13,000",
-        "₹13,500",
-        "₹11,500"
+        "World Bank",
+        "Commercial Banks",
+        "IMF",
+        "SEBI"
       ],
       "oh": [
-        "₹12,500",
-        "₹13,000",
-        "₹13,500",
-        "₹11,500"
+        "World Bank",
+        "Commercial Banks",
+        "IMF",
+        "SEBI"
       ],
       "a": 1,
-      "ee": "(13x + 11x)/2 = 12,000 → 12x = 12,000 → x = 1,000 → 13x = ₹13,000.",
-      "eh": "(13x + 11x)/2 = 12,000 → 12x = 12,000 → x = 1,000 → 13x = ₹13,000."
+      "ee": "Scheduled Commercial Banks deposit their Priority Sector Lending shortfalls into NABARD's RIDF.",
+      "eh": "Scheduled Commercial Banks deposit their Priority Sector Lending shortfalls into NABARD's RIDF."
     },
     {
       "qe": "The Soil Health Card (SHC) scheme in India provides farmers with crop-wise nutrient recommendations every:",
@@ -370,24 +370,24 @@
       "sec": "Part II · Agri Current Affairs"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "Which sub-sector is highlighted by Economic Survey 2025-26 as a 'bright spot' contributing approximately 33% of Agricultural GVA with production reaching 367.72 million tonnes in 2024-25 (surpassing foodgrains)?",
-      "qh": "Which sub-sector is highlighted by Economic Survey 2025-26 as a 'bright spot' contributing approximately 33% of Agricultural GVA with production reaching 367.72 million tonnes in 2024-25 (surpassing foodgrains)?",
+      "qe": "Pradhan Mantri Fasal Bima Yojana (PMFBY) sets the maximum farmer premium rate for Kharif food & oilseed crops at:",
+      "qh": "प्रधानमंत्री फसल बीमा योजना (PMFBY) के तहत खरीफ फसलों हेतु किसानों की अधिकतम प्रीमियम दर कितनी है?",
       "oe": [
-        "Plantation spices alone",
-        "Horticulture sector (up from 280.70 MT in 2013-14 to 367.72 MT in 2024-25)",
-        "Marine capture fisheries",
-        "Jute and cotton fibre crops"
+        "2.0%",
+        "1.5%",
+        "5.0%",
+        "8.0%"
       ],
       "oh": [
-        "Plantation spices alone",
-        "Horticulture sector (up from 280.70 MT in 2013-14 to 367.72 MT in 2024-25)",
-        "Marine capture fisheries",
-        "Jute and cotton fibre crops"
+        "2.0%",
+        "1.5%",
+        "5.0%",
+        "8.0%"
       ],
-      "a": 1,
-      "ee": "Horticulture accounts for ~33% of Agricultural GVA and reached 367.72 MT in 2024-25 (117.65 MT fruits, 217.80 MT vegetables, 35.29 MT other horticulture crops per PIB estimates).",
-      "eh": "Horticulture accounts for ~33% of Agricultural GVA and reached 367.72 MT in 2024-25 (117.65 MT fruits, 217.80 MT vegetables, 35.29 MT other horticulture crops per PIB estimates)."
+      "a": 0,
+      "ee": "PMFBY uniform farmer premiums: 2% for Kharif, 1.5% for Rabi, and 5% for annual commercial/horticultural crops.",
+      "eh": "PMFBY प्रीमियम दरें: खरीफ के लिए 2%, रबी के लिए 1.5%, तथा वार्षिक वाणिज्यिक/बागवानी फसलों के लिए 5% हैं।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
       "qe": "What is 16% of 1900?",

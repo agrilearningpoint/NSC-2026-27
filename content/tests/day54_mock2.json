@@ -10,27 +10,27 @@
   "duration_seconds": 5400,
   "questions": [
     {
-      "qe": "In Seed Science, which statement accurately describes 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE H'?",
-      "qh": "Seed Science के संदर्भ में 'NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE H' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "A rectangular agricultural seed plot is 45 m long and 44 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 45 मीटर और चौड़ाई 44 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "EXCEL FUNCTIONS",
-        "Mandatory for hybrid cotton, castor, musk melon, and",
-        "ICAR INSTITUTES",
-        "PM-KISAN provides"
+        "1980 sq. m",
+        "178 sq. m",
+        "2025 sq. m",
+        "1936 sq. m"
       ],
       "oh": [
-        "EXCEL FUNCTIONS",
-        "Mandatory for hybrid cotton, castor, musk melon, and",
-        "ICAR INSTITUTES",
-        "PM-KISAN provides"
+        "1980 sq. m",
+        "178 sq. m",
+        "2025 sq. m",
+        "1936 sq. m"
       ],
       "a": 0,
-      "ee": "Verified fact: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE H — EXCEL FUNCTIONS",
-      "eh": "सत्यापित तथ्य: NSC 2026-27 4-STAGE EXAM MASTERY LOOP — MIXED APTITUDE CAPSULE H — EXCEL FUNCTIONS",
-      "sec": "Part I · Seed Science"
+      "ee": "Area of rectangle = Length × Breadth = 45 × 44 = 1980 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 45 × 44 = 1980 वर्ग मीटर।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A sum of Rs. 1750 is divided between Ram and Shyam in the ratio 3 : 7. Find Ram's share.",
       "qh": "Rs. 1750 की राशि को राम और श्याम के बीच 3 : 7 के अनुपात में बाँटा जाता है। राम का हिस्सा ज्ञात कीजिए।",
       "oe": [
@@ -67,7 +67,7 @@
       "a": 1,
       "ee": "SI = (P × R × T)/100 = (4500 × 12 × 6)/100 = Rs. 3240.",
       "eh": "साधारण ब्याज = (4500 × 12 × 6)/100 = Rs. 3240।",
-      "sec": "Part I · Horticulture"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Evaluate the algebraic expression: (30 + 20)² − (30 − 20)².",
@@ -107,7 +107,7 @@
       "a": 1,
       "ee": "SI = (P × R × T)/100 = (9000 × 4 × 2)/100 = Rs. 720.",
       "eh": "साधारण ब्याज = (9000 × 4 × 2)/100 = Rs. 720।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A sum of Rs. 1200 is divided between Ram and Shyam in the ratio 3 : 7. Find Ram's share.",
@@ -127,7 +127,7 @@
       "a": 0,
       "ee": "Ram's share = (3/(3+7)) × 1200 = Rs. 360.",
       "eh": "राम का हिस्सा = (3/10) × 1200 = Rs. 360।",
-      "sec": "Part I · Entomology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Soil Science",
@@ -207,7 +207,7 @@
       "a": 3,
       "ee": "Ram's share = (2/(2+5)) × 175 = Rs. 50.",
       "eh": "राम का हिस्सा = (2/7) × 175 = Rs. 50।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "An agricultural sprayer is marked at Rs. 4400 and sold at a discount of 30%. Find its selling price.",
@@ -227,7 +227,7 @@
       "a": 1,
       "ee": "SP = MP × (100 − 30)/100 = 4400 × 70/100 = Rs. 3080.",
       "eh": "विक्रय मूल्य = 4400 × 70/100 = Rs. 3080।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 3000 and sells it at a profit of 24%. What is the selling price?",
@@ -247,10 +247,10 @@
       "a": 0,
       "ee": "SP = CP × (100 + 24)/100 = 3000 × 124/100 = Rs. 3720.",
       "eh": "SP = 3000 × 124/100 = Rs. 3720।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "An agricultural sprayer is marked at Rs. 4400 and sold at a discount of 5%. Find its selling price.",
       "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 4400 है और इसे 5% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
@@ -270,24 +270,24 @@
       "eh": "विक्रय मूल्य = 4400 × 95/100 = Rs. 4180।"
     },
     {
-      "sec": "Part I · Seed Science",
-      "qe": "In Seed Science, which statement accurately describes 'Transmits shortwave sunlight and traps longwave heat'?",
-      "qh": "Seed Science के संदर्भ में 'Transmits shortwave sunlight and traps longwave heat' के लिए कौन-सा कथन सही है?",
+      "qe": "What is the maximum permissible moisture content for safe storage of cereal seeds in ordinary cloth bags?",
+      "qh": "सामान्य कपड़े की बोरियों में अनाज के बीजों के सुरक्षित भंडारण के लिए अधिकतम अनुमन्य नमी प्रतिशत क्या है?",
       "oe": [
-        "Clear polyethylene creates a greenhouse effect by transmitting shortwave solar radiation directly to the soil surface while trapping ou",
-        "Excess CO3²⁻ and HCO3⁻ precipitate Ca2+ and Mg2+ as insoluble carbonates, increasing the relative proportion of Na+ (SAR) and inducing",
-        "SELF & CROSS-POLLI",
-        "Current Ratio = Current Assets / Current Liabilities (measures short-term liquidity); Net Capital Ratio = Total Assets / Total Liabilit"
+        "18%",
+        "6%",
+        "12%",
+        "22%"
       ],
       "oh": [
-        "Clear polyethylene creates a greenhouse effect by transmitting shortwave solar radiation directly to the soil surface while trapping ou",
-        "Excess CO3²⁻ and HCO3⁻ precipitate Ca2+ and Mg2+ as insoluble carbonates, increasing the relative proportion of Na+ (SAR) and inducing",
-        "SELF & CROSS-POLLI",
-        "Current Ratio = Current Assets / Current Liabilities (measures short-term liquidity); Net Capital Ratio = Total Assets / Total Liabilit"
+        "18%",
+        "6%",
+        "12%",
+        "22%"
       ],
-      "a": 0,
-      "ee": "Verified fact: Transmits shortwave sunlight and traps longwave heat — Clear polyethylene creates a greenhouse effect by transmitting shortwave solar radiation directly to the soil surface while trapping outgoing longwave heat and moisture.",
-      "eh": "सत्यापित तथ्य: Transmits shortwave sunlight and traps longwave heat — Clear polyethylene creates a greenhouse effect by transmitting shortwave solar radiation directly to the soil surface while trapping outgoing longwave heat and moisture."
+      "a": 2,
+      "ee": "For safe storage of cereal seeds in pervious (cloth/jute) containers, moisture content should not exceed about 12%.",
+      "eh": "सामान्य बोरियों में अनाज बीजों के सुरक्षित भंडारण हेतु नमी की मात्रा लगभग 12% से अधिक नहीं होनी चाहिए।",
+      "sec": "Part I · Seed Science"
     },
     {
       "qe": "Evaluate the algebraic expression: (14 + 4)² − (14 − 4)².",
@@ -327,7 +327,7 @@
       "a": 0,
       "ee": "SP = CP × (100 + 30)/100 = 2050 × 130/100 = Rs. 2665.",
       "eh": "SP = 2050 × 130/100 = Rs. 2665।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Find the average of the five numbers: 178, 182, 186, 190, and 194.",
@@ -347,7 +347,7 @@
       "a": 3,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 186.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 186।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 200 and sells it at a profit of 20%. What is the selling price?",
@@ -367,7 +367,7 @@
       "a": 3,
       "ee": "SP = CP × (100 + 20)/100 = 200 × 120/100 = Rs. 240.",
       "eh": "SP = 200 × 120/100 = Rs. 240।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 200 and sells it at a profit of 8%. What is the selling price?",
@@ -387,7 +387,7 @@
       "a": 2,
       "ee": "SP = CP × (100 + 8)/100 = 200 × 108/100 = Rs. 216.",
       "eh": "SP = 200 × 108/100 = Rs. 216।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Evaluate the algebraic expression: (45 + 26)² − (45 − 26)².",
@@ -427,7 +427,7 @@
       "a": 1,
       "ee": "SI = (P × R × T)/100 = (15000 × 15 × 4)/100 = Rs. 9000.",
       "eh": "साधारण ब्याज = (15000 × 15 × 4)/100 = Rs. 9000।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 19 m long and 18 m wide. What is its area (in sq. m)?",
@@ -487,7 +487,7 @@
       "a": 0,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 193.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 193।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 2200 and sells it at a profit of 20%. What is the selling price?",
@@ -507,7 +507,7 @@
       "a": 0,
       "ee": "SP = CP × (100 + 20)/100 = 2200 × 120/100 = Rs. 2640.",
       "eh": "SP = 2200 × 120/100 = Rs. 2640।",
-      "sec": "Part I · Plant Physiology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Which type of drought occurs when annual rainfall is below 75% of normal?",
@@ -547,27 +547,27 @@
       "a": 2,
       "ee": "SI = (P × R × T)/100 = (12000 × 5 × 6)/100 = Rs. 3600.",
       "eh": "साधारण ब्याज = (12000 × 5 × 6)/100 = Rs. 3600।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Agronomy, which statement accurately describes 'Ratna and Arka Anmol'?",
-      "qh": "Agronomy के संदर्भ में 'Ratna and Arka Anmol' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agronomy",
+      "qe": "What is 35% of 3100?",
+      "qh": "3100 का 35% कितना होगा?",
       "oe": [
-        "Consecutive differences",
-        "Xanthomonas oryzae",
-        "Test cross (F1 × homozygous recessive) verifies heterozygosity and linkage; Backcross is F1 × either parent.",
-        "Ratna (Neelum × Alphonso), Arka Anmol (Alphonso × Janardhan Pasand), and Arka Puneet (Alphonso × Banganapalli) are free from spongy tis"
+        "1065",
+        "1100",
+        "1085",
+        "1120"
       ],
       "oh": [
-        "Consecutive differences",
-        "Xanthomonas oryzae",
-        "Test cross (F1 × homozygous recessive) verifies heterozygosity and linkage; Backcross is F1 × either parent.",
-        "Ratna (Neelum × Alphonso), Arka Anmol (Alphonso × Janardhan Pasand), and Arka Puneet (Alphonso × Banganapalli) are free from spongy tis"
+        "1065",
+        "1100",
+        "1085",
+        "1120"
       ],
-      "a": 3,
-      "ee": "Verified fact: Ratna and Arka Anmol — Ratna (Neelum × Alphonso), Arka Anmol (Alphonso × Janardhan Pasand), and Arka Puneet (Alphonso × Banganapalli) are free from spongy tissue.",
-      "eh": "सत्यापित तथ्य: Ratna and Arka Anmol — Ratna (Neelum × Alphonso), Arka Anmol (Alphonso × Janardhan Pasand), and Arka Puneet (Alphonso × Banganapalli) are free from spongy tissue.",
-      "sec": "Part I · Agronomy"
+      "a": 2,
+      "ee": "35% of 3100 = (35/100) × 3100 = 1085.",
+      "eh": "3100 × 35/100 = 1085।"
     },
     {
       "qe": "What is 65% of 900?",
@@ -630,7 +630,7 @@
       "eh": "Low O2 (1–3%) and elevated CO2 (2–5%) at near-freezing temperatures suppress aerobic respiration and ethylene action without triggering anaerobic fermentation."
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "An agricultural sprayer is marked at Rs. 3300 and sold at a discount of 12%. Find its selling price.",
       "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 3300 है और इसे 12% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
@@ -687,7 +687,7 @@
       "a": 3,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 16.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 16।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A sum of Rs. 1330 is divided between Ram and Shyam in the ratio 2 : 5. Find Ram's share.",
@@ -707,10 +707,10 @@
       "a": 2,
       "ee": "Ram's share = (2/(2+5)) × 1330 = Rs. 380.",
       "eh": "राम का हिस्सा = (2/7) × 1330 = Rs. 380।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "sec": "Part I · Genetics & Breeding",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A grain merchant buys a seed lot for Rs. 3200 and sells it at a profit of 40%. What is the selling price?",
       "qh": "एक बीज व्यापारी Rs. 3200 में बीज खरीदकर 40% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
@@ -747,7 +747,7 @@
       "a": 0,
       "ee": "A = 12500 × (1 + 10/100)^2 = Rs. 15125; CI = A − P = Rs. 2625.",
       "eh": "मिश्रधन = Rs. 15125; चक्रवृद्धि ब्याज = 15125 − 12500 = Rs. 2625।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 61 m long and 37 m wide. What is its area (in sq. m)?",
@@ -870,24 +870,24 @@
       "eh": "Madhya Pradesh ranks 1st in total forest area."
     },
     {
-      "qe": "In Agri Econ / Ext / Engg, which statement accurately describes 'Indole-3-butyric acid'?",
-      "qh": "Agri Econ / Ext / Engg के संदर्भ में 'Indole-3-butyric acid' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Agri Econ / Ext / Engg",
+      "qe": "Which single micronutrient increases in plant availability as soil pH rises from acidic (5.0) to mildly alkaline (7.5), opposite to Fe, Mn, Zn, and Cu?",
+      "qh": "कौन सा एकमात्र सूक्ष्म पोषक तत्व मृदा pH के अम्लीय (5.0) से हल्का क्षारीय (7.5) होने पर अधिक उपलब्ध होता है, जो Fe, Mn, Zn व Cu के विपरीत है?",
       "oe": [
-        "Mendel studied 7 contrasting traits in Pisum sativum (2n = 14, haploid n = 7; located on 4 different chromosomes: 1, 4, 5, and 7).",
-        "For variety purification (maintenance breeding), mass selection removes off-types and bulks phenotypically true-to-type plants without ",
-        "IBA (Indole-3-butyric acid) is the most effective rooting hormone because it resists enzymatic degradation by IAA oxidase and remains l",
-        "For shallow-rooted arable crops, soil is sampled at 0–15 cm (plough layer); for deep-rooted crops like sugarcane/cotton 0–30 cm; for or"
+        "Boron",
+        "Manganese",
+        "Copper",
+        "Molybdenum"
       ],
       "oh": [
-        "Mendel studied 7 contrasting traits in Pisum sativum (2n = 14, haploid n = 7; located on 4 different chromosomes: 1, 4, 5, and 7).",
-        "For variety purification (maintenance breeding), mass selection removes off-types and bulks phenotypically true-to-type plants without ",
-        "IBA (Indole-3-butyric acid) is the most effective rooting hormone because it resists enzymatic degradation by IAA oxidase and remains l",
-        "For shallow-rooted arable crops, soil is sampled at 0–15 cm (plough layer); for deep-rooted crops like sugarcane/cotton 0–30 cm; for or"
+        "बोरॉन",
+        "मैंगनीज",
+        "कॉपर",
+        "मोलिब्डेनम"
       ],
-      "a": 2,
-      "ee": "Verified fact: Indole-3-butyric acid — IBA (Indole-3-butyric acid) is the most effective rooting hormone because it resists enzymatic degradation by IAA oxidase and remains localized at the cut base.",
-      "eh": "सत्यापित तथ्य: Indole-3-butyric acid — IBA (Indole-3-butyric acid) is the most effective rooting hormone because it resists enzymatic degradation by IAA oxidase and remains localized at the cut base.",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "a": 3,
+      "ee": "Molybdenum exists as the molybdate anion (MoO4²⁻), which is strongly adsorbed by Fe/Al oxides at low pH and becomes more soluble as pH increases.",
+      "eh": "मोलिब्डेनम (MoO4²⁻) अम्लीय मृदा में Fe/Al ऑक्साइड से बंध जाता है और pH बढ़ने (चूना डालने) पर इसकी उपलब्धता बढ़ती है।"
     },
     {
       "qe": "What is the unit digit of (7)^44?",
@@ -931,23 +931,23 @@
     },
     {
       "sec": "Part I · Seed Science",
-      "qe": "In ruminant feed conservation, what is the critical moisture range and anaerobic microbial fermentation principle required to make high-quality 'Silage' vs. 'Hay'?",
-      "qh": "In ruminant feed conservation, what is the critical moisture range and anaerobic microbial fermentation principle required to make high-quality 'Silage' vs. 'Hay'?",
+      "qe": "Which state is India's LEADING overall fish-producing state (and #1 in inland aquaculture), whereas Gujarat leads in marine fish landings?",
+      "qh": "Which state is India's LEADING overall fish-producing state (and #1 in inland aquaculture), whereas Gujarat leads in marine fish landings?",
       "oe": [
-        "Silage: 65–70% moisture (anaerobic lactic acid fermentation, pH 3.8–4.2) | Hay: <15% moisture (sun-dried)",
-        "Silage: <10% moisture | Hay: 75% moisture",
-        "Silage: Aerobic alkaline fermentation (pH 9.0) | Hay: 50% moisture",
-        "Both require 40% moisture in open sunlight"
+        "Andhra Pradesh (#1 Total & Inland) | Gujarat (#1 Marine)",
+        "Punjab (#1 Total) | Rajasthan (#1 Marine)",
+        "Kerala (#1 Total & Inland) | Bihar (#1 Marine)",
+        "Maharashtra (#1 Inland) | Uttar Pradesh (#1 Marine)"
       ],
       "oh": [
-        "Silage: 65–70% moisture (anaerobic lactic acid fermentation, pH 3.8–4.2) | Hay: <15% moisture (sun-dried)",
-        "Silage: <10% moisture | Hay: 75% moisture",
-        "Silage: Aerobic alkaline fermentation (pH 9.0) | Hay: 50% moisture",
-        "Both require 40% moisture in open sunlight"
+        "Andhra Pradesh (#1 Total & Inland) | Gujarat (#1 Marine)",
+        "Punjab (#1 Total) | Rajasthan (#1 Marine)",
+        "Kerala (#1 Total & Inland) | Bihar (#1 Marine)",
+        "Maharashtra (#1 Inland) | Uttar Pradesh (#1 Marine)"
       ],
       "a": 0,
-      "ee": "Silage preserves green carbohydrate-rich crops (maize, sorghum, oats) anaerobically via Lactobacillus producing lactic acid (pH 3.8–4.2) at 65–70% moisture. Hay is dried to <15% moisture (best from thin-stemmed legumes like berseem/lucerne).",
-      "eh": "Silage preserves green carbohydrate-rich crops (maize, sorghum, oats) anaerobically via Lactobacillus producing lactic acid (pH 3.8–4.2) at 65–70% moisture. Hay is dried to <15% moisture (best from thin-stemmed legumes like berseem/lucerne)."
+      "ee": "Andhra Pradesh dominates India's total & inland fish/shrimp output (followed by West Bengal); Gujarat leads marine landings (followed by Tamil Nadu/Kerala/Maharashtra).",
+      "eh": "Andhra Pradesh dominates India's total & inland fish/shrimp output (followed by West Bengal); Gujarat leads marine landings (followed by Tamil Nadu/Kerala/Maharashtra)."
     },
     {
       "qe": "Find the Simple Interest on Rs. 8000 at 8% per annum for 4 years.",
@@ -967,7 +967,7 @@
       "a": 3,
       "ee": "SI = (P × R × T)/100 = (8000 × 8 × 4)/100 = Rs. 2560.",
       "eh": "साधारण ब्याज = (8000 × 8 × 4)/100 = Rs. 2560।",
-      "sec": "Part I · Horticulture"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A sum of Rs. 2240 is divided between Ram and Shyam in the ratio 5 : 9. Find Ram's share.",
@@ -987,7 +987,7 @@
       "a": 1,
       "ee": "Ram's share = (5/(5+9)) × 2240 = Rs. 800.",
       "eh": "राम का हिस्सा = (5/14) × 2240 = Rs. 800।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "Evaluate the algebraic expression: (40 + 19)² − (40 − 19)².",
@@ -1070,7 +1070,7 @@
       "eh": "2600 × 55/100 = 1430।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "An agricultural sprayer is marked at Rs. 1100 and sold at a discount of 5%. Find its selling price.",
       "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 1100 है और इसे 5% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
@@ -1147,7 +1147,7 @@
       "a": 2,
       "ee": "SI = (P × R × T)/100 = (13500 × 10 × 4)/100 = Rs. 5400.",
       "eh": "साधारण ब्याज = (13500 × 10 × 4)/100 = Rs. 5400।",
-      "sec": "Part I · Plant Physiology"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -1187,7 +1187,7 @@
       "a": 2,
       "ee": "Ram's share = (3/(3+7)) × 2000 = Rs. 600.",
       "eh": "राम का हिस्सा = (3/10) × 2000 = Rs. 600।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A rectangular agricultural seed plot is 16 m long and 47 m wide. What is its area (in sq. m)?",
@@ -1247,7 +1247,7 @@
       "a": 3,
       "ee": "Ram's share = (3/(3+8)) × 935 = Rs. 255.",
       "eh": "राम का हिस्सा = (3/11) × 935 = Rs. 255।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Agronomy",
@@ -1270,7 +1270,7 @@
       "eh": "SRI का विकास 1980 के दशक में मेडागास्कर में फादर हेनरी डी लौलानी द्वारा किया गया।"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "An agricultural sprayer is marked at Rs. 600 and sold at a discount of 5%. Find its selling price.",
       "qh": "एक कृषि स्प्रेयर का अंकित मूल्य Rs. 600 है और इसे 5% की छूट पर बेचा जाता है। विक्रय मूल्य क्या है?",
       "oe": [
@@ -1307,7 +1307,7 @@
       "a": 1,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 244.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 244।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "A grain merchant buys a seed lot for Rs. 3800 and sells it at a profit of 5%. What is the selling price?",
@@ -1327,27 +1327,27 @@
       "a": 0,
       "ee": "SP = CP × (100 + 5)/100 = 3800 × 105/100 = Rs. 3990.",
       "eh": "SP = 3800 × 105/100 = Rs. 3990।",
-      "sec": "Part I · Genetics & Breeding"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
-      "qe": "In Seed Science, which statement accurately describes 'Kusum; Aghani & Jethwi'?",
-      "qh": "Seed Science के संदर्भ में 'Kusum; Aghani & Jethwi' के लिए कौन-सा कथन सही है?",
+      "sec": "Part I · Seed Science",
+      "qe": "Tag colour for Breeder Seed in India is:",
+      "qh": "Tag colour for Breeder Seed in India is:",
       "oe": [
-        "UN declared 2023 as",
-        "Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superior lac, and has two crops: Aghani and Jethwi. Rangeeni ",
-        "Particle density",
-        "Drip irrigation"
+        "White",
+        "Azur Blue",
+        "Golden Yellow",
+        "Purple"
       ],
       "oh": [
-        "UN declared 2023 as",
-        "Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superior lac, and has two crops: Aghani and Jethwi. Rangeeni ",
-        "Particle density",
-        "Drip irrigation"
+        "White",
+        "Azur Blue",
+        "Golden Yellow",
+        "Purple"
       ],
-      "a": 1,
-      "ee": "Verified fact: Kusum; Aghani & Jethwi — Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superior lac, and has two crops: Aghani and Jethwi. Rangeeni strain grows on Palas/Ber with Baisakhi and Katki crops.",
-      "eh": "सत्यापित तथ्य: Kusum; Aghani & Jethwi — Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superior lac, and has two crops: Aghani and Jethwi. Rangeeni strain grows on Palas/Ber with Baisakhi and Katki crops.",
-      "sec": "Part I · Seed Science"
+      "a": 2,
+      "ee": "Breeder = Golden Yellow; Foundation = White; Certified = Azur Blue; TL = Opal Green.",
+      "eh": "Breeder = Golden Yellow; Foundation = White; Certified = Azur Blue; TL = Opal Green."
     },
     {
       "qe": "Find the average of the five numbers: 70, 75, 80, 85, and 90.",
@@ -1367,7 +1367,7 @@
       "a": 1,
       "ee": "For an arithmetic progression of 5 terms, Average = middle term = 80.",
       "eh": "समानांतर श्रेणी के 5 पदों का औसत = मध्य पद = 80।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Entomology",
@@ -1407,7 +1407,7 @@
       "a": 2,
       "ee": "SI = (P × R × T)/100 = (15000 × 10 × 4)/100 = Rs. 6000.",
       "eh": "साधारण ब्याज = (15000 × 10 × 4)/100 = Rs. 6000।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "In a certain code language, 'JUTES' is coded as 'NYXIW'. How will 'MAIZE' be coded in the same language?",
@@ -1851,23 +1851,23 @@
     },
     {
       "sec": "Part II · Static GK",
-      "qe": "[English — Antonym] Choose the best antonym of 'CANDID':",
-      "qh": "[English — Antonym] Choose the best antonym of 'CANDID':",
+      "qe": "Which of the following is NOT one of the 17 United Nations Sustainable Development Goals (SDGs, 2015–2030)?",
+      "qh": "Which of the following is NOT one of the 17 United Nations Sustainable Development Goals (SDGs, 2015–2030)?",
       "oe": [
-        "Frank",
-        "Blunt",
-        "Evasive / Deceptive",
-        "Forthright"
+        "SDG 1: No Poverty & SDG 2: Zero Hunger",
+        "SDG 13: Climate Action & SDG 15: Life on Land",
+        "SDG 18: Mandatory Universal Cryptocurrency Adoption",
+        "SDG 17: Partnerships for the Goals"
       ],
       "oh": [
-        "Frank",
-        "Blunt",
-        "Evasive / Deceptive",
-        "Forthright"
+        "SDG 1: No Poverty & SDG 2: Zero Hunger",
+        "SDG 13: Climate Action & SDG 15: Life on Land",
+        "SDG 18: Mandatory Universal Cryptocurrency Adoption",
+        "SDG 17: Partnerships for the Goals"
       ],
       "a": 2,
-      "ee": "'Candid' means truthful and straightforward; its opposite is 'Evasive / Deceptive'.",
-      "eh": "'Candid' means truthful and straightforward; its opposite is 'Evasive / Deceptive'."
+      "ee": "There are exactly 17 UN SDGs (2015–2030); there is no SDG 18 on cryptocurrency.",
+      "eh": "There are exactly 17 UN SDGs (2015–2030); there is no SDG 18 on cryptocurrency."
     },
     {
       "qe": "When is World Environment Day observed every year?",
@@ -1890,44 +1890,44 @@
       "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Static GK",
-      "qe": "Following the creation of the dedicated Ministry of Cooperation (July 2021 — 'Sahkar-se-Samriddhi'), which THREE new National-Level Multi-State Cooperative Societies were established in 2023 to transform farmer exports, organic marketing, and certified seed production?",
-      "qh": "Following the creation of the dedicated Ministry of Cooperation (July 2021 — 'Sahkar-se-Samriddhi'), which THREE new National-Level Multi-State Cooperative Societies were established in 2023 to transform farmer exports, organic marketing, and certified seed production?",
+      "qe": "Find the Simple Interest on Rs. 10000 at 8% per annum for 4 years.",
+      "qh": "Rs. 10000 पर 8% वार्षिक ब्याज की दर से 4 वर्षों का साधारण ब्याज (SI) ज्ञात कीजिए।",
       "oe": [
-        "NAFED, IFFCO, and KRIBHCO",
-        "NCEL (National Cooperative Exports Ltd), NCOL (National Cooperative Organics Ltd — 'Bharat Organics'), and BBSSL (Bharatiya Beej Sahkari Samiti Ltd)",
-        "SFAC, APEDA, and MPEDA",
-        "NCDC, NDDB, and NABARD"
+        "Rs. 3200",
+        "Rs. 3150",
+        "Rs. 3320",
+        "Rs. 4000"
       ],
       "oh": [
-        "NAFED, IFFCO, and KRIBHCO",
-        "NCEL (National Cooperative Exports Ltd), NCOL (National Cooperative Organics Ltd — 'Bharat Organics'), and BBSSL (Bharatiya Beej Sahkari Samiti Ltd)",
-        "SFAC, APEDA, and MPEDA",
-        "NCDC, NDDB, and NABARD"
+        "Rs. 3200",
+        "Rs. 3150",
+        "Rs. 3320",
+        "Rs. 4000"
       ],
-      "a": 1,
-      "ee": "NCEL (exports), NCOL (organic products under 'Bharat Organics' brand), and BBSSL (quality certified seeds under 'Bharat Beej') were registered under MSCS Act, 2002 to link village PACS to national/global value chains.",
-      "eh": "NCEL (exports), NCOL (organic products under 'Bharat Organics' brand), and BBSSL (quality certified seeds under 'Bharat Beej') were registered under MSCS Act, 2002 to link village PACS to national/global value chains."
+      "a": 0,
+      "ee": "SI = (P × R × T)/100 = (10000 × 8 × 4)/100 = Rs. 3200.",
+      "eh": "साधारण ब्याज = (10000 × 8 × 4)/100 = Rs. 3200।",
+      "sec": "Part II · Static GK"
     },
     {
-      "sec": "Part II · Agri Current Affairs",
-      "qe": "[ESI] What is the structural difference between 'Cost-Push Inflation' and 'Demand-Pull Inflation'?",
-      "qh": "[ESI] What is the structural difference between 'Cost-Push Inflation' and 'Demand-Pull Inflation'?",
+      "qe": "A rectangular agricultural seed plot is 84 m long and 41 m wide. What is its area (in sq. m)?",
+      "qh": "एक आयताकार बीज भूखंड की लंबाई 84 मीटर और चौड़ाई 41 मीटर है। इसका क्षेत्रफल (वर्ग मीटर में) क्या है?",
       "oe": [
-        "Cost-Push arises from excess aggregate demand; Demand-Pull arises from rising crude oil prices",
-        "Cost-Push stems from supply-side input/wage/commodity shocks shifting AS left; Demand-Pull stems from excess aggregate demand shifting AD right",
-        "Both occur only during economic deflation",
-        "Demand-Pull occurs only in agricultural commodities"
+        "3403 sq. m",
+        "3444 sq. m",
+        "250 sq. m",
+        "3528 sq. m"
       ],
       "oh": [
-        "Cost-Push arises from excess aggregate demand; Demand-Pull arises from rising crude oil prices",
-        "Cost-Push stems from supply-side input/wage/commodity shocks shifting AS left; Demand-Pull stems from excess aggregate demand shifting AD right",
-        "Both occur only during economic deflation",
-        "Demand-Pull occurs only in agricultural commodities"
+        "3403 sq. m",
+        "3444 sq. m",
+        "250 sq. m",
+        "3528 sq. m"
       ],
       "a": 1,
-      "ee": "Cost-push inflation originates from higher production/supply costs (energy, wages, crop failures), whereas demand-pull reflects too much spending chasing limited output.",
-      "eh": "Cost-push inflation originates from higher production/supply costs (energy, wages, crop failures), whereas demand-pull reflects too much spending chasing limited output."
+      "ee": "Area of rectangle = Length × Breadth = 84 × 41 = 3444 sq. m.",
+      "eh": "आयत का क्षेत्रफल = 84 × 41 = 3444 वर्ग मीटर।",
+      "sec": "Part II · Agri Current Affairs"
     },
     {
       "qe": "What is 18% of 3300?",

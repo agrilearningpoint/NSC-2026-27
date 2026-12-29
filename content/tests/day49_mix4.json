@@ -50,7 +50,7 @@
       "sec": "Part I · Agri Econ / Ext / Engg"
     },
     {
-      "sec": "Part I · Seed Science",
+      "sec": "Part II · Quantitative Aptitude",
       "qe": "A grain merchant buys a seed lot for Rs. 3700 and sells it at a profit of 25%. What is the selling price?",
       "qh": "एक बीज व्यापारी Rs. 3700 में बीज खरीदकर 25% लाभ पर बेचता है। विक्रय मूल्य (SP) क्या होगा?",
       "oe": [
@@ -127,7 +127,7 @@
       "a": 3,
       "ee": "Ram's share = (3/(3+8)) × 2585 = Rs. 705.",
       "eh": "राम का हिस्सा = (3/11) × 2585 = Rs. 705।",
-      "sec": "Part I · Agri Econ / Ext / Engg"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "qe": "What is 65% of 2500?",
@@ -167,7 +167,7 @@
       "a": 1,
       "ee": "SP = CP × (100 + 15)/100 = 2500 × 115/100 = Rs. 2875.",
       "eh": "SP = 2500 × 115/100 = Rs. 2875।",
-      "sec": "Part I · Agronomy"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Horticulture",
@@ -207,7 +207,7 @@
       "a": 3,
       "ee": "SI = (P × R × T)/100 = (14000 × 12 × 4)/100 = Rs. 6720.",
       "eh": "साधारण ब्याज = (14000 × 12 × 4)/100 = Rs. 6720।",
-      "sec": "Part I · Seed Science"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Seed Science",
@@ -247,7 +247,7 @@
       "a": 3,
       "ee": "SI = (P × R × T)/100 = (7000 × 4 × 5)/100 = Rs. 1400.",
       "eh": "साधारण ब्याज = (7000 × 4 × 5)/100 = Rs. 1400।",
-      "sec": "Part I · Genetics & Breeding"
+      "sec": "Part II · Quantitative Aptitude"
     },
     {
       "sec": "Part I · Agronomy",
@@ -314,10 +314,10 @@
       "qe": "Under the Government of India's Nutrient Based Subsidy (NBS) policy, which of the following statements accurately reflects its operational scope?",
       "qh": "Under the Government of India's Nutrient Based Subsidy (NBS) policy, which of the following statements accurately reflects its operational scope?",
       "oe": [
-        "Urea is covered under NBS with market-determined MRP.",
-        "All phosphatic and potassic (P&K) fertilizers receive fixed per-kg nutrient subsidies.",
-        "NBS applies strictly to organic manures and biofertilizers only.",
-        "NBS guarantees a fixed retail price of Rs 242 per 45 kg bag for DAP."
+        "Urea is covered under NBS with market MRP.",
+        "P&K fertilizers get fixed per-kg nutrient subsidy.",
+        "NBS applies strictly to organic manures only.",
+        "NBS fixes DAP retail price at Rs 242 per bag."
       ],
       "oh": [
         "Urea is covered under NBS with market-determined MRP.",

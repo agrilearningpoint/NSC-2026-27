@@ -314,10 +314,10 @@
       "qe": "In a three-line CGMS hybrid seed production system, what is the genetic constitution and role of the B-line?",
       "qh": "तीन-लाइन CGMS संकर बीज उत्पादन प्रणाली में B-लाइन की आनुवंशिक संरचना और भूमिका क्या होती है?",
       "oe": [
-        "Sterile cytoplasm with recessive nuclear genes (S rfrf); used as female parent",
-        "Fertile cytoplasm with dominant nuclear genes (N RfRf); used to restore fertility in F1",
-        "Fertile cytoplasm with recessive nuclear genes (N rfrf); isogenic maintainer line for the A-line",
-        "Sterile cytoplasm with dominant nuclear genes (S RfRf); used as tester line"
+        "Sterile cytoplasm, recessive nuclear (S rfrf); female",
+        "Fertile cytoplasm, dominant nuclear (N RfRf); restorer",
+        "Fertile cytoplasm, recessive nuclear (N rfrf); maintainer",
+        "Sterile cytoplasm, dominant nuclear (S RfRf); tester"
       ],
       "oh": [
         "बंध्य कोशिकाद्रव्य व अप्रभावी केंद्रक जीन (S rfrf); मादा जनक के रूप में",

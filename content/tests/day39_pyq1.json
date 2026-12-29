@@ -974,10 +974,10 @@
       "qe": "In farm project appraisal for an irrigation or orchard investment financed by NABARD, which of the following criteria indicates an economically VIABLE project?",
       "qh": "In farm project appraisal for an irrigation or orchard investment financed by NABARD, which of the following criteria indicates an economically VIABLE project?",
       "oe": [
-        "Net Present Value (NPV) < 0, Benefit-Cost Ratio (BCR) < 1, and IRR < Opportunity Cost of Capital",
-        "Net Present Value (NPV) > 0, Benefit-Cost Ratio (BCR) > 1, and IRR > Opportunity Cost of Capital",
-        "Net Present Value (NPV) = 0, Benefit-Cost Ratio (BCR) < 0.5, and Payback Period = Infinity",
-        "Benefit-Cost Ratio (BCR) < 1 and Debt-Equity Ratio > 10"
+        "NPV < 0, BCR < 1 and IRR < discount rate",
+        "NPV > 0, BCR > 1 and IRR > discount rate",
+        "NPV = 0, BCR < 0.5 and infinite payback",
+        "BCR < 1 and Debt-Equity Ratio > 10"
       ],
       "oh": [
         "Net Present Value (NPV) < 0, Benefit-Cost Ratio (BCR) < 1, and IRR < Opportunity Cost of Capital",

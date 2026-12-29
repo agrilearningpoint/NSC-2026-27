@@ -394,10 +394,10 @@
       "qe": "In Expected Monetary Value (EMV) decision analysis, EMV of an alternative is computed as:",
       "qh": "In Expected Monetary Value (EMV) decision analysis, EMV of an alternative is computed as:",
       "oe": [
-        "Sum of (Payoff_i × Probability_i) across all states of nature",
+        "Sum of (Payoff × Probability) values",
         "Maximum payoff minus minimum payoff",
-        "Median payoff regardless of probability",
-        "Minimum payoff squared"
+        "Median payoff ignoring probability",
+        "Minimum payoff squared value"
       ],
       "oh": [
         "Sum of (Payoff_i × Probability_i) across all states of nature",
